@@ -47,3 +47,14 @@ table.racecard td.waku5{background:#ffd800;color:#000000}
 table.racecard td.waku6{background:#009944;color:#ffffff}
 table.racecard td.waku7{background:#f39800;color:#000000}
 table.racecard td.waku8{background:#f5a3b7;color:#000000}
+/* Jushoshiki (WIN5 / triple-umantan): home tags in the app's tag
+   treatment (white, thin border, dark text) leading to a race list
+   in the pick-list treatment above.  Under each race, the curated
+   selections (low win probability, judged able to win) with their
+   reasons. */
+.jushoshiki-tags{display:flex;gap:8px;margin:0 0 4px}
+a.jushoshiki-chip{display:inline-block;padding:8px 16px;border:1px solid #cccccc;border-radius:999px;background:#ffffff;color:#222222;text-decoration:none;font-size:14px;font-weight:600}
+a.jushoshiki-chip:active{background:#f5f5f5}
+.jushoshiki-sel{padding:0 4px 10px}
+.jushoshiki-reason{color:#444444;font-size:13px;line-height:1.5;margin-top:1px}
+p.jushoshiki-none{color:#666666;padding:8px 0;margin:0}
