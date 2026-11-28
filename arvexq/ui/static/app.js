@@ -12,7 +12,18 @@
    same venue's races for the day in race-number order (the ends
    of the card get no link on that side).
    Data sources are unchanged: api-static/day/<date>.json and
-   api-static/race/<raceId>.json ({detail, summary} wrapper). */
+   api-static/race/<raceId>.json ({detail, summary} wrapper).
+   The home screen also carries two jushoshiki (multi-race win)
+   tags, WIN5 and triple-umantan, which lead to a per-product race
+   list fed by api-static/win5/<date>.json and
+   api-static/triple-umantan/<date>.json (built by
+   scripts/arvexq_build_jushoshiki.py from the same packs).
+   Each list shows the races plus, under each race, the runners a
+   review picked out as able to win despite a low win probability
+   (data-file "selected" entries with their reasons; never a
+   mechanical top-N and no marks).  Picking a race in the list
+   opens the normal racecard above via #/r/<raceId>.  A missing
+   data file simply means the product is not on sale that day. */
 (function () {
   'use strict';
 
@@ -27,6 +38,12 @@
   }
   function staticRaceUrl(id) {
     return arvexqBasePath() + 'api-static/race/' + encodeURIComponent(String(id || '')) + '.json';
+  }
+  function staticWin5Url(date) {
+    return arvexqBasePath() + 'api-static/win5/' + encodeURIComponent(String(date || '')) + '.json';
+  }
+  function staticTripleUrl(date) {
+    return arvexqBasePath() + 'api-static/triple-umantan/' + encodeURIComponent(String(date || '')) + '.json';
   }
 
   function todayJst() {
@@ -184,10 +201,112 @@
     app.appendChild(el('p', 'message', text));
   }
 
+  /* Jushoshiki (multi-race win): home tags -> per-product race
+     list -> the normal racecard (#/r/<raceId>).  The target races
+     are fixed by the data files (built from the published JRA /
+     NAR designations); the client never guesses them.  Under each
+     race the list shows only the data file's "selected" runners:
+     horses the review judged able to win although their win
+     probability is low, each with its reason.  No mechanical
+     top-N, no marks, no probabilities on this screen.  A data
+     file that does not exist means the product is not on sale
+     today, which is a normal state, not an error. */
+  function renderJushoshikiTags() {
+    var nav = el('nav', 'jushoshiki-tags');
+    var win5 = el('a', 'jushoshiki-chip', 'WIN5');
+    win5.href = '#/win5';
+    nav.appendChild(win5);
+    var triple = el('a', 'jushoshiki-chip', 'トリプル馬単');
+    triple.href = '#/triple';
+    nav.appendChild(triple);
+    app.appendChild(nav);
+  }
+
+  /* The race line of a jushoshiki list item; it links to the
+     normal racecard.  The selected runners sit under it, inside
+     the same list item. */
+  function jushoshikiRaceLink(race) {
+    var a = el('a');
+    a.href = '#/r/' + encodeURIComponent(String(race.raceId || ''));
+    a.appendChild(el('span', 'pick-main',
+      String(race.track || '') + ' ' + String(race.raceNumber) + 'R ' + String(race.title || '')));
+    a.appendChild(el('span', 'pick-sub', String(race.startTime || '')));
+    return a;
+  }
+
+  function jushoshikiSelected(mainText, reason) {
+    var box = el('div', 'jushoshiki-sel');
+    box.appendChild(el('div', 'pick-main', mainText));
+    if (reason) box.appendChild(el('div', 'jushoshiki-reason', String(reason)));
+    return box;
+  }
+
+  function jushoshikiShell(title) {
+    app.textContent = '';
+    var back = el('a', 'back', '← 会場一覧');
+    back.href = '#/';
+    app.appendChild(back);
+    app.appendChild(el('h2', 'race-title', title));
+  }
+
+  function renderWin5List() {
+    fetchJson(staticWin5Url(todayJst())).then(function (body) {
+      var races = body && Array.isArray(body.races) ? body.races : [];
+      if (races.length !== 5) {
+        jushoshikiShell('WIN5');
+        app.appendChild(el('p', 'jushoshiki-none', 'WIN5：本日対象なし'));
+        return;
+      }
+      jushoshikiShell('WIN5');
+      var list = el('ul', 'pick-list');
+      races.forEach(function (race) {
+        var li = el('li');
+        li.appendChild(jushoshikiRaceLink(race));
+        (Array.isArray(race.selected) ? race.selected : []).forEach(function (s) {
+          li.appendChild(jushoshikiSelected(
+            String(s.number) + '番 ' + String(s.name || ''), s.reason));
+        });
+        list.appendChild(li);
+      });
+      app.appendChild(list);
+    }).catch(function () {
+      jushoshikiShell('WIN5');
+      app.appendChild(el('p', 'jushoshiki-none', 'WIN5：本日対象なし'));
+    });
+  }
+
+  function renderTripleList() {
+    fetchJson(staticTripleUrl(todayJst())).then(function (body) {
+      var races = body && Array.isArray(body.races) ? body.races : [];
+      if (races.length !== 3 || !body.venue) {
+        jushoshikiShell('トリプル馬単');
+        app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし'));
+        return;
+      }
+      jushoshikiShell('トリプル馬単（' + String(body.venue) + '）');
+      var list = el('ul', 'pick-list');
+      races.forEach(function (race) {
+        var li = el('li');
+        li.appendChild(jushoshikiRaceLink(race));
+        (Array.isArray(race.selected) ? race.selected : []).forEach(function (s) {
+          li.appendChild(jushoshikiSelected(
+            String(s.firstNumber) + '番 ' + String(s.firstName || '') + ' → ' +
+            String(s.secondNumber) + '番 ' + String(s.secondName || ''), s.reason));
+        });
+        list.appendChild(li);
+      });
+      app.appendChild(list);
+    }).catch(function () {
+      jushoshikiShell('トリプル馬単');
+      app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし'));
+    });
+  }
+
   function renderVenues() {
     loadDay().then(function (day) {
       app.textContent = '';
       app.appendChild(el('h1', 'app-title', 'ARVEXQ'));
+      renderJushoshikiTags();
       var circuits = [];
       day.races.forEach(function (r) {
         var c = String(r.circuit || '');
@@ -355,6 +474,8 @@
       try { return decodeURIComponent(s); } catch (e) { return s; }
     });
     if (seg[0] === 'v' && seg.length >= 3) renderRaceList(seg[1], seg[2]);
+    else if (seg[0] === 'win5') renderWin5List();
+    else if (seg[0] === 'triple') renderTripleList();
     else if (seg[0] === 'r' && seg.length >= 2) renderRace(seg.slice(1).join('/'));
     else renderVenues();
   }
