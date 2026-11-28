@@ -1,0 +1,304 @@
+"""Build the daily jushoshiki (multi-race win) data files for the app.
+
+Reads the day's static race packs (arvexq/ui/static/api-static/race/
+<raceId>.json) and writes the two home-screen data files:
+
+  arvexq/ui/static/api-static/win5/<date>.json
+  arvexq/ui/static/api-static/triple-umantan/<date>.json
+
+Each output race carries a candidate pool: every runner that has a
+forecast win probability (detail.unifiedForecast.diagnosis), joined
+to its name from detail.raceCardView / detail.horses, sorted by win
+probability descending.  The pool is all this script produces on its
+own -- the horses actually shown in the app are the curated
+"selected" entries, which a separate review step supplies through
+--selected (see below).  This script never invents probabilities,
+never guesses the target races, and never writes selection reasons.
+
+Target races are always passed explicitly (the JRA / NAR published
+designations); there is deliberately no auto-detection:
+
+  python3 scripts/arvexq_build_jushoshiki.py --date 2026-11-29 \
+      --win5 jra-2026-11-29-東京-10,jra-2026-11-29-京都-10,\
+jra-2026-11-29-東京-11,jra-2026-11-29-京都-11,jra-2026-11-29-東京-12 \
+      --selected selected-2026-11-29.json
+
+  python3 scripts/arvexq_build_jushoshiki.py --date 2026-12-01 \
+      --triple-venue 大井 \
+      --triple nar-2026-12-01-大井-10,nar-2026-12-01-大井-11,nar-2026-12-01-大井-12
+
+The --selected file is a JSON object keyed by race id, written by
+the review step.  WIN5 entries are {"number": n, "reason": "..."}
+in confidence order; triple-umantan entries are {"first": n,
+"second": m, "reason": "..."}.  The script validates the numbers
+against the pool and fills in the name and probability (win
+probability for WIN5, the Harville exacta probability for
+triple-umantan) from the pool, so the displayed figures always
+match the forecast.  Without --selected, races carry an empty
+"selected" list.
+
+What the review step looks for: horses whose win probability is
+low but that can plausibly win (for triple-umantan, exacta pairs
+that can plausibly finish 1st-2nd) -- this screen is not a list
+of favourites.  Reasons must weigh the jockey as well as the
+horse: why this jockey is riding this horse at this venue today
+(travelled for the mount; a visiting rider who chose this
+horse), the horse-and-jockey combination's record together, the
+jockey's record at the course or in big races, and what a rider
+change means (a substitute for the regular jockey, or a booking
+the stable made to win).
+
+Either product may be omitted; only the requested files are written.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+VERSION = "arvexq-jushoshiki-v1"
+TRIPLE_VENUES = ("大井", "川崎", "船橋", "浦和", "門別")
+
+ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_PACKS_DIR = ROOT / "arvexq" / "ui" / "static" / "api-static" / "race"
+DEFAULT_OUT_DIR = ROOT / "arvexq" / "ui" / "static" / "api-static"
+
+
+def _fail(message: str) -> SystemExit:
+    return SystemExit(f"arvexq_build_jushoshiki: {message}")
+
+
+def _split_ids(raw: str | None) -> list[str]:
+    if not raw:
+        return []
+    return [part.strip() for part in raw.split(",") if part.strip()]
+
+
+def _load_pack(packs_dir: Path, race_id: str) -> dict:
+    path = packs_dir / f"{race_id}.json"
+    if not path.is_file():
+        raise _fail(f"race pack not found: {path}")
+    try:
+        pack = json.loads(path.read_text(encoding="utf-8"))
+    except (ValueError, OSError) as exc:
+        raise _fail(f"race pack unreadable: {path}: {exc}")
+    detail = pack.get("detail") if isinstance(pack, dict) else None
+    if not isinstance(detail, dict):
+        raise _fail(f"race pack has no detail object: {path}")
+    return detail
+
+
+def _race_entry(detail: dict, race_id: str, date: str) -> dict:
+    if f"-{date}-" not in race_id:
+        raise _fail(f"race id {race_id} does not belong to {date}")
+    # Names and scratch flags: raceCardView is authoritative when the
+    # pack carries it; detail.horses is the fallback (raceCardView is
+    # empty in some packs).  A horse scratched in either source is out.
+    names: dict[int, str] = {}
+    scratched: set[int] = set()
+    for row in detail.get("raceCardView") or []:
+        if not isinstance(row, dict):
+            continue
+        try:
+            number = int(row.get("number"))
+        except (TypeError, ValueError):
+            continue
+        if row.get("name"):
+            names[number] = str(row["name"])
+        if row.get("scratched"):
+            scratched.add(number)
+    for horse in detail.get("horses") or []:
+        if not isinstance(horse, dict):
+            continue
+        try:
+            number = int(horse.get("horseNumber"))
+        except (TypeError, ValueError):
+            continue
+        if horse.get("name"):
+            names.setdefault(number, str(horse["name"]))
+        if horse.get("scratched"):
+            scratched.add(number)
+
+    forecast = detail.get("unifiedForecast") or {}
+    horses = []
+    for diag in forecast.get("diagnosis") or []:
+        if not isinstance(diag, dict):
+            continue
+        try:
+            number = int(diag.get("horseNumber"))
+        except (TypeError, ValueError):
+            continue
+        prob = diag.get("winProbability")
+        if not isinstance(prob, (int, float)) or isinstance(prob, bool):
+            continue
+        if number in scratched:
+            continue
+        name = names.get(number)
+        if not name:
+            raise _fail(f"{race_id}: no name for horse {number}; refusing to guess")
+        horses.append(
+            {"number": number, "name": name, "winProbability": round(float(prob), 6)}
+        )
+    if len(horses) < 2:
+        raise _fail(f"{race_id}: only {len(horses)} runners with win probabilities")
+    horses.sort(key=lambda h: (-h["winProbability"], h["number"]))
+    return {
+        "raceId": str(detail.get("id") or race_id),
+        "track": str(detail.get("track") or ""),
+        "raceNumber": detail.get("raceNumber"),
+        "title": str(detail.get("title") or ""),
+        "startTime": str(detail.get("startTime") or detail.get("scheduledStartTime") or ""),
+        "candidates": horses,
+        "selected": [],
+    }
+
+
+def _apply_selected(races: list[dict], selected_map: dict, kind: str) -> set:
+    """Merge review-step selections into the built races.
+
+    Only the numbers and the reason come from the review step; names
+    and probabilities are filled from the candidate pool so the app
+    always shows the forecast's own figures.  Entries for races of
+    the other product are skipped here; the caller verifies at the
+    end that every entry was consumed by some product.
+    """
+    by_id = {race["raceId"]: race for race in races}
+    consumed = set()
+    for race_id, entries in selected_map.items():
+        race = by_id.get(race_id)
+        if race is None:
+            continue
+        consumed.add(race_id)
+        if not isinstance(entries, list) or not entries:
+            raise _fail(f"--selected for {race_id} must be a non-empty list")
+        pool = {h["number"]: h for h in race["candidates"]}
+        merged = []
+        for entry in entries:
+            if not isinstance(entry, dict) or not str(entry.get("reason") or "").strip():
+                raise _fail(f"--selected entry for {race_id} lacks a reason: {entry!r}")
+            reason = str(entry["reason"])
+            if kind == "win5":
+                number = entry.get("number")
+                horse = pool.get(number)
+                if horse is None:
+                    raise _fail(f"--selected horse {number} is not in the pool for {race_id}")
+                merged.append(
+                    {
+                        "number": horse["number"],
+                        "name": horse["name"],
+                        "winProb": horse["winProbability"],
+                        "reason": reason,
+                    }
+                )
+            else:
+                first = pool.get(entry.get("first"))
+                second = pool.get(entry.get("second"))
+                if first is None or second is None:
+                    raise _fail(f"--selected exacta {entry!r} is not in the pool for {race_id}")
+                if first["number"] == second["number"]:
+                    raise _fail(f"--selected exacta for {race_id} has first == second")
+                denom = 1.0 - first["winProbability"]
+                if denom <= 0:
+                    raise _fail(f"--selected exacta for {race_id} cannot be priced (p_first >= 1)")
+                merged.append(
+                    {
+                        "firstNumber": first["number"],
+                        "firstName": first["name"],
+                        "secondNumber": second["number"],
+                        "secondName": second["name"],
+                        "prob": round(first["winProbability"] * second["winProbability"] / denom, 6),
+                        "reason": reason,
+                    }
+                )
+        race["selected"] = merged
+    return consumed
+
+
+def _build(date: str, race_ids: list[str], packs_dir: Path) -> list[dict]:
+    return [_race_entry(_load_pack(packs_dir, rid), rid, date) for rid in race_ids]
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--date", required=True, help="target date, YYYY-MM-DD")
+    parser.add_argument("--win5", default="", help="comma-separated 5 JRA race ids")
+    parser.add_argument("--triple-venue", default="", help="triple-umantan venue")
+    parser.add_argument("--triple", default="", help="comma-separated 3 NAR race ids")
+    parser.add_argument("--packs-dir", type=Path, default=DEFAULT_PACKS_DIR)
+    parser.add_argument("--out-dir", type=Path, default=DEFAULT_OUT_DIR)
+    parser.add_argument(
+        "--selected",
+        type=Path,
+        default=None,
+        help="review-step selections JSON, keyed by race id (numbers + reasons only)",
+    )
+    args = parser.parse_args(argv)
+
+    selected_map: dict = {}
+    if args.selected is not None:
+        try:
+            selected_map = json.loads(args.selected.read_text(encoding="utf-8"))
+        except (ValueError, OSError) as exc:
+            raise _fail(f"--selected file unreadable: {args.selected}: {exc}")
+        if not isinstance(selected_map, dict):
+            raise _fail("--selected file must be a JSON object keyed by race id")
+
+    date = args.date
+    consumed_selected: set = set()
+    win5_ids = _split_ids(args.win5)
+    triple_ids = _split_ids(args.triple)
+    if not win5_ids and not triple_ids:
+        raise _fail("nothing to build: pass --win5 and/or --triple")
+
+    if win5_ids:
+        if len(win5_ids) != 5:
+            raise _fail(f"WIN5 needs exactly 5 race ids, got {len(win5_ids)}")
+        if any(not rid.startswith("jra-") for rid in win5_ids):
+            raise _fail("WIN5 race ids must all be JRA (jra-...)")
+        races = _build(date, win5_ids, args.packs_dir)
+        consumed_selected |= _apply_selected(races, selected_map, "win5")
+        out = {
+            "version": VERSION,
+            "kind": "win5",
+            "date": date,
+            "races": races,
+        }
+        target = args.out_dir / "win5" / f"{date}.json"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"win5: wrote {target} ({len(races)} races)")
+
+    if triple_ids or args.triple_venue:
+        if not triple_ids or not args.triple_venue:
+            raise _fail("--triple and --triple-venue must be given together")
+        if args.triple_venue not in TRIPLE_VENUES:
+            raise _fail(
+                f"triple-umantan venue must be one of {TRIPLE_VENUES}, got {args.triple_venue}"
+            )
+        if len(triple_ids) != 3:
+            raise _fail(f"triple-umantan needs exactly 3 race ids, got {len(triple_ids)}")
+        if any(not rid.startswith("nar-") for rid in triple_ids):
+            raise _fail("triple-umantan race ids must all be NAR (nar-...)")
+        races = _build(date, triple_ids, args.packs_dir)
+        consumed_selected |= _apply_selected(races, selected_map, "triple-umantan")
+        out = {
+            "version": VERSION,
+            "kind": "triple-umantan",
+            "date": date,
+            "venue": args.triple_venue,
+            "races": races,
+        }
+        target = args.out_dir / "triple-umantan" / f"{date}.json"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"triple-umantan: wrote {target} ({len(races)} races at {args.triple_venue})")
+
+    leftover = sorted(set(selected_map) - consumed_selected)
+    if leftover:
+        raise _fail(f"--selected entries were not consumed by any built race: {leftover}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
