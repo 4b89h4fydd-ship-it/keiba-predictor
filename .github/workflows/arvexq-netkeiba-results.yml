@@ -1,0 +1,112 @@
+name: arvexq-netkeiba-results
+
+# netkeiba レース結果の直接取得（材料収集の直接方式と同じ
+# セッション）。GitHub Actions が Secrets のログイン情報で
+# netkeiba に直接ログインし、結果ページ（成績・払戻）を固定
+# パーサで取得して、発行パックの detail.result と同形の結果
+# ブロックを rewrite/data/nk_results/<日付>.json に戻す。
+#
+# 位置づけは二源原則の netkeiba 側スナップショット：公式側の
+# 取り込み（Result Ingest）を置き換えるものではなく、公式
+# ブロックとの突き合わせ・欠け埋め（二源マージ）の材料を
+# 速く・確実に供給する。公式記録の付け方には触らない。
+#
+# 未確定（結果未掲載）のレースは失敗と混ぜず pending として
+# 記録する。failed（通信エラー／パース不能）が1件でもあれば、
+# 取得物はコミットしたうえでジョブを失敗として終わらせる。
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "対象日 YYYY-MM-DD（空欄なら当日 JST）"
+        required: false
+        type: string
+      race_ids:
+        description: "カンマ区切りの netkeiba race_id（任意）"
+        required: false
+        type: string
+      circuits:
+        description: "対象回路"
+        required: false
+        default: "jra,nar"
+        type: string
+  # 定時実行の下書き（結果は夕方から夜に確定していくため
+  # 15分間隔で当日分を回す案：JST 15:00-23:45 = UTC 06:00-14:45）。
+  # 有効化はメインの判断でこのコメントを外す。
+  # schedule:
+  #   - cron: "*/15 6-14 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-netkeiba-results
+  cancel-in-progress: false
+
+jobs:
+  results:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install -q requests beautifulsoup4
+
+      - name: Resolve target date
+        id: target
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then
+            D="${{ inputs.date }}"
+          else
+            D=$(TZ=Asia/Tokyo date +%F)
+          fi
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          echo "target date: $D"
+
+      - name: Collect netkeiba results (direct)
+        id: collect
+        continue-on-error: true
+        env:
+          NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
+          NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
+          NK_DEBUG: "1"
+        run: |
+          CIRCUITS="${{ inputs.circuits }}"
+          if [ -z "$CIRCUITS" ]; then CIRCUITS="jra,nar"; fi
+          set -x
+          if [ -n "${{ inputs.race_ids }}" ]; then
+            python scripts/netkeiba_direct_results.py \
+              --date "${{ steps.target.outputs.date }}" \
+              --out-root rewrite/data/nk_results \
+              --race-ids "${{ inputs.race_ids }}"
+          else
+            python scripts/netkeiba_direct_results.py \
+              --date "${{ steps.target.outputs.date }}" \
+              --out-root rewrite/data/nk_results \
+              --circuits "$CIRCUITS"
+          fi
+
+      - name: Commit collected results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add rewrite/data/nk_results
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "data: nk results direct collect ${{ steps.target.outputs.date }}"
+            git push
+          fi
+
+      - name: Verdict
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::netkeiba results collect failed for ${{ steps.target.outputs.date }} — see the collect log (pending races are listed separately and are not failures)"
+          exit 1
