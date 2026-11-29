@@ -19,6 +19,14 @@ non-scratched roster, and a race whose pack is missing simply gets
 no record (the lane then falls back for that race and stamps the
 reason).
 
+Newspaper fill rule (same as the NAR builder): when a race exists
+in newspaper.json but a runner has no entry, the runner is
+unmarked, not missing — an empty-marks entry is filled so
+press_all is 0, exactly as the training corpus represents
+unmarked horses, and the fill count is reported in the build stats
+(press_filled). A race absent from newspaper.json is a genuine
+gap: no fill, and its press signals stay missing.
+
 The signal extraction is the same mapping as
 oddsfree-model/work/build_dataset.py (and the NAR twin of this
 script), so a date built by both paths carries identical signals;
@@ -61,6 +69,25 @@ def _press_signals(marks):
         if tipster.startswith('AI予想'):
             ai = pts
     return total, cp, ai
+
+
+def _press_marks(nws_horses, race_in_news, n):
+    """(marks, filled) for one runner's newspaper entry.
+
+    Some collection nights save only the horses that received at
+    least one mark, so a runner of a collected race can have no
+    entry at all. That runner is simply unmarked: the training
+    corpus represents it as an entry with empty marks (press_all
+    0), so fill an empty-marks entry and report the fill. When the
+    race itself is absent from the newspaper file the gap is a
+    genuine collection miss — no fill, the signals stay missing
+    and the lane gate keeps failing that race."""
+    entry = nws_horses.get(str(n))
+    if entry is not None:
+        return entry.get('marks'), False
+    if race_in_news:
+        return {}, True
+    return None, False
 
 
 def _pace_pcts(race_entry):
@@ -157,7 +184,8 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
         rid2net = {t['arvexq_race_id']: t['netkeiba_race_id']
                    for t in targets.get('targets') or []}
     records = []
-    stats = {'packs': 0, 'kept': 0, 'jumps_skipped': 0}
+    stats = {'packs': 0, 'kept': 0, 'jumps_skipped': 0,
+             'press_filled': 0}
     pattern = os.path.join(packs_dir, f'jra-{day}-*.json')
     for path in sorted(glob.glob(pattern)):
         rid = os.path.basename(path)[:-5]
@@ -176,7 +204,8 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
         field = sorted(horses)
         netid = rid2net.get(rid) or det.get('netkeibaRaceId')
         spd = (speed.get(netid) or {}).get('horses') or {}
-        nws = (news.get(netid) or {}).get('horses') or {}
+        nws_race = news.get(netid)
+        nws = (nws_race or {}).get('horses') or {}
         pce = pace.get(netid) or {}
         ppct = _pace_pcts(pce)
         extra = pce.get('horses_extra') or {}
@@ -195,8 +224,11 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
             rec = [v for v in (sh.get('nk_recent5') or [])
                    if _num(v) is not None]
             s['nk_recent5'] = sum(rec) / len(rec) if rec else None
-            pa, pc, pai = _press_signals(
-                (nws.get(str(n)) or {}).get('marks'))
+            marks, filled = _press_marks(
+                nws, isinstance(nws_race, dict), n)
+            if filled:
+                stats['press_filled'] += 1
+            pa, pc, pai = _press_signals(marks)
             s['press_all'] = pa
             s['press_cp'] = pc
             s['press_ai'] = pai
