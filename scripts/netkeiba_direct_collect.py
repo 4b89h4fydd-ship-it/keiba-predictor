@@ -19,9 +19,24 @@
   * 出力形式は現行の保存形式と同一（netkeiba-forward の
     {jra,nar} 箱：speed-index / newspaper / pace-forecast /
     pro-index / course-analysis / nk-judgements /
-    stable-comments / odds / race-entries の各 JSON と、会場別
-    part ファイル群）。ビルダー
-    （scripts/arvexq_nk_materials_build.py）がそのまま読める。
+    stable-comments / odds / race-entries / horse-analysis
+    の各 JSON と、会場別 part ファイル群、および日付直下の
+    race-details/（持ちタイム・対戦表の元データ）と
+    horse-profiles.json（血統、arvexq-horse-profiles-v1））。
+    ビルダー（scripts/arvexq_nk_materials_build.py）がそのまま
+    読める。
+  * 各馬評価（horse-analysis）は SP 版出馬表の馬モーダル
+    （modal/horse.html、tab=2 がデータ分析）の裏側を、サイン
+    イン済みセッションの直接 HTTP で取得する。PC 版モーダルが
+    空シェルしか返さないことは既存記録にあるため、取得先は
+    SP 版に固定し、シェルしか返らない場合は NK_DEBUG の構造
+    診断（スクリプト src・リンク一覧）を残して名前つき失敗に
+    する。
+  * 血統と過去走は db.netkeiba.com の公開ページ（ログイン
+    不要）から取る。過去走は馬ごとの全履歴（result ページ）
+    をパースし、race-details の allPastRuns / recentRaces に
+    する（対戦表の結合に要るレース番号・レースID も結果表の
+    R 列とレースリンクから取る）。
   * 最後に充足率ゲート（arvexq_material_coverage_check.py の
     判定定義と等価な内蔵実装）を回し、材料ごと・レース単位の
     カバー率が閾値（既定 0.90）未満なら exit 1 で終わる。
@@ -109,6 +124,60 @@ def debug(msg: str) -> None:
         print(f"[debug] {msg}", flush=True)
 
 
+def page_facts(html: str) -> dict:
+    """ページの素性を短く要約する（失敗理由と NK_DEBUG 診断の
+    共通部品）。認証情報は含まない：タイトル・バイト数・表の数・
+    印字形の数・プレミアム見本箱／案内ページらしさだけ。
+
+    実走（2026-11-30）で newspaper が 104 bytes の短い本文を返し、
+    ログだけでは正体が分からなかったための追加。短い本文や
+    案内ページは「材料が空」と区別して記録する。
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    title = ""
+    if soup.title is not None:
+        title = clean_text(soup.title.get_text(" ", strip=True))[:80]
+    text = soup.get_text(" ", strip=True)
+    return {
+        "title": title,
+        "bytes": len(html),
+        "tables": len(soup.find_all("table")),
+        "markGlyphs": sum(text.count(g) for g in "◎○▲△☆"),
+        "premiumSample": soup.find(
+            class_="Newspaper_PremiumSampleBox") is not None,
+        "guideLike": ("ログイン" in text or "会員登録" in text)
+        and "出馬表" not in text and "馬名" not in text,
+    }
+
+
+def facts_str(facts: dict) -> str:
+    return (f"title={facts['title']!r} bytes={facts['bytes']} "
+            f"tables={facts['tables']} "
+            f"markGlyphs={facts['markGlyphs']} "
+            f"premiumSample={facts['premiumSample']} "
+            f"guideLike={facts['guideLike']}")
+
+
+def context_snippets(html: str, needles: list[str],
+                     width: int = 56, limit: int = 3) -> list[str]:
+    """ページ本文から needle の出現箇所の前後を切り出す
+    （NK_DEBUG と失敗理由用。馬名など公開情報だけを対象にし、
+    認証情報はページに含まれない）。"""
+    soup = BeautifulSoup(html, "html.parser")
+    text = clean_text(soup.get_text(" ", strip=True))
+    out: list[str] = []
+    for needle in needles:
+        if not needle:
+            continue
+        at = text.find(needle)
+        if at < 0:
+            continue
+        out.append(text[max(0, at - 8):at + width])
+        if len(out) >= limit:
+            break
+    return out
+
+
 def describe_tables(html: str, label: str, limit: int = 12) -> None:
     """NK_DEBUG=1 のとき、ページ内の表の構造診断を出す。
 
@@ -128,6 +197,22 @@ def describe_tables(html: str, label: str, limit: int = 12) -> None:
                      for c in rows[0].find_all(["td", "th"])]
         debug(f"  table[{i}] class={table.get('class')} "
               f"rows={len(rows)} first_row={first}")
+
+
+def describe_page(html: str, label: str) -> None:
+    """NK_DEBUG=1 のとき、ページ全体の構造診断を出す
+    （タイトル・表の一覧・リンクの一覧）。次回実走で読み取り
+    対象の所在を特定するためのもので、認証情報は含まない。"""
+    if not DEBUG:
+        return
+    debug(f"{label}: {facts_str(page_facts(html))}")
+    describe_tables(html, label)
+    soup = BeautifulSoup(html, "html.parser")
+    anchors = soup.find_all("a", href=True)
+    debug(f"{label}: {len(anchors)} link(s)")
+    for a in anchors[:40]:
+        text = clean_text(a.get_text(" ", strip=True))[:24]
+        debug(f"  link text={text!r} href={a['href'][:110]!r}")
 
 
 def clean_text(text: str) -> str:
@@ -192,21 +277,30 @@ def login() -> requests.Session:
 def fetch(session: requests.Session, url: str, *,
           min_bytes: int = 200, referer: str | None = None) -> str:
     """GET（通信エラーのみ自動で最大3回）。短すぎる本文は失敗扱い
-    （途中で切れた本文をパースして「空の材料」にしないため）。"""
+    （途中で切れた本文をパースして「空の材料」にしないため）。
+    失敗時は最終 URL と本文の断片を理由に残す（2026-11-30 の
+    実走で newspaper が 104 bytes を返し、正体不明だったため。
+    断片はリダイレクト先の案内文などで、認証情報は含まない）。"""
     headers = {"Referer": referer} if referer else None
     last: Exception | None = None
     for attempt in range(3):
         try:
             resp = session.get(url, timeout=30, headers=headers)
+            final_url = resp.url
             if resp.status_code == 404:
-                raise CollectError(f"404: {url}")
+                raise CollectError(f"404: {url} (final: {final_url})")
             if resp.status_code != 200:
                 raise CollectError(
-                    f"HTTP {resp.status_code}: {url}")
+                    f"HTTP {resp.status_code}: {url} "
+                    f"(final: {final_url})")
             text = resp.text
             if len(text) < min_bytes:
+                snippet = clean_text(text)[:160]
                 raise CollectError(
-                    f"short body ({len(text)} bytes): {url}")
+                    f"short body ({len(text)} bytes): {url} "
+                    f"(final: {final_url}) body={snippet!r}")
+            if final_url != url:
+                debug(f"redirect: {url} -> {final_url}")
             return text
         except requests.RequestException as exc:
             last = exc
@@ -216,11 +310,14 @@ def fetch(session: requests.Session, url: str, *,
 
 def fetch_and_parse(session, url, parser, label, **kw):
     """取得→パース。パース結果が空なら1回だけ再取得して再パース
-    し、それでも空なら CollectError（呼び出し側が名前つきで記録）。"""
+    し、それでも空なら CollectError（呼び出し側が名前つきで記録）。
+    失敗理由にはページの素性（タイトル等）を添える。"""
     last_error: Exception | None = None
+    facts = ""
     for attempt in range(2):
         html = fetch(session, url, **kw)
-        describe_tables(html, label)
+        describe_page(html, label)
+        facts = facts_str(page_facts(html))
         try:
             result = parser(html)
         except Exception as exc:  # noqa: BLE001 - パース例外も失敗として記録
@@ -229,8 +326,8 @@ def fetch_and_parse(session, url, parser, label, **kw):
         if result:
             return result
     raise CollectError(
-        f"parse empty: {label}" + (f" ({last_error})" if last_error
-                                   else ""))
+        f"parse empty: {label} [{facts}]"
+        + (f" ({last_error})" if last_error else ""))
 
 
 # ------------------------------------------------------------------
@@ -244,9 +341,13 @@ def table_rows(table) -> list[list]:
 
 
 def header_index(cells_text: list[str], *keywords: str):
-    """見出しテキストにキーワードを含む列の位置（無ければ None）。"""
+    """見出しテキストにキーワードを含む列の位置（無ければ None）。
+
+    照合は空白を除いて行う（実ページの見出しは「馬 番」のように
+    字間に空白が入るため、そのままだと「馬番」で引けない）。"""
     for i, text in enumerate(cells_text):
-        if any(k in text for k in keywords):
+        flat = text.replace(" ", "").replace("　", "")
+        if any(k.replace(" ", "") in flat for k in keywords):
             return i
     return None
 
@@ -401,21 +502,47 @@ def _speed_table_parse(html: str, want_recent5: bool):
     want_recent5=False: {馬番: {name, nk_best, nk_avg5, nk_dist,
     nk_course, nk_recent[3]}}、True: {馬番: [5走分]}。
     値が無いセルは None（"-" や空欄は「値なし」として扱う）。
+
+    近5走モードは「5走前」「4走前」の両列がある表だけを対象に
+    する（標準ビューの表は 3走前〜前走しか無く、列を取り違えて
+    位置のずれた値を保存しないため）。ページ内に近5走の表が
+    同居している場合はそちらを読む。
     """
     soup = BeautifulSoup(html, "html.parser")
-    table = find_table(soup, ("馬名",), min_rows=3)
-    if table is None:
-        return None
-    rows = table_rows(table)
+    table = None
+    rows = None
     header_at, header = None, []
-    for i, cells in enumerate(rows[:3]):
-        texts = [clean_text(c.get_text(" ", strip=True))
-                 for c in cells]
-        if any("馬名" in t for t in texts):
-            header_at, header = i, texts
-            break
-    if header_at is None:
-        return None
+    if want_recent5:
+        for cand in soup.find_all("table"):
+            cand_rows = table_rows(cand)
+            if len(cand_rows) < 3:
+                continue
+            for i, cells in enumerate(cand_rows[:3]):
+                texts = [clean_text(c.get_text(" ", strip=True))
+                         for c in cells]
+                if any("馬名" in t for t in texts) \
+                        and header_index(texts, "5走前") is not None \
+                        and header_index(texts, "4走前") is not None:
+                    table, rows = cand, cand_rows
+                    header_at, header = i, texts
+                    break
+            if table is not None:
+                break
+        if table is None:
+            return None
+    else:
+        table = find_table(soup, ("馬名",), min_rows=3)
+        if table is None:
+            return None
+        rows = table_rows(table)
+        for i, cells in enumerate(rows[:3]):
+            texts = [clean_text(c.get_text(" ", strip=True))
+                     for c in cells]
+            if any("馬名" in t for t in texts):
+                header_at, header = i, texts
+                break
+        if header_at is None:
+            return None
     no_idx = header_index(header, "馬番")
     name_idx = header_index(header, "馬名")
     if name_idx is None:
@@ -502,6 +629,33 @@ def discover_link(html: str, *keywords: str):
     return None
 
 
+def discover_view_url(html: str, *keywords: str):
+    """ビュー切替の URL を広く探す：a[href] のテキスト一致に
+    加え、data-href / data-url 属性と onclick 内の URL も見る
+    （SP ページは切替が JS 駆動で href が void のことがある）。
+    見つからなければ None。"""
+    soup = BeautifulSoup(html, "html.parser")
+    for el in soup.find_all(True):
+        text = clean_text(el.get_text(" ", strip=True)) \
+            if el.name in ("a", "button", "li", "span") else ""
+        if not text or not any(k in text for k in keywords):
+            continue
+        for attr in ("href", "data-href", "data-url"):
+            value = el.get(attr)
+            if value and "javascript:" not in value \
+                    and value != "#":
+                return value
+        onclick = el.get("onclick") or ""
+        m = re.search(r"(https?://[^\s'\"]+|/[^\s'\"]+\.html[^\s'\"]*)",
+                      onclick)
+        if m:
+            return m.group(1)
+        a = el.find("a", href=True)
+        if a is not None and "javascript:" not in a["href"]:
+            return a["href"]
+    return None
+
+
 # ------------------------------------------------------------------
 # 新聞（newspaper：予想家の印・調教短評・レーティング）
 # ------------------------------------------------------------------
@@ -574,6 +728,16 @@ def parse_newspaper(html: str) -> dict | None:
                 m = re.search(r"[◎○▲△☆×]", texts[idx])
                 if m:
                     marks[tipster] = m.group(0)
+                    continue
+                # 印が画像で出る形（alt / title に印字形を持つ）
+                cell = cells[idx]
+                for el in cell.find_all(True):
+                    label = (el.get("alt") or el.get("title")
+                             or "")
+                    m = re.search(r"[◎○▲△☆×]", label)
+                    if m:
+                        marks[tipster] = m.group(0)
+                        break
         entry = {"name": name, "marks": marks, "chokyo": None,
                  "rating": None}
         if chokyo_idx is not None and len(texts) > chokyo_idx:
@@ -593,17 +757,37 @@ def parse_newspaper(html: str) -> dict | None:
 # プロ予想詳細（pro-index：マリア指数 / 馬場適正指数）
 # ------------------------------------------------------------------
 
+_PRO_VALUE_RE = re.compile(r"(\d{1,3}\.\d+)")
+
+
+def _pro_value_in(window: str):
+    """指数らしい値（小数つき・0〜100）を窓から1つ拾う。
+    整数（着順・人気・馬番）は拾わない。"""
+    for m in _PRO_VALUE_RE.finditer(window):
+        value = to_float(m.group(1))
+        if value is not None and 0 < value <= 100:
+            return value
+    return None
+
+
 def parse_pro_opinion(html: str, roster: dict) -> dict | None:
     """プロ予想詳細ページ → {馬番: 指数値}。
 
-    読み取りの正は見解欄の「馬番・馬名：値」の一覧（収集cronの
-    定義）。名簿（出馬表）の馬名と照合して値を引く。表形式で
-    出ている場合は行単位でも拾う。どちらでも取れない馬は
-    欠けたままにする（作らない）。
+    読み取りの正は見解欄の「[馬番]馬名：値」の一覧（収集cronの
+    定義）。ただし実走（2026-11-30）では地方のマリア（19）は
+    この形で読めたが馬場適正（20）は読めず、中央は両方とも
+    読めなかったため、段階的に緩める：
+      1. 厳密形（「N番 馬名：値」「[N]馬名：値」）
+      2. 近傍探索：「[N]」または馬名の出現位置から後方80字以内
+         にある最初の小数値（指数は小数つき・0〜100 の範囲）
+      3. 表形式：馬番セルまたは馬名セルを持つ行から、見出しに
+         「指数」を含む列、無ければ行内の唯一の小数セル
+    どの段でも取れない馬は欠けたままにする（作らない）。
     """
     soup = BeautifulSoup(html, "html.parser")
     text = clean_text(soup.get_text(" ", strip=True))
     out: dict = {}
+    # 1. 厳密形
     for number, entry in roster.items():
         name = (entry or {}).get("name") or ""
         if not name:
@@ -622,23 +806,79 @@ def parse_pro_opinion(html: str, roster: dict) -> dict | None:
                 if value is not None:
                     out[number] = value
                 break
-    if out:
+    # 2. 近傍探索（[馬番] または馬名の直後の窓）
+    for number, entry in roster.items():
+        if number in out:
+            continue
+        name = (entry or {}).get("name") or ""
+        starts: list[int] = []
+        bracket = text.find(f"[{number}]")
+        if bracket >= 0:
+            starts.append(bracket)
+        if name:
+            at = text.find(name)
+            if at >= 0:
+                starts.append(at)
+        for start in starts:
+            window = text[start:start + 80]
+            # 窓の途中で別の馬の項目が始まったら、そこから先の
+            # 数値はその馬のものとして扱い、拾わない。
+            cut = len(window)
+            m_next = re.search(r"\[\d{1,2}\]", window[1:])
+            if m_next:
+                cut = min(cut, m_next.start() + 1)
+            for other_no, other in roster.items():
+                if other_no == number:
+                    continue
+                other_name = (other or {}).get("name") or ""
+                if not other_name:
+                    continue
+                at = window.find(other_name, 1)
+                if at >= 0:
+                    cut = min(cut, at)
+            value = _pro_value_in(window[:cut])
+            if value is not None:
+                out[number] = value
+                break
+    if len(out) >= max(1, len(roster) // 2):
         return out
-    # 表形式のフォールバック：馬名を含む行の数値セル
+    # 3. 表形式
     for table in soup.find_all("table"):
-        for cells in table_rows(table):
+        rows = table_rows(table)
+        if len(rows) < 3:
+            continue
+        header: list[str] = []
+        value_idx = None
+        for cells in rows[:3]:
+            texts = [clean_text(c.get_text(" ", strip=True))
+                     for c in cells]
+            if any("指数" in t for t in texts):
+                header = texts
+                value_idx = header_index(texts, "指数")
+                break
+        for cells in rows:
             texts = [clean_text(c.get_text(" ", strip=True))
                      for c in cells]
             for number, entry in roster.items():
                 name = (entry or {}).get("name") or ""
-                if not name or number in out:
+                if number in out:
                     continue
-                if any(name == t for t in texts):
-                    for t in texts:
-                        value = to_float(t)
-                        if value is not None and value > 0:
-                            out[number] = value
-                            break
+                hit = (name and any(name == t for t in texts)) \
+                    or (texts and texts[0] == str(number))
+                if not hit:
+                    continue
+                value = None
+                if value_idx is not None \
+                        and len(texts) > value_idx:
+                    value = _pro_value_in(texts[value_idx])
+                if value is None:
+                    decimals = [v for v in
+                                (_pro_value_in(t) for t in texts)
+                                if v is not None]
+                    if len(decimals) == 1:
+                        value = decimals[0]
+                if value is not None:
+                    out[number] = value
     return out or None
 
 
@@ -661,9 +901,28 @@ _PHASE_LABELS = (
 
 
 def parse_pace_label(html: str):
-    """ペース予測の区分 → "H" / "M" / "S"（読めなければ None）。"""
+    """ペース予測の区分 → "H" / "M" / "S"（読めなければ None）。
+
+    実ページ（新聞ビュー内の展開予想）の正は
+    <dl class="RacePace"><dt>ペース</dt><dd class="Pace_M">M</dd>
+    の dd（class の Pace_[HMS] が最も確実）。次に本文の
+    「ペース, S」「ペース：M」表記、最後に日本語の区分語。
+    """
     soup = BeautifulSoup(html, "html.parser")
+    dd = soup.select_one("dl.RacePace dd")
+    if dd is not None:
+        for cls in dd.get("class") or []:
+            m = re.fullmatch(r"Pace_([HMS])", cls)
+            if m:
+                return m.group(1)
+        letter = clean_text(dd.get_text(" ", strip=True))
+        if letter in ("H", "M", "S"):
+            return letter
     text = clean_text(soup.get_text(" ", strip=True))
+    m = re.search(r"ペース\s*(?:予測|予想)?\s*[,、：:]?\s*([HMS])\b",
+                  text)
+    if m:
+        return m.group(1)
     m = re.search(
         r"ペース(?:予測|予想)?[^ハイスロミ]{0,12}?"
         r"(ハイ|スロー|スロ|ミドル|平均)", text)
@@ -674,6 +933,115 @@ def parse_pace_label(html: str):
     if m:
         return m.group(1)
     return None
+
+
+_GROUP_LABELS = ("先頭", "先団", "中団", "後方")
+_PHASE_ORDER = ("start", "c3", "c4")
+
+
+def _chip_number(text: str, roster: dict):
+    """位置取り図のチップ文字列 → 馬番。
+
+    チップは「馬番だけ」または「馬番+短縮馬名」（例：4ラヴノ）
+    の形。数字だけのセルはそのまま、名前つきは名簿の馬名と
+    前方一致で照合できた場合だけ採用する（推測で拾わない）。
+    """
+    text = clean_text(text)
+    n = horse_number_cell(text)
+    if n is not None:
+        return n
+    m = re.fullmatch(r"(\d{1,2})\s*(.+)", text)
+    if not m:
+        return None
+    number = int(m.group(1))
+    entry = roster.get(str(number))
+    if not entry:
+        return None
+    name = (entry.get("name") or "")
+    chip_name = m.group(2).strip()
+    if name and (name.startswith(chip_name)
+                 or chip_name.startswith(name)):
+        return number
+    return None
+
+
+def _deploy_groups_from_dl(dl_list, roster: dict) -> list[list[int]]:
+    """<dl><dt>先頭/先団/中団/後方</dt><dd><ul><li>チップ… の
+    並び → グループ（前→後ろの順）のリスト。"""
+    groups: list[list[int]] = []
+    for dl in dl_list:
+        dt = dl.find("dt")
+        if dt is None:
+            continue
+        label = clean_text(dt.get_text(" ", strip=True))
+        if label not in _GROUP_LABELS:
+            continue
+        chips: list[int] = []
+        dd = dl.find("dd")
+        if dd is not None:
+            for li in dd.find_all("li"):
+                n = _chip_number(li.get_text(" ", strip=True),
+                                  roster)
+                if n is not None and n not in chips:
+                    chips.append(n)
+            if not chips:
+                # li でなく dd 直下にチップが並ぶ形
+                for el in dd.find_all(True):
+                    if len(el.find_all(True)) == 0:
+                        n = _chip_number(
+                            el.get_text(" ", strip=True), roster)
+                        if n is not None and n not in chips:
+                            chips.append(n)
+        groups.append(chips)
+    return groups
+
+
+def _deploy_sequences(soup, roster: dict) -> dict:
+    """展開予想の位置取り図（実構造）→ {start/c3/c4: グループ}。
+
+    正の構造（新聞ビュー内の section.Sec_Deploy_Race）：
+    .DeployRace_SlideBoxItem が文書順に スタート後 / 3コーナー /
+    4コーナー で、各アイテム内に 先頭・先団・中団・後方 の
+    dl グループがある。スライド構造が無い場合は、文書中の
+    グループ見出し（先頭〜後方）の繰り返しを時点の区切りとして
+    同じ形に組み立てる。
+    """
+    items = soup.select(".DeployRace_SlideBoxItem")
+    sequences: dict[str, list] = {}
+    if items:
+        for phase, item in zip(_PHASE_ORDER, items):
+            groups = _deploy_groups_from_dl(
+                item.find_all("dl"), roster)
+            groups = [g for g in groups if g]
+            if groups:
+                sequences[phase] = groups
+        if sequences:
+            return sequences
+    # フォールバック：dt 見出しの繰り返しから組み立てる
+    blocks: list[tuple[str, list[int]]] = []
+    for dl in soup.find_all("dl"):
+        dt = dl.find("dt")
+        if dt is None:
+            continue
+        label = clean_text(dt.get_text(" ", strip=True))
+        if label not in _GROUP_LABELS:
+            continue
+        groups = _deploy_groups_from_dl([dl], roster)
+        blocks.append((label, groups[0] if groups else []))
+    phases: list[list[list[int]]] = []
+    current: list[list[int]] = []
+    for label, chips in blocks:
+        if label == "先頭" and current:
+            phases.append(current)
+            current = []
+        current.append(chips)
+    if current:
+        phases.append(current)
+    for phase, groups in zip(_PHASE_ORDER, phases):
+        groups = [g for g in groups if g]
+        if groups:
+            sequences[phase] = groups
+    return sequences
 
 
 def _phase_chip_sequences(soup, roster_numbers: set):
@@ -721,7 +1089,10 @@ def _phase_chip_sequences(soup, roster_numbers: set):
 def parse_pace(html: str, roster: dict) -> dict | None:
     soup = BeautifulSoup(html, "html.parser")
     roster_numbers = set(roster.keys())
+    deploy = _deploy_sequences(soup, roster)
     sequences = _phase_chip_sequences(soup, roster_numbers)
+    for phase, seq in sequences.items():
+        deploy.setdefault(phase, [seq])
     # 脚質分類：脚質の見出しを持つ表から馬ごとに拾う
     style: dict = {}
     table = find_table(soup, ("脚質",), min_rows=3)
@@ -754,9 +1125,9 @@ def parse_pace(html: str, roster: dict) -> dict | None:
                 if number is not None:
                     style[str(number)] = label
             break
-    if not sequences and not style:
+    if not deploy and not style:
         return None
-    groups = {phase: [seq] for phase, seq in sequences.items()}
+    groups = deploy
     extra = {}
     for number, entry in roster.items():
         extra[number] = {
@@ -923,12 +1294,33 @@ def parse_stable_comments(html: str) -> dict | None:
 # ＋ JRA は公式オッズ API（実オッズ）も併せて取る
 # ------------------------------------------------------------------
 
+def _odds_cell_value(cell_text: str):
+    win = to_float(cell_text)
+    if win is None:
+        m = re.search(r"(\d+(?:\.\d+)?)", cell_text)
+        win = to_float(m.group(1)) if m else None
+    if win is None or win <= 0:
+        return None
+    return win
+
+
 def parse_shutuba_odds(html: str) -> dict | None:
     """出馬表のオッズ列 → {馬番: セル}。
 
     見出しに「予想」を含む列なら forecastWin、実オッズ列なら
     finalWin（複勝レンジが読めれば placeLow/placeHigh も）。
     出所を取り違えないための判定で、推測では昇格させない。
+
+    列の特定は見出しの位置ではなくセル class を主に使う
+    （2026-11-30 の実ページで確認した構造差への対応）：
+      * 中央の見出しセルは class=Popular で本文が「更新」だけ
+        （「オッズ」の語が無い）ため、見出しテキストでは引けない。
+      * 地方の本文行は馬体重セル（class=Weight）の中に
+        class="Popular Txt_R"（単勝）と "Popular Txt_C"（人気）
+        の td が入れ子になった不正な HTML で、行のセル数が
+        見出しと一致しない。
+    単勝セルは class に Popular と Txt_R を両方持つ td。
+    クラスで見つからない場合だけ、見出し位置の従来方式に落とす。
     """
     soup = BeautifulSoup(html, "html.parser")
     table = find_table(soup, ("馬名",), min_rows=3)
@@ -944,26 +1336,42 @@ def parse_shutuba_odds(html: str) -> dict | None:
             break
     if header_at is None:
         return None
+    # 予想／実の判定：Popular（人気列 Popular_Ninki を除く）の
+    # 見出しセル、無ければ「オッズ」を含む見出しセルを見る。
+    is_forecast = None
+    for cell in rows[header_at]:
+        classes = cell.get("class") or []
+        text = clean_text(cell.get_text(" ", strip=True))
+        if "Popular" in classes and "Popular_Ninki" not in classes:
+            is_forecast = "予想" in text
+            break
+        if "オッズ" in text:
+            is_forecast = "予想" in text
+            break
     odds_idx = header_index(header, "オッズ")
-    if odds_idx is None:
-        return None
-    is_forecast = "予想" in header[odds_idx]
     no_idx = header_index(header, "馬番")
     out: dict = {}
-    for cells in rows[header_at + 1:]:
+    for tr in table.find_all("tr")[header_at + 1:]:
+        cells = tr.find_all(["td", "th"], recursive=False)
         texts = [clean_text(c.get_text(" ", strip=True))
                  for c in cells]
-        if len(texts) <= odds_idx:
-            continue
         number = _row_number(texts, no_idx)
         if number is None:
             continue
-        cell_text = texts[odds_idx]
-        win = to_float(cell_text)
+        cell_text = None
+        for td in tr.find_all("td"):
+            classes = td.get("class") or []
+            if "Popular" in classes and "Txt_R" in classes:
+                cell_text = clean_text(
+                    td.get_text(" ", strip=True))
+                break
+        if cell_text is None and odds_idx is not None \
+                and len(texts) > odds_idx:
+            cell_text = texts[odds_idx]
+        if cell_text is None:
+            continue
+        win = _odds_cell_value(cell_text)
         if win is None:
-            m = re.search(r"(\d+(?:\.\d+)?)", cell_text)
-            win = to_float(m.group(1)) if m else None
-        if win is None or win <= 0:
             continue
         if is_forecast:
             out[str(number)] = {"forecastWin": win}
@@ -1105,11 +1513,847 @@ def parse_nar_odds(html: str) -> dict | None:
 
 
 # ------------------------------------------------------------------
+# db.netkeiba（血統・馬プロフィール・全履歴）
+# 既存の馬プロフィール収集（horse-profiles-full の parse_lib.py /
+# build.py）のパース・組立ロジックを移植したもの。取得先は公開
+# ページ（ログイン不要）で、出力は arvexq-horse-profiles-v1 と
+# race-details（API 形式）の形に合わせる。推定で埋めない。
+# ------------------------------------------------------------------
+
+_DB_HORSE_HREF = re.compile(r"/horse/([0-9a-f]+)/?$")
+_DB_COUNTRY_SUFFIX = re.compile(r"\s*\([^()]*\)\s*$")
+DB_URLS = {
+    "ped": "https://db.netkeiba.com/horse/ped/{id}/",
+    "horse": "https://db.netkeiba.com/horse/{id}/",
+    "mare": "https://db.netkeiba.com/horse/mare/{id}/",
+    "result": "https://db.netkeiba.com/horse/result/{id}/",
+}
+PED_KEYS = ["sire", "dam", "damSire", "sireSire", "sireDam",
+            "damDam", "sireSireSire", "sireSireDam", "sireDamSire",
+            "sireDamDam", "damSireSire", "damSireDam", "damDamSire",
+            "damDamDam"]
+
+
+def _db_clean_name(text):
+    if text is None:
+        return None
+    t = text.replace("\xa0", " ")
+    t = re.sub(r"\s+", " ", t).strip()
+    t = _DB_COUNTRY_SUFFIX.sub("", t).strip()
+    return t or None
+
+
+def _db_anchor_first_line(a):
+    parts = []
+    for node in a.contents:
+        if getattr(node, "name", None) == "br":
+            break
+        parts.append(node.get_text() if hasattr(node, "get_text")
+                     else str(node))
+    return "".join(parts)
+
+
+def _db_cell_name(cell):
+    if cell is None:
+        return None
+    a = cell.find("a", href=_DB_HORSE_HREF)
+    if a:
+        return _db_clean_name(_db_anchor_first_line(a))
+    parent = cell.find("div", class_="parent") or cell
+    first_div = parent.find("div") or parent
+    txt = first_div.get_text(" ", strip=True)
+    txt = txt.split("[")[0].strip()
+    txt = re.sub(r"\s*\d{4}\s.*$", "", txt).strip()
+    return _db_clean_name(txt)
+
+
+def _db_cell_id(cell):
+    if cell is None:
+        return None
+    a = cell.find("a", href=_DB_HORSE_HREF)
+    if a:
+        m = _DB_HORSE_HREF.search(a.get("href", ""))
+        if m:
+            return m.group(1)
+    return None
+
+
+def parse_db_ped(html: str):
+    """db の血統表ページ → 5代血統の各名前 + dam_id / sire_id。"""
+    soup = BeautifulSoup(html, "html.parser")
+    tab = soup.find("table", class_="blood_table")
+    if tab is None:
+        return None
+    grid = {}
+    rows = tab.find_all("tr")
+    for ri, tr in enumerate(rows):
+        ci = 0
+        for cell in tr.find_all(["td", "th"], recursive=False):
+            while (ri, ci) in grid:
+                ci += 1
+            rs = int(cell.get("rowspan") or 1)
+            cs = int(cell.get("colspan") or 1)
+            for dr in range(rs):
+                for dc in range(cs):
+                    grid[(ri + dr, ci + dc)] = cell
+            ci += cs
+    sire_cell = grid.get((0, 0))
+    if sire_cell is None:
+        return None
+    R = int(sire_cell.get("rowspan") or 16)
+    q, h = R // 4, R // 2
+    pos = {
+        "sire": (0, 0), "sireSire": (0, 1), "sireSireSire": (0, 2),
+        "sireSireDam": (q, 2),
+        "sireDam": (h, 1), "sireDamSire": (h, 2),
+        "sireDamDam": (h + q, 2),
+        "dam": (R, 0), "damSire": (R, 1), "damSireSire": (R, 2),
+        "damSireDam": (R + q, 2),
+        "damDam": (R + h, 1), "damDamSire": (R + h, 2),
+        "damDamDam": (R + h + q, 2),
+    }
+    out = {}
+    for key, (r, c) in pos.items():
+        name = _db_cell_name(grid.get((r, c)))
+        if name:
+            out[key] = name
+    out["dam_id"] = _db_cell_id(grid.get((R, 0)))
+    out["sire_id"] = _db_cell_id(grid.get((0, 0)))
+    return out
+
+
+def parse_db_prof(html: str):
+    """db の馬ページ → 馬主・生産者・調教師・現役表示・通算成績。"""
+    soup = BeautifulSoup(html, "html.parser")
+    tab = soup.find("table", class_="db_prof_table")
+    prof = {}
+    if tab is not None:
+        for tr in tab.find_all("tr"):
+            th = tr.find("th")
+            td = tr.find("td")
+            if th is not None and td is not None:
+                prof[th.get_text(strip=True)] = \
+                    td.get_text(" ", strip=True)
+    status_el = soup.find(class_="txt_01")
+    status_txt = status_el.get_text() if status_el is not None \
+        else ""
+    out = {
+        "owner": prof.get("馬主") or None,
+        "producer": prof.get("生産者") or None,
+        "trainer": prof.get("調教師") or None,
+        "status_active": "現役" in status_txt,
+        "raw": prof,
+    }
+    rec = prof.get("通算成績") or ""
+    m = re.search(r"(\d+)戦(\d+)勝", rec)
+    if m:
+        out["total_starts"] = int(m.group(1))
+        out["total_wins"] = int(m.group(2))
+    return out
+
+
+def parse_db_mare(html: str):
+    """db の繁殖牝馬ページ → 産駒リスト [{id, name, sex, year,
+    sire}]。"""
+    soup = BeautifulSoup(html, "html.parser")
+    target = None
+    for tab in soup.find_all("table"):
+        first = tab.find("tr")
+        if first is None:
+            continue
+        head = [c.get_text(strip=True)
+                for c in first.find_all(["th", "td"])]
+        if "年度" in head and "父名" in head:
+            target = tab
+            break
+    if target is None:
+        return []
+    out = []
+    for tr in target.find_all("tr")[1:]:
+        cells = tr.find_all(["td", "th"], recursive=False)
+        if len(cells) < 4:
+            continue
+        year_txt = cells[0].get_text(strip=True)
+        name_a = cells[1].find("a", href=_DB_HORSE_HREF)
+        hid = None
+        if name_a:
+            m = _DB_HORSE_HREF.search(name_a.get("href", ""))
+            if m:
+                hid = m.group(1)
+        name = _db_clean_name(cells[1].get_text())
+        sex = cells[2].get_text(strip=True)
+        sire = _db_clean_name(cells[3].get_text())
+        try:
+            year = int(year_txt)
+        except ValueError:
+            continue
+        if not name:
+            continue
+        out.append({"id": hid, "name": name, "sex": sex,
+                    "year": year, "sire": sire})
+    return out
+
+
+_DB_JRA_VENUES = {"札幌", "函館", "福島", "新潟", "東京", "中山",
+                  "中京", "京都", "阪神", "小倉"}
+_DB_NAR_VENUES = {"門別", "盛岡", "水沢", "浦和", "船橋", "大井",
+                  "川崎", "金沢", "笠松", "名古屋", "園田", "姫路",
+                  "佐賀", "高知", "帯広"}
+_DB_GRADE_RE = re.compile(r"\((JG|Jpn|G)(I{1,3}|[123])\)")
+_DB_LVL = {"I": 1, "II": 2, "III": 3, "1": 1, "2": 2, "3": 3}
+_DB_SPONSOR_PREFIXES = ["東京中日スポーツ杯", "東京中日S杯",
+                        "TV西日本", "テレ玉杯"]
+
+
+def _db_circuit_of(venue):
+    base = re.sub(r"\d+$", "", re.sub(r"^\d", "", venue or ""))
+    if base in _DB_JRA_VENUES:
+        return "JRA"
+    if base in _DB_NAR_VENUES:
+        return "NAR"
+    return "OVS"
+
+
+def _db_grade_of(race_name):
+    m = _DB_GRADE_RE.search(race_name or "")
+    if not m:
+        return None
+    kind, lvl = m.group(1), _DB_LVL[m.group(2)]
+    if kind == "JG":
+        return f"JG{lvl}"
+    return f"G{lvl}"
+
+
+def _db_bare_race_name(race_name):
+    n = _DB_GRADE_RE.sub("", race_name or "")
+    n = re.sub(r"【[^】]*】", "", n)
+    n = re.sub(r"【[^】]*$", "", n).strip()
+    for s in _DB_SPONSOR_PREFIXES:
+        if n.startswith(s):
+            n = n[len(s):]
+    return n.strip()
+
+
+def parse_db_results_summary(html: str):
+    """db の成績ページ → 兄弟馬の勝ち数集計用の要約（既存
+    parse_results の移植）。"""
+    soup = BeautifulSoup(html, "html.parser")
+    tab = soup.find("table", class_="db_h_race_results")
+    out = {"races": [], "jra_wins": 0, "nar_wins": 0, "ovs_wins": 0,
+           "last_date": None, "graded": [], "win_races": []}
+    if tab is None:
+        return out
+    for tr in tab.find_all("tr")[1:]:
+        cells = [c.get_text(" ", strip=True)
+                 for c in tr.find_all("td")]
+        if len(cells) < 12:
+            continue
+        date, venue = cells[0], cells[1]
+        race_name, finish = cells[4], cells[11]
+        if not re.match(r"^\d{4}/\d{2}/\d{2}$", date):
+            continue
+        circuit = _db_circuit_of(venue)
+        prize = 0.0
+        try:
+            prize = float(cells[-1].replace(",", "")) \
+                if cells[-1] else 0.0
+        except ValueError:
+            prize = 0.0
+        race = {"date": date, "venue": venue, "circuit": circuit,
+                "race_name": race_name, "finish": finish,
+                "prize": prize}
+        out["races"].append(race)
+        if out["last_date"] is None or date > out["last_date"]:
+            out["last_date"] = date
+        if finish == "1":
+            out[{"JRA": "jra_wins", "NAR": "nar_wins",
+                 "OVS": "ovs_wins"}[circuit]] += 1
+            out["win_races"].append({"date": date,
+                                     "circuit": circuit})
+        grade = _db_grade_of(race_name)
+        if grade and finish in ("1", "2", "3"):
+            out["graded"].append({
+                "finish": int(finish),
+                "name": _db_bare_race_name(race_name),
+                "grade": grade, "prize": prize, "date": date,
+                "race_name": race_name,
+            })
+    return out
+
+
+def _time_to_sec(text):
+    if not text:
+        return None
+    t = str(text).strip()
+    m = re.match(r"^(?:(\d+):)?(\d{1,2}\.\d)$", t)
+    if not m:
+        return None
+    return (int(m.group(1)) * 60 if m.group(1) else 0) \
+        + float(m.group(2))
+
+
+def parse_db_result_runs(html: str):
+    """db の成績ページ → 全過去走リスト（race-details の
+    allPastRuns の元データ）。
+
+    列位置は見出し（日付/開催/R/レース名/着順/距離/馬場/タイム）
+    から決める。レース名のリンク先に race_id があれば raceId
+    として保持する（対戦表の結合キーに使う）。読めない値は
+    None のまま（作らない）。
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    tab = soup.find("table", class_="db_h_race_results")
+    if tab is None:
+        return None
+    rows = tab.find_all("tr")
+    if len(rows) < 2:
+        return []
+    header = [clean_text(c.get_text(" ", strip=True))
+              for c in rows[0].find_all(["th", "td"])]
+
+    def col(*names):
+        for i, h in enumerate(header):
+            if h in names:
+                return i
+        return None
+
+    i_date = col("日付")
+    i_venue = col("開催")
+    i_rno = col("R")
+    i_title = col("レース名")
+    i_finish = col("着順")
+    i_dist = col("距離")
+    i_cond = col("馬場")
+    i_time = col("タイム")
+    if i_date is None or i_title is None:
+        return None
+    runs = []
+    for tr in rows[1:]:
+        cells = tr.find_all("td")
+        if len(cells) <= max(i for i in (i_date, i_title)
+                             if i is not None):
+            continue
+
+        def text_at(i):
+            if i is None or len(cells) <= i:
+                return ""
+            return clean_text(cells[i].get_text(" ", strip=True))
+
+        date_txt = text_at(i_date)
+        m = re.match(r"^(\d{4})/(\d{2})/(\d{2})$", date_txt)
+        if not m:
+            continue
+        date = f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+        venue_raw = text_at(i_venue)
+        track = re.sub(r"^\d+", "", re.sub(r"\d+$", "", venue_raw)) \
+            or venue_raw
+        title = text_at(i_title)
+        race_id = None
+        if i_title is not None:
+            a = cells[i_title].find("a", href=True)
+            if a:
+                mm = re.search(r"/race/(\d{12})/?", a["href"])
+                if mm:
+                    race_id = mm.group(1)
+        race_no = to_int(text_at(i_rno))
+        if race_no is None and race_id:
+            race_no = int(race_id[10:12])
+        finish = to_int(text_at(i_finish))
+        surface = distance = None
+        dist_txt = text_at(i_dist)
+        md = re.match(r"^(芝|ダ|障)[^0-9]*(\d{3,4})", dist_txt)
+        if md:
+            surface = {"芝": "芝", "ダ": "ダート",
+                       "障": "障害"}[md.group(1)]
+            distance = int(md.group(2))
+        condition = text_at(i_cond) or None
+        if condition == "稍":
+            condition = "稍重"
+        if condition == "不":
+            condition = "不良"
+        runs.append({
+            "date": date, "track": track, "raceNumber": race_no,
+            "raceId": race_id, "title": title,
+            "surface": surface, "distance": distance,
+            "timeSeconds": _time_to_sec(text_at(i_time)),
+            "finish": finish, "condition": condition,
+        })
+    runs.sort(key=lambda r: r["date"], reverse=True)
+    return runs
+
+
+# -- プロフィール組立（既存 build.py の移植） --------------------
+
+_GRADE_RANK = {"G1": 4, "JG1": 4, "G2": 3, "JG2": 3,
+               "G3": 2, "JG3": 2}
+
+
+def _graded_segment(graded):
+    if not graded:
+        return None
+    best = min(g["finish"] for g in graded)
+    sel = [g for g in graded if g["finish"] == best]
+    dd = {}
+    for g in sel:
+        k = (g["name"], g["grade"])
+        if k not in dd or (g["prize"], g["date"]) > \
+                (dd[k]["prize"], dd[k]["date"]):
+            dd[k] = g
+    sel = sorted(dd.values(),
+                 key=lambda g: (-_GRADE_RANK.get(g["grade"], 0),
+                                g["date"]))
+    names = "、".join(f"{g['name']}({g['grade']})" for g in sel)
+    return f"{best}着-{names}"
+
+
+def _sibling_note(off, jra_w, nar_w, ovs_w, graded, trainer,
+                  status_active):
+    base = f"{off['sex']}{off['year']} {off['sire']}" \
+        if off.get("sire") else f"{off['sex']}{off['year']}"
+    parts = []
+    win_parts = []
+    if jra_w:
+        win_parts.append(f"{jra_w}勝")
+    if nar_w:
+        win_parts.append(f"地方{nar_w}勝")
+    if ovs_w:
+        win_parts.append(f"海外{ovs_w}勝")
+    if win_parts:
+        parts.append("、".join(win_parts))
+    if status_active and trainer and \
+            ("美浦" in trainer or "栗東" in trainer):
+        parts.append("中央現役")
+    seg = _graded_segment(graded)
+    if seg:
+        parts.append(seg)
+    if parts:
+        return base + " " + "、".join(parts)
+    return base
+
+
+def _sibling_entry(off, results_summary, prof):
+    """兄弟1頭分の {name, wins, note}（既存 sibling_entry の移植。
+    results_summary / prof は取得できなかった場合 None）。"""
+    entry = {"name": off["name"]}
+    wins = 0
+    jra_w = nar_w = ovs_w = 0
+    graded = []
+    trainer = None
+    status_active = False
+    if results_summary is not None:
+        jra_w = results_summary["jra_wins"]
+        nar_w = results_summary["nar_wins"]
+        ovs_w = results_summary["ovs_wins"]
+        wins = jra_w + nar_w + ovs_w
+        graded = list(results_summary["graded"])
+        win_races = list(results_summary["win_races"])
+    else:
+        win_races = []
+    if prof is not None:
+        trainer = prof.get("trainer")
+        status_active = bool(prof.get("status_active"))
+        if prof.get("total_wins") is not None:
+            total = prof["total_wins"]
+            excess = wins - total
+            if excess > 0:
+                counts = {"JRA": jra_w, "NAR": nar_w, "OVS": ovs_w}
+                dropped_dates = set()
+                for wr in sorted(win_races,
+                                 key=lambda w: w["date"],
+                                 reverse=True):
+                    if excess <= 0:
+                        break
+                    if counts[wr["circuit"]] > 0:
+                        counts[wr["circuit"]] -= 1
+                        dropped_dates.add(wr["date"])
+                        excess -= 1
+                jra_w, nar_w, ovs_w = (counts["JRA"], counts["NAR"],
+                                       counts["OVS"])
+                if dropped_dates:
+                    graded = [g for g in graded
+                              if not (g["finish"] == 1
+                                      and g["date"] in dropped_dates)]
+            wins = total
+    entry["wins"] = wins
+    entry["note"] = _sibling_note(off, jra_w, nar_w, ovs_w, graded,
+                                  trainer, status_active)
+    return entry
+
+
+def assemble_profile(self_id, name, ped, prof, offspring,
+                     sibling_data):
+    """1頭分のプロフィール（arvexq-horse-profiles-v1 の1エントリ）。
+
+    ped / prof / offspring はパース結果（None = ページが取れて
+    いない）。sibling_data は {兄弟id: (results_summary, prof)}。
+    戻り値は (profile, missing) で、missing は取れなかった
+    ページ種別のリスト（黙って落とさないための記録）。
+    """
+    missing: list[str] = []
+    profile = {"name": name}
+    if ped is None:
+        missing.append("ped")
+        ped = {}
+    for k in PED_KEYS:
+        if ped.get(k):
+            profile[k] = ped[k]
+    if prof is not None:
+        if prof.get("owner"):
+            profile["owner"] = prof["owner"]
+        if prof.get("producer"):
+            profile["producer"] = prof["producer"]
+    else:
+        missing.append("horse")
+    siblings = []
+    if offspring is None:
+        if ped.get("dam_id"):
+            missing.append("mare")
+    else:
+        for off in offspring:
+            if off.get("id") is not None and \
+                    off.get("id") == self_id:
+                continue
+            if off.get("id") is None and off["name"] == name:
+                continue
+            summary = prof_s = None
+            if off.get("id"):
+                summary, prof_s = sibling_data.get(
+                    off["id"], (None, None))
+            siblings.append(_sibling_entry(off, summary, prof_s))
+    profile["siblings"] = siblings
+    return profile, missing
+
+
+# ------------------------------------------------------------------
+# 出馬表の追加情報（馬ID・枠/性齢/斤量・レース見出し）
+# race-entries の保存形式は変えず、details / profiles 用にだけ
+# 同じ表から拾う。
+# ------------------------------------------------------------------
+
+_HORSE_ID_RE = re.compile(r"/horse/(\d{10})/?")
+_MODAL_HORSE_ID_RE = re.compile(r"horse_id=(\d{10})")
+
+
+def _shutuba_table_rows(html: str):
+    """出馬表の表と見出し行位置を返す（無ければ (None, None)）。"""
+    soup = BeautifulSoup(html, "html.parser")
+    table = find_table(soup, ("馬名",), min_rows=3)
+    if table is None:
+        return None, None
+    rows = table_rows(table)
+    for i, cells in enumerate(rows[:3]):
+        texts = [clean_text(c.get_text(" ", strip=True))
+                 for c in cells]
+        if any("馬名" in t for t in texts):
+            return rows, (i, texts)
+    return None, None
+
+
+def parse_horse_ids(html: str) -> dict:
+    """出馬表 → {馬番: netkeiba 馬ID}。馬名セルのリンク
+    （db の馬ページ、または SP モーダルの horse_id）から取る。"""
+    rows, header_info = _shutuba_table_rows(html)
+    if rows is None:
+        return {}
+    header_at, header = header_info
+    no_idx = header_index(header, "馬番", "馬 番")
+    name_idx = header_index(header, "馬名")
+    if name_idx is None:
+        return {}
+    out: dict = {}
+    for cells in rows[header_at + 1:]:
+        texts = [clean_text(c.get_text(" ", strip=True))
+                 for c in cells]
+        if len(texts) <= name_idx:
+            continue
+        number = None
+        if no_idx is not None and len(texts) > no_idx:
+            number = horse_number_cell(texts[no_idx])
+        if number is None:
+            for t in texts[:2]:
+                number = horse_number_cell(t)
+                if number is not None:
+                    break
+        if number is None:
+            continue
+        link = cells[name_idx].find("a", href=True)
+        if link is None:
+            continue
+        href = link.get("href", "")
+        m = _HORSE_ID_RE.search(href) \
+            or _MODAL_HORSE_ID_RE.search(href)
+        if m:
+            out[str(number)] = m.group(1)
+    return out
+
+
+def parse_shutuba_rich(html: str) -> dict:
+    """出馬表 → {馬番: {frameNumber, sex, age, carriedWeight}}
+    （race-details の runner 項目用）。"""
+    rows, header_info = _shutuba_table_rows(html)
+    if rows is None:
+        return {}
+    header_at, header = header_info
+    no_idx = header_index(header, "馬番", "馬 番")
+    frame_idx = header_index(header, "枠番", "枠")
+    sexage_idx = header_index(header, "性齢", "性別")
+    weight_idx = header_index(header, "斤量")
+    out: dict = {}
+    for cells in rows[header_at + 1:]:
+        texts = [clean_text(c.get_text(" ", strip=True))
+                 for c in cells]
+        number = None
+        if no_idx is not None and len(texts) > no_idx:
+            number = horse_number_cell(texts[no_idx])
+        if number is None:
+            for t in texts[:2]:
+                number = horse_number_cell(t)
+                if number is not None:
+                    break
+        if number is None:
+            continue
+        entry = {"frameNumber": None, "sex": None, "age": None,
+                 "carriedWeight": None}
+        if frame_idx is not None and len(texts) > frame_idx:
+            entry["frameNumber"] = to_int(texts[frame_idx])
+        if sexage_idx is not None and len(texts) > sexage_idx:
+            t = texts[sexage_idx]
+            if t and t[0] in "牡牝セ":
+                entry["sex"] = t[0]
+            ma = re.match(r"[牡牝セ](\d+)", t)
+            if ma:
+                entry["age"] = int(ma.group(1))
+        if weight_idx is not None and len(texts) > weight_idx:
+            entry["carriedWeight"] = to_float(texts[weight_idx])
+        out[str(number)] = entry
+    return out
+
+
+def parse_race_head(html: str) -> dict:
+    """出馬表の見出し → {title, weather, condition, startTime}
+    （race-details の detail 項目用。取れない項目は None）。"""
+    soup = BeautifulSoup(html, "html.parser")
+    out = {"title": None, "weather": None, "condition": None,
+           "startTime": None}
+    h1 = soup.find("h1", class_="RaceName")
+    if h1:
+        out["title"] = clean_text(h1.get_text(" ", strip=True)) \
+            or None
+    if not out["title"]:
+        tt = soup.title.get_text() if soup.title else ""
+        out["title"] = tt.split(" 出馬表")[0].strip() or None
+    rd = soup.find("div", class_="RaceData01")
+    if rd:
+        rdt = clean_text(rd.get_text(" ", strip=True))
+        mwe = re.search(r"天候[:：]\s*(\S+)", rdt)
+        mco = re.search(r"馬場[:：]\s*(\S+)", rdt)
+        mpo = re.search(r"(\d{1,2}:\d{2})発走", rdt)
+        if mwe:
+            out["weather"] = mwe.group(1)
+        if mco:
+            out["condition"] = mco.group(1)
+            if out["condition"] == "稍":
+                out["condition"] = "稍重"
+            if out["condition"] == "不":
+                out["condition"] = "不良"
+        if mpo:
+            out["startTime"] = mpo.group(1)
+    return out
+
+
+# ------------------------------------------------------------------
+# 各馬評価（horse-analysis：SP 版モーダルのデータ分析タブ）
+# 入口は SP 版出馬表の馬名リンク（modal/horse.html、horse_id
+# を含む）。PC 版モーダルは直接 HTTP で空シェルしか返らない
+# ことが既存記録にあるため、取得先は SP 版に固定する。
+# ------------------------------------------------------------------
+
+def discover_modal_links(html: str, base_url: str = "") -> dict:
+    """SP 版出馬表 → {馬番: (馬ID, モーダルURL)}。
+
+    モーダルリンクのある行から馬番（行内の最初の馬番セル）を
+    引く。リンクが無いページでは空 dict（呼び出し側が候補 URL
+    を組み立てて試す）。
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    out: dict = {}
+    for a in soup.find_all("a", href=True):
+        href = a.get("href", "")
+        if "modal/horse.html" not in href:
+            continue
+        m = _MODAL_HORSE_ID_RE.search(href)
+        if not m:
+            continue
+        hid = m.group(1)
+        tr = a.find_parent("tr")
+        number = None
+        if tr is not None:
+            for c in tr.find_all(["td", "th"]):
+                number = horse_number_cell(
+                    clean_text(c.get_text(" ", strip=True)))
+                if number is not None:
+                    break
+        if number is None:
+            continue
+        from urllib.parse import urljoin
+        out[str(number)] = (hid, urljoin(
+            base_url or "https://race.sp.netkeiba.com/", href))
+    return out
+
+
+def describe_page_assets(html: str, label: str) -> None:
+    """NK_DEBUG=1 のとき、シェルしか返らないページの裏側を特定
+    するための構造診断（スクリプト src・インラインスクリプト内
+    の URL らしき文字列・リンク一覧）を出す。認証情報・個人
+    情報は含まない。"""
+    if not DEBUG:
+        return
+    soup = BeautifulSoup(html, "html.parser")
+    debug(f"{label}: assets of {len(html)} bytes")
+    srcs = [s.get("src") for s in soup.find_all("script")
+            if s.get("src")]
+    for src in srcs[:20]:
+        debug(f"  script src: {src}")
+    inline_urls = set()
+    for s in soup.find_all("script"):
+        if s.get("src"):
+            continue
+        body = s.get_text() or ""
+        inline_urls |= set(re.findall(
+            r"(?:https?:)?//[A-Za-z0-9._\-/]+(?:\?[^\"'\s<>]*)?",
+            body))
+        inline_urls |= set(re.findall(
+            r"[\"'](/[A-Za-z0-9._\-/]*(?:api|modal|horse)"
+            r"[A-Za-z0-9._\-/]*(?:\?[^\"'\s<>]*)?)[\"']", body))
+    for u in sorted(inline_urls)[:20]:
+        debug(f"  inline url: {u}")
+    hrefs = [a.get("href") for a in soup.find_all("a", href=True)]
+    for h in hrefs[:30]:
+        debug(f"  link: {h}")
+
+
+_ANALYSIS_MARK_RE = re.compile(r"判定[^◎○▲△☆×・\-]{0,8}"
+                               r"([◎○▲△☆×])")
+_ANALYSIS_GRADE_RE = re.compile(r"([A-E])(?![A-Za-z])")
+
+
+def _analysis_section_block(soup, section: str):
+    """セクション見出しの要素から、そのセクションの内容を含む
+    コンテナを返す（見出しの親要素を辿り、表か判定を含むもの）。"""
+    for el in soup.find_all(True):
+        if el.name in ("script", "style"):
+            continue
+        own = clean_text(el.get_text(" ", strip=True))
+        if own != section:
+            continue
+        node = el
+        for _ in range(4):
+            parent = node.parent
+            if parent is None or parent.name in (
+                    "[document]", "html", "body"):
+                break
+            node = parent
+            text = clean_text(node.get_text(" ", strip=True))
+            if "判定" in text or node.find("table") is not None:
+                return node
+        return el.parent or el
+    return None
+
+
+def parse_horse_analysis(html: str, name: str | None):
+    """モーダル（tab=2）の HTML → horse-analysis の1頭分
+    {name, 総合評価, <セクション>: {判定, ...}}。
+
+    ビルダーが読むのは総合評価と各セクションの判定だけだが、
+    保存形式（2026-11-19 の実績形式）に合わせて、セクション内
+    の集計表（着順/勝率/複勝率）が読める場合は内訳も保持する。
+    評価の実体が無い（シェル・初出走表示のみ等）場合は None。
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    text = clean_text(soup.get_text(" ", strip=True))
+    if "総合評価" not in text and not any(
+            s in text for s in ANALYSIS_SECTIONS):
+        return None
+    overall = None
+    for el in soup.find_all(True):
+        if el.name in ("script", "style"):
+            continue
+        own = clean_text(el.get_text(" ", strip=True))
+        if "総合評価" not in own or len(own) > 40:
+            continue
+        m = _ANALYSIS_GRADE_RE.search(own.replace("総合評価", ""))
+        if m:
+            overall = m.group(1)
+            break
+    if overall is None:
+        m = re.search(r"総合評価[^A-E]{0,24}([A-E])(?![A-Za-z])",
+                      text)
+        if m:
+            overall = m.group(1)
+    entry: dict = {"name": name, "総合評価": overall}
+    found = overall is not None
+    for section in ANALYSIS_SECTIONS:
+        block = _analysis_section_block(soup, section)
+        if block is None:
+            continue
+        btext = clean_text(block.get_text(" ", strip=True))
+        sec: dict = {}
+        mm = _ANALYSIS_MARK_RE.search(btext)
+        if mm:
+            sec["判定"] = mm.group(1)
+        for table in block.find_all("table"):
+            rows = table_rows(table)
+            if len(rows) < 2:
+                continue
+            head = [clean_text(c.get_text(" ", strip=True))
+                    for c in rows[0]]
+            if not ("着順" in head and "勝率" in head):
+                continue
+            for cells in rows[1:]:
+                texts = [clean_text(c.get_text(" ", strip=True))
+                         for c in cells]
+                if len(texts) < 4 or not texts[0]:
+                    continue
+                sec[texts[0]] = {
+                    "着順": texts[1], "勝率": texts[2],
+                    "複勝率": texts[3]}
+        note = re.search(r"※[^\s]{4,}", btext)
+        if note and "注記" not in sec:
+            sec["注記"] = note.group(0)
+        if sec:
+            entry[section] = sec
+            found = True
+    if not found:
+        return None
+    return entry
+
+
+def analysis_absent_reason(html: str):
+    """評価が無いことがページ側で明示されている場合の理由。
+    初出走馬は評価自体が無い（2026-11-23 に実物確認済み）。
+    それ以外は None（取りこぼしとして扱う）。"""
+    text = clean_text(BeautifulSoup(html, "html.parser")
+                      .get_text(" ", strip=True))
+    if "総合評価" in text:
+        return None
+    if "初出走" in text:
+        return "初出走のため評価なし（ページ明示）"
+    return None
+
+
+# ------------------------------------------------------------------
 # 収集オーケストレーション
 # ------------------------------------------------------------------
 
 ALL_MATERIALS = ("speed", "newspaper", "pace", "pro", "course",
-                 "odds", "judgements", "comments")
+                 "odds", "judgements", "comments", "analysis",
+                 "details", "profiles")
+
+# 各馬評価（データ分析タブ）のセクション名。ビルダーは「判定を
+# 持つ dict 値のキー」をセクションとして読むため、ページ側の
+# セクション集合が正であり、このリストは発見の起点にすぎない。
+ANALYSIS_SECTIONS = ("コース", "距離", "産駒", "ローテ", "枠順",
+                     "その他")
 
 
 def venue_slug(track: str | None, race_id: str) -> str:
@@ -1138,12 +2382,22 @@ class DayCollector:
         self.store: dict[str, dict[str, dict]] = {
             c: {m: {} for m in
                 ("entries", "speed", "newspaper", "pace", "pro",
-                 "course", "odds", "judgements", "comments")}
+                 "course", "odds", "judgements", "comments",
+                 "analysis")}
             for c in ("jra", "nar")}
         self.course_cache: dict[tuple, dict] = {}
         self.failures: list[dict] = []
         self.targets: list[dict] = []
         self.venue_of_race: dict[str, tuple[str, str]] = {}
+        # 馬単位の材料（血統・過去走）の状態。ラン内でキャッシュ
+        # し、レースを跨いでも同じ馬・同じ母を再取得しない。
+        self.horse_ids: dict[str, dict] = {}   # race_id -> {馬番: id}
+        self.db_cache: dict[tuple, object] = {}  # (kind, id) -> parse結果/None
+        self.db_failed: set = set()            # (kind, id) 取得失敗
+        self.profiles: dict[str, dict] = {}    # horse_id -> profile
+        self.profile_missing: dict[str, list] = {}
+        self.profile_circuit: dict[str, str] = {}
+        self.details_done: dict[str, dict] = {}  # aq_id -> 件数記録
 
     # -- 失敗の名前つき記録 --------------------------------------
     def fail(self, circuit: str, race_id: str, aq_id: str,
@@ -1184,6 +2438,9 @@ class DayCollector:
             or f"会場{race_id[4:6]}"
         aq_id = f"{circuit}-{self.date}-{track}-{race_no:02d}"
         self.venue_of_race[race_id] = (circuit, track)
+        # 馬ID（血統・過去走・各馬評価の入口）。保存形式の
+        # race-entries には含めず、ラン内だけに保持する。
+        self.horse_ids[race_id] = parse_horse_ids(html)
         self.store[circuit]["entries"][race_id] = {"horses": roster}
         self.targets.append({
             "netkeiba_race_id": race_id, "arvexq_race_id": aq_id,
@@ -1209,6 +2466,12 @@ class DayCollector:
             self._collect_judgements(race_id, aq_id)
         if circuit == "jra" and "comments" in self.materials:
             self._collect_comments(race_id, aq_id, roster)
+        if "analysis" in self.materials:
+            self._collect_analysis(race_id, circuit, aq_id, roster)
+        if "details" in self.materials or \
+                "profiles" in self.materials:
+            self._collect_horse_pages(race_id, circuit, aq_id,
+                                      roster, meta, html)
         self.write_parts(circuit, track)
         self.write_finals(circuit)
 
@@ -1220,72 +2483,94 @@ class DayCollector:
             url = f"https://{sp}/race/speed.html?race_id={race_id}"
         try:
             html = self.get(url)
-            describe_tables(html, f"speed {race_id}")
+            describe_page(html, f"speed {race_id}")
             main = _speed_table_parse(html, want_recent5=False)
             if main is None:
                 html = self.get(url)
                 main = _speed_table_parse(html, want_recent5=False)
             if main is None:
                 raise CollectError("speed parse empty")
-            recent5 = None
-            link = discover_link(html, "近5走", "5走")
-            if link:
-                from urllib.parse import urljoin
-                r5_url = urljoin(url, link)
-                try:
-                    r5_html = self.get(r5_url)
-                    recent5 = _speed_table_parse(
-                        r5_html, want_recent5=True)
-                except CollectError:
-                    recent5 = None
+            # 近5走：まず同じページ内に表が同居していないか、
+            # 次にビュー切替リンク（属性・onclick 含む）を辿る。
+            # 2026-11-30 の実走では a タグのテキスト発見だけでは
+            # 辿れなかったため、発見手段を広げてある。切替 URL の
+            # 実パラメータは次回 NK_DEBUG のリンク一覧で確定する。
+            recent5 = _speed_table_parse(html, want_recent5=True)
+            if recent5 is None:
+                link = discover_view_url(html, "近5走", "5走") \
+                    or discover_link(html, "近5走", "5走")
+                if link:
+                    from urllib.parse import urljoin
+                    r5_url = urljoin(url, link)
+                    try:
+                        r5_html = self.get(r5_url)
+                        recent5 = _speed_table_parse(
+                            r5_html, want_recent5=True)
+                    except CollectError:
+                        recent5 = None
             for number, entry in main.items():
                 entry["nk_recent5"] = (recent5 or {}).get(number)
             if recent5 is None:
                 self.fail(circuit, race_id, aq_id, "speed-recent5",
-                          "近5走ビューが取得できなかった")
+                          "近5走ビューが取得できなかった "
+                          f"[{facts_str(page_facts(html))}]")
             self.store[circuit]["speed"][race_id] = {"horses": main}
         except CollectError as exc:
             self.fail(circuit, race_id, aq_id, "speed", str(exc))
 
     def _collect_newspaper(self, race_id, circuit, aq_id, shutuba_html):
         pc = PC_HOST[circuit]
-        url = f"https://{pc}/race/newspaper.html?race_id={race_id}"
-        if self.delay:
-            time.sleep(self.delay)
-        try:
-            result = fetch_and_parse(
-                self.session, url,
-                lambda h: parse_newspaper(h),
-                f"newspaper {race_id}")
-            self.store[circuit]["newspaper"][race_id] = result
-            return
-        except CollectError:
-            pass
+        sp = SP_HOST[circuit]
+        # 候補を順に試す。2026-11-30 の実走では PC の素の URL が
+        # 104 bytes の短い本文を返したため、出馬表からの実リンク
+        # （rf つき）と SP 版も候補に入れ、各候補の失敗理由を
+        # 全部残す（どれが何を返したか次回ログで分かるように）。
+        candidates = [
+            f"https://{pc}/race/newspaper.html?race_id={race_id}",
+            f"https://{pc}/race/newspaper.html?race_id={race_id}"
+            "&rf=shutuba_submenu",
+            f"https://{sp}/race/newspaper.html?race_id={race_id}",
+        ]
         link = discover_link(shutuba_html, "新聞")
         if link:
             from urllib.parse import urljoin
+            candidates.append(urljoin(candidates[0], link))
+        errors: list[str] = []
+        seen: set = set()
+        for url in candidates:
+            if url in seen:
+                continue
+            seen.add(url)
+            if self.delay:
+                time.sleep(self.delay)
             try:
                 result = fetch_and_parse(
-                    self.session, urljoin(url, link),
+                    self.session, url,
                     lambda h: parse_newspaper(h),
                     f"newspaper {race_id}")
                 self.store[circuit]["newspaper"][race_id] = result
                 return
             except CollectError as exc:
-                self.fail(circuit, race_id, aq_id, "newspaper",
-                          str(exc))
-                return
+                errors.append(f"{url} -> {exc}")
         self.fail(circuit, race_id, aq_id, "newspaper",
-                  "newspaper page parse empty (template and "
-                  "discovered link)")
+                  " | ".join(errors)[:600])
 
     def _collect_pace(self, race_id, circuit, aq_id, roster,
                       shutuba_html):
         template = os.environ.get("NK_PACE_URL_TEMPLATE")
         pc = PC_HOST[circuit]
+        sp = SP_HOST[circuit]
         candidates = []
         if template:
             candidates.append(template.format(host=pc, rid=race_id))
+        # 展開予想の実在ページは新聞ビュー（newspaper.html）の中
+        # （2026-11-30 に実ページで確認：AI展開予測／レース展開
+        # 予想の節にペースと位置取り図がある）。専用URLの候補
+        # （pace.html 等）は実在せず 404 だったため後ろに回す。
+        candidates.append(
+            f"https://{pc}/race/newspaper.html?race_id={race_id}")
+        candidates.append(
+            f"https://{sp}/race/newspaper.html?race_id={race_id}")
         candidates += [t.format(host=pc, rid=race_id)
                        for t in PACE_URL_CANDIDATES]
         link = discover_link(shutuba_html, "展開")
@@ -1298,7 +2583,7 @@ class DayCollector:
         for url in candidates:
             try:
                 html = self.get(url)
-                describe_tables(html, f"pace {race_id}")
+                describe_page(html, f"pace {race_id}")
                 result = parse_pace(html, roster)
             except CollectError as exc:
                 last_error = str(exc)
@@ -1325,8 +2610,23 @@ class DayCollector:
                     f"pro {key} {race_id}")
                 collected[key] = values
             except CollectError as exc:
+                # 形式の特定材料を残す：ページの素性と、先頭の
+                # 馬名・「指数」の出現文脈（公開情報のみ）。
+                detail = str(exc)
+                try:
+                    html = self.get(url)
+                    names = [e.get("name") for e in
+                             list(roster.values())[:2] if e]
+                    snippets = context_snippets(
+                        html, names + ["指数", "適正", "マリア"])
+                    detail += (" [facts: "
+                               + facts_str(page_facts(html))
+                               + " | context: "
+                               + " // ".join(snippets) + "]")
+                except CollectError:
+                    pass
                 self.fail(circuit, race_id, aq_id, f"pro-{key}",
-                          str(exc))
+                          detail[:700])
         if collected:
             self.store[circuit]["pro"][race_id] = {
                 "maria": collected.get("maria", {}),
@@ -1461,6 +2761,250 @@ class DayCollector:
             self.store["jra"]["comments"][race_id] = {
                 "horses": {}, "published": False}
 
+    # -- 各馬評価（SP 版モーダル、tab=2） ------------------------
+    def _collect_analysis(self, race_id, circuit, aq_id, roster):
+        sp = SP_HOST[circuit]
+        sp_shutuba = (f"https://{sp}/race/shutuba.html"
+                      f"?race_id={race_id}")
+        links: dict = {}
+        try:
+            html = self.get(sp_shutuba)
+            describe_tables(html, f"sp shutuba {race_id}")
+            links = discover_modal_links(html, sp_shutuba)
+            for number, (hid, _url) in links.items():
+                self.horse_ids.setdefault(race_id, {}) \
+                    .setdefault(number, hid)
+        except CollectError as exc:
+            self.fail(circuit, race_id, aq_id, "analysis",
+                      f"SP出馬表が取得できない: {exc}")
+            return
+        horses: dict = {}
+        absent: dict = {}
+        missing: list[str] = []
+        shell_seen = False
+        for number in sorted(roster, key=lambda n: int(n)):
+            name = (roster.get(number) or {}).get("name")
+            hid = (links.get(number) or (None, None))[0] \
+                or self.horse_ids.get(race_id, {}).get(number)
+            candidates: list[str] = []
+            if number in links:
+                candidates.append(links[number][1])
+            if hid:
+                candidates.append(
+                    f"https://{sp}/race/modal/horse.html"
+                    f"?race_id={race_id}&horse_id={hid}")
+            entry = None
+            reason = None
+            tried: set = set()
+            for url in candidates:
+                for variant in (url, None):
+                    if variant is None:
+                        # tab=2（データ分析）を明示した形も試す
+                        if "tab=" in url:
+                            variant = re.sub(r"tab=\d+", "tab=2",
+                                             url)
+                        else:
+                            variant = url + ("&" if "?" in url
+                                             else "?") + "tab=2"
+                    if variant in tried:
+                        continue
+                    tried.add(variant)
+                    try:
+                        mhtml = self.get(variant)
+                    except CollectError:
+                        continue
+                    entry = parse_horse_analysis(mhtml, name)
+                    if entry is not None:
+                        break
+                    reason = analysis_absent_reason(mhtml)
+                    if reason:
+                        break
+                    if len(mhtml) < 3000 or \
+                            "総合評価" not in mhtml:
+                        shell_seen = True
+                        describe_page_assets(
+                            mhtml, f"modal {race_id}/{number}")
+                if entry is not None or reason:
+                    break
+            if entry is not None:
+                horses[number] = entry
+            elif reason:
+                absent[number] = reason
+            else:
+                missing.append(number)
+        if horses or absent:
+            saved = {"horses": horses}
+            if absent:
+                saved["analysis_absent"] = absent
+            self.store[circuit]["analysis"][race_id] = saved
+        if missing:
+            reason = "モーダルから評価が読めなかった" \
+                + ("（シェル応答あり）" if shell_seen else "") \
+                + f": 馬番 {','.join(missing)}"
+            self.fail(circuit, race_id, aq_id, "analysis", reason)
+        elif not horses and not absent:
+            self.fail(circuit, race_id, aq_id, "analysis",
+                      "モーダルの入口が見つからなかった"
+                      "（SP出馬表にリンクなし・候補URLも不発）")
+
+    # -- db.netkeiba（血統・過去走） ------------------------------
+    def _get_db(self, kind: str, hid: str, parser, cache_kind=None):
+        """db ページの取得＋パース（ラン内キャッシュ、失敗は
+        1回だけ再取得）。戻り値はパース結果、失敗は None で
+        db_failed に記録する。同じページを別のパーサで読む
+        場合は cache_kind でキャッシュを分ける。"""
+        key = (cache_kind or kind, hid)
+        if key in self.db_cache:
+            return self.db_cache[key]
+        url = DB_URLS[kind].format(id=hid)
+        result = None
+        for _attempt in range(2):
+            try:
+                html = self.get(url, min_bytes=100)
+            except CollectError:
+                continue
+            result = parser(html)
+            break
+        if result is None:
+            self.db_failed.add(key)
+        self.db_cache[key] = result
+        return result
+
+    def _horse_runs(self, hid: str):
+        """馬の全過去走（対象日より前、当日分は除く）。
+        取得失敗は None、初出走（0走）は空リスト。"""
+        runs = self._get_db("result", hid, parse_db_result_runs,
+                            cache_kind="result-runs")
+        if runs is None:
+            return None
+        return [r for r in runs if r["date"] < self.date]
+
+    def _horse_profile(self, hid: str, name: str):
+        """1頭分のプロフィール組立（ラン内キャッシュ）。
+        取れなかったページ種別は self.profile_missing に残す
+        （プロフィール本体の形式には混ぜない）。"""
+        if hid in self.profiles:
+            return self.profiles[hid]
+        ped = self._get_db("ped", hid, parse_db_ped)
+        prof = self._get_db("horse", hid, parse_db_prof)
+        offspring = None
+        sibling_data: dict = {}
+        dam_id = (ped or {}).get("dam_id")
+        if dam_id:
+            offspring = self._get_db("mare", dam_id, parse_db_mare)
+            if offspring:
+                for off in offspring:
+                    sid = off.get("id")
+                    if not sid or sid == hid:
+                        continue
+                    summary = self._get_db(
+                        "result", sid, parse_db_results_summary,
+                        cache_kind="result-summary")
+                    sprof = self._get_db(
+                        "horse", sid, parse_db_prof)
+                    sibling_data[sid] = (summary, sprof)
+        profile, missing = assemble_profile(
+            hid, name, ped, prof, offspring, sibling_data)
+        self.profiles[hid] = profile
+        if missing:
+            self.profile_missing[hid] = missing
+        return profile
+
+    def _collect_horse_pages(self, race_id, circuit, aq_id,
+                             roster, meta, shutuba_html):
+        """持ちタイム・対戦表の元データ（race-details）と
+        血統（horse-profiles）を、レース単位で書き出す。"""
+        ids = self.horse_ids.get(race_id, {})
+        rich = parse_shutuba_rich(shutuba_html)
+        head = parse_race_head(shutuba_html)
+        runners = []
+        debut: list[str] = []
+        details_missing: list[str] = []
+        profiles_missing: list[str] = []
+        for number in sorted(roster, key=lambda n: int(n)):
+            info = roster[number]
+            name = info.get("name")
+            hid = ids.get(number)
+            runs = None
+            if hid:
+                runs = self._horse_runs(hid)
+                if "profiles" in self.materials:
+                    self._horse_profile(hid, name)
+                    self.profile_circuit[hid] = circuit
+                    if self.profile_missing.get(hid):
+                        profiles_missing.append(
+                            f"{number}番{name}"
+                            f"({','.join(self.profile_missing[hid])})")
+            if runs is None:
+                details_missing.append(f"{number}番{name}")
+                runs = []
+            elif not runs:
+                debut.append(number)
+            extra = rich.get(number) or {}
+            runners.append({
+                "horseNumber": int(number),
+                "frameNumber": extra.get("frameNumber"),
+                "name": name, "id": hid,
+                "sex": extra.get("sex"), "age": extra.get("age"),
+                "jockey": info.get("jockey"),
+                "carriedWeight": extra.get("carriedWeight"),
+                "trainer": info.get("trainer"),
+                "recentRaces": runs[:5],
+                "allPastRuns": runs,
+            })
+        if "details" in self.materials:
+            circuit_ja = "中央" if circuit == "jra" else "地方"
+            race_no = int(race_id[10:12])
+            summary = {
+                "race_id": aq_id, "id": aq_id, "date": self.date,
+                "circuit": circuit_ja,
+                "track": self.venue_of_race[race_id][1],
+                "race_no": race_no, "raceNumber": race_no,
+                "title": head.get("title"),
+                "start_time": head.get("startTime"),
+                "startTime": head.get("startTime"),
+                "distance": meta.get("distance"),
+                "surface": meta.get("surface"),
+                "condition": head.get("condition"),
+                "weather": head.get("weather"),
+            }
+            detail = {
+                "id": aq_id, "date": self.date,
+                "circuit": circuit_ja,
+                "track": self.venue_of_race[race_id][1],
+                "raceNumber": race_no, "title": head.get("title"),
+                "distance": meta.get("distance"),
+                "surface": meta.get("surface"),
+                "condition": head.get("condition"),
+                "weather": head.get("weather"),
+                "startTime": head.get("startTime"),
+                "horses": runners,
+                "source": "netkeiba_direct_collect "
+                          "(db.netkeiba result pages)",
+                "netkeibaRaceId": race_id,
+            }
+            payload = {"summary": summary, "detail": detail,
+                       "debutHorses": debut}
+            details_dir = self.day_dir / "race-details"
+            _atomic_write(details_dir / f"{aq_id}.json", payload)
+            self.details_done[aq_id] = {
+                "circuit": circuit, "horses": len(runners),
+                "withRuns": len(runners) - len(debut)
+                - len(details_missing),
+                "debut": len(debut)}
+            if details_missing:
+                self.fail(circuit, race_id, aq_id, "details",
+                          "過去走ページが取得できなかった: "
+                          + "、".join(details_missing))
+        if "profiles" in self.materials:
+            _atomic_write(self.day_dir / "horse-profiles.json", {
+                "version": "arvexq-horse-profiles-v1",
+                "date": self.date, "horses": self.profiles})
+            if profiles_missing:
+                self.fail(circuit, race_id, aq_id, "profiles",
+                          "血統ページの一部が取得できなかった: "
+                          + "、".join(profiles_missing))
+
 
 # ------------------------------------------------------------------
 # 出力（part ファイル＝チェックポイント / 箱の確定ファイル）
@@ -1482,6 +3026,7 @@ _PART_SPECS = (
     ("odds", "odds-part-", "odds forecast"),
     ("pro", "pro-part-", "pro index"),
     ("course", "course-part-", "course analysis"),
+    ("analysis", "analysis-part-", "horse analysis"),
 )
 
 
@@ -1609,6 +3154,23 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
                     1 for f in self.failures
                     if f["material"] == "comments"
                     and f["circuit"] == "jra")}})
+    if "analysis" in self.materials:
+        races = store["analysis"]
+        _atomic_write(box / "horse-analysis.json", {
+            "date": date,
+            "material": "horse-analysis (データ分析タブ, "
+                        "modal/horse.html tab=2)",
+            "source": f"{SP_HOST[circuit]} shutuba modal "
+                      "(signed-in direct fetch)",
+            "sections": ["総合評価", *ANALYSIS_SECTIONS],
+            "races": races,
+            "coverage": {
+                "races": len(races),
+                "horses": sum(len(r.get("horses") or {})
+                              for r in races.values()),
+                "horsesAbsentConfirmed": sum(
+                    len(r.get("analysis_absent") or {})
+                    for r in races.values())}})
     status = {
         "date": date, "circuit": circuit,
         "collector": "netkeiba_direct_collect",
@@ -1621,7 +3183,10 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
                        ("pace", "pace"), ("pro", "pro"),
                        ("course", "course"), ("odds", "odds"),
                        ("judgements", "judgements"),
-                       ("comments", "comments")):
+                       ("comments", "comments"),
+                       ("analysis", "analysis")):
+        if key not in store:
+            continue
         races = store[key]
         horses = 0
         for r in races.values():
@@ -1637,6 +3202,23 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
                               or r.get("horses_extra") or {})
         status["materials"][fname] = {
             "races": len(races), "horses": horses}
+    if "details" in self.materials:
+        done = [v for v in self.details_done.values()
+                if v["circuit"] == circuit]
+        status["materials"]["details"] = {
+            "races": len(done),
+            "horses": sum(v["horses"] for v in done),
+            "horsesWithRuns": sum(v["withRuns"] for v in done),
+            "debutHorses": sum(v["debut"] for v in done)}
+    if "profiles" in self.materials:
+        status["materials"]["profiles"] = {
+            "horses": sum(1 for c in self.profile_circuit.values()
+                          if c == circuit),
+            "horsesWithSireDam": sum(
+                1 for hid, c in self.profile_circuit.items()
+                if c == circuit
+                and (self.profiles.get(hid) or {}).get("sire")
+                and (self.profiles.get(hid) or {}).get("dam"))}
     _atomic_write(box / "collection-status.json", status)
 
 
@@ -1678,6 +3260,7 @@ _GATE_MATERIALS = (
     ("baba", "pro-index.json", "pro-baba"),
     ("judgements", "nk-judgements.json", "formdev"),
     ("comments", "stable-comments.json", "comments"),
+    ("analysis", "horse-analysis.json", "analysis"),
     ("odds", "odds.json", "odds-cell"),
     ("course", "course-analysis.json", "course-entry"),
 )
@@ -1716,6 +3299,18 @@ def _gate_values(material: str, entry) -> set | None:
                 if isinstance(h, dict)
                 and isinstance(h.get("comment"), str)
                 and h["comment"].strip()}
+    if material == "analysis":
+        out = set()
+        for n, h in (entry.get("horses") or {}).items():
+            if not isinstance(h, dict):
+                continue
+            if h.get("総合評価"):
+                out.add(n)
+                continue
+            if any(isinstance(s, dict) and s.get("判定")
+                   for s in h.values()):
+                out.add(n)
+        return out
     if material == "odds":
         # 素マップ形 {馬番: 単勝オッズ}（旧収集の JRA 形式）も
         # checker と同じく値として数える
@@ -1774,17 +3369,29 @@ def run_gate(date: str, day_dir: Path, targets: list[dict],
                 values = _gate_values(name, entry)
                 if values is None:
                     continue  # 掲載なしが正しい状態（コメント）
+                roster_n = len(roster)
                 if name == "course":
                     rate = 1.0 if entry else 0.0
                     count = len(roster) if entry else 0
                 else:
-                    count = len(values & roster)
-                    rate = count / len(roster)
+                    denominator = roster
+                    if name == "analysis":
+                        # 初出走で評価自体が無いことをページで
+                        # 確認できた馬は分母から除く（2026-11-23
+                        # に実物確認済みの状態）
+                        absent = set((entry or {}).get(
+                            "analysis_absent") or {})
+                        denominator = roster - absent
+                        if not denominator:
+                            continue
+                        roster_n = len(denominator)
+                    count = len(values & denominator)
+                    rate = count / len(denominator)
                 if rate < threshold:
                     failures.append({
                         "race": aq, "netkeibaRaceId": rid,
                         "material": name, "values": count,
-                        "roster": len(roster),
+                        "roster": roster_n,
                         "rate": round(rate, 4),
                         "filePresent": payload is not None})
             # 新聞の全列チェック（中央の CP 列まるごと欠けの検知）
@@ -1801,6 +3408,70 @@ def run_gate(date: str, day_dir: Path, targets: list[dict],
                         "material": "newspaper-cp-column",
                         "values": 0, "roster": len(roster),
                         "rate": 0.0, "filePresent": True})
+    # 日付直下の材料（race-details = 持ちタイム・対戦表の元
+    # データ、horse-profiles = 血統）。どちらも馬単位の値の
+    # 有無をレース単位で数える。
+    if "details" in gated_materials or "profiles" in gated_materials:
+        profiles_payload = _load_json(day_dir / "horse-profiles.json")
+        profiles = (profiles_payload or {}).get("horses") or {}
+        for target in targets:
+            rid = target["netkeiba_race_id"]
+            aq = target["arvexq_race_id"]
+            circuit = aq.split("-", 1)[0]
+            entries = _races_of(_load_json(
+                day_dir / circuit / "race-entries.json"))
+            roster = set((entries.get(rid) or {})
+                         .get("horses", {}).keys())
+            if not roster:
+                continue  # 名簿自体の失敗は上のループで記録済み
+            payload = _load_json(
+                day_dir / "race-details" / f"{aq}.json")
+            detail = (payload or {}).get("detail") \
+                if isinstance(payload, dict) else None
+            runners = {}
+            if isinstance(detail, dict):
+                for h in detail.get("horses") or []:
+                    if isinstance(h, dict) \
+                            and h.get("horseNumber"):
+                        runners[str(h["horseNumber"])] = h
+            if "details" in gated_materials:
+                debut = set((payload or {}).get("debutHorses")
+                            or []) \
+                    if isinstance(payload, dict) else set()
+                denominator = roster - debut
+                if denominator:
+                    values = {
+                        n for n, h in runners.items()
+                        if (h.get("allPastRuns")
+                            or h.get("recentRaces"))}
+                    count = len(values & denominator)
+                    rate = count / len(denominator)
+                    if rate < threshold:
+                        failures.append({
+                            "race": aq, "netkeibaRaceId": rid,
+                            "material": "details",
+                            "values": count,
+                            "roster": len(denominator),
+                            "rate": round(rate, 4),
+                            "filePresent": payload is not None})
+            if "profiles" in gated_materials:
+                values = set()
+                for n, h in runners.items():
+                    prof = profiles.get(h.get("id") or "")
+                    if isinstance(prof, dict) \
+                            and prof.get("sire") \
+                            and prof.get("dam"):
+                        values.add(n)
+                count = len(values & roster)
+                rate = count / len(roster)
+                if rate < threshold:
+                    failures.append({
+                        "race": aq, "netkeibaRaceId": rid,
+                        "material": "profiles",
+                        "values": count,
+                        "roster": len(roster),
+                        "rate": round(rate, 4),
+                        "filePresent": profiles_payload is not None})
     return failures
 
 
