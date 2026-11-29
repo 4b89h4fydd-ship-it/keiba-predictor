@@ -132,6 +132,19 @@ def run_publish(details: dict, extras: dict):
         rid = urllib.parse.unquote(url.rsplit("/", 1)[-1])
         return {"detail": details[rid]}
 
+    # No-fallback (2026-11-30): a fresh NAR publish on a
+    # post-cutover date reaches the odds-free materials lane, and
+    # only an applied outcome is issued. The healthy-day fixture
+    # therefore stands on the materials lane applying; without
+    # this stub the date has no materials records file and the
+    # race is not published at all.
+    oddsfree_applied = {
+        "status": "applied", "version": "oddsfree-nar-v2",
+        "probs": {1: 0.30, 2: 0.25, 3: 0.20, 4: 0.15, 5: 0.10},
+        "coverage": {"press_all": 1.0, "nk_avg5": 1.0,
+                     "pace_c3_pct": 1.0},
+        "temperature": 1.1, "train_races": 210,
+        "train_dates": ["2098-12-31"]}
     tmp = tempfile.TemporaryDirectory()
     stdout = io.StringIO()
     cwd = os.getcwd()
@@ -143,6 +156,8 @@ def run_publish(details: dict, extras: dict):
                       return_value=lambda old, new: new), \
                 patch("scripts.arvexq_rewrite_publish._load_v8_extras",
                       return_value=extras), \
+                patch("arvexq.prediction.oddsfree_nar.predict_race",
+                      return_value=oddsfree_applied), \
                 patch("scripts.arvexq_rewrite_publish.datetime",
                       _FixedDateTime), \
                 redirect_stdout(stdout):

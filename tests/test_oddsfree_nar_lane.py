@@ -8,10 +8,15 @@ tests pin, on synthetic records:
 * the feature contract (46 columns, no odds-derived names — the
   source measurement's banned-name audit),
 * the gate (core-signal coverage per race),
-* the four lane outcomes the publish hook acts on: applied /
-  fallback (gate, missing record) / blocked (a published runner
-  the materials record does not cover, named) / unavailable
-  (no records file for the date — the lane is not armed),
+* the four lane outcomes: applied / fallback (gate, missing
+  record) / blocked (a published runner the materials record
+  does not cover, named) / unavailable (no records file for
+  the date),
+* the publish hook's no-fallback contract (2026-11-30, user
+  order): a fallback or unavailable outcome — and a lane
+  error — means the race is NOT published at all (the build
+  returns no detail; the gate reason and coverage are the
+  run's SKIP record), never issued on the incumbent lane,
 * walk-forward hygiene: the target date's own records never enter
   the training set.
 """
@@ -155,6 +160,160 @@ class OddsFreeNarLaneTest(unittest.TestCase):
                                 'nar-2026-12-01-テスト-01',
                                 {1: '馬1'}, base=self.base)
         self.assertEqual(res['status'], 'unavailable')
+
+
+# --- Publish hook: the no-fallback contract ---------------------
+# Since 2026-11-30 (user order) the publish lane issues a NAR race
+# ONLY when the materials lane applies. The fixtures below drive
+# build_publish_detail with the upstream forecast machinery
+# stubbed at the same seams the debut-lane publish tests use, and
+# the lane's predict_race stubbed at the module the publish hook
+# imports it from.
+
+from datetime import datetime
+from unittest.mock import patch
+from zoneinfo import ZoneInfo
+
+from rewrite.analysis.forecast import RaceForecast, RunnerForecast
+from rewrite.data.normalize import Obs, RaceRecord, RunnerRecord, obs
+from rewrite.safety.contracts import Segment
+from scripts.arvexq_rewrite_publish import build_publish_detail
+
+_JST = ZoneInfo('Asia/Tokyo')
+_PUB_DATE = '2026-12-05'
+_PUB_RID = 'nar-2026-12-05-高知-12'
+_PUB_NOW = datetime(2026, 12, 5, 18, 0, tzinfo=_JST)
+_PUB_NAMES = {n: f'馬{n}' for n in range(1, 7)}
+_PUB_ODDS = {1: 2.0, 2: 3.5, 3: 5.0, 4: 8.0, 5: 15.0, 6: 30.0}
+
+
+def _pub_race():
+    missing = Obs(None, 'test', 'not_captured')
+    runners = []
+    for number in range(1, 7):
+        runners.append(RunnerRecord(
+            number=number, horse_id=missing,
+            name=obs(_PUB_NAMES[number], 'test'),
+            frame_number=missing, age=missing, sex=missing,
+            jockey=missing, trainer=missing, carried_weight=missing,
+            body_weight=missing, body_weight_change=missing,
+            win_odds=obs(_PUB_ODDS[number], 'test'),
+            scratched=False, past_runs=()))
+    return RaceRecord(
+        race_id=_PUB_RID, date=_PUB_DATE, circuit=obs('地方', 'test'),
+        track='高知', race_number=obs(12, 'test'),
+        title=obs('テストS', 'test'),
+        start_time=obs('20:50', 'test'),
+        distance=obs(1600, 'test'), surface=obs('ダート', 'test'),
+        weather=missing, condition=missing, updated_at=missing,
+        segment=Segment.NAR, source='test', runners=tuple(runners))
+
+
+def _pub_forecast():
+    runners = tuple(
+        RunnerForecast(
+            number=n, name=_PUB_NAMES[n], ability_score=1500.0,
+            strength=1.0 / 6, pace_adjustment=0.0, pace_reasons=(),
+            p_win=1.0 / 6, p_top2=1.0 / 3, p_top3=0.5, mark='',
+            status='ok')
+        for n in range(1, 7))
+    return RaceForecast(_PUB_RID, 3.0, 'calibrated', runners, 'ok')
+
+
+def _pub_detail():
+    horses = [{'horseNumber': n, 'name': _PUB_NAMES[n],
+               'winOdds': _PUB_ODDS[n]} for n in range(1, 7)]
+    return {'id': _PUB_RID, 'date': _PUB_DATE,
+            'scheduledStartTime': '20:50', 'title': 'テストS',
+            'circuit': '地方', 'track': '高知', 'horses': horses}
+
+
+def _pub_build(predict):
+    race = _pub_race()
+    forecast = _pub_forecast()
+    extras = {_PUB_RID: {'segment': 'nar',
+                         'extras': {str(n): {'elo': 1500.0,
+                                             'spd2': 100.0}
+                                    for n in range(1, 7)}}}
+    patches = [
+        patch('scripts.arvexq_rewrite_publish.normalize_race',
+              return_value=race),
+        patch('scripts.arvexq_rewrite_publish._load_v8_extras',
+              return_value=extras),
+        patch('scripts.arvexq_rewrite_publish.forecast_race_v8',
+              return_value=forecast),
+        patch('scripts.arvexq_rewrite_publish.postprocess_forecast',
+              return_value=(forecast, {'passthrough': 'test'})),
+    ]
+    if isinstance(predict, Exception):
+        patches.append(patch(
+            'arvexq.prediction.oddsfree_nar.predict_race',
+            side_effect=predict))
+    else:
+        patches.append(patch(
+            'arvexq.prediction.oddsfree_nar.predict_race',
+            return_value=predict))
+    for p in patches:
+        p.start()
+    try:
+        return build_publish_detail(
+            _pub_detail(), {'race_id': _PUB_RID, 'id': _PUB_RID},
+            _PUB_NOW)
+    finally:
+        for p in reversed(patches):
+            p.stop()
+
+
+class OddsFreeNarPublishGateTest(unittest.TestCase):
+    def test_gate_failure_is_not_published(self):
+        new, reason = _pub_build({
+            'status': 'fallback', 'version': lane.LANE_VERSION,
+            'reason': 'materials-gate',
+            'coverage': {'press_all': 0.0, 'nk_avg5': 1.0,
+                         'pace_c3_pct': 1.0}})
+        self.assertIsNone(new)
+        self.assertIn('oddsfree-nar: not publishing', reason)
+        self.assertIn('materials-gate', reason)
+        self.assertIn('press_all=0.0', reason)
+
+    def test_missing_record_is_not_published(self):
+        new, reason = _pub_build({
+            'status': 'fallback', 'version': lane.LANE_VERSION,
+            'reason': 'no-materials-record', 'coverage': None})
+        self.assertIsNone(new)
+        self.assertIn('oddsfree-nar: not publishing', reason)
+        self.assertIn('no-materials-record', reason)
+
+    def test_unavailable_is_not_published(self):
+        new, reason = _pub_build({
+            'status': 'unavailable', 'version': lane.LANE_VERSION})
+        self.assertIsNone(new)
+        self.assertIn('oddsfree-nar: not publishing', reason)
+        self.assertIn('no materials records file', reason)
+
+    def test_lane_error_is_not_published(self):
+        new, reason = _pub_build(RuntimeError('boom'))
+        self.assertIsNone(new)
+        self.assertIn('oddsfree-nar: not publishing', reason)
+        self.assertIn('RuntimeError', reason)
+
+    def test_applied_publishes_with_stamp(self):
+        new, receipt = _pub_build({
+            'status': 'applied', 'version': lane.LANE_VERSION,
+            'probs': {1: 0.30, 2: 0.25, 3: 0.20, 4: 0.12,
+                      5: 0.08, 6: 0.05},
+            'coverage': {'press_all': 1.0, 'nk_avg5': 1.0,
+                         'pace_c3_pct': 1.0},
+            'temperature': 1.1, 'train_races': 210,
+            'train_dates': ['2026-11-29']})
+        self.assertIsNotNone(new, receipt)
+        stamp = new['preparedMeta']['rewritePublish']['oddsfreeNar']
+        self.assertTrue(stamp['applied'])
+        self.assertEqual(stamp['coverage']['press_all'], 1.0)
+        self.assertNotIn('fallbackReason', stamp)
+        marks = {m['horseNumber']: m['mark']
+                 for m in new['predictionMarks']}
+        self.assertEqual(marks[1], '◎')
 
 
 if __name__ == '__main__':
