@@ -409,8 +409,103 @@ def _official_refresh_from_bundle(rid: str, base: dict[str, Any] | None) -> dict
     return fresh
 
 
+# === nk direct-results snapshot (begin) ===
+# The direct-collect lane (scripts/netkeiba_direct_results.py) commits
+# a same-shaped netkeiba result snapshot per day at
+# rewrite/data/nk_results/<date>.json.  It is the netkeiba side of
+# the dual-source rule as a committed file: it never replaces the
+# official fetchers above, it only (a) fills races they could not
+# repair in this run and (b) cross-checks the official-priority
+# results, naming every disagreement in the report.  A missing or
+# malformed snapshot is a no-op — the lane behaves exactly as before,
+# and the live fetchers remain the fallback of record.
+
+def _load_nk_results(path: str | None, date: str) -> dict[str, dict[str, Any]]:
+    """Read the snapshot for ``date`` as {race_id: {state, result}}.
+
+    Only settled/provisional entries with a result block are kept;
+    pending/failed entries carry no result and are the collector's
+    own concern.  A snapshot whose date does not match the bundle is
+    ignored (a stale file must never leak into another day's lane).
+    """
+    if not path:
+        return {}
+    payload = _read_json(path)
+    if not isinstance(payload, dict) or payload.get("date") != date:
+        return {}
+    out: dict[str, dict[str, Any]] = {}
+    for rid, entry in (payload.get("races") or {}).items():
+        if not isinstance(entry, dict):
+            continue
+        if entry.get("state") not in ("settled", "provisional"):
+            continue
+        result = entry.get("result")
+        if isinstance(result, dict) and result:
+            out[str(rid)] = {"state": entry["state"], "result": result}
+    return out
+
+
+def _nk_result_mismatches(rid: str, stored: dict[str, Any],
+                          nk_result: dict[str, Any]) -> list[dict[str, Any]]:
+    """Named differences between the stored (official-priority)
+    result and the snapshot result: finish order and payouts."""
+    mismatches: list[dict[str, Any]] = []
+
+    def order(result: dict[str, Any]) -> dict[int, Any]:
+        out: dict[int, Any] = {}
+        for row in result.get("finishers") or []:
+            if not isinstance(row, dict):
+                continue
+            try:
+                finish = int(row.get("finish") or 0)
+            except Exception:
+                finish = 0
+            if finish > 0:
+                out[finish] = row.get("horseNumber")
+        return out
+
+    stored_order, nk_order = order(stored), order(nk_result)
+    if stored_order != nk_order:
+        mismatches.append({
+            "race_id": rid,
+            "field": "finishers",
+            "differences": [
+                {"finish": f, "stored_horse": stored_order.get(f),
+                 "nk_horse": nk_order.get(f)}
+                for f in sorted(set(stored_order) | set(nk_order))
+                if stored_order.get(f) != nk_order.get(f)
+            ],
+        })
+
+    def payout_map(result: dict[str, Any]) -> dict[tuple, Any]:
+        out: dict[tuple, Any] = {}
+        for row in result.get("payouts") or []:
+            if isinstance(row, dict):
+                out[(row.get("type"), row.get("combination"))] = row.get("amount")
+        return out
+
+    stored_pay, nk_pay = payout_map(stored), payout_map(nk_result)
+    if stored_pay != nk_pay:
+        mismatches.append({
+            "race_id": rid,
+            "field": "payouts",
+            "differences": [
+                {"type": t, "combination": c,
+                 "stored_amount": stored_pay.get((t, c)),
+                 "nk_amount": nk_pay.get((t, c))}
+                for (t, c) in sorted(set(stored_pay) | set(nk_pay), key=str)
+                if stored_pay.get((t, c)) != nk_pay.get((t, c))
+            ],
+        })
+    return mismatches
+
+
+# === nk direct-results snapshot (end) ===
+
+
 def repair(bundle_path: str, payload_path: str, report_path: str, workers: int = 6,
-           light: bool = False, light_window_min: int = 60) -> int:
+           light: bool = False, light_window_min: int = 60,
+           nk_results_path: str | None = None) -> int:
     """Repair started races with incomplete results.
 
     Light mode is the fast lane for races that have just run: only
@@ -553,6 +648,69 @@ def repair(bundle_path: str, payload_path: str, report_path: str, workers: int =
             unresolved_now = [rid for rid in todo if not all(result_state(by_id.get(rid))[:2])]
             if unresolved_now:
                 time.sleep(float(os.getenv("ARVEXQ_RESULT_RETRY_SLEEP_SEC", "2")))
+
+    # === nk snapshot cross-check + fill (begin) ===
+    # Heavy lane only: the light lane's contract is a minimal
+    # netkeiba-only pass, and the snapshot adds nothing it does not
+    # already fetch live.  The cross-check runs BEFORE the fill, on
+    # the official-priority state, so a race the snapshot fills below
+    # is never "verified" against itself.  The stored result stays
+    # authoritative — the cross-check only records disagreements.
+    nk_filled: list[str] = []
+    nk_crosscheck: list[dict[str, Any]] = []
+    if not light:
+        nk_path = nk_results_path
+        if nk_path is None:
+            candidate = (ROOT / "rewrite" / "data" / "nk_results"
+                         / f"{bundle.get('date') or ''}.json")
+            nk_path = str(candidate) if candidate.exists() else None
+        nk_map = _load_nk_results(nk_path, bundle.get("date") or "")
+        if nk_map:
+            for rid in started_ids:
+                entry = nk_map.get(rid)
+                if not entry or entry["state"] != "settled":
+                    continue
+                detail = by_id.get(rid)
+                result_ok, _, _ = result_state(detail)
+                if not result_ok:
+                    continue
+                nk_crosscheck.extend(_nk_result_mismatches(
+                    rid, (detail or {}).get("result") or {}, entry["result"]))
+            # Fill: races the official / live-netkeiba fetchers could
+            # not complete in this run take the snapshot block through
+            # the same domain merge the live paths use.  merge_result
+            # never downgrades a stored final and never shrinks a
+            # finisher/payout list, and the official overwrite in a
+            # later run still supersedes the filled block.
+            for rid in pending:
+                entry = nk_map.get(rid)
+                if not entry:
+                    continue
+                detail = by_id.get(rid)
+                if not isinstance(detail, dict):
+                    continue
+                result_ok, payout_ok, _ = result_state(detail)
+                if result_ok and payout_ok:
+                    continue
+                before = detail.get("result") or {}
+                merged_result = merge_result(before, entry["result"])
+                if merged_result == before:
+                    continue
+                detail["result"] = merged_result
+                detail = app._merge_result_fields(detail, merged_result)
+                by_id[rid] = detail
+                nk_filled.append(rid)
+                print("NK_RESULT_FILLED", rid, entry["state"])
+                if merged_result.get("finishers") or merged_result.get("payouts"):
+                    published.add(rid)
+                result_ok, payout_ok, _ = result_state(detail)
+                if result_ok and payout_ok:
+                    repaired.add(rid)
+                    errors.pop(rid, None)
+            for item in nk_crosscheck:
+                print("NK_CROSSCHECK_MISMATCH",
+                      json.dumps(item, ensure_ascii=False, separators=(",", ":")))
+    # === nk snapshot cross-check + fill (end) ===
 
     # Environment backfill: races whose result/payout are already
     # complete are never refreshed above, so a stored placeholder
@@ -845,6 +1003,8 @@ def repair(bundle_path: str, payload_path: str, report_path: str, workers: int =
                 for name, bucket in audit_by_check.items()
             },
             "result_detail_write_count": len(detail_payload),
+            "nk_snapshot_filled_count": len(nk_filled),
+            "nk_crosscheck_mismatch_count": len(nk_crosscheck),
             "tombstone_shaped_count": len(tombstone_shaped),
             "result_repair_complete": not unresolved and not payout_missing,
             "result_repair_at": int(now.timestamp()),
@@ -869,6 +1029,8 @@ def repair(bundle_path: str, payload_path: str, report_path: str, workers: int =
         "audit_by_check": audit_by_check,
         "tombstone_shaped": tombstone_shaped,
         "detail_write_count": len(detail_payload),
+        "nk_filled": sorted(nk_filled),
+        "nk_crosscheck_mismatches": nk_crosscheck,
     }
     _write_json(payload_path, payload)
     _write_json(report_path, report)
@@ -904,9 +1066,13 @@ def main() -> int:
                         help="light lane: only races started within the window, netkeiba-only refresh, single pass")
     parser.add_argument("--light-window-min", type=int,
                         default=int(os.getenv("ARVEXQ_RESULT_LIGHT_WINDOW_MIN", "60")))
+    parser.add_argument("--nk-results", default=None,
+                        help="path to the nk direct-results snapshot for the bundle date "
+                             "(default: rewrite/data/nk_results/<date>.json when present)")
     args = parser.parse_args()
     return repair(args.bundle, args.payload, args.report, args.workers,
-                  light=bool(args.light), light_window_min=int(args.light_window_min))
+                  light=bool(args.light), light_window_min=int(args.light_window_min),
+                  nk_results_path=args.nk_results)
 
 
 if __name__ == "__main__":
