@@ -16,8 +16,11 @@ import unittest
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+_script = HERE.parent / "scripts" / "netkeiba_direct_collect.py"
+if not _script.exists():
+    _script = HERE / "netkeiba_direct_collect.py"
 spec = importlib.util.spec_from_file_location(
-    "netkeiba_direct_collect", HERE / "netkeiba_direct_collect.py")
+    "netkeiba_direct_collect", _script)
 nk = importlib.util.module_from_spec(spec)
 sys.modules["netkeiba_direct_collect"] = nk
 spec.loader.exec_module(nk)
