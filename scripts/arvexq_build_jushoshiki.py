@@ -37,6 +37,22 @@ triple-umantan) from the pool, so the displayed figures always
 match the forecast.  Without --selected, races carry an empty
 "selected" list.
 
+Each WIN5 race also carries a "honsen" entry: a plain copy of the
+candidate pool's top win-probability runner (number, name, win
+probability).  The app shows the five honsen runners as the main
+line at the top of the WIN5 screen, above the curated "selected"
+entries.  It is never a new figure -- just the pool's first entry
+under its own key, so a rebuild keeps it next to the pool it was
+taken from.
+
+WIN5 "honsen" and "selected" entries also carry the runner's
+forecast mark ("mark": one of ◎○▲△☆) when the pack's
+predictionMarks give it one.  The marks are joined by horse name
+through the pack's own name table (never re-derived here), and
+the app shows the mark beside the name on the WIN5 list.  A
+runner without a mark gets no "mark" key.  Triple-umantan
+entries are exacta pairs and carry no marks.
+
 What the review step looks for: horses whose win probability is
 low but that can plausibly win (for triple-umantan, exacta pairs
 that can plausibly finish 1st-2nd) -- this screen is not a list
@@ -59,6 +75,7 @@ from pathlib import Path
 
 VERSION = "arvexq-jushoshiki-v1"
 TRIPLE_VENUES = ("大井", "川崎", "船橋", "浦和", "門別")
+MARK_SYMBOLS = ("◎", "○", "▲", "△", "☆")
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_PACKS_DIR = ROOT / "arvexq" / "ui" / "static" / "api-static" / "race"
@@ -89,7 +106,33 @@ def _load_pack(packs_dir: Path, race_id: str) -> dict:
     return detail
 
 
-def _race_entry(detail: dict, race_id: str, date: str) -> dict:
+def _marks_by_name(detail: dict, race_id: str, names: dict[int, str]) -> dict[str, str]:
+    """Forecast marks keyed by horse name, from the pack's
+    predictionMarks joined through the pack's own name table.
+    A mark whose number has no name (or whose symbol is not one
+    of the five forecast marks) fails, like any other runner
+    this script cannot resolve -- it never guesses."""
+    marks: dict[str, str] = {}
+    for row in detail.get("predictionMarks") or []:
+        if not isinstance(row, dict):
+            continue
+        try:
+            number = int(row.get("horseNumber"))
+        except (TypeError, ValueError):
+            continue
+        symbol = str(row.get("mark") or "")
+        if not symbol:
+            continue
+        if symbol not in MARK_SYMBOLS:
+            raise _fail(f"{race_id}: unknown prediction mark {symbol!r}")
+        name = names.get(number)
+        if not name:
+            raise _fail(f"{race_id}: no name for marked horse {number}; refusing to guess")
+        marks[name] = symbol
+    return marks
+
+
+def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict, dict]:
     if f"-{date}-" not in race_id:
         raise _fail(f"race id {race_id} does not belong to {date}")
     # Names and scratch flags: raceCardView is authoritative when the
@@ -143,23 +186,37 @@ def _race_entry(detail: dict, race_id: str, date: str) -> dict:
     if len(horses) < 2:
         raise _fail(f"{race_id}: only {len(horses)} runners with win probabilities")
     horses.sort(key=lambda h: (-h["winProbability"], h["number"]))
-    return {
+    marks_by_name = _marks_by_name(detail, race_id, names) if kind == "win5" else {}
+    entry = {
         "raceId": str(detail.get("id") or race_id),
         "track": str(detail.get("track") or ""),
         "raceNumber": detail.get("raceNumber"),
         "title": str(detail.get("title") or ""),
         "startTime": str(detail.get("startTime") or detail.get("scheduledStartTime") or ""),
         "candidates": horses,
-        "selected": [],
     }
+    if kind == "win5":
+        top = horses[0]
+        honsen = {"number": top["number"], "name": top["name"]}
+        mark = marks_by_name.get(top["name"])
+        if mark:
+            honsen["mark"] = mark
+        honsen["winProbability"] = top["winProbability"]
+        entry["honsen"] = honsen
+    entry["selected"] = []
+    return entry, marks_by_name
 
 
-def _apply_selected(races: list[dict], selected_map: dict, kind: str) -> set:
+def _apply_selected(
+    races: list[dict], selected_map: dict, kind: str, marks_by_id: dict | None = None
+) -> set:
     """Merge review-step selections into the built races.
 
     Only the numbers and the reason come from the review step; names
     and probabilities are filled from the candidate pool so the app
-    always shows the forecast's own figures.  Entries for races of
+    always shows the forecast's own figures.  WIN5 entries also get
+    the runner's forecast mark from marks_by_id (keyed by race id,
+    then horse name) when it carries one.  Entries for races of
     the other product are skipped here; the caller verifies at the
     end that every entry was consumed by some product.
     """
@@ -183,14 +240,13 @@ def _apply_selected(races: list[dict], selected_map: dict, kind: str) -> set:
                 horse = pool.get(number)
                 if horse is None:
                     raise _fail(f"--selected horse {number} is not in the pool for {race_id}")
-                merged.append(
-                    {
-                        "number": horse["number"],
-                        "name": horse["name"],
-                        "winProb": horse["winProbability"],
-                        "reason": reason,
-                    }
-                )
+                picked = {"number": horse["number"], "name": horse["name"]}
+                mark = (marks_by_id or {}).get(race_id, {}).get(horse["name"])
+                if mark:
+                    picked["mark"] = mark
+                picked["winProb"] = horse["winProbability"]
+                picked["reason"] = reason
+                merged.append(picked)
             else:
                 first = pool.get(entry.get("first"))
                 second = pool.get(entry.get("second"))
@@ -215,8 +271,16 @@ def _apply_selected(races: list[dict], selected_map: dict, kind: str) -> set:
     return consumed
 
 
-def _build(date: str, race_ids: list[str], packs_dir: Path) -> list[dict]:
-    return [_race_entry(_load_pack(packs_dir, rid), rid, date) for rid in race_ids]
+def _build(
+    date: str, race_ids: list[str], packs_dir: Path, kind: str
+) -> tuple[list[dict], dict]:
+    races: list[dict] = []
+    marks_by_id: dict = {}
+    for rid in race_ids:
+        entry, marks_by_name = _race_entry(_load_pack(packs_dir, rid), rid, date, kind)
+        races.append(entry)
+        marks_by_id[entry["raceId"]] = marks_by_name
+    return races, marks_by_id
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -256,8 +320,8 @@ def main(argv: list[str] | None = None) -> int:
             raise _fail(f"WIN5 needs exactly 5 race ids, got {len(win5_ids)}")
         if any(not rid.startswith("jra-") for rid in win5_ids):
             raise _fail("WIN5 race ids must all be JRA (jra-...)")
-        races = _build(date, win5_ids, args.packs_dir)
-        consumed_selected |= _apply_selected(races, selected_map, "win5")
+        races, marks_by_id = _build(date, win5_ids, args.packs_dir, "win5")
+        consumed_selected |= _apply_selected(races, selected_map, "win5", marks_by_id)
         out = {
             "version": VERSION,
             "kind": "win5",
@@ -280,7 +344,7 @@ def main(argv: list[str] | None = None) -> int:
             raise _fail(f"triple-umantan needs exactly 3 race ids, got {len(triple_ids)}")
         if any(not rid.startswith("nar-") for rid in triple_ids):
             raise _fail("triple-umantan race ids must all be NAR (nar-...)")
-        races = _build(date, triple_ids, args.packs_dir)
+        races, _marks = _build(date, triple_ids, args.packs_dir, "triple-umantan")
         consumed_selected |= _apply_selected(races, selected_map, "triple-umantan")
         out = {
             "version": VERSION,
