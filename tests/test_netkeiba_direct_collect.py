@@ -1,0 +1,435 @@
+#!/usr/bin/env python3
+"""netkeiba_direct_collect の単体テスト。
+
+パーサは合成 HTML フィクスチャで、出力形式は実保存データ
+（2026-11-29 の netkeiba-forward）があればそのスキーマと照合
+する（無ければスキップ）。
+
+実行: ~/workspace/ranking-venv/bin/python3 -m unittest \
+        test_netkeiba_direct_collect -v
+"""
+import importlib.util
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+spec = importlib.util.spec_from_file_location(
+    "netkeiba_direct_collect", HERE / "netkeiba_direct_collect.py")
+nk = importlib.util.module_from_spec(spec)
+sys.modules["netkeiba_direct_collect"] = nk
+spec.loader.exec_module(nk)
+
+REF_BOX = Path(
+    "~/workspace/goals/arvexq-repair-and-accuracy-improvement/"
+    "hidden_files/netkeiba-forward/2026-11-29").expanduser()
+
+SHUTUBA_HTML = """
+<html><head><title>出馬表 東京 1R ダート1600m</title></head><body>
+<h1>東京1R サラ系3歳未勝利</h1>
+<div class="Race_Title">東京 ダ1600m</div>
+<table>
+<tr><th>枠</th><th>馬番</th><th>馬名</th><th>性齢</th><th>斤量</th>
+<th>騎手</th><th>調教師</th><th>予想オッズ</th></tr>
+<tr><td>1</td><td>1</td><td><a href="/horse/1">テストウマ</a></td>
+<td>牡3</td><td>57.0</td><td><a>山田太郎</a></td><td><a>佐藤厩舎</a></td>
+<td>3.5</td></tr>
+<tr><td>1</td><td>2</td><td><a href="/horse/2">サンプルホース</a></td>
+<td>牝3</td><td>55.0</td><td><a>鈴木次郎</a></td><td><a>佐藤厩舎</a></td>
+<td>7.2</td></tr>
+<tr><td>2</td><td>3</td><td><a href="/horse/3">ミホノテスト</a></td>
+<td>牡3</td><td>57.0</td><td><a>高橋三郎</a></td><td><a>田中厩舎</a></td>
+<td>-</td></tr>
+</table></body></html>
+"""
+
+SPEED_HTML = """
+<table>
+<tr><th>馬番</th><th>馬名</th><th>最高</th><th>5走平均</th><th>距離</th>
+<th>コース</th><th>3走前</th><th>2走前</th><th>前走</th></tr>
+<tr><td>1</td><td>テストウマ</td><td>70</td><td>65</td><td>60</td>
+<td>62</td><td>57</td><td>34</td><td>28</td></tr>
+<tr><td>2</td><td>サンプルホース</td><td>-</td><td>51</td><td>-</td>
+<td>-</td><td>-</td><td>29</td><td>51</td></tr>
+<tr><td>3</td><td>ミホノテスト</td><td>5</td><td>-6</td><td>-4</td>
+<td>-4</td><td>-4</td><td>-12</td><td>-4</td></tr>
+</table>
+"""
+
+SPEED5_HTML = """
+<table>
+<tr><th>馬番</th><th>馬名</th><th>5走前</th><th>4走前</th><th>3走前</th>
+<th>2走前</th><th>前走</th></tr>
+<tr><td>1</td><td>テストウマ</td><td>53</td><td>59</td><td>57</td>
+<td>34</td><td>28</td></tr>
+<tr><td>2</td><td>サンプルホース</td><td>-</td><td>-</td><td>-</td>
+<td>29</td><td>51</td></tr>
+</table>
+"""
+
+NEWSPAPER_HTML = """
+<table>
+<tr><th>馬番</th><th>馬名</th><th>本紙</th><th>CP予想</th><th>古澤</th>
+<th>調教短評</th><th>レーティング</th></tr>
+<tr><td>1</td><td>テストウマ</td><td>◎</td><td>○</td><td>△</td>
+<td>まずまずC</td><td>85.5</td></tr>
+<tr><td>2</td><td>サンプルホース</td><td>▲</td><td>◎</td><td></td>
+<td>実戦向きB</td><td></td></tr>
+<tr><td>3</td><td>ミホノテスト</td><td></td><td>△</td><td>☆</td>
+<td></td><td>70.0</td></tr>
+</table>
+"""
+
+PRO_HTML = """
+<html><body><div class="Opinion">
+<p>1番 テストウマ：63.37</p>
+<p>2番 サンプルホース：41.42</p>
+<p>3番 ミホノテスト：55.01</p>
+</div></body></html>
+"""
+
+COURSE_HTML = """
+<html><body><p>集計期間：過去3年間</p>
+<table>
+<tr><th>枠</th><th>1着</th><th>2着</th><th>3着</th><th>着外</th>
+<th>出走</th><th>勝率</th><th>連対率</th><th>複勝率</th><th>単勝回収率</th>
+<th>複勝回収率</th></tr>
+<tr><td>1枠</td><td>30</td><td>32</td><td>35</td><td>441</td>
+<td>538</td><td>5%</td><td>11%</td><td>18%</td><td>73%</td>
+<td>70%</td></tr>
+<tr><td>2枠</td><td>28</td><td>38</td><td>31</td><td>475</td>
+<td>572</td><td>4%</td><td>11%</td><td>16%</td><td>57%</td>
+<td>56%</td></tr>
+</table></body></html>
+"""
+
+BAROMETER_HTML = """
+<table>
+<tr><th>馬番</th><th>馬名</th><th>今回偏差値</th></tr>
+<tr><td>1</td><td>テストウマ</td><td>59 (5位)</td></tr>
+<tr><td>2</td><td>サンプルホース</td><td>50</td></tr>
+<tr><td>3</td><td>ミホノテスト</td><td>61 (2位)</td></tr>
+</table>
+"""
+
+COMMENTS_HTML = """
+<table class="Stable_Comment">
+<tr><td>1</td><td>テストウマ（佐藤厩舎）</td></tr>
+<tr><td colspan="2">状態は上向き。初戦からやれる。</td></tr>
+<tr><td>2</td><td>サンプルホース（田中厩舎）</td></tr>
+<tr><td colspan="2">使って良化するタイプ。</td></tr>
+</table>
+"""
+
+NAR_ODDS_HTML = """
+<table>
+<tr><th>馬番</th><th>馬名</th><th>単勝</th><th>複勝</th></tr>
+<tr><td>1</td><td>テストウマ</td><td>2.5</td><td>1.2 - 1.8</td></tr>
+<tr><td>2</td><td>サンプルホース</td><td>5.1</td><td>1.6 - 2.9</td></tr>
+<tr><td>3</td><td>ミホノテスト</td><td>0.0</td><td></td></tr>
+</table>
+"""
+
+PACE_HTML = """
+<html><body>
+<div>ペース予測：ハイ</div>
+<div>スタート</div>
+<div class="Pos"><span>3</span><span>1</span><span>2</span></div>
+<div>3コーナー</div>
+<div class="Pos"><span>1</span><span>3</span><span>2</span></div>
+<div>4コーナー</div>
+<div class="Pos"><span>1</span><span>2</span><span>3</span></div>
+<table>
+<tr><th>馬番</th><th>馬名</th><th>脚質</th></tr>
+<tr><td>1</td><td>テストウマ</td><td>先行</td></tr>
+<tr><td>2</td><td>サンプルホース</td><td>差し</td></tr>
+<tr><td>3</td><td>ミホノテスト</td><td>追込</td></tr>
+</table>
+</body></html>
+"""
+
+ROSTER = {
+    "1": {"name": "テストウマ", "jockey": "山田太郎",
+          "trainer": "佐藤厩舎"},
+    "2": {"name": "サンプルホース", "jockey": "鈴木次郎",
+          "trainer": "佐藤厩舎"},
+    "3": {"name": "ミホノテスト", "jockey": "高橋三郎",
+          "trainer": "田中厩舎"},
+}
+
+
+class ParserTests(unittest.TestCase):
+    def test_shutuba(self):
+        result = nk.parse_shutuba(SHUTUBA_HTML)
+        self.assertIsNotNone(result)
+        horses = result["horses"]
+        self.assertEqual(horses["1"]["name"], "テストウマ")
+        self.assertEqual(horses["2"]["jockey"], "鈴木次郎")
+        self.assertEqual(horses["3"]["trainer"], "田中厩舎")
+        self.assertEqual(result["meta"]["track"], "東京")
+        self.assertEqual(result["meta"]["surface"], "ダート")
+        self.assertEqual(result["meta"]["distance"], 1600)
+
+    def test_shutuba_odds_forecast(self):
+        cells = nk.parse_shutuba_odds(SHUTUBA_HTML)
+        self.assertEqual(cells["1"], {"forecastWin": 3.5})
+        self.assertEqual(cells["2"], {"forecastWin": 7.2})
+        self.assertNotIn("3", cells)  # "-" は値なし
+
+    def test_speed_main(self):
+        result = nk._speed_table_parse(SPEED_HTML, want_recent5=False)
+        self.assertEqual(result["1"]["nk_best"], 70)
+        self.assertEqual(result["1"]["nk_avg5"], 65)
+        self.assertEqual(result["1"]["nk_recent"], [57, 34, 28])
+        self.assertIsNone(result["2"]["nk_best"])
+        self.assertEqual(result["2"]["nk_recent"], [None, 29, 51])
+        self.assertEqual(result["3"]["nk_avg5"], -6)
+
+    def test_speed_recent5(self):
+        result = nk._speed_table_parse(SPEED5_HTML, want_recent5=True)
+        self.assertEqual(result["1"], [53, 59, 57, 34, 28])
+        self.assertEqual(result["2"], [None, None, None, 29, 51])
+
+    def test_newspaper_all_columns(self):
+        result = nk.parse_newspaper(NEWSPAPER_HTML)
+        self.assertEqual(set(result["columns"]),
+                         {"本紙", "CP予想", "古澤"})
+        h1 = result["horses"]["1"]
+        self.assertEqual(h1["marks"],
+                         {"本紙": "◎", "CP予想": "○", "古澤": "△"})
+        self.assertEqual(h1["chokyo"], "まずまずC")
+        self.assertEqual(h1["rating"], 85.5)
+        self.assertEqual(result["horses"]["2"]["marks"],
+                         {"本紙": "▲", "CP予想": "◎"})
+        self.assertIsNone(result["horses"]["2"]["rating"])
+
+    def test_pro_opinion(self):
+        values = nk.parse_pro_opinion(PRO_HTML, ROSTER)
+        self.assertEqual(values, {"1": 63.37, "2": 41.42,
+                                  "3": 55.01})
+
+    def test_course_table(self):
+        rows = nk.parse_course_table(COURSE_HTML)
+        self.assertEqual(rows[0], ["1枠", 30, 32, 35, 441, 538,
+                                   "5%", "11%", "18%", "73%", "70%"])
+        self.assertEqual(rows[1][0], "2枠")
+        self.assertEqual(
+            nk.parse_aggregation_period(COURSE_HTML), "過去3年間")
+
+    def test_course_tab_discovery(self):
+        html = ('<a href="/race/data_list.html?race_id=1&'
+                'mode=courseanalysis&cid=0">枠順別</a>'
+                '<a href="/race/data_list.html?race_id=1&'
+                'mode=courseanalysis&cid=1">脚質別</a>'
+                '<a href="/race/data_list.html?race_id=1&'
+                'mode=courseanalysis&cid=3">騎手別</a>')
+        tabs = nk.discover_course_tabs(html)
+        self.assertIn("有利な枠順", tabs)
+        self.assertIn("有利な脚質", tabs)
+        self.assertIn("得意な騎手", tabs)
+
+    def test_barometer(self):
+        values = nk.parse_barometer(BAROMETER_HTML)
+        self.assertEqual(values, {"1": 59.0, "2": 50.0, "3": 61.0})
+
+    def test_comments(self):
+        comments = nk.parse_stable_comments(COMMENTS_HTML)
+        self.assertEqual(comments["1"], "状態は上向き。初戦からやれる。")
+        self.assertEqual(comments["2"], "使って良化するタイプ。")
+        self.assertIsNone(
+            nk.parse_stable_comments("<html><body>x</body></html>"))
+
+    def test_nar_odds(self):
+        cells = nk.parse_nar_odds(NAR_ODDS_HTML)
+        self.assertEqual(cells["1"]["finalWin"], 2.5)
+        self.assertEqual(cells["1"]["placeLow"], 1.2)
+        self.assertEqual(cells["1"]["placeHigh"], 1.8)
+        self.assertNotIn("3", cells)  # 0.0 は未発売
+
+    def test_jra_odds_payload(self):
+        raw = ('callback({"data":{"odds":{"1":{"1":["3.5","x","1"],'
+               '"2":["7.2","x","2"]},"2":{"1":["1.3","2.1","1"]}}}});')
+        values = nk._parse_jra_odds_payload(raw)
+        self.assertEqual(values[1]["winOdds"], 3.5)
+        self.assertEqual(values[1]["placeLow"], 1.3)
+        self.assertEqual(values[1]["placeHigh"], 2.1)
+        self.assertEqual(values[2]["winOdds"], 7.2)
+
+    def test_pace(self):
+        self.assertEqual(nk.parse_pace_label(PACE_HTML), "H")
+        result = nk.parse_pace(PACE_HTML, ROSTER)
+        self.assertIsNotNone(result)
+        groups = result["positions_groups"]
+        self.assertEqual(groups["start"], [[3, 1, 2]])
+        self.assertEqual(groups["c3"], [[1, 3, 2]])
+        self.assertEqual(groups["c4"], [[1, 2, 3]])
+        self.assertEqual(
+            result["horses_extra"]["1"]["style_class"], "先行")
+        self.assertIsNone(result["horses_extra"]["1"]["stretch"])
+
+
+def make_collector(tmp: Path) -> nk.DayCollector:
+    collector = nk.DayCollector(None, "2026-11-29", tmp, 0.0,
+                                nk.ALL_MATERIALS)
+    rid = "202605050801"
+    collector.venue_of_race[rid] = ("jra", "東京")
+    store = collector.store["jra"]
+    store["entries"][rid] = {"horses": ROSTER}
+    store["speed"][rid] = {"horses": {
+        n: {"name": e["name"], "nk_best": 70, "nk_avg5": 65,
+            "nk_dist": 60, "nk_course": 62,
+            "nk_recent": [57, 34, 28],
+            "nk_recent5": [53, 59, 57, 34, 28]}
+        for n, e in ROSTER.items()}}
+    store["newspaper"][rid] = {
+        "columns": ["本紙", "CP予想"],
+        "horses": {n: {"name": e["name"],
+                       "marks": {"本紙": "◎", "CP予想": "○"},
+                       "chokyo": "まずまずC", "rating": None}
+                   for n, e in ROSTER.items()}}
+    store["pace"][rid] = {
+        "pace_ai": "H",
+        "positions_groups": {"start": [[1, 2, 3]],
+                             "c3": [[1, 2, 3]], "c4": [[1, 2, 3]]},
+        "horses_extra": {n: {"name": e["name"], "stretch": None,
+                             "style_class": "先行"}
+                         for n, e in ROSTER.items()}}
+    store["pro"][rid] = {"maria": {"1": 63.37, "2": 41.42,
+                                   "3": 55.01},
+                         "baba": {"1": 50.0, "2": 52.0, "3": 48.0}}
+    store["odds"][rid] = {"horses": {
+        n: {"forecastWin": 3.5} for n in ROSTER}}
+    store["course"][rid] = {
+        "arvexq_race_id": "jra-2026-11-29-東京-01",
+        "コース": "東京ダート1600m", "集計期間": "過去3年間",
+        "有利な枠順": {"行": [["1枠", 30, 32, 35, 441, 538,
+                              "5%", "11%", "18%", "73%", "70%"]]}}
+    store["judgements"][rid] = {"horses": {
+        n: {"nkFormDev": 55.0} for n in ROSTER}}
+    store["comments"][rid] = {
+        "horses": {n: {"comment": "状態は上向き。",
+                       "name": e["name"]}
+                   for n, e in ROSTER.items()},
+        "published": True}
+    collector.targets.append({
+        "netkeiba_race_id": rid,
+        "arvexq_race_id": "jra-2026-11-29-東京-01",
+        "track": "東京", "race_no": 1, "surface": "ダート",
+        "distance": 1600, "note": "test"})
+    return collector
+
+
+class FinalsFormatTests(unittest.TestCase):
+    def test_finals_schema_matches_reference(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            collector = make_collector(tmp)
+            collector.write_parts("jra", "東京")
+            collector.write_finals("jra")
+            box = tmp / "2026-11-29" / "jra"
+            speed = json.loads((box / "speed-index.json").read_text())
+            self.assertEqual(set(speed.keys()),
+                             {"date", "material", "coverage",
+                              "races"})
+            horse = speed["races"]["202605050801"]["horses"]["1"]
+            self.assertEqual(
+                set(horse.keys()),
+                {"name", "nk_best", "nk_avg5", "nk_dist",
+                 "nk_course", "nk_recent", "nk_recent5"})
+            news = json.loads((box / "newspaper.json").read_text())
+            self.assertEqual(
+                set(news["races"]["202605050801"]["horses"]["1"]
+                    .keys()),
+                {"name", "marks", "chokyo", "rating"})
+            pro = json.loads((box / "pro-index.json").read_text())
+            self.assertEqual(
+                set(pro["202605050801"].keys()), {"maria", "baba"})
+            odds = json.loads((box / "odds.json").read_text())
+            self.assertEqual(odds["note"], "予想オッズ（発売前）")
+            pace = json.loads(
+                (box / "pace-forecast.json").read_text())
+            self.assertEqual(
+                set(pace["races"]["202605050801"].keys()),
+                {"pace_ai", "positions_groups", "horses_extra"})
+            course = json.loads(
+                (box / "course-analysis.json").read_text())
+            self.assertIn("有利な枠順",
+                          course["202605050801"])
+            # part ファイルも会場別に書かれている
+            self.assertTrue((box / "speed-part-tokyo.json").exists())
+            self.assertTrue((box / "pro-part-tokyo.json").exists())
+
+    @unittest.skipUnless(REF_BOX.is_dir(), "reference box not found")
+    def test_reference_schema_parity(self):
+        """実保存データ（2026-11-29）のトップレベル構造と一致する
+        ことを、主要材料について確認する。"""
+        ref_jra = REF_BOX / "jra"
+        ref_speed = json.loads(
+            (ref_jra / "speed-index.json").read_text())
+        self.assertEqual(set(ref_speed.keys()),
+                         {"date", "material", "coverage", "races"})
+        ref_race = next(iter(ref_speed["races"].values()))
+        ref_horse = next(iter(ref_race["horses"].values()))
+        self.assertEqual(
+            set(ref_horse.keys()),
+            {"name", "nk_best", "nk_avg5", "nk_dist", "nk_course",
+             "nk_recent", "nk_recent5"})
+        ref_pro = json.loads((ref_jra / "pro-index.json").read_text()) \
+            if (ref_jra / "pro-index.json").exists() else None
+        if ref_pro:
+            ref_entry = next(iter(ref_pro.values()))
+            self.assertTrue(
+                set(ref_entry.keys()) <= {"maria", "baba"})
+
+
+class GateTests(unittest.TestCase):
+    def _targets(self):
+        return [{
+            "netkeiba_race_id": "202605050801",
+            "arvexq_race_id": "jra-2026-11-29-東京-01",
+            "track": "東京", "race_no": 1, "surface": "ダート",
+            "distance": 1600}]
+
+    def test_gate_passes_when_full(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            collector = make_collector(tmp)
+            collector.write_finals("jra")
+            failures = nk.run_gate(
+                "2026-11-29", tmp / "2026-11-29", self._targets(),
+                0.90, {"speed", "newspaper", "pace", "baba",
+                       "judgements", "comments", "odds", "course"})
+            self.assertEqual(failures, [])
+
+    def test_gate_flags_empty_baba(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            collector = make_collector(tmp)
+            collector.store["jra"]["pro"]["202605050801"]["baba"] \
+                = {}
+            collector.write_finals("jra")
+            failures = nk.run_gate(
+                "2026-11-29", tmp / "2026-11-29", self._targets(),
+                0.90, {"speed", "newspaper", "pace", "baba",
+                       "judgements", "comments", "odds", "course"})
+            baba = [f for f in failures if f["material"] == "baba"]
+            self.assertEqual(len(baba), 1)
+            self.assertEqual(baba[0]["rate"], 0.0)
+            self.assertEqual(baba[0]["race"],
+                             "jra-2026-11-29-東京-01")
+
+    def test_gate_flags_missing_roster(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            (tmp / "2026-11-29" / "jra").mkdir(parents=True)
+            failures = nk.run_gate(
+                "2026-11-29", tmp / "2026-11-29", self._targets(),
+                0.90, {"speed"})
+            self.assertTrue(any(
+                f["material"] == "race-entries" for f in failures))
+
+
+if __name__ == "__main__":
+    unittest.main()
