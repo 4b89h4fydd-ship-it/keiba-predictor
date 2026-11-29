@@ -4,116 +4,116 @@
  "odds": [
   {
    "horse_no": 10,
-   "win_odds": 19.7,
+   "win_odds": 23.1,
    "popularity": 7,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 11,
-   "win_odds": 144.9,
+   "win_odds": 234.6,
    "popularity": 17,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 12,
-   "win_odds": 40.4,
+   "win_odds": 53.2,
    "popularity": 9,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 13,
-   "win_odds": 105.5,
+   "win_odds": 151,
    "popularity": 14,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 14,
-   "win_odds": 81.3,
+   "win_odds": 118,
    "popularity": 12,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 15,
-   "win_odds": 200.9,
+   "win_odds": 295.8,
    "popularity": 18,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 16,
-   "win_odds": 4.8,
+   "win_odds": 4.6,
    "popularity": 2,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 17,
-   "win_odds": 71.4,
+   "win_odds": 100.2,
    "popularity": 11,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 18,
-   "win_odds": 112.3,
-   "popularity": 15,
+   "win_odds": 187.1,
+   "popularity": 16,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 1,
-   "win_odds": 35.2,
+   "win_odds": 46,
    "popularity": 8,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 2,
-   "win_odds": 116.1,
-   "popularity": 16,
+   "win_odds": 172.4,
+   "popularity": 15,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 3,
-   "win_odds": 9.3,
+   "win_odds": 12.1,
    "popularity": 6,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 4,
-   "win_odds": 6,
+   "win_odds": 6.1,
    "popularity": 5,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 5,
-   "win_odds": 61.8,
+   "win_odds": 84.5,
    "popularity": 10,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 6,
-   "win_odds": 5.9,
+   "win_odds": 5.5,
    "popularity": 4,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 7,
-   "win_odds": 102.8,
+   "win_odds": 147.1,
    "popularity": 13,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 8,
-   "win_odds": 4.7,
+   "win_odds": 4,
    "popularity": 1,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 9,
-   "win_odds": 5,
+   "win_odds": 4.6,
    "popularity": 3,
    "oddsSource": "netkeiba実オッズ"
   }
  ],
  "oddsSource": "netkeiba実オッズ",
- "oddsUpdatedAt": "2026-11-29T05:04:38.291Z",
- "sourcePublishedAt": "2026-11-29T13:35:46+09:00",
+ "oddsUpdatedAt": "2026-11-29T14:08:28.866Z",
+ "sourcePublishedAt": "2026-11-29T15:54:17+09:00",
  "popularitySource": "供給元の人気",
  "sourceUrl": "https://race.netkeiba.com/api/api_get_jra_odds.html?pid=api_get_jra_odds&race_id=202605050812&type=1&sort=odds&compress=0&output=json&action=init"
 }
