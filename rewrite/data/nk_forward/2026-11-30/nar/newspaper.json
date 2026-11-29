@@ -1,11 +1,224 @@
 {
  "coverage": {
-  "horses": 0,
+  "horses": 22,
   "horses_with_chokyo": 0,
-  "horses_with_marks": 0,
-  "races": 0
+  "horses_with_marks": 18,
+  "races": 2
  },
  "date": "2026-11-30",
  "material": "newspaper_marks_per_horse",
- "races": {}
+ "races": {
+  "202646113001": {
+   "columns": [
+    "古澤",
+    "CP予想",
+    "マリア",
+    "中山"
+   ],
+   "horses": {
+    "1": {
+     "name": "ワールドラブ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "ダイバーシティ",
+     "marks": {
+      "マリア": "▲",
+      "中山": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "シャドウマッドネス",
+     "marks": {
+      "CP予想": "▲",
+      "マリア": "△",
+      "中山": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "グスタフ",
+     "marks": {
+      "CP予想": "○",
+      "マリア": "◎",
+      "中山": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "ティアップファイト",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "リュウノアーチスト",
+     "marks": {
+      "古澤": "△",
+      "CP予想": "△",
+      "中山": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "フェスティヴイリス",
+     "marks": {
+      "古澤": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "アマソナ",
+     "marks": {
+      "古澤": "▲",
+      "マリア": "△",
+      "中山": "☆"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "ソルセルリ",
+     "marks": {
+      "古澤": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "ハンターワディー",
+     "marks": {
+      "古澤": "☆",
+      "CP予想": "◎",
+      "マリア": "○",
+      "中山": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  },
+  "202644113012": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "吉川",
+    "マリア"
+   ],
+   "horses": {
+    "1": {
+     "name": "サンディエゴ",
+     "marks": {
+      "浅野": "◎",
+      "吉川": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "ヴュルディヒ",
+     "marks": {
+      "浅野": "○",
+      "吉川": "○",
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "スルガダイナゴン",
+     "marks": {
+      "浅野": "☆",
+      "マリア": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "サヨノトレイダー",
+     "marks": {
+      "浅野": "△",
+      "吉川": "☆"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "ミッキーストライク",
+     "marks": {
+      "CP予想": "◎",
+      "マリア": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "ポッドフェスタ",
+     "marks": {
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "ウォークアップ",
+     "marks": {
+      "浅野": "▲",
+      "CP予想": "○",
+      "吉川": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "メイショウタビズキ",
+     "marks": {
+      "浅野": "△",
+      "CP予想": "▲",
+      "吉川": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "アレンパ",
+     "marks": {
+      "吉川": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "キトン",
+     "marks": {
+      "CP予想": "△",
+      "吉川": "◎",
+      "マリア": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "11": {
+     "name": "スミソニアン",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "12": {
+     "name": "イチニチショチョウ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  }
+ }
 }

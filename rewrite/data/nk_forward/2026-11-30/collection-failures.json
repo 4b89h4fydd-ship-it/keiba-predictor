@@ -7,17 +7,8 @@
    "circuit": "jra",
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
-   "material": "newspaper",
-   "reason": "pro list api: empty payload | https://yoso.netkeiba.com/senmonshi/?rf=navi -> short body (95 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi (final: https://yoso.netkeiba.com/senmonshi/?rf=navi) body=\"<script> location.href = 'https://yoso.netkeiba.com/senmonshi/jra/'+location.search; </script>\"",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-11-30",
-   "circuit": "jra",
-   "raceId": "202605050912",
-   "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "pro-maria",
-   "reason": "parse empty: pro maria [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 （詳細が開けず一覧/案内へ転送：未公開か経路違い）",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -26,7 +17,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "pro-baba",
-   "reason": "parse empty: pro baba [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 （詳細が開けず一覧/案内へ転送：未公開か経路違い）",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -43,8 +34,8 @@
    "circuit": "nar",
    "raceId": "202646113001",
    "arvexqRaceId": "nar-2026-11-30-金沢-01",
-   "material": "newspaper",
-   "reason": "pro list api: empty payload | https://yoso.netkeiba.com/senmonshi/?rf=navi -> short body (95 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi (final: https://yoso.netkeiba.com/senmonshi/?rf=navi) body=\"<script> location.href = 'https://yoso.netkeiba.com/senmonshi/jra/'+location.search; </script>\"",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='C115 プロ予想一覧 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=48567 tables=2 markGlyphs=0 premiumSample=False guideLike=False] final=https://nar.netkeiba.com/yoso/yoso_pro_opinion_detail.html?race_id=202646113001&yosoka_id=19",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -53,7 +44,7 @@
    "raceId": "202646113001",
    "arvexqRaceId": "nar-2026-11-30-金沢-01",
    "material": "pro-baba",
-   "reason": "parse empty: pro baba [title='C115 プロ予想一覧 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=45772 tables=2 markGlyphs=0 premiumSample=False guideLike=False] final=https://nar.netkeiba.com/yoso/yoso_pro_opinion_detail.html?race_id=202646113001&yosoka_id=20 （詳細が開けず一覧/案内へ転送：未公開か経路違い） [context: (9走) タイム指数 メモ 持ちタイム 血統 対戦表 上位人気一覧 単勝·複勝 枠連 枠単 馬連 ワイド 馬単 3連複 3連単 ]",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='C115 プロ予想一覧 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=45772 tables=2 markGlyphs=0 premiumSample=False guideLike=False] final=https://nar.netkeiba.com/yoso/yoso_pro_opinion_detail.html?race_id=202646113001&yosoka_id=20",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -70,8 +61,8 @@
    "circuit": "nar",
    "raceId": "202644113012",
    "arvexqRaceId": "nar-2026-11-30-大井-12",
-   "material": "newspaper",
-   "reason": "pro list api: empty payload | https://yoso.netkeiba.com/senmonshi/?rf=navi -> short body (104 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi (final: https://yoso.netkeiba.com/senmonshi/?rf=navi) body=\"<script> location.href = 'https://yoso.netkeiba.com/senmonshi/jra/'+location.search; </script>\"",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='シリウス賞競走 プロ予想一覧 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=48488 tables=2 markGlyphs=0 premiumSample=False guideLike=False] final=https://nar.netkeiba.com/yoso/yoso_pro_opinion_detail.html?race_id=202644113012&yosoka_id=19",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -80,7 +71,7 @@
    "raceId": "202644113012",
    "arvexqRaceId": "nar-2026-11-30-大井-12",
    "material": "pro-baba",
-   "reason": "parse empty: pro baba [title='シリウス賞競走 プロ予想一覧 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=45543 tables=2 markGlyphs=0 premiumSample=False guideLike=False] final=https://nar.netkeiba.com/yoso/yoso_pro_opinion_detail.html?race_id=202644113012&yosoka_id=20 （詳細が開けず一覧/案内へ転送：未公開か経路違い） [context: (9走) タイム指数 メモ 持ちタイム 血統 対戦表 上位人気一覧 単勝·複勝 枠連 枠単 馬連 ワイド 馬単 3連複 3連単 ]",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='シリウス賞競走 プロ予想一覧 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=45543 tables=2 markGlyphs=0 premiumSample=False guideLike=False] final=https://nar.netkeiba.com/yoso/yoso_pro_opinion_detail.html?race_id=202644113012&yosoka_id=20",
    "source": "netkeiba_direct_collect"
   },
   {

@@ -1,0 +1,105 @@
+{
+ "date": "2026-11-30",
+ "material": "newspaper_marks_per_horse",
+ "venue": "金沢",
+ "races": {
+  "202646113001": {
+   "columns": [
+    "古澤",
+    "CP予想",
+    "マリア",
+    "中山"
+   ],
+   "horses": {
+    "1": {
+     "name": "ワールドラブ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "ダイバーシティ",
+     "marks": {
+      "マリア": "▲",
+      "中山": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "シャドウマッドネス",
+     "marks": {
+      "CP予想": "▲",
+      "マリア": "△",
+      "中山": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "グスタフ",
+     "marks": {
+      "CP予想": "○",
+      "マリア": "◎",
+      "中山": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "ティアップファイト",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "リュウノアーチスト",
+     "marks": {
+      "古澤": "△",
+      "CP予想": "△",
+      "中山": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "フェスティヴイリス",
+     "marks": {
+      "古澤": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "アマソナ",
+     "marks": {
+      "古澤": "▲",
+      "マリア": "△",
+      "中山": "☆"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "ソルセルリ",
+     "marks": {
+      "古澤": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "ハンターワディー",
+     "marks": {
+      "古澤": "☆",
+      "CP予想": "◎",
+      "マリア": "○",
+      "中山": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  }
+ }
+}

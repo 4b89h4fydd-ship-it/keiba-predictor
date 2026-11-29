@@ -1,0 +1,121 @@
+{
+ "date": "2026-11-30",
+ "material": "newspaper_marks_per_horse",
+ "venue": "大井",
+ "races": {
+  "202644113012": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "吉川",
+    "マリア"
+   ],
+   "horses": {
+    "1": {
+     "name": "サンディエゴ",
+     "marks": {
+      "浅野": "◎",
+      "吉川": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "ヴュルディヒ",
+     "marks": {
+      "浅野": "○",
+      "吉川": "○",
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "スルガダイナゴン",
+     "marks": {
+      "浅野": "☆",
+      "マリア": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "サヨノトレイダー",
+     "marks": {
+      "浅野": "△",
+      "吉川": "☆"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "ミッキーストライク",
+     "marks": {
+      "CP予想": "◎",
+      "マリア": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "ポッドフェスタ",
+     "marks": {
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "ウォークアップ",
+     "marks": {
+      "浅野": "▲",
+      "CP予想": "○",
+      "吉川": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "メイショウタビズキ",
+     "marks": {
+      "浅野": "△",
+      "CP予想": "▲",
+      "吉川": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "アレンパ",
+     "marks": {
+      "吉川": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "キトン",
+     "marks": {
+      "CP予想": "△",
+      "吉川": "◎",
+      "マリア": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "11": {
+     "name": "スミソニアン",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "12": {
+     "name": "イチニチショチョウ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  }
+ }
+}

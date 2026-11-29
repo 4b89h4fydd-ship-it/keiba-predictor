@@ -12,8 +12,8 @@
    "horses": 18
   },
   "newspaper": {
-   "races": 0,
-   "horses": 0
+   "races": 1,
+   "horses": 18
   },
   "pace": {
    "races": 1,
@@ -60,17 +60,8 @@
    "circuit": "jra",
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
-   "material": "newspaper",
-   "reason": "pro list api: empty payload | https://yoso.netkeiba.com/senmonshi/?rf=navi -> short body (95 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi (final: https://yoso.netkeiba.com/senmonshi/?rf=navi) body=\"<script> location.href = 'https://yoso.netkeiba.com/senmonshi/jra/'+location.search; </script>\"",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-11-30",
-   "circuit": "jra",
-   "raceId": "202605050912",
-   "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "pro-maria",
-   "reason": "parse empty: pro maria [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 （詳細が開けず一覧/案内へ転送：未公開か経路違い）",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -79,7 +70,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "pro-baba",
-   "reason": "parse empty: pro baba [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 （詳細が開けず一覧/案内へ転送：未公開か経路違い）",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20",
    "source": "netkeiba_direct_collect"
   },
   {

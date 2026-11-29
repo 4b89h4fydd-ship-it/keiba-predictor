@@ -2,14 +2,14 @@
  "version": "nk-materials-v14",
  "date": "2026-11-30",
  "source": "netkeiba-forward-collection",
- "generatedAt": "2026-11-30T05:39:19+09:00",
+ "generatedAt": "2026-11-30T06:23:08+09:00",
  "fieldCoverage": {
   "horses": 40,
   "speed": 21,
   "bestTime": 0,
   "headToHead": 0,
   "pedigree": 0,
-  "press": 0,
+  "press": 40,
   "sireCourse": 0,
   "siblings": 0,
   "pace": 40,
@@ -24,7 +24,7 @@
   "oddsWpGap": 18,
   "oddsForecast": 22,
   "horseAnalysis": 0,
-  "grade": 0,
+  "grade": 16,
   "commentText": 0,
   "stableComment": 0,
   "pressRating": 0,
@@ -43,7 +43,6 @@
   "bestTime",
   "headToHead",
   "pedigree",
-  "press",
   "sireCourse",
   "siblings",
   "styleClass",
@@ -54,7 +53,6 @@
   "nkAiScore",
   "oddsForecast",
   "horseAnalysis",
-  "grade",
   "commentText",
   "stableComment",
   "pressRating",
@@ -75,7 +73,6 @@
   "bestTime",
   "headToHead",
   "pedigree",
-  "press",
   "sireCourse",
   "siblings",
   "styleClass",
@@ -83,7 +80,6 @@
   "firstCorner",
   "oddsForecast",
   "horseAnalysis",
-  "grade",
   "commentText",
   "pressRating",
   "courseJockey",
@@ -132,18 +128,25 @@
      "nkFormDev": 53.0,
      "nkAiScore": null,
      "odds": {
-      "publishWin": 11.0,
-      "finalWin": 11.0,
-      "placeLow": 4.1,
-      "placeHigh": 5.9
+      "publishWin": 10.9,
+      "finalWin": 10.9,
+      "placeLow": 4.2,
+      "placeHigh": 6.0
      },
-     "press": null,
+     "press": {
+      "name": "ピエドゥラパン",
+      "marks": {
+       "本紙": "▲"
+      },
+      "chokyo": "好調子B",
+      "rating": null
+     },
+     "grade": "B",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -188,18 +191,25 @@
      "nkFormDev": 56.0,
      "nkAiScore": null,
      "odds": {
-      "publishWin": 6.9,
-      "finalWin": 6.9,
+      "publishWin": 7.3,
+      "finalWin": 7.3,
       "placeLow": 2.2,
       "placeHigh": 3.0
      },
-     "press": null,
+     "press": {
+      "name": "ヤマニンアレシス",
+      "marks": {
+       "本紙": "○"
+      },
+      "chokyo": "上積十分B",
+      "rating": null
+     },
+     "grade": "B",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -244,18 +254,25 @@
      "nkFormDev": 56.0,
      "nkAiScore": null,
      "odds": {
-      "publishWin": 5.0,
-      "finalWin": 5.0,
+      "publishWin": 5.3,
+      "finalWin": 5.3,
       "placeLow": 1.5,
-      "placeHigh": 1.7
+      "placeHigh": 1.8
      },
-     "press": null,
+     "press": {
+      "name": "ワディアルリヤハ",
+      "marks": {
+       "本紙": "◎"
+      },
+      "chokyo": "まずまずC",
+      "rating": null
+     },
+     "grade": "C",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -298,12 +315,20 @@
       }
      },
      "odds": {
-      "publishWin": 14.6,
-      "finalWin": 14.6,
-      "placeLow": 3.8,
-      "placeHigh": 5.4
+      "publishWin": 15.3,
+      "finalWin": 15.3,
+      "placeLow": 3.9,
+      "placeHigh": 5.6
      },
-     "press": null,
+     "press": {
+      "name": "ラヴノー",
+      "marks": {
+       "本紙": "△"
+      },
+      "chokyo": "キビキビB",
+      "rating": null
+     },
+     "grade": "B",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -311,7 +336,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -354,12 +378,18 @@
       }
      },
      "odds": {
-      "publishWin": 23.2,
-      "finalWin": 23.2,
-      "placeLow": 5.9,
-      "placeHigh": 8.5
+      "publishWin": 23.9,
+      "finalWin": 23.9,
+      "placeLow": 6.0,
+      "placeHigh": 8.8
      },
-     "press": null,
+     "press": {
+      "name": "シャンクス",
+      "marks": {},
+      "chokyo": "動き軽快B",
+      "rating": null
+     },
+     "grade": "B",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -367,7 +397,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -410,12 +439,18 @@
       }
      },
      "odds": {
-      "publishWin": 44.7,
-      "finalWin": 44.7,
-      "placeLow": 13.5,
-      "placeHigh": 19.7
+      "publishWin": 39.3,
+      "finalWin": 39.3,
+      "placeLow": 12.5,
+      "placeHigh": 18.4
      },
-     "press": null,
+     "press": {
+      "name": "ホットゥトロット",
+      "marks": {},
+      "chokyo": "キビキビB",
+      "rating": null
+     },
+     "grade": "B",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -423,7 +458,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -466,12 +500,20 @@
       }
      },
      "odds": {
-      "publishWin": 20.5,
-      "finalWin": 20.5,
+      "publishWin": 21.4,
+      "finalWin": 21.4,
       "placeLow": 4.2,
       "placeHigh": 6.0
      },
-     "press": null,
+     "press": {
+      "name": "ルクスアドラー",
+      "marks": {
+       "本紙": "☆"
+      },
+      "chokyo": "順調C",
+      "rating": null
+     },
+     "grade": "C",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -479,7 +521,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -522,12 +563,20 @@
       }
      },
      "odds": {
-      "publishWin": 6.3,
-      "finalWin": 6.3,
-      "placeLow": 1.9,
-      "placeHigh": 2.4
+      "publishWin": 5.3,
+      "finalWin": 5.3,
+      "placeLow": 1.7,
+      "placeHigh": 2.2
      },
-     "press": null,
+     "press": {
+      "name": "ペールノエル",
+      "marks": {
+       "本紙": "△"
+      },
+      "chokyo": "動き上々B",
+      "rating": null
+     },
+     "grade": "B",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -535,7 +584,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -578,12 +626,18 @@
       }
      },
      "odds": {
-      "publishWin": 26.3,
-      "finalWin": 26.3,
+      "publishWin": 27.9,
+      "finalWin": 27.9,
       "placeLow": 5.5,
-      "placeHigh": 7.9
+      "placeHigh": 8.0
      },
-     "press": null,
+     "press": {
+      "name": "カフェラバー",
+      "marks": {},
+      "chokyo": "出来は良B",
+      "rating": null
+     },
+     "grade": "B",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -591,7 +645,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -634,12 +687,18 @@
       }
      },
      "odds": {
-      "publishWin": 16.4,
-      "finalWin": 16.4,
-      "placeLow": 5.9,
-      "placeHigh": 8.6
+      "publishWin": 17.2,
+      "finalWin": 17.2,
+      "placeLow": 6.2,
+      "placeHigh": 9.0
      },
-     "press": null,
+     "press": {
+      "name": "ペプチドドリーム",
+      "marks": {},
+      "chokyo": "変身注B",
+      "rating": null
+     },
+     "grade": "B",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -647,7 +706,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -690,12 +748,18 @@
       }
      },
      "odds": {
-      "publishWin": 24.6,
-      "finalWin": 24.6,
-      "placeLow": 7.3,
-      "placeHigh": 10.6
+      "publishWin": 25.8,
+      "finalWin": 25.8,
+      "placeLow": 6.9,
+      "placeHigh": 10.2
      },
-     "press": null,
+     "press": {
+      "name": "ユキノグラス",
+      "marks": {},
+      "chokyo": "いま一息D",
+      "rating": null
+     },
+     "grade": "D",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -703,7 +767,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -746,12 +809,18 @@
       }
      },
      "odds": {
-      "publishWin": 11.6,
-      "finalWin": 11.6,
-      "placeLow": 2.3,
-      "placeHigh": 3.2
+      "publishWin": 11.7,
+      "finalWin": 11.7,
+      "placeLow": 2.4,
+      "placeHigh": 3.3
      },
-     "press": null,
+     "press": {
+      "name": "カズノダイジョウ",
+      "marks": {},
+      "chokyo": "先着平凡C",
+      "rating": null
+     },
+     "grade": "C",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -759,7 +828,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -802,12 +870,20 @@
       }
      },
      "odds": {
-      "publishWin": 22.8,
-      "finalWin": 22.8,
-      "placeLow": 5.6,
-      "placeHigh": 8.1
+      "publishWin": 23.8,
+      "finalWin": 23.8,
+      "placeLow": 5.3,
+      "placeHigh": 7.8
      },
-     "press": null,
+     "press": {
+      "name": "ホウオウギンガ",
+      "marks": {
+       "本紙": "△"
+      },
+      "chokyo": "気配平凡C",
+      "rating": null
+     },
+     "grade": "C",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -815,7 +891,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -858,12 +933,18 @@
       }
      },
      "odds": {
-      "publishWin": 31.6,
-      "finalWin": 31.6,
-      "placeLow": 7.2,
-      "placeHigh": 10.4
+      "publishWin": 32.1,
+      "finalWin": 32.1,
+      "placeLow": 6.7,
+      "placeHigh": 9.9
      },
-     "press": null,
+     "press": {
+      "name": "ディーズメンフィス",
+      "marks": {},
+      "chokyo": "順調C",
+      "rating": null
+     },
+     "grade": "C",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -871,7 +952,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -914,12 +994,17 @@
       }
      },
      "odds": {
-      "publishWin": 23.2,
-      "finalWin": 23.2,
-      "placeLow": 8.6,
-      "placeHigh": 12.5
+      "publishWin": 24.8,
+      "finalWin": 24.8,
+      "placeLow": 8.5,
+      "placeHigh": 12.6
      },
-     "press": null,
+     "press": {
+      "name": "クレセントウイング",
+      "marks": {},
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -970,12 +1055,18 @@
       }
      },
      "odds": {
-      "publishWin": 36.5,
-      "finalWin": 36.5,
+      "publishWin": 32.5,
+      "finalWin": 32.5,
       "placeLow": 8.8,
-      "placeHigh": 12.8
+      "placeHigh": 13.0
      },
-     "press": null,
+     "press": {
+      "name": "ベルヴィヴァン",
+      "marks": {},
+      "chokyo": "平行線C",
+      "rating": null
+     },
+     "grade": "C",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -983,7 +1074,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -1026,12 +1116,18 @@
       }
      },
      "odds": {
-      "publishWin": 10.2,
-      "finalWin": 10.2,
+      "publishWin": 10.1,
+      "finalWin": 10.1,
       "placeLow": 3.5,
-      "placeHigh": 4.9
+      "placeHigh": 5.0
      },
-     "press": null,
+     "press": {
+      "name": "テキサスツイスター",
+      "marks": {},
+      "chokyo": "気配平凡C",
+      "rating": null
+     },
+     "grade": "C",
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1039,7 +1135,6 @@
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -1082,12 +1177,17 @@
       }
      },
      "odds": {
-      "publishWin": 113.7,
-      "finalWin": 113.7,
-      "placeLow": 19.4,
-      "placeHigh": 28.1
+      "publishWin": 121.6,
+      "finalWin": 121.6,
+      "placeLow": 19.1,
+      "placeHigh": 28.2
      },
-     "press": null,
+     "press": {
+      "name": "カップッチョ",
+      "marks": {},
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1428,6 +1528,10 @@
       55
      ],
      "pace": {
+      "start": {
+       "rank": 5,
+       "pct": 0.4167
+      },
       "corner4": {
        "rank": 5,
        "pct": 0.4167
@@ -1441,7 +1545,15 @@
       "placeHigh": null,
       "forecastWin": 8.6
      },
-     "press": null,
+     "press": {
+      "name": "サンディエゴ",
+      "marks": {
+       "浅野": "◎",
+       "吉川": "▲"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1477,6 +1589,10 @@
       72
      ],
      "pace": {
+      "start": {
+       "rank": 4,
+       "pct": 0.3333
+      },
       "corner4": {
        "rank": 4,
        "pct": 0.3333
@@ -1490,7 +1606,16 @@
       "placeHigh": null,
       "forecastWin": 2.7
      },
-     "press": null,
+     "press": {
+      "name": "ヴュルディヒ",
+      "marks": {
+       "浅野": "○",
+       "吉川": "○",
+       "マリア": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1526,6 +1651,10 @@
       52
      ],
      "pace": {
+      "start": {
+       "rank": 2,
+       "pct": 0.1667
+      },
       "corner4": {
        "rank": 2,
        "pct": 0.1667
@@ -1539,7 +1668,15 @@
       "placeHigh": null,
       "forecastWin": 6.1
      },
-     "press": null,
+     "press": {
+      "name": "スルガダイナゴン",
+      "marks": {
+       "浅野": "☆",
+       "マリア": "○"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1575,6 +1712,10 @@
       63
      ],
      "pace": {
+      "start": {
+       "rank": 9,
+       "pct": 0.75
+      },
       "corner4": {
        "rank": 9,
        "pct": 0.75
@@ -1588,7 +1729,15 @@
       "placeHigh": null,
       "forecastWin": 17.8
      },
-     "press": null,
+     "press": {
+      "name": "サヨノトレイダー",
+      "marks": {
+       "浅野": "△",
+       "吉川": "☆"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1624,6 +1773,10 @@
       null
      ],
      "pace": {
+      "start": {
+       "rank": 3,
+       "pct": 0.25
+      },
       "corner4": {
        "rank": 3,
        "pct": 0.25
@@ -1637,7 +1790,15 @@
       "placeHigh": null,
       "forecastWin": 6.6
      },
-     "press": null,
+     "press": {
+      "name": "ミッキーストライク",
+      "marks": {
+       "CP予想": "◎",
+       "マリア": "▲"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1673,6 +1834,10 @@
       49
      ],
      "pace": {
+      "start": {
+       "rank": 7,
+       "pct": 0.5833
+      },
       "corner4": {
        "rank": 7,
        "pct": 0.5833
@@ -1686,7 +1851,14 @@
       "placeHigh": null,
       "forecastWin": 21.1
      },
-     "press": null,
+     "press": {
+      "name": "ポッドフェスタ",
+      "marks": {
+       "マリア": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1722,6 +1894,10 @@
       75
      ],
      "pace": {
+      "start": {
+       "rank": 8,
+       "pct": 0.6667
+      },
       "corner4": {
        "rank": 8,
        "pct": 0.6667
@@ -1735,7 +1911,16 @@
       "placeHigh": null,
       "forecastWin": 18.5
      },
-     "press": null,
+     "press": {
+      "name": "ウォークアップ",
+      "marks": {
+       "浅野": "▲",
+       "CP予想": "○",
+       "吉川": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1771,6 +1956,10 @@
       56
      ],
      "pace": {
+      "start": {
+       "rank": 6,
+       "pct": 0.5
+      },
       "corner4": {
        "rank": 6,
        "pct": 0.5
@@ -1784,7 +1973,16 @@
       "placeHigh": null,
       "forecastWin": 31.3
      },
-     "press": null,
+     "press": {
+      "name": "メイショウタビズキ",
+      "marks": {
+       "浅野": "△",
+       "CP予想": "▲",
+       "吉川": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1820,6 +2018,10 @@
       54
      ],
      "pace": {
+      "start": {
+       "rank": 12,
+       "pct": 1.0
+      },
       "corner4": {
        "rank": 12,
        "pct": 1.0
@@ -1833,7 +2035,14 @@
       "placeHigh": null,
       "forecastWin": 55.1
      },
-     "press": null,
+     "press": {
+      "name": "アレンパ",
+      "marks": {
+       "吉川": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1869,6 +2078,10 @@
       41
      ],
      "pace": {
+      "start": {
+       "rank": 1,
+       "pct": 0.0833
+      },
       "corner4": {
        "rank": 1,
        "pct": 0.0833
@@ -1882,7 +2095,16 @@
       "placeHigh": null,
       "forecastWin": 4.3
      },
-     "press": null,
+     "press": {
+      "name": "キトン",
+      "marks": {
+       "CP予想": "△",
+       "吉川": "◎",
+       "マリア": "◎"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1918,6 +2140,10 @@
       40
      ],
      "pace": {
+      "start": {
+       "rank": 10,
+       "pct": 0.8333
+      },
       "corner4": {
        "rank": 10,
        "pct": 0.8333
@@ -1931,7 +2157,12 @@
       "placeHigh": null,
       "forecastWin": 723.1
      },
-     "press": null,
+     "press": {
+      "name": "スミソニアン",
+      "marks": {},
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -1967,6 +2198,10 @@
       40
      ],
      "pace": {
+      "start": {
+       "rank": 11,
+       "pct": 0.9167
+      },
       "corner4": {
        "rank": 11,
        "pct": 0.9167
@@ -1980,7 +2215,12 @@
       "placeHigh": null,
       "forecastWin": 345.4
      },
-     "press": null,
+     "press": {
+      "name": "イチニチショチョウ",
+      "marks": {},
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -2224,6 +2464,10 @@
       11
      ],
      "pace": {
+      "start": {
+       "rank": 9,
+       "pct": 0.9
+      },
       "corner4": {
        "rank": 9,
        "pct": 0.9
@@ -2237,7 +2481,12 @@
       "placeHigh": null,
       "forecastWin": 42.2
      },
-     "press": null,
+     "press": {
+      "name": "ワールドラブ",
+      "marks": {},
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -2273,6 +2522,10 @@
       8
      ],
      "pace": {
+      "start": {
+       "rank": 7,
+       "pct": 0.7
+      },
       "corner4": {
        "rank": 7,
        "pct": 0.7
@@ -2286,7 +2539,15 @@
       "placeHigh": null,
       "forecastWin": 7.6
      },
-     "press": null,
+     "press": {
+      "name": "ダイバーシティ",
+      "marks": {
+       "マリア": "▲",
+       "中山": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -2322,6 +2583,10 @@
       24
      ],
      "pace": {
+      "start": {
+       "rank": 6,
+       "pct": 0.6
+      },
       "corner4": {
        "rank": 6,
        "pct": 0.6
@@ -2335,7 +2600,16 @@
       "placeHigh": null,
       "forecastWin": 40.7
      },
-     "press": null,
+     "press": {
+      "name": "シャドウマッドネス",
+      "marks": {
+       "CP予想": "▲",
+       "マリア": "△",
+       "中山": "▲"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -2371,6 +2645,10 @@
       26
      ],
      "pace": {
+      "start": {
+       "rank": 2,
+       "pct": 0.2
+      },
       "corner4": {
        "rank": 2,
        "pct": 0.2
@@ -2384,7 +2662,16 @@
       "placeHigh": null,
       "forecastWin": 1.9
      },
-     "press": null,
+     "press": {
+      "name": "グスタフ",
+      "marks": {
+       "CP予想": "○",
+       "マリア": "◎",
+       "中山": "○"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -2420,6 +2707,10 @@
       5
      ],
      "pace": {
+      "start": {
+       "rank": 10,
+       "pct": 1.0
+      },
       "corner4": {
        "rank": 10,
        "pct": 1.0
@@ -2433,7 +2724,12 @@
       "placeHigh": null,
       "forecastWin": 9.9
      },
-     "press": null,
+     "press": {
+      "name": "ティアップファイト",
+      "marks": {},
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -2469,6 +2765,10 @@
       12
      ],
      "pace": {
+      "start": {
+       "rank": 3,
+       "pct": 0.3
+      },
       "corner4": {
        "rank": 3,
        "pct": 0.3
@@ -2482,7 +2782,16 @@
       "placeHigh": null,
       "forecastWin": 13.4
      },
-     "press": null,
+     "press": {
+      "name": "リュウノアーチスト",
+      "marks": {
+       "古澤": "△",
+       "CP予想": "△",
+       "中山": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -2518,6 +2827,10 @@
       6
      ],
      "pace": {
+      "start": {
+       "rank": 8,
+       "pct": 0.8
+      },
       "corner4": {
        "rank": 8,
        "pct": 0.8
@@ -2531,7 +2844,14 @@
       "placeHigh": null,
       "forecastWin": 48.6
      },
-     "press": null,
+     "press": {
+      "name": "フェスティヴイリス",
+      "marks": {
+       "古澤": "○"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -2567,6 +2887,10 @@
       23
      ],
      "pace": {
+      "start": {
+       "rank": 4,
+       "pct": 0.4
+      },
       "corner4": {
        "rank": 4,
        "pct": 0.4
@@ -2580,7 +2904,16 @@
       "placeHigh": null,
       "forecastWin": 24.0
      },
-     "press": null,
+     "press": {
+      "name": "アマソナ",
+      "marks": {
+       "古澤": "▲",
+       "マリア": "△",
+       "中山": "☆"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -2616,6 +2949,10 @@
       4
      ],
      "pace": {
+      "start": {
+       "rank": 5,
+       "pct": 0.5
+      },
       "corner4": {
        "rank": 5,
        "pct": 0.5
@@ -2629,7 +2966,14 @@
       "placeHigh": null,
       "forecastWin": 48.3
      },
-     "press": null,
+     "press": {
+      "name": "ソルセルリ",
+      "marks": {
+       "古澤": "◎"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
@@ -2665,6 +3009,10 @@
       32
      ],
      "pace": {
+      "start": {
+       "rank": 1,
+       "pct": 0.1
+      },
       "corner4": {
        "rank": 1,
        "pct": 0.1
@@ -2678,7 +3026,17 @@
       "placeHigh": null,
       "forecastWin": 3.7
      },
-     "press": null,
+     "press": {
+      "name": "ハンターワディー",
+      "marks": {
+       "古澤": "☆",
+       "CP予想": "◎",
+       "マリア": "○",
+       "中山": "◎"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
