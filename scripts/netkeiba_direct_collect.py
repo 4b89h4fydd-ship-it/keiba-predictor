@@ -37,6 +37,15 @@
     をパースし、race-details の allPastRuns / recentRaces に
     する（対戦表の結合に要るレース番号・レースID も結果表の
     R 列とレースリンクから取る）。
+  * 新聞の印は、PC 新聞ビューの印表が JS 描画で素の HTML に
+    含まれないため、ページが裏で呼ぶ JSONP API（予想家一覧
+    api_get_pro_yoso_list_v2 と本紙 api_get_yoso_data）から
+    取る。調教（短評＋評価）は新聞ページ内の調教表が正。
+  * タイム指数の近5走は mode=past ビュー（2段見出しの
+    Past 表）を専用パーサで読む。
+  * 馬ページは <out-root>/_horse_cache に永続キャッシュし
+    （日を跨いで再利用、結果由来は対象日以降の取得分のみ）、
+    取得は控えめな並列（既定3・間隔制限つき）で行う。
   * 最後に充足率ゲート（arvexq_material_coverage_check.py の
     判定定義と等価な内蔵実装）を回し、材料ごと・レース単位の
     カバー率が閾値（既定 0.90）未満なら exit 1 で終わる。
@@ -66,8 +75,10 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 import unicodedata
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import requests
@@ -274,18 +285,33 @@ def login() -> requests.Session:
     return s
 
 
-def fetch(session: requests.Session, url: str, *,
-          min_bytes: int = 200, referer: str | None = None) -> str:
-    """GET（通信エラーのみ自動で最大3回）。短すぎる本文は失敗扱い
-    （途中で切れた本文をパースして「空の材料」にしないため）。
-    失敗時は最終 URL と本文の断片を理由に残す（2026-11-30 の
-    実走で newspaper が 104 bytes を返し、正体不明だったため。
-    断片はリダイレクト先の案内文などで、認証情報は含まない）。"""
-    headers = {"Referer": referer} if referer else None
+def fetch(session: requests.Session, url: str, **kw) -> str:
+    """GET して本文だけを返す（fetch_full の薄いラッパ）。"""
+    text, _final = fetch_full(session, url, **kw)
+    return text
+
+
+def fetch_full(session: requests.Session, url: str, *,
+               min_bytes: int = 200, referer: str | None = None,
+               headers: dict | None = None) -> tuple[str, str]:
+    """GET（通信エラーのみ自動で最大3回）。戻り値は
+    (本文, リダイレクト後の最終URL)。
+
+    短すぎる本文は失敗扱い（途中で切れた本文をパースして
+    「空の材料」にしないため）。失敗時は最終 URL と本文の
+    断片を理由に残す（2026-11-30 の実走で newspaper が
+    104 bytes を返し、正体不明だったため。断片はリダイレクト
+    先の案内文などで、認証情報は含まない）。
+    最終URLは、詳細ページが案内・一覧へ転送された場合の
+    切り分けに使う（プロ予想詳細の実走#2診断）。"""
+    req_headers = dict(headers) if headers else {}
+    if referer:
+        req_headers.setdefault("Referer", referer)
     last: Exception | None = None
     for attempt in range(3):
         try:
-            resp = session.get(url, timeout=30, headers=headers)
+            resp = session.get(url, timeout=30,
+                               headers=req_headers or None)
             final_url = resp.url
             if resp.status_code == 404:
                 raise CollectError(f"404: {url} (final: {final_url})")
@@ -301,7 +327,7 @@ def fetch(session: requests.Session, url: str, *,
                     f"(final: {final_url}) body={snippet!r}")
             if final_url != url:
                 debug(f"redirect: {url} -> {final_url}")
-            return text
+            return text, final_url
         except requests.RequestException as exc:
             last = exc
             time.sleep(2 + attempt * 2)
@@ -503,71 +529,30 @@ def _speed_table_parse(html: str, want_recent5: bool):
     nk_course, nk_recent[3]}}、True: {馬番: [5走分]}。
     値が無いセルは None（"-" や空欄は「値なし」として扱う）。
 
-    近5走モードは「5走前」「4走前」の両列がある表だけを対象に
-    する（標準ビューの表は 3走前〜前走しか無く、列を取り違えて
-    位置のずれた値を保存しないため）。ページ内に近5走の表が
-    同居している場合はそちらを読む。
+    近5走モードは parse_speed_recent5（2段見出しの Past 表
+    専用）に委譲する。
     """
-    soup = BeautifulSoup(html, "html.parser")
-    table = None
-    rows = None
-    header_at, header = None, []
     if want_recent5:
-        for cand in soup.find_all("table"):
-            cand_rows = table_rows(cand)
-            if len(cand_rows) < 3:
-                continue
-            for i, cells in enumerate(cand_rows[:3]):
-                texts = [clean_text(c.get_text(" ", strip=True))
-                         for c in cells]
-                if any("馬名" in t for t in texts) \
-                        and header_index(texts, "5走前") is not None \
-                        and header_index(texts, "4走前") is not None:
-                    table, rows = cand, cand_rows
-                    header_at, header = i, texts
-                    break
-            if table is not None:
-                break
-        if table is None:
-            return None
-    else:
-        table = find_table(soup, ("馬名",), min_rows=3)
-        if table is None:
-            return None
-        rows = table_rows(table)
-        for i, cells in enumerate(rows[:3]):
-            texts = [clean_text(c.get_text(" ", strip=True))
-                     for c in cells]
-            if any("馬名" in t for t in texts):
-                header_at, header = i, texts
-                break
-        if header_at is None:
-            return None
+        return parse_speed_recent5(html)
+    soup = BeautifulSoup(html, "html.parser")
+    table = find_table(soup, ("馬名",), min_rows=3)
+    if table is None:
+        return None
+    rows = table_rows(table)
+    header_at, header = None, []
+    for i, cells in enumerate(rows[:3]):
+        texts = [clean_text(c.get_text(" ", strip=True))
+                 for c in cells]
+        if any("馬名" in t for t in texts):
+            header_at, header = i, texts
+            break
+    if header_at is None:
+        return None
     no_idx = header_index(header, "馬番")
     name_idx = header_index(header, "馬名")
     if name_idx is None:
         return None
     out: dict = {}
-    if want_recent5:
-        col_at = {}
-        for label, pos in _SPEED_RECENT5:
-            idx = header_index(header, label)
-            if idx is not None:
-                col_at[pos] = idx
-        if len(col_at) < 3:
-            return None
-        for cells in rows[header_at + 1:]:
-            texts = [clean_text(c.get_text(" ", strip=True))
-                     for c in cells]
-            number = _row_number(texts, no_idx)
-            if number is None:
-                continue
-            values = [None] * 5
-            for pos, idx in col_at.items():
-                if len(texts) > idx:
-                    values[pos] = to_int(texts[idx])
-            out[str(number)] = values
-        return out or None
     col_at = {}
     for field, keys in _SPEED_COLUMNS:
         idx = header_index(header, *keys)
@@ -601,9 +586,147 @@ def _speed_table_parse(html: str, want_recent5: bool):
                 entry[field] = to_int(texts[idx])
         for pos, idx in recent_at.items():
             if len(texts) > idx:
-                entry["nk_recent"][pos] = to_int(texts[idx])
+                value = to_int(texts[idx])
+                if value is None:
+                    # 近走セルが「場名・ペース・指数（馬場指数）」
+                    # の文章形式の場合は指数だけを抜く。
+                    value = _speed_run_value(texts[idx])
+                entry["nk_recent"][pos] = value
         out[str(number)] = entry
     return out or None
+
+
+_SPEED_RUN_VALUE_RE = re.compile(r"[HMS]\s*(\d{1,3})\s*\(")
+_SPEED_RUN_VALUE_FALLBACK_RE = re.compile(r"(\d{1,3})\s*\(-?\d+\)")
+
+
+def _speed_run_value(text: str):
+    """近走成績セル → タイム指数（int）。
+
+    セルは「東京芝1600 S 88 (-20)」の形（場名・芝ダ・距離、
+    ペース H/M/S、タイム指数、括弧内は馬場指数）。指数は
+    ペース記号の直後にある数値。素の整数セルにも対応する。
+    読めなければ None（作らない）。
+    """
+    if text is None:
+        return None
+    plain = to_int(text)
+    if plain is not None:
+        return plain
+    m = _SPEED_RUN_VALUE_RE.search(text)
+    if m:
+        return int(m.group(1))
+    m = _SPEED_RUN_VALUE_FALLBACK_RE.search(text)
+    if m:
+        return int(m.group(1))
+    return None
+
+
+def parse_speed_recent5(html: str):
+    """タイム指数ページ「近5走」ビュー（mode=past）の表
+    → {馬番: [5走前, 4走前, 3走前, 2走前, 前走]}。
+
+    実ページ（2026-11-30 公開HTMLで確認）の構造：
+      * 表は class に Past を含む（SpeedIndex_Table Past）。
+      * 見出しは2段：1段目に 馬番/チェック/馬名/過去1年最高/
+        近走成績(colspan=5)/5走平均/…、2段目に
+        5走前/4走前/3走前/2走前/前走。
+      * データ行の近走セルは文章形式（_speed_run_value で抜く）。
+    旧パーサは「馬名と5走前が同じ見出し行にある」前提で、
+    この2段見出しでは永遠に一致せず実走#1・#2とも失敗した。
+    列位置は1段目の colspan を展開して決める（データ行は
+    colspan を持たず、論理列＝物理セル位置になる）。
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    for table in soup.find_all("table"):
+        rows = table_rows(table)
+        if len(rows) < 4:
+            continue
+        header1 = header2 = None
+        header_at = None
+        for i in range(min(3, len(rows) - 1)):
+            texts1 = [clean_text(c.get_text(" ", strip=True))
+                      for c in rows[i]]
+            texts2 = [clean_text(c.get_text(" ", strip=True))
+                      for c in rows[i + 1]]
+            if any("馬名" in t for t in texts1) \
+                    and any("5走前" in t for t in texts2) \
+                    and any("4走前" in t for t in texts2):
+                header_at, header1, header2 = i, rows[i], rows[i + 1]
+                break
+        if header1 is None:
+            continue
+        texts1 = [clean_text(c.get_text(" ", strip=True))
+                  for c in header1]
+        no_idx = header_index(texts1, "馬番")
+        # 近走成績グループの開始列（colspan 展開後の論理位置）
+        run_start = None
+        logical = 0
+        for cell in header1:
+            label = clean_text(cell.get_text(" ", strip=True))
+            if "近走成績" in label:
+                run_start = logical
+                break
+            try:
+                logical += int(cell.get("colspan") or 1)
+            except (TypeError, ValueError):
+                logical += 1
+        if run_start is None:
+            continue
+        out: dict = {}
+        for cells in rows[header_at + 2:]:
+            texts = [clean_text(c.get_text(" ", strip=True))
+                     for c in cells]
+            number = _row_number(texts, no_idx)
+            if number is None:
+                continue
+            values = [None] * 5
+            for k in range(5):
+                idx = run_start + k
+                if len(texts) > idx:
+                    values[k] = _speed_run_value(texts[idx])
+            out[str(number)] = values
+        if out:
+            return out
+    # フォールバック：1段見出しの平坦な表（馬名・5走前・
+    # 4走前が同じ見出し行にある形）。標準ビュー（3走前〜
+    # 前走のみ）を取り違えないよう、5走前と4走前の両方を
+    # 必須にする。
+    for table in soup.find_all("table"):
+        rows = table_rows(table)
+        if len(rows) < 3:
+            continue
+        for i, cells in enumerate(rows[:3]):
+            texts = [clean_text(c.get_text(" ", strip=True))
+                     for c in cells]
+            if not any("馬名" in t for t in texts) \
+                    or header_index(texts, "5走前") is None \
+                    or header_index(texts, "4走前") is None:
+                continue
+            no_idx = header_index(texts, "馬番")
+            col_at = {}
+            for label, pos in _SPEED_RECENT5:
+                idx = header_index(texts, label)
+                if idx is not None:
+                    col_at[pos] = idx
+            if len(col_at) < 3:
+                continue
+            out = {}
+            for row in rows[i + 1:]:
+                row_texts = [clean_text(c.get_text(" ", strip=True))
+                             for c in row]
+                number = _row_number(row_texts, no_idx)
+                if number is None:
+                    continue
+                values = [None] * 5
+                for pos, idx in col_at.items():
+                    if len(row_texts) > idx:
+                        values[pos] = _speed_run_value(
+                            row_texts[idx])
+                out[str(number)] = values
+            if out:
+                return out
+    return None
 
 
 def _row_number(texts: list[str], no_idx):
@@ -751,6 +874,244 @@ def parse_newspaper(html: str) -> dict | None:
         return None
     return {"columns": sorted({t for t in tipster_cols.values()}),
             "horses": horses}
+
+
+# ------------------------------------------------------------------
+# 新聞（API 経路）：PC 新聞ビューの印表は Riot.js が描画し、
+# 素の HTML には印が一切含まれない（実走#2：148KB・表7つ・
+# 印字形0）。実データはページの JS が呼ぶ2つの JSONP API：
+#   * api_get_pro_yoso_list_v2 … 予想家一覧＋各予想家の印
+#     （中央: {pc}/api/…、地方: {pc}/yoso/… と置き場が違う。
+#     どちらも公開ページの JS バンドルで実測して確定）
+#   * api_get_yoso_data … 本紙の印（yoso_shirushi、馬番つき）
+#     と本紙コメント。解釈の照合にも使う。
+# 印コードは 1=◎ 2=○ 3=▲ 4=△ 5=☆（ページ JS の
+# Icon_Honmei/Taikou/Kurosan/Osae/Hoshi 対応で確定）。
+# それ以外は無印として扱う（作らない）。
+# ------------------------------------------------------------------
+
+MARK_CODE_GLYPHS = {"1": "◎", "2": "○", "3": "▲", "4": "△",
+                    "5": "☆"}
+_NEWSPAPER_GOODS = ("no1_free", "no1_premium")
+
+
+def parse_jsonp(text: str):
+    """JSONP（cb({...})）または素の JSON → dict。
+    status が OK でなければ None。"""
+    if not text:
+        return None
+    body = text.strip()
+    m = re.match(r"^[A-Za-z_$][\w$]*\((.*)\)\s*;?$", body, re.S)
+    if m:
+        body = m.group(1)
+    try:
+        payload = json.loads(body)
+    except (ValueError, TypeError):
+        return None
+    if not isinstance(payload, dict):
+        return None
+    if payload.get("status") not in (None, "OK"):
+        return None
+    return payload
+
+
+def _mark_code_glyph(code):
+    if code is None:
+        return None
+    return MARK_CODE_GLYPHS.get(str(code).strip())
+
+
+def _normalize_mark_map(mark) -> dict:
+    """予想家1人分の mark を {キー(int): 印コード(str)} に
+    正規化する。実データの形は dict / list / JSON文字列 /
+    数字だけの文字列のいずれかがあり得るため全部受ける。"""
+    if mark is None:
+        return {}
+    if isinstance(mark, str):
+        body = mark.strip()
+        if not body:
+            return {}
+        try:
+            parsed = json.loads(body)
+        except (ValueError, TypeError):
+            parsed = None
+        if isinstance(parsed, (dict, list)):
+            return _normalize_mark_map(parsed)
+        if re.fullmatch(r"[0-9]+", body):
+            return {i: ch for i, ch in enumerate(body)}
+        return {}
+    if isinstance(mark, list):
+        return {i: v for i, v in enumerate(mark)
+                if v not in (None, "")}
+    if isinstance(mark, dict):
+        out: dict = {}
+        for key, value in mark.items():
+            try:
+                idx = int(str(key).strip())
+            except (TypeError, ValueError):
+                continue
+            if value not in (None, ""):
+                out[idx] = value
+        return out
+    return {}
+
+
+def _interpret_mark_map(norm: dict, roster: dict) -> dict:
+    """正規化した mark を {馬番: 印} に解釈する。
+
+    キーの意味は (a) 馬番そのもの、(b) 馬番順の0始まり位置、
+    (c) 馬番順の1始まり位置 の3通りがあり得る。キーが馬番と
+    して全て名簿に収まる場合は (a) を優先し、それ以外は
+    位置解釈で、キー範囲が収まる方を採る。どれにも収まら
+    なければ空（推測で埋めない）。
+    """
+    if not norm:
+        return {}
+    numbers = sorted(int(n) for n in roster)
+    if all(k in numbers for k in norm):
+        return {str(k): _mark_code_glyph(v)
+                for k, v in norm.items()
+                if _mark_code_glyph(v)}
+    for base in (0, 1):
+        if all(base <= k < base + len(numbers) for k in norm):
+            out: dict = {}
+            for k, v in norm.items():
+                glyph = _mark_code_glyph(v)
+                if glyph:
+                    out[str(numbers[k - base])] = glyph
+            return out
+    return {}
+
+
+def parse_pro_yoso_list(payload, roster: dict):
+    """プロ予想一覧 API → (予想家名の並び, {予想家: {馬番: 印}})。
+
+    対象は goods_kbn が no1_free / no1_premium の新聞予想家
+    （umai_sell は有料予想の別枠で、新聞の列ではない）。
+    名前は yosoka_name の <br> を除いたもの（保存形式の
+    列名：本紙・CP予想 などと一致する）。
+    """
+    data = (payload or {}).get("data") or {}
+    items = data.get("ary_item") or []
+    columns: list[str] = []
+    marks: dict[str, dict] = {}
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        if item.get("goods_kbn") not in _NEWSPAPER_GOODS:
+            continue
+        name = re.sub(r"<br\s*/?>", "",
+                      str(item.get("yosoka_name") or ""))
+        name = clean_text(name)
+        if not name:
+            continue
+        per = _interpret_mark_map(
+            _normalize_mark_map(item.get("mark")), roster)
+        if name not in columns:
+            columns.append(name)
+        if per:
+            marks.setdefault(name, {}).update(per)
+    return columns, marks
+
+
+def parse_yoso_data(payload):
+    """本紙 API → {馬番: 印}（yoso_shirushi、馬番明示）。
+
+    解釈の照合用であり、単独でも本紙の印として使える。
+    """
+    data = (payload or {}).get("data") or {}
+    raw = data.get("yoso_shirushi")
+    if isinstance(raw, str):
+        try:
+            raw = json.loads(raw) if raw.strip() else []
+        except ValueError:
+            raw = []
+    out: dict = {}
+    for entry in raw or []:
+        if not isinstance(entry, dict):
+            continue
+        number = entry.get("Umaban")
+        glyph = _mark_code_glyph(entry.get("MarkID"))
+        if number is None or not glyph:
+            continue
+        out[str(number)] = glyph
+    return out
+
+
+def choose_newspaper_marks(pro_columns, pro_marks, honshi_api):
+    """pro 一覧の解釈を本紙 API と照合し、最終的な
+    (列の並び, {予想家: {馬番: 印}}) を決める。
+
+    本紙については馬番明示の API が正なので、pro 一覧側の
+    本紙に API の印を馬ごとに上書き・補完する（API が
+    部分的な場合に pro 一覧側の印を消さないため、全置換は
+    しない）。pro 一覧に本紙が無い場合は API の本紙を補う。
+    """
+    columns = list(pro_columns)
+    marks = {name: dict(per) for name, per in pro_marks.items()}
+    if honshi_api:
+        if "本紙" in marks:
+            marks["本紙"].update(honshi_api)
+        else:
+            marks["本紙"] = dict(honshi_api)
+            if "本紙" not in columns:
+                columns.insert(0, "本紙")
+    return columns, marks
+
+
+def parse_oikiri(html: str) -> dict:
+    """新聞ページ内の調教表（OikiriTable）→ {馬番: 短評+評価}。
+
+    実ページ（2026-11-30 公開HTMLで確認）：データ行は
+    12セルで、[10] が短評（class Training_Critic、例：
+    好調子）、[11] が評価（class Rank_*、例：B）。保存形式の
+    chokyo は「動き平凡D」のように短評＋評価を連結した形。
+    1頭に複数行ある場合は先頭行（最新）を採る。
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    out: dict = {}
+    for table in soup.find_all("table"):
+        classes = table.get("class") or []
+        rows = table_rows(table)
+        if "OikiriTable" not in classes:
+            head_text = ""
+            if rows:
+                head_text = " ".join(
+                    clean_text(c.get_text(" ", strip=True))
+                    for c in rows[0])
+            if "調教タイム" not in head_text:
+                continue
+        for cells in rows[1:]:
+            texts = [clean_text(c.get_text(" ", strip=True))
+                     for c in cells]
+            number = None
+            for c in cells:
+                if "Umaban" in (c.get("class") or []):
+                    number = horse_number_cell(
+                        clean_text(c.get_text(" ", strip=True)))
+                    break
+            if number is None and len(texts) > 1:
+                number = horse_number_cell(texts[1])
+            if number is None or str(number) in out:
+                continue
+            critic = None
+            grade = None
+            for c in cells:
+                cls = c.get("class") or []
+                text = clean_text(c.get_text(" ", strip=True))
+                if "Training_Critic" in cls:
+                    critic = text or None
+                if any(x.startswith("Rank_") for x in cls) \
+                        and re.fullmatch(r"[A-E]", text):
+                    grade = text
+            if critic is None and len(texts) >= 2:
+                critic = texts[-2] or None
+            if grade is None and texts \
+                    and re.fullmatch(r"[A-E]", texts[-1]):
+                grade = texts[-1]
+            if critic:
+                out[str(number)] = critic + (grade or "")
+    return out
 
 
 # ------------------------------------------------------------------
@@ -2164,8 +2525,12 @@ def parse_race_head(html: str) -> dict:
 # ------------------------------------------------------------------
 # 各馬評価（horse-analysis：SP 版モーダルのデータ分析タブ）
 # 入口は SP 版出馬表の馬名リンク（modal/horse.html、horse_id
-# を含む）。PC 版モーダルは直接 HTTP で空シェルしか返らない
-# ことが既存記録にあるため、取得先は SP 版に固定する。
+# を含む）。モーダルは colorbox の Ajax 読み込みが本来の
+# 経路のため、取得には Ajax ヘッダを付ける。PC 版モーダルは
+# 直接 HTTP で空シェルしか返らないことが既存記録にあるため
+# 主経路は SP 版とし、PC 版は追加候補に留める。シェルしか
+# 返らない場合は、その資産一覧（スクリプト src 等）を
+# 失敗理由に残し、裏側の取得先を次回特定できるようにする。
 # ------------------------------------------------------------------
 
 def discover_modal_links(html: str, base_url: str = "") -> dict:
@@ -2201,19 +2566,12 @@ def discover_modal_links(html: str, base_url: str = "") -> dict:
     return out
 
 
-def describe_page_assets(html: str, label: str) -> None:
-    """NK_DEBUG=1 のとき、シェルしか返らないページの裏側を特定
-    するための構造診断（スクリプト src・インラインスクリプト内
-    の URL らしき文字列・リンク一覧）を出す。認証情報・個人
-    情報は含まない。"""
-    if not DEBUG:
-        return
+def _page_assets(html: str):
+    """ページの資産一覧（スクリプト src と、インライン
+    スクリプト内の URL らしき文字列）。認証情報は含まない。"""
     soup = BeautifulSoup(html, "html.parser")
-    debug(f"{label}: assets of {len(html)} bytes")
     srcs = [s.get("src") for s in soup.find_all("script")
             if s.get("src")]
-    for src in srcs[:20]:
-        debug(f"  script src: {src}")
     inline_urls = set()
     for s in soup.find_all("script"):
         if s.get("src"):
@@ -2225,7 +2583,32 @@ def describe_page_assets(html: str, label: str) -> None:
         inline_urls |= set(re.findall(
             r"[\"'](/[A-Za-z0-9._\-/]*(?:api|modal|horse)"
             r"[A-Za-z0-9._\-/]*(?:\?[^\"'\s<>]*)?)[\"']", body))
-    for u in sorted(inline_urls)[:20]:
+    return srcs, sorted(inline_urls)
+
+
+def page_asset_summary(html: str, limit: int = 420) -> str:
+    """シェル応答の資産を短い文字列にする（失敗理由に残し、
+    次回実走の collection-failures.json から裏側の取得先を
+    特定できるようにする）。"""
+    srcs, inline_urls = _page_assets(html)
+    parts = [f"src:{s}" for s in srcs[:8]]
+    parts += [f"url:{u}" for u in inline_urls[:8]]
+    return " ".join(parts)[:limit]
+
+
+def describe_page_assets(html: str, label: str) -> None:
+    """NK_DEBUG=1 のとき、シェルしか返らないページの裏側を特定
+    するための構造診断（スクリプト src・インラインスクリプト内
+    の URL らしき文字列・リンク一覧）を出す。認証情報・個人
+    情報は含まない。"""
+    if not DEBUG:
+        return
+    soup = BeautifulSoup(html, "html.parser")
+    debug(f"{label}: assets of {len(html)} bytes")
+    srcs, inline_urls = _page_assets(html)
+    for src in srcs[:20]:
+        debug(f"  script src: {src}")
+    for u in inline_urls[:20]:
         debug(f"  inline url: {u}")
     hrefs = [a.get("href") for a in soup.find_all("a", href=True)]
     for h in hrefs[:30]:
@@ -2369,14 +2752,81 @@ def track_from_code(race_id: str, circuit: str):
     return NAR_VENUES_KNOWN.get(code)
 
 
+class RateLimiter:
+    """スレッド間で共有する素朴な間隔制限（礼儀正しい範囲の
+    並列化用）。acquire のたびに次回開始時刻を interval ずつ
+    先へ送る。"""
+
+    def __init__(self, interval: float):
+        self.interval = interval
+        self._lock = threading.Lock()
+        self._next = 0.0
+
+    def acquire(self) -> None:
+        if self.interval <= 0:
+            return
+        with self._lock:
+            now = time.monotonic()
+            wait = max(0.0, self._next - now)
+            self._next = max(now, self._next) + self.interval
+        if wait:
+            time.sleep(wait)
+
+
+# ディスクキャッシュのうち、結果由来のものは「いつの対象日
+# 向けに取ったか（as_of）」で鮮度を判定する。血統・基本情報・
+# 母の産駒一覧は構造情報として鮮度を問わない。
+_DISK_STATIC_KINDS = ("ped", "horse", "mare")
+
+
+class HorseDiskCache:
+    """馬単位ページ（db.netkeiba）の永続キャッシュ。
+
+    置き場は <out-root>/_horse_cache/<種別>-<馬ID>.json。
+    ワークフローのコミット対象（git add rewrite/data/
+    nk_forward）の内側なので、日を跨いで自動で残る。
+    取得済みの馬は再取得しない（実走#2で19分/3レースの
+    主因だった逐次取得への対策）。
+    """
+
+    def __init__(self, root: Path):
+        self.root = root
+        root.mkdir(parents=True, exist_ok=True)
+
+    def _path(self, kind: str, hid: str) -> Path:
+        return self.root / f"{kind}-{hid}.json"
+
+    def get(self, kind: str, hid: str):
+        path = self._path(kind, hid)
+        if not path.is_file():
+            return None
+        try:
+            return json.loads(path.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            return None
+
+    def put(self, kind: str, hid: str, as_of: str,
+            value) -> None:
+        _atomic_write(self._path(kind, hid), {
+            "kind": kind, "horse_id": hid, "as_of": as_of,
+            "value": value})
+
+
 class DayCollector:
     def __init__(self, session, date: str, out_root: Path,
-                 delay: float, materials: tuple[str, ...]):
+                 delay: float, materials: tuple[str, ...],
+                 cache_dir: Path | None = None,
+                 workers: int = 1):
         self.session = session
         self.date = date
         self.out_root = out_root
         self.delay = delay
         self.materials = materials
+        self.disk_cache = HorseDiskCache(cache_dir) \
+            if cache_dir is not None else None
+        self.workers = max(1, workers)
+        self.rate_limiter = RateLimiter(0.35)
+        self.cache_stats = {"disk_hit": 0, "disk_store": 0}
         self.day_dir = out_root / date
         # circuit -> material -> {race_id: entry}
         self.store: dict[str, dict[str, dict]] = {
@@ -2413,6 +2863,12 @@ class DayCollector:
         if self.delay:
             time.sleep(self.delay)
         return fetch(self.session, url, **kw)
+
+    def get_full(self, url: str, **kw) -> tuple[str, str]:
+        """get の最終URLつき版（転送の切り分け用）。"""
+        if self.delay:
+            time.sleep(self.delay)
+        return fetch_full(self.session, url, **kw)
 
     # -- 1レース分 ----------------------------------------------
     def collect_race(self, race_id: str, circuit: str) -> None:
@@ -2453,7 +2909,8 @@ class DayCollector:
         if "speed" in self.materials:
             self._collect_speed(race_id, circuit, aq_id)
         if "newspaper" in self.materials:
-            self._collect_newspaper(race_id, circuit, aq_id, html)
+            self._collect_newspaper(race_id, circuit, aq_id, html,
+                                    roster)
         if "pace" in self.materials:
             self._collect_pace(race_id, circuit, aq_id, roster, html)
         if "pro" in self.materials:
@@ -2490,24 +2947,44 @@ class DayCollector:
                 main = _speed_table_parse(html, want_recent5=False)
             if main is None:
                 raise CollectError("speed parse empty")
-            # 近5走：まず同じページ内に表が同居していないか、
-            # 次にビュー切替リンク（属性・onclick 含む）を辿る。
-            # 2026-11-30 の実走では a タグのテキスト発見だけでは
-            # 辿れなかったため、発見手段を広げてある。切替 URL の
-            # 実パラメータは次回 NK_DEBUG のリンク一覧で確定する。
-            recent5 = _speed_table_parse(html, want_recent5=True)
+            # 近5走：切替先は mode=past（実ページで確定：
+            # PC/SP とも「近5走」リンクが
+            # ?race_id=…&type=shutuba&mode=past を指す）。
+            # 同じページ内に Past 表が同居していないか →
+            # ページ内の切替リンク → 明示候補URL の順に試す。
+            # 実走#1・#2の失敗は URL でなくパーサ側（2段見出し
+            # 未対応）が主因で、parse_speed_recent5 で対応済み。
+            recent5 = parse_speed_recent5(html)
             if recent5 is None:
+                from urllib.parse import urljoin
+                candidates: list[str] = []
                 link = discover_view_url(html, "近5走", "5走") \
                     or discover_link(html, "近5走", "5走")
                 if link:
-                    from urllib.parse import urljoin
-                    r5_url = urljoin(url, link)
+                    candidates.append(urljoin(url, link))
+                pc = PC_HOST[circuit]
+                if circuit == "jra":
+                    candidates.append(
+                        f"https://{sp}/?pid=speed&race_id={race_id}"
+                        "&type=shutuba&mode=past")
+                candidates.append(
+                    f"https://{pc}/race/speed.html?race_id={race_id}"
+                    "&type=shutuba&mode=past")
+                candidates.append(
+                    f"https://{sp}/race/speed.html?race_id={race_id}"
+                    "&type=shutuba&mode=past")
+                tried: set = set()
+                for r5_url in candidates:
+                    if r5_url in tried or r5_url == url:
+                        continue
+                    tried.add(r5_url)
                     try:
                         r5_html = self.get(r5_url)
-                        recent5 = _speed_table_parse(
-                            r5_html, want_recent5=True)
                     except CollectError:
-                        recent5 = None
+                        continue
+                    recent5 = parse_speed_recent5(r5_html)
+                    if recent5 is not None:
+                        break
             for number, entry in main.items():
                 entry["nk_recent5"] = (recent5 or {}).get(number)
             if recent5 is None:
@@ -2518,13 +2995,47 @@ class DayCollector:
         except CollectError as exc:
             self.fail(circuit, race_id, aq_id, "speed", str(exc))
 
-    def _collect_newspaper(self, race_id, circuit, aq_id, shutuba_html):
+    def _collect_newspaper(self, race_id, circuit, aq_id,
+                           shutuba_html, roster):
         pc = PC_HOST[circuit]
         sp = SP_HOST[circuit]
-        # 候補を順に試す。2026-11-30 の実走では PC の素の URL が
-        # 104 bytes の短い本文を返したため、出馬表からの実リンク
-        # （rf つき）と SP 版も候補に入れ、各候補の失敗理由を
-        # 全部残す（どれが何を返したか次回ログで分かるように）。
+        errors: list[str] = []
+        # 1) API 経路（印の正）：PC 新聞ビューの印表は JS 描画で
+        # 素の HTML に印が無いため、ページが裏で呼ぶ JSONP API
+        # から取る。置き場は中央と地方で違う（実測で確定）。
+        if circuit == "jra":
+            pro_url = (f"https://{pc}/api/"
+                       "api_get_pro_yoso_list_v2.html"
+                       f"?race_id={race_id}")
+        else:
+            pro_url = (f"https://{pc}/yoso/"
+                       "api_get_pro_yoso_list_v2.html"
+                       f"?race_id={race_id}")
+        api_columns: list[str] = []
+        api_marks: dict = {}
+        try:
+            payload = parse_jsonp(self.get(pro_url, min_bytes=30))
+            if payload:
+                api_columns, api_marks = parse_pro_yoso_list(
+                    payload, roster)
+            else:
+                errors.append("pro list api: empty payload")
+        except CollectError as exc:
+            errors.append(f"pro list api: {exc}")
+        honshi: dict = {}
+        try:
+            payload = parse_jsonp(self.get(
+                f"https://{pc}/api/api_get_yoso_data.html"
+                f"?race_id={race_id}", min_bytes=30))
+            if payload:
+                honshi = parse_yoso_data(payload)
+        except CollectError as exc:
+            errors.append(f"yoso data api: {exc}")
+        columns, marks = choose_newspaper_marks(
+            api_columns, api_marks, honshi)
+        # 2) HTML 経路：調教（短評＋評価）は新聞ページ内の
+        # 調教表が正。旧パーサ（サーバー描画の印表用）は
+        # API で取れなかった列の補完として残す。
         candidates = [
             f"https://{pc}/race/newspaper.html?race_id={race_id}",
             f"https://{pc}/race/newspaper.html?race_id={race_id}"
@@ -2535,25 +3046,58 @@ class DayCollector:
         if link:
             from urllib.parse import urljoin
             candidates.append(urljoin(candidates[0], link))
-        errors: list[str] = []
+        chokyo: dict = {}
+        legacy = None
         seen: set = set()
         for url in candidates:
             if url in seen:
                 continue
             seen.add(url)
-            if self.delay:
-                time.sleep(self.delay)
             try:
-                result = fetch_and_parse(
-                    self.session, url,
-                    lambda h: parse_newspaper(h),
-                    f"newspaper {race_id}")
-                self.store[circuit]["newspaper"][race_id] = result
-                return
+                html = self.get(url)
             except CollectError as exc:
                 errors.append(f"{url} -> {exc}")
-        self.fail(circuit, race_id, aq_id, "newspaper",
-                  " | ".join(errors)[:600])
+                continue
+            if not chokyo:
+                chokyo = parse_oikiri(html)
+            if legacy is None:
+                try:
+                    legacy = parse_newspaper(html)
+                except Exception:  # noqa: BLE001 - 補完経路
+                    legacy = None
+            if chokyo and legacy:
+                break
+        if not marks and not legacy:
+            self.fail(circuit, race_id, aq_id, "newspaper",
+                      " | ".join(errors)[:600] or "no marks found")
+            return
+        legacy_horses = (legacy or {}).get("horses") or {}
+        if legacy:
+            for name in (legacy.get("columns") or []):
+                if name not in columns:
+                    columns.append(name)
+            for number, entry in legacy_horses.items():
+                for name, glyph in (entry.get("marks")
+                                    or {}).items():
+                    marks.setdefault(name, {}) \
+                        .setdefault(number, glyph)
+        horses: dict = {}
+        for number in roster:
+            per_marks = {}
+            for name in columns:
+                glyph = (marks.get(name) or {}).get(number)
+                if glyph:
+                    per_marks[name] = glyph
+            leg = legacy_horses.get(number) or {}
+            horses[number] = {
+                "name": (roster.get(number) or {}).get("name")
+                or leg.get("name"),
+                "marks": per_marks,
+                "chokyo": chokyo.get(number) or leg.get("chokyo"),
+                "rating": leg.get("rating"),
+            }
+        self.store[circuit]["newspaper"][race_id] = {
+            "columns": columns, "horses": horses}
 
     def _collect_pace(self, race_id, circuit, aq_id, roster,
                       shutuba_html):
@@ -2595,38 +3139,94 @@ class DayCollector:
                 last_error = "pace page parsed but no positions"
         self.fail(circuit, race_id, aq_id, "pace", last_error)
 
+    def _pro_detail_candidates(self, race_id, circuit, pc,
+                                 yosoka_id):
+        """プロ予想詳細の候補URL（発見分→直接指定の順）。
+
+        詳細URLの形式自体は正しい（未ログインではプレミアム
+        案内へ 302 する実在ページ）。ただし実走#2では、中央は
+        案内ページ、地方の馬場適正は一覧ページが返った。
+        一覧ページ（mark_list 等）から実際の詳細リンクを
+        発見できればそれを最優先にし、最終URLを失敗理由に
+        残して転送の切り分けができるようにする。
+        """
+        from urllib.parse import urljoin
+        candidates: list[str] = []
+        list_urls = [
+            f"https://{pc}/yoso/mark_list.html?race_id={race_id}",
+            f"https://{pc}/yoso/yoso_pro_opinion_list.html"
+            f"?race_id={race_id}",
+        ]
+        for list_url in list_urls:
+            try:
+                html = self.get(list_url)
+            except CollectError:
+                continue
+            soup = BeautifulSoup(html, "html.parser")
+            for a in soup.find_all("a", href=True):
+                href = a["href"]
+                if "yoso_pro_opinion_detail" in href \
+                        and f"yosoka_id={yosoka_id}" in href:
+                    candidates.append(urljoin(list_url, href))
+                    break
+            if candidates:
+                break
+        candidates.append(
+            f"https://{pc}/yoso/yoso_pro_opinion_detail.html"
+            f"?race_id={race_id}&yosoka_id={yosoka_id}")
+        return candidates
+
     def _collect_pro(self, race_id, circuit, aq_id, roster):
         pc = PC_HOST[circuit]
         collected: dict[str, dict] = {}
         for yosoka_id, key in ((19, "maria"), (20, "baba")):
-            url = (f"https://{pc}/yoso/yoso_pro_opinion_detail.html"
-                   f"?race_id={race_id}&yosoka_id={yosoka_id}")
-            if self.delay:
-                time.sleep(self.delay)
-            try:
-                values = fetch_and_parse(
-                    self.session, url,
-                    lambda h: parse_pro_opinion(h, roster),
-                    f"pro {key} {race_id}")
-                collected[key] = values
-            except CollectError as exc:
-                # 形式の特定材料を残す：ページの素性と、先頭の
-                # 馬名・「指数」の出現文脈（公開情報のみ）。
-                detail = str(exc)
+            values = None
+            last_facts = ""
+            last_final = ""
+            landed_list = False
+            for url in self._pro_detail_candidates(
+                    race_id, circuit, pc, yosoka_id):
                 try:
-                    html = self.get(url)
-                    names = [e.get("name") for e in
-                             list(roster.values())[:2] if e]
-                    snippets = context_snippets(
-                        html, names + ["指数", "適正", "マリア"])
-                    detail += (" [facts: "
-                               + facts_str(page_facts(html))
-                               + " | context: "
+                    html, final_url = self.get_full(url)
+                except CollectError as exc:
+                    last_facts = str(exc)
+                    continue
+                last_final = final_url
+                facts = page_facts(html)
+                last_facts = facts_str(facts)
+                title = facts.get("title") or ""
+                if "一覧" in title or facts.get("guideLike"):
+                    landed_list = True
+                try:
+                    values = parse_pro_opinion(html, roster)
+                except Exception:  # noqa: BLE001 - 失敗として記録
+                    values = None
+                if values:
+                    break
+            if values:
+                collected[key] = values
+                continue
+            detail = f"parse empty: pro {key} [{last_facts}]"
+            if last_final:
+                detail += f" final={last_final[:150]}"
+            if landed_list:
+                detail += (" （詳細が開けず一覧/案内へ転送："
+                           "未公開か経路違い）")
+            try:
+                names = [e.get("name") for e in
+                         list(roster.values())[:2] if e]
+                html = self.get(
+                    f"https://{pc}/yoso/yoso_pro_opinion_detail.html"
+                    f"?race_id={race_id}&yosoka_id={yosoka_id}")
+                snippets = context_snippets(
+                    html, names + ["指数", "適正", "マリア"])
+                if snippets:
+                    detail += (" [context: "
                                + " // ".join(snippets) + "]")
-                except CollectError:
-                    pass
-                self.fail(circuit, race_id, aq_id, f"pro-{key}",
-                          detail[:700])
+            except CollectError:
+                pass
+            self.fail(circuit, race_id, aq_id, f"pro-{key}",
+                      detail[:700])
         if collected:
             self.store[circuit]["pro"][race_id] = {
                 "maria": collected.get("maria", {}),
@@ -2782,6 +3382,8 @@ class DayCollector:
         absent: dict = {}
         missing: list[str] = []
         shell_seen = False
+        shell_summary = ""
+        pc = PC_HOST[circuit]
         for number in sorted(roster, key=lambda n: int(n)):
             name = (roster.get(number) or {}).get("name")
             hid = (links.get(number) or (None, None))[0] \
@@ -2792,6 +3394,9 @@ class DayCollector:
             if hid:
                 candidates.append(
                     f"https://{sp}/race/modal/horse.html"
+                    f"?race_id={race_id}&horse_id={hid}")
+                candidates.append(
+                    f"https://{pc}/race/modal/horse.html"
                     f"?race_id={race_id}&horse_id={hid}")
             entry = None
             reason = None
@@ -2810,7 +3415,12 @@ class DayCollector:
                         continue
                     tried.add(variant)
                     try:
-                        mhtml = self.get(variant)
+                        # モーダルは colorbox の Ajax 読み込みが
+                        # 本来の経路。Ajax ヘッダつきで取る。
+                        mhtml = self.get(
+                            variant, headers={
+                                "X-Requested-With":
+                                    "XMLHttpRequest"})
                     except CollectError:
                         continue
                     entry = parse_horse_analysis(mhtml, name)
@@ -2822,6 +3432,9 @@ class DayCollector:
                     if len(mhtml) < 3000 or \
                             "総合評価" not in mhtml:
                         shell_seen = True
+                        if not shell_summary:
+                            shell_summary = page_asset_summary(
+                                mhtml)
                         describe_page_assets(
                             mhtml, f"modal {race_id}/{number}")
                 if entry is not None or reason:
@@ -2841,6 +3454,8 @@ class DayCollector:
             reason = "モーダルから評価が読めなかった" \
                 + ("（シェル応答あり）" if shell_seen else "") \
                 + f": 馬番 {','.join(missing)}"
+            if shell_summary:
+                reason += f" [shell assets: {shell_summary}]"
             self.fail(circuit, race_id, aq_id, "analysis", reason)
         elif not horses and not absent:
             self.fail(circuit, race_id, aq_id, "analysis",
@@ -2848,14 +3463,49 @@ class DayCollector:
                       "（SP出馬表にリンクなし・候補URLも不発）")
 
     # -- db.netkeiba（血統・過去走） ------------------------------
-    def _get_db(self, kind: str, hid: str, parser, cache_kind=None):
-        """db ページの取得＋パース（ラン内キャッシュ、失敗は
-        1回だけ再取得）。戻り値はパース結果、失敗は None で
-        db_failed に記録する。同じページを別のパーサで読む
-        場合は cache_kind でキャッシュを分ける。"""
-        key = (cache_kind or kind, hid)
+    def _disk_fresh(self, kind: str, entry) -> bool:
+        """ディスクキャッシュの鮮度：構造情報は常時可。
+        結果由来は、対象日以降の取得分（as_of >= 対象日）
+        だけを使う（それより古い分は、その間の出走が
+        欠けるため取り直す）。"""
+        if kind in _DISK_STATIC_KINDS:
+            return True
+        as_of = (entry or {}).get("as_of") or ""
+        return as_of >= self.date
+
+    def _cached_db(self, key):
+        """(あれば True, 値) をメモリ→ディスクの順で探す。"""
         if key in self.db_cache:
-            return self.db_cache[key]
+            return True, self.db_cache[key]
+        if self.disk_cache is not None:
+            entry = self.disk_cache.get(key[0], key[1])
+            if entry is not None \
+                    and self._disk_fresh(key[0], entry) \
+                    and "value" in entry:
+                self.db_cache[key] = entry["value"]
+                self.cache_stats["disk_hit"] += 1
+                return True, entry["value"]
+        return False, None
+
+    def _store_db(self, key, result) -> None:
+        """取得結果をメモリとディスクへ（失敗 None は
+        ディスクに残さない：次回取り直せるように）。"""
+        self.db_cache[key] = result
+        if result is None:
+            self.db_failed.add(key)
+        elif self.disk_cache is not None:
+            self.disk_cache.put(key[0], key[1], self.date, result)
+            self.cache_stats["disk_store"] += 1
+
+    def _get_db(self, kind: str, hid: str, parser, cache_kind=None):
+        """db ページの取得＋パース（メモリ→ディスク→取得、
+        失敗は1回だけ再取得）。戻り値はパース結果、失敗は
+        None で db_failed に記録する。同じページを別の
+        パーサで読む場合は cache_kind でキャッシュを分ける。"""
+        key = (cache_kind or kind, hid)
+        found, value = self._cached_db(key)
+        if found:
+            return value
         url = DB_URLS[kind].format(id=hid)
         result = None
         for _attempt in range(2):
@@ -2865,10 +3515,77 @@ class DayCollector:
                 continue
             result = parser(html)
             break
-        if result is None:
-            self.db_failed.add(key)
-        self.db_cache[key] = result
+        self._store_db(key, result)
         return result
+
+    def _clone_session(self) -> requests.Session:
+        """並列取得用のセッション複製（Cookie と UA を引き継ぐ。
+        共有状態の変更はメインスレッドだけが行う）。"""
+        s = requests.Session()
+        s.headers.update({"User-Agent": UA})
+        try:
+            s.cookies.update(self.session.cookies)
+        except Exception:  # noqa: BLE001 - 複製失敗時は素のまま
+            pass
+        return s
+
+    def _prefetch_db(self, jobs) -> None:
+        """db ページ群を並列に先取りする。
+
+        jobs は (kind, hid, parser, cache_kind) の列。取得と
+        パースはワーカーで行い、キャッシュへの合流はメイン
+        スレッドだけが行う（競合させない）。間隔制限つき。
+        workers<=1 のときは何もしない（逐次経路に任せる）。
+        """
+        if self.workers <= 1:
+            return
+        pending: list = []
+        seen: set = set()
+        for kind, hid, parser, cache_kind in jobs:
+            if not hid:
+                continue
+            key = (cache_kind or kind, hid)
+            if key in seen:
+                continue
+            seen.add(key)
+            found, _ = self._cached_db(key)
+            if not found:
+                pending.append((kind, hid, parser, cache_kind))
+        if not pending:
+            return
+
+        local = threading.local()
+
+        def run(job):
+            kind, hid, parser, _ck = job
+            if not hasattr(local, "session"):
+                local.session = self._clone_session()
+            session = local.session
+            url = DB_URLS[kind].format(id=hid)
+            result = None
+            for _attempt in range(2):
+                self.rate_limiter.acquire()
+                try:
+                    html = fetch(session, url, min_bytes=100)
+                except CollectError:
+                    continue
+                try:
+                    result = parser(html)
+                except Exception:  # noqa: BLE001 - 失敗として合流
+                    result = None
+                break
+            return job, result
+
+        done = 0
+        with ThreadPoolExecutor(
+                max_workers=self.workers) as pool:
+            for job, result in pool.map(run, pending):
+                kind, hid, _parser, cache_kind = job
+                self._store_db((cache_kind or kind, hid), result)
+                if result is not None:
+                    done += 1
+        log(f"prefetch: {len(pending)} db pages "
+            f"({done} ok, workers={self.workers})")
 
     def _horse_runs(self, hid: str):
         """馬の全過去走（対象日より前、当日分は除く）。
@@ -2917,11 +3634,55 @@ class DayCollector:
         ids = self.horse_ids.get(race_id, {})
         rich = parse_shutuba_rich(shutuba_html)
         head = parse_race_head(shutuba_html)
+        # 馬ページの先取り（並列＋ディスクキャッシュ）。波は
+        # 依存順：(1) 過去走・血統・基本、(2) 母の産駒一覧、
+        # (3) 兄弟の成績要約・基本。以後の _get_db は
+        # キャッシュから即返る。
+        hids = [h for h in ids.values() if h]
+        if hids:
+            wave1: list = []
+            for hid in hids:
+                wave1.append(("result", hid,
+                              parse_db_result_runs, "result-runs"))
+                if "profiles" in self.materials:
+                    wave1.append(("ped", hid, parse_db_ped, None))
+                    wave1.append(("horse", hid, parse_db_prof,
+                                  None))
+            self._prefetch_db(wave1)
+            if "profiles" in self.materials:
+                dams: list[str] = []
+                for hid in hids:
+                    ped = self.db_cache.get(("ped", hid)) or {}
+                    dam = ped.get("dam_id")
+                    if dam and dam not in dams:
+                        dams.append(dam)
+                self._prefetch_db(
+                    [("mare", dam, parse_db_mare, None)
+                     for dam in dams])
+                wave3: list = []
+                for dam in dams:
+                    offspring = self.db_cache.get(
+                        ("mare", dam)) or []
+                    for off in offspring:
+                        sid = (off or {}).get("id")
+                        if not sid:
+                            continue
+                        wave3.append(("result", sid,
+                                      parse_db_results_summary,
+                                      "result-summary"))
+                        wave3.append(("horse", sid,
+                                      parse_db_prof, None))
+                self._prefetch_db(wave3)
         runners = []
         debut: list[str] = []
         details_missing: list[str] = []
         profiles_missing: list[str] = []
-        for number in sorted(roster, key=lambda n: int(n)):
+        total_horses = len(roster)
+        for done_count, number in enumerate(
+                sorted(roster, key=lambda n: int(n)), 1):
+            if done_count % 6 == 0 or done_count == total_horses:
+                log(f"{aq_id}: horse pages "
+                    f"{done_count}/{total_horses}")
             info = roster[number]
             name = info.get("name")
             hid = ids.get(number)
@@ -3540,6 +4301,13 @@ def main() -> int:
     parser.add_argument("--threshold", type=float, default=0.90)
     parser.add_argument("--no-gate", action="store_true",
                         help="充足率ゲートで exit 1 にしない")
+    parser.add_argument("--workers", type=int, default=3,
+                        help="馬ページ並列取得の同時数（既定3）")
+    parser.add_argument("--horse-cache-dir",
+                        help="馬ページの永続キャッシュ置き場"
+                             "（既定 <out-root>/_horse_cache）")
+    parser.add_argument("--no-horse-cache", action="store_true",
+                        help="馬ページの永続キャッシュを使わない")
     args = parser.parse_args()
     materials = tuple(m.strip() for m in args.materials.split(",")
                       if m.strip() in ALL_MATERIALS)
@@ -3558,15 +4326,27 @@ def main() -> int:
         f"(jra={sum(1 for _, c in targets if c == 'jra')}, "
         f"nar={sum(1 for _, c in targets if c == 'nar')})")
 
+    cache_dir = None
+    if not args.no_horse_cache:
+        cache_dir = Path(args.horse_cache_dir) \
+            if args.horse_cache_dir \
+            else Path(args.out_root) / "_horse_cache"
     collector = DayCollector(session, args.date,
                              Path(args.out_root), args.delay_sec,
-                             materials)
-    for race_id, circuit in targets:
+                             materials, cache_dir=cache_dir,
+                             workers=args.workers)
+    total = len(targets)
+    for idx, (race_id, circuit) in enumerate(targets, 1):
+        started = time.monotonic()
         try:
             collector.collect_race(race_id, circuit)
         except Exception as exc:  # noqa: BLE001 - 1レースの異常で全体を止めない
             collector.fail(circuit, race_id, race_id, "race",
                            f"unexpected: {type(exc).__name__}: {exc}")
+        log(f"[{idx}/{total}] {race_id} done in "
+            f"{time.monotonic() - started:.0f}s "
+            f"(failures so far: {len(collector.failures)}, "
+            f"db disk hits: {collector.cache_stats['disk_hit']})")
     for circuit in ("jra", "nar"):
         collector.write_finals(circuit)
     day_dir = Path(args.out_root) / args.date
@@ -3589,7 +4369,10 @@ def main() -> int:
             f"(rate {failure['rate']})")
     log(f"summary: races={len(collector.targets)} "
         f"collection_failures={len(collector.failures)} "
-        f"gate_failures={len(failures)}")
+        f"gate_failures={len(failures)} "
+        f"db_cache(disk_hit={collector.cache_stats['disk_hit']}, "
+        f"disk_store={collector.cache_stats['disk_store']}, "
+        f"memory={len(collector.db_cache)})")
     if failures and not args.no_gate:
         log("RESULT: FAIL (coverage gate)")
         return 1
