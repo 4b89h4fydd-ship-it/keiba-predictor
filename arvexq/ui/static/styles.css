@@ -58,3 +58,12 @@ a.jushoshiki-chip:active{background:#f5f5f5}
 .jushoshiki-sel{padding:0 4px 10px}
 .jushoshiki-reason{color:#444444;font-size:13px;line-height:1.5;margin-top:1px}
 p.jushoshiki-none{color:#666666;padding:8px 0;margin:0}
+/* WIN5 honsen (main line) section above the curated selections:
+   a plain heading and the combination line, same white/thin
+   treatment as the rest of the screen. */
+.jushoshiki-honsen-title{font-size:15px;margin:14px 0 2px}
+p.jushoshiki-honsen-combo{font-weight:600;font-size:15px;margin:0 0 6px;padding:0 4px}
+/* Forecast mark beside a WIN5 runner's name, in the racecard
+   mark column's treatment (bold, slightly larger).  Only runners
+   that carry a mark in the data file get the span. */
+.jushoshiki-mark{font-weight:700;font-size:17px;margin-right:2px}
