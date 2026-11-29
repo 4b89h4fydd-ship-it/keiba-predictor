@@ -1,52 +1,52 @@
 {
   "version": "arvexq-empirical-ticket-hit-v1",
   "modelVersion": "arvexq-rewrite-v3-v9b",
-  "asOfDate": "2026-11-29",
+  "asOfDate": "2026-11-30",
   "definition": "one main-ticket item wins if any pre-off combination hit",
   "minimumSample": 30,
   "minimumObservedHitRate": 0.8,
   "minimumWilsonLower95": 0.65,
-  "totalVerifiedRaces": 1235,
+  "totalVerifiedRaces": 1277,
   "buckets": {
     "ワイド|6": {
       "kind": "ワイド",
       "points": 6,
-      "sample": 1128,
-      "wins": 848,
-      "hitRate": 0.751773,
-      "wilsonLower95": 0.725737,
+      "sample": 1163,
+      "wins": 877,
+      "hitRate": 0.754084,
+      "wilsonLower95": 0.728525,
       "qualified": false,
       "bySegment": {
         "jra_flat": {
-          "sample": 163,
-          "wins": 103,
-          "hitRate": 0.631902
+          "sample": 179,
+          "wins": 114,
+          "hitRate": 0.636872
         },
         "nar": {
-          "sample": 965,
-          "wins": 745,
-          "hitRate": 0.772021
+          "sample": 984,
+          "wins": 763,
+          "hitRate": 0.775407
         }
       }
     },
     "ワイド|5": {
       "kind": "ワイド",
       "points": 5,
-      "sample": 105,
-      "wins": 71,
-      "hitRate": 0.67619,
-      "wilsonLower95": 0.581842,
+      "sample": 112,
+      "wins": 76,
+      "hitRate": 0.678571,
+      "wilsonLower95": 0.587396,
       "qualified": false,
       "bySegment": {
         "jra_flat": {
-          "sample": 22,
-          "wins": 8,
-          "hitRate": 0.363636
+          "sample": 24,
+          "wins": 9,
+          "hitRate": 0.375
         },
         "nar": {
-          "sample": 83,
-          "wins": 63,
-          "hitRate": 0.759036
+          "sample": 88,
+          "wins": 67,
+          "hitRate": 0.761364
         }
       }
     },
