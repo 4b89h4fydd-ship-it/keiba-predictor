@@ -2,7 +2,7 @@
  "version": "nk-materials-v14",
  "date": "2026-11-30",
  "source": "netkeiba-forward-collection",
- "generatedAt": "2026-11-30T01:09:59+09:00",
+ "generatedAt": "2026-11-30T02:01:19+09:00",
  "fieldCoverage": {
   "horses": 22,
   "speed": 21,
@@ -12,17 +12,17 @@
   "press": 0,
   "sireCourse": 0,
   "siblings": 0,
-  "pace": 0,
+  "pace": 22,
   "styleClass": 0,
   "stretch": 0,
-  "mariaIndex": 20,
+  "mariaIndex": 22,
   "babaIndex": 0,
   "firstCorner": 0,
   "nkFormDev": 0,
   "nkAiScore": 0,
   "oddsDrift": 0,
   "oddsWpGap": 0,
-  "oddsForecast": 0,
+  "oddsForecast": 22,
   "horseAnalysis": 0,
   "grade": 0,
   "commentText": 0,
@@ -45,7 +45,6 @@
   "press",
   "sireCourse",
   "siblings",
-  "pace",
   "styleClass",
   "stretch",
   "babaIndex",
@@ -54,7 +53,6 @@
   "nkAiScore",
   "oddsDrift",
   "oddsWpGap",
-  "oddsForecast",
   "horseAnalysis",
   "grade",
   "commentText",
@@ -71,10 +69,7 @@
   "speedBias"
  ],
  "zeroCoverageExplained": {
-  "styleClass": "no pace forecast supplied to this build (the style / stretch values ride the pace-forecast file)",
-  "stretch": "no pace forecast supplied to this build (the style / stretch values ride the pace-forecast file)",
   "nkAiScore": "master-course-only source, outside the current plan; never produced",
-  "oddsDrift": "single odds snapshot: drift needs a first and a last point",
   "pressRating": "no JRA races in this build: NAR newspapers carry no rating column"
  },
  "zeroCoverageUnexplained": [
@@ -84,12 +79,13 @@
   "press",
   "sireCourse",
   "siblings",
-  "pace",
+  "styleClass",
+  "stretch",
   "babaIndex",
   "firstCorner",
   "nkFormDev",
+  "oddsDrift",
   "oddsWpGap",
-  "oddsForecast",
   "horseAnalysis",
   "grade",
   "commentText",
@@ -119,23 +115,34 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 5,
+       "pct": 0.4167
+      }
+     },
+     "mariaIndex": 46.16,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 8.6
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
      "styleClass": null,
      "stretch": null,
-     "mariaIndex": null,
      "babaIndex": null
     },
     "2": {
@@ -149,17 +156,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 4,
+       "pct": 0.3333
+      }
+     },
      "mariaIndex": 53.46,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 2.7
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -179,17 +197,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 2,
+       "pct": 0.1667
+      }
+     },
      "mariaIndex": 65.68,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 6.1
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -209,17 +238,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 9,
+       "pct": 0.75
+      }
+     },
      "mariaIndex": 48.85,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 17.8
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -239,17 +279,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 3,
+       "pct": 0.25
+      }
+     },
      "mariaIndex": 57.35,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 6.6
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -269,17 +320,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 7,
+       "pct": 0.5833
+      }
+     },
      "mariaIndex": 50.98,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 21.1
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -299,17 +361,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 8,
+       "pct": 0.6667
+      }
+     },
      "mariaIndex": 46.84,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 18.5
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -329,17 +402,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 6,
+       "pct": 0.5
+      }
+     },
      "mariaIndex": 50.47,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 31.3
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -359,17 +443,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 12,
+       "pct": 1.0
+      }
+     },
      "mariaIndex": 41.05,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 55.1
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -389,23 +484,34 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 1,
+       "pct": 0.0833
+      }
+     },
+     "mariaIndex": 68.6,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 4.3
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
      "styleClass": null,
      "stretch": null,
-     "mariaIndex": null,
      "babaIndex": null
     },
     "11": {
@@ -419,17 +525,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 10,
+       "pct": 0.8333
+      }
+     },
      "mariaIndex": 34.55,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 723.1
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -449,17 +566,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 11,
+       "pct": 0.9167
+      }
+     },
      "mariaIndex": 36.0,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 345.4
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -670,7 +798,7 @@
     },
     "_note": "netkeiba_direct_collect"
    },
-   "paceLabel": null,
+   "paceLabel": "H",
    "firstCornerMeters": null
   },
   "nar-2026-11-30-金沢-01": {
@@ -687,17 +815,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 9,
+       "pct": 0.9
+      }
+     },
      "mariaIndex": 49.28,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 42.2
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -717,17 +856,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 7,
+       "pct": 0.7
+      }
+     },
      "mariaIndex": 61.08,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 7.6
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -747,17 +897,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 6,
+       "pct": 0.6
+      }
+     },
      "mariaIndex": 51.03,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 40.7
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -777,17 +938,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 2,
+       "pct": 0.2
+      }
+     },
      "mariaIndex": 62.98,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 1.9
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -807,17 +979,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 10,
+       "pct": 1.0
+      }
+     },
      "mariaIndex": 42.86,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 9.9
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -837,17 +1020,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 3,
+       "pct": 0.3
+      }
+     },
      "mariaIndex": 47.62,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 13.4
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -867,17 +1061,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 8,
+       "pct": 0.8
+      }
+     },
      "mariaIndex": 35.17,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 48.6
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -897,17 +1102,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 4,
+       "pct": 0.4
+      }
+     },
      "mariaIndex": 54.32,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 24.0
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -927,17 +1143,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 5,
+       "pct": 0.5
+      }
+     },
      "mariaIndex": 33.65,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 48.3
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -957,17 +1184,28 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "corner4": {
+       "rank": 1,
+       "pct": 0.1
+      }
+     },
      "mariaIndex": 62.02,
+     "odds": {
+      "publishWin": null,
+      "finalWin": null,
+      "placeLow": null,
+      "placeHigh": null,
+      "forecastWin": 3.7
+     },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -1146,7 +1384,7 @@
     },
     "_note": "netkeiba_direct_collect"
    },
-   "paceLabel": null,
+   "paceLabel": "H",
    "firstCornerMeters": null
   }
  }

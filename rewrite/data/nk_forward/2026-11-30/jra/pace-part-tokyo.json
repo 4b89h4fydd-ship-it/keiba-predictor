@@ -1,0 +1,186 @@
+{
+ "date": "2026-11-30",
+ "material": "pace forecast",
+ "venue": "東京",
+ "races": {
+  "202605050912": {
+   "pace_ai": "S",
+   "positions_groups": {
+    "start": [
+     [
+      4
+     ],
+     [
+      3,
+      17,
+      9
+     ],
+     [
+      10,
+      14,
+      16,
+      8,
+      2,
+      7,
+      1,
+      15,
+      12,
+      5,
+      13,
+      11,
+      18,
+      6
+     ]
+    ],
+    "c3": [
+     [
+      4
+     ],
+     [
+      3,
+      17,
+      9,
+      10
+     ],
+     [
+      14,
+      16,
+      8,
+      2
+     ],
+     [
+      7,
+      1,
+      15,
+      12,
+      5,
+      13,
+      11,
+      18,
+      6
+     ]
+    ],
+    "c4": [
+     [
+      4,
+      3,
+      17,
+      9
+     ],
+     [
+      8,
+      2,
+      7,
+      10
+     ],
+     [
+      1,
+      15,
+      12,
+      5
+     ],
+     [
+      13,
+      11,
+      14,
+      16,
+      18,
+      6
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "ピエドゥラパン",
+     "stretch": null,
+     "style_class": null
+    },
+    "2": {
+     "name": "ヤマニンアレシス",
+     "stretch": null,
+     "style_class": null
+    },
+    "3": {
+     "name": "ワディアルリヤハ",
+     "stretch": null,
+     "style_class": null
+    },
+    "4": {
+     "name": "ラヴノー",
+     "stretch": null,
+     "style_class": null
+    },
+    "5": {
+     "name": "シャンクス",
+     "stretch": null,
+     "style_class": null
+    },
+    "6": {
+     "name": "ホットゥトロット",
+     "stretch": null,
+     "style_class": null
+    },
+    "7": {
+     "name": "ルクスアドラー",
+     "stretch": null,
+     "style_class": null
+    },
+    "8": {
+     "name": "ペールノエル",
+     "stretch": null,
+     "style_class": null
+    },
+    "9": {
+     "name": "カフェラバー",
+     "stretch": null,
+     "style_class": null
+    },
+    "10": {
+     "name": "ペプチドドリーム",
+     "stretch": null,
+     "style_class": null
+    },
+    "11": {
+     "name": "ユキノグラス",
+     "stretch": null,
+     "style_class": null
+    },
+    "12": {
+     "name": "カズノダイジョウ",
+     "stretch": null,
+     "style_class": null
+    },
+    "13": {
+     "name": "ホウオウギンガ",
+     "stretch": null,
+     "style_class": null
+    },
+    "14": {
+     "name": "ディーズメンフィス",
+     "stretch": null,
+     "style_class": null
+    },
+    "15": {
+     "name": "クレセントウイング",
+     "stretch": null,
+     "style_class": null
+    },
+    "16": {
+     "name": "ベルヴィヴァン",
+     "stretch": null,
+     "style_class": null
+    },
+    "17": {
+     "name": "テキサスツイスター",
+     "stretch": null,
+     "style_class": null
+    },
+    "18": {
+     "name": "カップッチョ",
+     "stretch": null,
+     "style_class": null
+    }
+   }
+  }
+ }
+}

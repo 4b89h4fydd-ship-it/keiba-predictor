@@ -2,7 +2,7 @@
  "version": "nk-materials-v14",
  "date": "2026-11-30",
  "source": "netkeiba-forward-collection",
- "generatedAt": "2026-11-30T01:09:59+09:00",
+ "generatedAt": "2026-11-30T02:01:19+09:00",
  "fieldCoverage": {
   "horses": 18,
   "speed": 0,
@@ -12,7 +12,7 @@
   "press": 0,
   "sireCourse": 0,
   "siblings": 0,
-  "pace": 0,
+  "pace": 18,
   "styleClass": 0,
   "stretch": 0,
   "mariaIndex": 0,
@@ -46,7 +46,6 @@
   "press",
   "sireCourse",
   "siblings",
-  "pace",
   "styleClass",
   "stretch",
   "mariaIndex",
@@ -70,8 +69,6 @@
   "speedBias"
  ],
  "zeroCoverageExplained": {
-  "styleClass": "no pace forecast supplied to this build (the style / stretch values ride the pace-forecast file)",
-  "stretch": "no pace forecast supplied to this build (the style / stretch values ride the pace-forecast file)",
   "mariaIndex": "no pro-index file supplied to this build (the Maria / track-aptitude indices ride the pro-forecast opinion pages)",
   "babaIndex": "no pro-index file supplied to this build (the Maria / track-aptitude indices ride the pro-forecast opinion pages)",
   "nkAiScore": "master-course-only source, outside the current plan; never produced",
@@ -85,7 +82,8 @@
   "press",
   "sireCourse",
   "siblings",
-  "pace",
+  "styleClass",
+  "stretch",
   "firstCorner",
   "oddsForecast",
   "horseAnalysis",
@@ -117,19 +115,32 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 11,
+       "pct": 0.6111
+      },
+      "corner3": {
+       "rank": 11,
+       "pct": 0.6111
+      },
+      "corner4": {
+       "rank": 9,
+       "pct": 0.5
+      }
+     },
      "nkFormDev": 53.0,
      "nkAiScore": null,
      "odds": {
-      "publishWin": 10.2,
-      "finalWin": 10.2,
-      "placeLow": 3.8,
+      "publishWin": 10.0,
+      "finalWin": 10.0,
+      "placeLow": 3.9,
       "placeHigh": 5.3
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "grade": null,
@@ -152,6 +163,20 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 9,
+       "pct": 0.5
+      },
+      "corner3": {
+       "rank": 9,
+       "pct": 0.5
+      },
+      "corner4": {
+       "rank": 6,
+       "pct": 0.3333
+      }
+     },
      "nkFormDev": 56.0,
      "nkAiScore": null,
      "odds": {
@@ -164,7 +189,6 @@
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "grade": null,
@@ -187,6 +211,20 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 2,
+       "pct": 0.1111
+      },
+      "corner3": {
+       "rank": 2,
+       "pct": 0.1111
+      },
+      "corner4": {
+       "rank": 2,
+       "pct": 0.1111
+      }
+     },
      "nkFormDev": 56.0,
      "nkAiScore": null,
      "odds": {
@@ -199,7 +237,6 @@
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "grade": null,
@@ -222,17 +259,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 1,
+       "pct": 0.0556
+      },
+      "corner3": {
+       "rank": 1,
+       "pct": 0.0556
+      },
+      "corner4": {
+       "rank": 1,
+       "pct": 0.0556
+      }
+     },
      "odds": {
-      "publishWin": 13.7,
-      "finalWin": 13.7,
+      "publishWin": 13.2,
+      "finalWin": 13.2,
       "placeLow": 3.6,
-      "placeHigh": 5.0
+      "placeHigh": 4.9
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -257,17 +307,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 14,
+       "pct": 0.7778
+      },
+      "corner3": {
+       "rank": 14,
+       "pct": 0.7778
+      },
+      "corner4": {
+       "rank": 12,
+       "pct": 0.6667
+      }
+     },
      "odds": {
-      "publishWin": 24.7,
-      "finalWin": 24.7,
-      "placeLow": 6.7,
-      "placeHigh": 9.4
+      "publishWin": 25.1,
+      "finalWin": 25.1,
+      "placeLow": 6.8,
+      "placeHigh": 9.5
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -292,17 +355,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 18,
+       "pct": 1.0
+      },
+      "corner3": {
+       "rank": 18,
+       "pct": 1.0
+      },
+      "corner4": {
+       "rank": 18,
+       "pct": 1.0
+      }
+     },
      "odds": {
-      "publishWin": 40.1,
-      "finalWin": 40.1,
-      "placeLow": 16.0,
-      "placeHigh": 22.7
+      "publishWin": 41.4,
+      "finalWin": 41.4,
+      "placeLow": 13.0,
+      "placeHigh": 18.2
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -327,17 +403,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 10,
+       "pct": 0.5556
+      },
+      "corner3": {
+       "rank": 10,
+       "pct": 0.5556
+      },
+      "corner4": {
+       "rank": 7,
+       "pct": 0.3889
+      }
+     },
      "odds": {
-      "publishWin": 20.0,
-      "finalWin": 20.0,
-      "placeLow": 4.1,
+      "publishWin": 20.1,
+      "finalWin": 20.1,
+      "placeLow": 4.2,
       "placeHigh": 5.8
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -362,17 +451,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 8,
+       "pct": 0.4444
+      },
+      "corner3": {
+       "rank": 8,
+       "pct": 0.4444
+      },
+      "corner4": {
+       "rank": 5,
+       "pct": 0.2778
+      }
+     },
      "odds": {
-      "publishWin": 6.1,
-      "finalWin": 6.1,
-      "placeLow": 1.7,
+      "publishWin": 6.3,
+      "finalWin": 6.3,
+      "placeLow": 1.8,
       "placeHigh": 2.2
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -397,17 +499,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 4,
+       "pct": 0.2222
+      },
+      "corner3": {
+       "rank": 4,
+       "pct": 0.2222
+      },
+      "corner4": {
+       "rank": 4,
+       "pct": 0.2222
+      }
+     },
      "odds": {
-      "publishWin": 29.8,
-      "finalWin": 29.8,
-      "placeLow": 6.1,
-      "placeHigh": 8.6
+      "publishWin": 29.6,
+      "finalWin": 29.6,
+      "placeLow": 6.0,
+      "placeHigh": 8.4
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -432,17 +547,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 5,
+       "pct": 0.2778
+      },
+      "corner3": {
+       "rank": 5,
+       "pct": 0.2778
+      },
+      "corner4": {
+       "rank": 8,
+       "pct": 0.4444
+      }
+     },
      "odds": {
-      "publishWin": 16.3,
-      "finalWin": 16.3,
-      "placeLow": 5.7,
-      "placeHigh": 8.1
+      "publishWin": 15.7,
+      "finalWin": 15.7,
+      "placeLow": 5.9,
+      "placeHigh": 8.2
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -467,17 +595,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 16,
+       "pct": 0.8889
+      },
+      "corner3": {
+       "rank": 16,
+       "pct": 0.8889
+      },
+      "corner4": {
+       "rank": 14,
+       "pct": 0.7778
+      }
+     },
      "odds": {
-      "publishWin": 22.3,
-      "finalWin": 22.3,
-      "placeLow": 6.9,
-      "placeHigh": 9.7
+      "publishWin": 22.8,
+      "finalWin": 22.8,
+      "placeLow": 7.0,
+      "placeHigh": 9.8
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -502,17 +643,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 13,
+       "pct": 0.7222
+      },
+      "corner3": {
+       "rank": 13,
+       "pct": 0.7222
+      },
+      "corner4": {
+       "rank": 11,
+       "pct": 0.6111
+      }
+     },
      "odds": {
       "publishWin": 12.2,
       "finalWin": 12.2,
       "placeLow": 2.4,
-      "placeHigh": 3.3
+      "placeHigh": 3.2
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -537,17 +691,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 15,
+       "pct": 0.8333
+      },
+      "corner3": {
+       "rank": 15,
+       "pct": 0.8333
+      },
+      "corner4": {
+       "rank": 13,
+       "pct": 0.7222
+      }
+     },
      "odds": {
-      "publishWin": 22.7,
-      "finalWin": 22.7,
-      "placeLow": 6.1,
-      "placeHigh": 8.5
+      "publishWin": 21.7,
+      "finalWin": 21.7,
+      "placeLow": 6.0,
+      "placeHigh": 8.3
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -572,17 +739,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 6,
+       "pct": 0.3333
+      },
+      "corner3": {
+       "rank": 6,
+       "pct": 0.3333
+      },
+      "corner4": {
+       "rank": 15,
+       "pct": 0.8333
+      }
+     },
      "odds": {
-      "publishWin": 31.7,
-      "finalWin": 31.7,
-      "placeLow": 7.3,
+      "publishWin": 32.3,
+      "finalWin": 32.3,
+      "placeLow": 7.4,
       "placeHigh": 10.3
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -607,17 +787,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 12,
+       "pct": 0.6667
+      },
+      "corner3": {
+       "rank": 12,
+       "pct": 0.6667
+      },
+      "corner4": {
+       "rank": 10,
+       "pct": 0.5556
+      }
+     },
      "odds": {
-      "publishWin": 23.9,
-      "finalWin": 23.9,
-      "placeLow": 8.7,
+      "publishWin": 24.5,
+      "finalWin": 24.5,
+      "placeLow": 8.8,
       "placeHigh": 12.4
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -642,17 +835,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 7,
+       "pct": 0.3889
+      },
+      "corner3": {
+       "rank": 7,
+       "pct": 0.3889
+      },
+      "corner4": {
+       "rank": 16,
+       "pct": 0.8889
+      }
+     },
      "odds": {
-      "publishWin": 33.6,
-      "finalWin": 33.6,
-      "placeLow": 8.9,
-      "placeHigh": 12.6
+      "publishWin": 33.1,
+      "finalWin": 33.1,
+      "placeLow": 8.7,
+      "placeHigh": 12.2
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -677,17 +883,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 3,
+       "pct": 0.1667
+      },
+      "corner3": {
+       "rank": 3,
+       "pct": 0.1667
+      },
+      "corner4": {
+       "rank": 3,
+       "pct": 0.1667
+      }
+     },
      "odds": {
-      "publishWin": 10.8,
-      "finalWin": 10.8,
-      "placeLow": 3.3,
+      "publishWin": 10.7,
+      "finalWin": 10.7,
+      "placeLow": 3.4,
       "placeHigh": 4.6
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -712,17 +931,30 @@
       null
      ],
      "nk_recent5": null,
+     "pace": {
+      "start": {
+       "rank": 17,
+       "pct": 0.9444
+      },
+      "corner3": {
+       "rank": 17,
+       "pct": 0.9444
+      },
+      "corner4": {
+       "rank": 17,
+       "pct": 0.9444
+      }
+     },
      "odds": {
-      "publishWin": 106.3,
-      "finalWin": 106.3,
-      "placeLow": 20.7,
-      "placeHigh": 29.2
+      "publishWin": 104.5,
+      "finalWin": 104.5,
+      "placeLow": 20.9,
+      "placeHigh": 29.3
      },
      "press": null,
      "bestTime": null,
      "headToHead": null,
      "pedigree": null,
-     "pace": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -1034,7 +1266,7 @@
     },
     "_note": "netkeiba_direct_collect"
    },
-   "paceLabel": null,
+   "paceLabel": "S",
    "firstCornerMeters": null
   }
  }

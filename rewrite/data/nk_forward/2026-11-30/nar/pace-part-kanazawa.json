@@ -1,0 +1,78 @@
+{
+ "date": "2026-11-30",
+ "material": "pace forecast",
+ "venue": "金沢",
+ "races": {
+  "202646113001": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "c4": [
+     [
+      10,
+      4,
+      6,
+      8,
+      9,
+      3,
+      2,
+      7,
+      1,
+      5
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "ワールドラブ",
+     "stretch": null,
+     "style_class": null
+    },
+    "2": {
+     "name": "ダイバーシティ",
+     "stretch": null,
+     "style_class": null
+    },
+    "3": {
+     "name": "シャドウマッドネス",
+     "stretch": null,
+     "style_class": null
+    },
+    "4": {
+     "name": "グスタフ",
+     "stretch": null,
+     "style_class": null
+    },
+    "5": {
+     "name": "ティアップファイト",
+     "stretch": null,
+     "style_class": null
+    },
+    "6": {
+     "name": "リュウノアーチスト",
+     "stretch": null,
+     "style_class": null
+    },
+    "7": {
+     "name": "フェスティヴイリス",
+     "stretch": null,
+     "style_class": null
+    },
+    "8": {
+     "name": "アマソナ",
+     "stretch": null,
+     "style_class": null
+    },
+    "9": {
+     "name": "ソルセルリ",
+     "stretch": null,
+     "style_class": null
+    },
+    "10": {
+     "name": "ハンターワディー",
+     "stretch": null,
+     "style_class": null
+    }
+   }
+  }
+ }
+}

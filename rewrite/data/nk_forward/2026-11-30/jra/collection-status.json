@@ -16,8 +16,8 @@
    "horses": 0
   },
   "pace": {
-   "races": 0,
-   "horses": 0
+   "races": 1,
+   "horses": 18
   },
   "pro": {
    "races": 0,
@@ -38,6 +38,20 @@
   "comments": {
    "races": 1,
    "horses": 0
+  },
+  "analysis": {
+   "races": 0,
+   "horses": 0
+  },
+  "details": {
+   "races": 1,
+   "horses": 18,
+   "horsesWithRuns": 18,
+   "debutHorses": 0
+  },
+  "profiles": {
+   "horses": 18,
+   "horsesWithSireDam": 18
   }
  },
  "failures": [
@@ -47,7 +61,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "speed-recent5",
-   "reason": "近5走ビューが取得できなかった",
+   "reason": "近5走ビューが取得できなかった [title='3歳以上1勝クラス タイム指数 | 2026年11月30日 東京12R レース情報(JRA) - netkeiba' bytes=128731 tables=2 markGlyphs=2 premiumSample=False guideLike=False]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -56,16 +70,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "newspaper",
-   "reason": "short body (104 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-11-30",
-   "circuit": "jra",
-   "raceId": "202605050912",
-   "arvexqRaceId": "jra-2026-11-30-東京-12",
-   "material": "pace",
-   "reason": "404: https://race.netkeiba.com/race/pace_forecast.html?race_id=202605050912",
+   "reason": "https://race.netkeiba.com/race/newspaper.html?race_id=202605050912 -> parse empty: newspaper 202605050912 [title='3歳以上1勝クラス 競馬新聞 | 2026年11月30日 東京12R レース情報(JRA) - netkeiba' bytes=148589 tables=7 markGlyphs=0 premiumSample=False guideLike=False] | https://race.netkeiba.com/race/newspaper.html?race_id=202605050912&rf=shutuba_submenu -> parse empty: newspaper 202605050912 [title='3歳以上1勝クラス 競馬新聞 | 2026年11月30日 東京12R レース情報(JRA) - netkeiba' bytes=148612 tables=7 markGlyphs=0 premiumSample=False guideLike=False] | https://race.sp.netkeiba.com/race/newspaper.html?race_id=202605050912 -> parse empty: new",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -74,7 +79,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "pro-maria",
-   "reason": "parse empty: pro maria 202605050912",
+   "reason": "parse empty: pro maria 202605050912 [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] [facts: title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True | context: ]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -83,7 +88,16 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "pro-baba",
-   "reason": "parse empty: pro baba 202605050912",
+   "reason": "parse empty: pro baba 202605050912 [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] [facts: title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True | context: ]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050912",
+   "arvexqRaceId": "jra-2026-11-30-東京-12",
+   "material": "analysis",
+   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18",
    "source": "netkeiba_direct_collect"
   }
  ]

@@ -8,7 +8,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "speed-recent5",
-   "reason": "近5走ビューが取得できなかった",
+   "reason": "近5走ビューが取得できなかった [title='3歳以上1勝クラス タイム指数 | 2026年11月30日 東京12R レース情報(JRA) - netkeiba' bytes=128731 tables=2 markGlyphs=2 premiumSample=False guideLike=False]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -17,16 +17,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "newspaper",
-   "reason": "short body (104 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-11-30",
-   "circuit": "jra",
-   "raceId": "202605050912",
-   "arvexqRaceId": "jra-2026-11-30-東京-12",
-   "material": "pace",
-   "reason": "404: https://race.netkeiba.com/race/pace_forecast.html?race_id=202605050912",
+   "reason": "https://race.netkeiba.com/race/newspaper.html?race_id=202605050912 -> parse empty: newspaper 202605050912 [title='3歳以上1勝クラス 競馬新聞 | 2026年11月30日 東京12R レース情報(JRA) - netkeiba' bytes=148589 tables=7 markGlyphs=0 premiumSample=False guideLike=False] | https://race.netkeiba.com/race/newspaper.html?race_id=202605050912&rf=shutuba_submenu -> parse empty: newspaper 202605050912 [title='3歳以上1勝クラス 競馬新聞 | 2026年11月30日 東京12R レース情報(JRA) - netkeiba' bytes=148612 tables=7 markGlyphs=0 premiumSample=False guideLike=False] | https://race.sp.netkeiba.com/race/newspaper.html?race_id=202605050912 -> parse empty: new",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -35,7 +26,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "pro-maria",
-   "reason": "parse empty: pro maria 202605050912",
+   "reason": "parse empty: pro maria 202605050912 [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] [facts: title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True | context: ]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -44,7 +35,16 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "pro-baba",
-   "reason": "parse empty: pro baba 202605050912",
+   "reason": "parse empty: pro baba 202605050912 [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] [facts: title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True | context: ]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050912",
+   "arvexqRaceId": "jra-2026-11-30-東京-12",
+   "material": "analysis",
+   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -53,7 +53,7 @@
    "raceId": "202646113001",
    "arvexqRaceId": "nar-2026-11-30-金沢-01",
    "material": "speed-recent5",
-   "reason": "近5走ビューが取得できなかった",
+   "reason": "近5走ビューが取得できなかった [title='C115 タイム指数 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=101084 tables=1 markGlyphs=0 premiumSample=False guideLike=False]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -62,16 +62,7 @@
    "raceId": "202646113001",
    "arvexqRaceId": "nar-2026-11-30-金沢-01",
    "material": "newspaper",
-   "reason": "short body (104 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-11-30",
-   "circuit": "nar",
-   "raceId": "202646113001",
-   "arvexqRaceId": "nar-2026-11-30-金沢-01",
-   "material": "pace",
-   "reason": "404: https://nar.netkeiba.com/race/pace_forecast.html?race_id=202646113001",
+   "reason": "https://nar.netkeiba.com/race/newspaper.html?race_id=202646113001 -> parse empty: newspaper 202646113001 [title='C115 競馬新聞 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=98979 tables=3 markGlyphs=0 premiumSample=False guideLike=False] | https://nar.netkeiba.com/race/newspaper.html?race_id=202646113001&rf=shutuba_submenu -> parse empty: newspaper 202646113001 [title='C115 競馬新聞 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=98979 tables=3 markGlyphs=0 premiumSample=False guideLike=False] | https://nar.sp.netkeiba.com/race/newspaper.html?race_id=202646113001 -> parse empty: newspaper 202646113001",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -80,7 +71,7 @@
    "raceId": "202646113001",
    "arvexqRaceId": "nar-2026-11-30-金沢-01",
    "material": "pro-baba",
-   "reason": "parse empty: pro baba 202646113001",
+   "reason": "parse empty: pro baba 202646113001 [title='C115 プロ予想一覧 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=45772 tables=2 markGlyphs=0 premiumSample=False guideLike=False] [facts: title='C115 プロ予想一覧 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=45772 tables=2 markGlyphs=0 premiumSample=False guideLike=False | context: (9走) タイム指数 メモ 持ちタイム 血統 対戦表 上位人気一覧 単勝·複勝 枠連 枠単 馬連 ワイド 馬単 3連複 3連単 ]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -88,8 +79,8 @@
    "circuit": "nar",
    "raceId": "202646113001",
    "arvexqRaceId": "nar-2026-11-30-金沢-01",
-   "material": "odds",
-   "reason": "no odds cells (forecast column and odds page both empty)",
+   "material": "analysis",
+   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -98,7 +89,7 @@
    "raceId": "202644113012",
    "arvexqRaceId": "nar-2026-11-30-大井-12",
    "material": "speed-recent5",
-   "reason": "近5走ビューが取得できなかった",
+   "reason": "近5走ビューが取得できなかった [title='シリウス賞競走 タイム指数 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=104744 tables=1 markGlyphs=0 premiumSample=False guideLike=False]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -107,16 +98,7 @@
    "raceId": "202644113012",
    "arvexqRaceId": "nar-2026-11-30-大井-12",
    "material": "newspaper",
-   "reason": "short body (104 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-11-30",
-   "circuit": "nar",
-   "raceId": "202644113012",
-   "arvexqRaceId": "nar-2026-11-30-大井-12",
-   "material": "pace",
-   "reason": "404: https://nar.netkeiba.com/race/pace_forecast.html?race_id=202644113012",
+   "reason": "https://nar.netkeiba.com/race/newspaper.html?race_id=202644113012 -> parse empty: newspaper 202644113012 [title='シリウス賞競走 競馬新聞 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=100758 tables=3 markGlyphs=0 premiumSample=False guideLike=False] | https://nar.netkeiba.com/race/newspaper.html?race_id=202644113012&rf=shutuba_submenu -> parse empty: newspaper 202644113012 [title='シリウス賞競走 競馬新聞 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=100758 tables=3 markGlyphs=0 premiumSample=False guideLike=False] | https://nar.sp.netkeiba.com/race/newspaper.html?race_id=202644113012 -> parse empty: newspaper 20",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -125,7 +107,7 @@
    "raceId": "202644113012",
    "arvexqRaceId": "nar-2026-11-30-大井-12",
    "material": "pro-baba",
-   "reason": "parse empty: pro baba 202644113012",
+   "reason": "parse empty: pro baba 202644113012 [title='シリウス賞競走 プロ予想一覧 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=45543 tables=2 markGlyphs=0 premiumSample=False guideLike=False] [facts: title='シリウス賞競走 プロ予想一覧 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=45543 tables=2 markGlyphs=0 premiumSample=False guideLike=False | context: (9走) タイム指数 メモ 持ちタイム 血統 対戦表 上位人気一覧 単勝·複勝 枠連 枠単 馬連 ワイド 馬単 3連複 3連単 ]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -133,8 +115,8 @@
    "circuit": "nar",
    "raceId": "202644113012",
    "arvexqRaceId": "nar-2026-11-30-大井-12",
-   "material": "odds",
-   "reason": "no odds cells (forecast column and odds page both empty)",
+   "material": "analysis",
+   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10,11,12",
    "source": "netkeiba_direct_collect"
   }
  ]

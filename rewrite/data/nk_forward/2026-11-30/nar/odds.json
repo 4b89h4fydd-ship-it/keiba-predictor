@@ -2,5 +2,80 @@
  "date": "2026-11-30",
  "material": "odds forecast",
  "note": "予想オッズ（発売前）",
- "races": {}
+ "races": {
+  "202646113001": {
+   "horses": {
+    "1": {
+     "forecastWin": 42.2
+    },
+    "2": {
+     "forecastWin": 7.6
+    },
+    "3": {
+     "forecastWin": 40.7
+    },
+    "4": {
+     "forecastWin": 1.9
+    },
+    "5": {
+     "forecastWin": 9.9
+    },
+    "6": {
+     "forecastWin": 13.4
+    },
+    "7": {
+     "forecastWin": 48.6
+    },
+    "8": {
+     "forecastWin": 24.0
+    },
+    "9": {
+     "forecastWin": 48.3
+    },
+    "10": {
+     "forecastWin": 3.7
+    }
+   }
+  },
+  "202644113012": {
+   "horses": {
+    "1": {
+     "forecastWin": 8.6
+    },
+    "2": {
+     "forecastWin": 2.7
+    },
+    "3": {
+     "forecastWin": 6.1
+    },
+    "4": {
+     "forecastWin": 17.8
+    },
+    "5": {
+     "forecastWin": 6.6
+    },
+    "6": {
+     "forecastWin": 21.1
+    },
+    "7": {
+     "forecastWin": 18.5
+    },
+    "8": {
+     "forecastWin": 31.3
+    },
+    "9": {
+     "forecastWin": 55.1
+    },
+    "10": {
+     "forecastWin": 4.3
+    },
+    "11": {
+     "forecastWin": 723.1
+    },
+    "12": {
+     "forecastWin": 345.4
+    }
+   }
+  }
+ }
 }

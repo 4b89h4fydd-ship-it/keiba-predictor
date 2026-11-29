@@ -1,0 +1,90 @@
+{
+ "date": "2026-11-30",
+ "material": "pace forecast",
+ "venue": "大井",
+ "races": {
+  "202644113012": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "c4": [
+     [
+      10,
+      3,
+      5,
+      2,
+      1,
+      8,
+      6,
+      7,
+      4,
+      11,
+      12,
+      9
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "サンディエゴ",
+     "stretch": null,
+     "style_class": null
+    },
+    "2": {
+     "name": "ヴュルディヒ",
+     "stretch": null,
+     "style_class": null
+    },
+    "3": {
+     "name": "スルガダイナゴン",
+     "stretch": null,
+     "style_class": null
+    },
+    "4": {
+     "name": "サヨノトレイダー",
+     "stretch": null,
+     "style_class": null
+    },
+    "5": {
+     "name": "ミッキーストライク",
+     "stretch": null,
+     "style_class": null
+    },
+    "6": {
+     "name": "ポッドフェスタ",
+     "stretch": null,
+     "style_class": null
+    },
+    "7": {
+     "name": "ウォークアップ",
+     "stretch": null,
+     "style_class": null
+    },
+    "8": {
+     "name": "メイショウタビズキ",
+     "stretch": null,
+     "style_class": null
+    },
+    "9": {
+     "name": "アレンパ",
+     "stretch": null,
+     "style_class": null
+    },
+    "10": {
+     "name": "キトン",
+     "stretch": null,
+     "style_class": null
+    },
+    "11": {
+     "name": "スミソニアン",
+     "stretch": null,
+     "style_class": null
+    },
+    "12": {
+     "name": "イチニチショチョウ",
+     "stretch": null,
+     "style_class": null
+    }
+   }
+  }
+ }
+}
