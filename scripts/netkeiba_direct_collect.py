@@ -373,10 +373,14 @@ def header_index(cells_text: list[str], *keywords: str):
     """見出しテキストにキーワードを含む列の位置（無ければ None）。
 
     照合は空白を除いて行う（実ページの見出しは「馬 番」のように
-    字間に空白が入るため、そのままだと「馬番」で引けない）。"""
+    字間に空白が入るため、そのままだと「馬番」で引けない）。
+    区切り文字（｜）も除く（タイム指数表の「コ｜ス」見出しが
+    「コース」で引けない実例があるため）。"""
+    def flat(s: str) -> str:
+        return (s.replace(" ", "").replace("　", "")
+                 .replace("｜", "").replace("|", ""))
     for i, text in enumerate(cells_text):
-        flat = text.replace(" ", "").replace("　", "")
-        if any(k.replace(" ", "") in flat for k in keywords):
+        if any(flat(k) in flat(text) for k in keywords):
             return i
     return None
 
@@ -518,11 +522,36 @@ _SPEED_COLUMNS = (
     ("nk_best", ("最高", "ベスト")),
     ("nk_avg5", ("5走平均", "平均")),
     ("nk_dist", ("距離",)),
-    ("nk_course", ("コース",)),
+    ("nk_course", ("コース", "コス")),
 )
 _SPEED_RECENT = (("3走前", 0), ("2走前", 1), ("前走", 2))
 _SPEED_RECENT5 = (("5走前", 0), ("4走前", 1), ("3走前", 2),
                   ("2走前", 3), ("前走", 4))
+
+
+def _visible_cell_text(cell) -> str:
+    """セルの可視テキスト（並べ替え用の隠し要素を除く）。
+
+    タイム指数表の各セルには Sort_Function_Data_Hidden の
+    span（値＋1000 の並べ替えキー）が埋め込まれており、
+    get_text で連結すると「1086 86」のように化けて数値に
+    読めなくなる（実走#4 で要約列が全て None になった原因）。
+    隠し span を落としてから読む。
+    """
+    parts: list[str] = []
+
+    def walk(node):
+        for child in node.children:
+            if isinstance(child, str):
+                parts.append(child)
+            elif hasattr(child, "children"):
+                classes = child.get("class") or []
+                if "Sort_Function_Data_Hidden" in classes:
+                    continue
+                walk(child)
+
+    walk(cell)
+    return clean_text(" ".join(parts))
 
 
 def _speed_table_parse(html: str, want_recent5: bool):
@@ -566,11 +595,33 @@ def _speed_table_parse(html: str, want_recent5: bool):
         idx = header_index(header, label)
         if idx is not None:
             recent_at[pos] = idx
+    if not recent_at and header_at + 1 < len(rows):
+        # 2段見出しの形：1段目の「近走成績」(colspan=3) の下に
+        # 2段目の 3走/2走/前走 が並ぶ。論理列は1段目の
+        # colspan 展開で決める（データ行は物理＝論理）。
+        sub = [clean_text(c.get_text(" ", strip=True))
+               for c in rows[header_at + 1]]
+        if any("3走" in t for t in sub) \
+                and any("前走" in t for t in sub):
+            logical = 0
+            run_start = None
+            for cell in rows[header_at]:
+                label = clean_text(
+                    cell.get_text(" ", strip=True))
+                if "近走成績" in label:
+                    run_start = logical
+                    break
+                try:
+                    logical += int(cell.get("colspan") or 1)
+                except (TypeError, ValueError):
+                    logical += 1
+            if run_start is not None:
+                recent_at = {0: run_start, 1: run_start + 1,
+                             2: run_start + 2}
     if "nk_avg5" not in col_at and not recent_at:
         return None
     for cells in rows[header_at + 1:]:
-        texts = [clean_text(c.get_text(" ", strip=True))
-                 for c in cells]
+        texts = [_visible_cell_text(c) for c in cells]
         if len(texts) <= name_idx:
             continue
         number = _row_number(texts, no_idx)
@@ -623,6 +674,88 @@ def _speed_run_value(text: str):
     if m:
         return int(m.group(1))
     return None
+
+
+def _past_table_rows(html: str):
+    """Past 表（2段見出し）を探し (データ行リスト, 1段目見出しの
+    論理列マップ) を返す。見つからなければ (None, None)。
+
+    論理列マップは {見出しラベル: 論理列位置} で、1段目の
+    colspan を展開して数える（データ行は colspan を持たず
+    物理セル位置＝論理位置になる）。
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    for table in soup.find_all("table"):
+        rows = table_rows(table)
+        if len(rows) < 4:
+            continue
+        header_at = None
+        for i in range(min(3, len(rows) - 1)):
+            texts1 = [clean_text(c.get_text(" ", strip=True))
+                      for c in rows[i]]
+            texts2 = [clean_text(c.get_text(" ", strip=True))
+                      for c in rows[i + 1]]
+            if any("馬名" in t for t in texts1) \
+                    and any("5走前" in t for t in texts2) \
+                    and any("4走前" in t for t in texts2):
+                header_at = i
+                break
+        if header_at is None:
+            continue
+        columns: dict[str, int] = {}
+        logical = 0
+        for cell in rows[header_at]:
+            label = clean_text(cell.get_text(" ", strip=True))
+            if label and label not in columns:
+                columns[label] = logical
+            try:
+                logical += int(cell.get("colspan") or 1)
+            except (TypeError, ValueError):
+                logical += 1
+        return rows[header_at + 2:], columns
+    return None, None
+
+
+def _past_column(columns: dict, *keywords: str):
+    """論理列マップから、キーワードを含む見出しの列位置。"""
+    for label, idx in (columns or {}).items():
+        flat = label.replace(" ", "").replace("　", "")
+        if any(k in flat for k in keywords):
+            return idx
+    return None
+
+
+def parse_speed_past_summary(html: str):
+    """Past 表の要約列 → {馬番: {"nk_best": int|None,
+    "nk_avg5": int|None}}。
+
+    過去1年最高のセルは「東京芝1400 S 86 (-20)」の文章形式
+    （_speed_run_value で指数だけ抜く）、5走平均は素の整数。
+    本番ブラウザ収集の nk_best / nk_avg5 はこの2列が正
+    （2026-11-30 東京12R で実値照合済み）。標準ビューの主表が
+    読めない経路（SP等）でも要約を落とさないための受け皿。
+    """
+    rows, columns = _past_table_rows(html)
+    if rows is None:
+        return None
+    no_idx = _past_column(columns, "馬番")
+    best_idx = _past_column(columns, "過去1年最高", "最高")
+    avg_idx = _past_column(columns, "5走平均", "平均")
+    if best_idx is None and avg_idx is None:
+        return None
+    out: dict = {}
+    for cells in rows:
+        texts = [_visible_cell_text(c) for c in cells]
+        number = _row_number(texts, no_idx)
+        if number is None:
+            continue
+        entry = {"nk_best": None, "nk_avg5": None}
+        if best_idx is not None and len(texts) > best_idx:
+            entry["nk_best"] = _speed_run_value(texts[best_idx])
+        if avg_idx is not None and len(texts) > avg_idx:
+            entry["nk_avg5"] = to_int(texts[avg_idx])
+        out[str(number)] = entry
+    return out or None
 
 
 def parse_speed_recent5(html: str):
@@ -1147,6 +1280,30 @@ def _pro_value_in(window: str):
     return None
 
 
+def _href_inventory(pages: list) -> str:
+    """ページ群のリンク目録の要約（プロ予想の切り分け用）。
+
+    全アンカー数・yoso を含む href のサンプル・詳細リンクの
+    有無を短くまとめる。「一覧にリンクが本当に無い」のか
+    「探し方（パターン）が違う」のかを、失敗理由の記録だけ
+    で次回に判定できるようにするためのもの。
+    """
+    total = 0
+    yoso_hrefs: list[str] = []
+    detail = 0
+    for html in pages:
+        soup = BeautifulSoup(html, "html.parser")
+        for a in soup.find_all("a", href=True):
+            total += 1
+            href = a["href"]
+            if "yoso_pro_opinion_detail" in href:
+                detail += 1
+            if "yoso" in href and len(yoso_hrefs) < 5:
+                yoso_hrefs.append(href[:80])
+    return (f"anchors={total} detail_links={detail} "
+            f"yoso_hrefs={yoso_hrefs}")
+
+
 def parse_pro_opinion(html: str, roster: dict) -> dict | None:
     """プロ予想詳細ページ → {馬番: 指数値}。
 
@@ -1542,55 +1699,229 @@ def _phase_chip_sequences(soup, roster_numbers: set):
     return sequences
 
 
-def parse_pace(html: str, roster: dict) -> dict | None:
+_AI_CASE_RE = re.compile(r"case\s+'([^']+)'\s*:")
+_AI_POS_RE = re.compile(
+    r"\$\(\s*[\"']#Horse(\d+)[\"']\s*\)\.css\(\{\s*[\"']top[\"']"
+    r"\s*:\s*[\"'](-?[\d.]+)%[\"']\s*,\s*[\"']left[\"']\s*:\s*"
+    r"[\"'](-?[\d.]+)%[\"']")
+
+
+def _group_ai_points(points: list, *, reverse: bool):
+    """AI展開予測の (馬番, top, left) 群 → 位置グループ。
+
+    top（縦位置）が近い馬を同じグループとし、グループ内は
+    left（横位置）の順に並べる。並び方向は本番ブラウザ収集
+    との実値照合で確定：中央は left 降順、地方は left 昇順
+    （2026-11-30 東京12R・大井12R で照合）。グループの区切り
+    は top の差 0.6 ポイント以内を同一とみなす。
+    """
+    ordered = sorted(points, key=lambda p: p[1])
+    groups: list[list[tuple]] = []
+    for point in ordered:
+        if groups and abs(point[1] - groups[-1][0][1]) <= 0.6:
+            groups[-1].append(point)
+        else:
+            groups.append([point])
+    return [[p[0] for p in sorted(g, key=lambda p: p[2],
+                                  reverse=reverse)]
+            for g in groups]
+
+
+def _ai_script_positions(html: str, roster_numbers: set,
+                         circuit: str | None):
+    """新聞ページ内スクリプトの updateHorsePosition が持つ
+    局面別位置データ → {"start":…, "c3":…, "c4":…}。
+
+    スクリプトは同じ局面ラベル（Corner01/02/03）を
+    チェック有無の組合せごとに繰り返すが、最初に出てくる
+    3局面（チェックなし＝標準表示）が本番ブラウザ収集の
+    位置取りと一致する（2026-11-30 実ページで照合）。
+    馬の集合が出走表と一致しない場合は採用しない（地方の
+    PC新聞ページには頭数の合わないダミーのスクリプトが
+    埋め込まれている実例があるため）。
+    """
+    # スクリプトが JS 文字列として埋め込まれているページでは
+    # 引用符が \' の形でエスケープされているため、先に
+    # エスケープを解いてから読む。
+    text = html.replace("\\'", "'").replace('\\"', '"')
+    blocks: list[tuple[str, str]] = []
+    matches = list(_AI_CASE_RE.finditer(text))
+    for i, m in enumerate(matches):
+        end = matches[i + 1].start() if i + 1 < len(matches) \
+            else len(text)
+        blocks.append((m.group(1), text[m.start():end]))
+    first: dict[str, str] = {}
+    for label, segment in blocks:
+        if label not in first:
+            first[label] = segment
+    phases = {}
+    for label, phase in (("Corner01", "start"),
+                         ("Corner02", "c3"),
+                         ("Corner03", "c4")):
+        segment = first.get(label)
+        if segment is None:
+            continue
+        points = [(int(n), float(t), float(l))
+                  for n, t, l in _AI_POS_RE.findall(segment)]
+        if not points:
+            continue
+        if roster_numbers and {str(p[0]) for p in points} \
+                != roster_numbers:
+            return None
+        phases[phase] = _group_ai_points(
+            points, reverse=(circuit != "nar"))
+    return phases or None
+
+
+def _ai_static_positions(soup, roster_numbers: set,
+                         circuit: str | None):
+    """AI展開予測の静的図（AiTenkaiArea01 の最初の
+    DevelopImg01 = スタート後）→ {"start": …}。
+
+    アイコンの style（top/left %）がスクリプトの
+    Corner01 と同じ座標を持つ（実ページで照合済み）。
+    スクリプトが使えない場合の受け皿。
+    """
+    area = soup.find(class_="AiTenkaiArea01")
+    if area is None:
+        return None
+    figure = area.find(class_="DevelopImg01")
+    if figure is None:
+        return None
+    points = []
+    for icon in figure.find_all(class_="HorseIcon"):
+        m = re.fullmatch(r"Horse(\d+)", icon.get("id") or "")
+        style = icon.get("style") or ""
+        top = re.search(r"top:\s*(-?[\d.]+)%", style)
+        left = re.search(r"left:\s*(-?[\d.]+)%", style)
+        if m and top and left:
+            points.append((int(m.group(1)), float(top.group(1)),
+                           float(left.group(1))))
+    if not points:
+        return None
+    if roster_numbers and {str(p[0]) for p in points} \
+            != roster_numbers:
+        return None
+    return {"start": _group_ai_points(
+        points, reverse=(circuit != "nar"))}
+
+
+def _ai_pace_label(soup):
+    """AI展開予測のペース区分（AiTenkai 内の
+    .Data.Pace_[HMS].NoCheckData の文字）→ "H"/"M"/"S"。
+
+    本番ブラウザ収集の pace_ai はこちらが正（旧・展開予想の
+    dl.RacePace とは別物で、値が食い違うレースがある）。
+    """
+    for el in soup.find_all(True):
+        classes = el.get("class") or []
+        if "NoCheckData" not in classes:
+            continue
+        for cls in classes:
+            m = re.fullmatch(r"Pace_([HMS])", cls)
+            if m:
+                return m.group(1)
+    return None
+
+
+def _kyaku_styles(soup) -> dict:
+    """脚質表（table.Kyaku_Type）→ {馬番: 脚質}。
+
+    行見出しが脚質ラベル（逃げ/先行/差し/追込）で、各行に
+    Kyaku_Type_box（馬番＋短縮馬名）が並ぶ構造。地方の
+    新聞ビューでサーバー描画されており、本番ブラウザ収集の
+    style_class と完全一致する（2026-11-30 大井12R で照合）。
+    中央の新聞ページにはこの表が無い（その場合は空）。
+    """
+    out: dict = {}
+    table = soup.find("table", class_="Kyaku_Type")
+    if table is None:
+        return out
+    for row in table.find_all("tr"):
+        th = row.find("th")
+        if th is None:
+            continue
+        label = next((s for s in STYLE_LABELS
+                      if s in clean_text(
+                          th.get_text(" ", strip=True))), None)
+        if label is None:
+            continue
+        for box in row.find_all(class_="Kyaku_Type_box"):
+            # 馬番の置き場は PC/SP で違う（PC: Kyaku_Type_Num、
+            # SP: Waku_Umaban の span）。どちらも無ければ
+            # ボックス先頭の数字を読む。
+            num_el = box.find(class_="Kyaku_Type_Num") \
+                or box.find(class_="Waku_Umaban")
+            number = None
+            if num_el is not None:
+                number = horse_number_cell(clean_text(
+                    num_el.get_text(" ", strip=True)))
+            if number is None:
+                m = re.match(r"\s*(\d{1,2})\b", clean_text(
+                    box.get_text(" ", strip=True)))
+                if m:
+                    number = int(m.group(1))
+            if number is not None:
+                out[str(number)] = label
+    return out
+
+
+def parse_pace(html: str, roster: dict,
+               circuit: str | None = None) -> dict | None:
     soup = BeautifulSoup(html, "html.parser")
     roster_numbers = set(roster.keys())
-    deploy = _deploy_sequences(soup, roster)
+    # 本命は AI展開予測（新聞ビュー内）：本番ブラウザ収集の
+    # positions / pace_ai はこの図が正（旧・展開予想の
+    # Sec_Deploy_Race とは別予想で、並びもペースも食い違う）。
+    deploy = _ai_script_positions(html, roster_numbers, circuit)
     if not deploy:
-        # 地方の新聞ビューは Sec_Deploy_Race でなく AiTenkai
-        # （DevelopImg）の位置取り図が正。構造が取れた場合は
-        # チップ列の発見的読みを使わない：AiTenkai のタブ
-        # （スタート後/3コーナー/4コーナー のラベル要素が
-        # 並んで置かれている）を時点の区切りと誤読すると、
-        # DevelopImg01（スタート後）の並びが丸ごと c4 に
-        # 入ってしまう（実走#2/#3 の地方 pace 退行の原因。
-        # API 経路とは無関係に、誤帰属で c3 が 0 になっていた）。
+        deploy = _ai_static_positions(soup, roster_numbers,
+                                      circuit)
+    if not deploy:
+        deploy = _deploy_sequences(soup, roster)
+    if not deploy:
+        # AiTenkai のタブ（スタート後/3コーナー/4コーナー の
+        # ラベル要素）を時点の区切りと誤読すると DevelopImg01
+        # （スタート後）の並びが丸ごと c4 に入ってしまう
+        # （実走#2/#3 の地方 pace 退行の原因）。
         deploy = _develop_img_sequences(soup, roster)
     if not deploy:
         sequences = _phase_chip_sequences(soup, roster_numbers)
         deploy = {phase: [seq] for phase, seq in sequences.items()}
-    # 脚質分類：脚質の見出しを持つ表から馬ごとに拾う
-    style: dict = {}
-    table = find_table(soup, ("脚質",), min_rows=3)
-    if table is not None:
-        rows = table_rows(table)
-        for hi, cells in enumerate(rows[:3]):
-            texts = [clean_text(c.get_text(" ", strip=True))
-                     for c in cells]
-            style_idx = header_index(texts, "脚質")
-            name_idx = header_index(texts, "馬名")
-            no_idx = header_index(texts, "馬番")
-            if style_idx is None:
-                continue
-            name_to_no = {e.get("name"): n
-                          for n, e in roster.items() if e}
-            for row in rows[hi + 1:]:
-                rt = [clean_text(c.get_text(" ", strip=True))
-                      for c in row]
-                if len(rt) <= style_idx:
+    # 脚質分類：まず脚質表（Kyaku_Type）、無ければ脚質の
+    # 見出しを持つ表から馬ごとに拾う
+    style: dict = _kyaku_styles(soup)
+    if not style:
+        table = find_table(soup, ("脚質",), min_rows=3)
+        if table is not None:
+            rows = table_rows(table)
+            for hi, cells in enumerate(rows[:3]):
+                texts = [clean_text(c.get_text(" ", strip=True))
+                         for c in cells]
+                style_idx = header_index(texts, "脚質")
+                name_idx = header_index(texts, "馬名")
+                no_idx = header_index(texts, "馬番")
+                if style_idx is None:
                     continue
-                label = next((s for s in STYLE_LABELS
-                              if s in rt[style_idx]), None)
-                if label is None:
-                    continue
-                number = _row_number(rt, no_idx)
-                if number is None and name_idx is not None \
-                        and len(rt) > name_idx:
-                    number = name_to_no.get(rt[name_idx])
-                    number = int(number) if number else None
-                if number is not None:
-                    style[str(number)] = label
-            break
+                name_to_no = {e.get("name"): n
+                              for n, e in roster.items() if e}
+                for row in rows[hi + 1:]:
+                    rt = [clean_text(c.get_text(" ", strip=True))
+                          for c in row]
+                    if len(rt) <= style_idx:
+                        continue
+                    label = next((s for s in STYLE_LABELS
+                                  if s in rt[style_idx]), None)
+                    if label is None:
+                        continue
+                    number = _row_number(rt, no_idx)
+                    if number is None and name_idx is not None \
+                            and len(rt) > name_idx:
+                        number = name_to_no.get(rt[name_idx])
+                        number = int(number) if number else None
+                    if number is not None:
+                        style[str(number)] = label
+                break
     if not deploy and not style:
         return None
     groups = deploy
@@ -1601,7 +1932,8 @@ def parse_pace(html: str, roster: dict) -> dict | None:
             "stretch": None,
             "style_class": style.get(number),
         }
-    return {"pace_ai": parse_pace_label(html),
+    pace_ai = _ai_pace_label(soup) or parse_pace_label(html)
+    return {"pace_ai": pace_ai,
             "positions_groups": groups,
             "horses_extra": extra}
 
@@ -1687,6 +2019,36 @@ def parse_aggregation_period(html: str):
     text = clean_text(soup.get_text(" ", strip=True))
     m = re.search(r"過去\s*\d+\s*年間", text)
     return m.group(0).replace(" ", "") if m else None
+
+
+def parse_course_descriptor(html: str, track: str):
+    """コース分析ページ自身の表記から完全なコース表記
+    （例：東京芝1400m）を抜く。
+
+    ページの title / meta description に
+    「東京芝1400mの有利な枠順 データ分析…」の形で入っている。
+    本番ブラウザ収集の「コース」値はこの形で、ビルダー側は
+    この表記でコース照合するため、会場名だけだと外れる。
+    """
+    if not track:
+        return None
+    soup = BeautifulSoup(html, "html.parser")
+    texts: list[str] = []
+    if soup.title is not None:
+        texts.append(soup.title.get_text(" ", strip=True))
+    for meta in soup.find_all("meta"):
+        if (meta.get("name") or "") in ("description",
+                                        "og:description") \
+                or (meta.get("property") or "") == "og:description":
+            texts.append(meta.get("content") or "")
+    pattern = re.compile(
+        re.escape(track) + r"(?:芝|ダート|障害)\d{3,4}m")
+    for text in texts:
+        m = pattern.search(clean_text(text))
+        if m:
+            return m.group(0)
+    m = pattern.search(clean_text(soup.get_text(" ", strip=True)))
+    return m.group(0) if m else None
 
 
 # ------------------------------------------------------------------
@@ -2942,6 +3304,11 @@ class DayCollector:
             for c in ("jra", "nar")}
         self.course_cache: dict[tuple, dict] = {}
         self.failures: list[dict] = []
+        # 新聞APIにおける CP予想 の掲載状態（race_id ->
+        # {"listed": bool, "marks": int}）。CP が印を出して
+        # いないレースをゲートの CP列チェックで落とさない
+        # ための記録（collection-status.json に残す）。
+        self.newspaper_cp: dict[str, dict] = {}
         self.targets: list[dict] = []
         self.venue_of_race: dict[str, tuple[str, str]] = {}
         # 馬単位の材料（血統・過去走）の状態。ラン内でキャッシュ
@@ -3137,6 +3504,8 @@ class DayCollector:
             # 実走#1・#2の失敗は URL でなくパーサ側（2段見出し
             # 未対応）が主因で、parse_speed_recent5 で対応済み。
             recent5 = parse_speed_recent5(html)
+            past_summary = parse_speed_past_summary(html) \
+                if recent5 is not None else None
             if recent5 is None:
                 from urllib.parse import urljoin
                 candidates: list[str] = []
@@ -3166,9 +3535,25 @@ class DayCollector:
                         continue
                     recent5 = parse_speed_recent5(r5_html)
                     if recent5 is not None:
+                        past_summary = parse_speed_past_summary(
+                            r5_html)
                         break
             for number, entry in main.items():
                 entry["nk_recent5"] = (recent5 or {}).get(number)
+                # 要約列の補完：主表で読めなかった列は Past 表の
+                # 過去1年最高／5走平均で埋める（どちらも本番
+                # ブラウザ収集と同じ出所）。nk_recent は近5走の
+                # 直近3走が本番の定義（実値照合済み）。
+                summary = (past_summary or {}).get(number) or {}
+                if entry.get("nk_best") is None:
+                    entry["nk_best"] = summary.get("nk_best")
+                if entry.get("nk_avg5") is None:
+                    entry["nk_avg5"] = summary.get("nk_avg5")
+                r5 = entry.get("nk_recent5")
+                if r5 and all(v is None
+                              for v in entry.get("nk_recent")
+                              or []):
+                    entry["nk_recent"] = list(r5[2:5])
             if recent5 is None:
                 self.fail(circuit, race_id, aq_id, "speed-recent5",
                           "近5走ビューが取得できなかった "
@@ -3214,6 +3599,14 @@ class DayCollector:
             errors.append("yoso data api: " + " / ".join(notes))
         columns, marks = choose_newspaper_marks(
             api_columns, api_marks, honshi)
+        # CP予想の掲載状態を記録する：API の一覧に CP予想 が
+        # 列としてあるのに印が0件なら「CPが印を出していない
+        # レース」であって収集の欠けではない（本番ブラウザ
+        # 収集でも CP 列自体が無いレースがある）。ゲートは
+        # この記録を見て CP列チェックをスキップする。
+        self.newspaper_cp[race_id] = {
+            "listed": "CP予想" in api_columns,
+            "marks": len(api_marks.get("CP予想") or {})}
         # 2) HTML 経路：調教（短評＋評価）は新聞ページ内の
         # 調教表が正。旧パーサ（サーバー描画の印表用）は
         # API で取れなかった列の補完として残す。
@@ -3305,22 +3698,58 @@ class DayCollector:
                 f"https://{pc}/race/shutuba.html?race_id={race_id}",
                 link))
         last_error = "no candidate produced positions"
+        best = None
+        best_phases = -1
+        style_donor = None
         for url in candidates:
             try:
                 html = self.get(url)
                 describe_page(html, f"pace {race_id}")
-                result = parse_pace(html, roster)
+                result = parse_pace(html, roster, circuit)
             except CollectError as exc:
                 last_error = str(exc)
                 continue
+            if result:
+                # 脚質・伸びは局面の揃い方とは別に、持っている
+                # 候補から補う（例：地方PC新聞は脚質表を持つが
+                # 局面はスタート後だけ、SP新聞は局面が揃う）。
+                extra = result.get("horses_extra") or {}
+                if style_donor is None and any(
+                        (e or {}).get("style_class")
+                        or (e or {}).get("stretch")
+                        for e in extra.values()):
+                    style_donor = result
             if result and result.get("positions_groups"):
+                phases = len(result["positions_groups"])
                 debug(f"pace {race_id}: phases="
                       f"{sorted(result['positions_groups'])} "
                       f"from {url}")
-                self.store[circuit]["pace"][race_id] = result
-                return
+                if phases > best_phases:
+                    best, best_phases = result, phases
+                if best_phases >= 3 and style_donor is not None:
+                    break
+                # 局面が欠ける候補（例：地方PC新聞は静的図の
+                # スタート後しか持たない）で打ち切らず、残りの
+                # 候補（SP新聞等）で完全な局面を探す。
+                continue
             if result:
                 last_error = "pace page parsed but no positions"
+        if best is not None:
+            if style_donor is not None and style_donor is not best:
+                donor_extra = style_donor.get("horses_extra") \
+                    or {}
+                for number, entry in (
+                        best.get("horses_extra") or {}).items():
+                    donor = donor_extra.get(number) or {}
+                    if not entry.get("style_class") \
+                            and donor.get("style_class"):
+                        entry["style_class"] = donor[
+                            "style_class"]
+                    if entry.get("stretch") is None \
+                            and donor.get("stretch") is not None:
+                        entry["stretch"] = donor["stretch"]
+            self.store[circuit]["pace"][race_id] = best
+            return
         self.fail(circuit, race_id, aq_id, "pace", last_error)
 
     def _pro_list_pages(self, race_id, pc):
@@ -3366,30 +3795,61 @@ class DayCollector:
 
     def _collect_pro(self, race_id, circuit, aq_id, roster):
         pc = PC_HOST[circuit]
+        sp = SP_HOST[circuit]
         # 一覧ページ群から詳細リンクを yosoka_id ごとに抜く
         # （追加パラメータ込みの実 href をそのまま辿る）。
         from urllib.parse import urljoin
         links_by_id: dict[str, list[str]] = {}
-        for page_url, html in self._pro_list_pages(race_id, pc):
+        list_pages = self._pro_list_pages(race_id, pc)
+        for page_url, html in list_pages:
             for yid, hrefs in _detail_link_ids(html).items():
                 bucket = links_by_id.setdefault(yid, [])
                 for href in hrefs:
                     full = urljoin(page_url, href)
                     if full not in bucket:
                         bucket.append(full)
+        # 一覧ページのリンク目録（「リンクが無い」のか
+        # 「探し方が違う」のかを次回実走で切り分けるための
+        # 記録。失敗理由にだけ付ける）。
+        inventory = _href_inventory(
+            [html for _u, html in list_pages])
         collected: dict[str, dict] = {}
         for yosoka_id, key in ((19, "maria"), (20, "baba")):
             values = None
             last_facts = ""
             last_final = ""
             landed_list = False
-            candidates = list(links_by_id.get(str(yosoka_id))
-                              or [])
-            direct = (f"https://{pc}/yoso/"
-                      f"yoso_pro_opinion_detail.html"
-                      f"?race_id={race_id}&yosoka_id={yosoka_id}")
-            if direct not in candidates:
-                candidates.append(direct)
+            # 詳細URLの候補は直接URLを先頭に置く：一覧ページは
+            # JS描画で静的HTMLに詳細リンクのアンカーが無く
+            # （実走#4で確認）、一覧経由だけでは永遠に辿れない。
+            # 実走#1 で地方マリアが取れたのは yoso ホストの
+            # 直接URL形式（mark_list ページの JS が組み立てる
+            # ../yoso/yoso_pro_opinion_detail.html と同じ）。
+            candidates: list[str] = []
+            for direct in (
+                    f"https://yoso.netkeiba.com/yoso/"
+                    f"yoso_pro_opinion_detail.html"
+                    f"?race_id={race_id}&yosoka_id={yosoka_id}",
+                    f"https://{pc}/yoso/"
+                    f"yoso_pro_opinion_detail.html"
+                    f"?race_id={race_id}&yosoka_id={yosoka_id}",
+            ):
+                if direct not in candidates:
+                    candidates.append(direct)
+            if circuit == "nar":
+                # 地方SP版の詳細URLは実在する（未ログインでは
+                # プレミアム案内に転送される＝経路自体はある。
+                # 中央SP版は404のため地方だけ候補に足す）。
+                sp_direct = (f"https://{sp}/yoso/"
+                             f"yoso_pro_opinion_detail.html"
+                             f"?race_id={race_id}"
+                             f"&yosoka_id={yosoka_id}")
+                if sp_direct not in candidates:
+                    candidates.append(sp_direct)
+            for href in links_by_id.get(str(yosoka_id)) or []:
+                if href not in candidates:
+                    candidates.append(href)
+            direct = candidates[0]
             tried: set = set()
             idx = 0
             while idx < len(candidates):
@@ -3443,8 +3903,10 @@ class DayCollector:
                           f" [{last_facts}]")
                 if last_final:
                     detail += f" final={last_final[:150]}"
+                detail += f" [links: {inventory}]"
             else:
                 detail = f"parse empty: pro {key} [{last_facts}]"
+                detail += f" [links: {inventory}]"
                 if last_final:
                     detail += f" final={last_final[:150]}"
                 if landed_list:
@@ -3473,7 +3935,8 @@ class DayCollector:
         distance = meta.get("distance")
         cache_key = (circuit, track, surface, distance)
         if cache_key in self.course_cache:
-            sections, period = self.course_cache[cache_key]
+            sections, period, descriptor = self.course_cache[
+                cache_key]
         else:
             pc = PC_HOST[circuit]
             base = (f"https://{pc}/race/data_list.html"
@@ -3482,6 +3945,7 @@ class DayCollector:
                 html = self.get(base)
                 describe_tables(html, f"course {race_id}")
                 period = parse_aggregation_period(html)
+                descriptor = parse_course_descriptor(html, track)
                 tabs = discover_course_tabs(html)
                 sections = {}
                 for section, _keys in _COURSE_SECTIONS:
@@ -3505,11 +3969,17 @@ class DayCollector:
                 self.fail(circuit, race_id, aq_id, "course",
                           str(exc))
                 return
-            self.course_cache[cache_key] = (sections, period)
+            self.course_cache[cache_key] = (sections, period,
+                                            descriptor)
         entry = {"arvexq_race_id": aq_id,
-                 "コース": (f"{track}{surface or ''}"
-                            f"{distance or ''}m"
-                            if distance else track)}
+                 # コース表記はページ自身の表記（例：東京芝1400m）
+                 # を正とする。レース一覧側のメタ（馬場・距離）が
+                 # 欠けると「東京」だけになり、ビルダー側の
+                 # コース照合（種牡馬成績など）が外れる。
+                 "コース": (descriptor
+                            or (f"{track}{surface or ''}"
+                                f"{distance or ''}m"
+                                if distance else track))}
         if period:
             entry["集計期間"] = period
         entry.update(sections)
@@ -4349,6 +4819,15 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
         "failures": [f for f in self.failures
                      if f["circuit"] == circuit],
     }
+    circuit_races = set()
+    for material_map in store.values():
+        if isinstance(material_map, dict):
+            circuit_races |= set(material_map.keys())
+    cp_records = {rid: rec for rid, rec in
+                  self.newspaper_cp.items()
+                  if rid in circuit_races}
+    if cp_records:
+        status["newspaperCp"] = cp_records
     for key, fname in (("entries", "race-entries"),
                        ("speed", "speed"), ("newspaper", "newspaper"),
                        ("pace", "pace"), ("pro", "pro"),
@@ -4574,6 +5053,20 @@ def run_gate(date: str, day_dir: Path, targets: list[dict],
                     if isinstance(h, dict):
                         tipsters |= set((h.get("marks") or {}).keys())
                 if tipsters and "CP予想" not in tipsters:
+                    # ただし収集時に API の一覧で「CP予想 は
+                    # 列として載っているが印が0件」と記録されて
+                    # いるレースは、CP が印を出していないだけ
+                    # （本番ブラウザ収集でも CP 列自体が無い
+                    # レースがある）ので落とさない。記録が無い
+                    # 場合は従来どおり落とす（列まるごと欠けの
+                    # 検知がこのチェックの目的）。
+                    cp_status = _load_json(
+                        box / "collection-status.json") or {}
+                    cp_rec = (cp_status.get("newspaperCp")
+                              or {}).get(rid) or {}
+                    if cp_rec.get("listed") \
+                            and cp_rec.get("marks") == 0:
+                        continue
                     failures.append({
                         "race": aq, "netkeibaRaceId": rid,
                         "material": "newspaper-cp-column",
