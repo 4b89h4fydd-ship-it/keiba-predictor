@@ -484,6 +484,36 @@ NAR_DECAY_UPGRADE_MIN_LEAD = timedelta(minutes=0)
 NK_MATERIALS_DIR = ROOT / "rewrite" / "data" / "nk_materials"
 NK_MATERIALS_CUTOVER_DATE = "2026-11-17"
 
+# Odds-free NAR lane (oddsfree-nar-v2, adopted 2026-11-29 by user
+# order, effective from the 2026-11-30 issuance): for NAR races on
+# or after the cutover whose saved netkeiba materials pass the
+# lane's completeness gate, the probability vector is REPLACED by
+# the materials-only model (arvexq/prediction/oddsfree_nar.py) —
+# no odds anywhere in its features. A race that fails the gate
+# keeps the incumbent vector and is stamped as a fallback in
+# preparedMeta.rewritePublish.oddsfreeNar; a runner the materials
+# record does not cover blocks the race's publication outright.
+# The lane arms per date: it acts only when the date's records
+# file exists under rewrite/data/oddsfree_nar/ (built pre-off by
+# scripts/arvexq_oddsfree_nar_build.py).
+ODDSFREE_NAR_CUTOVER_DATE = "2026-11-30"
+# Odds-free JRA lane (oddsfree-jra-v2, adopted 2026-11-29 by user
+# order, effective from the 2026-11-30 issuance): the JRA twin of
+# the lane above. For JRA flat races on or after the cutover whose
+# saved netkeiba materials pass the lane's completeness gate, the
+# probability vector is REPLACED by the materials-only model
+# (arvexq/prediction/oddsfree_jra.py) — newspaper marks, pace
+# percentiles and the recovered course person win rates; no odds
+# anywhere in its features. A race that fails the gate keeps the
+# incumbent vector and is stamped as a fallback in
+# preparedMeta.rewritePublish.oddsfreeJra; a runner the materials
+# record does not cover blocks the race's publication outright.
+# The lane arms per date: it acts only when the date's records
+# file exists under rewrite/data/oddsfree_jra/ (built pre-off by
+# scripts/arvexq_oddsfree_jra_build.py). Debut races keep their
+# dedicated lane and jumps races stay excluded, as before.
+ODDSFREE_JRA_CUTOVER_DATE = "2026-11-30"
+
 # Standing official course geometry (first-corner distance), one
 # record per (track, surface, distance), transcribed from official
 # pages (see _load_course_geometry). Unlike the extras / materials
@@ -3684,6 +3714,134 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
     stage_vectors["final"] = {
         str(r.number): round(r.p_win, 6)
         for r in forecast.runners if r.p_win is not None}
+    # Odds-free NAR lane (see ODDSFREE_NAR_CUTOVER_DATE above):
+    # replaces the incumbent vector wholesale for gate-passing
+    # NAR races, so marks, tickets and the master shadow below
+    # all derive from the materials-only probabilities. Runs on
+    # the full-build path only (surgical upgrades returned
+    # earlier), after every incumbent adjustment.
+    oddsfree_info: dict = {"applied": False}
+    if segment == "nar" and race_date >= ODDSFREE_NAR_CUTOVER_DATE:
+        from arvexq.prediction.oddsfree_nar import (
+            predict_race as _oddsfree_predict)
+        try:
+            _of = _oddsfree_predict(
+                race_date, race.race_id,
+                {r.number: r.name for r in forecast.runners})
+        except Exception as exc:  # a lane failure must not take
+            # the whole publish run down: fall back, and leave the
+            # error on the pack stamp where the morning check
+            # reads it.
+            _of = {"status": "fallback",
+                   "reason": (f"lane-error: {type(exc).__name__}: "
+                              f"{exc}"),
+                   "coverage": None}
+        if _of["status"] == "blocked":
+            _names = "、".join(
+                f"{u['number']}番{u['name'] or ''}"
+                for u in _of["unevaluated"])
+            return None, (f"oddsfree-nar: the materials record "
+                          f"does not cover {_names}; not "
+                          f"publishing a partial-field forecast")
+        if _of["status"] == "applied":
+            from rewrite.analysis.forecast import (
+                RaceForecast as _OfRaceForecast,
+                RunnerForecast as _OfRunnerForecast,
+                _assign_marks as _of_assign_marks)
+            from rewrite.safety.probability import (
+                distribution as _of_distribution,
+                marginals as _of_marginals)
+            _pl = _of_marginals(_of_distribution(
+                dict(_of["probs"])))
+            _ranked = sorted(_pl, key=lambda n: (-_pl[n][0],
+                                                 -_pl[n][2], n))
+            _marks = _of_assign_marks(_ranked, _pl)
+            forecast = _OfRaceForecast(
+                forecast.race_id, forecast.beta,
+                forecast.probability_status,
+                tuple(
+                    _OfRunnerForecast(
+                        number=r.number, name=r.name,
+                        ability_score=r.ability_score,
+                        strength=round(_of["probs"][r.number], 6),
+                        pace_adjustment=r.pace_adjustment,
+                        pace_reasons=r.pace_reasons,
+                        p_win=round(_pl[r.number][0], 4),
+                        p_top2=round(_pl[r.number][1], 4),
+                        p_top3=round(_pl[r.number][2], 4),
+                        mark=_marks.get(r.number, ""),
+                        status=r.status)
+                    if r.number in _pl else r
+                    for r in forecast.runners),
+                "ok")
+            oddsfree_info = {"applied": True, "armed": True, **_of}
+        elif _of["status"] == "fallback":
+            oddsfree_info = {"applied": False, "armed": True, **_of}
+    # Odds-free JRA lane (see ODDSFREE_JRA_CUTOVER_DATE above): the
+    # JRA twin of the NAR lane directly above — same replacement
+    # shape, so marks, tickets and the master shadow below all
+    # derive from the materials-only probabilities. Runs on the
+    # full-build path only, after every incumbent adjustment.
+    oddsfree_jra_info: dict = {"applied": False}
+    if segment == "jra_flat" \
+            and race_date >= ODDSFREE_JRA_CUTOVER_DATE:
+        from arvexq.prediction.oddsfree_jra import (
+            predict_race as _oddsfree_jra_predict)
+        try:
+            _ofj = _oddsfree_jra_predict(
+                race_date, race.race_id,
+                {r.number: r.name for r in forecast.runners})
+        except Exception as exc:  # a lane failure must not take
+            # the whole publish run down: fall back, and leave the
+            # error on the pack stamp where the morning check
+            # reads it.
+            _ofj = {"status": "fallback",
+                    "reason": (f"lane-error: {type(exc).__name__}: "
+                               f"{exc}"),
+                    "coverage": None}
+        if _ofj["status"] == "blocked":
+            _names = "、".join(
+                f"{u['number']}番{u['name'] or ''}"
+                for u in _ofj["unevaluated"])
+            return None, (f"oddsfree-jra: the materials record "
+                          f"does not cover {_names}; not "
+                          f"publishing a partial-field forecast")
+        if _ofj["status"] == "applied":
+            from rewrite.analysis.forecast import (
+                RaceForecast as _OfjRaceForecast,
+                RunnerForecast as _OfjRunnerForecast,
+                _assign_marks as _ofj_assign_marks)
+            from rewrite.safety.probability import (
+                distribution as _ofj_distribution,
+                marginals as _ofj_marginals)
+            _plj = _ofj_marginals(_ofj_distribution(
+                dict(_ofj["probs"])))
+            _rankedj = sorted(_plj, key=lambda n: (-_plj[n][0],
+                                                   -_plj[n][2], n))
+            _marksj = _ofj_assign_marks(_rankedj, _plj)
+            forecast = _OfjRaceForecast(
+                forecast.race_id, forecast.beta,
+                forecast.probability_status,
+                tuple(
+                    _OfjRunnerForecast(
+                        number=r.number, name=r.name,
+                        ability_score=r.ability_score,
+                        strength=round(_ofj["probs"][r.number], 6),
+                        pace_adjustment=r.pace_adjustment,
+                        pace_reasons=r.pace_reasons,
+                        p_win=round(_plj[r.number][0], 4),
+                        p_top2=round(_plj[r.number][1], 4),
+                        p_top3=round(_plj[r.number][2], 4),
+                        mark=_marksj.get(r.number, ""),
+                        status=r.status)
+                    if r.number in _plj else r
+                    for r in forecast.runners),
+                "ok")
+            oddsfree_jra_info = {"applied": True, "armed": True,
+                                 **_ofj}
+        elif _ofj["status"] == "fallback":
+            oddsfree_jra_info = {"applied": False, "armed": True,
+                                 **_ofj}
     if lane_upgrade is not None and not used_v9b:
         # The extras exist but this race still cannot take the top
         # lane (a segment without a candidate, or the v8 forecast
@@ -4126,6 +4284,51 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
             "type": "evidence-runs-shrinkage",
             "k": NAR_EVIDENCE_DECAY_K,
             "scope": "nar-only"}
+    if oddsfree_info.get("armed"):
+        # Odds-free NAR lane (oddsfree-nar-v2): the stamp records,
+        # for every NAR race the lane was armed for, whether this
+        # publication's probabilities ARE the materials-only
+        # model's (applied) or the incumbent lane's because the
+        # materials did not pass the gate (fallback, with the
+        # per-signal coverage that decided it) — the user's rule
+        # is that a fallback is never silent.
+        _of_stamp = {
+            "version": oddsfree_info.get("version"),
+            "applied": bool(oddsfree_info.get("applied")),
+            "coverage": oddsfree_info.get("coverage")}
+        if oddsfree_info.get("applied"):
+            _of_stamp["temperature"] = oddsfree_info.get(
+                "temperature")
+            _of_stamp["trainRaces"] = oddsfree_info.get(
+                "train_races")
+            _of_stamp["trainDates"] = oddsfree_info.get(
+                "train_dates")
+        else:
+            _of_stamp["fallbackReason"] = oddsfree_info.get(
+                "reason")
+        meta["rewritePublish"]["oddsfreeNar"] = _of_stamp
+    if oddsfree_jra_info.get("armed"):
+        # Odds-free JRA lane (oddsfree-jra-v2): the JRA twin of the
+        # oddsfreeNar stamp above — whether this publication's
+        # probabilities ARE the materials-only model's (applied) or
+        # the incumbent lane's because the materials did not pass
+        # the gate (fallback, with the per-signal coverage that
+        # decided it). A fallback is never silent.
+        _ofj_stamp = {
+            "version": oddsfree_jra_info.get("version"),
+            "applied": bool(oddsfree_jra_info.get("applied")),
+            "coverage": oddsfree_jra_info.get("coverage")}
+        if oddsfree_jra_info.get("applied"):
+            _ofj_stamp["temperature"] = oddsfree_jra_info.get(
+                "temperature")
+            _ofj_stamp["trainRaces"] = oddsfree_jra_info.get(
+                "train_races")
+            _ofj_stamp["trainDates"] = oddsfree_jra_info.get(
+                "train_dates")
+        else:
+            _ofj_stamp["fallbackReason"] = oddsfree_jra_info.get(
+                "reason")
+        meta["rewritePublish"]["oddsfreeJra"] = _ofj_stamp
     if nk_info.get("applied"):
         # Netkeiba-foundation stamp (2026-11-28 rebuild
         # stage 2): this publication's probabilities were

@@ -49,6 +49,12 @@ jobs:
         with:
           python-version: '3.12'
 
+      # build_publish_detail (called by the reissue process) hosts
+      # the odds-free NAR lane from 2026-11-30; it needs
+      # scikit-learn + numpy at run time.
+      - name: Install odds-free lane dependencies
+        run: python3 -m pip install -q "scikit-learn>=1.7,<2" "numpy>=1.26"
+
       - name: Process reissue requests
         env:
           SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
