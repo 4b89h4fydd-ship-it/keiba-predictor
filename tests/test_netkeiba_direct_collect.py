@@ -273,6 +273,142 @@ class ParserTests(unittest.TestCase):
         self.assertIsNone(result["horses_extra"]["1"]["stretch"])
 
 
+# --- 2026-11-30 初回実走の外れに対する修正の回帰テスト -------
+# フィクスチャは実ページ（出馬表スナップショット・SP新聞
+# スナップショット）で確認した構造を再現したもの。
+
+NAR_SHUTUBA_ODDS_HTML = """
+<table>
+<tr><th>枠</th><th>馬 番</th><th>印</th><th>馬名</th><th>性齢</th>
+<th>斤量</th><th>騎手</th><th>厩舎</th><th>馬体重 (増減)</th>
+<th class="Popular">予想 オッズ</th><th>人気</th></tr>
+<tr><td>1</td><td>1</td><td>--</td><td>テストウマ</td><td>牡4</td>
+<td>57.0</td><td>山田</td><td>佐藤</td>
+<td class="Weight"><td class="Popular Txt_R">42.2<br></td>
+<td class="Popular Txt_C"><span>8</span></td></td>
+<td>編集</td></tr>
+<tr><td>8</td><td>9</td><td>--</td><td>サンプルホース</td>
+<td>牝5</td><td>52.0</td><td>鈴木</td><td>佐藤</td>
+<td class="Weight"><td class="Popular Txt_R">48.3<br></td>
+<td class="Popular Txt_C"><span>9</span></td></td>
+<td>編集</td></tr>
+</table>
+"""
+
+JRA_SHUTUBA_ODDS_HTML = """
+<table>
+<tr><th>枠</th><th>馬 番</th><th>印</th><th>馬名</th><th>性齢</th>
+<th>斤量</th><th>騎手</th><th>厩舎</th><th>馬体重 (増減)</th>
+<th class="Popular">更新</th><th>人気</th></tr>
+<tr><td>1</td><td>1</td><td>--</td><td>テストウマ</td><td>牡3</td>
+<td>55.0</td><td>山田</td><td>佐藤</td><td></td>
+<td class="Txt_R Popular">---.-</td><td>**</td></tr>
+<tr><td>1</td><td>2</td><td>--</td><td>サンプルホース</td>
+<td>牝3</td><td>55.0</td><td>鈴木</td><td>佐藤</td><td></td>
+<td class="Txt_R Popular">3.4</td><td>1</td></tr>
+</table>
+"""
+
+PACE_DEPLOY_HTML = """
+<html><body>
+<section class="Sec_Deploy_Race">
+<div class="Title_Sec"><dl class="RacePace"><dt>ペース</dt>
+<dd class="Pace_S">S</dd></dl></div>
+<div class="DeployRace_SlideBox">
+<div class="DeployRace_SlideBoxItem"><ul>
+<li><dl><dt>先頭</dt><dd><ul><li>3ミホノ</li></ul></dd></dl></li>
+<li><dl><dt>先団</dt><dd><ul><li>1テストウマ</li></ul></dd></dl></li>
+<li><dl><dt>中団</dt><dd><ul><li>2サンプル</li></ul></dd></dl></li>
+<li><dl><dt>後方</dt><dd><ul></ul></dd></dl></li>
+</ul></div>
+<div class="DeployRace_SlideBoxItem"><ul>
+<li><dl><dt>先頭</dt><dd><ul><li>3ミホノ</li><li>1テストウマ</li>
+</ul></dd></dl></li>
+<li><dl><dt>先団</dt><dd><ul><li>2サンプル</li></ul></dd></dl></li>
+<li><dl><dt>中団</dt><dd><ul></ul></dd></dl></li>
+<li><dl><dt>後方</dt><dd><ul></ul></dd></dl></li>
+</ul></div>
+<div class="DeployRace_SlideBoxItem"><ul>
+<li><dl><dt>先頭</dt><dd><ul><li>1テストウマ</li></ul></dd></dl></li>
+<li><dl><dt>先団</dt><dd><ul><li>3ミホノ</li></ul></dd></dl></li>
+<li><dl><dt>中団</dt><dd><ul><li>2サンプル</li></ul></dd></dl></li>
+<li><dl><dt>後方</dt><dd><ul></ul></dd></dl></li>
+</ul></div>
+</div></section>
+</body></html>
+"""
+
+PRO_WINDOW_HTML = """
+<html><body><div class="OpinionList">
+<p>[1] テストウマ 指数 63.37</p>
+<p>[2] サンプルホース 指数 41.42</p>
+<p>[3] ミホノテスト 指数 55.01</p>
+</div></body></html>
+"""
+
+PRO_TABLE_HTML = """
+<html><body>
+<table>
+<tr><th>馬番</th><th>馬名</th><th>馬場適正指数</th></tr>
+<tr><td>1</td><td>テストウマ</td><td>63.37</td></tr>
+<tr><td>2</td><td>サンプルホース</td><td>41.42</td></tr>
+<tr><td>3</td><td>ミホノテスト</td><td>55.01</td></tr>
+</table></body></html>
+"""
+
+SPEED_BOTH_HTML = SPEED_HTML + SPEED5_HTML
+
+
+class RealRunFixTests(unittest.TestCase):
+    def test_header_index_ignores_spaces(self):
+        self.assertEqual(
+            nk.header_index(["枠", "馬 番", "馬名"], "馬番"), 1)
+
+    def test_nar_shutuba_odds_nested_cells(self):
+        # 地方の入れ子 td 構造＋「馬 番」見出しでも全頭・正しい
+        # 馬番で forecastWin が取れる（枠番の誤認をしない）
+        cells = nk.parse_shutuba_odds(NAR_SHUTUBA_ODDS_HTML)
+        self.assertEqual(cells["1"], {"forecastWin": 42.2})
+        self.assertEqual(cells["9"], {"forecastWin": 48.3})
+        self.assertNotIn("8", cells)
+
+    def test_jra_shutuba_odds_header_without_odds_word(self):
+        # 中央の見出しは「更新」だけ。発売前の ---.- は値なし、
+        # 数値がある行は finalWin として拾う
+        cells = nk.parse_shutuba_odds(JRA_SHUTUBA_ODDS_HTML)
+        self.assertNotIn("1", cells)
+        self.assertEqual(cells["2"], {"finalWin": 3.4})
+
+    def test_pace_deploy_structure(self):
+        self.assertEqual(nk.parse_pace_label(PACE_DEPLOY_HTML), "S")
+        result = nk.parse_pace(PACE_DEPLOY_HTML, ROSTER)
+        self.assertIsNotNone(result)
+        groups = result["positions_groups"]
+        self.assertEqual(groups["start"], [[3], [1], [2]])
+        self.assertEqual(groups["c3"], [[3, 1], [2]])
+        self.assertEqual(groups["c4"], [[1], [3], [2]])
+        self.assertEqual(result["pace_ai"], "S")
+
+    def test_pro_opinion_window_format(self):
+        values = nk.parse_pro_opinion(PRO_WINDOW_HTML, ROSTER)
+        self.assertEqual(values, {"1": 63.37, "2": 41.42,
+                                  "3": 55.01})
+
+    def test_pro_opinion_table_format(self):
+        values = nk.parse_pro_opinion(PRO_TABLE_HTML, ROSTER)
+        self.assertEqual(values, {"1": 63.37, "2": 41.42,
+                                  "3": 55.01})
+
+    def test_speed_recent5_not_from_main_table(self):
+        # 標準ビューの表（3走前〜前走）を近5走と誤読しない
+        self.assertIsNone(
+            nk._speed_table_parse(SPEED_HTML, want_recent5=True))
+        # 両表が同居するページでは近5走の表を読む
+        result = nk._speed_table_parse(SPEED_BOTH_HTML,
+                                       want_recent5=True)
+        self.assertEqual(result["1"], [53, 59, 57, 34, 28])
+
+
 def make_collector(tmp: Path) -> nk.DayCollector:
     collector = nk.DayCollector(None, "2026-11-29", tmp, 0.0,
                                 nk.ALL_MATERIALS)
