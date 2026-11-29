@@ -489,12 +489,18 @@ NK_MATERIALS_CUTOVER_DATE = "2026-11-17"
 # or after the cutover whose saved netkeiba materials pass the
 # lane's completeness gate, the probability vector is REPLACED by
 # the materials-only model (arvexq/prediction/oddsfree_nar.py) —
-# no odds anywhere in its features. A race that fails the gate
-# keeps the incumbent vector and is stamped as a fallback in
-# preparedMeta.rewritePublish.oddsfreeNar; a runner the materials
-# record does not cover blocks the race's publication outright.
-# The lane arms per date: it acts only when the date's records
-# file exists under rewrite/data/oddsfree_nar/ (built pre-off by
+# no odds anywhere in its features. There is NO fallback (the
+# incumbent-lane fallback was abolished 2026-11-30 by user order):
+# a race that fails the gate, a race whose date has no materials
+# records file, and a race the lane errors on are NOT published
+# at all — the build returns the gate reason and the per-signal
+# coverage as the run's SKIP record for the race, and no pack,
+# marks or tickets are produced for it. A runner the materials
+# record does not cover likewise blocks the race's publication
+# outright. A gate-passing publication is stamped in
+# preparedMeta.rewritePublish.oddsfreeNar. The lane arms per
+# date: it acts only when the date's records file exists under
+# rewrite/data/oddsfree_nar/ (built pre-off by
 # scripts/arvexq_oddsfree_nar_build.py).
 ODDSFREE_NAR_CUTOVER_DATE = "2026-11-30"
 # Odds-free JRA lane (oddsfree-jra-v2, adopted 2026-11-29 by user
@@ -504,15 +510,34 @@ ODDSFREE_NAR_CUTOVER_DATE = "2026-11-30"
 # probability vector is REPLACED by the materials-only model
 # (arvexq/prediction/oddsfree_jra.py) — newspaper marks, pace
 # percentiles and the recovered course person win rates; no odds
-# anywhere in its features. A race that fails the gate keeps the
-# incumbent vector and is stamped as a fallback in
-# preparedMeta.rewritePublish.oddsfreeJra; a runner the materials
-# record does not cover blocks the race's publication outright.
-# The lane arms per date: it acts only when the date's records
-# file exists under rewrite/data/oddsfree_jra/ (built pre-off by
+# anywhere in its features. Like the NAR lane there is NO
+# fallback (abolished 2026-11-30 by user order): a race that
+# fails the gate, a race whose date has no materials records
+# file, and a race the lane errors on are NOT published at all —
+# the gate reason and the per-signal coverage are the run's SKIP
+# record for the race. A runner the materials record does not
+# cover likewise blocks the race's publication outright. A
+# gate-passing publication is stamped in
+# preparedMeta.rewritePublish.oddsfreeJra. The lane arms per
+# date: it acts only when the date's records file exists under
+# rewrite/data/oddsfree_jra/ (built pre-off by
 # scripts/arvexq_oddsfree_jra_build.py). Debut races keep their
 # dedicated lane and jumps races stay excluded, as before.
 ODDSFREE_JRA_CUTOVER_DATE = "2026-11-30"
+
+
+def _oddsfree_coverage_text(coverage) -> str:
+    """One-line per-signal coverage for a not-published record.
+
+    The odds-free lanes' gate outcomes are recorded on the publish
+    run's SKIP line (an unpublished race has no pack to stamp), so
+    the coverage that decided the gate is rendered into that line:
+    "nk_avg5=1.0, pace_c3_pct=0.4, press_all=0.0". A lane outcome
+    without coverage (no record, no records file) reads
+    "unavailable"."""
+    if not isinstance(coverage, dict) or not coverage:
+        return "unavailable"
+    return ", ".join(f"{k}={coverage[k]}" for k in sorted(coverage))
 
 # Standing official course geometry (first-corner distance), one
 # record per (track, surface, distance), transcribed from official
@@ -3729,13 +3754,16 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 race_date, race.race_id,
                 {r.number: r.name for r in forecast.runners})
         except Exception as exc:  # a lane failure must not take
-            # the whole publish run down: fall back, and leave the
-            # error on the pack stamp where the morning check
-            # reads it.
-            _of = {"status": "fallback",
-                   "reason": (f"lane-error: {type(exc).__name__}: "
-                              f"{exc}"),
-                   "coverage": None}
+            # the whole publish run down — but with the fallback
+            # abolished (2026-11-30, user order) it must not
+            # quietly publish on the incumbent lane either: the
+            # race is not published, and the error is its SKIP
+            # record.
+            return None, (f"oddsfree-nar: not publishing — the "
+                          f"materials lane errored "
+                          f"({type(exc).__name__}: {exc}); a race "
+                          f"whose materials gate cannot be passed "
+                          f"is not issued on any lane")
         if _of["status"] == "blocked":
             _names = "、".join(
                 f"{u['number']}番{u['name'] or ''}"
@@ -3743,6 +3771,33 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
             return None, (f"oddsfree-nar: the materials record "
                           f"does not cover {_names}; not "
                           f"publishing a partial-field forecast")
+        if _of["status"] == "fallback":
+            # No-fallback (2026-11-30, user order): the gate was
+            # not passed, so the race is not issued — not on the
+            # materials lane and not on the incumbent lane. The
+            # gate reason and the per-signal coverage are the
+            # race's record (the run's SKIP line); no pack, marks
+            # or tickets are produced for it.
+            return None, (f"oddsfree-nar: not publishing — the "
+                          f"materials gate was not passed "
+                          f"({_of.get('reason')}); coverage "
+                          f"{_oddsfree_coverage_text(_of.get('coverage'))}; "
+                          f"a gate-failing race is not issued on "
+                          f"any lane")
+        if _of["status"] == "unavailable":
+            # The date's materials records file does not exist, so
+            # no race of the date can pass the gate. With the
+            # fallback abolished the race is not issued on the
+            # incumbent lane either.
+            return None, (f"oddsfree-nar: not publishing — no "
+                          f"materials records file for "
+                          f"{race_date}, so the materials gate "
+                          f"cannot be passed; a race without the "
+                          f"materials is not issued on any lane")
+        if _of["status"] != "applied":
+            return None, (f"oddsfree-nar: not publishing — "
+                          f"unexpected lane status "
+                          f"{_of['status']!r}; failing closed")
         if _of["status"] == "applied":
             from rewrite.analysis.forecast import (
                 RaceForecast as _OfRaceForecast,
@@ -3775,8 +3830,6 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                     for r in forecast.runners),
                 "ok")
             oddsfree_info = {"applied": True, "armed": True, **_of}
-        elif _of["status"] == "fallback":
-            oddsfree_info = {"applied": False, "armed": True, **_of}
     # Odds-free JRA lane (see ODDSFREE_JRA_CUTOVER_DATE above): the
     # JRA twin of the NAR lane directly above — same replacement
     # shape, so marks, tickets and the master shadow below all
@@ -3792,13 +3845,16 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 race_date, race.race_id,
                 {r.number: r.name for r in forecast.runners})
         except Exception as exc:  # a lane failure must not take
-            # the whole publish run down: fall back, and leave the
-            # error on the pack stamp where the morning check
-            # reads it.
-            _ofj = {"status": "fallback",
-                    "reason": (f"lane-error: {type(exc).__name__}: "
-                               f"{exc}"),
-                    "coverage": None}
+            # the whole publish run down — but with the fallback
+            # abolished (2026-11-30, user order) it must not
+            # quietly publish on the incumbent lane either: the
+            # race is not published, and the error is its SKIP
+            # record.
+            return None, (f"oddsfree-jra: not publishing — the "
+                          f"materials lane errored "
+                          f"({type(exc).__name__}: {exc}); a race "
+                          f"whose materials gate cannot be passed "
+                          f"is not issued on any lane")
         if _ofj["status"] == "blocked":
             _names = "、".join(
                 f"{u['number']}番{u['name'] or ''}"
@@ -3806,6 +3862,33 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
             return None, (f"oddsfree-jra: the materials record "
                           f"does not cover {_names}; not "
                           f"publishing a partial-field forecast")
+        if _ofj["status"] == "fallback":
+            # No-fallback (2026-11-30, user order): the gate was
+            # not passed, so the race is not issued — not on the
+            # materials lane and not on the incumbent lane. The
+            # gate reason and the per-signal coverage are the
+            # race's record (the run's SKIP line); no pack, marks
+            # or tickets are produced for it.
+            return None, (f"oddsfree-jra: not publishing — the "
+                          f"materials gate was not passed "
+                          f"({_ofj.get('reason')}); coverage "
+                          f"{_oddsfree_coverage_text(_ofj.get('coverage'))}; "
+                          f"a gate-failing race is not issued on "
+                          f"any lane")
+        if _ofj["status"] == "unavailable":
+            # The date's materials records file does not exist, so
+            # no race of the date can pass the gate. With the
+            # fallback abolished the race is not issued on the
+            # incumbent lane either.
+            return None, (f"oddsfree-jra: not publishing — no "
+                          f"materials records file for "
+                          f"{race_date}, so the materials gate "
+                          f"cannot be passed; a race without the "
+                          f"materials is not issued on any lane")
+        if _ofj["status"] != "applied":
+            return None, (f"oddsfree-jra: not publishing — "
+                          f"unexpected lane status "
+                          f"{_ofj['status']!r}; failing closed")
         if _ofj["status"] == "applied":
             from rewrite.analysis.forecast import (
                 RaceForecast as _OfjRaceForecast,
@@ -3838,9 +3921,6 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                     for r in forecast.runners),
                 "ok")
             oddsfree_jra_info = {"applied": True, "armed": True,
-                                 **_ofj}
-        elif _ofj["status"] == "fallback":
-            oddsfree_jra_info = {"applied": False, "armed": True,
                                  **_ofj}
     if lane_upgrade is not None and not used_v9b:
         # The extras exist but this race still cannot take the top
@@ -4285,13 +4365,15 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
             "k": NAR_EVIDENCE_DECAY_K,
             "scope": "nar-only"}
     if oddsfree_info.get("armed"):
-        # Odds-free NAR lane (oddsfree-nar-v2): the stamp records,
-        # for every NAR race the lane was armed for, whether this
-        # publication's probabilities ARE the materials-only
-        # model's (applied) or the incumbent lane's because the
-        # materials did not pass the gate (fallback, with the
-        # per-signal coverage that decided it) — the user's rule
-        # is that a fallback is never silent.
+        # Odds-free NAR lane (oddsfree-nar-v2): the stamp records
+        # that this publication's probabilities ARE the
+        # materials-only model's, with the gate coverage that
+        # admitted it. Since the fallback was abolished
+        # (2026-11-30, user order) the stamp only ever records an
+        # applied publication: an armed race that does not pass
+        # the gate is not published at all and never reaches this
+        # stamp — its record is the publish run's SKIP line, which
+        # carries the gate reason and the per-signal coverage.
         _of_stamp = {
             "version": oddsfree_info.get("version"),
             "applied": bool(oddsfree_info.get("applied")),
@@ -4303,17 +4385,14 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 "train_races")
             _of_stamp["trainDates"] = oddsfree_info.get(
                 "train_dates")
-        else:
-            _of_stamp["fallbackReason"] = oddsfree_info.get(
-                "reason")
         meta["rewritePublish"]["oddsfreeNar"] = _of_stamp
     if oddsfree_jra_info.get("armed"):
-        # Odds-free JRA lane (oddsfree-jra-v2): the JRA twin of the
-        # oddsfreeNar stamp above — whether this publication's
-        # probabilities ARE the materials-only model's (applied) or
-        # the incumbent lane's because the materials did not pass
-        # the gate (fallback, with the per-signal coverage that
-        # decided it). A fallback is never silent.
+        # Odds-free JRA lane (oddsfree-jra-v2): the JRA twin of
+        # the oddsfreeNar stamp above — it records only an applied
+        # publication, with the gate coverage that admitted it.
+        # A gate-failing JRA flat race is not published at all
+        # (no fallback since 2026-11-30) and never reaches this
+        # stamp; its record is the publish run's SKIP line.
         _ofj_stamp = {
             "version": oddsfree_jra_info.get("version"),
             "applied": bool(oddsfree_jra_info.get("applied")),
@@ -4325,9 +4404,6 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 "train_races")
             _ofj_stamp["trainDates"] = oddsfree_jra_info.get(
                 "train_dates")
-        else:
-            _ofj_stamp["fallbackReason"] = oddsfree_jra_info.get(
-                "reason")
         meta["rewritePublish"]["oddsfreeJra"] = _ofj_stamp
     if nk_info.get("applied"):
         # Netkeiba-foundation stamp (2026-11-28 rebuild
