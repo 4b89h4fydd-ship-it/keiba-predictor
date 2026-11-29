@@ -25,6 +25,13 @@ _ALIASES = {
     # frame-exacta amount was stored as a second, phantom 馬連 payout
     # for the same combination (Kawasaki 2026-11-09 1R/4R et al.).
     "枠連単": "枠連単",
+    # netkeiba labels this pool "枠単" on its result pages (its odds
+    # menu type=b9 uses the same label). Without the alias the whole
+    # row was dropped as an unrecognised section opener: on
+    # 2026-11-29 all eight Kanazawa frame-exacta payouts were missing
+    # from the netkeiba-sourced snapshot while the official tables
+    # (which spell it 枠連単) had them.
+    "枠単": "枠連単",
     "馬連": "馬連", "馬複": "馬連", "馬連複": "馬連",
     "ワイド": "ワイド",
     "馬単": "馬単", "馬連単": "馬単",
