@@ -2064,6 +2064,78 @@ def _nk_materials_upgrade_info(old: dict, now: datetime) -> dict | None:
             "reason": "nk-materials-upgrade"}
 
 
+def _oddsfree_upgrade_info(old: dict, now: datetime) -> dict | None:
+    """Facts for the odds-free (materials-only) lane re-issue.
+
+    A stored forecast qualifies only when ALL of these hold:
+
+    - the race belongs to a lane circuit on/after that lane's
+      cutover: a NAR race dated >= ODDSFREE_NAR_CUTOVER_DATE, or
+      a JRA flat race dated >= ODDSFREE_JRA_CUTOVER_DATE (jumps
+      races stay excluded and debut races keep their dedicated
+      lane, exactly as in the lane blocks inside
+      build_publish_detail);
+    - its pack does NOT already carry the lane's applied stamp
+      (preparedMeta.rewritePublish.oddsfreeNar / oddsfreeJra
+      with applied true) — the exactly-once property is
+      structural, as with the nk-materials upgrade;
+    - the date's materials records file exists and carries a
+      record for this race (the lane arms per date on the file:
+      rewrite/data/oddsfree_<circuit>/<date>.json).
+
+    The 2026-11-30 incident this exists for: the whole day was
+    first-published by the day-ahead prefetch BEFORE the date's
+    records file landed, so every race froze on the incumbent
+    lane and no later cycle could ever reach the lane block —
+    the freeze exceptions had no odds-free kind. The rebuild
+    runs the lane itself: a gate-passing race is re-issued on
+    the materials-only lane; a gate-failing one is not
+    published by the rebuild at all (the no-fallback rule),
+    exactly as a first publication on/after the cutover
+    behaves. Anything unreadable does not qualify; the caller
+    keeps the frozen forecast (fail-closed).
+    """
+    from arvexq.prediction.unified_product import race_family
+
+    race_date = str(old.get("date") or "")
+    race_id = str(old.get("id") or "")
+    if not race_id or not race_date:
+        return None
+    marker = (old.get("preparedMeta") or {}).get("rewritePublish")
+    if not isinstance(marker, dict):
+        return None
+    if race_id.startswith("nar-"):
+        if race_date < ODDSFREE_NAR_CUTOVER_DATE:
+            return None
+        stamp = marker.get("oddsfreeNar")
+        if isinstance(stamp, dict) and stamp.get("applied"):
+            return None
+        from arvexq.prediction.oddsfree_nar import (
+            load_day_records as _of_load)
+    elif race_id.startswith("jra-"):
+        if race_date < ODDSFREE_JRA_CUTOVER_DATE:
+            return None
+        if race_family(old) in ("jumps", "debut"):
+            return None
+        stamp = marker.get("oddsfreeJra")
+        if isinstance(stamp, dict) and stamp.get("applied"):
+            return None
+        from arvexq.prediction.oddsfree_jra import (
+            load_day_records as _of_load)
+    else:
+        return None
+    try:
+        records = _of_load(race_date)
+    except Exception:
+        return None
+    if not records or race_id not in records:
+        return None
+    return {"publishedAt": marker.get("publishedAt"),
+            "firstPublishedAt": marker.get("firstPublishedAt"),
+            "previousAbilityLane": marker.get("abilityLane"),
+            "reason": "oddsfree-upgrade"}
+
+
 def _career_recovery_upgrade_info(old: dict, now: datetime) -> dict | None:
     """Facts for the career-recovery re-issue of a frozen v9b race.
 
@@ -3303,6 +3375,7 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
     env_repair_upgrade = None
     decay_upgrade = None
     nk_upgrade = None
+    oddsfree_upgrade = None
     career_upgrade = None
     guard_upgrade = None
     fresh_blend_upgrade = None
@@ -3364,12 +3437,20 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                         and env_repair_upgrade is None
                         and decay_upgrade is None
                         and nk_upgrade is None):
+                    oddsfree_upgrade = _oddsfree_upgrade_info(
+                        old, now)
+                if (blend_upgrade is None
+                        and env_repair_upgrade is None
+                        and decay_upgrade is None
+                        and nk_upgrade is None
+                        and oddsfree_upgrade is None):
                     career_upgrade = _career_recovery_upgrade_info(
                         old, now)
                 if (blend_upgrade is None
                         and env_repair_upgrade is None
                         and decay_upgrade is None
                         and nk_upgrade is None
+                        and oddsfree_upgrade is None
                         and career_upgrade is None):
                     guard_upgrade = _override_guard_upgrade_info(
                         old, now)
@@ -3377,6 +3458,7 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                         and env_repair_upgrade is None
                         and decay_upgrade is None
                         and nk_upgrade is None
+                        and oddsfree_upgrade is None
                         and career_upgrade is None
                         and guard_upgrade is None):
                     fresh_blend_upgrade = _fresh_blend_upgrade_info(
@@ -3385,6 +3467,7 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                         and env_repair_upgrade is None
                         and decay_upgrade is None
                         and nk_upgrade is None
+                        and oddsfree_upgrade is None
                         and career_upgrade is None
                         and guard_upgrade is None
                         and fresh_blend_upgrade is None):
@@ -3481,6 +3564,8 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                     decay_upgrade["receipt"] = freeze[1]
                 elif nk_upgrade is not None:
                     nk_upgrade["receipt"] = freeze[1]
+                elif oddsfree_upgrade is not None:
+                    oddsfree_upgrade["receipt"] = freeze[1]
                 elif career_upgrade is not None:
                     career_upgrade["receipt"] = freeze[1]
                 elif guard_upgrade is not None:
@@ -3564,6 +3649,7 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 and env_repair_upgrade is None \
                 and decay_upgrade is None \
                 and nk_upgrade is None \
+                and oddsfree_upgrade is None \
                 and career_upgrade is None \
                 and guard_upgrade is None \
                 and fresh_blend_upgrade is None:
@@ -4011,6 +4097,24 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                       f"(receipt {str(guard_upgrade['receipt'])[:12]}…); "
                       f"override-guard rebuild did not land the "
                       f"guard; keeping the frozen forecast")
+    if oddsfree_upgrade is not None and not (
+            oddsfree_info.get("applied")
+            or oddsfree_jra_info.get("applied")):
+        # The upgrade was attempted but the rebuild did not land
+        # on the materials-only lane (the lane block did not run
+        # for this race's segment): re-issuing now would rewrite
+        # a forecast on sale WITHOUT the one change that justifies
+        # it. Keep the frozen forecast byte-stable; a later cycle
+        # can retry while the qualification holds. (A gate
+        # failure inside the lane never reaches this point: the
+        # lane block itself returns the race's not-published
+        # record, per the no-fallback rule.)
+        return None, (f"frozen: already published ready "
+                      f"(receipt "
+                      f"{str(oddsfree_upgrade['receipt'])[:12]}…); "
+                      f"odds-free rebuild did not land the "
+                      f"materials-only lane; keeping the frozen "
+                      f"forecast")
     # Trifecta R24 (adopted 2026-11-08 by user order after the
     # screen on the graded 194 production races: B ROI 0.7230 ->
     # R24 0.9055): formation B's mark-order skeleton with the win
@@ -4705,6 +4809,48 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                      "were computed by the retired layered stack; "
                      "the forecast is recomputed on the "
                      "foundation path while the race is still "
+                     "pre-post"),
+        }
+    if oddsfree_upgrade is not None:
+        # Odds-free re-issue of a frozen forecast: this race was
+        # first published before the date's materials records
+        # file landed (the day-ahead prefetch beat the records),
+        # so it froze on the incumbent lane; the rebuild above
+        # ran the materials-only lane and its probabilities now
+        # stand on the saved netkeiba materials alone. Same audit
+        # chain as the other re-issues: the first publication
+        # time is preserved and the previous receipt is recorded.
+        # The exactly-once property is structural: the rebuilt
+        # product carries the oddsfreeNar / oddsfreeJra applied
+        # stamp, so _oddsfree_upgrade_info can never qualify
+        # this race again.
+        previous = (old.get("preparedMeta") or {}).get("rewritePublish") or {}
+        prev_revision = previous.get("revision")
+        prev_count = (prev_revision.get("revisionCount")
+                      if isinstance(prev_revision, dict) else None)
+        meta["rewritePublish"]["firstPublishedAt"] = (
+            oddsfree_upgrade.get("firstPublishedAt")
+            or oddsfree_upgrade.get("publishedAt") or captured)
+        meta["rewritePublish"]["revision"] = {
+            "kind": "oddsfree-upgrade",
+            "reason": "oddsfree-upgrade",
+            "revisedAt": captured,
+            "revisionCount": (prev_count if isinstance(prev_count, int)
+                              else 0) + 1,
+            "previousReceiptSha256": oddsfree_upgrade["receipt"],
+            "previousAbilityLane": (
+                oddsfree_upgrade.get("previousAbilityLane") or V9B_LANE),
+            "abilityLane": (
+                meta["rewritePublish"].get("abilityLane") or V9B_LANE),
+            "note": ("one-time odds-free lane adoption "
+                     "(user instruction 2026-11-29, effective "
+                     "2026-11-30): this race was first published "
+                     "before the date's materials records file "
+                     "reached the repository, so it stood on the "
+                     "incumbent lane; the forecast is recomputed "
+                     "by the materials-only model "
+                     "(oddsfree-nar-v2 / oddsfree-jra-v2 — no odds "
+                     "in its features) while the race is still "
                      "pre-post"),
         }
     if career_upgrade is not None:
