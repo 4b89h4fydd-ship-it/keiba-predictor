@@ -570,5 +570,164 @@ class GateTests(unittest.TestCase):
                 f["material"] == "race-entries" for f in failures))
 
 
+# ------------------------------------------------------------------
+# 実走#2診断に基づく修正分（2026-11-30）
+# ------------------------------------------------------------------
+
+SPEED_PAST_HTML = """
+<table class="SpeedIndex_Table Past">
+<tr class="Header">
+<th>馬 番</th><th>チェック</th><th>馬名</th>
+<th>過去1年<br>最高</th>
+<th colspan="5">近走成績<br>[1行目]場名・芝ダート・距離<br>
+[2行目]ペース・タイム指数・馬場指数</th>
+<th>5走<br>平均</th><th>単勝<br>オッズ</th><th>人 気</th>
+</tr>
+<tr class="Header"><th>5走前</th><th>4走前</th><th>3走前</th>
+<th>2走前</th><th>前走</th></tr>
+<tr><td>1</td><td></td><td>テストウマ</td>
+<td>東京芝1400 S 86 (-29)</td>
+<td>東京芝1600 S 88 (-20)</td><td>中山芝1600 M 84 (-18)</td>
+<td>中京芝1600 S 77 (-18)</td><td>東京芝1400 S 70 (-27)</td>
+<td>東京芝1400 S 86 (-29)</td>
+<td>81</td><td>10.8</td><td>5</td></tr>
+<tr><td>2</td><td></td><td>サンプルホース</td>
+<td>中京芝1400 M 97 (-20)</td>
+<td></td><td>-</td>
+<td>新潟芝1200 M 85 (-18)</td><td>中京芝1400 M 97 (-20)</td>
+<td>東京芝1600 M 83 (-23)</td>
+<td>85</td><td>7.0</td><td>3</td></tr>
+</table>
+"""
+
+OIKIRI_HTML = """
+<table class="race_table_01 nk_tb_common OikiriTable Stable_Time">
+<tr><th>枠</th><th>馬 番</th><th>馬名</th><th>日付</th>
+<th>コース</th><th>馬場</th><th>乗り役</th>
+<th class="TrainTime">調教タイム ラップ表示</th><th>位置</th>
+<th>脚色</th><th>評価</th></tr>
+<tr><td class="Waku1">1</td><td class="Umaban">1</td>
+<td class="Horse_Info fc">テストウマ 前走</td>
+<td class="Training_Day">2026/11/26(木)</td><td>美Ｗ</td>
+<td>良</td><td>助手</td>
+<td class="TrainingTimeData txt_l">85.4 (15.8) 69.6</td>
+<td>2</td><td class="TrainingLoad">馬也</td>
+<td class="Training_Critic">動き平凡</td>
+<td class="Rank_D">D</td></tr>
+<tr><td class="Waku1">1</td><td class="Umaban">2</td>
+<td class="Horse_Info fc">サンプルホース 前走</td>
+<td class="Training_Day">2026/11/26(木)</td><td>栗坂</td>
+<td>良</td><td>騎手</td>
+<td class="TrainingTimeData txt_l">52.1 (12.4)</td>
+<td>5</td><td class="TrainingLoad">強め</td>
+<td class="Training_Critic">好調子</td>
+<td class="Rank_B">B</td></tr>
+</table>
+"""
+
+PRO_LIST_PAYLOAD = {
+    "status": "OK",
+    "data": {"ary_item": [
+        {"common_yid": "N1", "goods_kbn": "no1_free",
+         "yosoka_name": "本<br>紙<br>",
+         "mark": {"1": "3", "2": "2", "3": "1"}},
+        {"common_yid": "N12", "goods_kbn": "no1_premium",
+         "yosoka_name": "C<br>P<br>予<br>想<br>",
+         "mark": {"0": "1", "1": "5", "2": "4"}},
+        {"common_yid": "U1", "goods_kbn": "umai_sell",
+         "yosoka_name": "売り物", "mark": {"1": "1"}},
+    ], "base_info": {}},
+}
+
+YOSO_DATA_PAYLOAD = {
+    "status": "OK",
+    "data": {"yoso_comment": "",
+             "yoso_shirushi":
+                 '[{"Bamei9": "テストウマ", "MarkID": "1",'
+                 ' "Umaban": 1, "Wakuban": 1},'
+                 ' {"Bamei9": "サンプルホース", "MarkID": "4",'
+                 ' "Umaban": 2, "Wakuban": 1}]'},
+}
+
+
+class Run2FixTests(unittest.TestCase):
+    def test_speed_run_value(self):
+        self.assertEqual(
+            nk._speed_run_value("東京芝1600 S 88 (-20)"), 88)
+        self.assertEqual(
+            nk._speed_run_value("中京ダ1800 M 92 (3)"), 92)
+        self.assertEqual(nk._speed_run_value("85"), 85)
+        self.assertIsNone(nk._speed_run_value("-"))
+        self.assertIsNone(nk._speed_run_value(""))
+
+    def test_speed_recent5_past_table(self):
+        result = nk.parse_speed_recent5(SPEED_PAST_HTML)
+        self.assertEqual(result["1"], [88, 84, 77, 70, 86])
+        self.assertEqual(result["2"], [None, None, 85, 97, 83])
+        # want_recent5 経由でも同じ結果
+        via = nk._speed_table_parse(SPEED_PAST_HTML,
+                                    want_recent5=True)
+        self.assertEqual(via, result)
+
+    def test_parse_jsonp(self):
+        payload = nk.parse_jsonp(
+            'cb({"status": "OK", "data": {"x": 1}})')
+        self.assertEqual(payload["data"]["x"], 1)
+        self.assertIsNone(nk.parse_jsonp(
+            'cb({"status": "NG", "reason": "x"})'))
+        self.assertIsNone(nk.parse_jsonp("not json"))
+
+    def test_pro_yoso_list_umaban_keys(self):
+        # 本紙は馬番キー解釈、CP予想は0始まり位置解釈で読める
+        columns, marks = nk.parse_pro_yoso_list(
+            PRO_LIST_PAYLOAD, ROSTER)
+        self.assertEqual(columns, ["本紙", "CP予想"])
+        self.assertEqual(marks["本紙"],
+                         {"1": "▲", "2": "○", "3": "◎"})
+        self.assertEqual(marks["CP予想"],
+                         {"1": "◎", "2": "☆", "3": "△"})
+
+    def test_yoso_data_honshi(self):
+        honshi = nk.parse_yoso_data(YOSO_DATA_PAYLOAD)
+        self.assertEqual(honshi, {"1": "◎", "2": "△"})
+
+    def test_choose_newspaper_marks_honshi_override(self):
+        columns, marks = nk.choose_newspaper_marks(
+            ["本紙"], {"本紙": {"1": "▲"}}, {"1": "◎", "2": "△"})
+        self.assertEqual(marks["本紙"], {"1": "◎", "2": "△"})
+        self.assertEqual(columns, ["本紙"])
+
+    def test_oikiri(self):
+        result = nk.parse_oikiri(OIKIRI_HTML)
+        self.assertEqual(result, {"1": "動き平凡D", "2": "好調子B"})
+
+    def test_disk_cache_freshness(self):
+        with tempfile.TemporaryDirectory() as td:
+            cache = nk.HorseDiskCache(Path(td))
+            cache.put("ped", "H1", "2026-11-01", {"sire": "X"})
+            cache.put("result-runs", "H1", "2026-11-01",
+                      [{"date": "2026-10-01"}])
+            cache.put("result-runs", "H2", "2026-11-30", [])
+            c1 = nk.DayCollector.__new__(nk.DayCollector)
+            c1.date = "2026-11-30"
+            # 構造情報は古くても可、結果由来は対象日以降のみ
+            self.assertTrue(c1._disk_fresh(
+                "ped", cache.get("ped", "H1")))
+            self.assertFalse(c1._disk_fresh(
+                "result-runs", cache.get("result-runs", "H1")))
+            self.assertTrue(c1._disk_fresh(
+                "result-runs", cache.get("result-runs", "H2")))
+
+    def test_page_asset_summary(self):
+        html = ('<html><head>'
+                '<script src="https://cdn.example.com/a.js">'
+                '</script>'
+                '<script>var u = "/api/api_get_x.html";</script>'
+                '</head><body>shell</body></html>')
+        summary = nk.page_asset_summary(html)
+        self.assertIn("a.js", summary)
+        self.assertIn("/api/api_get_x.html", summary)
+
+
 if __name__ == "__main__":
     unittest.main()
