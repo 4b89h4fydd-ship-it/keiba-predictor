@@ -5,7 +5,7 @@
   "races": 2,
   "horses_extra": 22,
   "stretch_nonnull": 0,
-  "style_class_nonnull": 0
+  "style_class_nonnull": 22
  },
  "races": {
   "202646113001": {
@@ -16,26 +16,54 @@
       10,
       4,
       6,
-      8,
-      9,
-      3,
       2,
-      7,
-      1,
+      7
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      3
+     ]
+    ],
+    "c3": [
+     [
+      10,
+      9,
+      8,
+      6,
+      7
+     ],
+     [
+      4,
+      2,
+      1
+     ],
+     [
+      3,
       5
      ]
     ],
     "c4": [
      [
       10,
-      4,
-      6,
-      8,
       9,
-      3,
+      6,
+      7
+     ],
+     [
+      4,
+      8,
       2,
-      7,
-      1,
+      1
+     ],
+     [
+      3,
       5
      ]
     ]
@@ -44,52 +72,52 @@
     "1": {
      "name": "ワールドラブ",
      "stretch": null,
-     "style_class": null
+     "style_class": "追込"
     },
     "2": {
      "name": "ダイバーシティ",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "3": {
      "name": "シャドウマッドネス",
      "stretch": null,
-     "style_class": null
+     "style_class": "追込"
     },
     "4": {
      "name": "グスタフ",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "5": {
      "name": "ティアップファイト",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "6": {
      "name": "リュウノアーチスト",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "7": {
      "name": "フェスティヴイリス",
      "stretch": null,
-     "style_class": null
+     "style_class": "追込"
     },
     "8": {
      "name": "アマソナ",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "9": {
      "name": "ソルセルリ",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "10": {
      "name": "ハンターワディー",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     }
    }
   },
@@ -100,31 +128,63 @@
      [
       10,
       3,
-      5,
       2,
-      1,
       8,
-      6,
-      7,
       4,
-      11,
+      11
+     ],
+     [
+      5,
+      1,
+      6,
+      12
+     ],
+     [
+      7,
+      9
+     ]
+    ],
+    "c3": [
+     [
+      5,
+      3,
+      6,
+      1,
+      4
+     ],
+     [
+      10,
+      2,
+      7,
       12,
+      11
+     ],
+     [
+      8
+     ],
+     [
       9
      ]
     ],
     "c4": [
      [
-      10,
-      3,
       5,
-      2,
-      1,
-      8,
+      3,
       6,
+      1,
+      4
+     ],
+     [
+      2,
       7,
-      4,
-      11,
       12,
+      11
+     ],
+     [
+      10,
+      8
+     ],
+     [
       9
      ]
     ]
@@ -133,62 +193,62 @@
     "1": {
      "name": "サンディエゴ",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "2": {
      "name": "ヴュルディヒ",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "3": {
      "name": "スルガダイナゴン",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "4": {
      "name": "サヨノトレイダー",
      "stretch": null,
-     "style_class": null
+     "style_class": "追込"
     },
     "5": {
      "name": "ミッキーストライク",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "6": {
      "name": "ポッドフェスタ",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "7": {
      "name": "ウォークアップ",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "8": {
      "name": "メイショウタビズキ",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "9": {
      "name": "アレンパ",
      "stretch": null,
-     "style_class": null
+     "style_class": "差し"
     },
     "10": {
      "name": "キトン",
      "stretch": null,
-     "style_class": null
+     "style_class": "先行"
     },
     "11": {
      "name": "スミソニアン",
      "stretch": null,
-     "style_class": null
+     "style_class": "追込"
     },
     "12": {
      "name": "イチニチショチョウ",
      "stretch": null,
-     "style_class": null
+     "style_class": "追込"
     }
    }
   }

@@ -2,10 +2,10 @@
  "version": "nk-materials-v14",
  "date": "2026-11-30",
  "source": "netkeiba-forward-collection",
- "generatedAt": "2026-11-30T06:23:08+09:00",
+ "generatedAt": "2026-11-30T07:25:37+09:00",
  "fieldCoverage": {
   "horses": 18,
-  "speed": 0,
+  "speed": 12,
   "bestTime": 0,
   "headToHead": 0,
   "pedigree": 0,
@@ -31,15 +31,14 @@
   "courseJockey": 0,
   "courseTrainer": 0,
   "speedSlope": 18,
-  "speedDev": 0,
+  "speedDev": 12,
   "speedVol": 18,
   "speedSd": 18,
   "speedOverlap": 18,
-  "speedFit": 0,
-  "speedBias": 0
+  "speedFit": 11,
+  "speedBias": 10
  },
  "zeroCoverage": [
-  "speed",
   "bestTime",
   "headToHead",
   "pedigree",
@@ -57,10 +56,7 @@
   "stableComment",
   "pressRating",
   "courseJockey",
-  "courseTrainer",
-  "speedDev",
-  "speedFit",
-  "speedBias"
+  "courseTrainer"
  ],
  "zeroCoverageExplained": {
   "mariaIndex": "no pro-index file supplied to this build (the Maria / track-aptitude indices ride the pro-forecast opinion pages)",
@@ -69,7 +65,6 @@
   "stableComment": "the source published no stable comments for these races (published=false)"
  },
  "zeroCoverageUnexplained": [
-  "speed",
   "bestTime",
   "headToHead",
   "pedigree",
@@ -83,20 +78,17 @@
   "commentText",
   "pressRating",
   "courseJockey",
-  "courseTrainer",
-  "speedDev",
-  "speedFit",
-  "speedBias"
+  "courseTrainer"
  ],
  "races": {
   "jra-2026-11-30-東京-12": {
    "netkeibaRaceId": "202605050912",
    "horses": {
     "1": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
+     "nk_best": 86,
+     "nk_avg5": 81,
+     "nk_dist": 86,
+     "nk_course": 88,
      "nk_recent": [
       88,
       84,
@@ -113,25 +105,25 @@
      ],
      "pace": {
       "start": {
-       "rank": 11,
-       "pct": 0.6111
+       "rank": 15,
+       "pct": 0.8333
       },
       "corner3": {
-       "rank": 11,
-       "pct": 0.6111
+       "rank": 15,
+       "pct": 0.8333
       },
       "corner4": {
-       "rank": 9,
-       "pct": 0.5
+       "rank": 15,
+       "pct": 0.8333
       }
      },
      "nkFormDev": 53.0,
      "nkAiScore": null,
      "odds": {
-      "publishWin": 10.9,
-      "finalWin": 10.9,
-      "placeLow": 4.2,
-      "placeHigh": 6.0
+      "publishWin": 11.4,
+      "finalWin": 11.4,
+      "placeLow": 3.7,
+      "placeHigh": 5.4
      },
      "press": {
       "name": "ピエドゥラパン",
@@ -156,10 +148,10 @@
      "babaIndex": null
     },
     "2": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
+     "nk_best": 97,
+     "nk_avg5": 85,
+     "nk_dist": 97,
+     "nk_course": 85,
      "nk_recent": [
       85,
       77,
@@ -176,25 +168,25 @@
      ],
      "pace": {
       "start": {
-       "rank": 9,
-       "pct": 0.5
+       "rank": 3,
+       "pct": 0.1667
       },
       "corner3": {
-       "rank": 9,
-       "pct": 0.5
+       "rank": 3,
+       "pct": 0.1667
       },
       "corner4": {
-       "rank": 6,
-       "pct": 0.3333
+       "rank": 3,
+       "pct": 0.1667
       }
      },
      "nkFormDev": 56.0,
      "nkAiScore": null,
      "odds": {
-      "publishWin": 7.3,
-      "finalWin": 7.3,
+      "publishWin": 7.7,
+      "finalWin": 7.7,
       "placeLow": 2.2,
-      "placeHigh": 3.0
+      "placeHigh": 3.1
      },
      "press": {
       "name": "ヤマニンアレシス",
@@ -219,10 +211,10 @@
      "babaIndex": null
     },
     "3": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
+     "nk_best": 89,
+     "nk_avg5": 86,
+     "nk_dist": 89,
+     "nk_course": 86,
      "nk_recent": [
       88,
       84,
@@ -239,25 +231,25 @@
      ],
      "pace": {
       "start": {
-       "rank": 2,
-       "pct": 0.1111
+       "rank": 6,
+       "pct": 0.3333
       },
       "corner3": {
-       "rank": 2,
-       "pct": 0.1111
+       "rank": 6,
+       "pct": 0.3333
       },
       "corner4": {
-       "rank": 2,
-       "pct": 0.1111
+       "rank": 5,
+       "pct": 0.2778
       }
      },
      "nkFormDev": 56.0,
      "nkAiScore": null,
      "odds": {
-      "publishWin": 5.3,
-      "finalWin": 5.3,
+      "publishWin": 4.9,
+      "finalWin": 4.9,
       "placeLow": 1.5,
-      "placeHigh": 1.8
+      "placeHigh": 1.7
      },
      "press": {
       "name": "ワディアルリヤハ",
@@ -282,10 +274,10 @@
      "babaIndex": null
     },
     "4": {
-     "nk_best": null,
-     "nk_avg5": null,
+     "nk_best": 89,
+     "nk_avg5": 81,
      "nk_dist": null,
-     "nk_course": null,
+     "nk_course": 87,
      "nk_recent": [
       84,
       66,
@@ -302,23 +294,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 1,
-       "pct": 0.0556
+       "rank": 5,
+       "pct": 0.2778
       },
       "corner3": {
-       "rank": 1,
-       "pct": 0.0556
+       "rank": 10,
+       "pct": 0.5556
       },
       "corner4": {
-       "rank": 1,
-       "pct": 0.0556
+       "rank": 10,
+       "pct": 0.5556
       }
      },
      "odds": {
-      "publishWin": 15.3,
-      "finalWin": 15.3,
-      "placeLow": 3.9,
-      "placeHigh": 5.6
+      "publishWin": 15.8,
+      "finalWin": 15.8,
+      "placeLow": 4.0,
+      "placeHigh": 5.8
      },
      "press": {
       "name": "ラヴノー",
@@ -345,10 +337,10 @@
      "babaIndex": null
     },
     "5": {
-     "nk_best": null,
-     "nk_avg5": null,
+     "nk_best": 97,
+     "nk_avg5": 73,
      "nk_dist": null,
-     "nk_course": null,
+     "nk_course": 90,
      "nk_recent": [
       97,
       80,
@@ -365,23 +357,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 14,
-       "pct": 0.7778
-      },
-      "corner3": {
-       "rank": 14,
-       "pct": 0.7778
-      },
-      "corner4": {
        "rank": 12,
        "pct": 0.6667
+      },
+      "corner3": {
+       "rank": 8,
+       "pct": 0.4444
+      },
+      "corner4": {
+       "rank": 7,
+       "pct": 0.3889
       }
      },
      "odds": {
-      "publishWin": 23.9,
-      "finalWin": 23.9,
-      "placeLow": 6.0,
-      "placeHigh": 8.8
+      "publishWin": 24.7,
+      "finalWin": 24.7,
+      "placeLow": 6.2,
+      "placeHigh": 9.1
      },
      "press": {
       "name": "シャンクス",
@@ -406,10 +398,10 @@
      "babaIndex": null
     },
     "6": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
+     "nk_best": 87,
+     "nk_avg5": 77,
+     "nk_dist": 87,
+     "nk_course": 87,
      "nk_recent": [
       87,
       72,
@@ -426,23 +418,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 18,
-       "pct": 1.0
+       "rank": 2,
+       "pct": 0.1111
       },
       "corner3": {
-       "rank": 18,
-       "pct": 1.0
+       "rank": 2,
+       "pct": 0.1111
       },
       "corner4": {
-       "rank": 18,
-       "pct": 1.0
+       "rank": 2,
+       "pct": 0.1111
       }
      },
      "odds": {
-      "publishWin": 39.3,
-      "finalWin": 39.3,
+      "publishWin": 43.8,
+      "finalWin": 43.8,
       "placeLow": 12.5,
-      "placeHigh": 18.4
+      "placeHigh": 18.5
      },
      "press": {
       "name": "ホットゥトロット",
@@ -467,10 +459,10 @@
      "babaIndex": null
     },
     "7": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
+     "nk_best": 91,
+     "nk_avg5": 78,
+     "nk_dist": 91,
+     "nk_course": 87,
      "nk_recent": [
       65,
       86,
@@ -487,23 +479,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 10,
-       "pct": 0.5556
+       "rank": 4,
+       "pct": 0.2222
       },
       "corner3": {
-       "rank": 10,
-       "pct": 0.5556
+       "rank": 13,
+       "pct": 0.7222
       },
       "corner4": {
-       "rank": 7,
-       "pct": 0.3889
+       "rank": 13,
+       "pct": 0.7222
       }
      },
      "odds": {
-      "publishWin": 21.4,
-      "finalWin": 21.4,
-      "placeLow": 4.2,
-      "placeHigh": 6.0
+      "publishWin": 22.6,
+      "finalWin": 22.6,
+      "placeLow": 4.3,
+      "placeHigh": 6.2
      },
      "press": {
       "name": "ルクスアドラー",
@@ -530,9 +522,9 @@
      "babaIndex": null
     },
     "8": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
+     "nk_best": 99,
+     "nk_avg5": 95,
+     "nk_dist": 99,
      "nk_course": null,
      "nk_recent": [
       96,
@@ -550,23 +542,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 8,
-       "pct": 0.4444
+       "rank": 13,
+       "pct": 0.7222
       },
       "corner3": {
-       "rank": 8,
-       "pct": 0.4444
+       "rank": 4,
+       "pct": 0.2222
       },
       "corner4": {
-       "rank": 5,
-       "pct": 0.2778
+       "rank": 9,
+       "pct": 0.5
       }
      },
      "odds": {
-      "publishWin": 5.3,
-      "finalWin": 5.3,
-      "placeLow": 1.7,
-      "placeHigh": 2.2
+      "publishWin": 5.5,
+      "finalWin": 5.5,
+      "placeLow": 1.8,
+      "placeHigh": 2.3
      },
      "press": {
       "name": "ペールノエル",
@@ -593,10 +585,10 @@
      "babaIndex": null
     },
     "9": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
+     "nk_best": 88,
+     "nk_avg5": 82,
+     "nk_dist": 88,
+     "nk_course": 81,
      "nk_recent": [
       72,
       88,
@@ -613,23 +605,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 4,
-       "pct": 0.2222
+       "rank": 9,
+       "pct": 0.5
       },
       "corner3": {
-       "rank": 4,
-       "pct": 0.2222
+       "rank": 18,
+       "pct": 1.0
       },
       "corner4": {
-       "rank": 4,
-       "pct": 0.2222
+       "rank": 18,
+       "pct": 1.0
       }
      },
      "odds": {
-      "publishWin": 27.9,
-      "finalWin": 27.9,
-      "placeLow": 5.5,
-      "placeHigh": 8.0
+      "publishWin": 27.8,
+      "finalWin": 27.8,
+      "placeLow": 5.6,
+      "placeHigh": 8.2
      },
      "press": {
       "name": "カフェラバー",
@@ -654,10 +646,10 @@
      "babaIndex": null
     },
     "10": {
-     "nk_best": null,
+     "nk_best": 85,
      "nk_avg5": null,
      "nk_dist": null,
-     "nk_course": null,
+     "nk_course": 85,
      "nk_recent": [
       null,
       85,
@@ -674,23 +666,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 5,
-       "pct": 0.2778
+       "rank": 10,
+       "pct": 0.5556
       },
       "corner3": {
        "rank": 5,
        "pct": 0.2778
       },
       "corner4": {
-       "rank": 8,
-       "pct": 0.4444
+       "rank": 4,
+       "pct": 0.2222
       }
      },
      "odds": {
-      "publishWin": 17.2,
-      "finalWin": 17.2,
-      "placeLow": 6.2,
-      "placeHigh": 9.0
+      "publishWin": 17.0,
+      "finalWin": 17.0,
+      "placeLow": 6.0,
+      "placeHigh": 8.8
      },
      "press": {
       "name": "ペプチドドリーム",
@@ -715,7 +707,7 @@
      "babaIndex": null
     },
     "11": {
-     "nk_best": null,
+     "nk_best": 57,
      "nk_avg5": null,
      "nk_dist": null,
      "nk_course": null,
@@ -735,23 +727,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 16,
-       "pct": 0.8889
+       "rank": 8,
+       "pct": 0.4444
       },
       "corner3": {
-       "rank": 16,
-       "pct": 0.8889
+       "rank": 12,
+       "pct": 0.6667
       },
       "corner4": {
-       "rank": 14,
-       "pct": 0.7778
+       "rank": 12,
+       "pct": 0.6667
       }
      },
      "odds": {
-      "publishWin": 25.8,
-      "finalWin": 25.8,
-      "placeLow": 6.9,
-      "placeHigh": 10.2
+      "publishWin": 17.5,
+      "finalWin": 17.5,
+      "placeLow": 6.8,
+      "placeHigh": 10.0
      },
      "press": {
       "name": "ユキノグラス",
@@ -776,10 +768,10 @@
      "babaIndex": null
     },
     "12": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
+     "nk_best": 93,
+     "nk_avg5": 79,
+     "nk_dist": 85,
+     "nk_course": 93,
      "nk_recent": [
       60,
       79,
@@ -796,23 +788,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 13,
-       "pct": 0.7222
+       "rank": 16,
+       "pct": 0.8889
       },
       "corner3": {
-       "rank": 13,
-       "pct": 0.7222
+       "rank": 16,
+       "pct": 0.8889
       },
       "corner4": {
-       "rank": 11,
-       "pct": 0.6111
+       "rank": 16,
+       "pct": 0.8889
       }
      },
      "odds": {
-      "publishWin": 11.7,
-      "finalWin": 11.7,
-      "placeLow": 2.4,
-      "placeHigh": 3.3
+      "publishWin": 10.9,
+      "finalWin": 10.9,
+      "placeLow": 2.3,
+      "placeHigh": 3.2
      },
      "press": {
       "name": "カズノダイジョウ",
@@ -837,7 +829,7 @@
      "babaIndex": null
     },
     "13": {
-     "nk_best": null,
+     "nk_best": 82,
      "nk_avg5": null,
      "nk_dist": null,
      "nk_course": null,
@@ -857,21 +849,21 @@
      ],
      "pace": {
       "start": {
-       "rank": 15,
-       "pct": 0.8333
+       "rank": 18,
+       "pct": 1.0
       },
       "corner3": {
-       "rank": 15,
-       "pct": 0.8333
+       "rank": 9,
+       "pct": 0.5
       },
       "corner4": {
-       "rank": 13,
-       "pct": 0.7222
+       "rank": 8,
+       "pct": 0.4444
       }
      },
      "odds": {
-      "publishWin": 23.8,
-      "finalWin": 23.8,
+      "publishWin": 24.8,
+      "finalWin": 24.8,
       "placeLow": 5.3,
       "placeHigh": 7.8
      },
@@ -900,8 +892,8 @@
      "babaIndex": null
     },
     "14": {
-     "nk_best": null,
-     "nk_avg5": null,
+     "nk_best": 91,
+     "nk_avg5": 70,
      "nk_dist": null,
      "nk_course": null,
      "nk_recent": [
@@ -920,23 +912,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 6,
-       "pct": 0.3333
+       "rank": 14,
+       "pct": 0.7778
       },
       "corner3": {
-       "rank": 6,
-       "pct": 0.3333
+       "rank": 14,
+       "pct": 0.7778
       },
       "corner4": {
-       "rank": 15,
-       "pct": 0.8333
+       "rank": 14,
+       "pct": 0.7778
       }
      },
      "odds": {
-      "publishWin": 32.1,
-      "finalWin": 32.1,
-      "placeLow": 6.7,
-      "placeHigh": 9.9
+      "publishWin": 33.4,
+      "finalWin": 33.4,
+      "placeLow": 6.8,
+      "placeHigh": 10.0
      },
      "press": {
       "name": "ディーズメンフィス",
@@ -961,10 +953,10 @@
      "babaIndex": null
     },
     "15": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
+     "nk_best": 96,
+     "nk_avg5": 75,
+     "nk_dist": 92,
+     "nk_course": 92,
      "nk_recent": [
       96,
       89,
@@ -981,23 +973,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 12,
-       "pct": 0.6667
+       "rank": 1,
+       "pct": 0.0556
       },
       "corner3": {
-       "rank": 12,
-       "pct": 0.6667
+       "rank": 1,
+       "pct": 0.0556
       },
       "corner4": {
-       "rank": 10,
-       "pct": 0.5556
+       "rank": 1,
+       "pct": 0.0556
       }
      },
      "odds": {
-      "publishWin": 24.8,
-      "finalWin": 24.8,
-      "placeLow": 8.5,
-      "placeHigh": 12.6
+      "publishWin": 26.0,
+      "finalWin": 26.0,
+      "placeLow": 7.8,
+      "placeHigh": 11.5
      },
      "press": {
       "name": "クレセントウイング",
@@ -1022,10 +1014,10 @@
      "babaIndex": null
     },
     "16": {
-     "nk_best": null,
+     "nk_best": 68,
      "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
+     "nk_dist": 76,
+     "nk_course": 68,
      "nk_recent": [
       56,
       41,
@@ -1042,23 +1034,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 7,
-       "pct": 0.3889
+       "rank": 17,
+       "pct": 0.9444
       },
       "corner3": {
-       "rank": 7,
-       "pct": 0.3889
+       "rank": 17,
+       "pct": 0.9444
       },
       "corner4": {
-       "rank": 16,
-       "pct": 0.8889
+       "rank": 17,
+       "pct": 0.9444
       }
      },
      "odds": {
-      "publishWin": 32.5,
-      "finalWin": 32.5,
-      "placeLow": 8.8,
-      "placeHigh": 13.0
+      "publishWin": 33.2,
+      "finalWin": 33.2,
+      "placeLow": 8.7,
+      "placeHigh": 12.8
      },
      "press": {
       "name": "ベルヴィヴァン",
@@ -1085,7 +1077,7 @@
     "17": {
      "nk_best": null,
      "nk_avg5": null,
-     "nk_dist": null,
+     "nk_dist": 73,
      "nk_course": null,
      "nk_recent": [
       31,
@@ -1103,23 +1095,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 3,
-       "pct": 0.1667
+       "rank": 11,
+       "pct": 0.6111
       },
       "corner3": {
-       "rank": 3,
-       "pct": 0.1667
+       "rank": 11,
+       "pct": 0.6111
       },
       "corner4": {
-       "rank": 3,
-       "pct": 0.1667
+       "rank": 11,
+       "pct": 0.6111
       }
      },
      "odds": {
-      "publishWin": 10.1,
-      "finalWin": 10.1,
-      "placeLow": 3.5,
-      "placeHigh": 5.0
+      "publishWin": 10.7,
+      "finalWin": 10.7,
+      "placeLow": 3.7,
+      "placeHigh": 5.4
      },
      "press": {
       "name": "テキサスツイスター",
@@ -1146,8 +1138,8 @@
     "18": {
      "nk_best": null,
      "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
+     "nk_dist": 87,
+     "nk_course": 87,
      "nk_recent": [
       49,
       60,
@@ -1164,23 +1156,23 @@
      ],
      "pace": {
       "start": {
-       "rank": 17,
-       "pct": 0.9444
+       "rank": 7,
+       "pct": 0.3889
       },
       "corner3": {
-       "rank": 17,
-       "pct": 0.9444
+       "rank": 7,
+       "pct": 0.3889
       },
       "corner4": {
-       "rank": 17,
-       "pct": 0.9444
+       "rank": 6,
+       "pct": 0.3333
       }
      },
      "odds": {
-      "publishWin": 121.6,
-      "finalWin": 121.6,
-      "placeLow": 19.1,
-      "placeHigh": 28.2
+      "publishWin": 128.2,
+      "finalWin": 128.2,
+      "placeLow": 19.9,
+      "placeHigh": 29.3
      },
      "press": {
       "name": "カップッチョ",
@@ -1206,7 +1198,7 @@
     }
    },
    "courseAnalysis": {
-    "コース": "東京",
+    "コース": "東京芝1400m",
     "集計期間": "過去3年間",
     "得意な調教師": {
      "行": [
@@ -1502,7 +1494,7 @@
     },
     "_note": "netkeiba_direct_collect"
    },
-   "paceLabel": "S",
+   "paceLabel": "M",
    "firstCornerMeters": null
   }
  }

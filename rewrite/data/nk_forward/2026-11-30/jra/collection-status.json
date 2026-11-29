@@ -61,7 +61,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "pro-maria",
-   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 [links: anchors=646 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050912&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050912&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050912&rf=shutuba_submenu']]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -70,7 +70,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "pro-baba",
-   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 [links: anchors=646 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050912&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050912&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050912&rf=shutuba_submenu']]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -82,5 +82,11 @@
    "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18 [shell assets: src:https://cdnv2.netkeiba.com/img.racev4.sp/common/js/jquery-1.12.4.min.js src:https://cdnv2.netkeiba.com/img.racev4.sp/common/js/route.min.js src:https://cdnv2.netkeiba.com/img.bbs.sp/common/js/bbs.action.utf8.js?20201014 src:https://cdnv2.netkeiba.com/img.racev4.sp/common/js/jquery.colorbox.js src:https://cdnv2.netkeiba.com/img.racev4.sp/common/js/jquery.cookie.js src:https://cdnv2.netkeiba.com/img.regist.sp/commo]",
    "source": "netkeiba_direct_collect"
   }
- ]
+ ],
+ "newspaperCp": {
+  "202605050912": {
+   "listed": true,
+   "marks": 0
+  }
+ }
 }
