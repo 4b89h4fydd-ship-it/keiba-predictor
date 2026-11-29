@@ -1,0 +1,336 @@
+"""Odds-free NAR lane (oddsfree-nar-v2): the materials-only forecast.
+
+Adopted 2026-11-29 by user order ("材料だけ方式を採用"), effective from
+the 2026-11-30 issuance. For NAR races whose saved netkeiba materials
+pass the completeness gate, the win probabilities come from a logistic
+regression over within-race percentiles of the saved material signals
+ONLY — no odds, no popularity, no forecast odds, no incumbent-lane
+probabilities anywhere in the features (the feature-name audit in the
+source measurement hit zero banned names).
+
+Provenance: this is the oddsfree-model-v2 NAR configuration measured in
+~/workspace/.scratch/oddsfree-model-v2 (newspaper marks + time index +
+baba at the center; the no-contribution materials maria / best_time /
+siblings_wr dropped), carried into production unchanged. As shadow
+role 7 (hidden_files/shadow-validation) it beat the incumbent v5 lane
+on every headline metric on 2026-11-29 (39 NAR races, same-race
+comparison: logloss 1.534 vs 1.575, top-1 rate 0.538 vs 0.436, upset
+capture 4/4 vs 1/4). The 2026-11-29 Kochi final (3-9-4) landed the
+materials-only marks 1st-2nd-3rd, which is what the user cited when
+adopting the lane.
+
+Daily shape (walk-forward, exactly as measured):
+  * training = every accumulated NAR record dated BEFORE the target
+    date (rewrite/data/oddsfree_nar/dataset.json), refit each morning;
+  * temperature calibration is fitted on the training side only;
+  * the target date's race records (signals + rotation/venue feats,
+    built pre-off from the saved materials by
+    scripts/arvexq_oddsfree_nar_build.py into
+    rewrite/data/oddsfree_nar/<date>.json) are scored with that model.
+
+Per-race gate: for each core signal the model actually relies on
+(GATE_CORE — the v2 completeness axes minus maria, which the v2 model
+does not use), at least GATE_THRESHOLD of the field must carry a
+value. A race that fails the gate keeps the incumbent forecast
+(fallback) and the publish lane stamps that fact into the pack. A
+runner in the published field that the materials record does not
+cover at all gets NO probability from this lane: the lane reports it
+as blocked, by number and name, and the publish lane stops that
+race's issuance instead of publishing a partial field.
+"""
+from __future__ import annotations
+
+import json
+import math
+import os
+
+import numpy as np
+from sklearn.linear_model import LogisticRegression
+
+LANE_VERSION = "oddsfree-nar-v2"
+#: First issuance date on this lane (user decision, 2026-11-29).
+CUTOVER_DATE = "2026-11-30"
+
+#: All material signals in the source model's fixed order
+#: (oddsfree-model run_model.SIGNALS).
+SIGNALS = ['nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
+           'maria', 'baba', 'press_all', 'press_cp', 'pace_start_pct',
+           'pace_c3_pct', 'pace_c4_pct', 'stretch', 'form_dev',
+           'best_time', 'siblings_wr', 'course_jockey', 'course_trainer',
+           'ha_overall', 'ha_sections', 'grade']
+#: Signals the v2 NAR model drops (measured no-contribution).
+NAR_DROP = ('maria', 'best_time', 'siblings_wr')
+#: NAR-only raw features appended after the signal percentiles
+#: (oddsfree-model run_model.NAR_FEATS).
+NAR_FEATS = ['rot_cat', 'venue_top3s', 'venue_avgfinpct', 'jock_top3r',
+             'trainer_wr']
+#: Gate axes: the core signals among those the model actually uses.
+#: (maria was a v1/v2-report completeness axis but is NOT a model
+#: input in v2, so it is not a gate axis here.)
+GATE_CORE = ['press_all', 'nk_avg5', 'pace_c3_pct']
+GATE_THRESHOLD = 0.90
+MIN_TRAIN_RACES = 20
+
+_REPO_ROOT = os.path.dirname(os.path.dirname(
+    os.path.dirname(os.path.abspath(__file__))))
+DEFAULT_DATA_DIR = os.path.join(_REPO_ROOT, 'rewrite', 'data',
+                                'oddsfree_nar')
+
+
+def data_dir() -> str:
+    return os.environ.get('ARVEXQ_ODDSFREE_NAR_DIR') or DEFAULT_DATA_DIR
+
+
+# ---------------------------------------------------------------------
+# Feature construction — ported verbatim in behaviour from
+# oddsfree-model/work/run_model.py (pct_rank, nar_feat_raw) and
+# oddsfree-model-v2/work/run_v2.py (build_features2 with NAR_DROP).
+# ---------------------------------------------------------------------
+
+def pct_rank(vals):
+    """vals {n: float|None} -> {n: percentile in (0,1]}, avg ties."""
+    present = {n: v for n, v in vals.items() if v is not None}
+    if not present:
+        return {}
+    total = len(present)
+    out = {}
+    for n, v in present.items():
+        less = sum(1 for u in present.values() if u < v)
+        eq = sum(1 for u in present.values() if u == v)
+        out[n] = (less + 0.5 * eq) / total
+    return out
+
+
+def nar_feat_raw(race, n):
+    f = (race.get('feat') or {}).get(str(n)) or {}
+    out = {}
+    d = f.get('rot_days')
+    out['rot_cat'] = None if d is None else (1.0 if d <= 14 else
+                                             (0.0 if d >= 36 else 0.5))
+    vs, vt = f.get('venue_starts'), f.get('venue_top3')
+    out['venue_top3s'] = ((vt + 1) / (vs + 4)) if vs else None
+    out['venue_avgfinpct'] = f.get('venue_avgfinpct')
+    js, jt = f.get('jock_starts'), f.get('jock_top3')
+    out['jock_top3r'] = ((jt + 3) / (js + 10)) if js and js >= 10 else None
+    ts, tw = f.get('trainer_starts'), f.get('trainer_wins')
+    out['trainer_wr'] = ((tw + 1) / (ts + 10)) if ts else None
+    return out
+
+
+def build_features(race):
+    """{horse_number: [features]}, feature names — NAR v2 config."""
+    sig = race['signals']
+    field = race['field']
+    kept = [k for k in SIGNALS if k not in NAR_DROP]
+    pcts = {k: pct_rank({n: (sig.get(str(n)) or {}).get(k)
+                         for n in field})
+            for k in kept}
+    names = []
+    for k in kept:
+        names += [k + '_pct', k + '_miss']
+    raw = {k: {n: nar_feat_raw(race, n)[k] for n in field}
+           for k in NAR_FEATS}
+    nar_pcts = {}
+    for k in NAR_FEATS:
+        if k == 'venue_avgfinpct':
+            nar_pcts[k] = pct_rank({n: (-v if v is not None else None)
+                                    for n, v in raw[k].items()})
+        elif k == 'rot_cat':
+            nar_pcts[k] = raw[k]
+        else:
+            nar_pcts[k] = pct_rank(raw[k])
+        names += [k, k + '_miss']
+    X = {}
+    for n in field:
+        row = []
+        for k in kept:
+            v = pcts[k].get(n)
+            row += [v if v is not None else 0.5,
+                    0.0 if v is not None else 1.0]
+        for k in NAR_FEATS:
+            v = nar_pcts[k].get(n)
+            row += [v if v is not None else 0.5,
+                    0.0 if v is not None else 1.0]
+        X[n] = row
+    return X, names
+
+
+def feature_names():
+    return build_features({'signals': {}, 'field': [1], 'feat': {}})[1]
+
+
+# ---------------------------------------------------------------------
+# Model — ported from oddsfree-model-v2 train_predict2 (LR branch):
+# standardize, LogisticRegression(C=1.0, lbfgs), temperature fitted on
+# the training side only, within-race softmax.
+# ---------------------------------------------------------------------
+
+def _softmax_probs(scores_by_race, T):
+    out = {}
+    for rid, sc in scores_by_race.items():
+        z = {n: s / T for n, s in sc.items()}
+        m = max(z.values())
+        ex = {n: math.exp(v - m) for n, v in z.items()}
+        tot = sum(ex.values())
+        out[rid] = {str(n): v / tot for n, v in ex.items()}
+    return out
+
+
+def _fit_temperature(scores_by_race, races):
+    win = {r['race_id']: r['winner'] for r in races}
+    best_T, best_ll = 1.0, 1e18
+    for T in [0.3 + 0.05 * i for i in range(51)]:
+        probs = _softmax_probs(scores_by_race, T)
+        ll = -np.mean([math.log(max(probs[r][str(win[r])], 1e-12))
+                       for r in probs])
+        if ll < best_ll:
+            best_ll, best_T = ll, T
+    return best_T
+
+
+class DayModel:
+    """The model for one target date: trained on all accumulated
+    NAR records dated before it."""
+
+    def __init__(self, date, train_races):
+        self.date = date
+        self.train_races = len(train_races)
+        self.train_dates = sorted({r['date'] for r in train_races})
+        Xs, ys = [], []
+        for r in train_races:
+            X, _ = build_features(r)
+            for n in r['field']:
+                Xs.append(X[n])
+                ys.append(1 if n == r['winner'] else 0)
+        Xtr = np.array(Xs)
+        self.mu = Xtr.mean(axis=0)
+        self.sd = Xtr.std(axis=0)
+        self.sd[self.sd == 0] = 1.0
+        self.clf = LogisticRegression(C=1.0, max_iter=2000,
+                                      solver='lbfgs')
+        self.clf.fit((Xtr - self.mu) / self.sd, np.array(ys))
+
+        def score(races):
+            out = {}
+            for r in races:
+                X, _ = build_features(r)
+                arr = np.array([X[n] for n in r['field']])
+                s = self.clf.decision_function((arr - self.mu) / self.sd)
+                out[r['race_id']] = {n: float(v) for n, v in
+                                     zip(r['field'], s)}
+            return out
+
+        self.temperature = _fit_temperature(score(train_races),
+                                            train_races)
+        self._score = score
+
+    def predict(self, race):
+        """{str(horse_number): win probability} for one race record."""
+        probs = _softmax_probs(self._score([race]), self.temperature)
+        return probs[race['race_id']]
+
+
+_MODEL_CACHE: dict = {}
+
+
+def day_model(date, base=None):
+    """Cached DayModel for `date`, or None when the accumulation is
+    missing / too small to train on."""
+    base = base or data_dir()
+    key = (base, date)
+    if key in _MODEL_CACHE:
+        return _MODEL_CACHE[key]
+    path = os.path.join(base, 'dataset.json')
+    model = None
+    if os.path.exists(path):
+        records = json.load(open(path))
+        train = [r for r in records
+                 if r.get('segment') == 'nar' and r['date'] < date
+                 and r.get('winner') is not None]
+        if len(train) >= MIN_TRAIN_RACES:
+            model = DayModel(date, train)
+    _MODEL_CACHE[key] = model
+    return model
+
+
+# ---------------------------------------------------------------------
+# Records and gate
+# ---------------------------------------------------------------------
+
+def load_day_records(date, base=None):
+    """{race_id: record} for the target date, or None when the date's
+    records file does not exist (the lane is not armed for the date)."""
+    base = base or data_dir()
+    path = os.path.join(base, date + '.json')
+    if not os.path.exists(path):
+        return None
+    records = json.load(open(path))
+    return {r['race_id']: r for r in records}
+
+
+def race_gate(record):
+    """(passed, coverage) — per-race completeness over GATE_CORE."""
+    field = record['field']
+    coverage = {}
+    for k in GATE_CORE:
+        have = sum(1 for n in field
+                   if (record['signals'].get(str(n)) or {}).get(k)
+                   is not None)
+        coverage[k] = round(have / len(field), 4) if field else 0.0
+    return all(v >= GATE_THRESHOLD for v in coverage.values()), coverage
+
+
+def predict_race(date, race_id, field_names, base=None):
+    """Lane decision for one race.
+
+    field_names: {horse_number: name} of the field about to be
+    published (the publish lane's active roster).
+
+    Returns a dict with 'status':
+      'unavailable' — no records file for the date (lane not armed);
+                      the caller proceeds on the incumbent lane and
+                      stamps nothing.
+      'fallback'    — the incumbent forecast stands; 'reason' and
+                      'coverage' say why, for the pack stamp.
+      'blocked'     — 'unevaluated' lists {number, name} runners the
+                      materials record does not cover; the caller
+                      must NOT publish this race from any lane mix.
+      'applied'     — 'probs' {horse_number: win probability} from
+                      this lane, plus gate/temperature/train info.
+    """
+    records = load_day_records(date, base)
+    if records is None:
+        return {'status': 'unavailable', 'version': LANE_VERSION}
+    record = records.get(race_id)
+    if record is None:
+        return {'status': 'fallback', 'version': LANE_VERSION,
+                'reason': 'no-materials-record',
+                'coverage': None}
+    missing = [n for n in sorted(field_names)
+               if n not in record['field']]
+    if missing:
+        return {'status': 'blocked', 'version': LANE_VERSION,
+                'reason': 'runners-not-in-materials-record',
+                'unevaluated': [{'number': n, 'name': field_names[n]}
+                                 for n in missing]}
+    passed, coverage = race_gate(record)
+    if not passed:
+        return {'status': 'fallback', 'version': LANE_VERSION,
+                'reason': 'materials-gate', 'coverage': coverage}
+    model = day_model(date, base)
+    if model is None:
+        return {'status': 'fallback', 'version': LANE_VERSION,
+                'reason': 'train-accumulation-unavailable',
+                'coverage': coverage}
+    # Score exactly the published field: record rows for runners no
+    # longer in the field (late scratches) are dropped first, so the
+    # percentiles and the softmax stand on the field being published.
+    sub = dict(record)
+    sub['field'] = [n for n in record['field'] if n in field_names]
+    probs = model.predict(sub)
+    return {'status': 'applied', 'version': LANE_VERSION,
+            'probs': {int(n): p for n, p in probs.items()},
+            'coverage': coverage,
+            'temperature': model.temperature,
+            'train_races': model.train_races,
+            'train_dates': model.train_dates}

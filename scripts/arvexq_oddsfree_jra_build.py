@@ -1,0 +1,256 @@
+#!/usr/bin/env python3
+"""Build one date's odds-free JRA race records (pre-off, no results).
+
+Reads the date's saved netkeiba forward materials (speed-index /
+newspaper / pace-forecast / nk-judgements / pro-index /
+course-analysis-targets, the flat layout written by the collection
+lane under netkeiba-forward/<date>/jra/), the date's nk-materials
+file (scripts/arvexq_nk_materials_build.py output — the source of
+the course person win rates, coursePersons.jockey/trainer.winRate,
+recovered 2026-11-29 by the normalised name join) and the date's
+race packs (field, per-horse past runs), and writes
+rewrite/data/oddsfree_jra/<date>.json in the dataset schema the
+lane consumes (arvexq/prediction/oddsfree_jra.py).
+
+Only JRA flat races are built: jumps races (surface 障害) are
+skipped, as they are excluded from issuance. Nothing here reads
+results, payouts, odds or popularity: the field is the packs'
+non-scratched roster, and a race whose pack is missing simply gets
+no record (the lane then falls back for that race and stamps the
+reason).
+
+The signal extraction is the same mapping as
+oddsfree-model/work/build_dataset.py (and the NAR twin of this
+script), so a date built by both paths carries identical signals;
+the only JRA difference is that course_jockey / course_trainer are
+filled from the nk-materials coursePersons blocks instead of being
+left missing.
+
+Usage:
+  python3 scripts/arvexq_oddsfree_jra_build.py --date 2026-11-30 \
+      --materials-dir <netkeiba-forward/2026-11-30/jra> \
+      --packs-dir <dir of jra-2026-11-30-*.json packs> \
+      [--nk-materials rewrite/data/nk_materials/2026-11-30.json] \
+      [--out rewrite/data/oddsfree_jra/2026-11-30.json]
+"""
+from __future__ import annotations
+
+import argparse
+import glob
+import json
+import os
+from datetime import date as _date
+
+MARK_POINTS = {'◎': 5, '○': 4, '▲': 3, '△': 2, '☆': 1}
+
+
+def _num(v):
+    return float(v) if isinstance(v, (int, float)) \
+        and not isinstance(v, bool) else None
+
+
+def _press_signals(marks):
+    if not isinstance(marks, dict):
+        return None, None, None
+    total, cp, ai = 0, None, None
+    for tipster, mark in marks.items():
+        pts = MARK_POINTS.get(mark, 0)
+        total += pts
+        if tipster == 'CP予想':
+            cp = pts
+        if tipster.startswith('AI予想'):
+            ai = pts
+    return total, cp, ai
+
+
+def _pace_pcts(race_entry):
+    """positions_groups -> per-horse percentile (rank / group size)."""
+    out = {}
+    groups = (race_entry or {}).get('positions_groups') or {}
+    for phase, key in (('start', 'pace_start_pct'), ('c3', 'pace_c3_pct'),
+                       ('c4', 'pace_c4_pct')):
+        flat = []
+        for g in groups.get(phase) or []:
+            flat.extend(g)
+        for i, n in enumerate(flat):
+            pct = (i + 1) / max(len(flat), 1)
+            out.setdefault(str(n), {})[key] = pct
+    return out
+
+
+def _dparse(s):
+    y, m, d = s.split('-')
+    return _date(int(y), int(m), int(d))
+
+
+def _horse_feat(pack_horse, rdate, venue):
+    runs = []
+    seen = set()
+    for src in ('allPastRuns', 'recentRaces'):
+        for run in pack_horse.get(src) or []:
+            if run.get('date') and run.get('finish'):
+                key = (run['date'], run.get('track'),
+                       run.get('raceNumber'), run.get('distance'))
+                if key in seen:
+                    continue
+                seen.add(key)
+                if _dparse(run['date']) < rdate:
+                    runs.append(run)
+    runs.sort(key=lambda x: x['date'])
+    feat = {}
+    if runs:
+        feat['rot_days'] = (rdate - _dparse(runs[-1]['date'])).days
+        v = [x for x in runs if x.get('track') == venue]
+        if v:
+            feat['venue_starts'] = len(v)
+            feat['venue_wins'] = sum(1 for x in v if x['finish'] == 1)
+            feat['venue_top3'] = sum(1 for x in v if x['finish'] <= 3)
+            feat['venue_avgfinpct'] = sum(
+                x['finish'] / (x.get('fieldSize') or 12)
+                for x in v) / len(v)
+    return feat
+
+
+def _load(path):
+    with open(path) as f:
+        return json.load(f)
+
+
+def _persons(nk_materials, rid, n):
+    """(course_jockey, course_trainer) win rates for one runner from
+    the date's nk-materials file, or (None, None) when the file or
+    the horse's coursePersons block is absent."""
+    if not nk_materials:
+        return None, None
+    race = (nk_materials.get('races') or {}).get(rid) or {}
+    horse = (race.get('horses') or {}).get(str(n)) or {}
+    block = horse.get('coursePersons') or {}
+    jockey = (block.get('jockey') or {}).get('winRate')
+    trainer = (block.get('trainer') or {}).get('winRate')
+    return _num(jockey), _num(trainer)
+
+
+def build_records(day, materials_dir, packs_dir, nk_materials=None):
+    speed = _load(os.path.join(materials_dir, 'speed-index.json'))['races']
+    news = _load(os.path.join(materials_dir, 'newspaper.json'))['races']
+    pace = _load(os.path.join(materials_dir, 'pace-forecast.json'))['races']
+    # nk-judgements / pro-index feed only signals the JRA model
+    # drops (form_dev, maria) or that are structurally absent for
+    # JRA (baba), so a date whose collection lacks those files
+    # degrades to missing values for them — never to a crash and
+    # never to an estimate. The gate axes (newspaper, pace) come
+    # from files that stay required below.
+    judg_path = os.path.join(materials_dir, 'nk-judgements.json')
+    judg = _load(judg_path)['races'] if os.path.exists(judg_path) \
+        else {}
+    pro_path = os.path.join(materials_dir, 'pro-index.json')
+    pro = _load(pro_path) if os.path.exists(pro_path) else {}
+    # The arvexq->netkeiba race-id map is a convenience: packs
+    # carry netkeibaRaceId themselves, which is the fallback for
+    # every race (and the only source on dates whose collection
+    # has no course-analysis-targets file).
+    targets_path = os.path.join(materials_dir,
+                                'course-analysis-targets.json')
+    rid2net = {}
+    if os.path.exists(targets_path):
+        targets = _load(targets_path)
+        rid2net = {t['arvexq_race_id']: t['netkeiba_race_id']
+                   for t in targets.get('targets') or []}
+    records = []
+    stats = {'packs': 0, 'kept': 0, 'jumps_skipped': 0}
+    pattern = os.path.join(packs_dir, f'jra-{day}-*.json')
+    for path in sorted(glob.glob(pattern)):
+        rid = os.path.basename(path)[:-5]
+        pack = _load(path)
+        det = pack.get('detail') or pack
+        if det.get('surface') == '障害' \
+                or '障害' in (det.get('title') or ''):
+            stats['jumps_skipped'] += 1
+            continue
+        horses = {h['horseNumber']: h for h in det.get('horses') or []
+                  if isinstance(h, dict) and h.get('horseNumber')
+                  and not h.get('scratched')}
+        if len(horses) < 3:
+            continue
+        stats['packs'] += 1
+        field = sorted(horses)
+        netid = rid2net.get(rid) or det.get('netkeibaRaceId')
+        spd = (speed.get(netid) or {}).get('horses') or {}
+        nws = (news.get(netid) or {}).get('horses') or {}
+        pce = pace.get(netid) or {}
+        ppct = _pace_pcts(pce)
+        extra = pce.get('horses_extra') or {}
+        jdg = (judg.get(netid) or {}).get('horses') or {}
+        prx = pro.get(netid) or {}
+        venue = rid.split('-')[4]
+        rdate = _dparse(day)
+        signals, feats = {}, {}
+        for n in field:
+            s = {}
+            sh = spd.get(str(n)) or {}
+            s['nk_best'] = _num(sh.get('nk_best'))
+            s['nk_avg5'] = _num(sh.get('nk_avg5'))
+            s['nk_dist'] = _num(sh.get('nk_dist'))
+            s['nk_course'] = _num(sh.get('nk_course'))
+            rec = [v for v in (sh.get('nk_recent5') or [])
+                   if _num(v) is not None]
+            s['nk_recent5'] = sum(rec) / len(rec) if rec else None
+            pa, pc, pai = _press_signals(
+                (nws.get(str(n)) or {}).get('marks'))
+            s['press_all'] = pa
+            s['press_cp'] = pc
+            s['press_ai'] = pai
+            pp = ppct.get(str(n)) or {}
+            s['pace_start_pct'] = pp.get('pace_start_pct')
+            s['pace_c3_pct'] = pp.get('pace_c3_pct')
+            s['pace_c4_pct'] = pp.get('pace_c4_pct')
+            s['pace_start'] = -pp['pace_start_pct'] \
+                if pp.get('pace_start_pct') is not None else None
+            s['pace_c4'] = -pp['pace_c4_pct'] \
+                if pp.get('pace_c4_pct') is not None else None
+            s['stretch'] = _num((extra.get(str(n)) or {}).get('stretch'))
+            s['form_dev'] = _num((jdg.get(str(n)) or {}).get('nkFormDev'))
+            s['maria'] = _num((prx.get('maria') or {}).get(str(n)))
+            s['baba'] = _num((prx.get('baba') or {}).get(str(n)))
+            s['course_jockey'], s['course_trainer'] = _persons(
+                nk_materials, rid, n)
+            for k in ('best_time', 'siblings_wr', 'ha_overall',
+                      'ha_sections', 'grade'):
+                s[k] = None
+            signals[str(n)] = s
+            feats[str(n)] = _horse_feat(horses.get(n) or {}, rdate, venue)
+        records.append({'race_id': rid, 'date': day, 'segment': 'jra',
+                        'field': field, 'signals': signals,
+                        'feat': feats})
+        stats['kept'] += 1
+    return records, stats
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--date', required=True)
+    ap.add_argument('--materials-dir', required=True)
+    ap.add_argument('--packs-dir', required=True)
+    ap.add_argument('--nk-materials',
+                    help='nk-materials file for the date (course '
+                         'persons source); default: the repo path '
+                         'rewrite/data/nk_materials/<date>.json when '
+                         'it exists')
+    ap.add_argument('--out')
+    args = ap.parse_args()
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    nk_path = args.nk_materials or os.path.join(
+        root, 'rewrite', 'data', 'nk_materials', args.date + '.json')
+    nk_materials = _load(nk_path) if os.path.exists(nk_path) else None
+    out = args.out or os.path.join(
+        root, 'rewrite', 'data', 'oddsfree_jra', args.date + '.json')
+    records, stats = build_records(args.date, args.materials_dir,
+                                   args.packs_dir, nk_materials)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    json.dump(records, open(out, 'w'), ensure_ascii=False)
+    print(f"oddsfree-jra build {args.date}: {stats} "
+          f"persons={'yes' if nk_materials else 'MISSING'} -> {out}")
+
+
+if __name__ == '__main__':
+    main()
