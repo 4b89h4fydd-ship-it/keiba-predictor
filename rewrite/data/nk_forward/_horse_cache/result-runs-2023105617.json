@@ -1,0 +1,31 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023105617",
+ "as_of": "2026-11-30",
+ "value": [
+  {
+   "date": "2026-11-08",
+   "track": "福島",
+   "raceNumber": 9,
+   "raceId": "202603030209",
+   "title": "二本松特別(1勝クラス)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 111.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-14",
+   "track": "中山",
+   "raceNumber": 5,
+   "raceId": "202606020505",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 94.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -60,17 +60,8 @@
    "circuit": "nar",
    "raceId": "202646113001",
    "arvexqRaceId": "nar-2026-11-30-金沢-01",
-   "material": "speed-recent5",
-   "reason": "近5走ビューが取得できなかった [title='C115 タイム指数 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=101084 tables=1 markGlyphs=0 premiumSample=False guideLike=False]",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-11-30",
-   "circuit": "nar",
-   "raceId": "202646113001",
-   "arvexqRaceId": "nar-2026-11-30-金沢-01",
    "material": "newspaper",
-   "reason": "https://nar.netkeiba.com/race/newspaper.html?race_id=202646113001 -> parse empty: newspaper 202646113001 [title='C115 競馬新聞 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=98979 tables=3 markGlyphs=0 premiumSample=False guideLike=False] | https://nar.netkeiba.com/race/newspaper.html?race_id=202646113001&rf=shutuba_submenu -> parse empty: newspaper 202646113001 [title='C115 競馬新聞 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=98979 tables=3 markGlyphs=0 premiumSample=False guideLike=False] | https://nar.sp.netkeiba.com/race/newspaper.html?race_id=202646113001 -> parse empty: newspaper 202646113001",
+   "reason": "pro list api: empty payload | https://yoso.netkeiba.com/senmonshi/?rf=navi -> short body (95 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi (final: https://yoso.netkeiba.com/senmonshi/?rf=navi) body=\"<script> location.href = 'https://yoso.netkeiba.com/senmonshi/jra/'+location.search; </script>\"",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -79,7 +70,7 @@
    "raceId": "202646113001",
    "arvexqRaceId": "nar-2026-11-30-金沢-01",
    "material": "pro-baba",
-   "reason": "parse empty: pro baba 202646113001 [title='C115 プロ予想一覧 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=45772 tables=2 markGlyphs=0 premiumSample=False guideLike=False] [facts: title='C115 プロ予想一覧 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=45772 tables=2 markGlyphs=0 premiumSample=False guideLike=False | context: (9走) タイム指数 メモ 持ちタイム 血統 対戦表 上位人気一覧 単勝·複勝 枠連 枠単 馬連 ワイド 馬単 3連複 3連単 ]",
+   "reason": "parse empty: pro baba [title='C115 プロ予想一覧 | 2026年11月30日 金沢1R 地方競馬レース情報 - netkeiba' bytes=45772 tables=2 markGlyphs=0 premiumSample=False guideLike=False] final=https://nar.netkeiba.com/yoso/yoso_pro_opinion_detail.html?race_id=202646113001&yosoka_id=20 （詳細が開けず一覧/案内へ転送：未公開か経路違い） [context: (9走) タイム指数 メモ 持ちタイム 血統 対戦表 上位人気一覧 単勝·複勝 枠連 枠単 馬連 ワイド 馬単 3連複 3連単 ]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -88,16 +79,7 @@
    "raceId": "202646113001",
    "arvexqRaceId": "nar-2026-11-30-金沢-01",
    "material": "analysis",
-   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-11-30",
-   "circuit": "nar",
-   "raceId": "202644113012",
-   "arvexqRaceId": "nar-2026-11-30-大井-12",
-   "material": "speed-recent5",
-   "reason": "近5走ビューが取得できなかった [title='シリウス賞競走 タイム指数 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=104744 tables=1 markGlyphs=0 premiumSample=False guideLike=False]",
+   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10 [shell assets: src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/jquery-1.12.4.min.js src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/route.min.js src:https://cdnv2.netkeiba.com/img.bbs.sp//common/js/bbs.action.utf8.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.colorbox.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.cookie.js src:https://cdnv2.netkeiba.com/img.regist.sp//common/js/monthly_good]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -106,7 +88,7 @@
    "raceId": "202644113012",
    "arvexqRaceId": "nar-2026-11-30-大井-12",
    "material": "newspaper",
-   "reason": "https://nar.netkeiba.com/race/newspaper.html?race_id=202644113012 -> parse empty: newspaper 202644113012 [title='シリウス賞競走 競馬新聞 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=100758 tables=3 markGlyphs=0 premiumSample=False guideLike=False] | https://nar.netkeiba.com/race/newspaper.html?race_id=202644113012&rf=shutuba_submenu -> parse empty: newspaper 202644113012 [title='シリウス賞競走 競馬新聞 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=100758 tables=3 markGlyphs=0 premiumSample=False guideLike=False] | https://nar.sp.netkeiba.com/race/newspaper.html?race_id=202644113012 -> parse empty: newspaper 20",
+   "reason": "pro list api: empty payload | https://yoso.netkeiba.com/senmonshi/?rf=navi -> short body (104 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi (final: https://yoso.netkeiba.com/senmonshi/?rf=navi) body=\"<script> location.href = 'https://yoso.netkeiba.com/senmonshi/jra/'+location.search; </script>\"",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -115,7 +97,7 @@
    "raceId": "202644113012",
    "arvexqRaceId": "nar-2026-11-30-大井-12",
    "material": "pro-baba",
-   "reason": "parse empty: pro baba 202644113012 [title='シリウス賞競走 プロ予想一覧 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=45543 tables=2 markGlyphs=0 premiumSample=False guideLike=False] [facts: title='シリウス賞競走 プロ予想一覧 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=45543 tables=2 markGlyphs=0 premiumSample=False guideLike=False | context: (9走) タイム指数 メモ 持ちタイム 血統 対戦表 上位人気一覧 単勝·複勝 枠連 枠単 馬連 ワイド 馬単 3連複 3連単 ]",
+   "reason": "parse empty: pro baba [title='シリウス賞競走 プロ予想一覧 | 2026年11月30日 大井12R 地方競馬レース情報 - netkeiba' bytes=45543 tables=2 markGlyphs=0 premiumSample=False guideLike=False] final=https://nar.netkeiba.com/yoso/yoso_pro_opinion_detail.html?race_id=202644113012&yosoka_id=20 （詳細が開けず一覧/案内へ転送：未公開か経路違い） [context: (9走) タイム指数 メモ 持ちタイム 血統 対戦表 上位人気一覧 単勝·複勝 枠連 枠単 馬連 ワイド 馬単 3連複 3連単 ]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -124,7 +106,7 @@
    "raceId": "202644113012",
    "arvexqRaceId": "nar-2026-11-30-大井-12",
    "material": "analysis",
-   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10,11,12",
+   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10,11,12 [shell assets: src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/jquery-1.12.4.min.js src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/route.min.js src:https://cdnv2.netkeiba.com/img.bbs.sp//common/js/bbs.action.utf8.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.colorbox.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.cookie.js src:https://cdnv2.netkeiba.com/img.regist.sp//common/js/monthly_good]",
    "source": "netkeiba_direct_collect"
   }
  ]

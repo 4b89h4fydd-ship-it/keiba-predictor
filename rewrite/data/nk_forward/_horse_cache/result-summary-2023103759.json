@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103759",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "夕焼け特別(B2B3)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2026/09/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "玉兎特別(B3)",
+    "finish": "4",
+    "prize": 40.5
+   },
+   {
+    "date": "2026/06/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海優駿〔H1〕(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "東京湾C(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "チューリップ特別(3歳)",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2026/01/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ブルーバードC(JpnIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "’25セラフィナイト(OP)(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "はくたか特別競走(2歳)",
+    "finish": "1",
+    "prize": 480.0
+   },
+   {
+    "date": "2025/08/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ルーキーズサマーカッ(重賞)",
+    "finish": "3",
+    "prize": 240.0
+   },
+   {
+    "date": "2025/07/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "線香花火特別(2歳)",
+    "finish": "3",
+    "prize": 87.5
+   },
+   {
+    "date": "2025/07/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リアトリスデビュー(2歳)",
+    "finish": "1",
+    "prize": 410.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/10/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/05",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

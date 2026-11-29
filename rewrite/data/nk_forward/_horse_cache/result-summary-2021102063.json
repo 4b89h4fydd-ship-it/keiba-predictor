@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021102063",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2023/11/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "祝!!大蜘蛛さん定年(2歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "琴美ちゃん誕生記念(2歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "オクトーバーフューチ(2歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳特別",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/07",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(2歳)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/08/24",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ネクスター新社屋完成(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "がんばれ健ちゃん定年(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(2歳)",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2023/07/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(2歳)",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2023/06/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/11/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/09/07",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

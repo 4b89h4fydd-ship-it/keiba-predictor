@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023103487",
+ "as_of": "2026-11-30",
+ "value": [
+  {
+   "date": "2026-10-03",
+   "track": "東京",
+   "raceNumber": 7,
+   "raceId": "202605040107",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 80.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-02",
+   "track": "東京",
+   "raceNumber": 5,
+   "raceId": "202605020305",
+   "title": "3歳1勝クラス",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 82.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-22",
+   "track": "中京",
+   "raceNumber": 9,
+   "raceId": "202607010409",
+   "title": "フローラルウォーク賞(1勝クラス)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 95.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-11",
+   "track": "中山",
+   "raceNumber": 11,
+   "raceId": "202606010411",
+   "title": "フェアリーS(GIII)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 94.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-23",
+   "track": "東京",
+   "raceNumber": 3,
+   "raceId": "202505050503",
+   "title": "2歳未勝利",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 93.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-13",
+   "track": "東京",
+   "raceNumber": 6,
+   "raceId": "202505040506",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 94.2,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

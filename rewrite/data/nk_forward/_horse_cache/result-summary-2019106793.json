@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106793",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 355万",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2022/04/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 470.",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 264.",
+    "finish": "2",
+    "prize": 88.0
+   },
+   {
+    "date": "2022/02/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 204万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 130万",
+    "finish": "2",
+    "prize": 88.0
+   },
+   {
+    "date": "2021/12/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "解き放てTCK賞(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "2",
+    "prize": 116.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/04/21",
+  "graded": [],
+  "win_races": []
+ }
+}

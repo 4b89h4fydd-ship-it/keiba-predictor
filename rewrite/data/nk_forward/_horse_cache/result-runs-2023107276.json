@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023107276",
+ "as_of": "2026-11-30",
+ "value": [
+  {
+   "date": "2026-10-03",
+   "track": "東京",
+   "raceNumber": 7,
+   "raceId": "202605040107",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 81.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-25",
+   "track": "新潟",
+   "raceNumber": 12,
+   "raceId": "202604020112",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 80.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-30",
+   "track": "東京",
+   "raceNumber": 7,
+   "raceId": "202605021107",
+   "title": "3歳1勝クラス",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 81.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-21",
+   "track": "中京",
+   "raceNumber": 11,
+   "raceId": "202607010311",
+   "title": "中スポ賞ファルコンS(GIII)",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 80.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-24",
+   "track": "東京",
+   "raceNumber": 7,
+   "raceId": "202505050607",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 82.8,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

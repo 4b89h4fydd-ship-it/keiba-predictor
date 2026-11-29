@@ -60,17 +60,8 @@
    "circuit": "jra",
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
-   "material": "speed-recent5",
-   "reason": "近5走ビューが取得できなかった [title='3歳以上1勝クラス タイム指数 | 2026年11月30日 東京12R レース情報(JRA) - netkeiba' bytes=128731 tables=2 markGlyphs=2 premiumSample=False guideLike=False]",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-11-30",
-   "circuit": "jra",
-   "raceId": "202605050912",
-   "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "newspaper",
-   "reason": "https://race.netkeiba.com/race/newspaper.html?race_id=202605050912 -> parse empty: newspaper 202605050912 [title='3歳以上1勝クラス 競馬新聞 | 2026年11月30日 東京12R レース情報(JRA) - netkeiba' bytes=148589 tables=7 markGlyphs=0 premiumSample=False guideLike=False] | https://race.netkeiba.com/race/newspaper.html?race_id=202605050912&rf=shutuba_submenu -> parse empty: newspaper 202605050912 [title='3歳以上1勝クラス 競馬新聞 | 2026年11月30日 東京12R レース情報(JRA) - netkeiba' bytes=148612 tables=7 markGlyphs=0 premiumSample=False guideLike=False] | https://race.sp.netkeiba.com/race/newspaper.html?race_id=202605050912 -> parse empty: new",
+   "reason": "pro list api: empty payload | https://yoso.netkeiba.com/senmonshi/?rf=navi -> short body (95 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi (final: https://yoso.netkeiba.com/senmonshi/?rf=navi) body=\"<script> location.href = 'https://yoso.netkeiba.com/senmonshi/jra/'+location.search; </script>\"",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -79,7 +70,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "pro-maria",
-   "reason": "parse empty: pro maria 202605050912 [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] [facts: title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True | context: ]",
+   "reason": "parse empty: pro maria [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 （詳細が開けず一覧/案内へ転送：未公開か経路違い）",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -88,7 +79,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "pro-baba",
-   "reason": "parse empty: pro baba 202605050912 [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] [facts: title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True | context: ]",
+   "reason": "parse empty: pro baba [title='' bytes=35918 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 （詳細が開けず一覧/案内へ転送：未公開か経路違い）",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -97,7 +88,7 @@
    "raceId": "202605050912",
    "arvexqRaceId": "jra-2026-11-30-東京-12",
    "material": "analysis",
-   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18",
+   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18 [shell assets: src:https://cdnv2.netkeiba.com/img.racev4.sp/common/js/jquery-1.12.4.min.js src:https://cdnv2.netkeiba.com/img.racev4.sp/common/js/route.min.js src:https://cdnv2.netkeiba.com/img.bbs.sp/common/js/bbs.action.utf8.js?20201014 src:https://cdnv2.netkeiba.com/img.racev4.sp/common/js/jquery.colorbox.js src:https://cdnv2.netkeiba.com/img.racev4.sp/common/js/jquery.cookie.js src:https://cdnv2.netkeiba.com/img.regist.sp/commo]",
    "source": "netkeiba_direct_collect"
   }
  ]

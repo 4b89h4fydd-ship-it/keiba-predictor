@@ -1,0 +1,164 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014100146",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2018/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "今年も馬い!八幡平マ(C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "トナカイ特別(C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "菊花特別(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "おいでよ!湘南にのみ(C1)",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2017/09/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "全国餃子サミット・か(3歳)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2017/08/24",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "月見草特別(3歳)",
+    "finish": "3",
+    "prize": 36.0
+   },
+   {
+    "date": "2017/08/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "三浦海岸海水浴場特別(3歳)",
+    "finish": "5",
+    "prize": 18.0
+   },
+   {
+    "date": "2017/07/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ジュライフラワー賞(3歳C1)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "あじさい特別(3歳)",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2017/05/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "2",
+    "prize": 38.5
+   },
+   {
+    "date": "2017/05/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "優駿スプリントTR(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "2",
+    "prize": 42.0
+   },
+   {
+    "date": "2017/04/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳4 イ",
+    "finish": "2",
+    "prize": 40.8
+   },
+   {
+    "date": "2017/01/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 170万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 150万",
+    "finish": "4",
+    "prize": 28.5
+   },
+   {
+    "date": "2016/11/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "選抜牝馬(2歳)",
+    "finish": "3",
+    "prize": 47.5
+   },
+   {
+    "date": "2016/11/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 75万",
+    "finish": "5",
+    "prize": 19.0
+   },
+   {
+    "date": "2016/07/09",
+    "venue": "2函館1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2018/01/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/09/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

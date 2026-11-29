@@ -1,0 +1,149 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019105226",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2024/08/11",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "関屋記念(GIII)",
+    "finish": "5",
+    "prize": 410.0
+   },
+   {
+    "date": "2024/05/18",
+    "venue": "2東京9",
+    "circuit": "JRA",
+    "race_name": "メイS(OP)",
+    "finish": "1",
+    "prize": 2433.6
+   },
+   {
+    "date": "2024/02/17",
+    "venue": "2京都7",
+    "circuit": "JRA",
+    "race_name": "京都牝馬S(GIII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/25",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "キャピタルS(L)",
+    "finish": "2",
+    "prize": 1106.0
+   },
+   {
+    "date": "2023/10/14",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "アイルランド府中牝馬(GII)",
+    "finish": "5",
+    "prize": 550.0
+   },
+   {
+    "date": "2023/02/05",
+    "venue": "1東京4",
+    "circuit": "JRA",
+    "race_name": "東京新聞杯(GIII)",
+    "finish": "3",
+    "prize": 1008.0
+   },
+   {
+    "date": "2023/01/05",
+    "venue": "1中京1",
+    "circuit": "JRA",
+    "race_name": "スポニチ賞京都金杯(GIII)",
+    "finish": "3",
+    "prize": 1108.2
+   },
+   {
+    "date": "2022/10/16",
+    "venue": "4阪神5",
+    "circuit": "JRA",
+    "race_name": "秋華賞(GI)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/22",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "優駿牝馬(GI)",
+    "finish": "5",
+    "prize": 1400.0
+   },
+   {
+    "date": "2022/04/10",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/12",
+    "venue": "1東京5",
+    "circuit": "JRA",
+    "race_name": "デイリー杯クイーンC(GIII)",
+    "finish": "1",
+    "prize": 3756.7
+   },
+   {
+    "date": "2021/10/24",
+    "venue": "4東京6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/08/11",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "東京新聞杯",
+    "grade": "G3",
+    "prize": 1008.0,
+    "date": "2023/02/05",
+    "race_name": "東京新聞杯(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "スポニチ賞京都金杯",
+    "grade": "G3",
+    "prize": 1108.2,
+    "date": "2023/01/05",
+    "race_name": "スポニチ賞京都金杯(GIII)"
+   },
+   {
+    "finish": 1,
+    "name": "デイリー杯クイーンC",
+    "grade": "G3",
+    "prize": 3756.7,
+    "date": "2022/02/12",
+    "race_name": "デイリー杯クイーンC(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2024/05/18",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/02/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/10/24",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

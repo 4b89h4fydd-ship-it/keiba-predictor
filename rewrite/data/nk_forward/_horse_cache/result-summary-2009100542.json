@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009100542",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2012/06/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "2",
+    "prize": 33.0
+   },
+   {
+    "date": "2012/04/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 未出走(未出走)",
+    "finish": "4",
+    "prize": 13.2
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2012/06/01",
+  "graded": [],
+  "win_races": []
+ }
+}
