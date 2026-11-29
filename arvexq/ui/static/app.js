@@ -21,9 +21,18 @@
    Each list shows the races plus, under each race, the runners a
    review picked out as able to win despite a low win probability
    (data-file "selected" entries with their reasons; never a
-   mechanical top-N and no marks).  Picking a race in the list
-   opens the normal racecard above via #/r/<raceId>.  A missing
-   data file simply means the product is not on sale that day. */
+   mechanical top-N).  The WIN5 list additionally
+   leads with a honsen (main line) section: each race's top
+   win-probability runner (the data file's "honsen", taken from
+   its candidate pool) with its win probability, as one
+   combination above the curated selections.  On the WIN5 list,
+   a runner that carries a forecast mark shows it beside its
+   name (the data file's "mark", from the race pack's
+   predictionMarks); the triple list shows no marks.  Picking a
+   race in the list opens the normal racecard above via
+   #/r/<raceId>.
+   A missing data file simply means the product is not on sale
+   that day. */
 (function () {
   'use strict';
 
@@ -205,12 +214,17 @@
      list -> the normal racecard (#/r/<raceId>).  The target races
      are fixed by the data files (built from the published JRA /
      NAR designations); the client never guesses them.  Under each
-     race the list shows only the data file's "selected" runners:
+     race the list shows the data file's "selected" runners:
      horses the review judged able to win although their win
-     probability is low, each with its reason.  No mechanical
-     top-N, no marks, no probabilities on this screen.  A data
-     file that does not exist means the product is not on sale
-     today, which is a normal state, not an error. */
+     probability is low, each with its reason.  The WIN5 list
+     first shows a honsen section (each race's top win-probability
+     runner from the data file, with its win probability, as one
+     combination), then the same "selected" list underneath; the
+     triple list is "selected" only.  On the WIN5 list, a runner
+     that carries a forecast mark (the data file's "mark") shows
+     it beside its name; the triple list shows no marks.
+     A data file that does not exist means the product is not on
+     sale today, which is a normal state, not an error. */
   function renderJushoshikiTags() {
     var nav = el('nav', 'jushoshiki-tags');
     var win5 = el('a', 'jushoshiki-chip', 'WIN5');
@@ -234,11 +248,28 @@
     return a;
   }
 
-  function jushoshikiSelected(mainText, reason) {
+  function jushoshikiSelBox(mainNode, reason) {
     var box = el('div', 'jushoshiki-sel');
-    box.appendChild(el('div', 'pick-main', mainText));
+    box.appendChild(mainNode);
     if (reason) box.appendChild(el('div', 'jushoshiki-reason', String(reason)));
     return box;
+  }
+
+  function jushoshikiSelected(mainText, reason) {
+    return jushoshikiSelBox(el('div', 'pick-main', mainText), reason);
+  }
+
+  /* A WIN5 runner line: "N番 ", then the runner's forecast mark
+     as its own span (only when the data file gives the runner
+     one; the span carries the racecard mark column's bold
+     treatment), then the name and any suffix.  A runner without
+     a mark gets no span and no placeholder. */
+  function jushoshikiRunnerMain(number, name, mark, suffix) {
+    var main = el('div', 'pick-main');
+    main.appendChild(el('span', null, String(number) + '番 '));
+    if (mark) main.appendChild(el('span', 'jushoshiki-mark', String(mark)));
+    main.appendChild(el('span', null, String(name || '') + (suffix || '')));
+    return main;
   }
 
   function jushoshikiShell(title) {
@@ -247,6 +278,60 @@
     back.href = '#/';
     app.appendChild(back);
     app.appendChild(el('h2', 'race-title', title));
+  }
+
+  /* The honsen (main line) of a WIN5 race: the runner with the
+     highest win probability.  The data file carries it as
+     "honsen", a copy of the candidate pool's top entry; a file
+     without it falls back to that same top entry, so the section
+     never shows a figure the forecast did not produce. */
+  function win5Honsen(race) {
+    var h = race && race.honsen;
+    if (h && h.number != null && h.name) {
+      return { number: h.number, name: String(h.name), winProbability: h.winProbability,
+               mark: h.mark ? String(h.mark) : '' };
+    }
+    var best = null;
+    (race && Array.isArray(race.candidates) ? race.candidates : []).forEach(function (c) {
+      if (!c || c.number == null || typeof c.winProbability !== 'number') return;
+      if (!best || c.winProbability > best.winProbability ||
+          (c.winProbability === best.winProbability && Number(c.number) < Number(best.number))) {
+        best = { number: c.number, name: String(c.name || ''), winProbability: c.winProbability,
+                 mark: c.mark ? String(c.mark) : '' };
+      }
+    });
+    return best;
+  }
+
+  /* The honsen section at the top of the WIN5 list: the
+     combination as one line of numbers, then one row per race in
+     start order (the race link, with the honsen runner and its
+     win probability under it), in the same list treatment as the
+     curated selections below. */
+  function renderWin5Honsen(races) {
+    var ordered = races.slice().sort(function (a, b) {
+      return String(a.startTime || '').localeCompare(String(b.startTime || ''));
+    });
+    var picks = [];
+    ordered.forEach(function (race) {
+      var h = win5Honsen(race);
+      if (h) picks.push({ race: race, honsen: h });
+    });
+    if (!picks.length) return;
+    app.appendChild(el('h3', 'jushoshiki-honsen-title', '本線'));
+    app.appendChild(el('p', 'jushoshiki-honsen-combo',
+      picks.map(function (p) { return String(p.honsen.number); }).join(' → ')));
+    var list = el('ul', 'pick-list');
+    picks.forEach(function (p) {
+      var li = el('li');
+      li.appendChild(jushoshikiRaceLink(p.race));
+      var pct = formatProb(p.honsen.winProbability);
+      li.appendChild(jushoshikiSelBox(
+        jushoshikiRunnerMain(p.honsen.number, p.honsen.name, p.honsen.mark,
+          pct ? ' ' + pct : ''), null));
+      list.appendChild(li);
+    });
+    app.appendChild(list);
   }
 
   function renderWin5List() {
@@ -258,13 +343,14 @@
         return;
       }
       jushoshikiShell('WIN5');
+      renderWin5Honsen(races);
       var list = el('ul', 'pick-list');
       races.forEach(function (race) {
         var li = el('li');
         li.appendChild(jushoshikiRaceLink(race));
         (Array.isArray(race.selected) ? race.selected : []).forEach(function (s) {
-          li.appendChild(jushoshikiSelected(
-            String(s.number) + '番 ' + String(s.name || ''), s.reason));
+          li.appendChild(jushoshikiSelBox(
+            jushoshikiRunnerMain(s.number, s.name, s.mark, ''), s.reason));
         });
         list.appendChild(li);
       });
