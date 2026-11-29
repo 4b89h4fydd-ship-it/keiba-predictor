@@ -1,0 +1,90 @@
+{
+ "date": "2026-11-30",
+ "circuit": "jra",
+ "collector": "netkeiba_direct_collect",
+ "materials": {
+  "race-entries": {
+   "races": 1,
+   "horses": 18
+  },
+  "speed": {
+   "races": 1,
+   "horses": 18
+  },
+  "newspaper": {
+   "races": 0,
+   "horses": 0
+  },
+  "pace": {
+   "races": 0,
+   "horses": 0
+  },
+  "pro": {
+   "races": 0,
+   "horses": 0
+  },
+  "course": {
+   "races": 1,
+   "horses": 0
+  },
+  "odds": {
+   "races": 1,
+   "horses": 18
+  },
+  "judgements": {
+   "races": 1,
+   "horses": 3
+  },
+  "comments": {
+   "races": 1,
+   "horses": 0
+  }
+ },
+ "failures": [
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050912",
+   "arvexqRaceId": "jra-2026-11-30-東京-12",
+   "material": "speed-recent5",
+   "reason": "近5走ビューが取得できなかった",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050912",
+   "arvexqRaceId": "jra-2026-11-30-東京-12",
+   "material": "newspaper",
+   "reason": "short body (104 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050912",
+   "arvexqRaceId": "jra-2026-11-30-東京-12",
+   "material": "pace",
+   "reason": "404: https://race.netkeiba.com/race/pace_forecast.html?race_id=202605050912",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050912",
+   "arvexqRaceId": "jra-2026-11-30-東京-12",
+   "material": "pro-maria",
+   "reason": "parse empty: pro maria 202605050912",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050912",
+   "arvexqRaceId": "jra-2026-11-30-東京-12",
+   "material": "pro-baba",
+   "reason": "parse empty: pro baba 202605050912",
+   "source": "netkeiba_direct_collect"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "date": "2026-11-30",
+ "collector": "netkeiba_direct_collect",
+ "failures": [
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050912",
+   "arvexqRaceId": "jra-2026-11-30-東京-12",
+   "material": "speed-recent5",
+   "reason": "近5走ビューが取得できなかった",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050912",
+   "arvexqRaceId": "jra-2026-11-30-東京-12",
+   "material": "newspaper",
+   "reason": "short body (104 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050912",
+   "arvexqRaceId": "jra-2026-11-30-東京-12",
+   "material": "pace",
+   "reason": "404: https://race.netkeiba.com/race/pace_forecast.html?race_id=202605050912",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050912",
+   "arvexqRaceId": "jra-2026-11-30-東京-12",
+   "material": "pro-maria",
+   "reason": "parse empty: pro maria 202605050912",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050912",
+   "arvexqRaceId": "jra-2026-11-30-東京-12",
+   "material": "pro-baba",
+   "reason": "parse empty: pro baba 202605050912",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "nar",
+   "raceId": "202646113001",
+   "arvexqRaceId": "nar-2026-11-30-金沢-01",
+   "material": "speed-recent5",
+   "reason": "近5走ビューが取得できなかった",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "nar",
+   "raceId": "202646113001",
+   "arvexqRaceId": "nar-2026-11-30-金沢-01",
+   "material": "newspaper",
+   "reason": "short body (104 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "nar",
+   "raceId": "202646113001",
+   "arvexqRaceId": "nar-2026-11-30-金沢-01",
+   "material": "pace",
+   "reason": "404: https://nar.netkeiba.com/race/pace_forecast.html?race_id=202646113001",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "nar",
+   "raceId": "202646113001",
+   "arvexqRaceId": "nar-2026-11-30-金沢-01",
+   "material": "pro-baba",
+   "reason": "parse empty: pro baba 202646113001",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "nar",
+   "raceId": "202646113001",
+   "arvexqRaceId": "nar-2026-11-30-金沢-01",
+   "material": "odds",
+   "reason": "no odds cells (forecast column and odds page both empty)",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "nar",
+   "raceId": "202644113012",
+   "arvexqRaceId": "nar-2026-11-30-大井-12",
+   "material": "speed-recent5",
+   "reason": "近5走ビューが取得できなかった",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "nar",
+   "raceId": "202644113012",
+   "arvexqRaceId": "nar-2026-11-30-大井-12",
+   "material": "newspaper",
+   "reason": "short body (104 bytes): https://yoso.netkeiba.com/senmonshi/?rf=navi",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "nar",
+   "raceId": "202644113012",
+   "arvexqRaceId": "nar-2026-11-30-大井-12",
+   "material": "pace",
+   "reason": "404: https://nar.netkeiba.com/race/pace_forecast.html?race_id=202644113012",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "nar",
+   "raceId": "202644113012",
+   "arvexqRaceId": "nar-2026-11-30-大井-12",
+   "material": "pro-baba",
+   "reason": "parse empty: pro baba 202644113012",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "nar",
+   "raceId": "202644113012",
+   "arvexqRaceId": "nar-2026-11-30-大井-12",
+   "material": "odds",
+   "reason": "no odds cells (forecast column and odds page both empty)",
+   "source": "netkeiba_direct_collect"
+  }
+ ]
+}
