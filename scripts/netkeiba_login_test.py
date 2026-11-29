@@ -20,9 +20,10 @@ UA = (
 )
 LOGIN_URL = "https://regist.netkeiba.com/"
 TOP_URL = "https://www.netkeiba.com/"
-# プロ予想詳細（馬場適正指数などが載るページ）。2026-11-29 高知12R を固定で使う。
+# プロ予想詳細（馬場適正指数のページ）。2026-11-29 金沢1R（保存材料で実在確認済み）。
 PREMIUM_URL = (
-    "https://race.netkeiba.com/race/yosou.html?race_id=202654112912&type=pro"
+    "https://nar.netkeiba.com/yoso/yoso_pro_opinion_detail.html"
+    "?race_id=202646112901&yosoka_id=20"
 )
 
 
@@ -83,14 +84,14 @@ def main() -> int:
         print(f"FAIL: プレミアムページ取得で通信エラー ({type(e).__name__})")
         return 1
     body = prem.text
-    locked = "マスターコース" in body and "ログイン" in body and len(body) < 20000
     nums = len(re.findall(r"\d+\.\d", body))
-    print(f"premium page status: {prem.status_code}, bytes: {len(body)}, numeric tokens: {nums}")
+    has_index_word = ("適正" in body) or ("指数" in body)
+    print(f"premium page status: {prem.status_code}, bytes: {len(body)}, numeric tokens: {nums}, index words: {has_index_word}")
     if prem.status_code != 200 or len(body) < 5000:
         print("FAIL: プレミアムページが読めていない")
         return 1
-    if locked:
-        print("FAIL: プレミアムページがロック表示")
+    if 'name="login_id"' in body:
+        print("FAIL: プレミアムページでログインフォームが出た（セッションが届いていない）")
         return 1
 
     print("PASS: GitHub Actions から netkeiba にログインしてページ取得できた")
