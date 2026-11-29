@@ -21,11 +21,11 @@
    Each list shows the races plus, under each race, the runners a
    review picked out as able to win despite a low win probability
    (data-file "selected" entries with their reasons; never a
-   mechanical top-N).  The WIN5 list additionally
-   leads with a honsen (main line) section: each race's top
+   mechanical top-N).  On the WIN5 list, each race's top
    win-probability runner (the data file's "honsen", taken from
-   its candidate pool) with its win probability, as one
-   combination above the curated selections.  On the WIN5 list,
+   its candidate pool) is merged into that same per-race list:
+   one list per race, ordered by win probability, with no
+   separate main-line section or combination line.  On the WIN5 list,
    a runner that carries a forecast mark shows it beside its
    name (the data file's "mark", from the race pack's
    predictionMarks); the triple list shows no marks.  Picking a
@@ -217,9 +217,9 @@
      race the list shows the data file's "selected" runners:
      horses the review judged able to win although their win
      probability is low, each with its reason.  The WIN5 list
-     first shows a honsen section (each race's top win-probability
-     runner from the data file, with its win probability, as one
-     combination), then the same "selected" list underneath; the
+     merges each race's top win-probability runner (the data
+     file's "honsen") into that same per-race list, ordered by
+     win probability, with no separate main-line section; the
      triple list is "selected" only.  On the WIN5 list, a runner
      that carries a forecast mark (the data file's "mark") shows
      it beside its name; the triple list shows no marks.
@@ -280,11 +280,11 @@
     app.appendChild(el('h2', 'race-title', title));
   }
 
-  /* The honsen (main line) of a WIN5 race: the runner with the
-     highest win probability.  The data file carries it as
-     "honsen", a copy of the candidate pool's top entry; a file
-     without it falls back to that same top entry, so the section
-     never shows a figure the forecast did not produce. */
+  /* The top runner of a WIN5 race: the runner with the highest
+     win probability.  The data file carries it as "honsen", a
+     copy of the candidate pool's top entry; a file without it
+     falls back to that same top entry, so the list never shows
+     a figure the forecast did not produce. */
   function win5Honsen(race) {
     var h = race && race.honsen;
     if (h && h.number != null && h.name) {
@@ -303,35 +303,58 @@
     return best;
   }
 
-  /* The honsen section at the top of the WIN5 list: the
-     combination as one line of numbers, then one row per race in
-     start order (the race link, with the honsen runner and its
-     win probability under it), in the same list treatment as the
-     curated selections below. */
-  function renderWin5Honsen(races) {
-    var ordered = races.slice().sort(function (a, b) {
-      return String(a.startTime || '').localeCompare(String(b.startTime || ''));
+  /* The runners listed under one WIN5 race: the race's top
+     runner (win5Honsen) merged with the curated "selected"
+     runners into a single list ordered by win probability
+     (highest first; ties by horse number).  A runner that is
+     both the top runner and a curated pick appears once, with
+     the curated pick's reason.  Every row shows its win
+     probability; a runner whose probability is unknown sorts
+     last and shows no figure.  There is no separate main-line
+     section: the top runner is simply the first row. */
+  function win5Runners(race) {
+    var byNumber = {};
+    var rows = [];
+    function add(row) {
+      var key = String(row.number);
+      if (byNumber[key]) return byNumber[key];
+      byNumber[key] = row;
+      rows.push(row);
+      return row;
+    }
+    (race && Array.isArray(race.selected) ? race.selected : []).forEach(function (s) {
+      if (!s || s.number == null) return;
+      add({
+        number: s.number,
+        name: String(s.name || ''),
+        mark: s.mark ? String(s.mark) : '',
+        winProbability: typeof s.winProb === 'number' ? s.winProb
+          : (typeof s.winProbability === 'number' ? s.winProbability : null),
+        reason: s.reason ? String(s.reason) : null
+      });
     });
-    var picks = [];
-    ordered.forEach(function (race) {
-      var h = win5Honsen(race);
-      if (h) picks.push({ race: race, honsen: h });
+    var h = win5Honsen(race);
+    if (h) {
+      var row = add({
+        number: h.number,
+        name: h.name,
+        mark: h.mark,
+        winProbability: typeof h.winProbability === 'number' ? h.winProbability : null,
+        reason: null
+      });
+      if (!row.name) row.name = h.name;
+      if (!row.mark && h.mark) row.mark = h.mark;
+      if (row.winProbability == null && typeof h.winProbability === 'number') {
+        row.winProbability = h.winProbability;
+      }
+    }
+    rows.sort(function (a, b) {
+      var pa = a.winProbability == null ? -1 : a.winProbability;
+      var pb = b.winProbability == null ? -1 : b.winProbability;
+      if (pb !== pa) return pb - pa;
+      return Number(a.number) - Number(b.number);
     });
-    if (!picks.length) return;
-    app.appendChild(el('h3', 'jushoshiki-honsen-title', '本線'));
-    app.appendChild(el('p', 'jushoshiki-honsen-combo',
-      picks.map(function (p) { return String(p.honsen.number); }).join(' → ')));
-    var list = el('ul', 'pick-list');
-    picks.forEach(function (p) {
-      var li = el('li');
-      li.appendChild(jushoshikiRaceLink(p.race));
-      var pct = formatProb(p.honsen.winProbability);
-      li.appendChild(jushoshikiSelBox(
-        jushoshikiRunnerMain(p.honsen.number, p.honsen.name, p.honsen.mark,
-          pct ? ' ' + pct : ''), null));
-      list.appendChild(li);
-    });
-    app.appendChild(list);
+    return rows;
   }
 
   function renderWin5List() {
@@ -343,14 +366,15 @@
         return;
       }
       jushoshikiShell('WIN5');
-      renderWin5Honsen(races);
       var list = el('ul', 'pick-list');
       races.forEach(function (race) {
         var li = el('li');
         li.appendChild(jushoshikiRaceLink(race));
-        (Array.isArray(race.selected) ? race.selected : []).forEach(function (s) {
+        win5Runners(race).forEach(function (r) {
+          var pct = formatProb(r.winProbability);
           li.appendChild(jushoshikiSelBox(
-            jushoshikiRunnerMain(s.number, s.name, s.mark, ''), s.reason));
+            jushoshikiRunnerMain(r.number, r.name, r.mark,
+              pct ? ' ' + pct : ''), r.reason));
         });
         list.appendChild(li);
       });
