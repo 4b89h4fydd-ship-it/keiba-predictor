@@ -729,5 +729,393 @@ class Run2FixTests(unittest.TestCase):
         self.assertIn("/api/api_get_x.html", summary)
 
 
+# --- 2026-11-30 実走#3 の残件に対する修正の回帰テスト -------
+# フィクスチャは実ページ・実 API で確認した構造の再現。
+
+# 地方の新聞ビューの AI展開予測（AiTenkai）。タブのラベル
+# （スタート後/3コーナー/4コーナー）が並んだ直後に
+# DevelopImg01（スタート後）のアイコン列が来る実構造。
+NAR_DEVELOP_HTML = """
+<html><head><title>金沢1R 新聞</title></head><body>
+<div class="AiTenkaiBlock02 Dirt">
+<ul class="PositionTab" id="CornerSwitch">
+<li class="Active"><a href="javascript:void(0);" id="Corner01">
+<span class="Btn">スタート後</span></a></li>
+<li><a href="javascript:void(0);" id="Corner02">
+<span class="Btn">3コーナー</span></a></li>
+<li><a href="javascript:void(0);" id="Corner03">
+<span class="Btn">4コーナー</span></a></li>
+</ul>
+<div class="DevelopImg01 Dirt"><div class="DevelopImgWrap">
+<a href="https://db.netkeiba.com/horse/1">
+<span class="HorseIcon Color03" id="Horse2">
+<span class="Waku Waku2">2</span>
+<span class="HorseName">サンプ</span></span></a>
+<a href="https://db.netkeiba.com/horse/2">
+<span class="HorseIcon Color03" id="Horse1">
+<span class="Waku Waku1">1</span>
+<span class="HorseName">テスト</span></span></a>
+<a href="https://db.netkeiba.com/horse/3">
+<span class="HorseIcon Color03" id="Horse3">
+<span class="Waku Waku3">3</span>
+<span class="HorseName">ミホノ</span></span></a>
+</div></div>
+<div class="DevelopImg03 Dirt"><div class="DevelopImgWrap">
+<a href="https://db.netkeiba.com/horse/3">
+<span class="HorseIcon Color03" id="Horse3">
+<span class="Waku Waku3">3</span>
+<span class="HorseName">ミホノ</span></span></a>
+<a href="https://db.netkeiba.com/horse/2">
+<span class="HorseIcon Color03" id="Horse2">
+<span class="Waku Waku2">2</span>
+<span class="HorseName">サンプ</span></span></a>
+<a href="https://db.netkeiba.com/horse/1">
+<span class="HorseIcon Color03" id="Horse1">
+<span class="Waku Waku1">1</span>
+<span class="HorseName">テスト</span></span></a>
+</div></div>
+</div>
+</body></html>
+"""
+
+# DevelopImg01 だけがある形（実ページの素 HTML はこの形）
+NAR_DEVELOP_START_ONLY_HTML = """
+<html><head><title>金沢1R 新聞</title></head><body>
+<ul class="PositionTab" id="CornerSwitch">
+<li class="Active"><a href="javascript:void(0);" id="Corner01">
+<span class="Btn">スタート後</span></a></li>
+<li><a href="javascript:void(0);" id="Corner02">
+<span class="Btn">3コーナー</span></a></li>
+<li><a href="javascript:void(0);" id="Corner03">
+<span class="Btn">4コーナー</span></a></li>
+</ul>
+<div class="DevelopImg01 Dirt"><div class="DevelopImgWrap">
+<a href="https://db.netkeiba.com/horse/1">
+<span class="HorseIcon Color03" id="Horse3">
+<span class="Waku Waku3">3</span>
+<span class="HorseName">ミホノ</span></span></a>
+<a href="https://db.netkeiba.com/horse/2">
+<span class="HorseIcon Color03" id="Horse1">
+<span class="Waku Waku1">1</span>
+<span class="HorseName">テスト</span></span></a>
+<a href="https://db.netkeiba.com/horse/3">
+<span class="HorseIcon Color03" id="Horse2">
+<span class="Waku Waku2">2</span>
+<span class="HorseName">サンプ</span></span></a>
+</div></div>
+</body></html>
+"""
+
+PRO_LIST_PAGE_HTML = """
+<html><head><title>金沢1R プロ予想一覧</title></head><body>
+<!-- padding padding padding padding padding padding padding
+     padding padding padding padding padding padding padding -->
+<ul>
+<li><a href="yoso_pro_opinion_detail.html?race_id=202646113001&yosoka_id=20&rf=list">馬場適正</a></li>
+<li><a href="yoso_pro_opinion_detail.html?yosoka_id=7&race_id=202646113001">別予想家</a></li>
+</ul>
+</body></html>
+"""
+
+PRO_MARK_LIST_HTML = """
+<html><head><title>金沢1R 予想</title></head><body>
+<!-- padding padding padding padding padding padding padding
+     padding padding padding padding padding padding padding -->
+<a href="https://nar.netkeiba.com/yoso/yoso_pro_opinion_list.html?race_id=202646113001">プロ予想一覧</a>
+</body></html>
+"""
+
+PRO_DETAIL_LIST_LANDING_HTML = """
+<html><head><title>金沢1R プロ予想一覧</title></head><body>
+<!-- padding padding padding padding padding padding padding
+     padding padding padding padding padding padding padding -->
+<p>プロ予想一覧（詳細リンクなし）</p>
+</body></html>
+"""
+
+PRO_DETAIL_HTML = """
+<html><head><title>金沢1R プロ予想詳細</title></head><body>
+<!-- padding padding padding padding padding padding padding
+     padding padding padding padding padding padding padding -->
+<div class="OpinionList">
+<p>[1] テストウマ 指数 63.37</p>
+<p>[2] サンプルホース 指数 41.42</p>
+<p>[3] ミホノテスト 指数 55.01</p>
+</div>
+</body></html>
+"""
+
+
+class _FakeResp:
+    def __init__(self, text, url, status=200):
+        self.text = text
+        self.url = url
+        self.status_code = status
+
+
+class _StubSession:
+    """URL の部分一致で応答を返すセッションの代役。
+    呼ばれた URL を記録する（試行経路の検証用）。"""
+
+    def __init__(self, routes):
+        self.routes = routes
+        self.calls: list[str] = []
+
+    def get(self, url, timeout=None, headers=None):
+        self.calls.append(url)
+        for needle, text in self.routes:
+            if needle in url:
+                if callable(text):
+                    text = text(url)
+                return _FakeResp(text, url)
+        return _FakeResp("", url, status=404)
+
+
+class Run3FixTests(unittest.TestCase):
+    def test_parse_jsonp_bare_parens(self):
+        payload = nk.parse_jsonp('({"status": "OK", "data": {}})')
+        self.assertIsNotNone(payload)
+
+    def test_api_payload_uses_jsonp_params(self):
+        # 実 API の必須パラメータ（input=UTF-8&output=jsonp
+        # ＋callback）が付いた URL で叩き、JSONP を読む
+        body = "arvexqcb(" + json.dumps(PRO_LIST_PAYLOAD) + ")"
+        stub = _StubSession([
+            ("api_get_pro_yoso_list_v2.html", body)])
+        collector = nk.DayCollector(stub, "2026-11-30",
+                                    Path("/tmp"), 0.0,
+                                    nk.ALL_MATERIALS)
+        payload, notes = collector._api_payload(
+            ["https://race.netkeiba.com/api/",
+             "https://race.netkeiba.com/yoso/"],
+            "api_get_pro_yoso_list_v2.html", "202605050912",
+            referer="https://race.netkeiba.com/race/"
+                    "newspaper.html?race_id=202605050912")
+        self.assertIsNotNone(payload)
+        first = stub.calls[0]
+        self.assertIn("input=UTF-8", first)
+        self.assertIn("output=jsonp", first)
+        self.assertIn("callback=arvexqcb", first)
+        self.assertIn("/api/", first)
+        columns, marks = nk.parse_pro_yoso_list(payload, ROSTER)
+        self.assertEqual(columns, ["本紙", "CP予想"])
+
+    def test_api_payload_var_export_diagnostics(self):
+        # output=jsonp が効かない応答（var_export ダンプ）が
+        # 返る場合は payload None で、試行メモに形式と経路が
+        # 残る（実走#3 の empty payload の切り分け形）
+        dump = "array (\n  'status' => 'OK',\n  'data' => \n)"
+        stub = _StubSession([
+            ("api_get_pro_yoso_list_v2.html", dump)])
+        collector = nk.DayCollector(stub, "2026-11-30",
+                                    Path("/tmp"), 0.0,
+                                    nk.ALL_MATERIALS)
+        payload, notes = collector._api_payload(
+            ["https://nar.netkeiba.com/yoso/",
+             "https://nar.netkeiba.com/api/"],
+            "api_get_pro_yoso_list_v2.html", "202646113001")
+        self.assertIsNone(payload)
+        joined = " / ".join(notes)
+        self.assertIn("var_export形式", joined)
+        self.assertIn("primary+cb+ref", joined)
+        self.assertIn("swapped+cb+ref", joined)
+        self.assertIn("HTTP 200", joined)
+        # 入れ替えパス（/api/）も実際に試している
+        self.assertTrue(any("/api/" in u for u in stub.calls))
+        self.assertTrue(any("/yoso/" in u for u in stub.calls))
+
+    def test_pace_develop_img_phases(self):
+        # AiTenkai の DevelopImg が正しい時点に帰属する
+        # （タブのラベルで誤読して start を c4 に入れない）
+        result = nk.parse_pace(NAR_DEVELOP_HTML, ROSTER)
+        self.assertIsNotNone(result)
+        groups = result["positions_groups"]
+        self.assertEqual(groups["start"], [[2, 1, 3]])
+        self.assertEqual(groups["c4"], [[3, 2, 1]])
+        self.assertNotIn("c3", groups)
+
+    def test_pace_develop_img_start_only(self):
+        # DevelopImg01 だけの実形では start だけが入る
+        # （実走#2/#3 で c4 に入っていた並びの正しい帰属）
+        result = nk.parse_pace(NAR_DEVELOP_START_ONLY_HTML,
+                               ROSTER)
+        self.assertIsNotNone(result)
+        self.assertEqual(result["positions_groups"],
+                         {"start": [[3, 1, 2]]})
+
+    def test_detail_link_ids(self):
+        found = nk._detail_link_ids(PRO_LIST_PAGE_HTML)
+        self.assertEqual(
+            found["20"],
+            ["yoso_pro_opinion_detail.html"
+             "?race_id=202646113001&yosoka_id=20&rf=list"])
+        # パラメータの並びが違っても yosoka_id で拾える
+        self.assertEqual(len(found["7"]), 1)
+
+    def test_collect_pro_follows_list_link_and_marks_rest(self):
+        # 一覧にリンクがある馬場適正(20)は実 href を辿って
+        # 取得し、リンクが無いマリア(19)は「未公開の見込み」
+        # として parse 失敗と区別して記録する
+        stub = _StubSession([
+            ("yoso_pro_opinion_detail.html"
+             "?race_id=202646113001&yosoka_id=20&rf=list",
+             PRO_DETAIL_HTML),
+            ("yoso_pro_opinion_detail.html",
+             PRO_DETAIL_LIST_LANDING_HTML),
+            ("yoso_pro_opinion_list.html", PRO_LIST_PAGE_HTML),
+            ("mark_list.html", PRO_MARK_LIST_HTML),
+        ])
+        collector = nk.DayCollector(stub, "2026-11-30",
+                                    Path("/tmp"), 0.0,
+                                    nk.ALL_MATERIALS)
+        collector._collect_pro("202646113001", "nar",
+                               "nar-2026-11-30-金沢-01", ROSTER)
+        pro = collector.store["nar"]["pro"]["202646113001"]
+        self.assertEqual(pro["baba"],
+                         {"1": 63.37, "2": 41.42, "3": 55.01})
+        self.assertEqual(pro["maria"], {})
+        maria_fail = [f for f in collector.failures
+                      if f["material"] == "pro-maria"]
+        self.assertEqual(len(maria_fail), 1)
+        self.assertIn("未公開の見込み", maria_fail[0]["reason"])
+        self.assertFalse(any(
+            f["material"] == "pro-baba"
+            for f in collector.failures))
+
+    def test_merge_newspaper_keeps_old_columns_and_races(self):
+        old = {
+            "R1": {"columns": ["本紙", "CP予想"],
+                   "horses": {
+                       "1": {"name": "テストウマ",
+                             "marks": {"本紙": "○",
+                                       "CP予想": "◎"},
+                             "chokyo": "まずまずC",
+                             "rating": 85.5}}},
+            "R2": {"columns": ["本紙"],
+                   "horses": {"1": {"name": "サンプルホース",
+                                    "marks": {"本紙": "◎"},
+                                    "chokyo": None,
+                                    "rating": None}}},
+        }
+        new = {
+            "R1": {"columns": ["本紙"],
+                   "horses": {
+                       "1": {"name": "テストウマ",
+                             "marks": {"本紙": "◎"},
+                             "chokyo": None, "rating": None}}},
+        }
+        merged = nk._merge_races("newspaper", old, new)
+        # 今回取れなかったレース R2 が消えない
+        self.assertIn("R2", merged)
+        entry = merged["R1"]["horses"]["1"]
+        # 今回の本紙が勝ち、今回欠けた CP予想・調教・
+        # レーティングは既存が残る
+        self.assertEqual(entry["marks"],
+                         {"本紙": "◎", "CP予想": "◎"})
+        self.assertEqual(entry["chokyo"], "まずまずC")
+        self.assertEqual(entry["rating"], 85.5)
+        self.assertEqual(merged["R1"]["columns"],
+                         ["本紙", "CP予想"])
+
+    def test_merge_pace_keeps_old_phases(self):
+        old = {"R1": {
+            "pace_ai": "M",
+            "positions_groups": {"start": [[1, 2, 3]],
+                                 "c3": [[1, 3, 2]],
+                                 "c4": [[1, 2, 3]]},
+            "horses_extra": {"1": {"name": "テストウマ",
+                                   "stretch": "○",
+                                   "style_class": "先行"}}}}
+        new = {"R1": {
+            "pace_ai": "H",
+            "positions_groups": {"start": [[2, 1, 3]]},
+            "horses_extra": {"1": {"name": "テストウマ",
+                                   "stretch": None,
+                                   "style_class": None}}}}
+        merged = nk._merge_races("pace", old, new)
+        entry = merged["R1"]
+        self.assertEqual(entry["pace_ai"], "H")
+        self.assertEqual(entry["positions_groups"]["start"],
+                         [[2, 1, 3]])
+        # 今回欠けた c3/c4 と style_class は既存が残る
+        self.assertEqual(entry["positions_groups"]["c3"],
+                         [[1, 3, 2]])
+        self.assertEqual(entry["positions_groups"]["c4"],
+                         [[1, 2, 3]])
+        self.assertEqual(
+            entry["horses_extra"]["1"]["style_class"], "先行")
+
+    def test_rerun_finals_do_not_shrink_box(self):
+        # 既存の箱（別レース＋手厚い pace）がある状態で、
+        # 今回分だけを持つ collector が write_finals しても
+        # 既存分が消えない・減らない
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            box = tmp / "2026-11-29" / "jra"
+            box.mkdir(parents=True)
+            old_pace = {
+                "date": "2026-11-29", "material": "pace forecast",
+                "coverage": {},
+                "races": {
+                    "202605050801": {
+                        "pace_ai": "M",
+                        "positions_groups": {
+                            "start": [[1, 2, 3]],
+                            "c3": [[1, 3, 2]], "c4": [[1, 2, 3]]},
+                        "horses_extra": {}},
+                    "202605050802": {
+                        "pace_ai": "S",
+                        "positions_groups": {
+                            "start": [[1, 2]], "c3": [[1, 2]],
+                            "c4": [[1, 2]]},
+                        "horses_extra": {}}}}
+            (box / "pace-forecast.json").write_text(
+                json.dumps(old_pace, ensure_ascii=False))
+            collector = make_collector(tmp)
+            # 今回分は start だけ（c3/c4 が取れなかった再実行）
+            collector.store["jra"]["pace"]["202605050801"] = {
+                "pace_ai": "H",
+                "positions_groups": {"start": [[2, 1, 3]]},
+                "horses_extra": {
+                    n: {"name": e["name"], "stretch": None,
+                        "style_class": None}
+                    for n, e in ROSTER.items()}}
+            collector.write_finals("jra")
+            pace = json.loads(
+                (box / "pace-forecast.json").read_text())
+            races = pace["races"]
+            # 今回触らなかったレースが残る
+            self.assertIn("202605050802", races)
+            entry = races["202605050801"]
+            self.assertEqual(entry["pace_ai"], "H")
+            self.assertEqual(
+                entry["positions_groups"]["start"], [[2, 1, 3]])
+            self.assertEqual(
+                entry["positions_groups"]["c3"], [[1, 3, 2]])
+            # part ファイル側も既存レースが残る
+            collector.venue_of_race["202605050802"] = ("jra", "東京")
+            part_path = box / "pace-part-tokyo.json"
+            part_path.write_text(json.dumps({
+                "date": "2026-11-29", "material": "pace forecast",
+                "venue": "東京",
+                "races": {"202605050802":
+                          old_pace["races"]["202605050802"]}},
+                ensure_ascii=False))
+            collector.write_parts("jra", "東京")
+            part = json.loads(part_path.read_text())
+            self.assertIn("202605050802", part["races"])
+            self.assertIn("202605050801", part["races"])
+
+    def test_merge_profiles_keeps_untouched_horses(self):
+        old = {"H1": {"sire": "父A", "dam": "母A"},
+               "H2": {"sire": "父B", "dam": "母B"}}
+        new = {"H1": {"sire": "父A", "dam": None}}
+        merged = nk._merge_profiles(old, new)
+        self.assertEqual(merged["H2"],
+                         {"sire": "父B", "dam": "母B"})
+        # 今回 None の項目は既存を保持する
+        self.assertEqual(merged["H1"]["dam"], "母A")
+
+
 if __name__ == "__main__":
     unittest.main()
