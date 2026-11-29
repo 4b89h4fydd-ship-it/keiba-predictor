@@ -1117,5 +1117,237 @@ class Run3FixTests(unittest.TestCase):
         self.assertEqual(merged["H1"]["dam"], "母A")
 
 
+# ------------------------------------------------------------------
+# 実走#4診断に基づく修正分（2026-11-30）
+# ------------------------------------------------------------------
+
+SPEED_MAIN_HIDDEN_HTML = """
+<table class="SpeedIndex_Table Default RaceTable01">
+<tr class="Header">
+<th>枠</th><th>馬 番</th><th>印</th><th>馬名</th><th>性齢</th>
+<th>斤量</th><th>騎手</th><th>最 高</th><th>５走 平均</th>
+<th>距 離</th><th>コ ｜ ス</th>
+<th colspan="3">近走成績</th><th>単勝 オッズ</th><th>人 気</th>
+</tr>
+<tr class="Header"><th>3走</th><th>2走</th><th>前走</th></tr>
+<tr>
+<td>1</td><td>1</td><td>--</td>
+<td><a href="https://db.netkeiba.com/horse/2023100001">テストウマ</a></td>
+<td>牝3</td><td>55.0</td><td>津村明秀</td>
+<td><span class="Sort_Function_Data_Hidden">1086</span>
+<a href="https://db.netkeiba.com/race/202605040107">86</a></td>
+<td><span class="Sort_Function_Data_Hidden">1081</span>81</td>
+<td><span class="Sort_Function_Data_Hidden">1086</span>
+<a href="https://db.netkeiba.com/race/202605040107">86</a></td>
+<td><span class="Sort_Function_Data_Hidden">1088</span>
+<a href="https://db.netkeiba.com/race/202505050503">88</a></td>
+<td><span class="Sort_Function_Data_Hidden">1077</span>
+<a href="https://db.netkeiba.com/race/202607010409">77</a></td>
+<td><span class="Sort_Function_Data_Hidden">1070</span>
+<a href="https://db.netkeiba.com/race/202605050512">70</a></td>
+<td><span class="Sort_Function_Data_Hidden">1086</span>
+<a href="https://db.netkeiba.com/race/202605050912">86</a></td>
+<td>11.1</td><td>3</td>
+</tr>
+</table>
+"""
+
+AI_PACE_SCRIPT_HTML = r"""
+<div class="AiTenkaiArea01">
+<div class="DataBox"><span class="Data Pace_M NoCheckData">M</span></div>
+</div>
+<script>
+var update = "if (!c1 && !c2) { switch (corner) {\n"
++ "case \'Corner01\':\n"
++ "$(\"#Horse1\").css({ \'top\':\'0%\', \'left\':\'0%\' });"
++ "$(\"#Horse2\").css({ \'top\':\'0%\', \'left\':\'20%\' });"
++ "$(\"#Horse3\").css({ \'top\':\'30%\', \'left\':\'10%\' });"
++ "break;\n"
++ "case \'Corner02\':\n"
++ "$(\"#Horse3\").css({ \'top\':\'0%\', \'left\':\'0%\' });"
++ "$(\"#Horse1\").css({ \'top\':\'16%\', \'left\':\'0%\' });"
++ "$(\"#Horse2\").css({ \'top\':\'16%\', \'left\':\'30%\' });"
++ "break;\n"
++ "case \'Corner03\':\n"
++ "$(\"#Horse2\").css({ \'top\':\'0%\', \'left\':\'0%\' });"
++ "$(\"#Horse3\").css({ \'top\':\'0%\', \'left\':\'15%\' });"
++ "$(\"#Horse1\").css({ \'top\':\'40%\', \'left\':\'0%\' });"
++ "break; } } else { switch (corner) {\n"
++ "case \'Corner01\':\n"
++ "$(\"#Horse3\").css({ \'top\':\'0%\', \'left\':\'0%\' });"
++ "$(\"#Horse2\").css({ \'top\':\'0%\', \'left\':\'20%\' });"
++ "$(\"#Horse1\").css({ \'top\':\'30%\', \'left\':\'10%\' });"
++ "break; } }";
+</script>
+"""
+
+AI_PACE_STATIC_HTML = """
+<div class="AiTenkaiArea01">
+<div class="DevelopImg01">
+<span class="HorseIcon" id="Horse1" style="top:0%;left:0%">
+<span class="Waku">1</span></span>
+<span class="HorseIcon" id="Horse2" style="top:0%;left:20%">
+<span class="Waku">2</span></span>
+<span class="HorseIcon" id="Horse3" style="top:30%;left:10%">
+<span class="Waku">3</span></span>
+</div>
+<span class="Data Pace_S NoCheckData">S</span>
+</div>
+"""
+
+KYAKU_SP_HTML = """
+<table class="RaceCommon_Table Kyaku_Type">
+<tr><th>逃げ</th><td>−</td></tr>
+<tr><th>先行</th><td>
+<div class="Kyaku_Type_box">
+<span class="WakuBan7 Waku_Umaban">2</span><br>
+<span class="UmaName">サンプ</span></div>
+</td></tr>
+<tr><th>差し</th><td>
+<div class="Kyaku_Type_box">
+<span class="WakuBan1 Waku_Umaban">1</span><br>
+<span class="UmaName">テスト</span></div>
+<div class="Kyaku_Type_box">
+<span class="WakuBan3 Waku_Umaban">3</span><br>
+<span class="UmaName">ミホノ</span></div>
+</td></tr>
+</table>
+"""
+
+
+class Run4FixTests(unittest.TestCase):
+    def test_speed_main_hidden_sort_span(self):
+        # セル内の隠し並べ替えキー（値+1000）を除いて読み、
+        # 2段見出しの近走・「コ｜ス」見出しも解決する
+        result = nk._speed_table_parse(
+            SPEED_MAIN_HIDDEN_HTML, want_recent5=False)
+        self.assertEqual(result["1"]["nk_best"], 86)
+        self.assertEqual(result["1"]["nk_avg5"], 81)
+        self.assertEqual(result["1"]["nk_dist"], 86)
+        self.assertEqual(result["1"]["nk_course"], 88)
+        self.assertEqual(result["1"]["nk_recent"], [77, 70, 86])
+        self.assertEqual(result["1"]["name"], "テストウマ")
+
+    def test_speed_past_summary(self):
+        summary = nk.parse_speed_past_summary(SPEED_PAST_HTML)
+        self.assertEqual(summary["1"],
+                         {"nk_best": 86, "nk_avg5": 81})
+        self.assertEqual(summary["2"],
+                         {"nk_best": 97, "nk_avg5": 85})
+
+    def test_pace_ai_script_positions_jra(self):
+        # スクリプトの最初の3局面（チェックなし）が正。
+        # グループ内は中央＝left 降順
+        result = nk.parse_pace(AI_PACE_SCRIPT_HTML, ROSTER,
+                               "jra")
+        self.assertEqual(result["pace_ai"], "M")
+        groups = result["positions_groups"]
+        self.assertEqual(groups["start"], [[2, 1], [3]])
+        self.assertEqual(groups["c3"], [[3], [2, 1]])
+        self.assertEqual(groups["c4"], [[3, 2], [1]])
+
+    def test_pace_ai_script_positions_nar_ascending(self):
+        # 地方はグループ内が left 昇順（本番収集との照合結果）
+        result = nk.parse_pace(AI_PACE_SCRIPT_HTML, ROSTER,
+                               "nar")
+        groups = result["positions_groups"]
+        self.assertEqual(groups["start"], [[1, 2], [3]])
+        self.assertEqual(groups["c3"], [[3], [1, 2]])
+
+    def test_pace_ai_static_figure_fallback(self):
+        result = nk.parse_pace(AI_PACE_STATIC_HTML, ROSTER,
+                               "jra")
+        self.assertEqual(result["pace_ai"], "S")
+        self.assertEqual(result["positions_groups"],
+                         {"start": [[2, 1], [3]]})
+
+    def test_kyaku_styles_sp_variant(self):
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(KYAKU_SP_HTML, "html.parser")
+        self.assertEqual(nk._kyaku_styles(soup),
+                         {"2": "先行", "1": "差し", "3": "差し"})
+
+    def test_href_inventory(self):
+        page = ('<a href="/race/shutuba.html">出馬表</a>'
+                '<a href="../yoso/yoso_pro_opinion_detail.html'
+                '?race_id=1&yosoka_id=19">マリア</a>'
+                '<a href="https://yoso.netkeiba.com/top/">予想</a>')
+        text = nk._href_inventory([page])
+        self.assertIn("anchors=3", text)
+        self.assertIn("detail_links=1", text)
+        self.assertIn("yoso_pro_opinion_detail", text)
+
+    def test_collect_pro_direct_url_first(self):
+        # 一覧に詳細リンクが無くても、yoso ホストの直接URLを
+        # 第一候補として試す（実走#1で地方マリアが取れた形式）
+        stub = _StubSession([
+            ("yoso.netkeiba.com/yoso/yoso_pro_opinion_detail"
+             ".html", PRO_DETAIL_HTML),
+            ("yoso_pro_opinion_detail.html",
+             PRO_DETAIL_LIST_LANDING_HTML),
+            ("yoso_pro_opinion_list.html", PRO_LIST_PAGE_HTML),
+            ("mark_list.html", PRO_MARK_LIST_HTML),
+        ])
+        collector = nk.DayCollector(stub, "2026-11-30",
+                                    Path("/tmp"), 0.0,
+                                    nk.ALL_MATERIALS)
+        collector._collect_pro("202646113001", "nar",
+                               "nar-2026-11-30-金沢-01", ROSTER)
+        pro = collector.store["nar"]["pro"]["202646113001"]
+        self.assertEqual(pro["maria"],
+                         {"1": 63.37, "2": 41.42, "3": 55.01})
+        detail_calls = [u for u in stub.calls
+                        if "yoso_pro_opinion_detail" in u]
+        self.assertTrue(detail_calls[0].startswith(
+            "https://yoso.netkeiba.com/yoso/"))
+
+    def test_gate_cp_column_skipped_when_cp_unpublished(self):
+        # 収集時に「CP予想は列にあるが印0件」と記録された
+        # レースは CP列チェックで落とさない
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            collector = make_collector(tmp)
+            rid = "202605050801"
+            news = collector.store["jra"]["newspaper"][rid]
+            for h in news["horses"].values():
+                h["marks"] = {"本紙": "◎"}
+            collector.newspaper_cp[rid] = {"listed": True,
+                                           "marks": 0}
+            collector.write_finals("jra")
+            failures = nk.run_gate(
+                "2026-11-29", tmp / "2026-11-29",
+                GateTests()._targets(), 0.90, {"newspaper"})
+            self.assertFalse(any(
+                f["material"] == "newspaper-cp-column"
+                for f in failures))
+
+    def test_gate_cp_column_flagged_without_record(self):
+        # 記録が無ければ従来どおり CP列まるごと欠けを検知する
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            collector = make_collector(tmp)
+            rid = "202605050801"
+            news = collector.store["jra"]["newspaper"][rid]
+            for h in news["horses"].values():
+                h["marks"] = {"本紙": "◎"}
+            collector.write_finals("jra")
+            failures = nk.run_gate(
+                "2026-11-29", tmp / "2026-11-29",
+                GateTests()._targets(), 0.90, {"newspaper"})
+            self.assertTrue(any(
+                f["material"] == "newspaper-cp-column"
+                for f in failures))
+
+    def test_course_descriptor(self):
+        html = ("<html><head><title>東京芝1400mの有利な枠順 "
+                "データ分析・過去の傾向 | 東京12R</title>"
+                "</head><body></body></html>")
+        self.assertEqual(
+            nk.parse_course_descriptor(html, "東京"),
+            "東京芝1400m")
+        self.assertIsNone(
+            nk.parse_course_descriptor(html, "中山"))
+
+
 if __name__ == "__main__":
     unittest.main()
