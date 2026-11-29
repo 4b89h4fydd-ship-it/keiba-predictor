@@ -49,6 +49,10 @@ name: ARVEXQ Result Ingest
       # The evening v8 extras placement is another committed push that
       # demonstrably fires while scheduled slots are dropped.
       - rewrite/data/v8_extras/**
+      # Each direct-results snapshot commit (every 15 minutes while
+      # races are settling) is another attempt: the repair lane then
+      # cross-checks / fills from the snapshot in the same run.
+      - rewrite/data/nk_results/**
   workflow_run:
     # Follow the two lanes that run all through racing hours; each
     # completion queues one ingest attempt (the concurrency group
@@ -145,7 +149,8 @@ jobs:
         run: |
           if ! PYTHONPATH=. python scripts/arvexq_result_repair.py \
               --bundle bundle.json --payload result-repair-payload.json \
-              --report result-repair-report.json > result-repair.log 2>&1
+              --report result-repair-report.json \
+              --nk-results "rewrite/data/nk_results/$SYNC_DATE.json" > result-repair.log 2>&1
           then
             echo "::error::Result repair failed"
             tail -n 80 result-repair.log || true
@@ -336,7 +341,8 @@ jobs:
         run: |
           if ! PYTHONPATH=. python scripts/arvexq_result_repair.py \
               --bundle bundle.json --payload result-repair-payload.json \
-              --report result-repair-report.json > result-repair.log 2>&1
+              --report result-repair-report.json \
+              --nk-results "rewrite/data/nk_results/$SYNC_DATE.json" > result-repair.log 2>&1
           then
             echo "::error::Result repair failed"
             tail -n 80 result-repair.log || true
