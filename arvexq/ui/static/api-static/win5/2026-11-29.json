@@ -91,6 +91,12 @@
      "winProbability": 0.0045
     }
    ],
+   "honsen": {
+    "number": 4,
+    "name": "アルカディアカフェ",
+    "mark": "◎",
+    "winProbability": 0.6151
+   },
    "selected": [
     {
      "number": 10,
@@ -101,6 +107,7 @@
     {
      "number": 3,
      "name": "キーンセンス",
+     "mark": "☆",
      "winProb": 0.038,
      "reason": "前走の京都1400を勝ち上がった馬。やめようとする面があるが、気持ちが続けば頭まで。"
     }
@@ -179,16 +186,24 @@
      "winProbability": 0.0073
     }
    ],
+   "honsen": {
+    "number": 6,
+    "name": "タガノエルー",
+    "mark": "◎",
+    "winProbability": 0.2674
+   },
    "selected": [
     {
      "number": 11,
      "name": "ハギノコラソン",
+     "mark": "△",
      "winProb": 0.0606,
      "reason": "前走は京都1800で16頭を相手に、自分から動く強気な競馬で勝ち切った。昇級でもうひと押しあれば。"
     },
     {
      "number": 6,
      "name": "タガノエルー",
+     "mark": "◎",
      "winProb": 0.2674,
      "reason": "発行版では◎で勝率トップに上がった。前走は同コースで「着差以上に強い」勝ち。近走2・2・1着の勢いは本物。"
     }
@@ -267,16 +282,24 @@
      "winProbability": 0.0031
     }
    ],
+   "honsen": {
+    "number": 6,
+    "name": "ゴーラッキー",
+    "mark": "◎",
+    "winProbability": 0.38
+   },
    "selected": [
     {
      "number": 9,
      "name": "カニキュル",
+     "mark": "▲",
      "winProb": 0.1289,
      "reason": "近走3・2・3着とあと一歩が続く。モレイラ騎乗で、流れが向けば頭まで届く。"
     },
     {
      "number": 13,
      "name": "アスクコモンタレヴ",
+     "mark": "△",
      "winProb": 0.1001,
      "reason": "直線の長い東京で末脚を生かす形が合う。武豊騎乗。"
     }
@@ -350,10 +373,17 @@
      "winProbability": 0.0053
     }
    ],
+   "honsen": {
+    "number": 11,
+    "name": "ニシキギミッチー",
+    "mark": "◎",
+    "winProbability": 0.1998
+   },
    "selected": [
     {
      "number": 3,
      "name": "ノーブルロジャー",
+     "mark": "○",
      "winProb": 0.1921,
      "reason": "勝率では2番手の○だが、近走3・2着で末脚は確実。厩舎も「出来は良く楽しみ」と強気で、一番勝ちに近い形をしている。"
     }
@@ -457,10 +487,17 @@
      "winProbability": 0.0016
     }
    ],
+   "honsen": {
+    "number": 8,
+    "name": "オンブズマン",
+    "mark": "◎",
+    "winProbability": 0.2454
+   },
    "selected": [
     {
      "number": 4,
      "name": "クロワデュノール",
+     "mark": "☆",
      "winProb": 0.1114,
      "reason": "ダービー馬。ARVEXQの勝率では5番手だが、外部の能力評価では最上位級で、人気が落ちた今が狙い目。"
     },
