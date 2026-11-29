@@ -1,0 +1,161 @@
+name: arvexq-netkeiba-collect
+
+# netkeiba 材料の直接収集（ブラウザ経由の置き換え）。
+# GitHub Actions が Secrets のログイン情報で netkeiba に直接
+# ログインし、材料ページを固定パーサで取得して、現行ビルダーが
+# 読める形式（rewrite/data/nk_forward/<日付>/{jra,nar}/）で
+# リポジトリへ戻す。続けてビルダーを回路ごとに回し、
+# rewrite/data/nk_materials/<日付>.json（＋回路別）まで作る。
+#
+# 充足率ゲートで落ちた場合、収集物はコミットしたうえでジョブを
+# 失敗として終わらせる（「完了」と偽らない）。
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "対象日 YYYY-MM-DD（空欄なら翌日 JST）"
+        required: false
+        type: string
+      race_ids:
+        description: "カンマ区切りの netkeiba race_id（任意）"
+        required: false
+        type: string
+      circuits:
+        description: "対象回路"
+        required: false
+        default: "jra,nar"
+        type: string
+  # 定時実行の下書き（前夜収集 20:49 JST = 11:49 UTC）。
+  # 有効化はメインの判断でこのコメントを外す。
+  # schedule:
+  #   - cron: "49 11 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-netkeiba-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install -q requests beautifulsoup4
+
+      - name: Resolve target date
+        id: target
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then
+            D="${{ inputs.date }}"
+          else
+            D=$(TZ=Asia/Tokyo date -d "+1 day" +%F)
+          fi
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          echo "target date: $D"
+
+      - name: Collect netkeiba materials (direct)
+        id: collect
+        continue-on-error: true
+        env:
+          NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
+          NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
+          NK_DEBUG: "1"
+        run: |
+          CIRCUITS="${{ inputs.circuits }}"
+          if [ -z "$CIRCUITS" ]; then CIRCUITS="jra,nar"; fi
+          set -x
+          if [ -n "${{ inputs.race_ids }}" ]; then
+            python scripts/netkeiba_direct_collect.py \
+              --date "${{ steps.target.outputs.date }}" \
+              --out-root rewrite/data/nk_forward \
+              --circuits "$CIRCUITS" \
+              --race-ids "${{ inputs.race_ids }}"
+          else
+            python scripts/netkeiba_direct_collect.py \
+              --date "${{ steps.target.outputs.date }}" \
+              --out-root rewrite/data/nk_forward \
+              --circuits "$CIRCUITS"
+          fi
+
+      - name: Build nk materials (per circuit)
+        if: always()
+        run: |
+          D="${{ steps.target.outputs.date }}"
+          for C in jra nar; do
+            BOX="rewrite/data/nk_forward/$D/$C"
+            if [ -f "$BOX/speed-index.json" ]; then
+              python scripts/arvexq_nk_materials_build.py \
+                --date "$D" \
+                --speed-index "$BOX/speed-index.json" \
+                --course-analysis "$BOX/course-analysis.json" \
+                --targets "rewrite/data/nk_forward/$D/course-analysis-targets.json" \
+                --newspaper "$BOX/newspaper.json" \
+                --pace-forecast "$BOX/pace-forecast.json" \
+                --out "rewrite/data/nk_materials/$D-$C.json" \
+                || echo "::warning::materials builder failed for $C (log above)"
+            else
+              echo "no collected box for $C; builder skipped"
+            fi
+          done
+          python - <<'PY'
+          import json
+          import os
+          import pathlib
+
+          date = os.environ["TARGET_DATE"]
+          base = pathlib.Path("rewrite/data/nk_materials")
+          parts = []
+          for circuit in ("jra", "nar"):
+              path = base / f"{date}-{circuit}.json"
+              if path.is_file():
+                  parts.append(json.loads(path.read_text(encoding="utf-8")))
+          if not parts:
+              print("no circuit outputs; merged file skipped")
+          else:
+              merged = dict(parts[0])
+              races = {}
+              coverage = {}
+              for part in parts:
+                  races.update(part.get("races") or {})
+                  for key, value in (part.get("fieldCoverage") or {}).items():
+                      if isinstance(value, (int, float)):
+                          coverage[key] = coverage.get(key, 0) + value
+              merged["races"] = races
+              if coverage:
+                  merged["fieldCoverage"] = coverage
+              out = base / f"{date}.json"
+              out.write_text(json.dumps(merged, ensure_ascii=False, indent=1) + "\n",
+                             encoding="utf-8")
+              print(f"wrote {out}: {len(races)} races")
+          PY
+        env:
+          TARGET_DATE: ${{ steps.target.outputs.date }}
+
+      - name: Commit collected materials
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add rewrite/data/nk_forward rewrite/data/nk_materials
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "data: nk materials direct collect ${{ steps.target.outputs.date }}"
+            git push
+          fi
+
+      - name: Gate verdict
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::coverage gate failed for ${{ steps.target.outputs.date }} — see the collect log and collection-failures.json"
+          exit 1
