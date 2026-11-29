@@ -46,6 +46,9 @@
   * 馬ページは <out-root>/_horse_cache に永続キャッシュし
     （日を跨いで再利用、結果由来は対象日以降の取得分のみ）、
     取得は控えめな並列（既定3・間隔制限つき）で行う。
+  * 書き出しは既存ボックスとマージする（今回取れた値で
+    更新し、今回取れなかったレース・欠けた値は既存を
+    保持する）。再実行でデータが減ることはない。
   * 最後に充足率ゲート（arvexq_material_coverage_check.py の
     判定定義と等価な内蔵実装）を回し、材料ごと・レース単位の
     カバー率が閾値（既定 0.90）未満なら exit 1 で終わる。
@@ -885,6 +888,11 @@ def parse_newspaper(html: str) -> dict | None:
 #     どちらも公開ページの JS バンドルで実測して確定）
 #   * api_get_yoso_data … 本紙の印（yoso_shirushi、馬番つき）
 #     と本紙コメント。解釈の照合にも使う。
+# どちらの API も、クエリに input=UTF-8&output=jsonp を
+# 付けたときだけ JSONP で返る（新聞ページの JS バンドル
+# newspaper.min.js の実呼び出しがこの形）。付けないと
+# PHP の var_export ダンプが返り、実走#3 ではログインの
+# 有無と無関係に全レース「empty payload」になった。
 # 印コードは 1=◎ 2=○ 3=▲ 4=△ 5=☆（ページ JS の
 # Icon_Honmei/Taikou/Kurosan/Osae/Hoshi 対応で確定）。
 # それ以外は無印として扱う（作らない）。
@@ -897,13 +905,21 @@ _NEWSPAPER_GOODS = ("no1_free", "no1_premium")
 
 def parse_jsonp(text: str):
     """JSONP（cb({...})）または素の JSON → dict。
-    status が OK でなければ None。"""
+    status が OK でなければ None。
+
+    注意：新聞 API は input=UTF-8&output=jsonp を付けないと
+    JSONP ではなく PHP の var_export ダンプ
+    （array ( 'status' => 'OK', ...）を返す。その形式は
+    ここでは読めない（呼び出し側がパラメータを付ける）。"""
     if not text:
         return None
     body = text.strip()
     m = re.match(r"^[A-Za-z_$][\w$]*\((.*)\)\s*;?$", body, re.S)
     if m:
         body = m.group(1)
+    elif body.startswith("(") and body.endswith(")"):
+        # callback 名なしの JSONP（({...}) 形）
+        body = body[1:-1]
     try:
         payload = json.loads(body)
     except (ValueError, TypeError):
@@ -1243,6 +1259,37 @@ def parse_pro_opinion(html: str, roster: dict) -> dict | None:
     return out or None
 
 
+def _detail_link_ids(html: str) -> dict[str, list[str]]:
+    """ページ内のプロ予想詳細リンクを yosoka_id ごとに集める。
+
+    戻り値は {yosoka_id(文字列): [href, ...]}（重複なし・
+    出現順）。href のクエリは parse_qs で分解して yosoka_id
+    を照合する（パラメータの並び順や追加パラメータに依存
+    しない）。リンクの実形はログイン状態の一覧でしか見え
+    ないため、形を決め打ちせずここで吸収する。
+    """
+    from urllib.parse import parse_qs, urlsplit
+    found: dict[str, list[str]] = {}
+    soup = BeautifulSoup(html, "html.parser")
+    for a in soup.find_all("a", href=True):
+        href = a["href"]
+        if "yoso_pro_opinion_detail" not in href:
+            continue
+        try:
+            params = parse_qs(urlsplit(href).query)
+        except ValueError:
+            params = {}
+        ids = [str(v) for v in params.get("yosoka_id") or []]
+        if not ids:
+            m = re.search(r"yosoka_id=(\d+)", href)
+            ids = [m.group(1)] if m else []
+        for yid in ids:
+            bucket = found.setdefault(yid, [])
+            if href not in bucket:
+                bucket.append(href)
+    return found
+
+
 # ------------------------------------------------------------------
 # 展開予想（pace-forecast）— 構造が最も不確かな材料。
 # 候補 URL を順に試し、位置取りが取れたページを採用する。
@@ -1405,6 +1452,54 @@ def _deploy_sequences(soup, roster: dict) -> dict:
     return sequences
 
 
+_DEVELOP_PHASES = (("DevelopImg01", "start"),
+                   ("DevelopImg02", "c3"),
+                   ("DevelopImg03", "c4"))
+
+
+def _develop_img_sequences(soup, roster: dict) -> dict:
+    """AI展開予測（AiTenkai）の位置取り図 → {phase: グループ}。
+
+    地方の新聞ビューには Sec_Deploy_Race が無く、代わりに
+    AiTenkai の DevelopImg01/02/03 が HorseIcon の絶対配置で
+    位置取りを示す（タブ Corner01=スタート後 / Corner02=
+    3コーナー / Corner03=4コーナー に対応）。アイコンの
+    文書順が前→後ろの並び（実ページで確認：金沢1R の
+    DevelopImg01 の並び [10,4,6,8,9,3,2,7,1,5] が実際の
+    位置取り順）。グループ分けのラベルは無いため1グループ
+    にまとめる（ビルダーはグループを順序どおり平坦化する
+    ので順序の意味は保たれる）。素の HTML に載るのは
+    DevelopImg01 だけのことがある（02/03 は JS 切替側で、
+    実走#2/#3 の地方分も start 分しか取れていない）。
+    ある分だけ返す。
+    """
+    sequences: dict[str, list] = {}
+    roster_numbers = set(roster.keys())
+    for cls, phase in _DEVELOP_PHASES:
+        block = soup.select_one(f".{cls}")
+        if block is None:
+            continue
+        chips: list[int] = []
+        for icon in block.select(".HorseIcon"):
+            number = None
+            waku = icon.select_one(".Waku")
+            if waku is not None:
+                number = horse_number_cell(
+                    waku.get_text(" ", strip=True))
+            if number is None:
+                m = re.fullmatch(r"Horse(\d{1,2})",
+                                 icon.get("id") or "")
+                if m:
+                    number = int(m.group(1))
+            if number is not None \
+                    and str(number) in roster_numbers \
+                    and number not in chips:
+                chips.append(number)
+        if chips:
+            sequences[phase] = [chips]
+    return sequences
+
+
 def _phase_chip_sequences(soup, roster_numbers: set):
     """位置取り図の馬番チップ列を時点ごとに拾う（発見的）。
 
@@ -1451,9 +1546,19 @@ def parse_pace(html: str, roster: dict) -> dict | None:
     soup = BeautifulSoup(html, "html.parser")
     roster_numbers = set(roster.keys())
     deploy = _deploy_sequences(soup, roster)
-    sequences = _phase_chip_sequences(soup, roster_numbers)
-    for phase, seq in sequences.items():
-        deploy.setdefault(phase, [seq])
+    if not deploy:
+        # 地方の新聞ビューは Sec_Deploy_Race でなく AiTenkai
+        # （DevelopImg）の位置取り図が正。構造が取れた場合は
+        # チップ列の発見的読みを使わない：AiTenkai のタブ
+        # （スタート後/3コーナー/4コーナー のラベル要素が
+        # 並んで置かれている）を時点の区切りと誤読すると、
+        # DevelopImg01（スタート後）の並びが丸ごと c4 に
+        # 入ってしまう（実走#2/#3 の地方 pace 退行の原因。
+        # API 経路とは無関係に、誤帰属で c3 が 0 になっていた）。
+        deploy = _develop_img_sequences(soup, roster)
+    if not deploy:
+        sequences = _phase_chip_sequences(soup, roster_numbers)
+        deploy = {phase: [seq] for phase, seq in sequences.items()}
     # 脚質分類：脚質の見出しを持つ表から馬ごとに拾う
     style: dict = {}
     table = find_table(soup, ("脚質",), min_rows=3)
@@ -2870,6 +2975,83 @@ class DayCollector:
             time.sleep(self.delay)
         return fetch_full(self.session, url, **kw)
 
+    def get_raw(self, url: str, *, referer: str | None = None,
+                headers: dict | None = None):
+        """ステータスを握りつぶさない取得（API の切り分け用）。
+
+        戻り値は (HTTPステータス|None, 本文, 最終URL)。
+        短い本文・非200でも例外にせず、そのまま返して呼び出し
+        側が試行メモに残せるようにする。通信エラーは
+        ステータス None で返す。"""
+        if self.delay:
+            time.sleep(self.delay)
+        req_headers = dict(headers) if headers else {}
+        if referer:
+            req_headers.setdefault("Referer", referer)
+        try:
+            resp = self.session.get(url, timeout=30,
+                                    headers=req_headers or None)
+            return resp.status_code, resp.text or "", resp.url
+        except requests.RequestException as exc:
+            return None, "", f"{url} ({type(exc).__name__})"
+
+    def _api_payload(self, base_paths, endpoint, race_id, *,
+                     referer=None):
+        """新聞 API（JSONP）を候補経路の順に試す。
+
+        応答は input=UTF-8&output=jsonp を付けたときだけ
+        JSONP で返る。付けないと PHP の var_export ダンプ
+        （array ( 'status' => ...）が返ってパースできない
+        （実走#3 で全レース empty payload になった原因は
+        ログイン状態ではなくこのパラメータ欠落だった。
+        パラメータの形は新聞ページの JS バンドルの実呼び
+        出しで確定）。候補は「正のパス＋callback＋Referer →
+        正のパス＋Referer（callback なし）→ 入れ替えた
+        パス＋callback＋Referer → 正のパス＋callback
+        （Referer なし）」の順で、最初にパースできたものを
+        返す。戻り値は (payload|None, 試行メモのリスト)。
+        メモには経路の形・HTTP ステータス・バイト数・本文
+        先頭を残す（認証情報・Cookie は含まない）。次回
+        実走で経路を確定するための切り分け材料。
+        """
+        notes: list[str] = []
+        bases = list(base_paths)
+        attempts = []
+        if bases:
+            attempts.append((bases[0], True, referer,
+                             "primary+cb+ref"))
+            attempts.append((bases[0], False, referer,
+                             "primary+ref"))
+        if len(bases) > 1:
+            attempts.append((bases[1], True, referer,
+                             "swapped+cb+ref"))
+        if bases:
+            attempts.append((bases[0], True, None, "primary+cb"))
+        seen: set = set()
+        for base, with_cb, ref, form in attempts:
+            url = (f"{base}{endpoint}?race_id={race_id}"
+                   "&input=UTF-8&output=jsonp")
+            if with_cb:
+                url += "&callback=arvexqcb"
+            key = (url, ref is not None)
+            if key in seen:
+                continue
+            seen.add(key)
+            status, text, _final = self.get_raw(url, referer=ref)
+            payload = parse_jsonp(text) if text else None
+            form_label = base.rstrip("/").rsplit("/", 1)[-1]
+            note = (f"{form}({form_label}/): HTTP {status} "
+                    f"{len(text)}B")
+            head = clean_text(text)[:50] if text else ""
+            if head:
+                note += f" head={head!r}"
+            if text.lstrip().startswith("array ("):
+                note += " [var_export形式]"
+            notes.append(note)
+            if payload:
+                return payload, notes
+        return None, notes
+
     # -- 1レース分 ----------------------------------------------
     def collect_race(self, race_id: str, circuit: str) -> None:
         pc = PC_HOST[circuit]
@@ -3003,34 +3185,33 @@ class DayCollector:
         # 1) API 経路（印の正）：PC 新聞ビューの印表は JS 描画で
         # 素の HTML に印が無いため、ページが裏で呼ぶ JSONP API
         # から取る。置き場は中央と地方で違う（実測で確定）。
+        # 応答形式は input=UTF-8&output=jsonp の有無で決まる
+        # （_api_payload のコメント参照）。失敗時は試行メモ
+        # （経路の形・ステータス・本文先頭）を理由に残す。
         if circuit == "jra":
-            pro_url = (f"https://{pc}/api/"
-                       "api_get_pro_yoso_list_v2.html"
-                       f"?race_id={race_id}")
+            api_bases = [f"https://{pc}/api/", f"https://{pc}/yoso/"]
         else:
-            pro_url = (f"https://{pc}/yoso/"
-                       "api_get_pro_yoso_list_v2.html"
-                       f"?race_id={race_id}")
+            api_bases = [f"https://{pc}/yoso/", f"https://{pc}/api/"]
+        news_referer = (f"https://{pc}/race/newspaper.html"
+                        f"?race_id={race_id}")
         api_columns: list[str] = []
         api_marks: dict = {}
-        try:
-            payload = parse_jsonp(self.get(pro_url, min_bytes=30))
-            if payload:
-                api_columns, api_marks = parse_pro_yoso_list(
-                    payload, roster)
-            else:
-                errors.append("pro list api: empty payload")
-        except CollectError as exc:
-            errors.append(f"pro list api: {exc}")
+        payload, notes = self._api_payload(
+            api_bases, "api_get_pro_yoso_list_v2.html", race_id,
+            referer=news_referer)
+        if payload:
+            api_columns, api_marks = parse_pro_yoso_list(
+                payload, roster)
+        else:
+            errors.append("pro list api: " + " / ".join(notes))
         honshi: dict = {}
-        try:
-            payload = parse_jsonp(self.get(
-                f"https://{pc}/api/api_get_yoso_data.html"
-                f"?race_id={race_id}", min_bytes=30))
-            if payload:
-                honshi = parse_yoso_data(payload)
-        except CollectError as exc:
-            errors.append(f"yoso data api: {exc}")
+        payload, notes = self._api_payload(
+            api_bases, "api_get_yoso_data.html", race_id,
+            referer=news_referer)
+        if payload:
+            honshi = parse_yoso_data(payload)
+        else:
+            errors.append("yoso data api: " + " / ".join(notes))
         columns, marks = choose_newspaper_marks(
             api_columns, api_marks, honshi)
         # 2) HTML 経路：調教（短評＋評価）は新聞ページ内の
@@ -3133,59 +3314,90 @@ class DayCollector:
                 last_error = str(exc)
                 continue
             if result and result.get("positions_groups"):
+                debug(f"pace {race_id}: phases="
+                      f"{sorted(result['positions_groups'])} "
+                      f"from {url}")
                 self.store[circuit]["pace"][race_id] = result
                 return
             if result:
                 last_error = "pace page parsed but no positions"
         self.fail(circuit, race_id, aq_id, "pace", last_error)
 
-    def _pro_detail_candidates(self, race_id, circuit, pc,
-                                 yosoka_id):
-        """プロ予想詳細の候補URL（発見分→直接指定の順）。
+    def _pro_list_pages(self, race_id, pc):
+        """プロ予想の一覧ページ群を取得する。
 
-        詳細URLの形式自体は正しい（未ログインではプレミアム
-        案内へ 302 する実在ページ）。ただし実走#2では、中央は
-        案内ページ、地方の馬場適正は一覧ページが返った。
-        一覧ページ（mark_list 等）から実際の詳細リンクを
-        発見できればそれを最優先にし、最終URLを失敗理由に
-        残して転送の切り分けができるようにする。
+        戻り値は [(ページURL, html)]（取得できたものだけ）。
+        mark_list.html は公開ページで予想ページへの入口、
+        yoso_pro_opinion_list.html がプロ予想一覧（ログイン
+        状態でのみ実体が返る）。mark_list から opinion_list
+        へのリンクも辿る。実走#3 では、詳細URLへの直接
+        アクセスが一覧ページの内容を返した（詳細が無い
+        レースではサーバ側が一覧を返す）。そのため詳細の
+        実リンクは一覧側から抜くのが正道。
         """
         from urllib.parse import urljoin
-        candidates: list[str] = []
-        list_urls = [
+        pages: list[tuple[str, str]] = []
+        seen: set = set()
+        queue = [
             f"https://{pc}/yoso/mark_list.html?race_id={race_id}",
             f"https://{pc}/yoso/yoso_pro_opinion_list.html"
             f"?race_id={race_id}",
         ]
-        for list_url in list_urls:
+        idx = 0
+        while idx < len(queue):
+            url = queue[idx]
+            idx += 1
+            if url in seen:
+                continue
+            seen.add(url)
             try:
-                html = self.get(list_url)
+                html = self.get(url)
             except CollectError:
                 continue
+            pages.append((url, html))
             soup = BeautifulSoup(html, "html.parser")
             for a in soup.find_all("a", href=True):
-                href = a["href"]
-                if "yoso_pro_opinion_detail" in href \
-                        and f"yosoka_id={yosoka_id}" in href:
-                    candidates.append(urljoin(list_url, href))
+                if "yoso_pro_opinion_list" in a["href"]:
+                    nxt = urljoin(url, a["href"])
+                    if nxt not in seen:
+                        queue.append(nxt)
                     break
-            if candidates:
-                break
-        candidates.append(
-            f"https://{pc}/yoso/yoso_pro_opinion_detail.html"
-            f"?race_id={race_id}&yosoka_id={yosoka_id}")
-        return candidates
+        return pages
 
     def _collect_pro(self, race_id, circuit, aq_id, roster):
         pc = PC_HOST[circuit]
+        # 一覧ページ群から詳細リンクを yosoka_id ごとに抜く
+        # （追加パラメータ込みの実 href をそのまま辿る）。
+        from urllib.parse import urljoin
+        links_by_id: dict[str, list[str]] = {}
+        for page_url, html in self._pro_list_pages(race_id, pc):
+            for yid, hrefs in _detail_link_ids(html).items():
+                bucket = links_by_id.setdefault(yid, [])
+                for href in hrefs:
+                    full = urljoin(page_url, href)
+                    if full not in bucket:
+                        bucket.append(full)
         collected: dict[str, dict] = {}
         for yosoka_id, key in ((19, "maria"), (20, "baba")):
             values = None
             last_facts = ""
             last_final = ""
             landed_list = False
-            for url in self._pro_detail_candidates(
-                    race_id, circuit, pc, yosoka_id):
+            candidates = list(links_by_id.get(str(yosoka_id))
+                              or [])
+            direct = (f"https://{pc}/yoso/"
+                      f"yoso_pro_opinion_detail.html"
+                      f"?race_id={race_id}&yosoka_id={yosoka_id}")
+            if direct not in candidates:
+                candidates.append(direct)
+            tried: set = set()
+            idx = 0
+            while idx < len(candidates):
+                url = candidates[idx]
+                idx += 1
+                if url in tried:
+                    continue
+                tried.add(url)
                 try:
                     html, final_url = self.get_full(url)
                 except CollectError as exc:
@@ -3196,7 +3408,18 @@ class DayCollector:
                 last_facts = facts_str(facts)
                 title = facts.get("title") or ""
                 if "一覧" in title or facts.get("guideLike"):
+                    # 詳細ではなく一覧/案内が返った。その応答
+                    # 自体から詳細リンクを拾って候補に足す
+                    # （一覧の数字を詳細と誤読しないよう、
+                    # このページはパースしない）。
                     landed_list = True
+                    for href in _detail_link_ids(html).get(
+                            str(yosoka_id), []):
+                        full = urljoin(final_url, href)
+                        if full not in tried \
+                                and full not in candidates:
+                            candidates.append(full)
+                    continue
                 try:
                     values = parse_pro_opinion(html, roster)
                 except Exception:  # noqa: BLE001 - 失敗として記録
@@ -3206,25 +3429,38 @@ class DayCollector:
             if values:
                 collected[key] = values
                 continue
-            detail = f"parse empty: pro {key} [{last_facts}]"
-            if last_final:
-                detail += f" final={last_final[:150]}"
-            if landed_list:
-                detail += (" （詳細が開けず一覧/案内へ転送："
-                           "未公開か経路違い）")
-            try:
-                names = [e.get("name") for e in
-                         list(roster.values())[:2] if e]
-                html = self.get(
-                    f"https://{pc}/yoso/yoso_pro_opinion_detail.html"
-                    f"?race_id={race_id}&yosoka_id={yosoka_id}")
-                snippets = context_snippets(
-                    html, names + ["指数", "適正", "マリア"])
-                if snippets:
-                    detail += (" [context: "
-                               + " // ".join(snippets) + "]")
-            except CollectError:
-                pass
+            if str(yosoka_id) not in links_by_id and landed_list:
+                # 一覧のどこにも詳細リンクが無く、直接URLも
+                # 一覧に落ちた＝その予想家の見解がまだ出て
+                # いない状態。パース失敗と区別して記録する。
+                found_ids = ",".join(sorted(
+                    links_by_id.keys(), key=lambda s: int(s))) \
+                    or "なし"
+                detail = (f"未公開の見込み: pro {key}"
+                          f"（一覧に yosoka_id={yosoka_id} の"
+                          f"詳細リンクなし。一覧で見つかった"
+                          f"詳細リンクの id: {found_ids}）"
+                          f" [{last_facts}]")
+                if last_final:
+                    detail += f" final={last_final[:150]}"
+            else:
+                detail = f"parse empty: pro {key} [{last_facts}]"
+                if last_final:
+                    detail += f" final={last_final[:150]}"
+                if landed_list:
+                    detail += (" （詳細が開けず一覧/案内へ"
+                               "転送された）")
+                try:
+                    names = [e.get("name") for e in
+                             list(roster.values())[:2] if e]
+                    html = self.get(direct)
+                    snippets = context_snippets(
+                        html, names + ["指数", "適正", "マリア"])
+                    if snippets:
+                        detail += (" [context: "
+                                   + " // ".join(snippets) + "]")
+                except CollectError:
+                    pass
             self.fail(circuit, race_id, aq_id, f"pro-{key}",
                       detail[:700])
         if collected:
@@ -3758,9 +3994,16 @@ class DayCollector:
                           "過去走ページが取得できなかった: "
                           + "、".join(details_missing))
         if "profiles" in self.materials:
-            _atomic_write(self.day_dir / "horse-profiles.json", {
+            # 既存ファイルとマージして書く（再実行が今回触ら
+            # なかった馬のプロフィールを消さないため）
+            profiles_path = self.day_dir / "horse-profiles.json"
+            existing = (_load_json(profiles_path) or {}) \
+                .get("horses") or {}
+            _atomic_write(profiles_path, {
                 "version": "arvexq-horse-profiles-v1",
-                "date": self.date, "horses": self.profiles})
+                "date": self.date,
+                "horses": _merge_profiles(existing,
+                                          self.profiles)})
             if profiles_missing:
                 self.fail(circuit, race_id, aq_id, "profiles",
                           "血統ページの一部が取得できなかった: "
@@ -3777,6 +4020,153 @@ def _atomic_write(path: Path, payload) -> None:
     tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=1)
                    + "\n", encoding="utf-8")
     tmp.replace(path)
+
+
+def _overlay_fields(old: dict, new: dict) -> dict:
+    """馬単位エントリの重ね合わせ：今回の値を優先し、今回
+    None の項目は既存を保持する。"""
+    merged = dict(old)
+    for k, v in new.items():
+        if v is not None:
+            merged[k] = v
+        elif k not in merged:
+            merged[k] = v
+    return merged
+
+
+def _merge_horses(old_horses, new_horses) -> dict:
+    """{馬番: エントリ} のマージ（馬ごと・項目ごとに今回
+    優先、欠けた値は既存を保持）。"""
+    out: dict = {}
+    for no, entry in (old_horses or {}).items():
+        out[no] = entry
+    for no, entry in (new_horses or {}).items():
+        if no in out and isinstance(out[no], dict) \
+                and isinstance(entry, dict):
+            out[no] = _overlay_fields(out[no], entry)
+        else:
+            out[no] = entry
+    return out
+
+
+def _merge_race_entry(material: str, old, new):
+    """1レース分の材料エントリのマージ。
+
+    実走#3 では、再実行の書き出しが前回取れていた材料
+    （地方の展開など）を丸ごと置き換えて消してしまった。
+    以後は「今回取れた値があれば更新、無ければ既存を保持」
+    を材料ごとの形に合わせて適用する。
+    """
+    if not isinstance(old, dict):
+        return new
+    if not isinstance(new, dict):
+        return old
+    if material == "newspaper":
+        columns = list(new.get("columns") or [])
+        for name in old.get("columns") or []:
+            if name not in columns:
+                columns.append(name)
+        old_horses = old.get("horses") or {}
+        new_horses = new.get("horses") or {}
+        horses: dict = {}
+        for no in dict.fromkeys([*old_horses, *new_horses]):
+            o = old_horses.get(no) or {}
+            n = new_horses.get(no) or {}
+            marks = dict(o.get("marks") or {})
+            marks.update(n.get("marks") or {})
+            horses[no] = {
+                "name": n.get("name") or o.get("name"),
+                "marks": marks,
+                "chokyo": n.get("chokyo") or o.get("chokyo"),
+                "rating": n.get("rating")
+                if n.get("rating") is not None
+                else o.get("rating"),
+            }
+        return {"columns": columns, "horses": horses}
+    if material == "pace":
+        groups: dict = {}
+        for phase in ("start", "c3", "c4"):
+            g = (new.get("positions_groups") or {}).get(phase)
+            if not g:
+                g = (old.get("positions_groups") or {}) \
+                    .get(phase)
+            if g:
+                groups[phase] = g
+        return {
+            "pace_ai": new.get("pace_ai") or old.get("pace_ai"),
+            "positions_groups": groups,
+            "horses_extra": _merge_horses(
+                old.get("horses_extra"), new.get("horses_extra")),
+        }
+    if material == "pro":
+        out = {}
+        for key in ("maria", "baba"):
+            merged = dict(old.get(key) or {})
+            merged.update(new.get(key) or {})
+            out[key] = merged
+        return out
+    if material == "course":
+        # レース単位の集計表：今回セクションが取れていれば
+        # 今回分、無ければ既存を保持する
+        meta_keys = ("arvexq_race_id", "コース", "集計期間",
+                     "_note")
+        has_sections = any(k not in meta_keys for k in new)
+        return new if has_sections else old
+    if material == "comments":
+        horses = _merge_horses(old.get("horses"),
+                                new.get("horses"))
+        if not horses:
+            return old if old.get("horses") else new
+        return {"horses": horses,
+                "published": bool(new.get("published"))
+                or bool(old.get("published"))}
+    if material == "analysis":
+        horses = _merge_horses(old.get("horses"),
+                               new.get("horses"))
+        absent = dict(old.get("analysis_absent") or {})
+        absent.update(new.get("analysis_absent") or {})
+        for no in horses:
+            absent.pop(no, None)
+        out = {"horses": horses}
+        if absent:
+            out["analysis_absent"] = absent
+        return out
+    # entries / speed / odds / judgements：{"horses": {...}} 形
+    if "horses" in old or "horses" in new:
+        return {"horses": _merge_horses(old.get("horses"),
+                                        new.get("horses"))}
+    return new
+
+
+def _merge_races(material: str, old_races, new_races) -> dict:
+    """材料のレース集合のマージ。再実行で既存データが
+    減らないための要：今回取れたレースは更新し、今回
+    取れなかったレース・欠けた値は既存を保持する。"""
+    merged: dict = {}
+    for rid, entry in (old_races or {}).items():
+        merged[rid] = entry
+    for rid, entry in (new_races or {}).items():
+        if rid in merged:
+            merged[rid] = _merge_race_entry(
+                material, merged[rid], entry)
+        else:
+            merged[rid] = entry
+    return merged
+
+
+def _merge_profiles(old_horses, new_profiles) -> dict:
+    """horse-profiles の {馬ID: プロフィール} のマージ
+    （今回分を優先し、今回触らなかった馬は既存を保持）。"""
+    out: dict = {}
+    for hid, prof in (old_horses or {}).items():
+        out[hid] = prof
+    for hid, prof in (new_profiles or {}).items():
+        if hid in out and isinstance(out[hid], dict) \
+                and isinstance(prof, dict):
+            out[hid] = _overlay_fields(out[hid], prof)
+        else:
+            out[hid] = prof
+    return out
 
 
 _PART_SPECS = (
@@ -3806,7 +4196,12 @@ def _write_parts(self: DayCollector, circuit: str, track: str) -> None:
                  if rid in self.store[circuit][store_key]}
         if not races:
             continue
-        _atomic_write(box / f"{stem}{slug}.json", {
+        # 既存の part とマージしてから書く（再実行で前回分が
+        # 消えないように。_merge_races のコメント参照）
+        path = box / f"{stem}{slug}.json"
+        races = _merge_races(store_key, _races_of(
+            _load_json(path)), races)
+        _atomic_write(path, {
             "date": self.date, "material": label, "venue": track,
             "races": races})
 
@@ -3818,16 +4213,29 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
     box = self.day_dir / circuit
     store = self.store[circuit]
     date = self.date
-    if store["entries"]:
+    # 既存の箱とマージしてから書く（再実行で前回取れていた
+    # 材料が消えないようにする。実走#3 で地方の展開などが
+    # 丸ごと置き換わって減った事故の対策）。カバレッジと
+    # ステータスもマージ後の内容で数える。
+    final_races: dict[str, dict] = {}
+
+    def merged(key: str, fname: str) -> dict:
+        races = _merge_races(
+            key, _races_of(_load_json(box / fname)), store[key])
+        final_races[key] = races
+        return races
+
+    if store["entries"] or (box / "race-entries.json").exists():
+        races = merged("entries", "race-entries.json")
         _atomic_write(box / "race-entries.json", {
             "date": date,
             "material": "race entries (horse name / jockey / "
                         "trainer per entered horse, from the "
                         "shutuba pages)",
             "source": "netkeiba_direct_collect",
-            "races": store["entries"]})
+            "races": races})
     if "speed" in self.materials:
-        races = store["speed"]
+        races = merged("speed", "speed-index.json")
         _atomic_write(box / "speed-index.json", {
             "date": date, "material": "speed index",
             "coverage": {
@@ -3838,7 +4246,7 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
                 "races_total_entries": len(races)},
             "races": races})
     if "newspaper" in self.materials:
-        races = store["newspaper"]
+        races = merged("newspaper", "newspaper.json")
         _atomic_write(box / "newspaper.json", {
             "coverage": {
                 "horses": sum(len(r.get("horses") or {})
@@ -3855,7 +4263,7 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
             "date": date, "material": "newspaper_marks_per_horse",
             "races": races})
     if "pace" in self.materials:
-        races = store["pace"]
+        races = merged("pace", "pace-forecast.json")
         _atomic_write(box / "pace-forecast.json", {
             "date": date, "material": "pace forecast",
             "coverage": {
@@ -3873,9 +4281,10 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
                     if h.get("style_class") is not None)},
             "races": races})
     if "pro" in self.materials:
-        _atomic_write(box / "pro-index.json", store["pro"])
+        _atomic_write(box / "pro-index.json",
+                      merged("pro", "pro-index.json"))
     if "odds" in self.materials:
-        races = store["odds"]
+        races = merged("odds", "odds.json")
         has_actual = any(
             "finalWin" in cell
             for r in races.values()
@@ -3886,9 +4295,10 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
                     else "予想オッズ＋実オッズ（取得時点）",
             "races": races})
     if "course" in self.materials:
-        _atomic_write(box / "course-analysis.json", store["course"])
+        _atomic_write(box / "course-analysis.json",
+                      merged("course", "course-analysis.json"))
     if circuit == "jra" and "judgements" in self.materials:
-        races = store["judgements"]
+        races = merged("judgements", "nk-judgements.json")
         _atomic_write(box / "nk-judgements.json", {
             "date": date, "material": "nk_judgements",
             "source": "race.sp.netkeiba.com/barometer/score.html "
@@ -3899,7 +4309,7 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
                 "horses": sum(len(r.get("horses") or {})
                               for r in races.values())}})
     if circuit == "jra" and "comments" in self.materials:
-        races = store["comments"]
+        races = merged("comments", "stable-comments.json")
         _atomic_write(box / "stable-comments.json", {
             "date": date, "material": "stable_comments",
             "source": "race.sp.netkeiba.com/?pid=comment "
@@ -3916,7 +4326,7 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
                     if f["material"] == "comments"
                     and f["circuit"] == "jra")}})
     if "analysis" in self.materials:
-        races = store["analysis"]
+        races = merged("analysis", "horse-analysis.json")
         _atomic_write(box / "horse-analysis.json", {
             "date": date,
             "material": "horse-analysis (データ分析タブ, "
@@ -3948,7 +4358,7 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
                        ("analysis", "analysis")):
         if key not in store:
             continue
-        races = store[key]
+        races = final_races.get(key, store[key])
         horses = 0
         for r in races.values():
             if not isinstance(r, dict):
@@ -4350,10 +4760,19 @@ def main() -> int:
     for circuit in ("jra", "nar"):
         collector.write_finals(circuit)
     day_dir = Path(args.out_root) / args.date
-    _atomic_write(day_dir / "course-analysis-targets.json", {
+    # 対象一覧も既存とマージする（部分再実行で前回分の
+    # レースが対象一覧から消えないように）
+    targets_path = day_dir / "course-analysis-targets.json"
+    by_rid = {t.get("netkeiba_race_id"): t
+              for t in (_load_json(targets_path) or {})
+              .get("targets") or []
+              if t.get("netkeiba_race_id")}
+    for target in collector.targets:
+        by_rid[target["netkeiba_race_id"]] = target
+    _atomic_write(targets_path, {
         "date": args.date,
         "targets": sorted(
-            collector.targets,
+            by_rid.values(),
             key=lambda t: (t["arvexq_race_id"],))})
     _atomic_write(day_dir / "collection-failures.json", {
         "date": args.date,
