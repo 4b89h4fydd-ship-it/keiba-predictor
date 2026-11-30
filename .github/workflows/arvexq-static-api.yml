@@ -1,19 +1,15 @@
 name: ARVEXQ Static API
 
 # Regenerates the same-origin static API packs (arvexq/ui/static/api-static)
-# that the app reads first, so the public read path does not depend on
-# the D1-backed Worker API.
+# that the app reads first, providing the public read path.
 #
 # GitHub-only migration, block A (2026-11-23): the packs are now built
 # ONLY from lane payloads via `arvexq_static_api_build.py --input`.
-# The old transitional read-back (`--fetch-date`, which re-read the day
-# from the D1-backed API) is removed from this workflow: a standalone
-# run has no payload of its own, so this workflow is the follow-up path
+# A standalone run has no payload of its own, so this workflow is the follow-up path
 # for lanes that uploaded an issued-payload artifact but whose in-run
-# pack publish was deferred (push race, outage).  The lanes themselves
+# pack publish was deferred (push race, outage). The lanes themselves
 # also build and commit packs in-run from the same payloads
-# (scripts/arvexq_static_api_lane_publish.sh), in parallel with — not
-# instead of — their existing D1 sync steps.
+# (scripts/arvexq_static_api_lane_publish.sh).
 #
 # Artifact contract (uploaded by prefetch / sync / rewrite-publish):
 #   artifact name:  arvexq-issued-payload-*
@@ -21,8 +17,8 @@ name: ARVEXQ Static API
 #                   live-payload-<date>.json            (delta, merge)
 #                   rewrite-publish-payload-<date>.json (delta, merge)
 #                   result-payload-<date>.json          (delta, merge;
-#                     Cloudflare exit: uploaded by ARVEXQ Result Ingest
-#                     when its in-run pack publish was deferred)
+#                     uploaded by ARVEXQ Result Ingest when its
+#                     in-run pack publish was deferred)
 # Full payloads are applied first, then deltas are merged on top.
 
 on:
@@ -135,5 +131,5 @@ jobs:
             exit 1
           fi
           # GITHUB_TOKEN pushes do not trigger push workflows; deploy explicitly.
-          gh workflow run arvexq-web-deploy.yml --ref main || echo "::warning::Static API committed; Web Deploy dispatch not accepted"
+          gh workflow run arvexq-pages.yml --ref main || echo "::warning::Static API committed; Pages deploy dispatch not accepted"
           echo "STATIC_API_PUBLISHED"

@@ -1,11 +1,11 @@
 """Obihiro banei exclusion: the single shared test for every route.
 
 Banei (帯広ばんえい) is out of scope for the whole system: it must
-never be collected, published, synced to D1 or displayed. Before
+never be collected, published, archived or displayed. Before
 2026-11-11 each route spelled the exclusion on its own — the collect
 stage used a dual track/id filter, the rewrite publisher checked
 only the track string (and let a race through when the track was
-missing), the D1 sync guard had no check at all, and the prefetch
+missing), the old remote sync guard had no check at all, and the prefetch
 analyze stage filtered its race rows but not its details dict.
 
 Every route now asks this one function. A race counts as banei when

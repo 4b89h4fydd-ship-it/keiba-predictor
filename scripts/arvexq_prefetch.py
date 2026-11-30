@@ -348,34 +348,10 @@ _MARGIN_DAY_IDS_CACHE: dict[str, list[str]] = {}
 
 
 def _margin_store_race(rid: str) -> dict[str, Any] | None:
-    """Stored detail for a past race, for margin completion.
-
-    Local stores first (the same accessors as _raw_snapshot); the D1
-    readback API is the fallback so a result already stored in D1 is
-    found even when the local caches lag behind it.
-    """
+    """Stored detail for a past race, for margin completion."""
     if rid in _MARGIN_RACE_CACHE:
         return _MARGIN_RACE_CACHE[rid]
     detail = _raw_snapshot(rid)
-    if not isinstance(detail, dict):
-        base = str(os.getenv("CLOUDFLARE_API_BASE") or "").rstrip("/")
-        if base:
-            try:
-                import urllib.parse
-                import urllib.request
-
-                url = f"{base}/api/race/{urllib.parse.quote(rid, safe='')}"
-                req = urllib.request.Request(
-                    url, headers={"accept": "application/json",
-                                  "user-agent": "ARVEXQ-Prefetch-Margin/1"})
-                with urllib.request.urlopen(req, timeout=10) as resp:
-                    value = json.loads(resp.read().decode("utf-8"))
-                for candidate in (value, value.get("detail"), value.get("race")):
-                    if isinstance(candidate, dict) and str(candidate.get("id") or "") == rid:
-                        detail = candidate
-                        break
-            except Exception:
-                detail = None
     if len(_MARGIN_RACE_CACHE) > 512:
         _MARGIN_RACE_CACHE.clear()
     _MARGIN_RACE_CACHE[rid] = detail if isinstance(detail, dict) else None
@@ -383,7 +359,7 @@ def _margin_store_race(rid: str) -> dict[str, Any] | None:
 
 
 def _margin_store_day_ids(date: str) -> list[str]:
-    """Race IDs stored for a date: local prepared store, else the D1 API."""
+    """Race IDs stored for a date in the local prepared store."""
     if date in _MARGIN_DAY_IDS_CACHE:
         return _MARGIN_DAY_IDS_CACHE[date]
     ids: list[str] = []
@@ -402,23 +378,6 @@ def _margin_store_day_ids(date: str) -> list[str]:
                 conn.close()
     except Exception:
         ids = []
-    if not ids:
-        base = str(os.getenv("CLOUDFLARE_API_BASE") or "").rstrip("/")
-        if base:
-            try:
-                import urllib.parse
-                import urllib.request
-
-                url = f"{base}/api/day?date={urllib.parse.quote(date)}&details=0"
-                req = urllib.request.Request(
-                    url, headers={"accept": "application/json",
-                                  "user-agent": "ARVEXQ-Prefetch-Margin/1"})
-                with urllib.request.urlopen(req, timeout=10) as resp:
-                    day = json.loads(resp.read().decode("utf-8"))
-                ids = [str(r["id"]) for r in (day.get("races") or [])
-                       if isinstance(r, dict) and r.get("id")]
-            except Exception:
-                ids = []
     if len(_MARGIN_DAY_IDS_CACHE) > 64:
         _MARGIN_DAY_IDS_CACHE.clear()
     _MARGIN_DAY_IDS_CACHE[date] = ids
@@ -446,7 +405,7 @@ def _complete_margins_from_store(detail: dict[str, Any]) -> None:
 
 
 def _seed_snapshot(detail: dict[str, Any] | None) -> None:
-    """Best-effort local persistence only; D1 payload correctness must not depend on it."""
+    """Best-effort local staging for diagnosis."""
     if not isinstance(detail, dict) or not detail.get("id"):
         return
     try:
@@ -554,8 +513,8 @@ def _decorate(detail: dict[str, Any], *, include_evidence: bool = True) -> dict[
     pm["cardComplete"] = _card_usable(out)
     pm["historyCoverage"] = round(with_history / max(1, len(active)), 4) if active else 0.0
     out["preparedMeta"] = pm
-    # Collection stays source-only; attach computed evidence only after a
-    # verified D1 readback. No new marks, rankings, or scores before storage.
+    # Collection stays source-only; attach computed evidence only after
+    # the collected facts have been verified.
     if include_evidence:
         # Heal past-run margins from the system's own stored results
         # before the evidence is computed from those runs.
@@ -641,7 +600,7 @@ def prepare(
                     print("FULL_PREFETCH_CARD_WARN", rid, error)
 
     # Build each raw card once, enrich lifetime records with bounded network
-    # concurrency, then keep AI/SQLite diagnosis serialized as before.
+    # concurrency, then keep diagnosis serialized as before.
     inputs = {}
     for rid in ids:
         detail = _merge_detail(by_id.get(rid), _raw_snapshot(rid))
@@ -650,8 +609,7 @@ def prepare(
     enrichment_workers = int(os.getenv("ARVEXQ_PREFETCH_ENRICH_WORKERS", "3") or 3)
     print(f"FULL_PREFETCH enrichment cards={len(inputs)} workers={min(4, max(1, enrichment_workers))}", flush=True)
     enriched = _enrich_cards_concurrently(inputs, enrichment_workers)
-    # Collection ends here. Never call diagnosis, evaluation or ticket builders
-    # before verified D1 persistence. Preserve acquired cards in memory on DB lag.
+    # Collection ends here. Preserve acquired cards in memory for local analysis.
     for rid in ids:
         detail = enriched.get(rid, inputs.get(rid))
         if detail:
@@ -689,7 +647,7 @@ def prepare(
             "missing_analysis_count": len(missing_analysis),
             "display_complete": bool(ids) and not missing_card,
             "analysis_complete": False,
-            "pipeline_stage": "facts_stored_pending_d1",
+            "pipeline_stage": "facts_collected_pending_analysis",
             "prefetched_at": int(datetime.now(JST).timestamp()),
         },
     }
@@ -791,7 +749,7 @@ def _graft_evidence(fact: dict[str, Any], decorated: dict[str, Any] | None) -> d
 
 
 def analyze_persisted(bundle_path: str, payload_path: str, report_path: str) -> int:
-    """Analyze D1 readback only, via the SAME diagnosis engine as before.
+    """Analyze verified local facts via the existing diagnosis engine.
 
     No racecard/history source is called by this stage. Missing facts stay
     missing and are never turned into fake zero-valued ability marks.
@@ -810,7 +768,7 @@ def analyze_persisted(bundle_path: str, payload_path: str, report_path: str) -> 
         {"summaries": rows, "details": list(details.values())}, saved
     )
     if integrity:
-        raise ValueError("D1 race identity invalid: " + str(integrity[:8]))
+        raise ValueError("race identity invalid: " + str(integrity[:8]))
     errors: dict[str, str] = {}
     analyzed: dict[str, dict[str, Any]] = {}
     skipped = []
@@ -818,7 +776,7 @@ def analyze_persisted(bundle_path: str, payload_path: str, report_path: str) -> 
         rid = str(row["id"])
         fact = details.get(rid)
         if not _card_usable(fact):
-            errors[rid] = "saved D1 racecard incomplete"
+            errors[rid] = "saved racecard incomplete"
             if fact:
                 analyzed[rid] = fact
             continue
@@ -830,12 +788,12 @@ def analyze_persisted(bundle_path: str, payload_path: str, report_path: str) -> 
             analyzed[rid] = fact
             errors[rid] = "scheduled off passed: no new retrospective pre-race prediction"
             continue
-        # Seed just the independently verified D1 detail. Do not call
-        # _prepare_race_snapshot or any provider to fill an empty D1 race.
+        # Stage only the independently verified local detail. Do not call
+        # _prepare_race_snapshot or any provider to fill an empty race.
         _seed_snapshot(fact)
         locally_stored = _raw_snapshot(rid)
         if not isinstance(locally_stored, dict):
-            errors[rid] = "D1 facts could not be staged in local RaceDB"
+            errors[rid] = "facts could not be staged in local RaceDB"
             analyzed[rid] = fact
             continue
         stored_check = verify_persisted_facts(
@@ -851,7 +809,7 @@ def analyze_persisted(bundle_path: str, payload_path: str, report_path: str) -> 
             predicted, err = _ensure_analysis(rid, fact)
             final = _decorate(_merge_detail(fact, predicted)) if isinstance(predicted, dict) else fact
             if _analysis_ready(final):
-                # Observed D1 runner identities and all prior history are immutable.
+                # Observed runner identities and all prior history are immutable.
                 after = verify_persisted_facts(
                     {"summaries": [row], "details": [fact]},
                     {"races": [row], "details": [final]},
@@ -889,13 +847,13 @@ def analyze_persisted(bundle_path: str, payload_path: str, report_path: str) -> 
         "summaries": rows,
         "details": [analyzed[str(r["id"])] for r in rows if str(r["id"]) in analyzed],
         "meta": {
-            "source": "github-actions-persisted-d1-analysis-v1",
-            "pipeline_stage": "predictions_pending_d1",
+            "source": "github-actions-local-facts-analysis-v1",
+            "pipeline_stage": "predictions_analyzed",
             "sync_date": day.get("date") or "",
             "race_count": len(rows),
             "detail_count": len(analyzed),
             "analysis_count": sum(1 for x in analyzed.values() if _analysis_ready(x)),
-            "missing_card_count": sum(1 for rid in errors if errors[rid].startswith("saved D1")),
+            "missing_card_count": sum(1 for rid in errors if errors[rid].startswith("saved racecard")),
             "missing_analysis_count": len(errors),
             "analysis_missing_count": len(errors),
             "display_complete": len(analyzed) == len(rows) and all(_card_usable(x) for x in analyzed.values()),
@@ -911,9 +869,9 @@ def analyze_persisted(bundle_path: str, payload_path: str, report_path: str) -> 
         "analysis_errors": errors,
         "card_errors": {},
         "missing_analysis": sorted(errors),
-        "missing_card": [rid for rid in errors if errors[rid].startswith("saved D1")],
+        "missing_card": [rid for rid in errors if errors[rid].startswith("saved racecard")],
     })
-    print("PERSISTED_D1_ANALYSIS", "races=",len(rows),
+    print("LOCAL_FACTS_ANALYSIS", "races=",len(rows),
           "ready=",payload["meta"]["analysis_count"], "missing=",len(errors))
     return 0
 

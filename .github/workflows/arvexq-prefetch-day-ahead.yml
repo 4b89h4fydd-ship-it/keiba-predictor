@@ -28,8 +28,6 @@ name: ARVEXQ Day-Ahead Prefetch Dispatch
       - scripts/arvexq_prefetch.py
       - scripts/arvexq_morning_picks.js
       - scripts/arvexq_merge_morning_output.py
-      - scripts/arvexq_sync_batches.py
-      - scripts/arvexq_fetch_d1_bundle.py
       - scripts/arvexq_protect_sync.py
       - scripts/arvexq_select_prefetch_repairs.py
       - scripts/arvexq_verify_persisted_inputs.py
@@ -67,7 +65,6 @@ jobs:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
 
     env:
-      CLOUDFLARE_API_BASE: https://kraiz-api.4b89h4fydd.workers.dev
       GH_REPO: ${{ github.repository }}
 
     steps:
@@ -83,13 +80,8 @@ jobs:
             exit 0
           fi
           TOMORROW=$(TZ=Asia/Tokyo date -d tomorrow +%F)
-          COUNT=0
-          if curl -fsS --retry 3 --retry-all-errors --retry-delay 2 \
-              --connect-timeout 10 --max-time 35 \
-              "$CLOUDFLARE_API_BASE/api/day?date=$TOMORROW&details=0" \
-              -o day-ahead-day.json; then
-            COUNT=$(jq '.races // [] | length' day-ahead-day.json 2>/dev/null || echo 0)
-          fi
+          PACK="arvexq/ui/static/api-static/day/$TOMORROW.json"
+          COUNT=$(jq '.races // [] | length' "$PACK" 2>/dev/null || echo 0)
           echo "DAY_AHEAD_DISPATCH_CHECK date=$TOMORROW existing=$COUNT"
           if [ "${COUNT:-0}" -gt 0 ]; then
             echo "Tomorrow's listing is already collected; nothing to dispatch."

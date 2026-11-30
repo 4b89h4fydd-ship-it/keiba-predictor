@@ -1,13 +1,5 @@
-# GitHub Pages delivery for the ARVEXQ app (GitHub-only migration, block B).
-#
-# Manual dispatch only until the production cutover is decided: the Workers
-# deploy (arvexq-web-deploy.yml) remains the live route meanwhile, so the two
-# never fight over production. After cutover, add a push trigger on main for
-# the same paths as arvexq-web-deploy.yml.
-#
-# One-time setup (repository Settings -> Pages): set Source to
-# "GitHub Actions". Until that is done, deploy-pages fails fast and nothing
-# is published.
+# GitHub Pages delivery for the ARVEXQ app.
+# Repository Settings -> Pages must use "GitHub Actions" as the source.
 name: ARVEXQ Pages Deploy
 
 on:

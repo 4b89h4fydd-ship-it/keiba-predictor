@@ -56,7 +56,7 @@ for attempt in 1 2 3 4; do
   fi
   git commit -m "data: static api packs (lane direct $MODE)"
   if git push origin HEAD:main; then
-    gh workflow run arvexq-web-deploy.yml --ref main || \
+    gh workflow run arvexq-pages.yml --ref main || \
       echo "::warning::Static API committed; Web Deploy dispatch not accepted"
     echo "STATIC_API_LANE_PUBLISHED mode=$MODE"
     exit 0

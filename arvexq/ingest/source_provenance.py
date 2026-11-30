@@ -1,7 +1,7 @@
 """Read-only collection of observed provider provenance for race-entry anomalies.
 
 Never invent source labels, assert authority, or mutate original records.
-The input records remain owned by JRA/NAR ingestion and D1 transport.
+The input records remain owned by JRA/NAR ingestion and static-pack transport.
 """
 
 

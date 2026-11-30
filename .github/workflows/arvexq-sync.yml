@@ -13,7 +13,6 @@ name: ARVEXQ Realtime Sync
       - scripts/arvexq_protect_sync.py
       - tests/test_user_approved_model_revision.py
       - scripts/arvexq_capture_course_revised_marks.js
-      - scripts/arvexq_sync_batches.py
       - .github/workflows/arvexq-sync.yml
       - sync-heartbeat/heartbeat.txt
   schedule:
@@ -36,14 +35,11 @@ jobs:
     timeout-minutes: 10
 
     env:
-      SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
-      CLOUDFLARE_API_BASE: https://kraiz-api.4b89h4fydd.workers.dev
-      CLOUDFLARE_SYNC_URL: https://kraiz-api.4b89h4fydd.workers.dev/api/sync
-      CLOUDFLARE_DAY_URL: https://kraiz-api.4b89h4fydd.workers.dev/api/day
       # Optional licensed bridge to verifiable JRA/NAR course publications.
       # Without credentials, never claim a bias-derived mark update.
       ARVEXQ_OFFICIAL_COURSE_FEED_URL: ${{ vars.ARVEXQ_OFFICIAL_COURSE_FEED_URL }}
       ARVEXQ_OFFICIAL_COURSE_FEED_TOKEN: ${{ secrets.ARVEXQ_OFFICIAL_COURSE_FEED_TOKEN }}
+      ARVEXQ_BASE_DETAIL_DIR: ${{ github.workspace }}/arvexq/ui/static/api-static
       KEIBA_DATA_DIR: ${{ github.workspace }}/.arvexq-data
       ARVEXQ_BOOTSTRAP_WARM: "0"
       ARVEXQ_DATA_CORE: "0"
@@ -65,9 +61,6 @@ jobs:
 
       - name: Install runtime dependencies
         run: python -m pip install -q -r requirements.txt
-
-      - name: Verify live batch unsealed mass evidence guard
-        run: python -m unittest discover -s tests -p 'test_sync_batches_live_unsealed.py' -v
 
       - name: Set sync date
         run: echo "SYNC_DATE=$(TZ=Asia/Tokyo date +%F)" >> "$GITHUB_ENV"
@@ -91,15 +84,16 @@ jobs:
             exit 1
           fi
 
-      - name: Load prepared day from D1
+      - name: Load prepared day from static packs
         run: |
-          curl -fsS --max-time 15 \
-            "$CLOUDFLARE_DAY_URL?date=$SYNC_DATE&details=0&t=$(date +%s)" \
-            -o bundle.json || true
-
+          python scripts/arvexq_pack_bundle.py \
+            --packs arvexq/ui/static/api-static \
+            --date "$SYNC_DATE" \
+            --out bundle.json \
+            --allow-empty-day
           RACES=$(jq '.races // [] | length' bundle.json 2>/dev/null || echo 0)
           if [ "$RACES" -le 0 ]; then
-            echo "D1 has no day snapshot; using one local discovery fallback."
+            echo "Static packs have no day snapshot; using one local discovery fallback."
             curl -fsS --max-time 20 \
               "http://127.0.0.1:8000/api/v1/site-bootstrap?date=$SYNC_DATE" \
               -o bundle.json || true
@@ -138,22 +132,14 @@ jobs:
             tail -n 80 live-sync.log || true
             exit 1
           fi
-          jq '{date,targetCount,updatedCount,reanalyzedCount:(.reanalyzed|length),errorCount:(.errors|length),thinSkipped:(.thin_detail_skipped|length),missingD1Base:(.missing_d1_base|length)}' live-audit.json
+          jq '{date,targetCount,updatedCount,reanalyzedCount:(.reanalyzed|length),errorCount:(.errors|length),thinSkipped:(.thin_detail_skipped|length),missingBase:(.missing_base|length)}' live-audit.json
           # Report actual user-approved changes (or an explicit zero), without
           # implying that refreshing data retroactively changed historical marks.
           if ! grep '^USER_APPROVED_MODEL_' live-sync.log | tail -n 60; then
             echo "USER_APPROVED_MODEL_EVENTS_NONE"
           fi
 
-      # The D1 push and the two D1 verification steps that
-      # followed it were retired on 2026-11-27: the D1 database
-      # was deleted with the Cloudflare exit (2026-11-24), so
-      # the push failed on every run while this lane's real
-      # output — the static pack overlay below — succeeded.
-      # Live deltas now reach production only through the
-      # committed packs.
-
-      - name: Build static API packs from live delta payload (parallel, migration block A)
+      - name: Merge live delta payload into static API packs
         if: always()
         continue-on-error: true
         env:
@@ -161,13 +147,8 @@ jobs:
         run: |
           # GitHub-only migration block A: overlay this lane's delta
           # payload (live-payload.json) onto the committed packs for
-          # the same date, in parallel with the D1 push above (which
-          # stays untouched).  Fail-soft: the helper always exits 0.
-          # Fix program B (2026-11-23): if: always() — a rejected or
-          # failed D1 batch push must not skip pack generation; the
-          # local live-payload.json delta is overlaid on the committed
-          # packs as the fallback (the helper warns and skips when no
-          # payload exists; nothing is fabricated).
+          # the same date. Fail-soft: the helper always exits 0 and
+          # skips cleanly when no payload exists.
           bash scripts/arvexq_static_api_lane_publish.sh live-payload.json merge
           git checkout -B sync-continue HEAD || true
 

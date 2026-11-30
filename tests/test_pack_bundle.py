@@ -1,12 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Unit tests for scripts/arvexq_pack_bundle.py (Cloudflare-exit lane).
-
-The bundle builder is the GitHub-native counterpart of
-arvexq_fetch_d1_bundle.py: it must reproduce that fetcher's output
-contract ({date, races, details} + report) from the committed static
-packs alone, exclude retired Banei, and never invent a detail for a
-race whose pack is absent.
-"""
+"""Unit tests for assembling bundles from committed static API packs."""
 from __future__ import annotations
 
 import importlib.util

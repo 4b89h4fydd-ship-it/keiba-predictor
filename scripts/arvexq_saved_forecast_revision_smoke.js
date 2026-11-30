@@ -10,9 +10,7 @@
 // forecastRevisions, so an archive cannot be activated client-side at
 // all. This smoke pins that absence, verifies the archived fixture is
 // still treated as inert by the production forecast interface, and
-// confirms the fixture bytes are untouched by the check. Transport and
-// immutability of revisions themselves are covered by
-// arvexq_forecast_revision_api_smoke.mjs and test_storage_json_codec.
+// confirms the fixture bytes are untouched by the check.
 const fs=require('node:fs'),assert=require('node:assert/strict');
 const src=fs.readFileSync('arvexq/ui/static/app.js','utf8');
 for(const retired of ['function predict(','function buildAiBetPlan(',
