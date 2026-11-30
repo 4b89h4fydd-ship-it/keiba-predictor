@@ -445,6 +445,65 @@ def _oddsfree_current_record_hash(circuit: str, race_date: str,
         return None
     return _oddsfree_record_hash(circuit, records[race_id])
 
+
+_ODDSFREE_TRAIN_FP_CACHE: dict = {}
+
+
+def _oddsfree_train_fingerprint(circuit: str,
+                                race_date: str) -> str | None:
+    """Fingerprint of the training accumulation a lane model for
+    `race_date` would actually fit on, or None when unreadable.
+
+    The lane's DayModel trains on every accumulated record of its
+    segment dated BEFORE the target date with a known winner
+    (arvexq/prediction/oddsfree_nar.py / oddsfree_jra.py
+    day_model). The odds-free upgrade's recordHash watches only
+    the race's own day record, so a training-accumulation
+    replacement could never re-qualify an already-stamped race:
+    on 2026-11-30 the NAR accumulation grew 210 -> 246 races
+    (commit 6f09d79, landed 09:59:26 JST) four minutes AFTER the
+    upgrade run whose stamp still reads trainRaces 210 had
+    checked the old accumulation out, and no later cycle ever
+    recomputed the day's forecasts on the 246-race model. This
+    fingerprint is the missing half of the qualification: the
+    sha256 of the canonical JSON of exactly the records the
+    lane's filter selects, read through the lane's own data_dir
+    so environment overrides are honoured identically. Anything
+    unreadable fingerprints to None and never qualifies an
+    upgrade on this ground (fail-closed), mirroring
+    _oddsfree_record_hash.
+    """
+    key = (circuit, race_date)
+    if key in _ODDSFREE_TRAIN_FP_CACHE:
+        return _ODDSFREE_TRAIN_FP_CACHE[key]
+    result = None
+    try:
+        if circuit == "nar":
+            from arvexq.prediction.oddsfree_nar import (
+                data_dir as _data_dir)
+            segment = "nar"
+        elif circuit == "jra":
+            from arvexq.prediction.oddsfree_jra import (
+                data_dir as _data_dir)
+            segment = "jra"
+        else:
+            return None
+        path = os.path.join(_data_dir(), "dataset.json")
+        with open(path) as fh:
+            records = json.load(fh)
+        train = [r for r in records
+                 if isinstance(r, dict)
+                 and r.get("segment") == segment
+                 and str(r.get("date") or "") < race_date
+                 and r.get("winner") is not None]
+        text = json.dumps(train, ensure_ascii=False,
+                          sort_keys=True, separators=(",", ":"))
+        result = sha256(text.encode("utf-8")).hexdigest()
+    except Exception:
+        result = None
+    _ODDSFREE_TRAIN_FP_CACHE[key] = result
+    return result
+
 # Standing official course geometry (first-corner distance), one
 # record per (track, surface, distance), transcribed from official
 # pages (see _load_course_geometry). Unlike the extras / materials
@@ -1352,7 +1411,12 @@ def _oddsfree_upgrade_info(old: dict, now: datetime) -> dict | None:
       differing, so such a pack qualifies exactly once and the
       re-issue stamps the current hash — the exactly-once
       property stays structural, as with the nk-materials
-      upgrade;
+      upgrade. The stamp's recorded training-accumulation
+      fingerprint ("trainFingerprint", see
+      _oddsfree_train_fingerprint) differing from the current
+      accumulation's fingerprint qualifies the same way: a
+      replaced accumulation means the stamped model is no
+      longer the model the lane would fit today;
     - the date's materials records file exists and carries a
       record for this race (the lane arms per date on the file:
       rewrite/data/oddsfree_<circuit>/<date>.json).
@@ -1411,13 +1475,35 @@ def _oddsfree_upgrade_info(old: dict, now: datetime) -> dict | None:
     current_hash = _oddsfree_record_hash(circuit, records[race_id])
     if current_hash is None:
         return None
+    current_train_fp = _oddsfree_train_fingerprint(circuit,
+                                                   race_date)
     stamped_hash = None
+    stamped_train_fp = None
+    train_changed = False
     if isinstance(stamp, dict) and stamp.get("applied"):
         stamped_hash = stamp.get("recordHash")
-        if stamped_hash is not None and stamped_hash == current_hash:
-            # Already standing on the current day record: the
-            # one permitted re-issue for this record has either
-            # happened or was never needed.
+        stamped_train_fp = stamp.get("trainFingerprint")
+        # The training accumulation the stamped model fitted on
+        # is part of what the publication stands on: when it has
+        # been replaced since (a backfill grew it, an accumulated
+        # record was corrected), the frozen forecast stands on a
+        # model that is no longer the current one and the race
+        # re-qualifies — exactly once, because the re-issue
+        # stamps the current fingerprint. A stamp without a
+        # fingerprint (every publication issued before this check
+        # existed) counts as differing, exactly like a stamp
+        # without a record hash. An unreadable CURRENT
+        # accumulation (fingerprint None) never qualifies on this
+        # ground: fail-closed.
+        train_changed = (current_train_fp is not None
+                         and stamped_train_fp != current_train_fp)
+        if stamped_hash is not None \
+                and stamped_hash == current_hash \
+                and not train_changed:
+            # Already standing on the current day record AND the
+            # current training accumulation: the one permitted
+            # re-issue for this record has either happened or was
+            # never needed.
             return None
     return {"publishedAt": marker.get("publishedAt"),
             "firstPublishedAt": marker.get("firstPublishedAt"),
@@ -1426,7 +1512,10 @@ def _oddsfree_upgrade_info(old: dict, now: datetime) -> dict | None:
             "recordHash": current_hash,
             "previousRecordHash": stamped_hash,
             "recordChanged": bool(
-                isinstance(stamp, dict) and stamp.get("applied"))}
+                isinstance(stamp, dict) and stamp.get("applied")),
+            "trainFingerprint": current_train_fp,
+            "previousTrainFingerprint": stamped_train_fp,
+            "trainChanged": train_changed}
 
 
 def _place_ev_upgrade_info(old: dict, now: datetime) -> dict | None:
@@ -2595,6 +2684,10 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 "nar", race_date, race.race_id)
             if _of_hash is not None:
                 oddsfree_info["record_hash"] = _of_hash
+            _of_train_fp = _oddsfree_train_fingerprint(
+                "nar", race_date)
+            if _of_train_fp is not None:
+                oddsfree_info["train_fingerprint"] = _of_train_fp
     # Odds-free JRA lane (see ODDSFREE_JRA_CUTOVER_DATE above): the
     # JRA twin of the NAR lane directly above — same replacement
     # shape, so marks, tickets and the master shadow below all
@@ -2692,6 +2785,11 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 "jra", race_date, race.race_id)
             if _ofj_hash is not None:
                 oddsfree_jra_info["record_hash"] = _ofj_hash
+            _ofj_train_fp = _oddsfree_train_fingerprint(
+                "jra", race_date)
+            if _ofj_train_fp is not None:
+                oddsfree_jra_info["train_fingerprint"] = \
+                    _ofj_train_fp
     if segment == "nar" and not oddsfree_info.get("applied"):
         # Fail closed: on/after the cutover the lane block above
         # returns the race's not-published record for every
@@ -3082,6 +3180,14 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 # exactly one odds-free upgrade.
                 _of_stamp["recordHash"] = oddsfree_info[
                     "record_hash"]
+            if oddsfree_info.get("train_fingerprint"):
+                # The fingerprint of the training accumulation
+                # this application fitted on (see
+                # _oddsfree_train_fingerprint): a later
+                # accumulation replacement re-qualifies the race
+                # for exactly one odds-free upgrade.
+                _of_stamp["trainFingerprint"] = oddsfree_info[
+                    "train_fingerprint"]
         meta["rewritePublish"]["oddsfreeNar"] = _of_stamp
     if oddsfree_jra_info.get("armed"):
         # Odds-free JRA lane (oddsfree-jra-v2): the JRA twin of
@@ -3106,6 +3212,11 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 # above.
                 _ofj_stamp["recordHash"] = oddsfree_jra_info[
                     "record_hash"]
+            if oddsfree_jra_info.get("train_fingerprint"):
+                # The JRA twin of the oddsfreeNar
+                # trainFingerprint above.
+                _ofj_stamp["trainFingerprint"] = \
+                    oddsfree_jra_info["train_fingerprint"]
         meta["rewritePublish"]["oddsfreeJra"] = _ofj_stamp
     if segment == "nar":
         # Ticket pool4-axis2 (NAR only, 2026-11-12): this
@@ -3184,6 +3295,12 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
             "recordHash": oddsfree_upgrade.get("recordHash"),
             "previousRecordHash": oddsfree_upgrade.get(
                 "previousRecordHash"),
+            "trainChanged": bool(
+                oddsfree_upgrade.get("trainChanged")),
+            "trainFingerprint": oddsfree_upgrade.get(
+                "trainFingerprint"),
+            "previousTrainFingerprint": oddsfree_upgrade.get(
+                "previousTrainFingerprint"),
             "abilityLane": (
                 meta["rewritePublish"].get("abilityLane") or V9B_LANE),
             "note": ("one-time odds-free lane adoption "
