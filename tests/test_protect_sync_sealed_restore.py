@@ -15,8 +15,8 @@ detail — so both lanes failed closed:
 - result repair: "D1 display view could not restore the tombstoned
   forecast: jra-2026-11-23-東京-03" (three attempts, no D1 post).
 
-These tests pin the fix (scripts/arvexq_sealed_restore.py plus the
-guard seams in scripts/arvexq_protect_sync.py):
+These tests pin the fix (scripts/arvexq_sealed_restore.py plus
+scripts/arvexq_protect_sync.protect_detail):
 
 - a tombstoned detail whose sealed product verifies (receipt ==
   marker receipt) is restored: predictionMarks verbatim from the
@@ -31,11 +31,8 @@ guard seams in scripts/arvexq_protect_sync.py):
 """
 from __future__ import annotations
 
-import io
-import json
 from copy import deepcopy
 from unittest import TestCase
-from unittest.mock import patch
 
 from arvexq.prediction.unified_product import (
     MODEL_VERSION, VERSION, canonical_receipt, verified, verified_sealed)
@@ -43,8 +40,7 @@ from rewrite.analysis.forecast import RaceForecast, RunnerForecast
 from rewrite.analysis.tickets import generate_tickets
 from rewrite.safety.probability import distribution, marginals
 from scripts import arvexq_protect_sync as protect_sync
-from scripts.arvexq_protect_sync import (
-    _fetch_display_restored, _projection_tombstone, guard, protect_detail)
+from scripts.arvexq_protect_sync import _projection_tombstone, protect_detail
 from scripts.arvexq_sealed_restore import sealed_product_restore
 
 RID = "nar-2026-11-23-金沢-02"
@@ -350,53 +346,6 @@ class ProtectDetailSeamTest(TestCase):
         old["unifiedForecast"]["diagnosis"][0]["winProbability"] = 0.99
         with self.assertRaises(RuntimeError):
             protect_detail(old, _result_write(old))
-
-    def test_guard_refuses_to_emit_projection_over_sealed_forecast(self):
-        detail = _tombstoned()
-        body = {"details": [deepcopy(detail)]}
-        with self.assertRaises(RuntimeError):
-            guard(body, read=lambda base, rid: None, base="https://example.invalid")
-
-
-class _FakeResponse:
-    def __init__(self, payload: dict):
-        self._body = json.dumps(payload).encode("utf-8")
-
-    def __enter__(self):
-        return self
-
-    def __exit__(self, *args):
-        return False
-
-    def read(self):
-        return self._body
-
-
-class FetchDisplayRestoredTest(TestCase):
-    def _fetch_with(self, candidate: dict):
-        with patch("urllib.request.urlopen",
-                   return_value=_FakeResponse({"detail": candidate})):
-            return _fetch_display_restored("https://example.invalid", RID)
-
-    def test_display_tombstone_is_restored_from_sealed_product(self):
-        restored = self._fetch_with(_tombstoned())
-        self.assertFalse(_projection_tombstone(restored))
-        self.assertEqual(restored["predictionStatus"], "ready")
-        self.assertEqual(len(restored["predictionMarks"]), 5)
-
-    def test_display_prepared_detail_is_returned_as_stored_state(self):
-        candidate = _tombstoned()
-        del candidate["unifiedForecast"]
-        del candidate["preparedMeta"]
-        candidate["predictionModelVersion"] = "arvexq-prepared-detail"
-        self.assertEqual(self._fetch_with(candidate), candidate)
-
-    def test_display_unverifiable_tombstone_fails_closed(self):
-        candidate = _tombstoned()
-        candidate["unifiedForecast"]["diagnosis"][0]["winProbability"] = 0.99
-        with self.assertRaises(RuntimeError):
-            self._fetch_with(candidate)
-
 
 class ConstantPinTest(TestCase):
     def test_mirrored_constants_match_publish_lane(self):

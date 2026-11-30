@@ -26,14 +26,10 @@ scripts/arvexq_protect_sync.py:
 """
 from __future__ import annotations
 
-import io
-import json
 from copy import deepcopy
 from unittest import TestCase
-from unittest.mock import patch
 
-from scripts import arvexq_protect_sync as protect_sync
-from scripts.arvexq_protect_sync import fetch_current, protect_detail
+from scripts.arvexq_protect_sync import protect_detail
 
 RID = "jra-2026-10-31-京都-01"
 TOKEN = "pw01sde1008202604100120261031/AB"
@@ -165,8 +161,6 @@ class CompactTombstoneExceptionTests(TestCase):
         incoming["horses"] = deepcopy(old["horses"])
         with self.assertRaises(RuntimeError):
             protect_detail(deepcopy(old), deepcopy(incoming))
-
-
     def test_packed_result_only_write_passes(self):
         # The sync path delivers details packed in the full-snapshot
         # envelope (sync_batches). The exception judges the unpacked
@@ -203,45 +197,3 @@ class CompactTombstoneExceptionTests(TestCase):
         incoming["preparedMeta"] = {"careerTransportVersion": "v1"}
         with self.assertRaises(RuntimeError):
             protect_detail(deepcopy(old), deepcopy(incoming))
-
-
-class _FakeResponse(io.BytesIO):
-    def __enter__(self):
-        return self
-
-    def __exit__(self, *exc):
-        return False
-
-
-def _json_response(payload: dict) -> _FakeResponse:
-    return _FakeResponse(json.dumps(payload).encode("utf-8"))
-
-
-class FetchCurrentCompactStubTests(TestCase):
-    def test_display_compact_stub_is_returned_as_stored_state(self):
-        stub = _stub()
-        calls = []
-
-        def fake_urlopen(req, timeout=None):
-            calls.append(req.full_url)
-            return _json_response({"ok": True, "detail": stub})
-
-        with patch.object(protect_sync.urllib.request, "urlopen",
-                          fake_urlopen):
-            got = fetch_current("https://example.invalid", RID)
-        self.assertEqual(got, stub)
-        self.assertEqual(len(calls), 2)
-
-    def test_display_projection_tombstone_still_fails_closed(self):
-        tombstone = _stub()
-        del tombstone["compactedAt"]
-        del tombstone["compactedFrom"]
-        tombstone["horses"] = [{"horseNumber": 1, "name": "H1"}]
-
-        def fake_urlopen(req, timeout=None):
-            return _json_response({"ok": True, "detail": tombstone})
-
-        with patch.object(protect_sync.urllib.request, "urlopen",
-                          fake_urlopen):
-            with self.assertRaises(RuntimeError):
-                fetch_current("https://example.invalid", RID)

@@ -43,10 +43,10 @@ class SqliteHistorySyncTests(unittest.TestCase):
         self.assertIn("if rid in changed_ids", repair)
         self.assertIn('"repaired_count": len(changed_ids)', repair)
 
-    def test_changed_history_sync_preserves_original_preoff_prediction(self):
+    def test_history_merge_preserves_original_preoff_prediction(self):
         from datetime import datetime
         from arvexq.prediction.prerace_archive import JST
-        from scripts.arvexq_protect_sync import guard, verify_published
+        from scripts.arvexq_protect_sync import protect_detail
         race_id = "nar-2026-10-10-大井-01"
         lock = {
             "raceId": race_id, "raceDate": "2026-10-10",
@@ -61,16 +61,10 @@ class SqliteHistorySyncTests(unittest.TestCase):
                               "decision": "見送り", "items": []}}
         changed = {"id": race_id, "date": old["date"], "startTime": old["startTime"],
                    "result": {"status": "確定"}}
-        payload = guard({"details": [changed]}, read=lambda base, rid: old, base="https://unit.invalid")
-        published = payload["details"][0]
+        published = protect_detail(old, changed)
         self.assertEqual(published["preRacePrediction"], lock)
         self.assertEqual(published["preRaceBet"], old["preRaceBet"])
         self.assertEqual(published["result"]["status"], "確定")
-        self.assertEqual(verify_published(payload, base="https://unit.invalid",
-                           read=lambda base, rid: published), [race_id])
-        with self.assertRaisesRegex(RuntimeError, "D1_SEAL_POST_VERIFY_MISMATCH"):
-            verify_published(payload, base="https://unit.invalid",
-                             read=lambda base, rid: changed)
 
     def test_old_frozen_feature_hash_is_preserved_but_not_trained(self):
         # A legacy D1 race may contain genuine historical feature bytes with

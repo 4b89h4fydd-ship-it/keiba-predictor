@@ -1,45 +1,33 @@
 #!/usr/bin/env python3
-"""Publish rewrite-engine forecasts into production race details.
+"""Build rewrite-engine forecasts from local facts and emit pack payloads.
 
-This is the sole forecast producer after the cutover. For each upcoming
-race it fetches the CURRENT stored detail from the production API,
-computes the rewrite engine's forecast from the detail's own facts,
-replaces only the forecast-owned blocks, passes the result through
-``arvexq_protect_sync.protect_detail`` (which preserves seals, career
-archives and revision chains, and only accepts forecast replacement
-from a write carrying this lane's marker), and posts it back through
-POST /api/sync. Verification requires the unified receipt hash to
-equal the generated one — checked, since fix program B (2026-11-23),
-against the lane's own LOCAL sealed snapshot of the exact protected
-detail (saved-snapshots envelope; its sha256 is re-verified against
-the restored bytes) instead of an API read-back, so the publish gate
-no longer depends on the D1-backed API serving the race back.
+The GitHub Actions lane reads the collection lane's local day file and
+the committed static packs, computes forecasts, and emits a payload for
+the static API pack builder. It does not read from or write to a remote
+race API. Forecast changes pass through
+``arvexq_protect_sync.protect_detail`` to preserve seals, career
+archives, and revision chains.
 
-Local input mode (GitHub-only migration, Cloudflare exit,
-2026-11-23): with --local-input the lane reads its stored state
-from files instead of the production API and posts nothing back.
-The listing and the fresh facts come from the collection lane's
-local day file (persisted-facts.json: {date, races, details});
-the previously published state comes from the committed static
-packs (arvexq/ui/static/api-static/race/<id>.json), and the
-stored detail the build consumes is reconstructed with the very
-merge the D1 facts sync applied server-side — protect_detail
-(prior pack detail, fresh facts detail) — so the forecast-owned
-blocks, the lane marker and the revision chains survive exactly
-as they did through the API round-trip.  Pack details pass
+The listing and fresh facts come from the collection lane's local day
+file (persisted-facts.json: {date, races, details}); previously
+published state comes from committed static packs
+(arvexq/ui/static/api-static/race/<id>.json). Each product is verified
+against the lane's own local sealed snapshot before being emitted as
+rewrite-publish-payload-<date>.json for the calling workflow to merge
+into the packs.
+
+The stored detail the build consumes is reconstructed with
+protect_detail(prior pack detail, fresh facts detail), so the
+forecast-owned blocks, lane marker, and revision chains survive.
+Pack details pass
 through the display projection, which renames predictionStatus
 to the projection's vocabulary; when a pack detail carries this
 lane's own marker and its receipt chain verifies against the
 stored unified forecast, the stored status spelling is restored
 before the merge (see _deproject_pack_detail), because the
-freeze decision keys on it.  Publication in this mode is the
-local sealed snapshot plus the emitted payload file
-(rewrite-publish-payload-<date>.json), which the calling
-workflow merges into the packs; the snapshot-export fallback
-for surgical re-issues is unavailable here (no token), so a
-surgical re-issue whose pristine sidecar is not in the local
-snapshot store fails closed and stays pending for a lane that
-can read it, exactly as a tokenless API run would.
+freeze decision keys on it. Surgical revisions restore their pristine
+sidecar only from the verified local snapshot; if it is missing, the
+revision fails closed.
 
 Facts (entries, careers, results, odds) are never authored here; the
 engine configuration is the frozen lane configuration shared with the
@@ -167,13 +155,11 @@ deferred or skipped — the 2026-11-14/15 mornings). That grades
 "none-served" and carries the same alert.
 
 Usage:
-  SYNC_TOKEN=... python3 scripts/arvexq_rewrite_publish.py [--date YYYY-MM-DD ...] [--dry-run]
+  python3 scripts/arvexq_rewrite_publish.py --local-input [--date YYYY-MM-DD ...] [--dry-run]
 
-Without --date, publishes today and tomorrow (JST). --dry-run builds
-and self-verifies every product locally without posting.
---local-input reads the day file (--local-day-file) and the
-committed packs (--local-packs-dir) instead of the API and needs
-no SYNC_TOKEN; see the local input mode paragraph above.
+Without --date, builds today's and tomorrow's payloads (JST).
+--dry-run builds and self-verifies every product without emitting
+the static-pack payload.
 """
 from __future__ import annotations
 
@@ -186,8 +172,6 @@ import json
 import os
 import re
 import sys
-import urllib.parse
-import urllib.request
 from datetime import datetime, timedelta
 from hashlib import sha256
 from pathlib import Path
@@ -217,10 +201,6 @@ from rewrite.output.api_shape import (  # noqa: E402
     MODEL_VERSION, PROBABILITIES_CALIBRATED, race_payload)
 
 JST = ZoneInfo("Asia/Tokyo")
-API_BASE = os.environ.get("ARVEXQ_API_BASE",
-                          "https://kraiz-api.4b89h4fydd.workers.dev")
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-      "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 COMBO_KINDS = {"wide": "ワイド", "quinella": "馬連", "exacta": "馬単",
                "trio": "3連複", "trifecta": "3連単"}
 SCRATCH_STATUSES = {"出走取消", "競走除外", "欠場"}
@@ -261,17 +241,9 @@ V8_ABILITY_STATUS = "rewrite-ability-elo-speed2-v8"
 # stored publications. No new publication takes this lane.
 PREVIOUS_MODEL_VERSION = "arvexq-rewrite-v2-elo-speed2"
 V9B_LANE = "v9b-cal-market"
-# Stored-publication pins (no route uses these): the sealed
-# restore (scripts/arvexq_sealed_restore.py) mirrors the v9b
-# ability status for the v9b-era publications it restores, and
-# the reissue process (scripts/arvexq_reissue_process.py) keys
-# its historical env-repair classification on the two env
-# values below. Both are pinned against this module by tests,
-# so the values stay defined here even though the v9b label
-# and the env-repair branch are retired.
+# Stored-publication pin (no route uses this): the sealed restore
+# mirrors this v9b ability status for the v9b-era publications it restores.
 V9B_ABILITY_STATUS = "rewrite-ability-elo-speed2-v9b"
-ENV_REPAIR_DATE = "2026-11-09"
-ENV_REPAIR_FIX_LIVE_AT = datetime(2026, 11, 9, 10, 22, tzinfo=JST)
 
 # Debut lane (2026-11-28, user instruction — see the module
 # docstring): a first-starters-only race stands on the market
@@ -589,30 +561,6 @@ TICKET_POOL4_UPGRADE_MIN_LEAD = timedelta(minutes=60)
 
 
 
-def _get(path: str) -> dict:
-    last: Exception | None = None
-    for _attempt in range(3):
-        req = urllib.request.Request(API_BASE + path,
-                                     headers={"User-Agent": UA,
-                                              "Accept": "application/json"})
-        try:
-            with urllib.request.urlopen(req, timeout=120) as resp:
-                return json.loads(resp.read().decode("utf-8"))
-        except (TimeoutError, ConnectionError, OSError) as exc:
-            last = exc
-    raise last  # type: ignore[misc]
-
-
-def _get_admin(path: str, token: str) -> dict:
-    """GET an SYNC_TOKEN-authenticated API path (snapshot export)."""
-    req = urllib.request.Request(
-        API_BASE + path,
-        headers={"User-Agent": UA, "Accept": "application/json",
-                 "Authorization": f"Bearer {token}"})
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        return json.loads(resp.read().decode("utf-8"))
-
-
 # Surgical ticket revisions (the one-time formation narrowings)
 # keep the stored forecast — and with it the masterAnalysis
 # shadow sidecar — byte-identical by construction; they never
@@ -640,25 +588,16 @@ SURGICAL_SIDECAR_RESTORE_KINDS = (
     SURGICAL_TICKET_REVISION_KINDS + ("place-ev-upgrade",))
 
 
-def _restore_pristine_sidecar(new: dict, token: str | None):
-    """Replace a surgical re-issue's masterAnalysis with the
-    pristine stored copy, fetched over the authenticated
-    snapshot-export channel.
+def _restore_pristine_sidecar(new: dict):
+    """Restore a surgical revision's signed sidecar from a local seal.
 
     Returns (ok, reason): reason names the failing step when ok
     is False, so a rejected lane run says exactly which link of
     the chain broke instead of a bare failure.
 
-    Why: the lane reads stored details through the public API
-    projection, which does not preserve the sidecar's signed
-    bytes (its contentSha256 no longer re-hashes over the read
-    copy), and protect_detail strict-verifies the sidecar of any
-    marker-advancing publish write — so a surgical re-issue,
-    whose marker advances while its sidecar is inherited from
-    the projected read, is rejected with "masterAnalysis
-    signature or capture mismatch" even though nothing about
-    the analysis changed. The D1 row itself still holds the
-    pristine sidecar; the snapshot export returns it verbatim.
+    The pack projection does not preserve the sidecar's signed
+    bytes. Restore the exact copy from this lane's sealed local
+    snapshot, then verify its identity chain and digest before use.
 
     The stored copy is adopted only when its identity chains to
     this write: same version and capturedAt as the incoming
@@ -676,58 +615,30 @@ def _restore_pristine_sidecar(new: dict, token: str | None):
         return False, "no-race-id"
     revision = ((new.get("preparedMeta") or {}).get("rewritePublish")
                 or {}).get("revision") or {}
-    # Fix program B: the lane's own local sealed snapshot is the first
-    # source for the pristine sidecar — it is the exact detail this
-    # lane sealed when it published the race, its envelope sha256 is
-    # re-verified on load, and the identity-chain + digest checks
-    # below run unchanged against it.  The authenticated
-    # snapshot-export read remains only as a fallback for races this
-    # lane has not sealed locally yet (pre-migration publications).
-    local_stored = load_local_snapshot_detail(
-        str(new.get("date") or ""), race_id)
-    if isinstance(local_stored, dict):
-        if _adopt_stored_sidecar(new, local_stored) is None:
-            return True, "restored-local-snapshot"
-    if not token:
-        return False, "no-token"
     try:
-        resp = _get_admin(
-            "/api/admin/snapshot-export?table=race_details&race_id="
-            + urllib.parse.quote(race_id, safe=""), token)
+        local_stored = load_local_snapshot_detail(
+            str(new.get("date") or ""), race_id)
     except Exception as exc:
-        return False, f"export-fetch: {type(exc).__name__}: {exc}"
-    rows = resp.get("rows") or []
-    if not rows:
-        return False, "export-no-rows"
-    payload = rows[0].get("payload")
-    try:
-        stored = (json.loads(payload) if isinstance(payload, str)
-                  else payload)
-        if not isinstance(stored, dict):
-            return False, "payload-not-a-dict"
-        from arvexq.ingest.full_snapshot_codec import unpack_detail
-        stored = unpack_detail(stored)
-    except Exception as exc:
-        return False, f"payload-parse: {type(exc).__name__}: {exc}"
-    reason = _adopt_stored_sidecar(new, stored)
+        return False, f"local-snapshot-read: {type(exc).__name__}: {exc}"
+    if not isinstance(local_stored, dict):
+        return False, "local-snapshot-not-found"
+    reason = _adopt_stored_sidecar(new, local_stored)
     if reason is not None:
         return False, reason
-    return True, "restored"
+    return True, "restored-local-snapshot"
 
 
 def _adopt_stored_sidecar(new: dict, stored: dict) -> str | None:
     """Adopt ``stored``'s masterAnalysis sidecar into ``new``.
 
     Returns None on success (``new`` mutated), else the failing
-    step's reason.  The identity chain is unchanged from the
-    original snapshot-export restore: same version and capturedAt
+    step's reason. The identity chain requires the same version and capturedAt
     as the incoming sidecar, the stored publication's receipt
     equals the revision's previousReceiptSha256, and the stored
     sidecar's own digest verifies (by VALUE via
     master_sidecar_verified — every accepted spelling binds the
     full content, and any changed value, string, key or list still
-    fails).  Used for both the local sealed snapshot (first choice,
-    fix program B) and the snapshot-export fallback.
+    fails).
     """
     sidecar = new.get("masterAnalysis")
     if not isinstance(sidecar, dict):
@@ -755,23 +666,9 @@ def _adopt_stored_sidecar(new: dict, stored: dict) -> str | None:
     return None
 
 
-def _post_sync(detail: dict, token: str) -> dict:
-    body = json.dumps(
-        {"summaries": [], "details": [detail],
-         "meta": {"source": "arvexq-rewrite-publish-v1", "race_count": 1}},
-        ensure_ascii=False).encode("utf-8")
-    req = urllib.request.Request(
-        API_BASE + "/api/sync", data=body, method="POST",
-        headers={"User-Agent": UA, "Content-Type": "application/json",
-                 "x-sync-token": token})
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        return json.loads(resp.read().decode("utf-8"))
-
-
-# --- Local sealed snapshots (GitHub-only migration, fix program B) -----
-# Receipt verification no longer reads the published detail back through
-# the D1-backed API.  Before a write is posted, the exact protected
-# detail is sealed into a LOCAL snapshot file in the saved-snapshots
+# --- Local sealed snapshots --------------------------------------------
+# Before a detail is emitted, the exact protected detail is sealed into
+# a LOCAL snapshot file in the saved-snapshots
 # envelope format ({version, sha256, bytes, gzipBase64}; sha256 is the
 # SHA-256 of the raw snapshot string — the production definition in
 # scripts/arvexq_publish_saved_snapshots.py, whose envelope() is reused
@@ -944,30 +841,20 @@ def verify_local_snapshot(date: str, race_id: str, receipt: str,
     return True, "local-snapshot-verified", detail
 
 
-# --- Local input mode (GitHub-only migration, Cloudflare exit) --------
-# The stored state this lane publishes from, without the D1-backed
-# API.  Two local sources, both already in the calling workflow's
+# --- Local publication inputs ------------------------------------------
+# The publisher combines two local sources already in the workflow
 # workspace:
 #
 # * the collection lane's day file (persisted-facts.json) carries
-#   this run's fresh facts: the listing summaries and one facts
-#   detail per race, exactly as the retired D1 facts sync consumed
-#   them;
+#   this run's listing summaries and fresh facts detail per race;
 # * the committed static packs (arvexq/ui/static/api-static) carry
-#   the previously published state: race/<race_id>.json holds the
-#   /api/race body whose "detail" member is the stored detail as
-#   the pack lanes last wrote it.
+#   the previously published state at race/<race_id>.json.
 #
-# The stored detail the build consumes is then the same merge the
-# D1 facts sync produced server-side: protect_detail(prior, facts)
-# — the fresh facts form the base, and the forecast-owned blocks,
-# the lane marker, the master sidecar, the morning snapshot and
-# the career archives are preserved from the prior state by the
-# protection layer itself, not by a re-implementation here.  A race
-# the facts file does not carry keeps its prior pack detail as-is
-# (the API read behaved the same way when the facts sync selected
-# no repair for it); a race neither source carries fails the race
-# closed, like a failed API fetch.
+# protect_detail(prior, facts) forms the build input: fresh facts are
+# the base while forecast-owned blocks, markers, sidecars, snapshots,
+# and archives are retained by the shared protection logic. A race
+# omitted from fresh facts keeps its prior pack detail; a race absent
+# from both sources fails closed.
 
 
 def _load_local_day(day_file: Path) -> dict:
@@ -3472,21 +3359,13 @@ def _supply_report(date: str, standing: dict, extras: dict,
     return report
 
 
-def publish_date(date: str, token: str | None, dry_run: bool,
-                 local_input: dict | None = None) -> dict:
+def publish_date(date: str, dry_run: bool, local_input: dict) -> dict:
     from arvexq.ingest.banei import is_banei
-    from arvexq.ingest.full_snapshot_codec import pack_detail, unpack_detail
+    from arvexq.ingest.full_snapshot_codec import unpack_detail
     from arvexq.prediction.unified_product import verified as verified_unified
 
     protect_detail = _load_protect()
-    if local_input is not None:
-        # Local input mode: the listing is the collection lane's
-        # own day file (see the local-input section above); no API
-        # request is made anywhere in this run.
-        summaries = list(local_input["summaries"])
-    else:
-        listing = _get(f"/api/races?date={date}")
-        summaries = listing.get("races") or listing.get("summaries") or []
+    summaries = list(local_input["summaries"])
 
     def _summary_post_key(summary: dict):
         # Process in post-time order (2026-11-15): the workflow's
@@ -3516,12 +3395,7 @@ def publish_date(date: str, token: str | None, dry_run: bool,
     # Banei exclusion); _supply_report needs it to tell a quiet day
     # apart from a total outage where nothing was served at all.
     targets = 0
-    # GitHub-only migration (block A): every detail this run actually
-    # publishes (post + read-back verified) is also collected into a
-    # sync-payload file at the end of publish_date, so the static API
-    # lane can build packs straight from it (--merge-existing) instead
-    # of reading the day back from the D1-backed API.  Emission is
-    # best-effort and never alters publication.
+    # Collect details for the static-pack builder.
     emitted_details: list[dict] = []
     emitted_summaries: list[dict] = []
     # Same-day-bias source pool (nk-materials-v12): snapshots of
@@ -3542,13 +3416,8 @@ def publish_date(date: str, token: str | None, dry_run: bool,
             continue
         targets += 1
         try:
-            if local_input is not None:
-                old_raw = load_local_input_detail(
-                    local_input, str(race_id), protect_detail)
-            else:
-                resp = _get("/api/race/" + urllib.parse.quote(
-                    str(race_id), safe=""))
-                old_raw = resp.get("detail") or {}
+            old_raw = load_local_input_detail(
+                local_input, str(race_id), protect_detail)
             snapshot = _day_race_snapshot(summary, old_raw)
             if snapshot is not None:
                 day_snapshots.append(snapshot)
@@ -3626,7 +3495,7 @@ def publish_date(date: str, token: str | None, dry_run: bool,
                     and (revision.get("kind") or revision.get("reason"))
                     in SURGICAL_SIDECAR_RESTORE_KINDS):
                 _sidecar_ok, _sidecar_reason = \
-                    _restore_pristine_sidecar(new, token)
+                    _restore_pristine_sidecar(new)
             if not _sidecar_ok:
                 # The surgical re-issue inherits its sidecar from
                 # the projected read, whose signed bytes the
@@ -3641,14 +3510,9 @@ def publish_date(date: str, token: str | None, dry_run: bool,
                 continue
             final = protect_detail(old_raw, new)
             # The self-verify above ran on the pre-protection product,
-            # but protect_detail may restore or merge stored blocks,
-            # and the sync worker re-serializes values afterwards.
-            # The 2026-11-11 audit found 256 stored v9b receipts whose
-            # CONTENT no longer re-hashes to the sealed receipt (every
-            # re-sealed upgrade verifies; first publications stored
-            # after these later transforms often do not). Verify the
-            # exact protected product that is about to be posted, and
-            # fail closed instead of storing an unverifiable receipt.
+            # but protect_detail may restore or merge stored blocks.
+            # Verify the exact protected product that will be emitted,
+            # and fail closed instead of writing an unverifiable receipt.
             final_detail = (unpack_detail(final)
                             if isinstance(final, dict)
                             and "arvexqFullPayload" in final else final)
@@ -3661,11 +3525,9 @@ def publish_date(date: str, token: str | None, dry_run: bool,
                 print(f"FAIL {race_id}: protected product does not "
                       "self-verify (receipt-content-mismatch)")
                 continue
-            # Fix program B: seal the exact protected detail into the
-            # lane's LOCAL snapshot store BEFORE posting, and verify
-            # the publication against that sealed file afterwards —
-            # never by reading the race back through the D1-backed
-            # API.  The seal re-reads and re-hashes its own file, and
+            # Seal the exact protected detail locally before emitting
+            # the payload, and verify the publication against that file.
+            # The seal re-reads and re-hashes its own file, and
             # verify_local_snapshot re-checks the envelope sha256
             # against the restored bytes, the receipt string (64-hex),
             # the sealed content (verified_unified) and the marks
@@ -3685,22 +3547,8 @@ def publish_date(date: str, token: str | None, dry_run: bool,
                 print(f"FAIL {race_id}: local snapshot seal failed "
                       f"({type(exc).__name__}: {exc})")
                 continue
-            if isinstance(old_raw, dict) and "arvexqFullPayload" in old_raw:
-                final = pack_detail(final)
-            if local_input is not None:
-                # GitHub-only local mode: nothing is posted to the
-                # D1-backed API.  The seal above and the local
-                # verification below are the publication gate (fix
-                # program B), and the protected detail reaches the
-                # packs through the emitted payload at the end of
-                # this function, merged by the calling workflow.
-                result = {"ok": True, "local": True}
-            else:
-                result = _post_sync(final, token)
-            if not result.get("ok"):
-                counts["failed"] += 1
-                print(f"FAIL {race_id}: sync rejected: {result}")
-                continue
+            # The calling workflow merges this emitted detail into
+            # the static packs after this local verification succeeds.
             _ok, _reason, _sealed = verify_local_snapshot(
                 date, race_id, receipt, new)
             if not _ok:
@@ -3715,7 +3563,7 @@ def publish_date(date: str, token: str | None, dry_run: bool,
             lane = _standing_lane(new)
             if lane:
                 standing[race_id] = lane
-            print(f"OK   {race_id}: receipt {receipt[:12]}… live"
+            print(f"OK   {race_id}: receipt {receipt[:12]}… verified"
                   + (f" ({revision.get('reason')} reissue)"
                      if revision else ""))
         except Exception as exc:  # per-race isolation; report and continue
@@ -3780,11 +3628,9 @@ def main() -> int:
     parser.add_argument("--date", action="append", default=[])
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument(
-        "--local-input", action="store_true",
-        help="GitHub-only mode: read the stored state from the "
-             "local day file and the committed packs instead of "
-             "the production API, and publish without posting "
-             "(the emitted payload is the publication record)")
+        "--local-input", action="store_true", required=True,
+        help="Read the local day file and committed packs; emit a "
+             "payload for the static-pack builder")
     parser.add_argument(
         "--local-day-file", default="persisted-facts.json",
         help="day file carrying the collection lane's listing "
@@ -3798,32 +3644,23 @@ def main() -> int:
     if not dates:
         today = datetime.now(JST).date()
         dates = [today.isoformat(), (today + timedelta(days=1)).isoformat()]
-    token = os.environ.get("SYNC_TOKEN")
-    if not args.dry_run and not token and not args.local_input:
-        print("SYNC_TOKEN is required for publishing", file=sys.stderr)
+    try:
+        local_day = _load_local_day(Path(args.local_day_file))
+    except (OSError, ValueError) as exc:
+        print(f"local input day file unreadable: {exc}",
+              file=sys.stderr)
         return 2
-    local_day = None
-    if args.local_input:
-        try:
-            local_day = _load_local_day(Path(args.local_day_file))
-        except (OSError, ValueError) as exc:
-            print(f"local input day file unreadable: {exc}",
-                  file=sys.stderr)
-            return 2
     total_failed = 0
     for date in dates:
-        local_input = None
-        if args.local_input:
-            local_input = _local_input_for_date(
-                local_day, date, Path(args.local_packs_dir))
-            if local_input is None:
-                print(f"local input day file is for "
-                      f"{local_day.get('date')}, not {date}; "
-                      f"refusing to publish from the wrong facts",
-                      file=sys.stderr)
-                return 2
-        counts = publish_date(date, token, args.dry_run,
-                              local_input=local_input)
+        local_input = _local_input_for_date(
+            local_day, date, Path(args.local_packs_dir))
+        if local_input is None:
+            print(f"local input day file is for "
+                  f"{local_day.get('date')}, not {date}; "
+                  f"refusing to publish from the wrong facts",
+                  file=sys.stderr)
+            return 2
+        counts = publish_date(date, args.dry_run, local_input)
         total_failed += counts["failed"]
         print(f"{date}: {counts}")
     return 1 if total_failed else 0
