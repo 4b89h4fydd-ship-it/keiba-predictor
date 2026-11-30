@@ -4561,7 +4561,7 @@
     },
     {
       "id": 162,
-      "name": "同期状態・エラー管理",
+      "name": "ローカル詳細保護",
       "status": "解析済",
       "module": "scripts.arvexq_protect_sync",
       "files": [
@@ -4569,22 +4569,23 @@
         "arvexq/ingest/full_snapshot_codec.py"
       ],
       "callers": [
-        "scripts/arvexq_protect_sync.py:verify_published",
-        "GitHub Actions sync/prefetch/history/result workflows"
+        "scripts/arvexq_rewrite_publish.py:publish_date"
       ],
       "dependencies": [
         "arvexq.ingest.full_snapshot_codec"
       ],
-      "input": "Expected race detail and D1 GET read-back, including arvexqFullPayload envelopes",
-      "output": "Verified race IDs, or bounded-retry failure with explicit invalid-envelope, identity or archive mismatch errors",
+      "input": "Prior static-pack detail and fresh local facts, including arvexqFullPayload envelopes",
+      "output": "Merged detail preserving protected forecast and archive state, or an explicit validation error",
       "storage": null,
       "tests": [
-        "tests/test_d1_archive_delivery.py",
         "tests/test_full_snapshot_codec.py",
-        "tests/test_arvexq_history_sync_guard.py",
-        "tests/test_d1_bundle_full_snapshot_hydration.py"
+        "tests/test_protect_projection_seam.py",
+        "tests/test_protect_compact_tombstone.py",
+        "tests/test_protect_sync_sealed_restore.py",
+        "tests/test_prerace_archive.py",
+        "tests/test_arvexq_history_sync_guard.py"
       ],
-      "implementation_scope": "Compressed read-back originals are restored and hash-checked before nested archive comparison. Missing archive diagnosis was corrected by read-only production recovery; all other synchronization/error paths remain to be separated and production verified.",
+      "implementation_scope": "The shared protect_detail merge remains active for local publication. The retired D1 HTTP fetch, batch guard, read-back verification and CLI paths have been removed; historical production evidence below is retained as audit history.",
       "evidence": {
         "commit_sha": "a4a4a541afe2db4c5ec4f6fe3ea7647e03d50a6a",
         "unit": "24 focused unittest cases passed locally; new regressions first reproduced the compact-index false mismatch",

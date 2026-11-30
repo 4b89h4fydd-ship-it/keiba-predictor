@@ -142,11 +142,6 @@ def _place_ev_new(old_raw):
     return new
 
 
-def _export_response(stored):
-    return {"rows": [{"payload": json.dumps(stored,
-                                             ensure_ascii=False)}]}
-
-
 class SidecarSealFormsTests(TestCase):
     def test_legacy_seal_verifies_before_and_after_js_round_trip(self):
         sidecar = legacy_sign(realistic_sidecar())
@@ -310,9 +305,9 @@ class ProjectionStrippedSidecarTests(TestCase):
         old_raw = _stored_with(projection_strip(js_round_trip(
             legacy_sign(marked_sidecar()))))
         new = _place_ev_new(copy.deepcopy(old_raw))
-        with patch.object(pub, "_get_admin",
-                          return_value=_export_response(stored)):
-            ok, reason = _restore_pristine_sidecar(new, "token")
+        with patch.object(pub, "load_local_snapshot_detail",
+                          return_value=stored):
+            ok, reason = _restore_pristine_sidecar(new)
         self.assertTrue(ok, reason)
         self.assertEqual(new["masterAnalysis"],
                          stored["masterAnalysis"])
@@ -332,9 +327,9 @@ class StoredDigestRestoreTests(TestCase):
         old_raw = _stored_with(js_round_trip(legacy_sign(
             realistic_sidecar())))
         new = _place_ev_new(copy.deepcopy(old_raw))
-        with patch.object(pub, "_get_admin",
-                          return_value=_export_response(stored)):
-            ok, reason = _restore_pristine_sidecar(new, "token")
+        with patch.object(pub, "load_local_snapshot_detail",
+                          return_value=stored):
+            ok, reason = _restore_pristine_sidecar(new)
         self.assertTrue(ok, reason)
         self.assertEqual(new["masterAnalysis"],
                          stored["masterAnalysis"])
@@ -350,9 +345,9 @@ class StoredDigestRestoreTests(TestCase):
         old_raw = _stored_with(js_round_trip(legacy_sign(
             realistic_sidecar())))
         new = _place_ev_new(copy.deepcopy(old_raw))
-        with patch.object(pub, "_get_admin",
-                          return_value=_export_response(stored)):
-            ok, reason = _restore_pristine_sidecar(new, "token")
+        with patch.object(pub, "load_local_snapshot_detail",
+                          return_value=stored):
+            ok, reason = _restore_pristine_sidecar(new)
         self.assertFalse(ok)
         self.assertEqual(reason, "stored-digest-mismatch")
 
@@ -362,9 +357,9 @@ class StoredDigestRestoreTests(TestCase):
         stored = _stored_with(js_round_trip(sidecar))
         old_raw = _stored_with(js_round_trip(copy.deepcopy(sidecar)))
         new = _place_ev_new(copy.deepcopy(old_raw))
-        with patch.object(pub, "_get_admin",
-                          return_value=_export_response(stored)):
-            ok, reason = _restore_pristine_sidecar(new, "token")
+        with patch.object(pub, "load_local_snapshot_detail",
+                          return_value=stored):
+            ok, reason = _restore_pristine_sidecar(new)
         self.assertTrue(ok, reason)
         protect_detail = pub._load_protect()
         protect_detail(old_raw, new)  # must not raise

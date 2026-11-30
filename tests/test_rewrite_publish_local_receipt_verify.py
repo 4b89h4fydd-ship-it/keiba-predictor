@@ -1,14 +1,12 @@
-"""Local sealed-snapshot receipt verification (fix program B, 2026-11-23).
+"""Local sealed-snapshot receipt verification.
 
-The rewrite publish lane's receipt gate used to read the published
-race back through the D1-backed API (GET /api/race) and verify the
-read-back copy.  It now seals the exact protected detail into a LOCAL
-snapshot file — the saved-snapshots envelope, whose sha256 is the
+The rewrite publish lane seals the exact protected detail into a
+LOCAL snapshot file — the saved-snapshots envelope, whose sha256 is the
 SHA-256 of the raw snapshot string — and verifies against that file:
 envelope sha256 re-hashed over the restored bytes, receipt string
 (64-hex) equality, verified_unified() content re-hash, and marks
-agreement.  These tests pin the round trip, every tamper shape, and
-that publish_date (non-dry) performs NO API read-back after posting.
+agreement. These tests pin the round trip, every tamper shape, and
+that publish_date verifies the local-input path end to end.
 """
 from __future__ import annotations
 
@@ -17,7 +15,6 @@ import io
 import json
 import os
 import tempfile
-import urllib.parse
 from contextlib import redirect_stdout
 from datetime import datetime
 from pathlib import Path
@@ -142,29 +139,20 @@ class _FixedDateTime(datetime):
 
 
 class PublishDateLocalVerifyTests(TestCase):
-    def test_publish_uses_no_api_readback(self):
+    def test_publish_uses_local_inputs_and_seals_output(self):
         detail = fresh_detail()
         summaries = [{"race_id": RACE_ID, "id": RACE_ID, "track": "金沢"}]
-        get_calls = []
-
-        def fake_get(url: str):
-            get_calls.append(url)
-            if url.startswith("/api/races"):
-                return {"races": summaries}
-            rid = urllib.parse.unquote(url.rsplit("/", 1)[-1])
-            assert rid == RACE_ID
-            return {"detail": detail}
-
         tmp = tempfile.TemporaryDirectory()
+        local_input = {
+            "summaries": summaries,
+            "facts_by_id": {RACE_ID: detail},
+            "packs_dir": Path(tmp.name) / "packs",
+        }
         cwd = os.getcwd()
         os.chdir(tmp.name)
         stdout = io.StringIO()
         try:
-            with patch("scripts.arvexq_rewrite_publish._get",
-                       side_effect=fake_get), \
-                    patch("scripts.arvexq_rewrite_publish._post_sync",
-                          return_value={"ok": True}) as post, \
-                    patch("scripts.arvexq_rewrite_publish._load_v8_extras",
+            with patch("scripts.arvexq_rewrite_publish._load_v8_extras",
                           return_value={RACE_ID: {
                               "segment": "nar",
                               "extras": {str(n): {"elo": 1500.0}
@@ -181,17 +169,12 @@ class PublishDateLocalVerifyTests(TestCase):
                     patch("scripts.arvexq_rewrite_publish.datetime",
                           _FixedDateTime), \
                     redirect_stdout(stdout):
-                counts = publish_date(DATE, "token", False)
+                counts = publish_date(DATE, False, local_input)
         finally:
             os.chdir(cwd)
         out = stdout.getvalue()
         self.assertEqual(counts["published"], 1, out)
         self.assertEqual(counts["failed"], 0, out)
-        self.assertEqual(post.call_count, 1)
-        # Exactly one API fetch of the race: the pre-publish input
-        # fetch.  No /api/race read-back happens after posting.
-        race_fetches = [u for u in get_calls if u.startswith("/api/race/")]
-        self.assertEqual(len(race_fetches), 1, get_calls)
         # The local sealed snapshot exists in the working directory.
         manifest = Path(tmp.name) / "rewrite-publish-snapshots" / DATE \
             / "manifest.json"

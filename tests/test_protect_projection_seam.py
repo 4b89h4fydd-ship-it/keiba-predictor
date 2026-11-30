@@ -7,8 +7,8 @@ destroyed the stored forecast blocks themselves:
   passed through the Python delivery projection (public_race), whose
   top-level status reads "unified-reference-ready" — carried a
   complete current-version marker, so protect_detail accepted it as
-  a genuine publish write and stored the projection's vocabulary in
-  D1. The worker projection honours only status exactly "ready",
+  a genuine publish write and stored the projection's vocabulary.
+  The display projection honours only status exactly "ready",
   so the races vanished from the app.
 - Tombstone restore: once flipped, every API read of the race was
   the worker's projection tombstone (status "disabled", model
@@ -21,21 +21,16 @@ These tests pin the fix in scripts/arvexq_protect_sync.py:
 - a genuine publish write must carry predictionStatus "ready";
   a projection-shaped write goes through the restore branch and
   the stored status/blocks survive;
-- a tombstoned stored read is restored from the sealed pre-off
-  archive (or, at the fetch layer, through the worker's display
-  view) and fails closed when no verified restore exists.
+- a tombstoned stored detail is restored from the sealed pre-off
+  archive and fails closed when no verified restore exists.
 """
 from __future__ import annotations
 
-import io
-import json
 from copy import deepcopy
 from unittest import TestCase
-from unittest.mock import patch
 
 from arvexq.prediction.unified_product import MODEL_VERSION
-from scripts import arvexq_protect_sync as protect_sync
-from scripts.arvexq_protect_sync import fetch_current, protect_detail
+from scripts.arvexq_protect_sync import protect_detail
 
 RID = "nar-2026-11-05-園田-04"
 DATE = "2026-11-05"
@@ -168,60 +163,3 @@ class ProjectionSeamTests(TestCase):
         incoming = _publication()
         with self.assertRaises(RuntimeError):
             protect_detail(deepcopy(old), deepcopy(incoming))
-
-
-class _FakeResponse(io.BytesIO):
-    def __enter__(self):
-        return self
-
-    def __exit__(self, *exc):
-        return False
-
-
-def _json_response(payload: dict) -> _FakeResponse:
-    return _FakeResponse(json.dumps(payload).encode("utf-8"))
-
-
-class FetchCurrentTombstoneTests(TestCase):
-    def test_tombstone_read_falls_back_to_display_restore(self):
-        tombstone = _tombstoned_read()
-        restored = _publication()
-        calls = []
-
-        def fake_urlopen(req, timeout=None):
-            calls.append(req.full_url)
-            if "view=display" in req.full_url:
-                return _json_response({"ok": True, "detail": restored})
-            return _json_response({"ok": True, "detail": tombstone})
-
-        with patch.object(protect_sync.urllib.request, "urlopen",
-                          fake_urlopen):
-            got = fetch_current("https://example.invalid", RID)
-        self.assertEqual(got["predictionStatus"], "ready")
-        self.assertEqual(got["prediction"], restored["prediction"])
-        self.assertEqual(len(calls), 2)
-
-    def test_tombstone_read_without_display_restore_fails_closed(self):
-        tombstone = _tombstoned_read()
-
-        def fake_urlopen(req, timeout=None):
-            return _json_response({"ok": True, "detail": tombstone})
-
-        with patch.object(protect_sync.urllib.request, "urlopen",
-                          fake_urlopen):
-            with self.assertRaises(RuntimeError):
-                fetch_current("https://example.invalid", RID)
-
-    def test_healthy_read_needs_no_display_fallback(self):
-        healthy = _publication()
-        calls = []
-
-        def fake_urlopen(req, timeout=None):
-            calls.append(req.full_url)
-            return _json_response({"ok": True, "detail": healthy})
-
-        with patch.object(protect_sync.urllib.request, "urlopen",
-                          fake_urlopen):
-            got = fetch_current("https://example.invalid", RID)
-        self.assertEqual(got["predictionStatus"], "ready")
-        self.assertEqual(len(calls), 1)

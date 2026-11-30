@@ -10,7 +10,7 @@ unified product (``unifiedForecast``) and the publish lane's marker
 survived untouched in the same stored detail, and the product's
 receipt (sha256 over its canonical form) still verifies.
 
-The protect guard (``scripts/arvexq_protect_sync.py``) could not heal
+The shared detail protection (``scripts/arvexq_protect_sync.py``) could not heal
 this: its only restore source was the pre-off stage64 archive, which
 lives in the worker's read envelope and is absent from both the plain
 read and the stored detail, so every lane failed closed and the
