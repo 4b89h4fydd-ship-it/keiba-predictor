@@ -32,8 +32,8 @@ from rewrite.analysis.shadow_v8 import NAR_EVIDENCE_DECAY_K, forecast_race_v8
 from rewrite.data.normalize import RaceRecord, obs
 from rewrite.safety.contracts import Segment
 from scripts.arvexq_rewrite_publish import (
-    NAR_DECAY_V9B_ABILITY_MODEL_VERSION,
-    V9B_ABILITY_MODEL_VERSION,
+    NAR_DECAY_V8_ABILITY_MODEL_VERSION,
+    V8_ABILITY_MODEL_VERSION,
     build_publish_detail,
 )
 from tests.test_f1_evidence_decay import synthetic_race
@@ -48,7 +48,7 @@ from tests.test_publish_mass_feature_archive import (
     v8_forecast,
 )
 
-JRA_RACE_ID = "jra-2026-11-04-東京-01"
+JRA_RACE_ID = "jra-2026-12-04-東京-01"
 JRA_EXTRAS = {JRA_RACE_ID: {"segment": "jra_flat",
                             "extras": {str(n): {"elo": 1500.0}
                                        for n in NAMES}}}
@@ -152,12 +152,28 @@ def _build(detail, summary, race, extras):
         calls["evidence_decay_k"] = kwargs.get("evidence_decay_k")
         return v8_forecast()
 
+    # Post-cutover (2026-11-30) a NAR / JRA flat publication
+    # exists only through the materials-only lane; stub both
+    # lanes applied (the segment routes to exactly one of them).
+    applied = {"status": "applied",
+               "probs": {n: s for n, s in
+                         ((1, 0.30), (2, 0.25), (3, 0.20),
+                          (4, 0.15), (5, 0.10))},
+               "coverage": {"press_all": 1.0},
+               "temperature": 1.1, "train_races": 210,
+               "train_dates": ["2026-11-29"]}
     with patch("scripts.arvexq_rewrite_publish.normalize_race",
                return_value=race), \
             patch("scripts.arvexq_rewrite_publish.forecast_race_v8",
                   side_effect=fake_v8), \
             patch("scripts.arvexq_rewrite_publish._load_v8_extras",
-                  return_value=extras):
+                  return_value=extras), \
+            patch("arvexq.prediction.oddsfree_nar.predict_race",
+                  return_value=dict(applied,
+                                    version="oddsfree-nar-v2")), \
+            patch("arvexq.prediction.oddsfree_jra.predict_race",
+                  return_value=dict(applied,
+                                    version="oddsfree-jra-v2")):
         new, receipt = build_publish_detail(detail, summary, NOW)
     return new, receipt, calls
 
@@ -166,13 +182,13 @@ class PublishDecayStampingTests(TestCase):
     def test_nar_publication_is_decayed_and_stamped(self):
         new, receipt, calls = _build(
             fresh_detail(),
-            {"race_id": "nar-2026-11-04-金沢-01",
-             "id": "nar-2026-11-04-金沢-01"},
+            {"race_id": "nar-2026-12-04-金沢-01",
+             "id": "nar-2026-12-04-金沢-01"},
             fabricated_race(), NAR_EXTRAS)
         self.assertIsNotNone(new, receipt)
         self.assertEqual(calls["evidence_decay_k"], NAR_EVIDENCE_DECAY_K)
         self.assertEqual(new["unifiedForecast"]["abilityModelVersion"],
-                         NAR_DECAY_V9B_ABILITY_MODEL_VERSION)
+                         NAR_DECAY_V8_ABILITY_MODEL_VERSION)
         marker = new["preparedMeta"]["rewritePublish"]
         self.assertEqual(marker["evidenceDecay"], {
             "type": "evidence-runs-shrinkage",
@@ -197,7 +213,7 @@ class PublishDecayStampingTests(TestCase):
         self.assertIsNotNone(new, receipt)
         self.assertIsNone(calls["evidence_decay_k"])
         self.assertEqual(new["unifiedForecast"]["abilityModelVersion"],
-                         V9B_ABILITY_MODEL_VERSION)
+                         V8_ABILITY_MODEL_VERSION)
         self.assertNotIn("evidenceDecay",
                          new["preparedMeta"]["rewritePublish"])
         self.assertIsNotNone(verified_unified(new))

@@ -187,7 +187,7 @@ _PUB_NAMES = {n: f'馬{n}' for n in range(1, 7)}
 _PUB_ODDS = {1: 2.0, 2: 3.5, 3: 5.0, 4: 8.0, 5: 15.0, 6: 30.0}
 
 
-def _pub_race():
+def _pub_race(segment=Segment.NAR, date=_PUB_DATE, rid=_PUB_RID):
     missing = Obs(None, 'test', 'not_captured')
     runners = []
     for number in range(1, 7):
@@ -200,13 +200,13 @@ def _pub_race():
             win_odds=obs(_PUB_ODDS[number], 'test'),
             scratched=False, past_runs=()))
     return RaceRecord(
-        race_id=_PUB_RID, date=_PUB_DATE, circuit=obs('地方', 'test'),
+        race_id=rid, date=date, circuit=obs('地方', 'test'),
         track='高知', race_number=obs(12, 'test'),
         title=obs('テストS', 'test'),
         start_time=obs('20:50', 'test'),
         distance=obs(1600, 'test'), surface=obs('ダート', 'test'),
         weather=missing, condition=missing, updated_at=missing,
-        segment=Segment.NAR, source='test', runners=tuple(runners))
+        segment=segment, source='test', runners=tuple(runners))
 
 
 def _pub_forecast():
@@ -220,21 +220,23 @@ def _pub_forecast():
     return RaceForecast(_PUB_RID, 3.0, 'calibrated', runners, 'ok')
 
 
-def _pub_detail():
+def _pub_detail(date=_PUB_DATE, rid=_PUB_RID):
     horses = [{'horseNumber': n, 'name': _PUB_NAMES[n],
                'winOdds': _PUB_ODDS[n]} for n in range(1, 7)]
-    return {'id': _PUB_RID, 'date': _PUB_DATE,
+    return {'id': rid, 'date': date,
             'scheduledStartTime': '20:50', 'title': 'テストS',
             'circuit': '地方', 'track': '高知', 'horses': horses}
 
 
-def _pub_build(predict):
-    race = _pub_race()
+def _pub_build(predict, race=None, detail=None, now=None):
+    race = _pub_race() if race is None else race
+    detail = _pub_detail() if detail is None else detail
+    now = _PUB_NOW if now is None else now
     forecast = _pub_forecast()
-    extras = {_PUB_RID: {'segment': 'nar',
-                         'extras': {str(n): {'elo': 1500.0,
-                                             'spd2': 100.0}
-                                    for n in range(1, 7)}}}
+    extras = {race.race_id: {'segment': 'nar',
+                             'extras': {str(n): {'elo': 1500.0,
+                                                 'spd2': 100.0}
+                                        for n in range(1, 7)}}}
     patches = [
         patch('scripts.arvexq_rewrite_publish.normalize_race',
               return_value=race),
@@ -242,8 +244,6 @@ def _pub_build(predict):
               return_value=extras),
         patch('scripts.arvexq_rewrite_publish.forecast_race_v8',
               return_value=forecast),
-        patch('scripts.arvexq_rewrite_publish.postprocess_forecast',
-              return_value=(forecast, {'passthrough': 'test'})),
     ]
     if isinstance(predict, Exception):
         patches.append(patch(
@@ -257,8 +257,8 @@ def _pub_build(predict):
         p.start()
     try:
         return build_publish_detail(
-            _pub_detail(), {'race_id': _PUB_RID, 'id': _PUB_RID},
-            _PUB_NOW)
+            detail, {'race_id': race.race_id, 'id': race.race_id},
+            now)
     finally:
         for p in reversed(patches):
             p.stop()
@@ -318,3 +318,57 @@ class OddsFreeNarPublishGateTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+# --- Old-route removal (2026-11-30) ------------------------------
+# The clean-forecast composition (netkeiba forecast odds as the
+# base + market blend + popularity-band calibration, reached via
+# the v9b post-processing and the nk foundation) is deleted from
+# the publish build: the materials lane is the only route that
+# can set a NAR race's probabilities, and its publications carry
+# none of the retired stamps.
+
+
+class OldRouteRemovalNarTest(unittest.TestCase):
+    def _applied(self):
+        return _pub_build({
+            'status': 'applied', 'version': lane.LANE_VERSION,
+            'probs': {1: 0.30, 2: 0.25, 3: 0.20, 4: 0.12,
+                      5: 0.08, 6: 0.05},
+            'coverage': {'press_all': 1.0, 'nk_avg5': 1.0,
+                         'pace_c3_pct': 1.0},
+            'temperature': 1.1, 'train_races': 210,
+            'train_dates': ['2026-11-29']})
+
+    def test_applied_publication_carries_no_old_method_stamps(self):
+        new, receipt = self._applied()
+        self.assertIsNotNone(new, receipt)
+        marker = new['preparedMeta']['rewritePublish']
+        self.assertTrue(marker['oddsfreeNar']['applied'])
+        for key in ('cleanForecast', 'nkMaterials', 'overrideGuard',
+                    'v9bPassthrough', 'postProcessing', 'temperature',
+                    'blendApplied'):
+            self.assertNotIn(key, marker)
+        self.assertEqual(
+            new['prediction']['methodologyStatus'],
+            'rewrite-engine-probability-uncalibrated')
+        self.assertEqual(
+            new['prediction']['calibrationMethod'],
+            'none-probabilities-uncalibrated')
+
+    def test_pre_cutover_nar_race_is_not_published(self):
+        # Before the lane's cutover no materials lane exists for
+        # the segment, and the retired routes are deleted: the
+        # race is not published on any vector.
+        race = _pub_race(date='2026-11-29',
+                         rid='nar-2026-11-29-高知-12')
+        detail = _pub_detail(date='2026-11-29',
+                             rid='nar-2026-11-29-高知-12')
+        now = datetime(2026, 11, 29, 18, 0, tzinfo=_JST)
+        new, reason = _pub_build(
+            {'status': 'applied', 'version': lane.LANE_VERSION,
+             'probs': {n: 1.0 / 6 for n in range(1, 7)}},
+            race=race, detail=detail, now=now)
+        self.assertIsNone(new)
+        self.assertIn('oddsfree-nar: not publishing', reason)
+        self.assertIn('no other forecast route remains', reason)

@@ -47,7 +47,7 @@ from rewrite.data.normalize import Obs, RaceRecord, RunnerRecord, obs
 from rewrite.output.api_shape import MODEL_VERSION
 from rewrite.safety.contracts import Segment
 from scripts.arvexq_rewrite_publish import (
-    DEBUT_ABILITY_MODEL_VERSION, DEBUT_LANE, _nk_materials_upgrade_info,
+    DEBUT_ABILITY_MODEL_VERSION, DEBUT_LANE,
     build_publish_detail)
 
 JST = ZoneInfo("Asia/Tokyo")
@@ -232,22 +232,14 @@ class DebutBuildTests(TestCase):
                          "win-odds-market")
         self.assertEqual(marker["debutMarket"]["activeRunners"], 6)
         self.assertEqual(marker["debutMarket"]["oddsCoveredRunners"], 6)
-        # The foundation stamp landed; the override guard is
-        # a v9b-lane stage and never stamps a debut
-        # publication. Clean-forecast-v2 (2026-11-28 rebuild):
-        # the debut entry carries no forecast odds, so the
-        # foundation stands on the market base, and the grade
-        # material the publication stood on is recorded in
-        # the stamp's entryFingerprint — the retired grade
-        # term no longer stands in the probability path.
-        self.assertTrue(marker["nkMaterials"]["applied"])
-        self.assertEqual(marker["nkMaterials"]["version"],
-                         CLEAN_FORECAST_VERSION)
-        self.assertEqual(marker["nkMaterials"]["base"], "market")
-        self.assertEqual(
-            marker["nkMaterials"]["entryFingerprint"]["grade"], 4)
-        self.assertNotIn("terms", marker["nkMaterials"])
+        # No materials stage stamps or moves a debut
+        # publication since the clean-forecast path was
+        # deleted (2026-11-30): the collected materials are
+        # recorded nowhere on the marker, and the market
+        # vector below is final.
+        self.assertNotIn("nkMaterials", marker)
         self.assertNotIn("overrideGuard", marker)
+        self.assertNotIn("cleanForecast", marker)
         unified = new["unifiedForecast"]
         self.assertEqual(unified["abilityModelVersion"],
                          DEBUT_ABILITY_MODEL_VERSION)
@@ -255,14 +247,11 @@ class DebutBuildTests(TestCase):
                          "uncalibrated-prior")
         self.assertEqual(new["predictionStatus"], "ready")
         self.assertEqual(len(new["predictionMarks"]), 5)
-        # Probabilities stand on the market alone: they are
-        # exactly the foundation's market base (the Shin
-        # devig of the win odds). The grade material is
-        # collected and recorded (see the fingerprint above)
-        # but, since the clean-forecast-v2 rebuild, no longer
-        # shifts a debut probability in its direction.
+        # Probabilities stand on the market alone — exactly
+        # the debut lane's market base, with or without a
+        # materials entry for the race.
         win = new["prediction"]["stages"]["probability"]["value"]["win"]
-        base = shin_devig(ODDS, sorted(ODDS))
+        base = market_base(ODDS)
         for number in ODDS:
             self.assertAlmostEqual(win[number], base[number],
                                    places=3)
@@ -333,32 +322,3 @@ def stored_debut_detail(*, nk_stamp=None) -> dict:
                                 "roster": roster},
             "horses": horses}
 
-
-class DebutNkUpgradeQualificationTests(TestCase):
-    def test_unstamped_debut_race_qualifies_when_materials_land(self):
-        materials = {RACE_ID: grade_entry()}
-        with patch("scripts.arvexq_rewrite_publish._load_nk_materials",
-                   return_value=materials):
-            info = _nk_materials_upgrade_info(
-                stored_debut_detail(), NOW)
-        self.assertIsNotNone(info)
-        self.assertEqual(info["previousAbilityLane"], DEBUT_LANE)
-
-    def test_debut_race_without_materials_does_not_qualify(self):
-        with patch("scripts.arvexq_rewrite_publish._load_nk_materials",
-                   return_value={}):
-            info = _nk_materials_upgrade_info(
-                stored_debut_detail(), NOW)
-        self.assertIsNone(info)
-
-    def test_thin_materials_do_not_qualify(self):
-        # Below the any-family threshold (3 horses) no z-score
-        # term can exist; the frozen market base stays.
-        entry = {"netkeibaRaceId": "202605050704",
-                 "courseAnalysis": None,
-                 "horses": {1: {"grade": "B"}, 2: {"grade": "C"}}}
-        with patch("scripts.arvexq_rewrite_publish._load_nk_materials",
-                   return_value={RACE_ID: entry}):
-            info = _nk_materials_upgrade_info(
-                stored_debut_detail(), NOW)
-        self.assertIsNone(info)

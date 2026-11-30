@@ -44,6 +44,8 @@ from rewrite.safety.contracts import Segment
 from tests.test_publish_mass_feature_archive import (
     EXTRAS as NAR_EXTRAS,
     NOW as FRESH_NOW,
+    ODDSFREE_APPLIED,
+    RACE_ID as FRESH_RACE_ID,
     fabricated_race,
     fresh_detail,
     v8_forecast,
@@ -314,12 +316,20 @@ class TicketPool4BuildGateTests(TestCase):
 
 
 def _fresh_build(detail, summary, race, extras):
+    # Post-cutover a fresh publication exists only through the
+    # materials-only lane; stub both circuits applied (the
+    # segment routes to exactly one of them).
     with patch("scripts.arvexq_rewrite_publish.normalize_race",
                return_value=race), \
             patch("scripts.arvexq_rewrite_publish.forecast_race_v8",
                   return_value=v8_forecast()), \
             patch("scripts.arvexq_rewrite_publish._load_v8_extras",
-                  return_value=extras):
+                  return_value=extras), \
+            patch("arvexq.prediction.oddsfree_nar.predict_race",
+                  return_value=ODDSFREE_APPLIED), \
+            patch("arvexq.prediction.oddsfree_jra.predict_race",
+                  return_value={**ODDSFREE_APPLIED,
+                                "version": "oddsfree-jra-v2"}):
         return build_publish_detail(detail, summary, FRESH_NOW)
 
 
@@ -337,8 +347,7 @@ class FreshPublicationFormationTests(TestCase):
     def test_nar_fresh_publication_builds_pool4(self):
         new, receipt = _fresh_build(
             fresh_detail(),
-            {"race_id": "nar-2026-11-04-金沢-01",
-             "id": "nar-2026-11-04-金沢-01"},
+            {"race_id": FRESH_RACE_ID, "id": FRESH_RACE_ID},
             fabricated_race(), NAR_EXTRAS)
         self.assertIsNotNone(new, receipt)
         marks = _mark_order_of(new)
