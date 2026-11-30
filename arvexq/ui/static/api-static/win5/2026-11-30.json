@@ -1,0 +1,575 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "win5",
+ "date": "2026-11-30",
+ "races": [
+  {
+   "raceId": "jra-2026-11-30-東京-07",
+   "track": "東京",
+   "raceNumber": 7,
+   "title": "3歳以上1勝クラス",
+   "startTime": "13:15",
+   "candidates": [
+    {
+     "number": 11,
+     "name": "スターエンブレム",
+     "winProbability": 0.2297
+    },
+    {
+     "number": 4,
+     "name": "ヘインズポイント",
+     "winProbability": 0.1826
+    },
+    {
+     "number": 6,
+     "name": "ロスパレドネス",
+     "winProbability": 0.1546
+    },
+    {
+     "number": 3,
+     "name": "シンギュラリティ",
+     "winProbability": 0.0851
+    },
+    {
+     "number": 14,
+     "name": "ステラデルークス",
+     "winProbability": 0.0799
+    },
+    {
+     "number": 5,
+     "name": "ピースサイン",
+     "winProbability": 0.071
+    },
+    {
+     "number": 13,
+     "name": "カルネヴァーレ",
+     "winProbability": 0.0448
+    },
+    {
+     "number": 9,
+     "name": "コッレヴェッキオ",
+     "winProbability": 0.0418
+    },
+    {
+     "number": 8,
+     "name": "コパノエイダン",
+     "winProbability": 0.0255
+    },
+    {
+     "number": 16,
+     "name": "サトノラポール",
+     "winProbability": 0.0194
+    },
+    {
+     "number": 10,
+     "name": "サンデーパーティー",
+     "winProbability": 0.0182
+    },
+    {
+     "number": 15,
+     "name": "サトノフェンサー",
+     "winProbability": 0.016
+    },
+    {
+     "number": 12,
+     "name": "ヴァイオパイシーズ",
+     "winProbability": 0.0099
+    },
+    {
+     "number": 7,
+     "name": "ファイアリービート",
+     "winProbability": 0.0085
+    },
+    {
+     "number": 2,
+     "name": "インディヴァイン",
+     "winProbability": 0.0076
+    },
+    {
+     "number": 1,
+     "name": "コスモシェルベット",
+     "winProbability": 0.0053
+    }
+   ],
+   "honsen": {
+    "number": 11,
+    "name": "スターエンブレム",
+    "mark": "◎",
+    "winProbability": 0.2297
+   },
+   "selected": [
+    {
+     "number": 6,
+     "name": "ロスパレドネス",
+     "mark": "▲",
+     "winProb": 0.1546,
+     "reason": "近走は芝の中距離で結果が出ていないが、CP予想は◎で、木村厩舎がモレイラを用意した一戦。短期免許の名手が平場の1勝クラスで乗る馬は勝負手のことが多く、距離短縮と乗り替わりで一変すれば頭まで。"
+    },
+    {
+     "number": 3,
+     "name": "シンギュラリティ",
+     "mark": "△",
+     "winProb": 0.0851,
+     "reason": "東京ダ1600の勝ち鞍があり、その時と同じ丹内騎手。前走も同コースで後方から4着まで追い込んできた。指数ベスト91は上位勢と互角で、流れが向けば勝ち切れる。"
+    },
+    {
+     "number": 5,
+     "name": "ピースサイン",
+     "winProb": 0.071,
+     "reason": "東京ダ1600で5・4着と崩れていない先行馬。スローが濃い組み合わせで前残りの形が合い、短期免許のプーシャンがこの馬に乗るのも勝負気配。指数も安定して高い。"
+    }
+   ]
+  },
+  {
+   "raceId": "jra-2026-11-30-東京-08",
+   "track": "東京",
+   "raceNumber": 8,
+   "title": "3歳以上1勝クラス",
+   "startTime": "13:45",
+   "candidates": [
+    {
+     "number": 14,
+     "name": "スーパーガール",
+     "winProbability": 0.2134
+    },
+    {
+     "number": 16,
+     "name": "モノポリオ",
+     "winProbability": 0.2066
+    },
+    {
+     "number": 1,
+     "name": "ノボリフジ",
+     "winProbability": 0.1253
+    },
+    {
+     "number": 6,
+     "name": "ペロ",
+     "winProbability": 0.1161
+    },
+    {
+     "number": 13,
+     "name": "フルミネブル",
+     "winProbability": 0.073
+    },
+    {
+     "number": 11,
+     "name": "レイズレガシー",
+     "winProbability": 0.0578
+    },
+    {
+     "number": 9,
+     "name": "パータリプトラ",
+     "winProbability": 0.0501
+    },
+    {
+     "number": 8,
+     "name": "コンヴァージョン",
+     "winProbability": 0.0425
+    },
+    {
+     "number": 2,
+     "name": "タイセイモノリス",
+     "winProbability": 0.0324
+    },
+    {
+     "number": 15,
+     "name": "リドルトリガー",
+     "winProbability": 0.0266
+    },
+    {
+     "number": 10,
+     "name": "アームズレジェンド",
+     "winProbability": 0.0185
+    },
+    {
+     "number": 5,
+     "name": "ハウリングウィンド",
+     "winProbability": 0.0102
+    },
+    {
+     "number": 7,
+     "name": "ユイノカタリベ",
+     "winProbability": 0.0099
+    },
+    {
+     "number": 4,
+     "name": "コーシューパンジャ",
+     "winProbability": 0.0061
+    },
+    {
+     "number": 12,
+     "name": "キイチムーブメント",
+     "winProbability": 0.006
+    },
+    {
+     "number": 3,
+     "name": "ゲームカレンダー",
+     "winProbability": 0.0055
+    }
+   ],
+   "honsen": {
+    "number": 14,
+    "name": "スーパーガール",
+    "mark": "◎",
+    "winProbability": 0.2134
+   },
+   "selected": [
+    {
+     "number": 16,
+     "name": "モノポリオ",
+     "mark": "○",
+     "winProb": 0.2066,
+     "reason": "新聞はほぼ全紙◎で、タイム指数の平均92は全馬最上位。ルメールが続けて乗る逃げ馬で、前走の東京1600は逃げて2着。1400への距離短縮で押し切る形は本線級。"
+    },
+    {
+     "number": 1,
+     "name": "ノボリフジ",
+     "mark": "▲",
+     "winProb": 0.1253,
+     "reason": "東京1300で2・3着と好走した遠藤騎手とのコンビが継続する差し馬。逃げ・先行が競り合う展開になれば、直線で一気に台頭する。"
+    },
+    {
+     "number": 6,
+     "name": "ペロ",
+     "mark": "△",
+     "winProb": 0.1161,
+     "reason": "前走の東京1400で最後方から2着まで追い込んだ末脚は本物。丸山騎手とのコンビも継続で、本紙・浅野の○もあり、展開ひとつで頭まで届く。"
+    }
+   ]
+  },
+  {
+   "raceId": "jra-2026-11-30-東京-09",
+   "track": "東京",
+   "raceNumber": 9,
+   "title": "ベゴニア賞",
+   "startTime": "14:15",
+   "candidates": [
+    {
+     "number": 12,
+     "name": "トルタパスカリーナ",
+     "winProbability": 0.2437
+    },
+    {
+     "number": 9,
+     "name": "エクラドリオン",
+     "winProbability": 0.1738
+    },
+    {
+     "number": 2,
+     "name": "ベルウッドディープ",
+     "winProbability": 0.1726
+    },
+    {
+     "number": 3,
+     "name": "イッソス",
+     "winProbability": 0.111
+    },
+    {
+     "number": 13,
+     "name": "ヴァンクライ",
+     "winProbability": 0.0744
+    },
+    {
+     "number": 11,
+     "name": "アイムオンアロール",
+     "winProbability": 0.069
+    },
+    {
+     "number": 8,
+     "name": "ブレイクソロ",
+     "winProbability": 0.0374
+    },
+    {
+     "number": 5,
+     "name": "イデアブチャラティ",
+     "winProbability": 0.0368
+    },
+    {
+     "number": 10,
+     "name": "ステラトップガン",
+     "winProbability": 0.0292
+    },
+    {
+     "number": 6,
+     "name": "アメリカンソウル",
+     "winProbability": 0.0219
+    },
+    {
+     "number": 4,
+     "name": "ハンサム",
+     "winProbability": 0.0155
+    },
+    {
+     "number": 7,
+     "name": "モーモーゼロ",
+     "winProbability": 0.0078
+    },
+    {
+     "number": 1,
+     "name": "メモリーブック",
+     "winProbability": 0.0068
+    }
+   ],
+   "honsen": {
+    "number": 12,
+    "name": "トルタパスカリーナ",
+    "mark": "◎",
+    "winProbability": 0.2437
+   },
+   "selected": [
+    {
+     "number": 2,
+     "name": "ベルウッドディープ",
+     "mark": "▲",
+     "winProb": 0.1726,
+     "reason": "東京1600の勝ち鞍があり、前走も同コース5着。須田・石井の◎があり、厩舎も「力は上位」と見る。三浦騎手とのコンビも継続で、人気ほど差はない。"
+    },
+    {
+     "number": 3,
+     "name": "イッソス",
+     "mark": "△",
+     "winProb": 0.111,
+     "reason": "阪神1400を勝ち上がった関西馬。東京への遠征にCデムーロを乗せてきたのは勝負の形で、先行力があるのでマイルの流れにも乗れる。"
+    },
+    {
+     "number": 11,
+     "name": "アイムオンアロール",
+     "winProb": 0.069,
+     "reason": "タイム指数はベスト・平均とも全馬最上位。前走で負かした馬が勝ち上がっていて、厩舎も「体の張りも良化」と強気。マーカンドへの乗り替わりで、勝率以上に勝ちに近い一頭。"
+    }
+   ]
+  },
+  {
+   "raceId": "jra-2026-11-30-東京-10",
+   "track": "東京",
+   "raceNumber": 10,
+   "title": "河口湖特別",
+   "startTime": "14:50",
+   "candidates": [
+    {
+     "number": 5,
+     "name": "パイシャオピン",
+     "winProbability": 0.276
+    },
+    {
+     "number": 2,
+     "name": "サマーマッドネス",
+     "winProbability": 0.1845
+    },
+    {
+     "number": 14,
+     "name": "ハクシンブライアン",
+     "winProbability": 0.1156
+    },
+    {
+     "number": 3,
+     "name": "テイクオンミー",
+     "winProbability": 0.1118
+    },
+    {
+     "number": 15,
+     "name": "タケルハーロック",
+     "winProbability": 0.0838
+    },
+    {
+     "number": 7,
+     "name": "テイエムキハク",
+     "winProbability": 0.0607
+    },
+    {
+     "number": 9,
+     "name": "ブルックリンダンス",
+     "winProbability": 0.0369
+    },
+    {
+     "number": 1,
+     "name": "ショウナンパトス",
+     "winProbability": 0.0356
+    },
+    {
+     "number": 13,
+     "name": "ハッコウイチウ",
+     "winProbability": 0.0248
+    },
+    {
+     "number": 4,
+     "name": "フィーチャリング",
+     "winProbability": 0.0182
+    },
+    {
+     "number": 12,
+     "name": "ロケットパンチ",
+     "winProbability": 0.0169
+    },
+    {
+     "number": 8,
+     "name": "エルフェニックス",
+     "winProbability": 0.0141
+    },
+    {
+     "number": 11,
+     "name": "ニシノジェダイ",
+     "winProbability": 0.0079
+    },
+    {
+     "number": 10,
+     "name": "ファンタイムギフト",
+     "winProbability": 0.0068
+    },
+    {
+     "number": 6,
+     "name": "セントラルヴァレー",
+     "winProbability": 0.0064
+    }
+   ],
+   "honsen": {
+    "number": 5,
+    "name": "パイシャオピン",
+    "mark": "◎",
+    "winProbability": 0.276
+   },
+   "selected": [
+    {
+     "number": 2,
+     "name": "サマーマッドネス",
+     "mark": "○",
+     "winProb": 0.1845,
+     "reason": "川田騎手とのコンビで東京1600を逃げて1・2着。スローが濃い組み合わせでは前残りが濃厚で、差し型の本命より先にゴールする形がある。指数ベスト103も全馬最上位。"
+    },
+    {
+     "number": 14,
+     "name": "ハクシンブライアン",
+     "mark": "▲",
+     "winProb": 0.1156,
+     "reason": "前走は同コースで後方から差し切り勝ち。鉄砲が利かない馬が休み明けで勝ったことで上積みが見込め、厩舎も「昇級戦でも楽しみ」。大野騎手とのコンビは3走続けて3着以内。"
+    },
+    {
+     "number": 15,
+     "name": "タケルハーロック",
+     "mark": "☆",
+     "winProb": 0.0838,
+     "reason": "モレイラへの乗り替わりが目を引く一頭。前走はさばくのに手間取った分の4着で、厩舎も「左回りは合うのでスムーズなら前進可能」。東京の長い直線で末脚が生きれば頭まで。"
+    }
+   ]
+  },
+  {
+   "raceId": "jra-2026-11-30-東京-11",
+   "track": "東京",
+   "raceNumber": 11,
+   "title": "初冬ステークス",
+   "startTime": "15:25",
+   "candidates": [
+    {
+     "number": 3,
+     "name": "オンザムービー",
+     "winProbability": 0.2437
+    },
+    {
+     "number": 1,
+     "name": "ヴァンドーム",
+     "winProbability": 0.163
+    },
+    {
+     "number": 4,
+     "name": "ザーフィル",
+     "winProbability": 0.1484
+    },
+    {
+     "number": 12,
+     "name": "スマートスピア",
+     "winProbability": 0.0881
+    },
+    {
+     "number": 16,
+     "name": "ジューンエオス",
+     "winProbability": 0.0746
+    },
+    {
+     "number": 7,
+     "name": "ジェイエルマスター",
+     "winProbability": 0.0722
+    },
+    {
+     "number": 2,
+     "name": "エブリーポッシブル",
+     "winProbability": 0.0442
+    },
+    {
+     "number": 5,
+     "name": "ジュワネング",
+     "winProbability": 0.0376
+    },
+    {
+     "number": 8,
+     "name": "ヘリオトロープ",
+     "winProbability": 0.0364
+    },
+    {
+     "number": 11,
+     "name": "ザックザク",
+     "winProbability": 0.0268
+    },
+    {
+     "number": 14,
+     "name": "リバートゥルー",
+     "winProbability": 0.0168
+    },
+    {
+     "number": 9,
+     "name": "コスモストーム",
+     "winProbability": 0.0148
+    },
+    {
+     "number": 15,
+     "name": "タイセイレスポンス",
+     "winProbability": 0.0137
+    },
+    {
+     "number": 10,
+     "name": "オクトーバーナイン",
+     "winProbability": 0.0078
+    },
+    {
+     "number": 6,
+     "name": "シャパリュ",
+     "winProbability": 0.0069
+    },
+    {
+     "number": 13,
+     "name": "エイブラムス",
+     "winProbability": 0.005
+    }
+   ],
+   "honsen": {
+    "number": 3,
+    "name": "オンザムービー",
+    "mark": "◎",
+    "winProbability": 0.2437
+   },
+   "selected": [
+    {
+     "number": 1,
+     "name": "ヴァンドーム",
+     "mark": "○",
+     "winProb": 0.163,
+     "reason": "タイム指数の平均103は全馬最上位で、ベスト111もトップ級。前走2100で脚が鈍ったのは距離と厩舎も見ていて、マイルに戻る今回は追い込みが決まる条件。岩田望来騎手とのコンビも継続。"
+    },
+    {
+     "number": 12,
+     "name": "スマートスピア",
+     "mark": "△",
+     "winProb": 0.0881,
+     "reason": "前走の東京1600を勝った馬にモレイラが乗る。芝スタートの東京マイルが合うと厩舎も見ていて、昇級でも前走の競馬ができれば勝ち負け。"
+    },
+    {
+     "number": 16,
+     "name": "ジューンエオス",
+     "mark": "☆",
+     "winProb": 0.0746,
+     "reason": "指数ベスト112は全馬最上位の逃げ馬。前走も高倉騎手で2着に逃げ粘っていて、ペースが落ち着けば自分の形に持ち込んで押し切る場面がある。"
+    }
+   ]
+  }
+ ]
+}
