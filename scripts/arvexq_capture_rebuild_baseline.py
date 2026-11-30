@@ -12,7 +12,7 @@ from pathlib import Path
 def capture(root):
     files = sorted(set(root.glob('arvexq/ui/static/**/*.js')) |
                    set(root.glob('arvexq/ui/static/**/*.css')) |
-                   {root/'dist/index.html', root/'workers/api.mjs', root/'workers/web.mjs'})
+                   {root/'dist/index.html'})
     assets = {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest()
               for p in files if p.is_file()}
     routes = []

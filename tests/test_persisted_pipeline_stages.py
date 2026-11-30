@@ -41,18 +41,18 @@ class PersistedInputTests(unittest.TestCase):
     def test_verified_round_trip_accepts_same_career(self):
         self.assertEqual(verify_persisted_facts(source(), readback()), [])
 
-    def test_d1_missing_summary_is_not_a_saved_fact(self):
+    def test_missing_summary_is_not_a_saved_fact(self):
         saved = readback()
         saved["races"] = []
         self.assertIn(f"{RID}:summary-not-saved", verify_persisted_facts(source(), saved))
 
-    def test_d1_truncated_career_blocks_analysis(self):
+    def test_truncated_career_blocks_analysis(self):
         saved = readback()
         saved["details"][0]["horses"][0]["allPastRuns"].pop()
         self.assertTrue(any("allPastRuns-truncated" in x
                             for x in verify_persisted_facts(source(), saved)))
 
-    def test_d1_wrong_runner_blocks_analysis(self):
+    def test_wrong_runner_blocks_analysis(self):
         saved = readback()
         saved["details"][0]["horses"][0]["name"] = "別の馬"
         self.assertTrue(any("horse-identities-changed" in x
@@ -100,15 +100,13 @@ class PersistedInputTests(unittest.TestCase):
         self.assertIn("'--phase', 'collect'", prefetch)
         self.assertIn("'--phase', 'analyze'", prefetch)
         self.assertIn("LOCAL_PERSISTED_FACTS_VERIFIED", prefetch)
-        # Cloudflare exit (2026-11-23): the D1 facts sync stage is
-        # retired, and the rewrite publish runs on local input.
-        self.assertNotIn(
-            "Persist collected facts using the existing D1 sync pipeline",
-            prefetch)
+        # Facts are verified locally before rewrite publication.
+        self.assertNotIn("CLOUDFLARE_API_BASE", prefetch)
+        self.assertNotIn("arvexq-web-deploy.yml", prefetch)
         self.assertIn("--local-input", prefetch)
         self.assertIn("Merge emitted rewrite payload into static packs",
                       prefetch)
-        result = (ROOT / ".github/workflows/arvexq-result-repair.yml").read_text(encoding="utf-8")
+        result = (ROOT / ".github/workflows/arvexq-result-ingest.yml").read_text(encoding="utf-8")
         self.assertIn("--allow-empty-day", result)
         self.assertIn("arvexq_restore_result_day.py", result)
 

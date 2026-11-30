@@ -15,18 +15,12 @@ name: ARVEXQ Result Ingest
 #              (--readback-bundle), so save_read_back verifies what
 #              actually landed in the repo, not an API echo.
 #
-# Trigger redundancy mirrors the D1 lane on purpose: GitHub's schedule
-# alone starved this lane for hours on degraded days (2026-11-16/17),
+# Trigger redundancy is intentional: GitHub's schedule alone starved
+# this lane for hours on degraded days (2026-11-16/17),
 # so the VM heartbeat push and the upstream lanes' completions also
 # serve as attempts.  The concurrency group serializes everything.
 #
-# Cutover: this lane is introduced alongside the D1 lane.  While both
-# run, both write the same results (this lane to the packs, the D1 lane
-# to D1, and the sync lane still carries D1 results into the packs);
-# the merge is per-race and result content is identical, so the two
-# writers cannot corrupt each other.  The D1 lane's triggers are
-# disabled only after this lane has been observed green end-to-end
-# (see the exit checklist in the migration MANIFEST).
+# This is the active result lane; results are published to the static packs.
 
 "on":
   workflow_dispatch:
@@ -133,7 +127,7 @@ jobs:
           # The packs are not the source of truth for the official race
           # schedule either: restore race IDs from the canonical
           # racecard archive if the pack day is empty (same fallback
-          # the D1 lane used).
+          # the predecessor lane used).
           python scripts/arvexq_restore_result_day.py \
             --bundle bundle.json --date "$SYNC_DATE" --report result-day-index.json
           RACES=$(jq '.races // [] | length' bundle.json)

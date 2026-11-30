@@ -1,14 +1,10 @@
 /* Volatility risk label （堅／普／荒）, computed in the browser from the
-   stored full race detail. Client-side port of workers/api_risk_label.mjs
-   (the API read-time overlay cannot be deployed: the API deploy workflow's
-   source guard rejects the current production bundle), so the label is
-   produced here instead and served through the normal Web Deploy path.
-   Display-only: stored payloads are never rewritten.
+   stored full race detail. The client computes this display-only value
+   from the validated risk model; stored payloads are never rewritten.
 
    Method (validated 2026-11-16, volatility-risk-20261116): five pre-race
-   components, each mapped through a fixed per-segment ECDF table (the same
-   constants as workers/api_risk_label_constants.mjs, built from the
-   validation corpus), averaged into a risk score in [0,1]. Bands are the
+   components, each mapped through a fixed per-segment ECDF table built
+   from the validation corpus, averaged into a risk score in [0,1]. Bands are the
    validation's pre-fixed absolute bands: score < 1/3 -> 堅, < 2/3 -> 普,
    otherwise 荒.
      ent_model          normalized entropy of the forecast win probabilities
@@ -163,8 +159,7 @@
     };
   }
 
-  // arvexqFullPayload envelope restore: port of restoreBytes in
-  // workers/api_full_snapshot.mjs (gzip + size/SHA-256 verification).
+  // Restore the compressed full-payload envelope with size/hash checks.
   var FULL_KEY='arvexqFullPayload',FULL_VERSION='arvexq-full-payload-v1';
   var RISK_LABEL_MAX_RESTORE_BYTES=4000000;
   function restoreBytes(envelope){
@@ -209,7 +204,7 @@
   var RISK_LABEL_GAP_VERSION='arvexq-risk-label-gap-v1';
 
   // Why a forecast-bearing race has NO label: a display diagnostic, never
-  // an estimate (port of riskLabelGap in workers/api_risk_label.mjs).
+  // an estimate derived from the same risk components.
   // Returns null when the race has no issued forecast to judge (no
   // unifiedForecast / roster / segment — those races are simply
   // unforecast) and null when a label IS computable. Otherwise returns

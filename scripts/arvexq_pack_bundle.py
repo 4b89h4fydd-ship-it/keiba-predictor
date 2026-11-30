@@ -2,27 +2,19 @@
 # -*- coding: utf-8 -*-
 """Assemble a lane day bundle from the committed static API packs.
 
-Cloudflare-exit counterpart of scripts/arvexq_fetch_d1_bundle.py: same
-output contract ({date, races, details} plus the day body's own fields)
-and the same report shape, but the source is the in-repo static pack
-tree (arvexq/ui/static/api-static) instead of the D1-backed Worker API.
+The source is the in-repo static pack tree
+(arvexq/ui/static/api-static); output contains the day and race details
+available in those packs.
 
 The packs are built from the very payloads the lanes produce, so a day
 that the lanes have published is fully reconstructible from the repo:
-  day/<date>.json   -> races (the /api/day?details=0 summary rows)
-  race/<race_id>.json -> detail (the /api/race body"s "detail" member)
+  day/<date>.json   -> race summaries
+  race/<race_id>.json -> race details
 
-Known, deliberate delta vs the D1 read: pack details have the
-``massFeatureSnapshot`` field stripped (the pack builder mirrors the
-public display view, which strips it server-side too).  Consumers of
-this bundle (result repair, live sync) merge volatile/result fields
-into the base and never republish the snapshot field, so nothing the
-packs themselves carry is lost.
-
-Retired Banei (Obihiro) summaries are excluded on this path too, with
-the same rule as the D1 fetcher.  Nothing is invented: a race whose
-pack file is absent or malformed is reported as a missing detail, and
-the caller decides (via --allow-missing-details) whether that is fatal.
+Retired Banei (Obihiro) summaries are excluded. Nothing is invented:
+a race whose pack file is absent or malformed is reported as a missing
+detail, and the caller decides (via --allow-missing-details) whether
+that is fatal.
 """
 from __future__ import annotations
 
@@ -115,7 +107,7 @@ def main() -> int:
     p.add_argument("--allow-missing-details", action="store_true")
     p.add_argument("--allow-empty-day", action="store_true",
                    help="Accept an explicitly empty day (no day pack yet) "
-                        "for cold-start publication, mirroring the D1 fetcher")
+                        "for cold-start publication from static packs")
     args = p.parse_args()
 
     packs_dir = Path(args.packs)

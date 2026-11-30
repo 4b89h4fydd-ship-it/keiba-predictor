@@ -69,7 +69,7 @@ class JraMarginRoundtrip(unittest.TestCase):
         again({'name':'対象馬','recentRaces':out['allPastRuns']+[rows[2]]},{'date':'2026-10-12'},5)
         self.assertEqual(resolve_mock.call_count,1)
 
-    def test_d1_visible_rows_and_lossless_archive_keep_seconds_and_proof(self):
+    def test_visible_rows_and_lossless_archive_keep_seconds_and_proof(self):
         run={'date':'2026-09-01','track':'東京','finish':1,'fieldSize':10,
              'timeBehindWinner':0.0,'marginText':'','marginEvidenceSource':'JRA official',
              'marginEvidence':{'horseName':'対象馬','winnerTimeSeconds':95.1,'horseTimeSeconds':95.1}}

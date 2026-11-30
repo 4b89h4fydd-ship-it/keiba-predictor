@@ -92,4 +92,4 @@ jobs:
           git commit -m "data: publish verified per-race purchase records ${{ steps.day.outputs.date }}"
           git pull --rebase origin main
           git push origin HEAD:main
-          gh workflow run arvexq-web-deploy.yml --ref main
+          gh workflow run arvexq-pages.yml --ref main

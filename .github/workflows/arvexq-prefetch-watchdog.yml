@@ -40,8 +40,6 @@ name: ARVEXQ Same-Day Prefetch Watchdog
       - scripts/arvexq_prefetch.py
       - scripts/arvexq_morning_picks.js
       - scripts/arvexq_merge_morning_output.py
-      - scripts/arvexq_sync_batches.py
-      - scripts/arvexq_fetch_d1_bundle.py
       - scripts/arvexq_protect_sync.py
       - scripts/arvexq_select_prefetch_repairs.py
       - scripts/arvexq_verify_persisted_inputs.py

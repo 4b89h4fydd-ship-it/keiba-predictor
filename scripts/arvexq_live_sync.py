@@ -2,10 +2,9 @@
 # -*- coding: utf-8 -*-
 """ARVEXQ lightweight live-sync lane.
 
-FULL PREFETCH owns stable card/analysis data. RESULT REPAIR owns long-tail
-result misses. LIVE SYNC reads the rich stored detail as its merge base
-(the D1 API, or the committed static packs when ARVEXQ_BASE_DETAIL_DIR
-is set — Cloudflare exit) and changes volatile fields only. Prediction is recomputed only before post time and only
+FULL PREFETCH owns stable card/analysis data. RESULT INGEST owns long-tail
+result misses. LIVE SYNC reads the rich stored detail from committed static
+packs and changes volatile fields only. Prediction is recomputed only before post time and only
 when an analysis-relevant live input (body weight/scratch/weather/going) changed.
 """
 from __future__ import annotations
@@ -17,8 +16,6 @@ import os
 import re
 import sys
 import time
-import urllib.parse
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -37,14 +34,9 @@ from arvexq.infra.live_delta_guard import requires_full_write
 from arvexq.prediction.prerace_archive import post_at
 
 JST = timezone(timedelta(hours=9))
-D1_BASE = os.getenv("CLOUDFLARE_API_BASE", "https://kraiz-api.4b89h4fydd.workers.dev").rstrip("/")
-# Cloudflare exit (2026-11-23): when ARVEXQ_BASE_DETAIL_DIR points at a
-# static pack tree, the merge-base detail is read from the committed
-# packs (<dir>/race/<race_id>.json, whose "detail" member is the pack
-# equivalent of the API race body) and the Worker API is never called.
-# The converted sync workflow sets it; leaving it unset preserves the
-# legacy D1 behaviour for the not-yet-converted lane.
-BASE_DETAIL_DIR = os.getenv("ARVEXQ_BASE_DETAIL_DIR", "").strip()
+BASE_DETAIL_DIR = os.getenv(
+    "ARVEXQ_BASE_DETAIL_DIR", "arvexq/ui/static/api-static"
+).strip()
 LIVE_HORSE_FIELDS = (
     "winOdds", "popularity", "bodyWeight", "bodyWeightChange",
     "status", "scratched", "oddsSource", "oddsForecast",
@@ -100,24 +92,8 @@ def _fetch_pack_detail(rid: str) -> dict[str, Any] | None:
     return detail if isinstance(detail, dict) and str(detail.get("id") or "") == rid else None
 
 
-def fetch_d1_detail(rid: str) -> dict[str, Any] | None:
-    if BASE_DETAIL_DIR:
-        return _fetch_pack_detail(rid)
-    url = f"{D1_BASE}/api/race/{urllib.parse.quote(rid, safe='')}?t={int(time.time())}"
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "ARVEXQ-LiveSync/1"})
-        with urllib.request.urlopen(req, timeout=8) as res:
-            body = json.loads(res.read().decode("utf-8"))
-        detail = body.get("detail") if isinstance(body, dict) else None
-        # Race binding: the detail is fetched BY rid, but the caller
-        # stores it under rid and merges it as that race's base. Accept
-        # it only when the payload's own id is the requested race —
-        # anything else falls into the audited missing-base path
-        # instead of blending another race's content into this one.
-        return detail if isinstance(detail, dict) and str(detail.get("id") or "") == rid else None
-    except Exception as exc:
-        print("D1_BASE_FETCH_ERROR", rid, type(exc).__name__, exc)
-        return None
+def fetch_base_detail(rid: str) -> dict[str, Any] | None:
+    return _fetch_pack_detail(rid)
 
 
 def _merge_horses(base: list[Any], fresh: list[Any]) -> list[dict[str, Any]]:
@@ -339,7 +315,7 @@ MAX_LIVE_TARGETS = 30
 # odds already standing upstream). Any stored v9b forecast still
 # carrying blendApplied=false is therefore an explicit sync target
 # on every run while its post is more than 60 minutes away, whatever
-# the sweep window says. The D1 detail probes this costs are capped
+# the sweep window says. The detail probes this costs are capped
 # per run, nearest post first (nearest guard deadline first).
 BLEND_REPAIR_MIN_LEAD_MIN = 60
 MAX_BLEND_REPAIR_PROBES = 16
@@ -810,7 +786,7 @@ def refresh_one(
     # All official result/payout source polling belongs to
     # scripts/arvexq_result_repair.py. Realtime Sync only merges market,
     # official scratches and pre-post environment/diagnosis deltas. Existing
-    # result fields in its D1 base are preserved by merge_live(), not refetched.
+    # result fields in its stored base are preserved by merge_live(), not refetched.
     analysis_changed = bool(env_analysis_changed or market_analysis_changed)
     merged = merge_live(base, fresh or snapshot(rid), market, analysis_changed)
     if merged and pre_post and official_condition:
@@ -871,10 +847,10 @@ def main() -> int:
             targets.append(rid)
 
     base_by_id: dict[str, dict[str, Any]] = dict(bundled_by_id)
-    missing_for_d1 = [rid for rid in targets if rid not in base_by_id]
-    if missing_for_d1:
-        with ThreadPoolExecutor(max_workers=min(8, len(missing_for_d1))) as ex:
-            futures = {ex.submit(fetch_d1_detail, rid): rid for rid in missing_for_d1}
+    missing_base = [rid for rid in targets if rid not in base_by_id]
+    if missing_base:
+        with ThreadPoolExecutor(max_workers=min(8, len(missing_base))) as ex:
+            futures = {ex.submit(fetch_base_detail, rid): rid for rid in missing_base}
             for fut in as_completed(futures):
                 rid = futures[fut]
                 try:
@@ -901,7 +877,7 @@ def main() -> int:
     if probe_rows:
         with ThreadPoolExecutor(max_workers=min(8, len(probe_rows))) as ex:
             futures = {
-                ex.submit(fetch_d1_detail, str(r.get("id") or "")): str(r.get("id") or "")
+                ex.submit(fetch_base_detail, str(r.get("id") or "")): str(r.get("id") or "")
                 for r in probe_rows
             }
             for fut in as_completed(futures):
@@ -938,7 +914,7 @@ def main() -> int:
     if env_probe_rows:
         with ThreadPoolExecutor(max_workers=min(8, len(env_probe_rows))) as ex:
             futures = {
-                ex.submit(fetch_d1_detail, str(r.get("id") or "")): str(r.get("id") or "")
+                ex.submit(fetch_base_detail, str(r.get("id") or "")): str(r.get("id") or "")
                 for r in env_probe_rows
             }
             for fut in as_completed(futures):
@@ -978,7 +954,7 @@ def main() -> int:
     if weight_probe_rows:
         with ThreadPoolExecutor(max_workers=min(8, len(weight_probe_rows))) as ex:
             futures = {
-                ex.submit(fetch_d1_detail, str(r.get("id") or "")): str(r.get("id") or "")
+                ex.submit(fetch_base_detail, str(r.get("id") or "")): str(r.get("id") or "")
                 for r in weight_probe_rows
             }
             for fut in as_completed(futures):
@@ -1017,7 +993,7 @@ def main() -> int:
     if odds_probe_rows:
         with ThreadPoolExecutor(max_workers=min(8, len(odds_probe_rows))) as ex:
             futures = {
-                ex.submit(fetch_d1_detail, str(r.get("id") or "")): str(r.get("id") or "")
+                ex.submit(fetch_base_detail, str(r.get("id") or "")): str(r.get("id") or "")
                 for r in odds_probe_rows
             }
             for fut in as_completed(futures):
@@ -1036,7 +1012,7 @@ def main() -> int:
     if odds_repair:
         print("ODDS_REPAIR_TARGETS", len(odds_repair), ",".join(odds_repair))
 
-    # Seed the rich D1 payload into local RaceDB before any live collector runs.
+    # Seed the stored detail into local RaceDB before any live collector runs.
     for rid in targets:
         seed_prepared_base(rid, base_by_id.get(rid))
 
@@ -1091,7 +1067,7 @@ def main() -> int:
                         details.append(d)
                     else:
                         # odds_current holds the live ticks; repeatedly replacing
-                        # a multi-MB D1 detail with the same persistent data is
+                        # a multi-MB stored detail with the same persistent data is
                         # wasteful and can exhaust the account database.
                         skipped_odds_only.append(rid)
                         print("LIVE_DETAIL_UNCHANGED_ODDS_ONLY", rid)
@@ -1104,7 +1080,7 @@ def main() -> int:
         "details": details,
         "odds_current": odds_current,
         "meta": {
-            "source": "github-actions-live-delta-v4-d1-hash",
+            "source": "github-actions-live-delta-v4-static-pack",
             "sync_date": bundle.get("date") or now.strftime("%Y-%m-%d"),
             "live_delta": True,
             "full_card_lane": False,
@@ -1112,7 +1088,7 @@ def main() -> int:
             "detail_update_count": len(details),
             "unchanged_detail_not_rewritten_count": len(skipped_odds_only),
             "thin_detail_skipped_count": len(skipped_thin),
-            "missing_d1_base_count": len(missing_base),
+            "missing_base_count": len(missing_base),
             "reanalyzed_count": len(reanalyzed),
             "weight_repair_target_count": len(weight_repair),
             "odds_repair_target_count": len(odds_repair),
@@ -1134,7 +1110,7 @@ def main() -> int:
         "weight_repair_targets": sorted(weight_repair_set),
         "odds_repair_targets": sorted(odds_repair_set),
         "unchanged_detail_not_rewritten": sorted(skipped_odds_only),
-        "missing_d1_base": sorted(missing_base),
+        "missing_base": sorted(missing_base),
         "errors": errors,
         "official_cancellations": {rid: {str(no): status for no, status in horses.items()}
                                    for rid, horses in official_changes.items() if rid in valid_ids},
@@ -1149,7 +1125,7 @@ def main() -> int:
         "details=", len(details),
         "reanalyzed=", len(reanalyzed),
         "thinSkipped=", len(skipped_thin),
-        "missingD1Base=", len(missing_base),
+        "missingBase=", len(missing_base),
         "oddsRows=", len(odds_current),
         "errors=", len(errors),
     )

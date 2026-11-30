@@ -10,9 +10,9 @@
 
 - **ARVEXQ**：競馬予想システム。対象は中央（JRA）と地方（NAR）で、障害競走も含みます。
 - **帯広ばんえいは全経路で除外**します（例外なし）。
-- 本番Web： https://kraizweb1.4b89h4fydd.workers.dev/
-- 本番API： https://kraiz-api.4b89h4fydd.workers.dev
-- GitHub： `4b89h4fydd-ship-it/keiba-predictor`（GitHub Actions、Cloudflare D1／Workers、MotherDuck `my_db.arvexq_analytics` を含む）
+- 本番Web： https://4b89h4fydd-ship-it.github.io/keiba-predictor/
+- 公開データ：GitHub Pages 上の静的 API パック
+- GitHub： `4b89h4fydd-ship-it/keiba-predictor`（GitHub Actions、GitHub Pages、MotherDuck `my_db.arvexq_analytics` を含む）
 
 ## 3. 現在の本番構成
 
@@ -36,7 +36,7 @@
 
 ## 5. 既知の問題・制約
 
-- **API デプロイが止まっている**：`arvexq-api-storage-deploy.yml` はソースガード（本番バンドルのハッシュが許可リスト外）が原因で 2026-10-26 以降の push 実行が全て失敗しています。このため `workers/` 配下の変更は通常の push では本番APIに反映できません（PR #537 の表示オーバーレイも未反映のまま。大井1R の詳細は要約に晴・重があっても「不明」を返します）。API 側を変える場合は、この件を先に解決してください。Web アプリ側のデプロイは正常です。
+- **公開データの配信**：D1／Workers API は廃止済みです。予想・結果データは静的 API パックとして生成され、GitHub Pages から配信されます。デプロイは `.github/workflows/arvexq-pages.yml` が担当します。
 - **全頭初出走レースは予想を生成できない**：現行エンジンは過去走（evidence）のある馬だけをスコア対象とし、対象が3頭未満のレースは予想なしになります（2026-11-16 は大井2・3・4Rが該当）。直すには初出走ハンドリングの設計変更が必要で、未実施です。
 - **Elo の被覆が浅い**：本番チェーンの種系列は 2026-11-01 開始で、被覆は中央で実質ゼロ〜数%、地方も2〜4割程度にとどまる日があります。履歴コーパスからの再生シードはアンカー検証で不合格（誤差中央値47.6、合格条件は中央値5未満）だったため、**本番の Elo は現行チェーンのみが正**です。再生シードは診断専用に並走させる方針で、本番には混ぜません。
 - 初出走馬の材料：地方は能力試験（能試）が原則ですが、南関東の能試記録は取得できず（403）、当面は材料なし扱いです。中央は調教の評価グレード（A〜D）に信号があり、時計の換算は検証不合格でした。

@@ -180,18 +180,18 @@ _TICKET_STAGE_STATUSES = (
 
 
 def _serving_form_digests(canonical):
-    """Digests of the sealed form behind an API-projection read-back.
+    """Digests of the sealed form behind a legacy API-projection read-back.
 
-    The live worker wraps every GET response in a display projection
-    (public-race.js, applied by the entry's withCors) that recursively
+    The retired API wrapped GET responses in a display projection
+    (public-race.js) that recursively
     deletes a fixed set of retired key names — including the literal
     key "tickets" — at EVERY nesting level. Inside the sealed product
     exactly one block carries that name: analysisStages.tickets, an
-    EV-status label emitted by rewrite/output/api_shape.py. The D1
-    payload retains it, but every API read-back (the publish lane's
+    EV-status label emitted by rewrite/output/api_shape.py. The source
+    payload retains it, but API read-backs (the publish lane's
     post-write verification, protect_sync's post-verify) sees the
     product without it, so no stored first publication ever re-verified
-    through the API (publish run #294, 2026-11-12: all 48 fresh
+    through the projection (publish run #294, 2026-11-12: all 48 fresh
     publications failed read-back with receipt-content-mismatch while
     the pre-post protected check passed; restoring exactly this block
     reproduced the sealed digest byte-for-byte on the stored rows).
@@ -264,7 +264,7 @@ def verified_sealed(race):
 # The 18-factor shadow sidecar is sealed with a contentSha256 of the
 # same kind as the receipt, and it crosses the same JS boundary: the
 # sync worker re-serializes every posted detail with JSON.stringify
-# (workers/api_preserved.mjs stores JSON.stringify(payloadObject)),
+# (JavaScript JSON serialization stores JSON.stringify(payloadObject)),
 # so a stored sidecar's integral floats come back as ints (68.0 -> 68)
 # and a seal computed over Python's json.dumps spelling no longer
 # re-hashes — although the stored content is value-for-value the
@@ -334,7 +334,7 @@ def _sidecar_mark_restored(unsigned, extended=False):
     master_sidecar_digests accepts BOTH restorations, so sidecars
     sealed under the five-mark rule keep verifying unchanged.
 
-    The display projection that wraps API read-backs (the worker's
+    The legacy display projection that wrapped API read-backs (the
     public-race projection and its Python mirror,
     arvexq.forecast.publication.public_race) recursively deletes
     the retired key name "mark" at EVERY nesting level — the same
@@ -342,9 +342,9 @@ def _sidecar_mark_restored(unsigned, extended=False):
     restores in _serving_form_digests. Inside the sidecar exactly
     one "mark" exists: the per-runner mark the publish lane's
     assembly always emits. Stored sidecars that ever circulated
-    through a projected read as a write seed therefore reach D1
-    with every runner's "mark" gone, while the seal was computed
-    over the builder's tree that carries it — so the float-spelling
+    through a projected read as a write seed therefore lose
+    every runner's "mark" before the seal is checked, while the
+    seal was computed over the builder's tree that carries it — so the float-spelling
     forms alone never re-hash a stored sidecar (every stored
     production sidecar checked on 2026-11-19/20/21 lacks the key).
 

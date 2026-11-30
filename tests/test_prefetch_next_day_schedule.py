@@ -91,7 +91,7 @@ class PrefetchNextDayScheduleTest(unittest.TestCase):
         guarded = (
             "Analyze only persisted local facts and prepare original marks and bets",
             "Freeze morning selected and special predictions for all races",
-            "Publish fixed morning race list as a Cloudflare static asset",
+            "Publish fixed morning race list as a static asset",
             "Preserve lossless prediction originals",
         )
         for name in guarded:
@@ -105,7 +105,7 @@ class PrefetchNextDayScheduleTest(unittest.TestCase):
         for name in (
             "Discover all officially available races",
             "Collect racecards and full careers without running predictions",
-            "Publish lightweight racecards independent of D1 capacity",
+            "Publish lightweight racecards",
             "Build persisted facts from collected local facts",
             "Publish rewrite forecasts for the persisted day (local input, GitHub-only)",
         ):
