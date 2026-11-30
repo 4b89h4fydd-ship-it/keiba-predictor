@@ -16,6 +16,16 @@ qualifies once and never again.
 The hashed payload is the record portion the lane consumes:
 field + signals for both circuits, plus feat for NAR only
 (the JRA lane never reads feat; the NAR lane does).
+
+Train-fingerprint extension (2026-11-30, later the same day):
+the stamp also carries "trainFingerprint", the fingerprint of
+the training set the lane's day model actually learned from.
+A stamp whose fingerprint differs from the current one (a
+replaced dataset.json) qualifies once, exactly like a changed
+record; a stamp with no fingerprint (every publication issued
+before fingerprinting existed) counts as differing, so it
+qualifies once and never again, because the re-issue stamps
+the current fingerprint alongside the record hash.
 """
 from __future__ import annotations
 
@@ -107,10 +117,29 @@ class RecordHashTests(TestCase):
 class UpgradeQualificationTests(TestCase):
     def test_matching_hash_does_not_qualify(self):
         rec = _record(JRA_RID, "jra")
+        probe = _jra_info(_detail(JRA_RID, "oddsfreeJra",
+                                  {"applied": True}), {JRA_RID: rec})
+        stamp = {"applied": True,
+                 "recordHash": _oddsfree_record_hash("jra", rec),
+                 "trainFingerprint": probe["trainFingerprint"]}
+        detail = _detail(JRA_RID, "oddsfreeJra", stamp)
+        self.assertIsNone(_jra_info(detail, {JRA_RID: rec}))
+
+    def test_legacy_stamp_without_fingerprint_qualifies_once(self):
+        rec = _record(JRA_RID, "jra")
         stamp = {"applied": True,
                  "recordHash": _oddsfree_record_hash("jra", rec)}
         detail = _detail(JRA_RID, "oddsfreeJra", stamp)
-        self.assertIsNone(_jra_info(detail, {JRA_RID: rec}))
+        info = _jra_info(detail, {JRA_RID: rec})
+        self.assertIsNotNone(info)
+        self.assertEqual(info["previousRecordHash"],
+                         _oddsfree_record_hash("jra", rec))
+        self.assertTrue(info["trainChanged"])
+        self.assertIsNone(info["previousTrainFingerprint"])
+        restamped = _detail(JRA_RID, "oddsfreeJra", {
+            "applied": True, "recordHash": info["recordHash"],
+            "trainFingerprint": info["trainFingerprint"]})
+        self.assertIsNone(_jra_info(restamped, {JRA_RID: rec}))
 
     def test_changed_record_qualifies_exactly_once(self):
         old_rec = _record(JRA_RID, "jra", press=8)
@@ -125,9 +154,11 @@ class UpgradeQualificationTests(TestCase):
                          _oddsfree_record_hash("jra", old_rec))
         self.assertEqual(info["recordHash"],
                          _oddsfree_record_hash("jra", new_rec))
-        # The re-issued pack stamps the new hash: no second fire.
+        # The re-issued pack stamps the new hash and the current
+        # train fingerprint: no second fire.
         restamped = _detail(JRA_RID, "oddsfreeJra", {
-            "applied": True, "recordHash": info["recordHash"]})
+            "applied": True, "recordHash": info["recordHash"],
+            "trainFingerprint": info["trainFingerprint"]})
         self.assertIsNone(_jra_info(restamped, {JRA_RID: new_rec}))
 
     def test_unrecorded_hash_qualifies_exactly_once(self):
@@ -138,7 +169,8 @@ class UpgradeQualificationTests(TestCase):
         self.assertTrue(info["recordChanged"])
         self.assertIsNone(info["previousRecordHash"])
         restamped = _detail(JRA_RID, "oddsfreeJra", {
-            "applied": True, "recordHash": info["recordHash"]})
+            "applied": True, "recordHash": info["recordHash"],
+            "trainFingerprint": info["trainFingerprint"]})
         self.assertIsNone(_jra_info(restamped, {JRA_RID: rec}))
 
     def test_no_stamp_still_qualifies_as_adoption(self):
@@ -167,7 +199,8 @@ class UpgradeQualificationTests(TestCase):
         self.assertIsNotNone(info)
         self.assertTrue(info["recordChanged"])
         restamped = _detail(NAR_RID, "oddsfreeNar", {
-            "applied": True, "recordHash": info["recordHash"]})
+            "applied": True, "recordHash": info["recordHash"],
+            "trainFingerprint": info["trainFingerprint"]})
         self.assertIsNone(_nar_info(restamped, {NAR_RID: new_rec}))
 
 
