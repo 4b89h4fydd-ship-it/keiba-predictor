@@ -1,10 +1,9 @@
-"""Banei (Obihiro) exclusion is one shared test on every route.
+"""Banei (Obihiro) exclusion is one shared test on every publication route.
 
 Before the unification, the rewrite publisher checked only the
-track string (a missing track let the race through), the D1 sync
-guard had no check at all, and the prefetch analyze stage filtered
-its rows but not its details. These tests pin the shared helper and
-the sync guard's behaviour so the weak spellings cannot return.
+track string (a missing track let the race through), and the prefetch
+analyze stage filtered its rows but not its details. These tests pin
+the shared helper so the weak spellings cannot return.
 """
 from __future__ import annotations
 
@@ -33,20 +32,6 @@ class IsBaneiTests(unittest.TestCase):
         self.assertFalse(is_banei("東京", "jra-2026-11-10-東京-11"))
         self.assertFalse(is_banei(None, None))
         self.assertFalse(is_banei("", ""))
-
-
-class SyncGuardTests(unittest.TestCase):
-    def test_guard_drops_banei_details(self):
-        from scripts.arvexq_protect_sync import guard
-
-        body = {"details": [
-            {"id": "nar-2026-11-11-帯広-01", "track": "帯広"},
-            {"id": "nar-2026-11-11-名古屋-01", "track": "名古屋"},
-            {"id": "nar-2026-11-11-帯広ば-02"},
-        ]}
-        out = guard(body, read=lambda base, rid: None, base="test://")
-        kept = [d["id"] for d in out["details"]]
-        self.assertEqual(kept, ["nar-2026-11-11-名古屋-01"])
 
 
 if __name__ == "__main__":

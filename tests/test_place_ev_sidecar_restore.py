@@ -3,7 +3,7 @@
 The place-EV upgrade is surgical like the ticket narrowings: it
 applies on top of a deep copy of the stored detail, so the
 masterAnalysis sidecar it carries is inherited from the lane's
-API read — but the public projection does not preserve the
+static-pack projection — but the projection does not preserve the
 sidecar's signed bytes, so the read copy's contentSha256 no
 longer re-hashes, and protect_detail strict-verifies any
 marker-advancing publish write.
@@ -76,11 +76,6 @@ def _place_ev_new(old_raw):
     return new
 
 
-def _export_response(stored):
-    return {"rows": [{"payload": json.dumps(stored,
-                                             ensure_ascii=False)}]}
-
-
 class PlaceEvSidecarRestoreTests(TestCase):
     def test_protect_rejects_projected_sidecar_without_restore(self):
         # The production defect, pinned: a place-EV re-issue
@@ -96,9 +91,8 @@ class PlaceEvSidecarRestoreTests(TestCase):
             protect_detail(old_raw, new)
 
     def test_restore_gate_covers_the_place_ev_kind(self):
-        # The publish loop (and the slim reissue process) restore
-        # the pristine sidecar for the kinds in this set; the
-        # place-EV kind the build produces must be one of them.
+        # The publish loop restores the pristine sidecar for these
+        # kinds; the place-EV kind the build produces must be one.
         new = _place_ev_new(_stored_with(mangled_sidecar()))
         revision = new["preparedMeta"]["rewritePublish"]["revision"]
         kind = revision.get("kind") or revision.get("reason")
@@ -108,9 +102,9 @@ class PlaceEvSidecarRestoreTests(TestCase):
         stored = _stored_with(pristine_sidecar())
         old_raw = _stored_with(mangled_sidecar())
         new = _place_ev_new(copy.deepcopy(old_raw))
-        with patch.object(pub, "_get_admin",
-                          return_value=_export_response(stored)):
-            ok, reason = _restore_pristine_sidecar(new, "token")
+        with patch.object(pub, "load_local_snapshot_detail",
+                          return_value=stored):
+            ok, reason = _restore_pristine_sidecar(new)
             self.assertTrue(ok, reason)
         self.assertEqual(new["masterAnalysis"], pristine_sidecar())
         protect_detail = pub._load_protect()
@@ -120,8 +114,8 @@ class PlaceEvSidecarRestoreTests(TestCase):
         plan = final["unifiedForecast"]["ticketPlan"]
         self.assertIn("placeExpectedValues", plan)
 
-    def test_missing_token_fails_closed(self):
+    def test_missing_local_snapshot_fails_closed(self):
         new = _place_ev_new(_stored_with(mangled_sidecar()))
-        ok, reason = _restore_pristine_sidecar(new, None)
+        ok, reason = _restore_pristine_sidecar(new)
         self.assertFalse(ok)
-        self.assertEqual(reason, "no-token")
+        self.assertEqual(reason, "local-snapshot-not-found")

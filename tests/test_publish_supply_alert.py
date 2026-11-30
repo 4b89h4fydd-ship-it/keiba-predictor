@@ -25,7 +25,6 @@ import io
 import json
 import os
 import tempfile
-import urllib.parse
 from contextlib import redirect_stdout
 from datetime import datetime
 from pathlib import Path
@@ -118,19 +117,13 @@ EXTRAS = {RACE_ID: {"segment": "nar",
 
 
 def run_publish(details: dict, extras: dict, predict=None):
-    """publish_date (dry-run) over a fake API serving ``details``.
+    """publish_date (dry-run) over local inputs serving ``details``.
 
     Returns (counts, stdout, cwd) with the alert file, if any, left
     in the returned temp directory for inspection.
     """
     summaries = [{"race_id": rid, "id": rid, "track": "高知"}
                  for rid in details]
-
-    def fake_get(url: str):
-        if url.startswith("/api/races"):
-            return {"races": summaries}
-        rid = urllib.parse.unquote(url.rsplit("/", 1)[-1])
-        return {"detail": details[rid]}
 
     # No-fallback (2026-11-30): a fresh NAR publish on a
     # post-cutover date reaches the odds-free materials lane, and
@@ -148,13 +141,16 @@ def run_publish(details: dict, extras: dict, predict=None):
     if predict is None:
         predict = oddsfree_applied
     tmp = tempfile.TemporaryDirectory()
+    local_input = {
+        "summaries": summaries,
+        "facts_by_id": details,
+        "packs_dir": Path(tmp.name) / "packs",
+    }
     stdout = io.StringIO()
     cwd = os.getcwd()
     os.chdir(tmp.name)
     try:
-        with patch("scripts.arvexq_rewrite_publish._get",
-                   side_effect=fake_get), \
-                patch("scripts.arvexq_rewrite_publish._load_protect",
+        with patch("scripts.arvexq_rewrite_publish._load_protect",
                       return_value=lambda old, new: new), \
                 patch("scripts.arvexq_rewrite_publish._load_v8_extras",
                       return_value=extras), \
@@ -163,7 +159,7 @@ def run_publish(details: dict, extras: dict, predict=None):
                 patch("scripts.arvexq_rewrite_publish.datetime",
                       _FixedDateTime), \
                 redirect_stdout(stdout):
-            counts = publish_date(DATE, None, True)
+            counts = publish_date(DATE, True, local_input)
     finally:
         os.chdir(cwd)
     return counts, stdout.getvalue(), tmp
@@ -400,23 +396,22 @@ class PublishOrderTests(TestCase):
              "start_time": "10:00"},
         ]
 
-        def fake_get(url: str):
-            if url.startswith("/api/races"):
-                return {"races": summaries}
-            rid = urllib.parse.unquote(url.rsplit("/", 1)[-1])
-            return {"detail": details[rid]}
-
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        local_input = {
+            "summaries": summaries,
+            "facts_by_id": details,
+            "packs_dir": Path(tmp.name) / "packs",
+        }
         stdout = io.StringIO()
-        with patch("scripts.arvexq_rewrite_publish._get",
-                   side_effect=fake_get), \
-                patch("scripts.arvexq_rewrite_publish._load_protect",
+        with patch("scripts.arvexq_rewrite_publish._load_protect",
                       return_value=lambda old, new: new), \
                 patch("scripts.arvexq_rewrite_publish._load_v8_extras",
                       return_value={}), \
                 patch("scripts.arvexq_rewrite_publish.datetime",
                       _FixedDateTime), \
                 redirect_stdout(stdout):
-            counts = publish_date(DATE, None, True)
+            counts = publish_date(DATE, True, local_input)
         out = stdout.getvalue()
         self.assertEqual(counts["frozen"], 2)
         self.assertLess(out.index(f"FREEZE {early}"),

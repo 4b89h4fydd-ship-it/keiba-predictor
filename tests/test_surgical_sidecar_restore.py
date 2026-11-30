@@ -2,7 +2,7 @@
 
 A surgical ticket re-issue (ticket-r24-upgrade / ticket-pool4-
 upgrade) inherits the stored publication's masterAnalysis
-sidecar from the lane's API read — but the public projection
+sidecar from the static-pack projection — but the projection
 does not preserve the sidecar's signed bytes, so the read
 copy's contentSha256 no longer re-hashes, and protect_detail
 strict-verifies any marker-advancing publish write: every
@@ -11,13 +11,12 @@ rejected with "masterAnalysis signature or capture mismatch"
 (first hit in production by the slim reissue run 43188158434,
 2026-11-12, after PR #528).
 
-_restore_pristine_sidecar fetches the D1 row verbatim through
-the authenticated snapshot export and adopts its sidecar only
-when the identity chains to the write (version + capturedAt,
-stored receipt == the revision's previousReceiptSha256, and
-the stored digest itself verifies). protect_detail is NOT
-weakened: with the pristine bytes restored, its strict
-verification passes on the merits.
+_restore_pristine_sidecar reads the lane's sealed local snapshot
+and adopts its sidecar only when the identity chains to the write
+(version + capturedAt, stored receipt == the revision's
+previousReceiptSha256, and the stored digest itself verifies).
+protect_detail is NOT weakened: with the pristine bytes restored,
+its strict verification passes on the merits.
 """
 import copy
 import json
@@ -73,11 +72,6 @@ def _surgical_new(old_raw):
     return new
 
 
-def _export_response(stored):
-    return {"rows": [{"payload": json.dumps(stored,
-                                             ensure_ascii=False)}]}
-
-
 class RestorePristineSidecarTests(TestCase):
     def test_protect_rejects_projected_sidecar_without_restore(self):
         # The production defect, pinned: a surgical re-issue
@@ -92,9 +86,9 @@ class RestorePristineSidecarTests(TestCase):
         stored = _stored_with(pristine_sidecar())
         old_raw = _stored_with(mangled_sidecar())
         new = _surgical_new(copy.deepcopy(old_raw))
-        with patch.object(pub, "_get_admin",
-                          return_value=_export_response(stored)):
-            ok, reason = _restore_pristine_sidecar(new, "token")
+        with patch.object(pub, "load_local_snapshot_detail",
+                          return_value=stored):
+            ok, reason = _restore_pristine_sidecar(new)
             self.assertTrue(ok, reason)
         self.assertEqual(new["masterAnalysis"], pristine_sidecar())
         protect_detail = pub._load_protect()
@@ -107,21 +101,21 @@ class RestorePristineSidecarTests(TestCase):
 
     def test_no_sidecar_is_trivially_fine(self):
         ok, _reason = _restore_pristine_sidecar(
-            {"id": "nar-2026-11-12-川崎-11"}, None)
+            {"id": "nar-2026-11-12-川崎-11"})
         self.assertTrue(ok)
 
-    def test_missing_token_fails_closed(self):
+    def test_missing_local_snapshot_fails_closed(self):
         new = _surgical_new(_stored_with(mangled_sidecar()))
-        ok, reason = _restore_pristine_sidecar(new, None)
+        ok, reason = _restore_pristine_sidecar(new)
         self.assertFalse(ok)
-        self.assertEqual(reason, "no-token")
+        self.assertEqual(reason, "local-snapshot-not-found")
 
     def test_stored_digest_must_verify(self):
         stored = _stored_with(mangled_sidecar())
         new = _surgical_new(_stored_with(mangled_sidecar()))
-        with patch.object(pub, "_get_admin",
-                          return_value=_export_response(stored)):
-            ok, reason = _restore_pristine_sidecar(new, "token")
+        with patch.object(pub, "load_local_snapshot_detail",
+                          return_value=stored):
+            ok, reason = _restore_pristine_sidecar(new)
         self.assertFalse(ok)
         self.assertEqual(reason, "stored-digest-mismatch")
 
@@ -135,9 +129,9 @@ class RestorePristineSidecarTests(TestCase):
             sort_keys=True, separators=(",", ":"),
             ensure_ascii=False).encode("utf-8")).hexdigest()
         new = _surgical_new(_stored_with(mangled_sidecar()))
-        with patch.object(pub, "_get_admin",
-                          return_value=_export_response(stored)):
-            ok, reason = _restore_pristine_sidecar(new, "token")
+        with patch.object(pub, "load_local_snapshot_detail",
+                          return_value=stored):
+            ok, reason = _restore_pristine_sidecar(new)
         self.assertFalse(ok)
         self.assertEqual(reason, "captured-at-mismatch")
 
@@ -145,16 +139,16 @@ class RestorePristineSidecarTests(TestCase):
         stored = _stored_with(pristine_sidecar())
         stored["preparedMeta"]["rewritePublish"]["receiptSha256"] = "f" * 64
         new = _surgical_new(_stored_with(mangled_sidecar()))
-        with patch.object(pub, "_get_admin",
-                          return_value=_export_response(stored)):
-            ok, reason = _restore_pristine_sidecar(new, "token")
+        with patch.object(pub, "load_local_snapshot_detail",
+                          return_value=stored):
+            ok, reason = _restore_pristine_sidecar(new)
         self.assertFalse(ok)
         self.assertEqual(reason, "receipt-chain-mismatch")
 
-    def test_export_failure_fails_closed(self):
+    def test_local_snapshot_read_failure_fails_closed(self):
         new = _surgical_new(_stored_with(mangled_sidecar()))
-        with patch.object(pub, "_get_admin",
+        with patch.object(pub, "load_local_snapshot_detail",
                           side_effect=RuntimeError("boom")):
-            ok, reason = _restore_pristine_sidecar(new, "token")
+            ok, reason = _restore_pristine_sidecar(new)
         self.assertFalse(ok)
-        self.assertTrue(reason.startswith("export-fetch"), reason)
+        self.assertIn("boom", reason)

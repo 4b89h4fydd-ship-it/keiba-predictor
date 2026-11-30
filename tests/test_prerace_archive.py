@@ -84,45 +84,16 @@ class ServerSealTests(unittest.TestCase):
 
 
 
-    def test_seal_guard_can_insert_new_race_only_with_verified_day(self):
-        import io
-        import json
-        import urllib.error
-        from unittest.mock import patch
-        from scripts.arvexq_protect_sync import fetch_current
-
-        def from_remote(req, timeout=25):
-            url = str(req.full_url)
-            if "/api/race/" in url:
-                raise urllib.error.HTTPError(url, 404, "race not found", {}, None)
-            if "/api/day?" in url:
-                return io.BytesIO(json.dumps({
-                    "date": "2026-10-09", "races": [],
-                }).encode())
-            raise AssertionError("unexpected endpoint " + url)
-
-        with patch("urllib.request.urlopen", side_effect=from_remote):
-            self.assertIsNone(fetch_current("https://unit.test", "nar-2026-10-09-大井-01"))
-
-        def invalid_remote(req, timeout=25):
-            if "/api/race/" in str(req.full_url):
-                raise urllib.error.HTTPError(str(req.full_url), 404, "not found", {}, None)
-            return io.BytesIO(json.dumps({"date": "2026-10-09", "races": None}).encode())
-
-        with patch("urllib.request.urlopen", side_effect=invalid_remote):
-            with self.assertRaisesRegex(RuntimeError, "cannot be confirmed"):
-                fetch_current("https://unit.test", "nar-2026-10-09-大井-01")
-
-    def test_sync_guard_never_erases_server_lock(self):
-        from scripts.arvexq_protect_sync import guard
+    def test_protect_detail_never_erases_server_lock(self):
+        from scripts.arvexq_protect_sync import protect_detail
         d = seal_detail(self.d, forecast(self.d, self.now), self.now)
         update = deepcopy(d)
         update.pop("preRacePrediction")
         update["result"] = {"status": "確定"}
-        protected = guard({"details": [update]}, base="test",
-                          read=lambda base, rid: deepcopy(d))
-        self.assertEqual(protected["details"][0]["preRacePrediction"],d["preRacePrediction"])
-        self.assertEqual(protected["details"][0]["result"]["status"],"確定")
+        protected = protect_detail(deepcopy(d), update)
+        self.assertEqual(protected["preRacePrediction"],
+                         d["preRacePrediction"])
+        self.assertEqual(protected["result"]["status"], "確定")
 
     def test_retired_server_betting_capture_is_disabled(self):
         from pathlib import Path
@@ -147,18 +118,6 @@ class ServerSealTests(unittest.TestCase):
         self.assertTrue(a["ticketsHit"])
         self.assertEqual(a["markedPodiumCount"],3)
 
-
-
-    def test_post_sync_detects_race_condition_erasure(self):
-        from scripts.arvexq_protect_sync import verify_published
-        original = seal_detail(self.d,forecast(self.d,self.now),self.now)
-        good = lambda base,rid: deepcopy(original)
-        self.assertEqual(verify_published({"details":[original]},base="test",read=good),
-                         [self.d["id"]])
-        bad = lambda base,rid: {"id":self.d["id"],"date":self.d["date"],
-                                "startTime":self.d["startTime"]}
-        with self.assertRaisesRegex(RuntimeError,"POST_VERIFY_MISMATCH"):
-            verify_published({"details":[original]},base="test",read=bad)
 
 
     def test_cross_race_id_is_rejected(self):

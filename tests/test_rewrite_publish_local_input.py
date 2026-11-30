@@ -1,9 +1,9 @@
-"""Local input mode for the rewrite publish lane (GitHub-only).
+"""Local input for the rewrite publish lane.
 
 With --local-input the lane reads its stored state from the
 collection lane's day file (fresh facts) plus the committed static
-packs (prior published state) instead of the D1-backed API, and
-posts nothing.  The stored detail the build consumes is the same
+packs (prior published state), and emits a static-pack payload. The
+stored detail the build consumes is the same
 merge the retired D1 facts sync produced server-side:
 protect_detail(prior pack detail, fresh facts detail).
 

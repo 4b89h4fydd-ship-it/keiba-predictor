@@ -1,7 +1,7 @@
 name: arvexq-rewrite-publish
 
-# Sole forecast producer: publishes the rewrite engine's forecasts into
-# production race details (see scripts/arvexq_rewrite_publish.py).
+# Sole forecast producer: builds rewrite-engine forecast payloads for
+# the static API packs (see scripts/arvexq_rewrite_publish.py).
 # Replaces the retired unified-preoff and prerace-freeze lanes.
 
 on:
