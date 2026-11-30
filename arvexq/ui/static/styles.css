@@ -9,7 +9,16 @@ body{background:#ffffff;color:#222222;font-family:-apple-system,BlinkMacSystemFo
 #app{max-width:640px;margin:0 auto;padding:12px}
 .boot{padding:24px 0;color:#666666}
 h1.app-title{font-size:18px;margin:4px 0 12px}
-h2.section-title{font-size:15px;margin:20px 0 8px;padding-bottom:4px;border-bottom:2px solid #222222}
+h2.section-title{font-size:17px;margin:22px 0 8px;padding:8px 10px;border-bottom:3px solid #222222;border-radius:4px}
+/* Circuit colour coding on the home screen: central (JRA) is
+   green, local (NAR) is orange.  The base stays white; colour
+   sits on the section band, the venue rows' left edge and the
+   jushoshiki tags (WIN5 = central product, triple = local). */
+h2.section-title.circuit-jra{background:#e8f5ec;border-bottom-color:#00803c;color:#00592a}
+h2.section-title.circuit-nar{background:#fdf0e2;border-bottom-color:#e05f00;color:#8f3d00}
+ul.pick-list.venue-list a{border-left:5px solid #cccccc;padding:14px 8px;font-size:17px}
+ul.pick-list.venue-list.circuit-jra a{border-left-color:#00803c}
+ul.pick-list.venue-list.circuit-nar a{border-left-color:#e05f00}
 h2.race-title{font-size:16px;margin:4px 0 12px}
 p.message{padding:24px 0;color:#666666}
 a.back{display:inline-block;margin:0 0 12px;color:#222222;text-decoration:none;font-size:14px}
@@ -47,14 +56,21 @@ table.racecard td.waku5{background:#ffd800;color:#000000}
 table.racecard td.waku6{background:#009944;color:#ffffff}
 table.racecard td.waku7{background:#f39800;color:#000000}
 table.racecard td.waku8{background:#f5a3b7;color:#000000}
-/* Jushoshiki (WIN5 / triple-umantan): home tags in the app's tag
-   treatment (white, thin border, dark text) leading to a race list
+/* Jushoshiki (WIN5 / triple-umantan): home tags as two large
+   side-by-side buttons (full-width pair, 60px tall, bold) so
+   they are easy to tap and cannot be confused with each other;
+   each carries its circuit colour (WIN5 green, triple orange)
+   on a pale tint over the white base.  They lead to a race list
    in the pick-list treatment above.  Under each race, the curated
    selections (low win probability, judged able to win) with their
    reasons. */
-.jushoshiki-tags{display:flex;gap:8px;margin:0 0 4px}
-a.jushoshiki-chip{display:inline-block;padding:8px 16px;border:1px solid #cccccc;border-radius:999px;background:#ffffff;color:#222222;text-decoration:none;font-size:14px;font-weight:600}
+.jushoshiki-tags{display:flex;gap:10px;margin:0 0 6px}
+a.jushoshiki-chip{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:60px;padding:14px 10px;border:2px solid #999999;border-radius:12px;background:#ffffff;color:#222222;text-decoration:none;font-size:19px;font-weight:700;text-align:center}
 a.jushoshiki-chip:active{background:#f5f5f5}
+a.jushoshiki-chip-win5{border-color:#00803c;background:#e8f5ec;color:#00592a}
+a.jushoshiki-chip-win5:active{background:#d3ecd9}
+a.jushoshiki-chip-triple{border-color:#e05f00;background:#fdf0e2;color:#8f3d00}
+a.jushoshiki-chip-triple:active{background:#fbe3c8}
 .jushoshiki-sel{padding:0 4px 10px}
 .jushoshiki-reason{color:#444444;font-size:13px;line-height:1.5;margin-top:1px}
 p.jushoshiki-none{color:#666666;padding:8px 0;margin:0}

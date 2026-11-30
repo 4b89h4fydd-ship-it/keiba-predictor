@@ -227,13 +227,24 @@
      sale today, which is a normal state, not an error. */
   function renderJushoshikiTags() {
     var nav = el('nav', 'jushoshiki-tags');
-    var win5 = el('a', 'jushoshiki-chip', 'WIN5');
+    var win5 = el('a', 'jushoshiki-chip jushoshiki-chip-win5', 'WIN5');
     win5.href = '#/win5';
     nav.appendChild(win5);
-    var triple = el('a', 'jushoshiki-chip', 'トリプル馬単');
+    var triple = el('a', 'jushoshiki-chip jushoshiki-chip-triple', 'トリプル馬単');
     triple.href = '#/triple';
     nav.appendChild(triple);
     app.appendChild(nav);
+  }
+
+  /* Circuit colour class: central (JRA) and local (NAR) get
+     distinct hues on the home screen (section band and venue
+     rows) so the two circuits read apart at a glance.  WIN5 is
+     a central product and triple-umantan a local one, so the
+     home tags above carry the same circuit colours. */
+  function circuitClass(circuit) {
+    if (circuit === '中央') return 'circuit-jra';
+    if (circuit === '地方') return 'circuit-nar';
+    return '';
   }
 
   /* The race line of a jushoshiki list item; it links to the
@@ -429,8 +440,9 @@
         return oa - ob;
       });
       circuits.forEach(function (circuit) {
-        app.appendChild(el('h2', 'section-title', circuit));
-        var list = el('ul', 'pick-list');
+        var cc = circuitClass(circuit);
+        app.appendChild(el('h2', 'section-title' + (cc ? ' ' + cc : ''), circuit));
+        var list = el('ul', 'pick-list venue-list' + (cc ? ' ' + cc : ''));
         var seen = [];
         day.races.forEach(function (r) {
           if (String(r.circuit || '') !== circuit) return;
