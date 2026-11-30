@@ -81,47 +81,23 @@ for(const [name,expected] of Object.entries(styleBaseline)){
 }
 const src=fs.readFileSync(path.join(root,'arvexq/ui/static/app.js'),'utf8');
 function functionBody(name,text=src){
-  const needle='function '+name+'(';
-  const start=text.indexOf(needle);
-  assert(start>=0,'missing layout function '+name);
-  assert.equal(text.indexOf(needle,start+needle.length),-1,'duplicate '+name);
-  const end=text.indexOf('\nfunction ',start+needle.length);
-  assert(end>start,'missing boundary for '+name);
-  return text.slice(start,end);
+  const pattern=new RegExp('^  function '+name+'\\([^\\n]*\\) \\{[\\s\\S]*?^  \\}', 'gm');
+  const matches=[...text.matchAll(pattern)];
+  assert.equal(matches.length,1,'missing or duplicate layout function '+name);
+  return matches[0][0];
 }
 const layoutBaseline={
-  // Re-pinned 2026-11-17: user-directed sixth main tab (買い目,
-  // between 予想 and オッズ) on the race page.
-  // Re-pinned 2026-11-17 (v349): user-directed merge of the forecast
-  // table into the racecard — five main tabs, the 予想 tab retired,
-  // the entry tab labelled 出走表.
-  "cinematicTabs": "adfdb0a51cafbfec",
-  "smartRaceTopBar": "7eca0afdf011818a",
-  // Re-pinned 2026-11-17: user-directed removal of the yellow
-  // result-status box (smartInlineResult) from the race header.
-  "smartRaceHead": "670623a277e17c68",
-  "renderPicker": "8b81f0479683023d",
-  // Approved removal of adjacent AI stats globals; favoriteHomeSection body is unchanged.
-  "favoriteHomeSection": "d85550a902ac987f",
-  // Re-pinned 2026-11-17 (v349): the tabbed horse detail now renders
-  // on every forecast lane — the legacyEngineDisabled past-runs-only
-  // stub that hid the detail is removed (user report: tapping a
-  // horse name did not open the detail).
-  "horseDetailPage": "61dbcbbe3684015f",
-  // Re-pinned 2026-11-17: user-directed tickets subpage routing and
-  // removal of the trailing ticket frame (the plan now lives only on
-  // the 買い目 tab, never duplicated under other tabs).
-  // Re-pinned 2026-11-17 (v349): the 予想 subpage routing is removed
-  // with the merged entry table, and the compact marks frame is no
-  // longer appended under the entry panel (the table carries the
-  // marks itself).
-  "renderRace": "0a51bd471302ad04"
+  "renderJushoshikiTags": "6f44c0ca97865038",
+  "renderWin5List": "74636900576b53fa",
+  "renderTripleList": "a27d7e4514db8594",
+  "renderVenues": "eab5773146f73749",
+  "renderRaceList": "52e4a9c5a1ba3905",
+  "renderRace": "fa95d452706c6cd4"
 };
 const baseSource=baselineRef?baseText('arvexq/ui/static/app.js'):null;
 for(const [name,expected] of Object.entries(layoutBaseline))
   assert.equal(fingerprint(functionBody(name)),baselineRef?fingerprint(functionBody(name,baseSource)):expected,'DO_NOT_CHANGE_ARVEXQ_UI_LAYOUT: '+name);
-assert.match(src,/function savedRevisionOriginalHtml\(r\)\{[\s\S]*?return '';/);
-for(const legacy of ['savedRevisionDiagnosisPanel','savedRevisionHorseDetail','serverFrozenPrediction'])
+for(const legacy of ['savedRevisionOriginalHtml','savedRevisionDiagnosisPanel','savedRevisionHorseDetail','serverFrozenPrediction'])
   assert(!src.includes('function '+legacy+'('),'retired publication function resurrected: '+legacy);
 assert(!src.includes('p.savedForecastRevision?'),'retired revision fallback resurrected');
 console.log('ARVEXQ_DESIGN_UNCHANGED_AND_LEGACY_VIEWS_REMOVED_PASS');

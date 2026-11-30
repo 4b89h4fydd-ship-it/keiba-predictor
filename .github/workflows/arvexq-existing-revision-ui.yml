@@ -1,13 +1,14 @@
-name: ARVEXQ Existing Forecast Revision UI
+name: ARVEXQ Saved Forecast Revision Safety
 "on":
-  push:
-    branches: [fix/display-existing-forecast-revisions-20261022]
   pull_request:
     branches: [main]
     paths:
       - arvexq/ui/static/app.js
       - arvexq/ui/static/forecast/**
-      - scripts/arvexq_versioned_forecast_display_smoke.cjs
+      - scripts/arvexq_saved_forecast_revision_smoke.js
+      - scripts/test_support/production_ui.cjs
+      - tests/fixtures/forecast_revision_transport.json
+      - .github/workflows/arvexq-existing-revision-ui.yml
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,11 +24,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check current JS and provenance-aware display
+      - name: Check archived revisions remain inert
         run: |
           node --check arvexq/ui/static/app.js
           node --check arvexq/ui/static/forecast/prediction.js
-          node scripts/arvexq_versioned_forecast_display_smoke.cjs
+          node scripts/arvexq_saved_forecast_revision_smoke.js
       - name: Build static application without UI changes
         run: |
           python build_static.py
