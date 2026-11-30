@@ -91,12 +91,9 @@ jobs:
       - name: Lossless full snapshot compression and immutability
         run: |
           python -m unittest tests.test_full_snapshot_codec
-          node scripts/arvexq_full_snapshot_smoke.mjs
-          node scripts/arvexq_api_chunk_export_smoke.mjs
           node scripts/arvexq_saved_ticket_smoke.js
           node scripts/arvexq_capture_jra_6040_smoke.js
           node scripts/arvexq_capture_nar_6040_smoke.js
-          node scripts/arvexq_saved_odds_smoke.mjs
           python -m unittest tests.test_saved_actual_odds
           python -m unittest tests.test_verified_odds_manifest -v
 
@@ -169,8 +166,6 @@ jobs:
           node scripts/arvexq_mark_lock_smoke.js
           node scripts/arvexq_visible_axis_mark_smoke.js
           node scripts/arvexq_saved_forecast_revision_smoke.js
-          node scripts/arvexq_forecast_revision_api_smoke.mjs
-          python -m unittest discover -s tests -p 'test_storage_json_codec.py' -v
           node scripts/arvexq_unified_honmei_frontend_smoke.js
           node scripts/arvexq_honmei_dom_contract_test.js
 
@@ -199,22 +194,17 @@ jobs:
           node scripts/arvexq_pace_transition_smoke.js
           node scripts/arvexq_six_pace_metrics_smoke.js
 
-      - name: D1 capacity fail-closed and storage safety regression
+      - name: Static storage and prediction safety regression
         run: |
-          python -m py_compile scripts/arvexq_d1_capacity_guard.py
-          python -m unittest discover -s tests -p 'test_d1_capacity_guard.py' -v
-          python -m unittest discover -s tests -p 'test_d1_storage_audit.py' -v
           python -m unittest discover -s tests -p 'test_detail_size_audit.py' -v
           python -m unittest discover -s tests -p 'test_mass_feature_transport.py' -v
           python -m unittest discover -s tests -p 'test_mass_feature_legacy_guard.py' -v
-          python -m unittest discover -s tests -p 'test_d1_archive_delivery.py' -v
           python -m unittest discover -s tests -p 'test_static_racecard_backup.py' -v
           python -m unittest discover -s tests -p 'test_morning_ticket_publisher.py' -v
           node scripts/arvexq_frozen_marks_smoke.js
           node scripts/arvexq_visible_honmei_smoke.js
           python -m unittest discover -s tests -p test_saved_snapshot_recovery.py -v
           node scripts/arvexq_race_identity_smoke.js
-          node scripts/arvexq_api_storage_smoke.mjs
           node scripts/arvexq_saved_diagnosis_smoke.js
           node scripts/arvexq_saved_snapshot_smoke.js
           node scripts/arvexq_official_odds_smoke.mjs
@@ -238,21 +228,19 @@ jobs:
         run: |
           python -m unittest tests.test_jra_margin_roundtrip tests.test_jra_prior_result_margin_enrichment tests.test_jra_result_margin_nameerror -v
 
-      - name: Historical sync SQLite contention and D1 batch regressions
+      - name: Historical sync SQLite contention regression
         run: |
-          python -m py_compile scripts/arvexq_sqlite_runtime_guard.py scripts/arvexq_history_repair.py scripts/arvexq_sync_batches.py
+          python -m py_compile scripts/arvexq_sqlite_runtime_guard.py scripts/arvexq_history_repair.py
           python -m unittest discover -s tests -p 'test_arvexq_history_sync_guard.py' -v
 
-      - name: Morning D1 integrity and immutable betting analytics regressions
+      - name: Immutable betting analytics regressions
         run: |
-          python -m py_compile scripts/arvexq_bet_funnel.py scripts/arvexq_morning_d1_audit.py arvexq/prediction/career_evidence.py
+          python -m py_compile scripts/arvexq_bet_funnel.py arvexq/prediction/career_evidence.py
           node --check scripts/arvexq_capture_prerace_bet.js
           python -m unittest discover -s tests -p 'test_preoff_integrity_monitor.py' -v
           python -m unittest discover -s tests -p 'test_prerace_bet_recovery.py' -v
           python -m unittest discover -s tests -p 'test_career_evidence.py' -v
-          python -m unittest discover -s tests -p 'test_prerace_archive.py' -v
           python -m unittest discover -s tests -p 'test_career_readiness.py' -v
-          python -m unittest discover -s tests -p 'test_daily_archive_audit.py' -v
 
       - name: Prefetch racecard delivery regression
         run: |
@@ -277,7 +265,6 @@ jobs:
           python -m unittest discover -s tests -p 'test_career_readiness.py' -v
           python -m unittest discover -s tests -p 'test_career_transport.py' -v
           python -m unittest discover -s tests -p 'test_prerace_archive.py' -v
-          python -m unittest discover -s tests -p 'test_daily_archive_audit.py' -v
           python -m unittest discover -s tests -p 'test_race_intelligence.py' -v
 
       - name: Architecture and operations guard
@@ -285,7 +272,7 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           live=Path('.github/workflows/arvexq-sync.yml').read_text(encoding='utf-8')
-          result_workflow=Path('.github/workflows/arvexq-result-repair.yml').read_text(encoding='utf-8')
+          result_workflow=Path('.github/workflows/arvexq-result-ingest.yml').read_text(encoding='utf-8')
           live_script=Path('scripts/arvexq_live_sync.py').read_text(encoding='utf-8')
           repair=Path('scripts/arvexq_result_repair.py').read_text(encoding='utf-8')
           prefetch=Path('scripts/arvexq_prefetch.py').read_text(encoding='utf-8')
@@ -296,7 +283,7 @@ jobs:
           bad=[x for x in forbidden if x in live or x in live_script]
           if bad:raise SystemExit('live lane contains heavy/legacy path: '+repr(bad))
 
-          required=['arvexq_live_sync.py','ARVEXQ_DATA_CORE: "0"','cancel-in-progress: false','details=0','CLOUDFLARE_API_BASE']
+          required=['arvexq_live_sync.py','ARVEXQ_DATA_CORE: "0"','cancel-in-progress: false','arvexq_pack_bundle.py','ARVEXQ_BASE_DETAIL_DIR']
           missing=[x for x in required if x not in live]
           if missing:raise SystemExit('live workflow guard missing: '+repr(missing))
 

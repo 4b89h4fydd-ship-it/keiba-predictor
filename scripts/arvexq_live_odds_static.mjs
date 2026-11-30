@@ -11,8 +11,7 @@
 //   arvexq/ui/static/api-static/live-odds/index.json
 //
 // build_static.py copies the api-static tree wholesale into dist, so
-// the files are served by GitHub Pages (and, during the transition,
-// by the Workers app) with no server-side code at all.
+// the files are served by GitHub Pages with no server-side code.
 //
 // Semantics mirror the relay exactly:
 //   * success            -> the sourceOdds body verbatim (ok:true)

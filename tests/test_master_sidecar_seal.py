@@ -2,9 +2,8 @@
 
 Root cause of the Saga 3R/4R publish failures (2026-11-21): the
 publish lane seals the masterAnalysis sidecar with a sha256 over
-Python's json.dumps spelling, but the detail reaches D1 through
-the sync worker, which stores JSON.stringify(parsed body)
-(workers/api_preserved.mjs). JS re-serialization collapses
+Python's json.dumps spelling, but the detail passes through a
+JavaScript JSON round trip. JS re-serialization collapses
 integral floats to ints (score100 68.0 -> 68, a category's earned
 14.0 -> 14), so the stored sidecar's contentSha256 never
 re-hashed and _restore_pristine_sidecar failed every surgical
@@ -46,7 +45,7 @@ CAPTURED_AT = "2026-11-03T21:05:00+09:00"
 
 
 def js_round_trip(value):
-    """The sync worker's JSON.parse -> JSON.stringify spelling
+    """The JSON.parse -> JSON.stringify spelling
     change, for the value shapes a sidecar carries: an integral
     float loses its fraction (68.0 -> 68); every other value is
     spelled identically."""
@@ -256,7 +255,7 @@ def marked_sidecar():
 class ProjectionStrippedSidecarTests(TestCase):
     """Stored sidecars are also missing a whole key the seal binds:
     the display projection recursively deletes the key name "mark",
-    and stored production sidecars reach D1 without any runner's
+    and stored production sidecars can lack any runner's
     mark while the seal was computed over the builder's tree that
     carries it (Saga 4R/5R/6R/7R/10R still failing after the float
     fix; every stored sidecar of 2026-11-19/20/21 checked). The
@@ -326,7 +325,7 @@ class ProjectionStrippedSidecarTests(TestCase):
 class StoredDigestRestoreTests(TestCase):
     def test_js_spelled_stored_sidecar_restores_and_protect_passes(self):
         # The production state for Saga 3R/4R: sealed in Python,
-        # stored JS-spelled. The restore must adopt the stored
+        # stored with JavaScript number spelling. The restore must adopt the stored
         # sidecar and protect_detail must accept the write.
         stored = _stored_with(js_round_trip(legacy_sign(
             realistic_sidecar())))

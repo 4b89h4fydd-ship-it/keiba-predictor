@@ -1,4 +1,4 @@
-"""Lossless D1 JSON storage. Public JSON and its original SHA remain unchanged."""
+"""Lossless JSON storage codec; public JSON and its original SHA stay unchanged."""
 import base64
 import gzip
 import hashlib

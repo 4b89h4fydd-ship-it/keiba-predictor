@@ -21,4 +21,4 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install -q pytest
       - run: python -m compileall -q scripts/arvexq_preoff_history_rescue.py scripts/arvexq_rewrite_publish.py
-      - run: PYTHONPATH=. python -m pytest -q tests/test_preoff_history_provider_rescue.py tests/test_d1_display_readback.py
+      - run: PYTHONPATH=. python -m pytest -q tests/test_preoff_history_provider_rescue.py

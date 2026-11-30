@@ -84,7 +84,7 @@ class ServerSealTests(unittest.TestCase):
 
 
 
-    def test_d1_seal_guard_can_insert_new_race_only_with_verified_day(self):
+    def test_seal_guard_can_insert_new_race_only_with_verified_day(self):
         import io
         import json
         import urllib.error
@@ -112,34 +112,6 @@ class ServerSealTests(unittest.TestCase):
         with patch("urllib.request.urlopen", side_effect=invalid_remote):
             with self.assertRaisesRegex(RuntimeError, "cannot be confirmed"):
                 fetch_current("https://unit.test", "nar-2026-10-09-大井-01")
-
-    def test_d1_empty_day_requires_explicit_cold_start(self):
-        import json
-        import sys
-        from pathlib import Path
-        from tempfile import TemporaryDirectory
-        from unittest.mock import patch
-        from scripts import arvexq_fetch_d1_bundle as bundle
-
-        with TemporaryDirectory() as tmp:
-            output = str(Path(tmp) / "day.json")
-            report = str(Path(tmp) / "report.json")
-            args = ["fetch-d1", "--api-base", "https://unit.test",
-                    "--date", "2026-10-09", "--out", output,
-                    "--report", report, "--allow-empty-day"]
-            with patch.object(sys, "argv", args), patch.object(bundle, "get_json", return_value={
-                "date": "2026-10-09", "races": [],
-            }):
-                self.assertEqual(bundle.main(), 0)
-            self.assertEqual(json.loads(Path(output).read_text())["races"], [])
-            self.assertTrue(json.loads(Path(report).read_text())["empty_day"])
-
-            args.remove("--allow-empty-day")
-            with patch.object(sys, "argv", args), patch.object(bundle, "get_json", return_value={
-                "date": "2026-10-09", "races": [],
-            }):
-                with self.assertRaises(SystemExit):
-                    bundle.main()
 
     def test_sync_guard_never_erases_server_lock(self):
         from scripts.arvexq_protect_sync import guard

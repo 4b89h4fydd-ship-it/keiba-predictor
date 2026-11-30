@@ -1,7 +1,7 @@
 """Lossless, versioned transfer archive for older career starts.
 
 Keep the recent five raw for the mobile UI. Older observed runs are stored as
-a compressed recoverable sidecar in the same D1 race JSON, never discarded.
+a compressed recoverable sidecar in the same race payload, never discarded.
 No network calls or inferred races are used.
 """
 from __future__ import annotations

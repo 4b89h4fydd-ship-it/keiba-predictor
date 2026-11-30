@@ -26,6 +26,8 @@ def race(rid: str, numbers: tuple[int, ...], ai: bool = True) -> dict:
 class PrefetchRacecardDeliveryTests(unittest.TestCase):
     def setUp(self) -> None:
         self.id = "nar-2026-10-08-大井-04"
+        prefetch._MARGIN_RACE_CACHE.clear()
+        prefetch._MARGIN_DAY_IDS_CACHE.clear()
 
     def test_fact_stage_does_not_rewrite_only_for_model_or_marks(self) -> None:
         prepared = race(self.id, (1, 2, 3), ai=True)
@@ -54,19 +56,11 @@ class PrefetchRacecardDeliveryTests(unittest.TestCase):
         self.assertEqual(repair.repair_reason(prepared, existing, facts_only=True),
                          "roster_incomplete")
 
-    def test_workflow_d1_facts_stage_retired_and_local_publish(self) -> None:
+    def test_workflow_uses_local_facts_and_static_publish(self) -> None:
         workflow = Path(".github/workflows/arvexq-prefetch.yml").read_text(encoding="utf-8")
-        # Cloudflare exit (2026-11-23): the D1 facts sync stage and
-        # the D1 overlay chain are retired.  The rewrite publish
-        # reads the locally built persisted facts plus the
-        # committed packs, between the persisted-facts build and
-        # the analysis stage, and posts nothing.
-        self.assertNotIn(
-            "Persist collected facts using the existing D1 sync pipeline",
-            workflow)
-        self.assertNotIn("Select only missing or thin D1 details", workflow)
-        self.assertNotIn("Push prepared day repairs to D1 in safe batches", workflow)
-        self.assertNotIn("Verify prepared day and analysis from D1", workflow)
+        # The rewrite publish reads locally built facts plus committed packs.
+        self.assertNotIn("CLOUDFLARE_API_BASE", workflow)
+        self.assertNotIn("arvexq-web-deploy.yml", workflow)
         publish_stage = workflow.split(
             "Publish rewrite forecasts for the persisted day (local input, GitHub-only)", 1)[1].split(
             "Analyze only persisted local facts", 1)[0]
@@ -78,6 +72,18 @@ class PrefetchRacecardDeliveryTests(unittest.TestCase):
         self.assertNotIn("secrets.", publish_stage)
         self.assertNotIn('ARVEXQ_API_BASE="$CLOUDFLARE_API_BASE"',
                          publish_stage)
+
+    def test_margin_recovery_uses_local_sources_only(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir, \
+                patch.object(prefetch, "_raw_snapshot", return_value=None), \
+                patch.object(prefetch.app, "PREPARED_DB_PATH",
+                             Path(temp_dir) / "missing.sqlite"), \
+                patch.dict("os.environ", {
+                    "CLOUDFLARE_API_BASE": "https://retired.invalid",
+                }), patch("urllib.request.urlopen") as urlopen:
+            self.assertIsNone(prefetch._margin_store_race(self.id))
+            self.assertEqual(prefetch._margin_store_day_ids("2026-10-08"), [])
+        urlopen.assert_not_called()
 
     def test_partial_roster_with_ai_is_still_a_repair(self) -> None:
         prepared = race(self.id, (1, 2, 3, 4))
@@ -231,12 +237,11 @@ class PrefetchRacecardDeliveryTests(unittest.TestCase):
         self.assertFalse(any(card.get("evidenceReady") for card in cards.values()))
 
     def test_static_racecards_and_local_facts_precede_analysis(self) -> None:
-        # Cloudflare exit (2026-11-23): the early D1 summaries publisher is
-        # retired. The public racecard rescue is the static publish step,
-        # and the analysis input is built locally from collected facts.
+        # The racecard rescue is published statically before analysis input
+        # is built locally from the collected facts.
         workflow = Path(".github/workflows/arvexq-prefetch.yml").read_text(encoding="utf-8")
         collect = workflow.index("Collect racecards and full careers without running predictions")
-        rescue = workflow.index("Publish lightweight racecards independent of D1 capacity")
+        rescue = workflow.index("Publish lightweight racecards")
         build = workflow.index("Build persisted facts from collected local facts")
         heavy = workflow.index("Analyze only persisted local facts")
         verified = workflow.index("LOCAL_PERSISTED_FACTS_VERIFIED")
@@ -249,11 +254,9 @@ class PrefetchRacecardDeliveryTests(unittest.TestCase):
         self.assertEqual(workflow.count("arvexq-cold-start-race-summaries-v1"), 0,
                          "retire the old post-analysis cold-start publisher")
 
-    def test_d1_payload_readback_verification_retired(self) -> None:
-        # Cloudflare exit (2026-11-23): the D1 read-back verification of the
-        # analyzed payload is retired. Completeness of every prepared race
-        # is now enforced inside the analyze phase itself (per-race staging
-        # and fact-immutability checks) and by the static pack checks.
+    def test_remote_payload_readback_verification_retired(self) -> None:
+        # Payload completeness is checked during local analysis and static
+        # pack publication.
         workflow = Path(".github/workflows/arvexq-prefetch.yml").read_text(encoding="utf-8")
         self.assertNotIn("Verify prepared day and analysis from D1", workflow)
         self.assertNotIn("D1_PREFETCH_ACTIVE_ID_READBACK", workflow)
@@ -261,9 +264,9 @@ class PrefetchRacecardDeliveryTests(unittest.TestCase):
 
     def test_pipeline_still_publishes_when_analysis_fails(self) -> None:
         workflow = Path(".github/workflows/arvexq-prefetch.yml").read_text(encoding="utf-8")
-        self.assertIn("Publish lightweight racecards independent of D1 capacity", workflow)
+        self.assertIn("Publish lightweight racecards", workflow)
         self.assertIn("LOCAL_PERSISTED_FACTS_VERIFIED", workflow)
-        self.assertLess(workflow.index("Publish lightweight racecards independent of D1 capacity"),
+        self.assertLess(workflow.index("Publish lightweight racecards"),
                         workflow.index("Analyze only persisted local facts"))
         self.assertLess(workflow.index("Build persisted facts from collected local facts"),
                         workflow.index("Analyze only persisted local facts"))
