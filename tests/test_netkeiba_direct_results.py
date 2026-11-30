@@ -295,6 +295,18 @@ class TestRaceIdentity(unittest.TestCase):
         self.assertTrue(nar_urls[0].startswith("https://nar.netkeiba.com/"))
         self.assertTrue(nar_urls[1].startswith("https://nar.sp.netkeiba.com/"))
 
+class SupportedVenueTest(unittest.TestCase):
+    def test_banei_code_excluded(self):
+        self.assertFalse(nk.is_supported_race_id("202665112901", "nar"))
+        self.assertTrue(nk.is_supported_race_id("202646113001", "nar"))
+        self.assertTrue(nk.is_supported_race_id("202605050912", "jra"))
+
+    def test_explicit_race_ids_skip_banei(self):
+        class A:
+            race_ids = "202665112901,202646113001"
+        self.assertEqual(nk.resolve_targets(None, A()),
+                         [("202646113001", "nar")])
+
 
 if __name__ == "__main__":
     unittest.main()
