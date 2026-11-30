@@ -71,7 +71,10 @@ probabilities, odds and every other ticket kind are kept
 byte-for-byte; and the odds-free upgrade (2026-11-30 — see
 _oddsfree_upgrade_info and the retirement note below): a forecast
 frozen on a retired lane before its date's materials records landed
-is re-issued once on the materials-only lane. (The full-rebuild
+is re-issued once on the materials-only lane, and a forecast whose
+day record was replaced after issuance is re-issued once on the
+replacement record (the stamp's recorded record hash differs from
+the current record's). (The full-rebuild
 exceptions that moved races between the retired stack's stages —
 lane, blend, env-repair, decay, nk-materials, career, guard and
 fresh-blend upgrades — and the v8-extras first-publication deferral
@@ -132,10 +135,16 @@ they publish nothing for it; the date's races are first
 published by a run after the records land, and only then
 does the freeze begin to hold them. The one full-rebuild
 freeze exception that remains is the odds-free upgrade (see
-_oddsfree_upgrade_info): it exists only for publications
-frozen on a retired lane before their date's records landed
-— in practice the 2026-11-30 day-ahead publications — and
-can never qualify a publication this build produced.
+_oddsfree_upgrade_info): it exists for publications frozen
+on a retired lane before their date's records landed — in
+practice the 2026-11-30 day-ahead publications — and, since
+the record-hash extension of the same day, for publications
+whose date's day record has been REPLACED since they were
+issued (a corrected materials record, e.g. Tokyo 12R's
+newspaper on 2026-11-30): the applied stamp records the
+hash of the record it scored, and a differing current hash
+qualifies the race for exactly one re-issue on the new
+record.
 
 Supply visibility (2026-11-12): the deferral deadline is also the
 hole the 2026-11-12 incident fell through — the extras export had
@@ -371,6 +380,70 @@ def _oddsfree_coverage_text(coverage) -> str:
     if not isinstance(coverage, dict) or not coverage:
         return "unavailable"
     return ", ".join(f"{k}={coverage[k]}" for k in sorted(coverage))
+
+
+def _oddsfree_record_hash(circuit: str, record) -> str | None:
+    """Hash of one race's day record, as the lane consumes it.
+
+    The stamp written at lane application (oddsfreeNar /
+    oddsfreeJra "recordHash") and the odds-free upgrade's
+    qualification both use this hash, so a replaced day record
+    is detected exactly when the input the lane would score
+    has changed. The hashed payload is the record portion the
+    lane actually reads: field + signals for both circuits,
+    plus feat for NAR (the NAR lane's feature builder reads
+    feat; the JRA lane never does, so a feat-only refresh —
+    career counters progressing between record builds — must
+    not re-issue a JRA forecast that cannot change). The lane
+    version is bound in, so a lane definition change also
+    reads as a new record. Anything unreadable hashes to None
+    and never qualifies an upgrade (fail-closed).
+    """
+    if not isinstance(record, dict):
+        return None
+    if circuit == "nar":
+        from arvexq.prediction.oddsfree_nar import (
+            LANE_VERSION as _version)
+        payload = {"race_id": record.get("race_id"),
+                   "version": _version,
+                   "field": record.get("field"),
+                   "signals": record.get("signals"),
+                   "feat": record.get("feat")}
+    elif circuit == "jra":
+        from arvexq.prediction.oddsfree_jra import (
+            LANE_VERSION as _version)
+        payload = {"race_id": record.get("race_id"),
+                   "version": _version,
+                   "field": record.get("field"),
+                   "signals": record.get("signals")}
+    else:
+        return None
+    try:
+        text = json.dumps(payload, ensure_ascii=False,
+                          sort_keys=True, separators=(",", ":"))
+    except (TypeError, ValueError):
+        return None
+    return sha256(text.encode("utf-8")).hexdigest()
+
+
+def _oddsfree_current_record_hash(circuit: str, race_date: str,
+                                  race_id: str) -> str | None:
+    """The record hash of the race's CURRENT day record, or None
+    when the date's records file / the race's record / the hash
+    itself is unavailable."""
+    try:
+        if circuit == "nar":
+            from arvexq.prediction.oddsfree_nar import (
+                load_day_records as _load)
+        else:
+            from arvexq.prediction.oddsfree_jra import (
+                load_day_records as _load)
+        records = _load(race_date)
+    except Exception:
+        return None
+    if not records or race_id not in records:
+        return None
+    return _oddsfree_record_hash(circuit, records[race_id])
 
 # Standing official course geometry (first-corner distance), one
 # record per (track, surface, distance), transcribed from official
@@ -1268,23 +1341,37 @@ def _oddsfree_upgrade_info(old: dict, now: datetime) -> dict | None:
       races stay excluded and debut races keep their dedicated
       lane, exactly as in the lane blocks inside
       build_publish_detail);
-    - its pack does NOT already carry the lane's applied stamp
+    - its pack does NOT already stand on the CURRENT day
+      record: either it carries no applied lane stamp yet
       (preparedMeta.rewritePublish.oddsfreeNar / oddsfreeJra
-      with applied true) — the exactly-once property is
-      structural, as with the nk-materials upgrade;
+      with applied true), or the stamp's recorded record hash
+      ("recordHash", written at application) differs from the
+      hash of the race's record in the date's CURRENT records
+      file. A stamp without a recorded hash (every publication
+      issued before record hashing existed) counts as
+      differing, so such a pack qualifies exactly once and the
+      re-issue stamps the current hash — the exactly-once
+      property stays structural, as with the nk-materials
+      upgrade;
     - the date's materials records file exists and carries a
       record for this race (the lane arms per date on the file:
       rewrite/data/oddsfree_<circuit>/<date>.json).
 
-    The 2026-11-30 incident this exists for: the whole day was
+    The 2026-11-30 incidents this exists for: the whole day was
     first-published by the day-ahead prefetch BEFORE the date's
     records file landed, so every race froze on the incumbent
     lane and no later cycle could ever reach the lane block —
-    the freeze exceptions had no odds-free kind. The rebuild
-    runs the lane itself: a gate-passing race is re-issued on
-    the materials-only lane; a gate-failing one is not
-    published by the rebuild at all (the no-fallback rule),
-    exactly as a first publication on/after the cutover
+    the freeze exceptions had no odds-free kind. Later the same
+    day, Tokyo 12R's newspaper materials were corrected (the
+    saved newspaper had carried 4 of its 12 columns) and the
+    date's JRA records file was regenerated — but the race
+    already carried the applied stamp, so no re-issue path
+    could reach it; the record-hash qualification is what lets
+    a corrected record re-issue a race exactly once. The
+    rebuild runs the lane itself: a gate-passing race is
+    re-issued on the materials-only lane; a gate-failing one
+    is not published by the rebuild at all (the no-fallback
+    rule), exactly as a first publication on/after the cutover
     behaves. Anything unreadable does not qualify; the caller
     keeps the frozen forecast (fail-closed).
     """
@@ -1300,9 +1387,8 @@ def _oddsfree_upgrade_info(old: dict, now: datetime) -> dict | None:
     if race_id.startswith("nar-"):
         if race_date < ODDSFREE_NAR_CUTOVER_DATE:
             return None
+        circuit = "nar"
         stamp = marker.get("oddsfreeNar")
-        if isinstance(stamp, dict) and stamp.get("applied"):
-            return None
         from arvexq.prediction.oddsfree_nar import (
             load_day_records as _of_load)
     elif race_id.startswith("jra-"):
@@ -1310,9 +1396,8 @@ def _oddsfree_upgrade_info(old: dict, now: datetime) -> dict | None:
             return None
         if race_family(old) in ("jumps", "debut"):
             return None
+        circuit = "jra"
         stamp = marker.get("oddsfreeJra")
-        if isinstance(stamp, dict) and stamp.get("applied"):
-            return None
         from arvexq.prediction.oddsfree_jra import (
             load_day_records as _of_load)
     else:
@@ -1323,10 +1408,25 @@ def _oddsfree_upgrade_info(old: dict, now: datetime) -> dict | None:
         return None
     if not records or race_id not in records:
         return None
+    current_hash = _oddsfree_record_hash(circuit, records[race_id])
+    if current_hash is None:
+        return None
+    stamped_hash = None
+    if isinstance(stamp, dict) and stamp.get("applied"):
+        stamped_hash = stamp.get("recordHash")
+        if stamped_hash is not None and stamped_hash == current_hash:
+            # Already standing on the current day record: the
+            # one permitted re-issue for this record has either
+            # happened or was never needed.
+            return None
     return {"publishedAt": marker.get("publishedAt"),
             "firstPublishedAt": marker.get("firstPublishedAt"),
             "previousAbilityLane": marker.get("abilityLane"),
-            "reason": "oddsfree-upgrade"}
+            "reason": "oddsfree-upgrade",
+            "recordHash": current_hash,
+            "previousRecordHash": stamped_hash,
+            "recordChanged": bool(
+                isinstance(stamp, dict) and stamp.get("applied"))}
 
 
 def _place_ev_upgrade_info(old: dict, now: datetime) -> dict | None:
@@ -2491,6 +2591,10 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                     for r in forecast.runners),
                 "ok")
             oddsfree_info = {"applied": True, "armed": True, **_of}
+            _of_hash = _oddsfree_current_record_hash(
+                "nar", race_date, race.race_id)
+            if _of_hash is not None:
+                oddsfree_info["record_hash"] = _of_hash
     # Odds-free JRA lane (see ODDSFREE_JRA_CUTOVER_DATE above): the
     # JRA twin of the NAR lane directly above — same replacement
     # shape, so marks, tickets and the master shadow below all
@@ -2584,6 +2688,10 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 "ok")
             oddsfree_jra_info = {"applied": True, "armed": True,
                                  **_ofj}
+            _ofj_hash = _oddsfree_current_record_hash(
+                "jra", race_date, race.race_id)
+            if _ofj_hash is not None:
+                oddsfree_jra_info["record_hash"] = _ofj_hash
     if segment == "nar" and not oddsfree_info.get("applied"):
         # Fail closed: on/after the cutover the lane block above
         # returns the race's not-published record for every
@@ -2967,6 +3075,13 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 "train_races")
             _of_stamp["trainDates"] = oddsfree_info.get(
                 "train_dates")
+            if oddsfree_info.get("record_hash"):
+                # The hash of the day record this application
+                # scored (see _oddsfree_record_hash): a later
+                # record replacement re-qualifies the race for
+                # exactly one odds-free upgrade.
+                _of_stamp["recordHash"] = oddsfree_info[
+                    "record_hash"]
         meta["rewritePublish"]["oddsfreeNar"] = _of_stamp
     if oddsfree_jra_info.get("armed"):
         # Odds-free JRA lane (oddsfree-jra-v2): the JRA twin of
@@ -2986,6 +3101,11 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 "train_races")
             _ofj_stamp["trainDates"] = oddsfree_jra_info.get(
                 "train_dates")
+            if oddsfree_jra_info.get("record_hash"):
+                # The JRA twin of the oddsfreeNar recordHash
+                # above.
+                _ofj_stamp["recordHash"] = oddsfree_jra_info[
+                    "record_hash"]
         meta["rewritePublish"]["oddsfreeJra"] = _ofj_stamp
     if segment == "nar":
         # Ticket pool4-axis2 (NAR only, 2026-11-12): this
@@ -3037,8 +3157,12 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
         # time is preserved and the previous receipt is recorded.
         # The exactly-once property is structural: the rebuilt
         # product carries the oddsfreeNar / oddsfreeJra applied
-        # stamp, so _oddsfree_upgrade_info can never qualify
-        # this race again.
+        # stamp WITH the hash of the day record it scored, so
+        # _oddsfree_upgrade_info can qualify this race again
+        # only if that record is itself replaced — and then
+        # exactly once for the new record. When the re-issue was
+        # triggered by such a replacement, the revision records
+        # both hashes (recordChanged).
         previous = (old.get("preparedMeta") or {}).get("rewritePublish") or {}
         prev_revision = previous.get("revision")
         prev_count = (prev_revision.get("revisionCount")
@@ -3055,6 +3179,11 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
             "previousReceiptSha256": oddsfree_upgrade["receipt"],
             "previousAbilityLane": (
                 oddsfree_upgrade.get("previousAbilityLane") or V9B_LANE),
+            "recordChanged": bool(
+                oddsfree_upgrade.get("recordChanged")),
+            "recordHash": oddsfree_upgrade.get("recordHash"),
+            "previousRecordHash": oddsfree_upgrade.get(
+                "previousRecordHash"),
             "abilityLane": (
                 meta["rewritePublish"].get("abilityLane") or V9B_LANE),
             "note": ("one-time odds-free lane adoption "
