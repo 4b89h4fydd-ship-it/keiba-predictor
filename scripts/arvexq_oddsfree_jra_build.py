@@ -3,14 +3,24 @@
 
 Reads the date's saved netkeiba forward materials (speed-index /
 newspaper / pace-forecast / nk-judgements / pro-index /
-course-analysis-targets, the flat layout written by the collection
-lane under netkeiba-forward/<date>/jra/), the date's nk-materials
-file (scripts/arvexq_nk_materials_build.py output — the source of
-the course person win rates, coursePersons.jockey/trainer.winRate,
-recovered 2026-11-29 by the normalised name join) and the date's
-race packs (field, per-horse past runs), and writes
-rewrite/data/oddsfree_jra/<date>.json in the dataset schema the
-lane consumes (arvexq/prediction/oddsfree_jra.py).
+course-analysis-targets / horse-analysis, the flat layout written
+by the collection lane under netkeiba-forward/<date>/jra/), the
+date's nk-materials file (scripts/arvexq_nk_materials_build.py
+output — the source of the course person win rates,
+coursePersons.jockey/trainer.winRate, recovered 2026-11-29 by the
+normalised name join) and the date's race packs (field, per-horse
+past runs), and writes rewrite/data/oddsfree_jra/<date>.json in
+the dataset schema the lane consumes
+(arvexq/prediction/oddsfree_jra.py).
+
+The horse-analysis judgements (each horse's data-analysis
+総合評価 grade and per-section 判定 marks) and the newspaper
+training-evaluation grade are carried as the numeric ha_overall /
+ha_sections / grade signals, with the exact point maps the source
+dataset extraction (forecast-rebuild2 extract_corpus.py) used, so
+a date built by both paths carries identical signals. A race or
+horse the collection did not cover stays None — never an
+estimate.
 
 Only JRA flat races are built: jumps races (surface 障害) are
 skipped, as they are excluded from issuance. Nothing here reads
@@ -18,14 +28,6 @@ results, payouts, odds or popularity: the field is the packs'
 non-scratched roster, and a race whose pack is missing simply gets
 no record (the lane then falls back for that race and stamps the
 reason).
-
-Newspaper fill rule (same as the NAR builder): when a race exists
-in newspaper.json but a runner has no entry, the runner is
-unmarked, not missing — an empty-marks entry is filled so
-press_all is 0, exactly as the training corpus represents
-unmarked horses, and the fill count is reported in the build stats
-(press_filled). A race absent from newspaper.json is a genuine
-gap: no fill, and its press signals stay missing.
 
 The signal extraction is the same mapping as
 oddsfree-model/work/build_dataset.py (and the NAR twin of this
@@ -47,9 +49,20 @@ import argparse
 import glob
 import json
 import os
+import re
 from datetime import date as _date
 
 MARK_POINTS = {'◎': 5, '○': 4, '▲': 3, '△': 2, '☆': 1}
+
+#: Point maps for the horse-analysis / grade signals — the exact
+#: maps the source dataset extraction (forecast-rebuild2
+#: extract_corpus.py) applied to the nk-materials horse blocks, so
+#: records built here carry the same numeric signals the models
+#: were trained on.
+GRADE_POINTS = {'S': 5, 'A': 4, 'B': 3, 'C': 2, 'D': 1, 'E': 0}
+SECTION_POINTS = {'◎': 3, '○': 2, '△': 1, '×': 0, '-': 0}
+
+_CHOKYO_GRADE_RE = re.compile(r'([ABCD])\s*$')
 
 
 def _num(v):
@@ -71,23 +84,64 @@ def _press_signals(marks):
     return total, cp, ai
 
 
-def _press_marks(nws_horses, race_in_news, n):
-    """(marks, filled) for one runner's newspaper entry.
+def _press_grade(press):
+    """The training-evaluation grade letter from a newspaper
+    entry: an explicit "grade" the collection saved, else the
+    trailing letter of the 調教評価 text ("好気配B" -> "B") the
+    newspaper collection carries inside "chokyo". Verbatim the
+    materials builder's extraction (arvexq_nk_materials_build.py
+    _press_grade); None when the entry carries neither."""
+    if not isinstance(press, dict):
+        return None
+    grade = press.get('grade')
+    if isinstance(grade, str) and grade.strip() in ('A', 'B', 'C', 'D'):
+        return grade.strip()
+    chokyo = press.get('chokyo')
+    if isinstance(chokyo, str):
+        m = _CHOKYO_GRADE_RE.search(chokyo.strip())
+        if m:
+            return m.group(1)
+    return None
 
-    Some collection nights save only the horses that received at
-    least one mark, so a runner of a collected race can have no
-    entry at all. That runner is simply unmarked: the training
-    corpus represents it as an entry with empty marks (press_all
-    0), so fill an empty-marks entry and report the fill. When the
-    race itself is absent from the newspaper file the gap is a
-    genuine collection miss — no fill, the signals stay missing
-    and the lane gate keeps failing that race."""
-    entry = nws_horses.get(str(n))
-    if entry is not None:
-        return entry.get('marks'), False
-    if race_in_news:
-        return {}, True
-    return None, False
+
+def _horse_analysis_block(entry):
+    """{"overall": grade|None, "sections": {section: mark}} from
+    one horse's collected horse-analysis entry: the overall grade
+    (総合評価) and each section's judgement (判定), verbatim —
+    the materials builder's _horse_analysis_block. None when the
+    entry carries no readable judgement at all."""
+    if not isinstance(entry, dict):
+        return None
+    overall = entry.get('総合評価')
+    if not isinstance(overall, str) or not overall:
+        overall = None
+    sections = {}
+    for name, section in entry.items():
+        if not isinstance(section, dict):
+            continue
+        mark = section.get('判定')
+        if isinstance(mark, str) and mark:
+            sections[name] = mark
+    if overall is None and not sections:
+        return None
+    return {'overall': overall, 'sections': sections}
+
+
+def _ha_signals(entry):
+    """(ha_overall, ha_sections) numeric signals from one horse's
+    raw horse-analysis entry, with the source extraction's point
+    maps: the overall grade letter through GRADE_POINTS, the
+    section marks summed through SECTION_POINTS (no sections ->
+    None). (None, None) when the collection has no readable
+    judgement for the horse."""
+    block = _horse_analysis_block(entry)
+    if block is None:
+        return None, None
+    overall = GRADE_POINTS.get(block['overall'])
+    secs = block['sections']
+    sections = sum(SECTION_POINTS.get(v, 0) for v in secs.values()) \
+        if secs else None
+    return overall, sections
 
 
 def _pace_pcts(race_entry):
@@ -172,6 +226,11 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
         else {}
     pro_path = os.path.join(materials_dir, 'pro-index.json')
     pro = _load(pro_path) if os.path.exists(pro_path) else {}
+    # horse-analysis is optional in the same way: a date whose
+    # collection lacks the file degrades to missing ha signals —
+    # never to a crash and never to an estimate.
+    ha_path = os.path.join(materials_dir, 'horse-analysis.json')
+    ha = _load(ha_path)['races'] if os.path.exists(ha_path) else {}
     # The arvexq->netkeiba race-id map is a convenience: packs
     # carry netkeibaRaceId themselves, which is the fallback for
     # every race (and the only source on dates whose collection
@@ -185,7 +244,7 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
                    for t in targets.get('targets') or []}
     records = []
     stats = {'packs': 0, 'kept': 0, 'jumps_skipped': 0,
-             'press_filled': 0}
+             'ha_horses': 0, 'grade_horses': 0}
     pattern = os.path.join(packs_dir, f'jra-{day}-*.json')
     for path in sorted(glob.glob(pattern)):
         rid = os.path.basename(path)[:-5]
@@ -204,13 +263,13 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
         field = sorted(horses)
         netid = rid2net.get(rid) or det.get('netkeibaRaceId')
         spd = (speed.get(netid) or {}).get('horses') or {}
-        nws_race = news.get(netid)
-        nws = (nws_race or {}).get('horses') or {}
+        nws = (news.get(netid) or {}).get('horses') or {}
         pce = pace.get(netid) or {}
         ppct = _pace_pcts(pce)
         extra = pce.get('horses_extra') or {}
         jdg = (judg.get(netid) or {}).get('horses') or {}
         prx = pro.get(netid) or {}
+        ana = (ha.get(netid) or {}).get('horses') or {}
         venue = rid.split('-')[4]
         rdate = _dparse(day)
         signals, feats = {}, {}
@@ -224,11 +283,8 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
             rec = [v for v in (sh.get('nk_recent5') or [])
                    if _num(v) is not None]
             s['nk_recent5'] = sum(rec) / len(rec) if rec else None
-            marks, filled = _press_marks(
-                nws, isinstance(nws_race, dict), n)
-            if filled:
-                stats['press_filled'] += 1
-            pa, pc, pai = _press_signals(marks)
+            pa, pc, pai = _press_signals(
+                (nws.get(str(n)) or {}).get('marks'))
             s['press_all'] = pa
             s['press_cp'] = pc
             s['press_ai'] = pai
@@ -246,8 +302,16 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
             s['baba'] = _num((prx.get('baba') or {}).get(str(n)))
             s['course_jockey'], s['course_trainer'] = _persons(
                 nk_materials, rid, n)
-            for k in ('best_time', 'siblings_wr', 'ha_overall',
-                      'ha_sections', 'grade'):
+            s['ha_overall'], s['ha_sections'] = _ha_signals(
+                ana.get(str(n)))
+            s['grade'] = GRADE_POINTS.get(
+                _press_grade(nws.get(str(n))))
+            if s['ha_overall'] is not None \
+                    or s['ha_sections'] is not None:
+                stats['ha_horses'] += 1
+            if s['grade'] is not None:
+                stats['grade_horses'] += 1
+            for k in ('best_time', 'siblings_wr'):
                 s[k] = None
             signals[str(n)] = s
             feats[str(n)] = _horse_feat(horses.get(n) or {}, rdate, venue)
