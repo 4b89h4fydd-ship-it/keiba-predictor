@@ -24,12 +24,6 @@ Accepted inputs (auto-detected):
   (the auto-publish official snapshot format)
 * day response   -- ``{"races": [...], "details": [...]}`` (full /api/day body)
 
-With ``--fetch-date`` the payload is instead read back from the API the
-same way the posting scripts do (day listing + one GET per race).  That
-mode is transitional: it lets a standalone workflow regenerate the packs
-without lane changes, and it fails soft (exit 2, nothing written) while
-the API is unavailable so the last good packs stay deployed.
-
 Forecast carry-over guard: a full build regenerates details from the
 analyzed prefetch payload, whose sealed originals record prediction /
 bet absent for every race, so the build alone would strip the sealed
@@ -139,8 +133,6 @@ import json
 import os
 import re
 import sys
-import urllib.parse
-import urllib.request
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -1325,40 +1317,10 @@ def build(model: DayModel, out_dir: Path, generated_at: str,
             "changedFiles": changed, "prunedFiles": pruned}
 
 
-def fetch_model(api_base: str, date: str) -> DayModel:
-    """Transitional read-back: mirrors the posting scripts' fetch_day."""
-    def get(path: str) -> dict:
-        req = urllib.request.Request(api_base.rstrip("/") + path, headers={
-            "User-Agent": "Mozilla/5.0 (arvexq-static-api-build)"})
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            return json.loads(resp.read().decode("utf-8"))
-
-    day = get(f"/api/day?date={urllib.parse.quote(date)}&details=0")
-    model = DayModel(date)
-    for s in day.get("races") or []:
-        if not isinstance(s, dict):
-            continue
-        row = _day_row_from_summary(s)
-        rid = str(row.get("id") or "")
-        if not rid:
-            continue
-        if _is_banei(rid, str(row.get("track") or "")):
-            model.skipped_banei += 1
-            continue
-        model.summaries[rid] = row
-    for rid in list(model.summaries.keys()):
-        resp = get("/api/race/" + urllib.parse.quote(rid, safe=""))
-        _add_detail(model, resp.get("detail"), odds=resp.get("odds"),
-                    analysis_ready=resp.get("analysis_ready"),
-                    updated_at=resp.get("detail_updated_at"))
-    return model
-
-
 def main() -> int:
     p = argparse.ArgumentParser()
-    p.add_argument("--input", help="payload JSON file (sync payload / official snapshot / full day response)")
-    p.add_argument("--fetch-date", help="read the day back from the API instead of a file")
-    p.add_argument("--api-base", default="https://kraiz-api.4b89h4fydd.workers.dev")
+    p.add_argument("--input", required=True,
+                   help="lane payload JSON file (sync payload / official snapshot / full day response)")
     p.add_argument("--out-dir", default="arvexq/ui/static/api-static")
     p.add_argument("--with-day-full", action="store_true",
                    help="also write day-full/<date>.json (local/audit use; too large to deploy)")
@@ -1372,13 +1334,8 @@ def main() -> int:
 
     generated_at = datetime.now(JST).isoformat(timespec="seconds")
     try:
-        if args.fetch_date:
-            model = fetch_model(args.api_base, args.fetch_date)
-        elif args.input:
-            payload = json.loads(Path(args.input).read_text(encoding="utf-8"))
-            model = detect_model(payload)
-        else:
-            p.error("one of --input or --fetch-date is required")
+        payload = json.loads(Path(args.input).read_text(encoding="utf-8"))
+        model = detect_model(payload)
         if args.merge_existing and DATE_RE.match(model.date or ""):
             base = model_from_existing_packs(Path(args.out_dir), model.date)
             if base.summaries or base.details:
