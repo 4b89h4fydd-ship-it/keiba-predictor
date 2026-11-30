@@ -27,7 +27,7 @@ name: ARVEXQ Static API
 
 on:
   workflow_run:
-    workflows: ["ARVEXQ Full Prefetch", "arvexq-rewrite-publish", "ARVEXQ Realtime Sync"]
+    workflows: ["ARVEXQ Full Prefetch", "arvexq-rewrite-publish", "ARVEXQ Realtime Sync", "ARVEXQ Result Ingest"]
     types: [completed]
     branches: [main]
   workflow_dispatch:
