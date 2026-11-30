@@ -93,6 +93,27 @@ UA = (
 )
 DEBUG = os.environ.get("NK_DEBUG") == "1"
 
+# 各馬評価モーダルの URL テンプレート上書き（検証用）。
+# 例: NK_ANALYSIS_URL_TEMPLATE="https://{sp}/race/modal/horse.html?race_id={rid}&horse_id={hid}&tab=2"
+ANALYSIS_URL_TEMPLATE = os.environ.get("NK_ANALYSIS_URL_TEMPLATE", "")
+
+# ブラウザ（colorbox の Ajax 読み込み）が実際に送るヘッダの再現。
+# 従来の X-Requested-With のみではシェル応答だったため、切り分け
+# 用に Sec-Fetch-* / Accept / Referer（SP出馬表）まで揃えた試行を
+# 追加する。UA は既存の UA 定数（Chrome/120）と揃える。
+BROWSER_MODAL_HEADERS = {
+    "X-Requested-With": "XMLHttpRequest",
+    "Accept": "text/html, */*; q=0.01",
+    "Accept-Language": "ja,en-US;q=0.7,en;q=0.3",
+    "Sec-Fetch-Dest": "empty",
+    "Sec-Fetch-Mode": "cors",
+    "Sec-Fetch-Site": "same-origin",
+    "sec-ch-ua": '"Not_A Brand";v="8", "Chromium";v="120", '
+                 '"Google Chrome";v="120"',
+    "sec-ch-ua-mobile": "?0",
+    "sec-ch-ua-platform": '"Windows"',
+}
+
 PC_HOST = {"jra": "race.netkeiba.com", "nar": "nar.netkeiba.com"}
 SP_HOST = {"jra": "race.sp.netkeiba.com", "nar": "nar.sp.netkeiba.com"}
 
@@ -4089,12 +4110,16 @@ class DayCollector:
         missing: list[str] = []
         shell_seen = False
         shell_summary = ""
+        probe_memos: list[str] = []
         pc = PC_HOST[circuit]
         for number in sorted(roster, key=lambda n: int(n)):
             name = (roster.get(number) or {}).get("name")
             hid = (links.get(number) or (None, None))[0] \
                 or self.horse_ids.get(race_id, {}).get(number)
             candidates: list[str] = []
+            if ANALYSIS_URL_TEMPLATE and hid:
+                candidates.append(ANALYSIS_URL_TEMPLATE.format(
+                    sp=sp, pc=pc, rid=race_id, hid=hid))
             if number in links:
                 candidates.append(links[number][1])
             if hid:
@@ -4130,6 +4155,24 @@ class DayCollector:
                     except CollectError:
                         continue
                     entry = parse_horse_analysis(mhtml, name)
+                    if entry is None and not probe_memos:
+                        # 切り分け用: ブラウザ相当ヘッダでもう一度
+                        # 取り、試行メモ（ステータス・バイト数・
+                        # 最終URL・シェルか否か）を残す。
+                        status, bhtml, final = self.get_raw(
+                            variant, referer=sp_shutuba,
+                            headers=BROWSER_MODAL_HEADERS)
+                        is_shell = len(bhtml) < 3000 or \
+                            "総合評価" not in bhtml
+                        probe_memos.append(
+                            f"browser-headers status={status} "
+                            f"bytes={len(bhtml)} shell={is_shell} "
+                            f"final={final}")
+                        if bhtml:
+                            entry = parse_horse_analysis(
+                                bhtml, name)
+                            if entry is not None:
+                                mhtml = bhtml
                     if entry is not None:
                         break
                     reason = analysis_absent_reason(mhtml)
@@ -4162,6 +4205,8 @@ class DayCollector:
                 + f": 馬番 {','.join(missing)}"
             if shell_summary:
                 reason += f" [shell assets: {shell_summary}]"
+            if probe_memos:
+                reason += f" [probe: {'; '.join(probe_memos)}]"
             self.fail(circuit, race_id, aq_id, "analysis", reason)
         elif not horses and not absent:
             self.fail(circuit, race_id, aq_id, "analysis",
