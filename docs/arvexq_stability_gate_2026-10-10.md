@@ -1,5 +1,9 @@
 # ARVEXQ Stability Gate — 2026-10-10
 
+Historical record: D1 and its sync workflow have since been retired in favor
+of the GitHub Pages static API pack. References below describe the 2026-10-10
+state, not the current deployment.
+
 ## Verified in repository
 - app.py reduced from 1,060,034 to 364,324 bytes; pure functions separated.
 - Latest full CI validation succeeded at bd906f5f.
