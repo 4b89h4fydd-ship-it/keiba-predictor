@@ -1,0 +1,264 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "triple-umantan",
+ "date": "2026-11-30",
+ "venue": "大井",
+ "races": [
+  {
+   "raceId": "nar-2026-11-30-大井-10",
+   "track": "大井",
+   "raceNumber": 10,
+   "title": "シクラメン特別Ｃ２選抜牝馬",
+   "startTime": "19:30",
+   "candidates": [
+    {
+     "number": 8,
+     "name": "プラウドメアリー",
+     "winProbability": 0.3532
+    },
+    {
+     "number": 4,
+     "name": "ナックジャスパー",
+     "winProbability": 0.2435
+    },
+    {
+     "number": 10,
+     "name": "グリューネベルグ",
+     "winProbability": 0.1219
+    },
+    {
+     "number": 14,
+     "name": "ビップクララ",
+     "winProbability": 0.1148
+    },
+    {
+     "number": 13,
+     "name": "ヤマノリッチ",
+     "winProbability": 0.0375
+    },
+    {
+     "number": 12,
+     "name": "ヨドギミ",
+     "winProbability": 0.0339
+    },
+    {
+     "number": 1,
+     "name": "サントグラール",
+     "winProbability": 0.0316
+    },
+    {
+     "number": 11,
+     "name": "ヨシノローズ",
+     "winProbability": 0.0232
+    },
+    {
+     "number": 7,
+     "name": "コウソクユノ",
+     "winProbability": 0.0128
+    },
+    {
+     "number": 5,
+     "name": "パールペンダント",
+     "winProbability": 0.0093
+    },
+    {
+     "number": 2,
+     "name": "ドリームパンサー",
+     "winProbability": 0.0076
+    },
+    {
+     "number": 9,
+     "name": "ハッチトポッチ",
+     "winProbability": 0.0038
+    },
+    {
+     "number": 3,
+     "name": "ハヤマデイズ",
+     "winProbability": 0.0034
+    },
+    {
+     "number": 6,
+     "name": "エスカラムサ",
+     "winProbability": 0.0034
+    }
+   ],
+   "selected": [
+    {
+     "firstNumber": 8,
+     "firstName": "プラウドメアリー",
+     "secondNumber": 4,
+     "secondName": "ナックジャスパー",
+     "prob": 0.132969,
+     "reason": "本線。勝率トップの8プラウドメアリーは新聞も◎で力が抜けている。相手は同コースで2・3着と安定する高橋昭騎手の4ナックジャスパー。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "グリューネベルグ",
+     "secondNumber": 8,
+     "secondName": "プラウドメアリー",
+     "prob": 0.049032,
+     "reason": "精査。10グリューネベルグはマリア指数◎の伏兵。前2走は1600で崩れたが、主戦の笹川翼に戻る1400なら一変があっても。勝ち切る場合の相手は実力最上位の8。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-11-30-大井-11",
+   "track": "大井",
+   "raceNumber": 11,
+   "title": "カノープス賞Ｂ１二Ｂ２一選抜特別",
+   "startTime": "20:10",
+   "candidates": [
+    {
+     "number": 8,
+     "name": "サトノリリウム",
+     "winProbability": 0.6079
+    },
+    {
+     "number": 3,
+     "name": "ホワイトマジック",
+     "winProbability": 0.1499
+    },
+    {
+     "number": 7,
+     "name": "ドキドキ",
+     "winProbability": 0.0653
+    },
+    {
+     "number": 4,
+     "name": "ゴールドジャッジ",
+     "winProbability": 0.0581
+    },
+    {
+     "number": 1,
+     "name": "コスモソンジュ",
+     "winProbability": 0.0337
+    },
+    {
+     "number": 9,
+     "name": "ランベリー",
+     "winProbability": 0.0336
+    },
+    {
+     "number": 2,
+     "name": "ゴールデンブザー",
+     "winProbability": 0.0222
+    },
+    {
+     "number": 6,
+     "name": "ハードワイヤード",
+     "winProbability": 0.0192
+    },
+    {
+     "number": 5,
+     "name": "ランプロン",
+     "winProbability": 0.01
+    }
+   ],
+   "selected": [
+    {
+     "firstNumber": 8,
+     "firstName": "サトノリリウム",
+     "secondNumber": 3,
+     "secondName": "ホワイトマジック",
+     "prob": 0.2324,
+     "reason": "本線。8サトノリリウムは和田譲騎手で大井1200を逃げ切って2勝の実績。ここもハナを切れば止まらない。相手は大井1200で2着のある3ホワイトマジック。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "ドキドキ",
+     "secondNumber": 8,
+     "secondName": "サトノリリウム",
+     "prob": 0.042469,
+     "reason": "精査。7ドキドキは主戦の和田譲が本命馬に乗るため藤本現に乗り替わり。それでも大井1200の勝ち鞍がある馬で、本命が競り負ける展開なら逆転の目がある。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-11-30-大井-12",
+   "track": "大井",
+   "raceNumber": 12,
+   "title": "シリウス賞Ｂ２二選抜特別",
+   "startTime": "20:50",
+   "candidates": [
+    {
+     "number": 2,
+     "name": "ヴュルディヒ",
+     "winProbability": 0.3006
+    },
+    {
+     "number": 4,
+     "name": "サヨノトレイダー",
+     "winProbability": 0.1539
+    },
+    {
+     "number": 3,
+     "name": "スルガダイナゴン",
+     "winProbability": 0.1484
+    },
+    {
+     "number": 8,
+     "name": "メイショウタビズキ",
+     "winProbability": 0.12
+    },
+    {
+     "number": 5,
+     "name": "ミッキーストライク",
+     "winProbability": 0.1024
+    },
+    {
+     "number": 1,
+     "name": "サンディエゴ",
+     "winProbability": 0.0932
+    },
+    {
+     "number": 7,
+     "name": "ウォークアップ",
+     "winProbability": 0.0298
+    },
+    {
+     "number": 6,
+     "name": "ポッドフェスタ",
+     "winProbability": 0.0215
+    },
+    {
+     "number": 10,
+     "name": "キトン",
+     "winProbability": 0.0099
+    },
+    {
+     "number": 9,
+     "name": "アレンパ",
+     "winProbability": 0.0087
+    },
+    {
+     "number": 12,
+     "name": "イチニチショチョウ",
+     "winProbability": 0.0067
+    },
+    {
+     "number": 11,
+     "name": "スミソニアン",
+     "winProbability": 0.005
+    }
+   ],
+   "selected": [
+    {
+     "firstNumber": 2,
+     "firstName": "ヴュルディヒ",
+     "secondNumber": 3,
+     "secondName": "スルガダイナゴン",
+     "prob": 0.063782,
+     "reason": "本線。2ヴュルディヒは和田譲騎手とのコンビで大井1800・2400と連続2着の中距離実績馬。相手は指数が全馬最上位で、大井2000の3着がある3スルガダイナゴン。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "キトン",
+     "secondNumber": 2,
+     "secondName": "ヴュルディヒ",
+     "prob": 0.003006,
+     "reason": "精査。10キトンは大井2000で2着2回の実績があり、今回は単騎で逃げられる組み合わせ。吉川・マリア両紙の◎が付く伏兵で、スローに落とせれば主戦・御神本騎手の逃げ切りがある。相手は実力上位の2。"
+    }
+   ]
+  }
+ ]
+}
