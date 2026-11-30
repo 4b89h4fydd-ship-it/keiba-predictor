@@ -47,12 +47,6 @@ from rewrite.analysis.shadow_v9 import postprocess_forecast
 from rewrite.data.normalize import Obs, RaceRecord, RunnerRecord, obs
 from rewrite.output.api_shape import MODEL_VERSION
 from rewrite.safety.contracts import Segment
-from scripts.arvexq_rewrite_publish import (
-    NAR_DECAY_V9B_ABILITY_MODEL_VERSION,
-    V9B_LANE,
-    _override_guard_upgrade_info,
-    build_publish_detail,
-)
 from tests.test_publish_mass_feature_archive import (
     EXTRAS,
     ODDS,
@@ -275,108 +269,6 @@ class ApplyOverrideGuardTests(TestCase):
         self.assertEqual(info["reason"], "insufficient-strengths")
 
 
-def stored_detail(*, lane=V9B_LANE, stamp="absent", missing_odds=(),
-                  scratched=(), odds_value=3.0) -> dict:
-    horses = []
-    for n in (1, 2, 3, 4, 5):
-        horse = {"horseNumber": n, "name": NAMES[n]}
-        if n not in missing_odds:
-            horse["winOdds"] = odds_value
-        if n in scratched:
-            horse["status"] = "出走取消"
-        horses.append(horse)
-    marker = {
-        "modelVersion": MODEL_VERSION,
-        "publishedAt": PUBLISHED_AT,
-        "receiptSha256": RECEIPT,
-        "abilityLane": lane,
-        "temperature": 0.6692,
-        "blendApplied": True,
-        "postProcessing": {
-            "type": "temperature+market-blend", "temperature": 0.6692,
-            "blendWeight": 0.5, "blendApplied": True},
-    }
-    if stamp == "current":
-        marker["overrideGuard"] = {
-            "version": GUARD_VERSION, "applied": True,
-            "marginThreshold": MARGIN_THRESHOLD,
-            "regressionLambda": REGRESSION_LAMBDA, "aFired": False,
-            "modelPick": 1, "favourite": 1, "margin": -0.017}
-    elif stamp == "old-version":
-        marker["overrideGuard"] = {
-            "version": "override-guard-v0", "applied": True}
-    elif stamp == "not-applied":
-        marker["overrideGuard"] = {
-            "version": GUARD_VERSION, "applied": False}
-    roster = [{"horseNumber": n, "name": NAMES[n]}
-              for n in (1, 2, 3, 4, 5) if n not in scratched]
-    diagnosis = [{"horseNumber": n, "abilityScore": 0.5}
-                 for n in (1, 2, 3, 4, 5)]
-    unified = {"receiptSha256": RECEIPT, "roster": roster,
-               "diagnosis": diagnosis,
-               "abilityModelVersion":
-                   NAR_DECAY_V9B_ABILITY_MODEL_VERSION}
-    return {
-        "id": RACE_ID, "date": DATE, "scheduledStartTime": POST,
-        "circuit": "地方", "venue": "金沢",
-        "predictionStatus": "ready",
-        "predictionModelVersion": MODEL_VERSION,
-        "preparedMeta": {"rewritePublish": marker},
-        "unifiedForecast": unified,
-        "horses": horses,
-    }
-
-
-class OverrideGuardQualificationTests(TestCase):
-    def test_qualifies_without_stamp(self):
-        info = _override_guard_upgrade_info(stored_detail(), NOW)
-        self.assertIsNotNone(info)
-        self.assertEqual(info["reason"], "override-guard-upgrade")
-        self.assertEqual(info["publishedAt"], PUBLISHED_AT)
-        self.assertEqual(info["previousAbilityLane"], V9B_LANE)
-
-    def test_current_stamp_never_qualifies(self):
-        detail = stored_detail(stamp="current")
-        self.assertIsNone(_override_guard_upgrade_info(detail, NOW))
-
-    def test_old_version_stamp_qualifies_once_more(self):
-        detail = stored_detail(stamp="old-version")
-        self.assertIsNotNone(_override_guard_upgrade_info(detail, NOW))
-
-    def test_not_applied_stamp_qualifies(self):
-        detail = stored_detail(stamp="not-applied")
-        self.assertIsNotNone(_override_guard_upgrade_info(detail, NOW))
-
-    def test_other_lanes_never_qualify(self):
-        for lane in ("v8-elo-speed2", "v1-prior"):
-            detail = stored_detail(lane=lane)
-            self.assertIsNone(
-                _override_guard_upgrade_info(detail, NOW), lane)
-
-    def test_missing_marker_never_qualifies(self):
-        detail = stored_detail()
-        del detail["preparedMeta"]
-        self.assertIsNone(_override_guard_upgrade_info(detail, NOW))
-
-    def test_incomplete_current_odds_never_qualify(self):
-        detail = stored_detail(missing_odds=(4,))
-        self.assertIsNone(_override_guard_upgrade_info(detail, NOW))
-        detail = stored_detail(odds_value=1.0)
-        self.assertIsNone(_override_guard_upgrade_info(detail, NOW))
-
-    def test_scratched_runner_without_odds_still_qualifies(self):
-        detail = stored_detail(missing_odds=(5,), scratched=(5,))
-        self.assertIsNotNone(_override_guard_upgrade_info(detail, NOW))
-
-    def test_post_guard(self):
-        detail = stored_detail()
-        just_before = datetime(2026, 11, 4, 12, 49, tzinfo=JST)
-        self.assertIsNotNone(
-            _override_guard_upgrade_info(detail, just_before))
-        at_post = datetime(2026, 11, 4, 12, 50, tzinfo=JST)
-        self.assertIsNone(_override_guard_upgrade_info(detail, at_post))
-
-
 def _race_with_missing_odds() -> RaceRecord:
     missing = Obs(None, "test", "not_captured")
     runners = []
@@ -397,72 +289,6 @@ def _race_with_missing_odds() -> RaceRecord:
         surface=obs("ダート", "test"), weather=missing,
         condition=missing, updated_at=missing, segment=Segment.NAR,
         source="test", runners=tuple(runners))
-
-
-def _build(detail, race=None):
-    with patch("scripts.arvexq_rewrite_publish.normalize_race",
-               return_value=race or fabricated_race()), \
-            patch("scripts.arvexq_rewrite_publish.forecast_race_v8",
-                  return_value=v8_forecast()), \
-            patch("scripts.arvexq_rewrite_publish._load_v8_extras",
-                  return_value=EXTRAS), \
-            patch("scripts.arvexq_rewrite_publish._load_nk_materials",
-                  return_value={}):
-        return build_publish_detail(
-            detail, {"race_id": RACE_ID, "id": RACE_ID}, NOW)
-
-
-class OverrideGuardBuildTests(TestCase):
-    def test_build_reissues_and_stamps_guard(self):
-        new, receipt = _build(stored_detail())
-        self.assertIsNotNone(new, receipt)
-        marker = new["preparedMeta"]["rewritePublish"]
-        stamp = marker["overrideGuard"]
-        self.assertTrue(stamp["applied"])
-        self.assertEqual(stamp["version"], GUARD_VERSION)
-        self.assertEqual(stamp["marginThreshold"], MARGIN_THRESHOLD)
-        self.assertEqual(stamp["regressionLambda"], REGRESSION_LAMBDA)
-        # Fixture: the blended pick IS the favourite, so step A
-        # does not fire; step B still applies.
-        self.assertFalse(stamp["aFired"])
-        self.assertEqual(stamp["modelPick"], 1)
-        self.assertEqual(stamp["favourite"], 1)
-        self.assertEqual(marker["firstPublishedAt"], PUBLISHED_AT)
-        revision = marker["revision"]
-        self.assertEqual(revision["kind"], "override-guard-upgrade")
-        self.assertEqual(revision["reason"], "override-guard-upgrade")
-        self.assertEqual(revision["revisionCount"], 1)
-        self.assertEqual(revision["previousReceiptSha256"], RECEIPT)
-        self.assertIsNotNone(verified_unified(new))
-        # Structural exactly-once: the re-issued detail no longer
-        # qualifies.
-        self.assertIsNone(_override_guard_upgrade_info(new, NOW))
-
-    def test_build_probabilities_match_manual_chain(self):
-        new, _receipt = _build(stored_detail())
-        self.assertIsNotNone(new)
-        blended, _pp_info = postprocess_forecast(
-            v8_forecast(), arm="v9b", win_odds=ODDS)
-        expected_forecast, info = apply_override_guard(blended, ODDS)
-        self.assertTrue(info["applied"])
-        expected = {r.number: r.p_win
-                    for r in expected_forecast.runners}
-        built = {d["horseNumber"]: d["winProbability"]
-                 for d in new["unifiedForecast"]["diagnosis"]}
-        self.assertEqual(sorted(built), sorted(expected))
-        for n in expected:
-            self.assertAlmostEqual(built[n], expected[n], places=4)
-
-    def test_build_keeps_frozen_when_guard_cannot_land(self):
-        # The stored detail qualifies (its recorded odds are
-        # complete), but the rebuild payload's odds no longer
-        # cover the vector, so the guard cannot land: the frozen
-        # forecast is kept and the qualification stands.
-        new, reason = _build(stored_detail(),
-                             race=_race_with_missing_odds())
-        self.assertIsNone(new)
-        self.assertTrue(reason.startswith("frozen:"), reason)
-        self.assertIn("override-guard rebuild did not land", reason)
 
 
 if __name__ == "__main__":

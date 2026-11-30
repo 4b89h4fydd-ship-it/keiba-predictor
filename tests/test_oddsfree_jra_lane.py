@@ -194,7 +194,7 @@ _PUB_NAMES = {n: f'馬{n}' for n in range(1, 7)}
 _PUB_ODDS = {1: 2.0, 2: 3.5, 3: 5.0, 4: 8.0, 5: 15.0, 6: 30.0}
 
 
-def _pub_race():
+def _pub_race(segment=Segment.JRA_FLAT):
     missing = Obs(None, 'test', 'not_captured')
     runners = []
     for number in range(1, 7):
@@ -213,7 +213,7 @@ def _pub_race():
         start_time=obs('11:20', 'test'),
         distance=obs(1600, 'test'), surface=obs('芝', 'test'),
         weather=missing, condition=missing, updated_at=missing,
-        segment=Segment.JRA_FLAT, source='test',
+        segment=segment, source='test',
         runners=tuple(runners))
 
 
@@ -236,8 +236,8 @@ def _pub_detail():
             'circuit': '中央', 'track': '東京', 'horses': horses}
 
 
-def _pub_build(predict):
-    race = _pub_race()
+def _pub_build(predict, race=None):
+    race = _pub_race() if race is None else race
     forecast = _pub_forecast()
     extras = {_PUB_RID: {'segment': 'jra_flat',
                          'extras': {str(n): {'elo': 1500.0,
@@ -250,8 +250,6 @@ def _pub_build(predict):
               return_value=extras),
         patch('scripts.arvexq_rewrite_publish.forecast_race_v8',
               return_value=forecast),
-        patch('scripts.arvexq_rewrite_publish.postprocess_forecast',
-              return_value=(forecast, {'passthrough': 'test'})),
     ]
     if isinstance(predict, Exception):
         patches.append(patch(
@@ -347,3 +345,38 @@ class ShippedAccumulationTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+# --- Old-route removal (2026-11-30) ------------------------------
+# The clean-forecast composition is deleted from the publish
+# build (see the NAR twin's note): a JRA flat publication carries
+# none of the retired stamps, and a jumps race — which the
+# retired path used to issue on a v1 vector — is not published
+# at all, matching the standing exclusion.
+
+
+class OldRouteRemovalJraTest(unittest.TestCase):
+    def test_applied_publication_carries_no_old_method_stamps(self):
+        new, receipt = _pub_build({
+            'status': 'applied', 'version': lane.LANE_VERSION,
+            'probs': {1: 0.30, 2: 0.25, 3: 0.20, 4: 0.12,
+                      5: 0.08, 6: 0.05},
+            'coverage': {'press_all': 1.0, 'pace_start_pct': 1.0,
+                         'pace_c3_pct': 1.0},
+            'temperature': 1.1, 'train_races': 111,
+            'train_dates': ['2026-11-26']})
+        self.assertIsNotNone(new, receipt)
+        marker = new['preparedMeta']['rewritePublish']
+        self.assertTrue(marker['oddsfreeJra']['applied'])
+        for key in ('cleanForecast', 'nkMaterials', 'overrideGuard',
+                    'v9bPassthrough', 'postProcessing', 'temperature',
+                    'blendApplied'):
+            self.assertNotIn(key, marker)
+
+    def test_jumps_race_is_not_published(self):
+        new, reason = _pub_build(
+            {'status': 'applied', 'version': lane.LANE_VERSION,
+             'probs': {n: 1.0 / 6 for n in range(1, 7)}},
+            race=_pub_race(segment=Segment.JUMPS))
+        self.assertIsNone(new)
+        self.assertIn('jumps races are not published', reason)

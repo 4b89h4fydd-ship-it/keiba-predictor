@@ -32,8 +32,8 @@ from scripts.arvexq_rewrite_publish import (
 from tests.test_publish_mass_feature_archive import build, fresh_detail
 
 JST = ZoneInfo("Asia/Tokyo")
-DATE = "2026-11-04"
-RACE_ID = "nar-2026-11-04-金沢-01"
+DATE = "2026-12-04"
+RACE_ID = "nar-2026-12-04-金沢-01"
 
 
 def published_detail():
@@ -132,7 +132,7 @@ class LocalSnapshotSealTests(TestCase):
             self.assertIn("marks-mismatch", reason)
 
 
-FIXED_NOW = datetime(2026, 11, 4, 10, 5, tzinfo=JST)
+FIXED_NOW = datetime(2026, 12, 4, 10, 5, tzinfo=JST)
 
 
 class _FixedDateTime(datetime):
@@ -169,6 +169,15 @@ class PublishDateLocalVerifyTests(TestCase):
                               "segment": "nar",
                               "extras": {str(n): {"elo": 1500.0}
                                          for n in (1, 2, 3, 4, 5)}}}), \
+                    patch("arvexq.prediction.oddsfree_nar.predict_race",
+                          return_value={
+                              "status": "applied",
+                              "version": "oddsfree-nar-v2",
+                              "probs": {1: 0.30, 2: 0.25, 3: 0.20,
+                                        4: 0.15, 5: 0.10},
+                              "coverage": {"press_all": 1.0},
+                              "temperature": 1.1, "train_races": 210,
+                              "train_dates": ["2026-11-29"]}), \
                     patch("scripts.arvexq_rewrite_publish.datetime",
                           _FixedDateTime), \
                     redirect_stdout(stdout):

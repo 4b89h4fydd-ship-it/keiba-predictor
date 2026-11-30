@@ -35,10 +35,10 @@ from scripts.arvexq_rewrite_publish import (
 from scripts.export_motherduck_frozen_ranking import transform_item
 
 JST = ZoneInfo("Asia/Tokyo")
-RACE_ID = "nar-2026-11-04-金沢-01"
-DATE = "2026-11-04"
+RACE_ID = "nar-2026-12-04-金沢-01"
+DATE = "2026-12-04"
 POST = "12:50"
-NOW = datetime(2026, 11, 4, 10, 5, tzinfo=JST)  # 165 min before post
+NOW = datetime(2026, 12, 4, 10, 5, tzinfo=JST)  # 165 min before post
 NAMES = {1: "アアア", 2: "イイイ", 3: "ウウウ", 4: "エエエ", 5: "オオオ"}
 ODDS = {1: 2.4, 2: 3.1, 3: 5.5, 4: 9.0, 5: 21.0}
 STRENGTHS = {1: 0.30, 2: 0.25, 3: 0.20, 4: 0.15, 5: 0.10}
@@ -114,13 +114,27 @@ EXTRAS = {RACE_ID: {"segment": "nar",
                     "extras": {str(n): {"elo": 1500.0} for n in NAMES}}}
 
 
+# Post-cutover (2026-11-30) the build publishes a NAR race only
+# through the materials-only lane; the fixture stubs it applied
+# with the same strengths the v8 forecast carries.
+ODDSFREE_APPLIED = {
+        "status": "applied", "version": "oddsfree-nar-v2",
+        "probs": dict(STRENGTHS),
+        "coverage": {"press_all": 1.0, "nk_avg5": 1.0,
+                     "pace_c3_pct": 1.0},
+        "temperature": 1.1, "train_races": 210,
+        "train_dates": ["2026-11-29"]}
+
+
 def build(detail=None):
     with patch("scripts.arvexq_rewrite_publish.normalize_race",
                return_value=fabricated_race()), \
             patch("scripts.arvexq_rewrite_publish.forecast_race_v8",
                   return_value=v8_forecast()), \
             patch("scripts.arvexq_rewrite_publish._load_v8_extras",
-                  return_value=EXTRAS):
+                  return_value=EXTRAS), \
+            patch("arvexq.prediction.oddsfree_nar.predict_race",
+                  return_value=ODDSFREE_APPLIED):
         return build_publish_detail(
             detail if detail is not None else fresh_detail(),
             {"race_id": RACE_ID, "id": RACE_ID}, NOW)
@@ -147,7 +161,7 @@ class MassFeatureArchiveHelperTests(TestCase):
     def test_helper_excludes_banei(self):
         detail = fresh_detail()
         detail["track"] = "帯広"
-        detail["id"] = "nar-2026-11-04-帯広-01"
+        detail["id"] = "nar-2026-12-04-帯広-01"
         archive, status = _build_mass_feature_archive(detail)
         self.assertIsNone(archive)
         self.assertEqual(status["status"], "excluded-banei")

@@ -35,7 +35,7 @@ from zoneinfo import ZoneInfo
 
 from rewrite.output.api_shape import MODEL_VERSION
 from scripts.arvexq_rewrite_publish import (
-    _marker_lane, _supply_report, publish_date)
+    _marker_lane, _standing_lane, _supply_report, publish_date)
 
 JST = ZoneInfo("Asia/Tokyo")
 DATE = "2099-01-01"
@@ -117,7 +117,7 @@ EXTRAS = {RACE_ID: {"segment": "nar",
                     "extras": {str(n): {"elo": 1500.0} for n in NAMES}}}
 
 
-def run_publish(details: dict, extras: dict):
+def run_publish(details: dict, extras: dict, predict=None):
     """publish_date (dry-run) over a fake API serving ``details``.
 
     Returns (counts, stdout, cwd) with the alert file, if any, left
@@ -145,6 +145,8 @@ def run_publish(details: dict, extras: dict):
                      "pace_c3_pct": 1.0},
         "temperature": 1.1, "train_races": 210,
         "train_dates": ["2098-12-31"]}
+    if predict is None:
+        predict = oddsfree_applied
     tmp = tempfile.TemporaryDirectory()
     stdout = io.StringIO()
     cwd = os.getcwd()
@@ -157,7 +159,7 @@ def run_publish(details: dict, extras: dict):
                 patch("scripts.arvexq_rewrite_publish._load_v8_extras",
                       return_value=extras), \
                 patch("arvexq.prediction.oddsfree_nar.predict_race",
-                      return_value=oddsfree_applied), \
+                      return_value=predict), \
                 patch("scripts.arvexq_rewrite_publish.datetime",
                       _FixedDateTime), \
                 redirect_stdout(stdout):
@@ -180,6 +182,25 @@ class MarkerLaneTests(TestCase):
             {"preparedMeta": {"rewritePublish": {}}}))
         self.assertIsNone(_marker_lane(None))
         self.assertIsNone(_marker_lane("nope"))
+
+
+class StandingLaneTests(TestCase):
+    def test_oddsfree_stamp_wins_over_scaffolding_lane(self):
+        detail = {"preparedMeta": {"rewritePublish": {
+            "abilityLane": "v1-prior",
+            "oddsfreeNar": {"applied": True}}}}
+        self.assertEqual(_standing_lane(detail), "oddsfree-nar")
+        detail = {"preparedMeta": {"rewritePublish": {
+            "abilityLane": "v8-elo-speed2",
+            "oddsfreeJra": {"applied": True}}}}
+        self.assertEqual(_standing_lane(detail), "oddsfree-jra")
+
+    def test_without_applied_stamp_the_ability_lane_stands(self):
+        detail = {"preparedMeta": {"rewritePublish": {
+            "abilityLane": "v9b-cal-market",
+            "oddsfreeNar": {"applied": False}}}}
+        self.assertEqual(_standing_lane(detail), "v9b-cal-market")
+        self.assertIsNone(_standing_lane({}))
 
 
 class SupplyReportTests(TestCase):
@@ -266,16 +287,40 @@ class SupplyReportTests(TestCase):
 
 
 class PublishSupplyAlertTests(TestCase):
-    def test_fresh_publish_without_extras_alerts(self):
-        # The 2026-11-14/15 shape: unpublished race, extras file
-        # missing, still before post. Since 2026-11-15 the race
-        # defers until its post time instead of falling back to v1
-        # at the old 06:00 deadline, so this run serves nothing —
-        # and says so loudly (scope "none-served").
+    def test_fresh_publish_without_extras_is_quiet(self):
+        # Since the old forecast routes were deleted (2026-11-30)
+        # a missing extras file no longer degrades or defers a
+        # publication: the v8 extras only feed the ability
+        # scaffolding (display scores), and the issued
+        # probabilities are the materials lane's. The race
+        # publishes, its standing lane is the materials lane (not
+        # the v1 scaffolding it happens to stand on), and the day
+        # is quiet — the extras file's absence is recorded in the
+        # counts, not shouted.
         counts, out, tmp = run_publish({RACE_ID: fresh_detail()}, {})
         with tmp:
+            self.assertEqual(counts["published"], 1)
+            self.assertEqual(counts["v1Fallback"], 0)
+            self.assertFalse(counts["extrasPresent"])
+            self.assertEqual(counts["supplyAlert"], "none")
+            self.assertNotIn("SUPPLY ALERT", out)
+            self.assertFalse(
+                (Path(tmp.name) / f"supply-alert-{DATE}.json")
+                .exists())
+
+    def test_fresh_publish_without_records_alerts(self):
+        # The none-served shape of the new build: the date has no
+        # materials records file, so the materials lane cannot
+        # apply and — the old routes being deleted — the race is
+        # not published at all. The run serves nothing and says so
+        # loudly (scope "none-served").
+        counts, out, tmp = run_publish(
+            {RACE_ID: fresh_detail()}, {},
+            predict={"status": "unavailable",
+                     "version": "oddsfree-nar-v2"})
+        with tmp:
             self.assertEqual(counts["published"], 0)
-            self.assertEqual(counts["deferred"], 1)
+            self.assertEqual(counts["skipped"], 1)
             self.assertEqual(counts["v1Fallback"], 0)
             self.assertFalse(counts["extrasPresent"])
             self.assertEqual(counts["supplyAlert"], "none-served")

@@ -261,6 +261,23 @@ def _build_with_bias(detail, day_races):
               return_value=EXTRAS),
         patch("scripts.arvexq_rewrite_publish._load_nk_materials",
               return_value=materials),
+        # The fixture date (2026-11-17) predates the lane's
+        # cutover; arm the lane for the fixture date so the
+        # build below exercises the current route.
+        patch("scripts.arvexq_rewrite_publish"
+              ".ODDSFREE_NAR_CUTOVER_DATE", DATE),
+        # Post-cutover the build publishes only through the
+        # materials-only lane; stub it applied with fixed
+        # probabilities so the bias assertions below isolate
+        # the display overlay.
+        patch("arvexq.prediction.oddsfree_nar.predict_race",
+              return_value={
+                  "status": "applied", "version": "oddsfree-nar-v2",
+                  "probs": {1: 0.30, 2: 0.25, 3: 0.20, 4: 0.15,
+                            5: 0.10},
+                  "coverage": {"press_all": 1.0},
+                  "temperature": 1.1, "train_races": 210,
+                  "train_dates": ["2026-11-29"]}),
     ]
     for c in ctx:
         c.start()
@@ -279,16 +296,13 @@ class BiasPaceBuildTests(TestCase):
     def test_build_displays_the_bias_read_and_stamps_no_bias_term(self):
         new, receipt = _build_with_bias(fresh_detail(), self.DAY)
         self.assertIsNotNone(new, receipt)
-        stamp = new["preparedMeta"]["rewritePublish"]["nkMaterials"]
-        self.assertTrue(stamp["applied"])
-        # Clean-forecast-v2 (2026-11-28 rebuild): the bias
-        # read no longer stands in the probability path, so
-        # the stamp records no bias term, no trial label and
-        # no bias block — the stamp is the foundation's alone.
-        self.assertEqual(stamp["version"], "clean-forecast-v5")
-        self.assertNotIn("terms", stamp)
-        self.assertNotIn("biasPace", stamp)
-        self.assertNotIn("biasPaceTrial", stamp)
+        # Since the clean-forecast path was deleted
+        # (2026-11-30) no nkMaterials stamp exists at all:
+        # the bias read stands in the display blocks below
+        # and nowhere in the lane marker.
+        marker = new["preparedMeta"]["rewritePublish"]
+        self.assertNotIn("nkMaterials", marker)
+        self.assertNotIn("cleanForecast", marker)
         # Display data: the provenance estimate carries the
         # real read, and the sibling block carries the summary.
         estimated = new["biasProvenance"]["estimated"]
@@ -303,20 +317,17 @@ class BiasPaceBuildTests(TestCase):
     def test_build_without_day_races_stamps_no_bias(self):
         new, receipt = _build_with_bias(fresh_detail(), None)
         self.assertIsNotNone(new, receipt)
-        stamp = new["preparedMeta"]["rewritePublish"]["nkMaterials"]
-        self.assertNotIn("biasPace", stamp)
-        self.assertNotIn("biasPaceTrial", stamp)
-        self.assertNotIn("terms", stamp)
+        marker = new["preparedMeta"]["rewritePublish"]
+        self.assertNotIn("nkMaterials", marker)
         self.assertNotIn("biasPace", new)
         self.assertNotIn("biasProvenance", new)
 
     def test_bias_read_no_longer_moves_the_published_probabilities(self):
-        # The bias overlay is display-only since the
-        # clean-forecast-v2 rebuild: the read is still
-        # computed and shown (see the biasPace block above),
-        # but the published probabilities are the
-        # foundation's alone, identical with and without the
-        # day's earlier races.
+        # The bias overlay is display-only: the read is
+        # still computed and shown (see the biasPace block
+        # above), but the published probabilities are the
+        # materials lane's alone, identical with and without
+        # the day's earlier races.
         with_bias, _ = _build_with_bias(fresh_detail(), self.DAY)
         without, _ = _build_with_bias(fresh_detail(), None)
         self.assertIn("biasPace", with_bias)
