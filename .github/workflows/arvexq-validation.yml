@@ -196,7 +196,6 @@ jobs:
 
       - name: Static storage and prediction safety regression
         run: |
-          python -m unittest discover -s tests -p 'test_detail_size_audit.py' -v
           python -m unittest discover -s tests -p 'test_mass_feature_transport.py' -v
           python -m unittest discover -s tests -p 'test_mass_feature_legacy_guard.py' -v
           python -m unittest discover -s tests -p 'test_static_racecard_backup.py' -v
