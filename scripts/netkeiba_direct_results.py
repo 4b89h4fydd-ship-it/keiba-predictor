@@ -237,6 +237,13 @@ def pack_race_id(date: str, rid: str, circuit: str) -> tuple[str, str | None]:
     return f"{circuit}-{date}-code{rid[4:6]}-{race_no:02d}", None
 
 
+def is_supported_race_id(rid: str, circuit: str) -> bool:
+    """会場コードが対象表（中央/地方）にあるものだけ。帯広ばんえい
+    （コード65）など未知の会場は取得対象から外す。"""
+    table = JRA_VENUES if circuit == "jra" else NAR_VENUES
+    return rid[4:6] in table
+
+
 def resolve_targets(session, args) -> list[tuple[str, str]]:
     """[(netkeiba race_id, circuit)] を決める。材料収集と同一。"""
     out: list[tuple[str, str]] = []
@@ -245,12 +252,19 @@ def resolve_targets(session, args) -> list[tuple[str, str]]:
             rid = rid.strip()
             if not rid or not re.fullmatch(r"\d{12}", rid):
                 continue
-            out.append((rid, circuit_of_race_id(rid)))
+            circuit = circuit_of_race_id(rid)
+            if not is_supported_race_id(rid, circuit):
+                log(f"skip unsupported venue code {rid[4:6]}: {rid}")
+                continue
+            out.append((rid, circuit))
         return out
     circuits = [c.strip() for c in args.circuits.split(",")
                 if c.strip() in ("jra", "nar")]
     for circuit in circuits:
         for rid in race_list_for_date(session, args.date, circuit):
+            if not is_supported_race_id(rid, circuit):
+                log(f"skip unsupported venue code {rid[4:6]}: {rid}")
+                continue
             out.append((rid, circuit))
     return out
 

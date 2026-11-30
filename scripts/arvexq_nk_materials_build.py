@@ -1711,6 +1711,29 @@ def load_race_details(directory) -> dict:
     return out
 
 
+def _race_fill(race: dict) -> int:
+    return sum(1 for h in (race.get("horses") or {}).values()
+               for v in h.values() if v not in (None, [], {}, ""))
+
+
+def keep_more_complete_races(new_races: dict, existing_path: Path) -> list[str]:
+    """既存の出力に、より完全なレースがあれば新しい（劣化した）版で
+    上書きしない。置き換えを見送ったレースIDを返す。"""
+    if not existing_path.exists():
+        return []
+    try:
+        old = json.loads(existing_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    kept = []
+    for rid, old_race in (old.get("races") or {}).items():
+        cur = new_races.get(rid)
+        if cur is None or _race_fill(old_race) > _race_fill(cur):
+            new_races[rid] = old_race
+            kept.append(rid)
+    return kept
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--date", required=True)
@@ -1829,6 +1852,10 @@ def main() -> int:
     out = (Path(args.out) if args.out else
            ROOT / "rewrite" / "data" / "nk_materials" / f"{args.date}.json")
     out.parent.mkdir(parents=True, exist_ok=True)
+    kept = keep_more_complete_races(payload["races"], out)
+    if kept:
+        print(f"kept {len(kept)} more-complete existing races "
+              f"(new data was less complete): {', '.join(kept)}")
     out.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n",
                    encoding="utf-8")
     coverage = payload["fieldCoverage"]
