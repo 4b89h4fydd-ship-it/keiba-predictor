@@ -1348,6 +1348,67 @@ class Run4FixTests(unittest.TestCase):
         self.assertIsNone(
             nk.parse_course_descriptor(html, "中山"))
 
+class FreqSumApiTest(unittest.TestCase):
+    def _load(self):
+        return nk
+
+    def test_marks(self):
+        m = self._load()
+        self.assertEqual(m.analysis_mark_from_score("7"), "◎")
+        self.assertEqual(m.analysis_mark_from_score(5), "○")
+        self.assertEqual(m.analysis_mark_from_score(3), "△")
+        self.assertIsNone(m.analysis_mark_from_score(1))
+        self.assertEqual(m.analysis_mark_from_score(2, True), "△")
+        self.assertIsNone(m.analysis_mark_from_score(""))
+
+    def test_parse(self):
+        m = self._load()
+        payload = {"status": "OK", "data": {"k": {"freq_horse": [
+            {"horse_id": "1", "total_eval": "B", "course_score": "6.6",
+             "blood_score": "4", "other_score": ""}]}}}
+        e, a = m.parse_freq_sum_api(payload, "1", "ア")
+        self.assertIsNone(a)
+        self.assertEqual(e["総合評価"], "B")
+        self.assertEqual(e["コース"], {"判定": "◎"})
+        self.assertEqual(e["産駒"], {"判定": "○"})
+        self.assertNotIn("その他", e)
+        e, a = m.parse_freq_sum_api(payload, "2", "イ")
+        self.assertIsNone(e)
+        self.assertIn("初出走", a)
+        self.assertEqual(m.parse_freq_sum_api({}, "1", "ア"), (None, None))
+
+
+class FreqSumInflateTest(unittest.TestCase):
+    def test_compressed_data_value_is_inflated(self):
+        import base64, json, zlib
+        inner = {"freq_horse": [{"horse_id": "H1", "total_eval": "B",
+                                 "course_score": "5"}]}
+        packed = base64.b64encode(
+            zlib.compress(json.dumps(inner).encode())).decode()
+        payload = {"status": "OK", "data": {"nkrace_freq_sum::1": packed}}
+        entry, absent = nk.parse_freq_sum_api(payload, "H1", "x")
+        self.assertEqual(entry["総合評価"], "B")
+        self.assertIsNone(absent)
+
+    def test_empty_freq_horse_means_all_debut(self):
+        payload = {"data": {"k": {"freq_horse": ""}}}
+        entry, absent = nk.parse_freq_sum_api(payload, "H1", "x")
+        self.assertIsNone(entry)
+        self.assertIn("初出走", absent)
+
+
+class DebutRaceHandlingTest(unittest.TestCase):
+    def test_db_page_without_results_table_is_debut(self):
+        html = "<html><body>競走データがありません</body></html>"
+        self.assertEqual(nk.parse_db_result_runs(html), [])
+        self.assertIsNone(nk.parse_db_result_runs("<html></html>"))
+
+    def test_not_applicable_speed_survives_merge(self):
+        new = {"horses": {}, "notApplicable": "x"}
+        merged = nk._merge_race_entry("speed", {"horses": {}}, new)
+        self.assertEqual(merged["notApplicable"], "x")
+        self.assertIsNone(nk._gate_values("speed", merged))
+
 
 if __name__ == "__main__":
     unittest.main()

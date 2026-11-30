@@ -70,6 +70,8 @@ jobs:
           NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
           NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
           NK_DEBUG: "1"
+          NK_DIAG_DIR: ${{ runner.temp }}/nk-diag
+          NK_PROBE_CLASSES: AplProOpinion,AplKyusyaComment,AplReport,AplOikiri,AplAnalysis,AplTop3Data,AplRaceResult,AplNewsPaper
         run: |
           CIRCUITS="${{ inputs.circuits }}"
           if [ -z "$CIRCUITS" ]; then CIRCUITS="jra,nar"; fi
@@ -86,6 +88,26 @@ jobs:
               --out-root rewrite/data/nk_forward \
               --circuits "$CIRCUITS"
           fi
+
+      - name: Fetch modal tag JS (public CDN)
+        if: always()
+        run: |
+          mkdir -p "${{ runner.temp }}/nk-diag"
+          for u in \
+            "https://cdnv2.netkeiba.com/img.nar.sp//modal/tags/horsemodal.min.js?20251209" \
+            "https://cdnv2.netkeiba.com/img.racev4.sp//modal/tags/horsemodal.min.js" \
+            "https://cdnv2.netkeiba.com/img.nar.sp/race_api/common/js/race_api_indexdb.min.js" ; do
+            f="${{ runner.temp }}/nk-diag/$(echo "$u" | md5sum | cut -c1-8).js"
+            curl -sS -m 30 -A "Mozilla/5.0 Chrome/120" -o "$f" -w "%{http_code} %{size_download} $u\n" "$u" || true
+          done
+
+      - name: Upload modal shell diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nk-modal-diag
+          path: ${{ runner.temp }}/nk-diag
+          if-no-files-found: ignore
 
       - name: Build nk materials (per circuit)
         if: always()

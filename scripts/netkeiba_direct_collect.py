@@ -74,6 +74,7 @@
 from __future__ import annotations
 
 import argparse
+import base64
 import json
 import os
 import re
@@ -81,6 +82,7 @@ import sys
 import threading
 import time
 import unicodedata
+import zlib
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -124,6 +126,7 @@ JRA_VENUES = {
 }
 # 実データで確認できた地方の会場コード（他はページ見出しから解決
 # し、解決できない場合だけコード表記になる）。
+BANEI_VENUE_CODE = "65"  # 帯広ばんえいは対象外
 NAR_VENUES_KNOWN = {"36": "水沢", "46": "金沢"}
 ALL_VENUE_NAMES = [
     "札幌", "函館", "福島", "新潟", "東京", "中山", "中京", "京都",
@@ -2653,6 +2656,10 @@ def parse_db_result_runs(html: str):
     soup = BeautifulSoup(html, "html.parser")
     tab = soup.find("table", class_="db_h_race_results")
     if tab is None:
+        # 初出走の馬ページは表が無く「競走データがありません」と
+        # 明示される（2026-11-30 に実物確認済み）
+        if "競走データがありません" in soup.get_text():
+            return []
         return None
     rows = tab.find_all("tr")
     if len(rows) < 2:
@@ -3084,6 +3091,19 @@ def page_asset_summary(html: str, limit: int = 420) -> str:
     return " ".join(parts)[:limit]
 
 
+def _save_diag(label: str, url: str, html: str) -> None:
+    """NK_DIAG_DIR が設定されているときだけ、シェル応答の全文を
+    診断用に保存する（Actions のアーティファクト用。リポジトリには
+    コミットしない）。"""
+    d = os.environ.get("NK_DIAG_DIR")
+    if not d:
+        return
+    os.makedirs(d, exist_ok=True)
+    with open(os.path.join(d, label + ".html"), "w",
+              encoding="utf-8") as fh:
+        fh.write(f"<!-- url: {url} -->\n{html}")
+
+
 def describe_page_assets(html: str, label: str) -> None:
     """NK_DEBUG=1 のとき、シェルしか返らないページの裏側を特定
     するための構造診断（スクリプト src・インラインスクリプト内
@@ -3197,6 +3217,104 @@ def parse_horse_analysis(html: str, name: str | None):
     if not found:
         return None
     return entry
+
+
+# モーダル（horsemodal.min.js）は評価を race_api の AplFreqSum から
+# 組み立てる（2026-11-30 の診断で実物確認）。POST先は
+# https://<sp>/race_api/、フォームは input=UTF-8&output=json&
+# class=AplFreqSum&method=get&compress=0&race_id=<id>。評価の印は
+# スコアからページ JS（get_score_icon / get_blood_score_icon）が
+# 決める：Honmei=◎ / Taikou=○ / Osae=△、該当なしは印なし。
+_ANALYSIS_SCORE_KEYS = (("コース", "course_score", False),
+                        ("距離", "kyori_score", False),
+                        ("産駒", "blood_score", True),
+                        ("ローテ", "rotate_score", False),
+                        ("枠順", "waku_score", False),
+                        ("その他", "other_score", False))
+
+
+def analysis_mark_from_score(score, blood: bool = False):
+    try:
+        v = float(score)
+    except (TypeError, ValueError):
+        return None
+    if blood:
+        if 1 <= v <= 3:
+            return "△"
+        if 3.1 <= v <= 6:
+            return "○"
+        if 6.1 <= v <= 10:
+            return "◎"
+        return None
+    if 2 <= v <= 4:
+        return "△"
+    if 4.1 <= v <= 6.4:
+        return "○"
+    if 6.5 <= v <= 10:
+        return "◎"
+    return None
+
+
+def _find_key(obj, key: str):
+    if isinstance(obj, dict):
+        if key in obj:
+            return obj[key]
+        for v in obj.values():
+            r = _find_key(v, key)
+            if r is not None:
+                return r
+    elif isinstance(obj, list):
+        for v in obj:
+            r = _find_key(v, key)
+            if r is not None:
+                return r
+    return None
+
+
+def _inflate_api_values(payload):
+    """race_api は data の値を base64+zlib の文字列で返すことがある
+    （地方の一部レース）。展開できるものだけ JSON に戻す。"""
+    data = payload.get("data") if isinstance(payload, dict) else None
+    if not isinstance(data, dict):
+        return payload
+    out = {}
+    for key, value in data.items():
+        if isinstance(value, str) and value[:2] in ("eJ", "eN"):
+            try:
+                value = json.loads(zlib.decompress(
+                    base64.b64decode(value)).decode("utf-8"))
+            except (ValueError, zlib.error):
+                pass
+        out[key] = value
+    return {**payload, "data": out}
+
+
+def parse_freq_sum_api(payload, horse_id: str, name: str | None):
+    """AplFreqSum の応答 → horse-analysis の1頭分。
+    戻り値は (entry|None, absent_reason|None)。馬が freq_horse に
+    いない場合はページ JS と同じく初出走扱い（理由つき）。評価の
+    実体が読めない場合は (None, None)＝取りこぼし。"""
+    rows = _find_key(_inflate_api_values(payload), "freq_horse")
+    if rows == "":
+        # 新馬戦などは全馬が初出走で、API は空文字を返す
+        return None, "初出走のため評価なし（API: freq_horse が空）"
+    if not isinstance(rows, list):
+        return None, None
+    row = next((r for r in rows if isinstance(r, dict)
+                and str(r.get("horse_id")) == str(horse_id)), None)
+    if row is None:
+        return None, "初出走のため評価なし（API: freq_horse に不在）"
+    overall = row.get("total_eval")
+    overall = overall if isinstance(overall, str) \
+        and re.fullmatch(r"[A-E]", overall) else None
+    entry: dict = {"name": name, "総合評価": overall}
+    found = overall is not None
+    for section, key, blood in _ANALYSIS_SCORE_KEYS:
+        mark = analysis_mark_from_score(row.get(key), blood)
+        if mark:
+            entry[section] = {"判定": mark}
+            found = True
+    return (entry if found else None), None
 
 
 def analysis_absent_reason(html: str):
@@ -3495,6 +3613,8 @@ class DayCollector:
             self._collect_comments(race_id, aq_id, roster)
         if "analysis" in self.materials:
             self._collect_analysis(race_id, circuit, aq_id, roster)
+        if os.environ.get("NK_PROBE_CLASSES"):
+            self._probe_api_classes(circuit, race_id)
         if "details" in self.materials or \
                 "profiles" in self.materials:
             self._collect_horse_pages(race_id, circuit, aq_id,
@@ -3515,7 +3635,15 @@ class DayCollector:
             if main is None:
                 html = self.get(url)
                 main = _speed_table_parse(html, want_recent5=False)
+            if main is None and "新馬戦にはタイム指数" in html:
+                # ページが明示している正当な欠測（新馬戦は指数なし）
+                self.store[circuit]["speed"][race_id] = {
+                    "horses": {},
+                    "notApplicable": "新馬戦にはタイム指数はない"
+                                     "（ページ明示）"}
+                return
             if main is None:
+                _save_diag(f"speed-{race_id}", url, html)
                 raise CollectError("speed parse empty")
             # 近5走：切替先は mode=past（実ページで確定：
             # PC/SP とも「近5走」リンクが
@@ -4089,6 +4217,56 @@ class DayCollector:
                 "horses": {}, "published": False}
 
     # -- 各馬評価（SP 版モーダル、tab=2） ------------------------
+    def _fetch_race_api(self, cls, circuit, race_id, referer,
+                        extra=None):
+        """race_api を POST で取る。戻り値は (payload|None, 試行メモ)。
+        失敗は握りつぶさずメモに残す。"""
+        sp = SP_HOST[circuit]
+        url = f"https://{sp}/race_api/"
+        if self.delay:
+            time.sleep(self.delay)
+        form = {"input": "UTF-8", "output": "json", "class": cls,
+                "method": "get", "compress": "0", "race_id": race_id}
+        form.update(extra or {})
+        try:
+            resp = self.session.post(
+                url, timeout=30, data=form,
+                headers={"Referer": referer,
+                         "X-Requested-With": "XMLHttpRequest"})
+        except requests.RequestException as exc:
+            return None, f"api POST {type(exc).__name__}"
+        note = f"api POST HTTP {resp.status_code} {len(resp.text)}B"
+        if resp.status_code != 200:
+            return None, note
+        try:
+            payload = resp.json()
+        except ValueError:
+            return None, note + " (JSONでない)"
+        if isinstance(payload, dict) and payload.get("status") == "NG":
+            return None, note + " status=NG"
+        return payload, note
+
+    def _fetch_freq_sum(self, circuit, race_id, referer):
+        return self._fetch_race_api("AplFreqSum", circuit, race_id,
+                                    referer)
+
+    def _probe_api_classes(self, circuit, race_id):
+        """NK_PROBE_CLASSES（カンマ区切り）の race_api 生応答を診断用に
+        保存する。未収集の材料の出所を実物で確かめるための調査用。"""
+        classes = [c.strip() for c in os.environ.get(
+            "NK_PROBE_CLASSES", "").split(",") if c.strip()]
+        sp = SP_HOST[circuit]
+        referer = f"https://{sp}/race/shutuba.html?race_id={race_id}"
+        for cls in classes:
+            for extra in ({}, {"syusai": "jra"}) \
+                    if circuit == "jra" else ({},):
+                payload, note = self._fetch_race_api(
+                    cls, circuit, race_id, referer, extra)
+                tag = "-jra" if extra else ""
+                body = json.dumps(payload, ensure_ascii=False)[:200000] \
+                    if payload is not None else note
+                _save_diag(f"probe-{cls}{tag}-{race_id}", referer, body)
+
     def _collect_analysis(self, race_id, circuit, aq_id, roster):
         sp = SP_HOST[circuit]
         sp_shutuba = (f"https://{sp}/race/shutuba.html"
@@ -4112,10 +4290,26 @@ class DayCollector:
         shell_summary = ""
         probe_memos: list[str] = []
         pc = PC_HOST[circuit]
+        api_payload, api_note = self._fetch_freq_sum(
+            circuit, race_id, sp_shutuba)
+        if api_payload is None:
+            probe_memos.append(api_note)
+        else:
+            _save_diag(f"freqsum-{race_id}", sp_shutuba,
+                       json.dumps(api_payload, ensure_ascii=False)[:200000])
         for number in sorted(roster, key=lambda n: int(n)):
             name = (roster.get(number) or {}).get("name")
             hid = (links.get(number) or (None, None))[0] \
                 or self.horse_ids.get(race_id, {}).get(number)
+            if api_payload is not None and hid:
+                api_entry, api_absent = parse_freq_sum_api(
+                    api_payload, hid, name)
+                if api_entry is not None:
+                    horses[number] = api_entry
+                    continue
+                if api_absent:
+                    absent[number] = api_absent
+                    continue
             candidates: list[str] = []
             if ANALYSIS_URL_TEMPLATE and hid:
                 candidates.append(ANALYSIS_URL_TEMPLATE.format(
@@ -4184,6 +4378,8 @@ class DayCollector:
                         if not shell_summary:
                             shell_summary = page_asset_summary(
                                 mhtml)
+                            _save_diag(f"modal-shell-{race_id}-{number}",
+                                       variant, mhtml)
                         describe_page_assets(
                             mhtml, f"modal {race_id}/{number}")
                 if entry is not None or reason:
@@ -4265,6 +4461,8 @@ class DayCollector:
             except CollectError:
                 continue
             result = parser(html)
+            if result is None:
+                _save_diag(f"db-{kind}-{hid}", url, html)
             break
         self._store_db(key, result)
         return result
@@ -4324,6 +4522,8 @@ class DayCollector:
                     result = parser(html)
                 except Exception:  # noqa: BLE001 - 失敗として合流
                     result = None
+                if result is None:
+                    _save_diag(f"db-{kind}-{hid}", url, html)
                 break
             return job, result
 
@@ -4648,8 +4848,12 @@ def _merge_race_entry(material: str, old, new):
         return out
     # entries / speed / odds / judgements：{"horses": {...}} 形
     if "horses" in old or "horses" in new:
-        return {"horses": _merge_horses(old.get("horses"),
-                                        new.get("horses"))}
+        out = {"horses": _merge_horses(old.get("horses"),
+                                       new.get("horses"))}
+        note = new.get("notApplicable") or old.get("notApplicable")
+        if note and not out["horses"]:
+            out["notApplicable"] = note
+        return out
     return new
 
 
@@ -4967,6 +5171,8 @@ def _gate_values(material: str, entry) -> set | None:
     if not isinstance(entry, dict):
         return set()
     if material == "speed":
+        if entry.get("notApplicable"):
+            return None
         return set((entry.get("horses") or {}).keys())
     if material == "newspaper":
         return {n for n, h in (entry.get("horses") or {}).items()
@@ -5018,6 +5224,15 @@ def _gate_values(material: str, entry) -> set | None:
     if material == "course":
         return {"*"} if entry else set()
     return set()
+
+
+def _is_debut_race(day_dir: Path, aq: str) -> bool:
+    payload = _load_json(day_dir / "race-details" / f"{aq}.json")
+    detail = (payload or {}).get("detail") \
+        if isinstance(payload, dict) else None
+    title = (detail or {}).get("title") if isinstance(detail, dict) \
+        else None
+    return isinstance(title, str) and "新馬" in title
 
 
 def run_gate(date: str, day_dir: Path, targets: list[dict],
@@ -5111,6 +5326,11 @@ def run_gate(date: str, day_dir: Path, targets: list[dict],
                               or {}).get(rid) or {}
                     if cp_rec.get("listed") \
                             and cp_rec.get("marks") == 0:
+                        continue
+                    # 新馬戦は新聞の列一覧に CP 予想がそもそも載らない
+                    # （2026-11-30 東京5R で API の列一覧を確認）。
+                    if cp_rec.get("listed") is False \
+                            and _is_debut_race(day_dir, aq):
                         continue
                     failures.append({
                         "race": aq, "netkeibaRaceId": rid,
@@ -5221,6 +5441,9 @@ def resolve_targets(session, args) -> list[tuple[str, str]]:
                 continue
             # 会場コード 01-10 は中央、それ以外は地方（netkeiba の
             # 会場コード体系。帯広は別サイトで本収集の対象外）
+            if rid[4:6] == BANEI_VENUE_CODE:
+                log(f"skip banei race {rid}")
+                continue
             circuit = "jra" if 1 <= int(rid[4:6]) <= 10 else "nar"
             out.append((rid, circuit))
         return out
@@ -5228,6 +5451,9 @@ def resolve_targets(session, args) -> list[tuple[str, str]]:
                 if c.strip() in ("jra", "nar")]
     for circuit in circuits:
         for rid in race_list_for_date(session, args.date, circuit):
+            if rid[4:6] == BANEI_VENUE_CODE:
+                log(f"skip banei race {rid}")
+                continue
             out.append((rid, circuit))
     return out
 
