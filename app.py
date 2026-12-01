@@ -37,6 +37,7 @@ from starlette.middleware.gzip import GZipMiddleware
 from fastapi.responses import HTMLResponse, Response, JSONResponse
 import json
 import math
+import copy
 import base64
 import calendar
 import csv
