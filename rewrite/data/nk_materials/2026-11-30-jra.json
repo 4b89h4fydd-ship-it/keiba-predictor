@@ -2,7 +2,7 @@
  "version": "nk-materials-v14",
  "date": "2026-11-30",
  "source": "netkeiba-forward-collection",
- "generatedAt": "2026-12-01T20:05:46+09:00",
+ "generatedAt": "2026-12-01T20:10:21+09:00",
  "fieldCoverage": {
   "horses": 18,
   "speed": 12,
@@ -57,13 +57,13 @@
   "nkAiScore": "master-course-only source, outside the current plan; never produced",
   "styleClass": "the collected pace pages returned no per-horse style labels; nulls are preserved in pace-forecast.json",
   "stretch": "the collected pace pages returned no per-horse stretch ratings; nulls are preserved in pace-forecast.json",
+  "firstCorner": "no exact track/surface/distance match exists in the supplied course-geometry records",
   "oddsForecast": "collected odds snapshots contain actual odds but no forecastWin values for these races",
   "commentText": "no newspaper short comments or published stable comments were present in the records",
   "pressRating": "the collected newspaper rows contain no numeric rating values",
   "courseJockey": "no course-level jockey counts were returned; raw AplFreqSum jockey records remain preserved in horse-analysis.json"
  },
  "zeroCoverageUnexplained": [
-  "firstCorner",
   "stableComment"
  ],
  "races": {

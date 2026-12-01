@@ -10,8 +10,8 @@
   "title": "シリウス賞競走",
   "start_time": "20:50",
   "startTime": "20:50",
-  "distance": null,
-  "surface": null,
+  "distance": 2000,
+  "surface": "ダート",
   "condition": "重",
   "weather": "晴"
  },
@@ -22,8 +22,8 @@
   "track": "大井",
   "raceNumber": 12,
   "title": "シリウス賞競走",
-  "distance": null,
-  "surface": null,
+  "distance": 2000,
+  "surface": "ダート",
   "condition": "重",
   "weather": "晴",
   "startTime": "20:50",
@@ -37,7 +37,7 @@
     "age": 4,
     "jockey": "西啓太",
     "carriedWeight": 56.0,
-    "trainer": null,
+    "trainer": "上杉昌宏",
     "recentRaces": [
      {
       "date": "2026-10-28",
@@ -316,7 +316,7 @@
     "age": 4,
     "jockey": "和田譲治",
     "carriedWeight": 56.0,
-    "trainer": null,
+    "trainer": "米田英世",
     "recentRaces": [
      {
       "date": "2026-11-16",
@@ -643,7 +643,7 @@
     "age": 4,
     "jockey": "岡村健司",
     "carriedWeight": 56.0,
-    "trainer": null,
+    "trainer": "佐宗応和",
     "recentRaces": [
      {
       "date": "2026-10-29",
@@ -958,7 +958,7 @@
     "age": 7,
     "jockey": "鷹見陸",
     "carriedWeight": 54.0,
-    "trainer": null,
+    "trainer": "藤田輝信",
     "recentRaces": [
      {
       "date": "2026-11-16",
@@ -1417,7 +1417,7 @@
     "age": 5,
     "jockey": "矢野貴之",
     "carriedWeight": 56.0,
-    "trainer": null,
+    "trainer": "福田真広",
     "recentRaces": [
      {
       "date": "2026-06-20",
@@ -1852,7 +1852,7 @@
     "age": 3,
     "jockey": "本田正重",
     "carriedWeight": 56.0,
-    "trainer": null,
+    "trainer": "的場直之",
     "recentRaces": [
      {
       "date": "2026-11-16",
@@ -2023,7 +2023,7 @@
     "age": 3,
     "jockey": "野畑凌",
     "carriedWeight": 56.0,
-    "trainer": null,
+    "trainer": "長谷川剛",
     "recentRaces": [
      {
       "date": "2026-10-20",
@@ -2230,7 +2230,7 @@
     "age": 4,
     "jockey": "藤田凌",
     "carriedWeight": 56.0,
-    "trainer": null,
+    "trainer": "阪本一栄",
     "recentRaces": [
      {
       "date": "2026-11-20",
@@ -2641,7 +2641,7 @@
     "age": 4,
     "jockey": "西優哉",
     "carriedWeight": 53.0,
-    "trainer": null,
+    "trainer": "澤佳宏",
     "recentRaces": [
      {
       "date": "2026-11-20",
@@ -2944,7 +2944,7 @@
     "age": 5,
     "jockey": "御神本訓",
     "carriedWeight": 56.0,
-    "trainer": null,
+    "trainer": "渡辺和雄",
     "recentRaces": [
      {
       "date": "2025-09-19",
@@ -3187,7 +3187,7 @@
     "age": 8,
     "jockey": "小野俊斗",
     "carriedWeight": 53.0,
-    "trainer": null,
+    "trainer": "宗形竹見",
     "recentRaces": [
      {
       "date": "2026-11-20",
@@ -4402,7 +4402,7 @@
     "age": 5,
     "jockey": "江里口裕",
     "carriedWeight": 56.0,
-    "trainer": null,
+    "trainer": "嶋田幸晴",
     "recentRaces": [
      {
       "date": "2026-11-18",

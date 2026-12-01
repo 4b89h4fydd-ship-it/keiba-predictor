@@ -8,52 +8,82 @@
     "1": {
      "name": "ワールドラブ",
      "jockey": "吉田晃浩",
-     "trainer": null
+     "trainer": "室井眞文",
+     "jockey_id": "05301",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "a0116"
     },
     "2": {
      "name": "ダイバーシティ",
      "jockey": "中島龍也",
-     "trainer": null
+     "trainer": "加藤和宏",
+     "jockey_id": "a02dc",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05610"
     },
     "3": {
      "name": "シャドウマッドネス",
      "jockey": "柴田勇真",
-     "trainer": null
+     "trainer": "菅原欣也",
+     "jockey_id": "a02fb",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05319"
     },
     "4": {
      "name": "グスタフ",
      "jockey": "吉原寛人",
-     "trainer": null
+     "trainer": "加藤和義",
+     "jockey_id": "05299",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05731"
     },
     "5": {
      "name": "ティアップファイト",
      "jockey": "栗原大河",
-     "trainer": null
+     "trainer": "菅原欣也",
+     "jockey_id": "05556",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05319"
     },
     "6": {
      "name": "リュウノアーチスト",
      "jockey": "米倉知",
-     "trainer": null
+     "trainer": "堀場裕充",
+     "jockey_id": "05296",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "a05f9"
     },
     "7": {
      "name": "フェスティヴイリス",
      "jockey": "甲賀弘隆",
-     "trainer": null
+     "trainer": "室井眞文",
+     "jockey_id": "a02e3",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "a0116"
     },
     "8": {
      "name": "アマソナ",
      "jockey": "松戸政也",
-     "trainer": null
+     "trainer": "井樋一也",
+     "jockey_id": "05679",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05781"
     },
     "9": {
      "name": "ソルセルリ",
      "jockey": "浅野登生",
-     "trainer": null
+     "trainer": "菅原欣也",
+     "jockey_id": "a06c5",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05319"
     },
     "10": {
      "name": "ハンターワディー",
      "jockey": "青柳正義",
-     "trainer": null
+     "trainer": "鈴木正也",
+     "jockey_id": "a01e5",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05423"
     }
    }
   },
@@ -62,62 +92,98 @@
     "1": {
      "name": "サンディエゴ",
      "jockey": "西啓太",
-     "trainer": null
+     "trainer": "上杉昌宏",
+     "jockey_id": "a02d7",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05503"
     },
     "2": {
      "name": "ヴュルディヒ",
      "jockey": "和田譲治",
-     "trainer": null
+     "trainer": "米田英世",
+     "jockey_id": "05399",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05674"
     },
     "3": {
      "name": "スルガダイナゴン",
      "jockey": "岡村健司",
-     "trainer": null
+     "trainer": "佐宗応和",
+     "jockey_id": "05562",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05750"
     },
     "4": {
      "name": "サヨノトレイダー",
      "jockey": "鷹見陸",
-     "trainer": null
+     "trainer": "藤田輝信",
+     "jockey_id": "05665",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05728"
     },
     "5": {
      "name": "ミッキーストライク",
      "jockey": "矢野貴之",
-     "trainer": null
+     "trainer": "福田真広",
+     "jockey_id": "05380",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05769"
     },
     "6": {
      "name": "ポッドフェスタ",
      "jockey": "本田正重",
-     "trainer": null
+     "trainer": "的場直之",
+     "jockey_id": "05443",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05711"
     },
     "7": {
      "name": "ウォークアップ",
      "jockey": "野畑凌",
-     "trainer": null
+     "trainer": "長谷川剛",
+     "jockey_id": "05630",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "a06be"
     },
     "8": {
      "name": "メイショウタビズキ",
      "jockey": "藤田凌",
-     "trainer": null
+     "trainer": "阪本一栄",
+     "jockey_id": "05559",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05612"
     },
     "9": {
      "name": "アレンパ",
      "jockey": "西優哉",
-     "trainer": null
+     "trainer": "澤佳宏",
+     "jockey_id": "a06ce",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "a0239"
     },
     "10": {
      "name": "キトン",
      "jockey": "御神本訓",
-     "trainer": null
+     "trainer": "渡辺和雄",
+     "jockey_id": "05404",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05667"
     },
     "11": {
      "name": "スミソニアン",
      "jockey": "小野俊斗",
-     "trainer": null
+     "trainer": "宗形竹見",
+     "jockey_id": "a05da",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05622"
     },
     "12": {
      "name": "イチニチショチョウ",
      "jockey": "江里口裕",
-     "trainer": null
+     "trainer": "嶋田幸晴",
+     "jockey_id": "a02ad",
+     "trainer_source": "netkeiba race_api AplFreqSum",
+     "trainer_id": "05698"
     }
    }
   },
