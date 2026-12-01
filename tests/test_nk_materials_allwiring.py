@@ -104,6 +104,30 @@ class HorseAnalysisBuilderTests(TestCase):
         self.assertIn("horseAnalysis", payload["zeroCoverage"])
 
 
+class CircuitSeparationTests(TestCase):
+    def test_per_circuit_builds_exclude_other_circuit_targets(self):
+        jra_race_id = "jra-2026-11-30-東京-12"
+        nar_race_id = "nar-2026-11-30-金沢-01"
+        targets = {"targets": [
+            {"netkeiba_race_id": "202605050912",
+             "arvexq_race_id": jra_race_id},
+            {"netkeiba_race_id": "202646113001",
+             "arvexq_race_id": nar_race_id},
+        ]}
+        speed = {"races": {
+            "202605050912": {"horses": {
+                "1": {"name": "JRA runner", "nk_avg5": 60}}},
+            "202646113001": {"horses": {
+                "1": {"name": "NAR runner", "nk_avg5": 60}}},
+        }}
+
+        jra = build_materials(DATE, speed, {}, targets, circuit="jra")
+        nar = build_materials(DATE, speed, {}, targets, circuit="nar")
+
+        self.assertEqual(set(jra["races"]), {jra_race_id})
+        self.assertEqual(set(nar["races"]), {nar_race_id})
+
+
 class OddsShapeBuilderTests(TestCase):
     def test_forecast_list_shape_carried_under_its_own_name(self):
         odds = {"races": {NK_ID: {"kind": "forecast", "horses": [

@@ -16,6 +16,8 @@ normaliser between the collection side and that file; its inputs:
                       the course-analysis tables as collected)
   --targets           course-analysis-targets.json (the netkeiba
                       race_id <-> ARVEXQ race_id mapping)
+  --circuit           optional circuit filter for per-circuit
+                      builds (jra / nar)
   --race-details-dir  (optional, v2) a directory of per-race
                       detail JSONs named <arvexq_race_id>.json in
                       the production API's shape (either the full
@@ -1208,7 +1210,10 @@ def build(date: str, speed_index: dict, course_analysis: dict,
           stable_comments: dict | None = None,
           race_entries: dict | None = None,
           course_geometry: dict | None = None,
-          pro_index: dict | None = None) -> dict:
+          pro_index: dict | None = None,
+          circuit: str | None = None) -> dict:
+    if circuit not in (None, "jra", "nar"):
+        raise ValueError(f"unsupported circuit: {circuit}")
     speed_races = (speed_index.get("races")
                    if isinstance(speed_index, dict) else None) or {}
     profiles = _profiles_by_name(horse_profiles)
@@ -1237,7 +1242,14 @@ def build(date: str, speed_index: dict, course_analysis: dict,
                      else None) or {}
     geometry_index = _course_geometry_index(course_geometry)
     races: dict = {}
-    for target in targets.get("targets") or []:
+    target_rows = targets.get("targets") or []
+    if circuit is not None:
+        prefix = f"{circuit}-"
+        target_rows = [
+            target for target in target_rows
+            if str(target.get("arvexq_race_id") or "").startswith(prefix)
+        ]
+    for target in target_rows:
         nk_id = str(target.get("netkeiba_race_id") or "")
         aq_id = str(target.get("arvexq_race_id") or "")
         if not nk_id or not aq_id:
@@ -1717,6 +1729,7 @@ def main() -> int:
     parser.add_argument("--speed-index", required=True)
     parser.add_argument("--course-analysis", required=True)
     parser.add_argument("--targets", required=True)
+    parser.add_argument("--circuit", choices=("jra", "nar"))
     parser.add_argument("--race-details-dir")
     parser.add_argument("--horse-profiles")
     parser.add_argument("--newspaper")
@@ -1825,7 +1838,8 @@ def main() -> int:
                     stable_comments=_load(args.stable_comments),
                     race_entries=_load(args.race_entries),
                     course_geometry=geometry_payload,
-                    pro_index=_load(args.pro_index))
+                    pro_index=_load(args.pro_index),
+                    circuit=args.circuit)
     out = (Path(args.out) if args.out else
            ROOT / "rewrite" / "data" / "nk_materials" / f"{args.date}.json")
     out.parent.mkdir(parents=True, exist_ok=True)
