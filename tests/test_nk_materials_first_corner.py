@@ -131,10 +131,9 @@ class BuilderFirstCornerCarriageTests(TestCase):
         self.assertNotIn("firstCorner",
                          payload["zeroCoverageUnexplained"])
 
-    def test_geometry_supplied_but_unmatched_is_unexplained(self):
-        # A geometry file reached the build and matched no
-        # course of the day: a missing material with no
-        # registered reason — fail-closed (audit S4).
+    def test_geometry_supplied_but_unmatched_is_recorded(self):
+        # A geometry file reached the build but has no exact
+        # track/surface/distance row for this target.
         targets = {"targets": [{"netkeiba_race_id": NK_ID,
                                 "arvexq_race_id": RACE_ID,
                                 "track": "名古屋", "race_no": 3,
@@ -142,8 +141,11 @@ class BuilderFirstCornerCarriageTests(TestCase):
                                 "surface": "ダート"}]}
         payload = build_materials(
             DATE, SPEED, {}, targets, course_geometry=GEOMETRY)
-        self.assertIn("firstCorner",
-                      payload["zeroCoverageUnexplained"])
+        self.assertIn("firstCorner", payload["zeroCoverage"])
+        self.assertIn("exact track/surface/distance match",
+                      payload["zeroCoverageExplained"]["firstCorner"])
+        self.assertNotIn("firstCorner",
+                         payload["zeroCoverageUnexplained"])
 
 
 class FirstCornerFactorTests(TestCase):

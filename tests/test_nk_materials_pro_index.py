@@ -98,6 +98,23 @@ class ProIndexBuilderTests(TestCase):
         self.assertIsNone(horses["1"]["mariaIndex"])
         self.assertIsNone(horses["1"]["babaIndex"])
 
+    def test_builder_explains_explicitly_unpublished_opinions(self):
+        pro = {NK_ID: {
+            "maria": {}, "baba": {},
+            "publication": {"maria": "unpublished",
+                            "baba": "unpublished"}}}
+        payload = build_materials(
+            DATE, self.SPEED, {}, self.TARGETS, pro_index=pro)
+        explained = payload["zeroCoverageExplained"]
+        self.assertIn("Maria opinion as unpublished",
+                      explained["mariaIndex"])
+        self.assertIn("track-aptitude opinion as unpublished",
+                      explained["babaIndex"])
+        self.assertNotIn("mariaIndex",
+                         payload["zeroCoverageUnexplained"])
+        self.assertNotIn("babaIndex",
+                         payload["zeroCoverageUnexplained"])
+
 
 class ProIndexParserTests(TestCase):
     def test_parser_carries_numbers_and_drops_unreadable(self):
