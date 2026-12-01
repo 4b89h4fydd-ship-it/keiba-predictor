@@ -87,15 +87,15 @@ jobs:
             python scripts/netkeiba_direct_collect.py \
               --date "${{ steps.target.outputs.date }}" \
               --out-root rewrite/data/nk_forward \
-              --circuits "$CIRCUITS" \\
+              --circuits "$CIRCUITS" \
               --delay-sec 0.3 \
-              --race-ids "${{ inputs.race_ids }}" \\
-              --delay-sec 0.3
+              --race-ids "${{ inputs.race_ids }}"
           else
             python scripts/netkeiba_direct_collect.py \
               --date "${{ steps.target.outputs.date }}" \
               --out-root rewrite/data/nk_forward \
-              --circuits "$CIRCUITS"
+              --circuits "$CIRCUITS" \
+              --delay-sec 0.3
           fi
 
       - name: Build nk materials (per circuit)
