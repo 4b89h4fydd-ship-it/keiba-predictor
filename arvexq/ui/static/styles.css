@@ -78,3 +78,15 @@ p.jushoshiki-none{color:#666666;padding:8px 0;margin:0}
    mark column's treatment (bold, slightly larger).  Only runners
    that carry a mark in the data file get the span. */
 .jushoshiki-mark{font-weight:700;font-size:17px;margin-right:2px}
+
+section.bets{margin:16px 0 8px;border:1px solid #cccccc;border-radius:4px;padding:10px 12px}
+h3.bets-title{margin:0 0 8px;font-size:15px}
+ul.bets-list{list-style:none;margin:0;padding:0}
+li.bets-row{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-top:1px solid #eeeeee}
+li.bets-row:first-child{border-top:none}
+.bets-kind{flex:0 0 3.2em;font-weight:bold;font-size:14px}
+.bets-combos{display:flex;flex-wrap:wrap;gap:6px}
+.bets-combo{display:inline-block;padding:2px 8px;border:1px solid #dddddd;border-radius:3px;font-size:14px;background:#fafafa}
+.bets-combo.hit{border-color:#d4380d;background:#fff2e8;color:#a8071a;font-weight:bold}
+p.bets-sum{margin:8px 0 0;font-size:13px;color:#444444}
+p.bets-note{margin:4px 0 0;font-size:12px;color:#888888}

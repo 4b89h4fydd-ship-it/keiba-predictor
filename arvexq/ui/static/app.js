@@ -1,5 +1,6 @@
 /* ARVEXQ minimal UI.
-   Venue list (JRA / NAR) -> race list -> racecard table only.
+   Venue list (JRA / NAR) -> race list -> racecard table, with the
+   pack's おすすめ買い目 under it (added 2026-12-01).
    The racecard follows the netkeiba entry-table layout with the
    ARVEXQ mark in the position of netkeiba's check column:
    number (coloured by frame, netkeiba waku colours) / mark
@@ -530,6 +531,67 @@
     }).catch(function () { /* no day pack: the nav stays empty */ });
   }
 
+
+  /* おすすめ買い目 (2026-12-01): the pack's recommendedBets under the
+     racecard. Each kind on one row with its combinations (single-horse
+     kinds show the mark and name). Once the result carries payouts, a
+     combination that paid is flagged with its payout. The reason text
+     the publisher stamps (the verified return, not a promise) is shown
+     once under the list. */
+  function payoutFor(detail, kind, combo) {
+    var res = detail.result || {};
+    var pays = Array.isArray(res.payouts) ? res.payouts : [];
+    var unordered = kind !== '単勝' && kind !== '馬単' && kind !== '3連単';
+    var want = combo.map(Number);
+    if (unordered) want = want.slice().sort(function (a, b) { return a - b; });
+    for (var i = 0; i < pays.length; i++) {
+      if (pays[i].type !== kind) continue;
+      var got = String(pays[i].combination || '').split(/[^0-9]+/).filter(Boolean).map(Number);
+      if (unordered) got.sort(function (a, b) { return a - b; });
+      if (got.join('-') === want.join('-')) return Number(pays[i].amount) || 0;
+    }
+    return 0;
+  }
+
+  function renderBets(detail) {
+    var bets = Array.isArray(detail.recommendedBets) ? detail.recommendedBets : [];
+    if (detail.predictionStatus !== 'ready' || !bets.length) return null;
+    var marks = marksByNumber(detail);
+    var names = {};
+    (detail.horses || []).forEach(function (h) { if (h) names[Number(h.horseNumber)] = String(h.name || ''); });
+    var settled = !!((detail.result || {}).payouts || []).length;
+    var box = el('section', 'bets');
+    box.appendChild(el('h3', 'bets-title', 'おすすめ買い目'));
+    var list = el('ul', 'bets-list');
+    var total = 0, back = 0;
+    bets.forEach(function (b) {
+      var combos = Array.isArray(b.combos) ? b.combos : [];
+      if (!combos.length) return;
+      var li = el('li', 'bets-row');
+      li.appendChild(el('span', 'bets-kind', b.kind));
+      var cells = el('span', 'bets-combos');
+      combos.forEach(function (c) {
+        var nums = c.map(Number);
+        var text = nums.length === 1
+          ? (marks[nums[0]] || '') + nums[0] + ' ' + (names[nums[0]] || '')
+          : nums.join(b.kind === '馬単' || b.kind === '3連単' ? '→' : '-');
+        var pay = settled ? payoutFor(detail, b.kind, nums) : 0;
+        total += 100; back += pay;
+        var chip = el('span', 'bets-combo' + (pay ? ' hit' : ''), text + (pay ? ' 的中 ' + pay + '円' : ''));
+        cells.appendChild(chip);
+      });
+      li.appendChild(cells);
+      list.appendChild(li);
+    });
+    box.appendChild(list);
+    var sum = '合計 ' + (total / 100) + '点（100円ずつで' + total.toLocaleString('ja-JP') + '円）';
+    if (settled) sum += '　払戻 ' + back.toLocaleString('ja-JP') + '円';
+    box.appendChild(el('p', 'bets-sum', sum));
+    var reason = bets[0] && bets[0].reason;
+    if (reason && bets.every(function (b) { return b.reason === reason; })) box.appendChild(el('p', 'bets-note', reason));
+    return box;
+  }
+
   function renderRace(id) {
     var done = function (detail) {
       app.textContent = '';
@@ -579,6 +641,8 @@
       });
       table.appendChild(tbody);
       app.appendChild(table);
+      var bets = renderBets(detail);
+      if (bets) app.appendChild(bets);
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     fetchJson(staticRaceUrl(id)).then(function (body) {

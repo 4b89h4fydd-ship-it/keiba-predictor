@@ -344,9 +344,8 @@ class FreshPublicationFormationTests(TestCase):
     def test_formation_constant(self):
         self.assertEqual(NAR_TRIFECTA_FORMATION, "P4A2")
 
-    def test_nar_fresh_publication_issues_place_bet_only(self):
-        # 2026-12-01 user order: NAR publishes the ◎ place bet alone
-        # (walk-forward: 49-point plan 59-66% vs ◎ place 81-82%).
+    def test_nar_fresh_publication_issues_compact_plan(self):
+        # 2026-12-01 user order: compact おすすめ買い目 on ◎○▲.
         new, receipt = _fresh_build(
             fresh_detail(),
             {"race_id": FRESH_RACE_ID, "id": FRESH_RACE_ID},
@@ -354,9 +353,10 @@ class FreshPublicationFormationTests(TestCase):
         self.assertIsNotNone(new, receipt)
         marks = _mark_order_of(new)
         self.assertEqual(len(marks), 5)
-        self.assertEqual([(b["kind"], b["combos"], b["points"])
-                          for b in new["recommendedBets"]],
-                         [("複勝", [[marks[0]]], 1)])
+        a, b, c = marks[:3]
+        self.assertEqual([(x["kind"], x["combos"], x["points"])
+                          for x in new["recommendedBets"]],
+                         [("複勝", [[a]], 1), ("ワイド", [[a, b], [a, c]], 2)])
         self.assertEqual(new["preRaceBet"]["items"],
                          new["recommendedBets"])
         self.assertEqual(
@@ -364,7 +364,7 @@ class FreshPublicationFormationTests(TestCase):
             {"formation": "P4A2", "scope": "nar-only"})
         self.assertIsNotNone(verified_unified(new))
 
-    def test_jra_fresh_publication_stays_r24(self):
+    def test_jra_fresh_publication_issues_compact_plan(self):
         detail = fresh_detail()
         detail["id"] = JRA_RACE_ID
         detail["circuit"] = "中央"
@@ -378,11 +378,12 @@ class FreshPublicationFormationTests(TestCase):
         self.assertIsNotNone(new, receipt)
         marks = _mark_order_of(new)
         self.assertEqual(len(marks), 5)
-        trifecta = next(b for b in new["recommendedBets"]
-                        if b["kind"] == "3連単")
-        self.assertEqual(trifecta["points"], 24)
-        self.assertEqual({tuple(c) for c in trifecta["combos"]},
-                         set(formation_r24_selections(marks)))
+        a, b, c = marks[:3]
+        self.assertEqual([(x["kind"], x["combos"])
+                          for x in new["recommendedBets"]],
+                         [("単勝", [[a]]), ("複勝", [[a]]),
+                          ("ワイド", [[a, b], [a, c]]),
+                          ("馬連", [[a, b], [a, c]])])
         self.assertNotIn("ticketFormation",
                          new["preparedMeta"]["rewritePublish"])
         self.assertIsNotNone(verified_unified(new))
