@@ -190,6 +190,46 @@ def _fit_temperature(scores_by_race, races):
     return best_T
 
 
+#: Out-of-sample temperature (2026-12-01, user order "全部やって"): the
+#: in-sample temperature left the lane overconfident on its top pick
+#: (walk-forward 2026-11-23..30: ◎ given >= 35% won 42% against 49%
+#: predicted). The temperature is now fitted on the last OOS_DATES
+#: training dates, each scored by a model trained only on the dates
+#: before it; the in-sample fit is the fallback when there is too
+#: little history.
+OOS_DATES = 4
+
+
+def _oos_scores(train_races, extra_drop=()):
+    dates = sorted({r['date'] for r in train_races})
+    scores, used = {}, []
+    for d in dates[-OOS_DATES:]:
+        before = [r for r in train_races if r['date'] < d]
+        target = [r for r in train_races if r['date'] == d]
+        if len(before) < MIN_TRAIN_RACES or not target:
+            continue
+        Xs, ys = [], []
+        for r in before:
+            X, _ = build_features(r, extra_drop)
+            for n in r['field']:
+                Xs.append(X[n])
+                ys.append(1 if n == r['winner'] else 0)
+        Xtr = np.array(Xs)
+        mu, sd = Xtr.mean(axis=0), Xtr.std(axis=0)
+        sd[sd == 0] = 1.0
+        clf = LogisticRegression(C=1.0, max_iter=2000, solver='lbfgs')
+        clf.fit((Xtr - mu) / sd, np.array(ys))
+        for r in target:
+            X, _ = build_features(r, extra_drop)
+            arr = np.array([X[n] for n in r['field']])
+            s = clf.decision_function((arr - mu) / sd)
+            scores[r['race_id']] = {n: float(v) for n, v in zip(r['field'], s)}
+            used.append(r)
+    if len({r['date'] for r in used}) < 2:
+        return None
+    return scores, used
+
+
 class DayModel:
     """The model for one target date: trained on all accumulated
     NAR records dated before it."""
@@ -223,8 +263,15 @@ class DayModel:
                                      zip(r['field'], s)}
             return out
 
-        self.temperature = _fit_temperature(score(train_races),
-                                            train_races)
+        self.temperature_in_sample = _fit_temperature(score(train_races),
+                                                      train_races)
+        self.temperature = self.temperature_in_sample
+        self.temperature_source = 'in-sample'
+        oos = _oos_scores(train_races, self.extra_drop)
+        if oos is not None:
+            scores, races = oos
+            self.temperature = _fit_temperature(scores, races)
+            self.temperature_source = 'out-of-sample'
         self._score = score
 
     def predict(self, race):
@@ -365,6 +412,7 @@ def predict_race(date, race_id, field_names, base=None):
             'probs': {int(n): p for n, p in probs.items()},
             'coverage': coverage,
             'temperature': model.temperature,
+            'temperature_source': model.temperature_source,
             'train_races': model.train_races,
             'train_dates': model.train_dates,
             'serving_drop': list(model.extra_drop)}
