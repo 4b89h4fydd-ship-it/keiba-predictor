@@ -1,0 +1,52 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021106364",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2023/10/21",
+    "venue": "4東京6",
+    "circuit": "JRA",
+    "race_name": "アイビーS(L)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/13",
+    "venue": "2札幌2",
+    "circuit": "JRA",
+    "race_name": "コスモス賞(OP)",
+    "finish": "5",
+    "prize": 160.0
+   },
+   {
+    "date": "2023/07/15",
+    "venue": "2函館5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2023/07/02",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/10/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/07/15",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104903",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "木犀賞(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2025/12/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ジングルベル賞(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2025/11/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/12/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

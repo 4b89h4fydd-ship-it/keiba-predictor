@@ -1,0 +1,208 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015104638",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2019/11/04",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー5",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/20",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "鍋焼きラーメン特別(C3)",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2019/10/06",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー7",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/16",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー7",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2019/09/01",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー6",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "はちきん特別(C3)",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2019/07/20",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー10",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2019/07/06",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー11",
+    "finish": "2",
+    "prize": 10.5
+   },
+   {
+    "date": "2019/06/22",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー12",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2019/06/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー12",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2019/05/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー15",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2019/05/03",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "5歳の清水咲舞は特別(C3)",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2019/04/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "匡規正子結婚記念特別(C3)",
+    "finish": "4",
+    "prize": 4.5
+   },
+   {
+    "date": "2019/03/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "はりまや盃(B)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/31",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ジャニュアリースター(B2B3)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/09",
+    "venue": "4中京4",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/14",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/26",
+    "venue": "2小倉10",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/28",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "揖斐川賞(3歳)",
+    "finish": "1",
+    "prize": 39.0
+   },
+   {
+    "date": "2017/12/24",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/05",
+    "venue": "5京都2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2017/08/13",
+    "venue": "2新潟6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2019/11/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/05/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/05/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

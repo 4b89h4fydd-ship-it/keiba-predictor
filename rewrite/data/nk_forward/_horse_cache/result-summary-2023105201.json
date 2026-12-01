@@ -1,0 +1,56 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105201",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/04/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "東海クイーンC(重賞)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/22",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シャイニングヒーロー(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2025/08/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "初陣(OP)(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 420.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/04/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/08/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

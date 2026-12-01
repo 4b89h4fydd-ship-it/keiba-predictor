@@ -1,0 +1,88 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104996",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/03",
+    "venue": "4京都1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 820.0
+   },
+   {
+    "date": "2026/09/20",
+    "venue": "4阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "3",
+    "prize": 210.0
+   },
+   {
+    "date": "2026/09/05",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/21",
+    "venue": "1阪神9",
+    "circuit": "JRA",
+    "race_name": "若葉S(L)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/14",
+    "venue": "1小倉7",
+    "circuit": "JRA",
+    "race_name": "あすなろ賞(1勝クラス)",
+    "finish": "2",
+    "prize": 466.2
+   },
+   {
+    "date": "2025/11/16",
+    "venue": "4京都4",
+    "circuit": "JRA",
+    "race_name": "黄菊賞(1勝クラス)",
+    "finish": "4",
+    "prize": 170.0
+   },
+   {
+    "date": "2025/10/26",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "萩S(L)",
+    "finish": "2",
+    "prize": 684.8
+   },
+   {
+    "date": "2025/09/07",
+    "venue": "4阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 750.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/03",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/09/07",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

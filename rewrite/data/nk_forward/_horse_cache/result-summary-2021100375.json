@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021100375",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2023/12/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "5",
+    "prize": 22.0
+   },
+   {
+    "date": "2023/09/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四 選抜馬ア",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/30",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ルーキーズサマーカッ(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "4",
+    "prize": 33.0
+   },
+   {
+    "date": "2023/06/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若竹特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "テントウムシ特別(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳一",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "3",
+    "prize": 80.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/12/21",
+  "graded": [],
+  "win_races": []
+ }
+}

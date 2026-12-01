@@ -1,0 +1,200 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019105149",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2024/08/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "法師蝉特別(B3)",
+    "finish": "1",
+    "prize": 240.0
+   },
+   {
+    "date": "2024/06/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "梅雨明かり特別(B2B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "潮干狩り特別(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "春風特別(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "おいしくお茶を飲みま(B2B3)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "知ってる?愛川町!記(B2B3)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2023/09/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "夕月夜特別(B3)",
+    "finish": "1",
+    "prize": 240.0
+   },
+   {
+    "date": "2023/08/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クルクマ賞(C1)",
+    "finish": "2",
+    "prize": 72.0
+   },
+   {
+    "date": "2023/07/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!淡路うしろ農園(C1)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2023/06/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋酒場青空10周年(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "岩ガキ「鶴宝」を真鶴(C1二)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2023/02/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アルデラミン特別(C1)",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2023/01/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "シュンラン賞(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2022/12/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "大原優乃来場記念(C1)",
+    "finish": "3",
+    "prize": 24.0
+   },
+   {
+    "date": "2022/11/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!男は善一ブラッ(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2022/10/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1六 七八 イ(C1七)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2022/09/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2022/08/21",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 78.0
+   },
+   {
+    "date": "2022/07/24",
+    "venue": "3小倉8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/02",
+    "venue": "3小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 78.0
+   },
+   {
+    "date": "2021/08/01",
+    "venue": "1函館10",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2024/08/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/08/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/09/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/09/28",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

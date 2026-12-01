@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019104547",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2023/04/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "毎月19日は地産地消(C1)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2023/03/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "幸手桜まつり前日賞(C1)",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2022/11/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "東毛酪農63℃賞(C1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2二 三四(C2三)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/08/27",
+    "venue": "2札幌5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/13",
+    "venue": "2札幌1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 78.0
+   },
+   {
+    "date": "2022/07/09",
+    "venue": "2福島3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/24",
+    "venue": "1福島4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/28",
+    "venue": "2札幌5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/31",
+    "venue": "1函館9",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/04/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/10/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

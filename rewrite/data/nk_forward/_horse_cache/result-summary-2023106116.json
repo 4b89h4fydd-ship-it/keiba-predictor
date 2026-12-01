@@ -1,0 +1,103 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106116",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー26組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "祝初競馬平山詩嫣ビギ(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー26組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー10組",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2026/06/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1二",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2026/05/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "金会スプリント3歳C(C1C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/10",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "足摺盃(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/02",
+    "venue": "3京都11",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/13",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/26",
+    "venue": "3中京1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/06",
+    "venue": "2福島4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/09/19",
+  "graded": [],
+  "win_races": []
+ }
+}

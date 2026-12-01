@@ -1,0 +1,129 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014106174",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2019/05/12",
+    "venue": "3京都8",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/17",
+    "venue": "1阪神8",
+    "circuit": "JRA",
+    "race_name": "山陽特別(1000万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/28",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "由布院特別(1000万下)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/27",
+    "venue": "3京都12",
+    "circuit": "JRA",
+    "race_name": "安土城S(OP)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/17",
+    "venue": "2京都7",
+    "circuit": "JRA",
+    "race_name": "京都牝馬S(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/23",
+    "venue": "5阪神7",
+    "circuit": "JRA",
+    "race_name": "阪神C(GII)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/28",
+    "venue": "4京都8",
+    "circuit": "JRA",
+    "race_name": "毎日放送賞スワンS(GII)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/07",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "NHKマイルC(GI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/09",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/18",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "朝日フューチュリティ(GI)",
+    "finish": "4",
+    "prize": 1100.0
+   },
+   {
+    "date": "2016/11/05",
+    "venue": "5京都1",
+    "circuit": "JRA",
+    "race_name": "KBSファンタジーS(GIII)",
+    "finish": "1",
+    "prize": 2942.0
+   },
+   {
+    "date": "2016/09/24",
+    "venue": "4阪神5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/05/12",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "KBSファンタジーS",
+    "grade": "G3",
+    "prize": 2942.0,
+    "date": "2016/11/05",
+    "race_name": "KBSファンタジーS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2016/11/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/09/24",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

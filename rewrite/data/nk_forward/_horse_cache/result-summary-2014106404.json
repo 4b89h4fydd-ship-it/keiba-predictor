@@ -1,0 +1,325 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014106404",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2021/12/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "勝島王冠競走(重賞)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/28",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "岩手県知事杯OROカ(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マイルグランプリトラ(OP)(3上)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/03",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "さきたま杯(JpnII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "神田川オープン競走(OP)(4上)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ブリリアントカップ競(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "チバテレ盃(OP)(4上)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "大師OP(OP)(4上)",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2020/12/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "麻生OP(OP)(3上)",
+    "finish": "3",
+    "prize": 125.0
+   },
+   {
+    "date": "2020/11/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "柿生OP(OP)(3上)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/29",
+    "venue": "3新潟5",
+    "circuit": "JRA",
+    "race_name": "BSN賞(L)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/15",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "阿蘇S(OP)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/16",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "都大路S(L)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/25",
+    "venue": "2東京1",
+    "circuit": "JRA",
+    "race_name": "オアシスS(L)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/15",
+    "venue": "1中京6",
+    "circuit": "JRA",
+    "race_name": "金鯱賞(GII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/08",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "アルデバランS(OP)",
+    "finish": "3",
+    "prize": 555.8
+   },
+   {
+    "date": "2019/11/23",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "キャピタルS(L)",
+    "finish": "5",
+    "prize": 250.0
+   },
+   {
+    "date": "2019/10/21",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "オクトーバーS(L)",
+    "finish": "4",
+    "prize": 390.0
+   },
+   {
+    "date": "2019/08/25",
+    "venue": "2新潟10",
+    "circuit": "JRA",
+    "race_name": "朱鷺S(L)",
+    "finish": "4",
+    "prize": 380.0
+   },
+   {
+    "date": "2019/06/09",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "エプソムC(GIII)",
+    "finish": "5",
+    "prize": 410.0
+   },
+   {
+    "date": "2019/05/18",
+    "venue": "2東京9",
+    "circuit": "JRA",
+    "race_name": "メイS(OP)",
+    "finish": "5",
+    "prize": 240.0
+   },
+   {
+    "date": "2018/10/28",
+    "venue": "4京都9",
+    "circuit": "JRA",
+    "race_name": "カシオペアS(OP)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/08",
+    "venue": "4京都3",
+    "circuit": "JRA",
+    "race_name": "京都大賞典(GII)",
+    "finish": "5",
+    "prize": 670.0
+   },
+   {
+    "date": "2018/09/02",
+    "venue": "2札幌6",
+    "circuit": "JRA",
+    "race_name": "丹頂S(OP)",
+    "finish": "4",
+    "prize": 360.0
+   },
+   {
+    "date": "2018/07/15",
+    "venue": "2函館4",
+    "circuit": "JRA",
+    "race_name": "函館記念(GIII)",
+    "finish": "4",
+    "prize": 620.0
+   },
+   {
+    "date": "2018/07/01",
+    "venue": "1函館6",
+    "circuit": "JRA",
+    "race_name": "巴賞(OP)",
+    "finish": "5",
+    "prize": 240.0
+   },
+   {
+    "date": "2018/03/11",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "金鯱賞(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/24",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "有馬記念(GI)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/02",
+    "venue": "5阪神1",
+    "circuit": "JRA",
+    "race_name": "チャレンジC(GIII)",
+    "finish": "3",
+    "prize": 1006.1
+   },
+   {
+    "date": "2017/10/22",
+    "venue": "4京都7",
+    "circuit": "JRA",
+    "race_name": "菊花賞(GI)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/19",
+    "venue": "5東京5",
+    "circuit": "JRA",
+    "race_name": "東京スポーツ杯2歳S(GIII)",
+    "finish": "1",
+    "prize": 3337.8
+   },
+   {
+    "date": "2016/10/08",
+    "venue": "4東京1",
+    "circuit": "JRA",
+    "race_name": "サウジアラビアRC(GIII)",
+    "finish": "1",
+    "prize": 3332.2
+   },
+   {
+    "date": "2016/06/25",
+    "venue": "3東京7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2016/06/04",
+    "venue": "3東京1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/12/08",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "チャレンジC",
+    "grade": "G3",
+    "prize": 1006.1,
+    "date": "2017/12/02",
+    "race_name": "チャレンジC(GIII)"
+   },
+   {
+    "finish": 1,
+    "name": "東京スポーツ杯2歳S",
+    "grade": "G3",
+    "prize": 3337.8,
+    "date": "2016/11/19",
+    "race_name": "東京スポーツ杯2歳S(GIII)"
+   },
+   {
+    "finish": 1,
+    "name": "サウジアラビアRC",
+    "grade": "G3",
+    "prize": 3332.2,
+    "date": "2016/10/08",
+    "race_name": "サウジアラビアRC(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2016/11/19",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/10/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/06/25",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

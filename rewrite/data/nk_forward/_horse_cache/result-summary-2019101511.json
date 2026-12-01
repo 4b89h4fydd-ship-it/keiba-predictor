@@ -1,0 +1,128 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019101511",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2022/06/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海優駿〔H1〕(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ふたご座特別(3歳)",
+    "finish": "3",
+    "prize": 18.9
+   },
+   {
+    "date": "2022/04/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "牡羊座特別(3歳)",
+    "finish": "4",
+    "prize": 21.0
+   },
+   {
+    "date": "2021/10/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "オパール特別(OP)(2歳)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サンライズカップ〔H(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(2歳)",
+    "finish": "1",
+    "prize": 220.0
+   },
+   {
+    "date": "2021/08/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2021/07/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2021/07/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2021/06/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2021/06/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2021/05/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "3",
+    "prize": 21.0
+   },
+   {
+    "date": "2021/05/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "5",
+    "prize": 14.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2022/06/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/09/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/07/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

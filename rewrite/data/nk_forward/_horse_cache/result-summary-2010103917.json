@@ -1,0 +1,101 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010103917",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2014/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "報知グランプリC(重賞)",
+    "finish": "1",
+    "prize": 1000.0
+   },
+   {
+    "date": "2014/01/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "TCK女王盃競走(JpnIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/07",
+    "venue": "5中山3",
+    "circuit": "JRA",
+    "race_name": "北総S(1600万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/04",
+    "venue": "2新潟4",
+    "circuit": "JRA",
+    "race_name": "レパードS(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/06/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "関東オークス[指定交(JpnII)",
+    "finish": "2",
+    "prize": 1120.0
+   },
+   {
+    "date": "2013/03/16",
+    "venue": "2中山7",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "1",
+    "prize": 700.0
+   },
+   {
+    "date": "2013/03/02",
+    "venue": "2中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2012/09/02",
+    "venue": "3新潟8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2014/02/12",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "関東オークス[指定交",
+    "grade": "G2",
+    "prize": 1120.0,
+    "date": "2013/06/12",
+    "race_name": "関東オークス[指定交(JpnII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2014/02/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/03/16",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2013/03/02",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

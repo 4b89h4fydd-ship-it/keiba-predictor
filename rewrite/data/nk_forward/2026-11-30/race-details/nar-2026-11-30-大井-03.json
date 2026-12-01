@@ -1,0 +1,927 @@
+{
+ "summary": {
+  "race_id": "nar-2026-11-30-大井-03",
+  "id": "nar-2026-11-30-大井-03",
+  "date": "2026-11-30",
+  "circuit": "地方",
+  "track": "大井",
+  "race_no": 3,
+  "raceNumber": 3,
+  "title": "2歳八九",
+  "start_time": "15:25",
+  "startTime": "15:25",
+  "distance": 1200,
+  "surface": "ダート",
+  "condition": "重",
+  "weather": "晴"
+ },
+ "detail": {
+  "id": "nar-2026-11-30-大井-03",
+  "date": "2026-11-30",
+  "circuit": "地方",
+  "track": "大井",
+  "raceNumber": 3,
+  "title": "2歳八九",
+  "distance": 1200,
+  "surface": "ダート",
+  "condition": "重",
+  "weather": "晴",
+  "startTime": "15:25",
+  "horses": [
+   {
+    "horseNumber": 1,
+    "frameNumber": 1,
+    "name": "ヤマショウオペラ",
+    "id": "2024102976",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "千田洋",
+    "carriedWeight": 55.0,
+    "trainer": "松浦裕之",
+    "recentRaces": [
+     {
+      "date": "2026-11-16",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644111604",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.5,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-16",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644111604",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.5,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 2,
+    "frameNumber": 2,
+    "name": "ビートサンライト",
+    "id": "2024105236",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "西啓太",
+    "carriedWeight": 55.0,
+    "trainer": "佐宗応和",
+    "recentRaces": [
+     {
+      "date": "2026-11-16",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644111602",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1400,
+      "timeSeconds": 89.9,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-16",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644111602",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1400,
+      "timeSeconds": 89.9,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 3,
+    "frameNumber": 3,
+    "name": "ヤマショウレジーナ",
+    "id": "2024102975",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "小野楓馬",
+    "carriedWeight": 54.0,
+    "trainer": "小野寺晋",
+    "recentRaces": [
+     {
+      "date": "2026-11-17",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644111703",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1600,
+      "timeSeconds": 109.3,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-17",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644111703",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1600,
+      "timeSeconds": 109.3,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 4,
+    "frameNumber": 4,
+    "name": "ネダンツキマス",
+    "id": "2024103881",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "達城龍次",
+    "carriedWeight": 54.0,
+    "trainer": "朝倉実",
+    "recentRaces": [
+     {
+      "date": "2026-06-29",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644062904",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.9,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-06-29",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644062904",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.9,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 5,
+    "frameNumber": 4,
+    "name": "パワポケリッチ",
+    "id": "2024102149",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "小野俊斗",
+    "carriedWeight": 52.0,
+    "trainer": "須田和伸",
+    "recentRaces": [
+     {
+      "date": "2026-11-19",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644111902",
+      "title": "2歳五 六",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 77.4,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-10-26",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644102604",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.9,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-19",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644111902",
+      "title": "2歳五 六",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 77.4,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-10-26",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644102604",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.9,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 6,
+    "frameNumber": 5,
+    "name": "スマイルヒーロー",
+    "id": "2024105174",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "高橋優",
+    "carriedWeight": 52.0,
+    "trainer": "佐野謙二",
+    "recentRaces": [
+     {
+      "date": "2026-07-20",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644072003",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1400,
+      "timeSeconds": 97.1,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-07-20",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644072003",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1400,
+      "timeSeconds": 97.1,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 7,
+    "frameNumber": 5,
+    "name": "インバラトゥーラ",
+    "id": "2024101350",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "笹川翼",
+    "carriedWeight": 54.0,
+    "trainer": "宗形竹見",
+    "recentRaces": [
+     {
+      "date": "2026-11-18",
+      "track": "大井",
+      "raceNumber": 1,
+      "raceId": "202644111801",
+      "title": "2歳 選抜牝馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 75.5,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-10-27",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644102703",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1600,
+      "timeSeconds": 111.2,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-18",
+      "track": "大井",
+      "raceNumber": 1,
+      "raceId": "202644111801",
+      "title": "2歳 選抜牝馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 75.5,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-10-27",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644102703",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1600,
+      "timeSeconds": 111.2,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 8,
+    "frameNumber": 6,
+    "name": "サウンドフェアリー",
+    "id": "2024103292",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "藤本現暉",
+    "carriedWeight": 54.0,
+    "trainer": "鈴木啓之",
+    "recentRaces": [
+     {
+      "date": "2026-11-16",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644111604",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 76.7,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-16",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644111604",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 76.7,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 9,
+    "frameNumber": 6,
+    "name": "ユウユウプロースト",
+    "id": "2024102083",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "新原周馬",
+    "carriedWeight": 54.0,
+    "trainer": "鷹見浩",
+    "recentRaces": [
+     {
+      "date": "2026-11-18",
+      "track": "大井",
+      "raceNumber": 1,
+      "raceId": "202644111801",
+      "title": "2歳 選抜牝馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 76.9,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-10-27",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644102702",
+      "title": "2歳八 九",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 80.1,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-10-06",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644100602",
+      "title": "2歳七 八",
+      "surface": "ダート",
+      "distance": 1400,
+      "timeSeconds": 94.7,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-14",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644091402",
+      "title": "2歳六",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 81.1,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-02",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644090204",
+      "title": "2歳五 六",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.6,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-18",
+      "track": "大井",
+      "raceNumber": 1,
+      "raceId": "202644111801",
+      "title": "2歳 選抜牝馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 76.9,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-10-27",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644102702",
+      "title": "2歳八 九",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 80.1,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-10-06",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644100602",
+      "title": "2歳七 八",
+      "surface": "ダート",
+      "distance": 1400,
+      "timeSeconds": 94.7,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-14",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644091402",
+      "title": "2歳六",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 81.1,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-02",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644090204",
+      "title": "2歳五 六",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.6,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-08-15",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644081503",
+      "title": "2歳 選抜牝馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 79.6,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-07-23",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644072303",
+      "title": "2歳三",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 79.4,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-06-29",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644062904",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 81.8,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 10,
+    "frameNumber": 7,
+    "name": "カガヤキナナ",
+    "id": "2024103271",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "張田昂",
+    "carriedWeight": 54.0,
+    "trainer": "上杉昌宏",
+    "recentRaces": [
+     {
+      "date": "2026-11-16",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644111604",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 76.7,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-16",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644111604",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 76.7,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 11,
+    "frameNumber": 7,
+    "name": "カキクエバ",
+    "id": "2024107411",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "石川駿介",
+    "carriedWeight": 55.0,
+    "trainer": "赤嶺亮",
+    "recentRaces": [
+     {
+      "date": "2026-11-19",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644111902",
+      "title": "2歳五 六",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.9,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-07-23",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644072303",
+      "title": "2歳三",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.5,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-06-30",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644063003",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.1,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-19",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644111902",
+      "title": "2歳五 六",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.9,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-07-23",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644072303",
+      "title": "2歳三",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.5,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-06-30",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644063003",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.1,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 12,
+    "frameNumber": 8,
+    "name": "ジャスミンドリーム",
+    "id": "2024104404",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "矢野貴之",
+    "carriedWeight": 55.0,
+    "trainer": "渡辺和雄",
+    "recentRaces": [
+     {
+      "date": "2026-11-16",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644111602",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1400,
+      "timeSeconds": 91.4,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-16",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644111602",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1400,
+      "timeSeconds": 91.4,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 13,
+    "frameNumber": 8,
+    "name": "ユウユウザローズ",
+    "id": "2024105453",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "杉山海波",
+    "carriedWeight": 52.0,
+    "trainer": "高岩孝敏",
+    "recentRaces": [
+     {
+      "date": "2026-11-18",
+      "track": "大井",
+      "raceNumber": 1,
+      "raceId": "202644111801",
+      "title": "2歳 選抜牝馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 76.6,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-10-27",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644102702",
+      "title": "2歳八 九",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.6,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-10-06",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644100603",
+      "title": "2歳七 八",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 79.1,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-14",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644091402",
+      "title": "2歳六",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 79.5,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-02",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644090204",
+      "title": "2歳五 六",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.1,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-18",
+      "track": "大井",
+      "raceNumber": 1,
+      "raceId": "202644111801",
+      "title": "2歳 選抜牝馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 76.6,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-10-27",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644102702",
+      "title": "2歳八 九",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.6,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-10-06",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644100603",
+      "title": "2歳七 八",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 79.1,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-14",
+      "track": "大井",
+      "raceNumber": 2,
+      "raceId": "202644091402",
+      "title": "2歳六",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 79.5,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-02",
+      "track": "大井",
+      "raceNumber": 4,
+      "raceId": "202644090204",
+      "title": "2歳五 六",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.1,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-08-15",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644081503",
+      "title": "2歳 選抜牝馬",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 80.8,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-07-23",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644072303",
+      "title": "2歳三",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.9,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-06-30",
+      "track": "大井",
+      "raceNumber": 1,
+      "raceId": "202644063001",
+      "title": "2歳一",
+      "surface": "ダート",
+      "distance": 1400,
+      "timeSeconds": 91.5,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-06-09",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644060903",
+      "title": "2歳一",
+      "surface": "ダート",
+      "distance": 1200,
+      "timeSeconds": 78.3,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-05-18",
+      "track": "大井",
+      "raceNumber": 3,
+      "raceId": "202644051803",
+      "title": "2歳 新馬",
+      "surface": "ダート",
+      "distance": 1400,
+      "timeSeconds": 95.1,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   }
+  ],
+  "source": "netkeiba_direct_collect (db.netkeiba result pages)",
+  "netkeibaRaceId": "202644113003"
+ },
+ "debutHorses": []
+}

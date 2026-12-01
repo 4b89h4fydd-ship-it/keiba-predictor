@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024108182",
+ "as_of": "2026-11-30",
+ "value": [
+  {
+   "date": "2026-11-30",
+   "track": "水沢",
+   "raceNumber": 6,
+   "raceId": "202636113006",
+   "title": "2歳",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-17",
+   "track": "水沢",
+   "raceNumber": 6,
+   "raceId": "202636111706",
+   "title": "2歳",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 91.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-02",
+   "track": "盛岡",
+   "raceNumber": 6,
+   "raceId": "202635110206",
+   "title": "2歳",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 88.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-19",
+   "track": "盛岡",
+   "raceNumber": 7,
+   "raceId": "202635101907",
+   "title": "2歳",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 88.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-06",
+   "track": "盛岡",
+   "raceNumber": 5,
+   "raceId": "202635100605",
+   "title": "2歳",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 76.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-22",
+   "track": "水沢",
+   "raceNumber": 6,
+   "raceId": "202636092206",
+   "title": "2歳",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 87.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-28",
+   "track": "盛岡",
+   "raceNumber": 4,
+   "raceId": "202635072804",
+   "title": "2歳",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 77.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-12",
+   "track": "盛岡",
+   "raceNumber": 1,
+   "raceId": "202635071201",
+   "title": "ファーストステップ2(2歳)",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 62.3,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

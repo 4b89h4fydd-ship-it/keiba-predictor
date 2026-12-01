@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102455",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/30",
+    "venue": "5東京9",
+    "circuit": "JRA",
+    "race_name": "初冬S(3勝クラス)",
+    "finish": "1",
+    "prize": 1911.3
+   },
+   {
+    "date": "2026/10/04",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "赤富士S(3勝クラス)",
+    "finish": "2",
+    "prize": 760.0
+   },
+   {
+    "date": "2026/08/29",
+    "venue": "2札幌3",
+    "circuit": "JRA",
+    "race_name": "千歳特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1607.3
+   },
+   {
+    "date": "2026/07/25",
+    "venue": "1札幌1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 820.0
+   },
+   {
+    "date": "2026/06/13",
+    "venue": "1函館1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 580.0
+   },
+   {
+    "date": "2026/05/17",
+    "venue": "3京都8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 89.0
+   },
+   {
+    "date": "2026/04/26",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 150.0
+   },
+   {
+    "date": "2026/01/05",
+    "venue": "1京都2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 240.0
+   },
+   {
+    "date": "2025/12/13",
+    "venue": "5中京3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/30",
+    "venue": "4京都8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/30",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/30",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/08/29",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/07/25",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/06/13",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

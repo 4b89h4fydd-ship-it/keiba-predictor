@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105749",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2017/10/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "秋嶺賞(B1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "もみじ賞(B2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/16",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "もみじ賞ターフチャレ(B2)",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2017/09/03",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "南部牛追唄全国大会賞(B2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ファイヤーワークスカ(C1)",
+    "finish": "3",
+    "prize": 2.1
+   },
+   {
+    "date": "2017/07/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー4組",
+    "finish": "3",
+    "prize": 2.1
+   },
+   {
+    "date": "2017/07/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー4組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー4組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー7組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー4組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "シクラメン賞(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "秋嶺賞ターフチャレン(B1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/18",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/04",
+    "venue": "2小倉12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2016/08/13",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 48.0
+   },
+   {
+    "date": "2016/07/16",
+    "venue": "3中京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/18",
+    "venue": "3阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/21",
+    "venue": "1新潟7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2016/04/09",
+    "venue": "1福島1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/16",
+    "venue": "1京都5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/13",
+    "venue": "4中京4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/23",
+    "venue": "2新潟8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2017/10/30",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/09/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104600",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2019/11/23",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/02",
+    "venue": "3福島1",
+    "circuit": "JRA",
+    "race_name": "磐梯山特別(1勝クラス)",
+    "finish": "4",
+    "prize": 160.0
+   },
+   {
+    "date": "2019/10/14",
+    "venue": "4東京5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "3",
+    "prize": 190.0
+   },
+   {
+    "date": "2019/09/21",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2019/07/20",
+    "venue": "2福島7",
+    "circuit": "JRA",
+    "race_name": "栗子特別(1勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/29",
+    "venue": "2福島1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2019/06/08",
+    "venue": "3東京3",
+    "circuit": "JRA",
+    "race_name": "八丈島特別(1勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/13",
+    "venue": "3中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2018/12/15",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2018/11/17",
+    "venue": "5東京5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2018/10/27",
+    "venue": "4東京8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2018/08/12",
+    "venue": "2新潟6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2018/07/08",
+    "venue": "2福島4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/11/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/04/13",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012104823",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2017/09/24",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "ムーンライトH(1600万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/15",
+    "venue": "3中京5",
+    "circuit": "JRA",
+    "race_name": "マレーシアC(1600万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/06",
+    "venue": "2東京5",
+    "circuit": "JRA",
+    "race_name": "立夏S(1600万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/23",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "桃山S(1600万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/03",
+    "venue": "2新潟11",
+    "circuit": "JRA",
+    "race_name": "長岡S(1600万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/14",
+    "venue": "2小倉6",
+    "circuit": "JRA",
+    "race_name": "博多S(1600万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/03/13",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "東風S(OP)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/03/06",
+    "venue": "1阪神4",
+    "circuit": "JRA",
+    "race_name": "大阪城S(OP)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/31",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/19",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/03/08",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "報知杯弥生賞(GII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/29",
+    "venue": "5京都8",
+    "circuit": "JRA",
+    "race_name": "ラジオN杯京都2歳S(GIII)",
+    "finish": "1",
+    "prize": 3228.0
+   },
+   {
+    "date": "2014/11/16",
+    "venue": "5京都4",
+    "circuit": "JRA",
+    "race_name": "黄菊賞(500万下)",
+    "finish": "1",
+    "prize": 998.2
+   },
+   {
+    "date": "2014/09/20",
+    "venue": "4阪神3",
+    "circuit": "JRA",
+    "race_name": "野路菊S(OP)",
+    "finish": "5",
+    "prize": 150.0
+   },
+   {
+    "date": "2014/06/29",
+    "venue": "3阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2014/06/15",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/09/24",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "ラジオN杯京都2歳S",
+    "grade": "G3",
+    "prize": 3228.0,
+    "date": "2014/11/29",
+    "race_name": "ラジオN杯京都2歳S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2014/11/29",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2014/11/16",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2014/06/29",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

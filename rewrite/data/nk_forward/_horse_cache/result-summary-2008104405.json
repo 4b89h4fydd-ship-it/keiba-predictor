@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2008104405",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2011/11/05",
+    "venue": "5東京1",
+    "circuit": "JRA",
+    "race_name": "ユートピアS(1600万下)",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2011/10/16",
+    "venue": "5京都4",
+    "circuit": "JRA",
+    "race_name": "秋華賞(GI)",
+    "finish": "5",
+    "prize": 890.0
+   },
+   {
+    "date": "2011/09/18",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "関西TVローズS(GII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/08/27",
+    "venue": "4新潟5",
+    "circuit": "JRA",
+    "race_name": "三面川特別(1000万下)",
+    "finish": "1",
+    "prize": 1498.7
+   },
+   {
+    "date": "2011/06/04",
+    "venue": "3東京5",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "1",
+    "prize": 700.0
+   },
+   {
+    "date": "2011/05/22",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "カーネーションC(500万下)",
+    "finish": "3",
+    "prize": 253.3
+   },
+   {
+    "date": "2011/04/30",
+    "venue": "1新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2011/02/12",
+    "venue": "1東京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/01/23",
+    "venue": "1中山8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2011/01/16",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "2",
+    "prize": 260.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2011/11/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2011/08/27",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2011/06/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2011/04/30",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

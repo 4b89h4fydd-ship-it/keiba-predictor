@@ -1,0 +1,160 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106730",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "辻本プレゼンツ全力疾(C)",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/11/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C3組",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/07/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "B5組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "宮川特別(C)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/05/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "東ファミリーメモリア(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/05/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "鷺山城特別(C)",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/04/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C13組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/03/31",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "キヨ氏東大行ってらっ(C)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/16",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ラナンキュラス特別(C)",
+    "finish": "4",
+    "prize": 7.5
+   },
+   {
+    "date": "2026/03/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C19組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/12/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "25上岐阜東全国1位(C)",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2025/12/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "こうたもう夜遊びでき(C)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "みあちゃんヘルメット(C)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2025/05/18",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 56.0
+   },
+   {
+    "date": "2024/11/24",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/25",
+    "venue": "2札幌6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/03",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

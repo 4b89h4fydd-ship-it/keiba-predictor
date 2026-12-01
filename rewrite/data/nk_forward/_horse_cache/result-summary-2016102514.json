@@ -1,0 +1,140 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102514",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2019/11/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "世界都市農業サミット(C23歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C212 1314(C213)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2019/10/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 220万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 265万",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2019/08/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 240万",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 220万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "日米フレンドシップ賞(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "うまたせ!&ウマタセ(3歳)",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2019/06/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ダブルウォールグラス(3歳)",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2019/06/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 215万",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 225万",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 210万",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳OP(OP)",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2018/10/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(OP)(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "1",
+    "prize": 150.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2019/11/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/08/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

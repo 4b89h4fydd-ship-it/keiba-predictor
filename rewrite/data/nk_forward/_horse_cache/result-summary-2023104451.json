@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104451",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "祝!娘ちゃん愛知初上(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/24",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳12組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/18",
+    "venue": "1福島3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/09/14",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024106744",
+ "as_of": "2026-11-30",
+ "value": [
+  {
+   "date": "2026-11-30",
+   "track": "東京",
+   "raceNumber": 9,
+   "raceId": "202605050909",
+   "title": "ベゴニア賞(1勝クラス)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 95.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-25",
+   "track": "京都",
+   "raceNumber": 9,
+   "raceId": "202608040909",
+   "title": "萩S(L)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 108.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-30",
+   "track": "札幌",
+   "raceNumber": 5,
+   "raceId": "202601020405",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 113.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

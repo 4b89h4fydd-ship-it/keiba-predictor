@@ -1,0 +1,104 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009101449",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2012/08/04",
+    "venue": "2小倉3",
+    "circuit": "JRA",
+    "race_name": "西部スポニチ賞(1000万下)",
+    "finish": "2",
+    "prize": 567.2
+   },
+   {
+    "date": "2012/05/26",
+    "venue": "2東京11",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "1",
+    "prize": 700.0
+   },
+   {
+    "date": "2012/04/21",
+    "venue": "3京都1",
+    "circuit": "JRA",
+    "race_name": "ムーニーバレーRC賞(500万下)",
+    "finish": "3",
+    "prize": 244.3
+   },
+   {
+    "date": "2012/04/01",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2012/03/03",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2012/02/11",
+    "venue": "1東京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2012/01/29",
+    "venue": "1東京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2012/01/08",
+    "venue": "1京都2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2011/10/01",
+    "venue": "2札幌7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2011/09/11",
+    "venue": "2札幌2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2012/08/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2012/05/26",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2012/04/01",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

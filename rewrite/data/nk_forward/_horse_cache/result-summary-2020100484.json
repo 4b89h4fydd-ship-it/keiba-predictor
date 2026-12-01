@@ -1,0 +1,265 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100484",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "千葉ダートマイル(OP)(3上)",
+    "finish": "4",
+    "prize": 90.0
+   },
+   {
+    "date": "2026/09/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "多摩OP(OP)(3歳)",
+    "finish": "1",
+    "prize": 600.0
+   },
+   {
+    "date": "2026/04/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "幸OP(OP)(A14歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "多摩川OP(OP)(A14歳)",
+    "finish": "1",
+    "prize": 600.0
+   },
+   {
+    "date": "2026/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川崎マイラーズ(重賞)",
+    "finish": "5",
+    "prize": 70.0
+   },
+   {
+    "date": "2025/12/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋記念(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京盃競走(JpnII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/17",
+    "venue": "2新潟8",
+    "circuit": "JRA",
+    "race_name": "NST賞(OP)",
+    "finish": "5",
+    "prize": 220.0
+   },
+   {
+    "date": "2025/06/08",
+    "venue": "3阪神2",
+    "circuit": "JRA",
+    "race_name": "水無月S(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/25",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "黒船賞[指定交流](JpnIII)",
+    "finish": "5",
+    "prize": 300.0
+   },
+   {
+    "date": "2025/02/02",
+    "venue": "1東京2",
+    "circuit": "JRA",
+    "race_name": "根岸S(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/27",
+    "venue": "4東京8",
+    "circuit": "JRA",
+    "race_name": "ペルセウスS(OP)",
+    "finish": "1",
+    "prize": 2234.3
+   },
+   {
+    "date": "2024/06/02",
+    "venue": "4京都2",
+    "circuit": "JRA",
+    "race_name": "松風月S(OP)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京スプリント競走(JpnIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/28",
+    "venue": "1東京2",
+    "circuit": "JRA",
+    "race_name": "根岸S(GIII)",
+    "finish": "2",
+    "prize": 1616.0
+   },
+   {
+    "date": "2023/12/24",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "りんくうS(OP)",
+    "finish": "1",
+    "prize": 2233.6
+   },
+   {
+    "date": "2023/11/12",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "室町S(OP)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/19",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "上越S(3勝クラス)",
+    "finish": "1",
+    "prize": 1872.9
+   },
+   {
+    "date": "2023/07/22",
+    "venue": "3中京7",
+    "circuit": "JRA",
+    "race_name": "清洲特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1586.4
+   },
+   {
+    "date": "2023/05/27",
+    "venue": "1京都11",
+    "circuit": "JRA",
+    "race_name": "葵S(GIII)",
+    "finish": "5",
+    "prize": 400.0
+   },
+   {
+    "date": "2023/03/18",
+    "venue": "2中京3",
+    "circuit": "JRA",
+    "race_name": "中スポ賞ファルコンS(GIII)",
+    "finish": "5",
+    "prize": 400.0
+   },
+   {
+    "date": "2023/02/26",
+    "venue": "1阪神6",
+    "circuit": "JRA",
+    "race_name": "マーガレットS(L)",
+    "finish": "5",
+    "prize": 200.0
+   },
+   {
+    "date": "2023/01/15",
+    "venue": "1中京6",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 780.0
+   },
+   {
+    "date": "2022/12/18",
+    "venue": "6中京6",
+    "circuit": "JRA",
+    "race_name": "寒椿賞(1勝クラス)",
+    "finish": "4",
+    "prize": 150.0
+   },
+   {
+    "date": "2022/11/06",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 520.0
+   },
+   {
+    "date": "2022/07/30",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 6,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/10/02",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "根岸S",
+    "grade": "G3",
+    "prize": 1616.0,
+    "date": "2024/01/28",
+    "race_name": "根岸S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/09/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/10/27",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/12/24",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/08/19",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/07/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/01/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/11/06",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019105978",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2023/02/04",
+    "venue": "1小倉7",
+    "circuit": "JRA",
+    "race_name": "有田特別(2勝クラス)",
+    "finish": "4",
+    "prize": 230.0
+   },
+   {
+    "date": "2022/07/10",
+    "venue": "1函館10",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "2",
+    "prize": 440.0
+   },
+   {
+    "date": "2022/06/12",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 770.0
+   },
+   {
+    "date": "2022/03/05",
+    "venue": "2中山3",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "3",
+    "prize": 190.0
+   },
+   {
+    "date": "2022/01/22",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/13",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "オキザリス賞(1勝クラス)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/17",
+    "venue": "1函館5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/02/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/06/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/07/17",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019101616",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2022/10/02",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ダービーグランプリ(重賞)",
+    "finish": "5",
+    "prize": 125.0
+   },
+   {
+    "date": "2022/08/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "黒潮盃競走(重賞)",
+    "finish": "2",
+    "prize": 630.0
+   },
+   {
+    "date": "2022/07/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジャパンダートダービ(JpnI)",
+    "finish": "5",
+    "prize": 300.0
+   },
+   {
+    "date": "2022/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京ダービー競走(重賞)",
+    "finish": "2",
+    "prize": 1750.0
+   },
+   {
+    "date": "2022/05/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "羽田盃競走(重賞)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "クラシックトライアル(3歳)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2022/02/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "雲取賞競走(重賞)",
+    "finish": "5",
+    "prize": 60.0
+   },
+   {
+    "date": "2021/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 207万",
+    "finish": "1",
+    "prize": 260.0
+   },
+   {
+    "date": "2021/07/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "1",
+    "prize": 290.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/10/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/03/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/12/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/07/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

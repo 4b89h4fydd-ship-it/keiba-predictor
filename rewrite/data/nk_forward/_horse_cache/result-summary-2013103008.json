@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013103008",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2016/05/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳9組",
+    "finish": "4",
+    "prize": 1.7
+   },
+   {
+    "date": "2016/05/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳9組",
+    "finish": "3",
+    "prize": 2.3
+   },
+   {
+    "date": "2016/04/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "玄己君誕生日記念(3歳)",
+    "finish": "5",
+    "prize": 1.2
+   },
+   {
+    "date": "2016/04/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳9組",
+    "finish": "3",
+    "prize": 2.3
+   },
+   {
+    "date": "2016/04/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "第1回ステイウィズユ(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳8組",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/17",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系2歳5組",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/23",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/19",
+    "venue": "4中山3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/05/30",
+  "graded": [],
+  "win_races": []
+ }
+}

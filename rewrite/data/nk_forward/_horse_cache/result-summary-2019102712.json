@@ -1,0 +1,127 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019102712",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2022/12/30",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3二",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2022/06/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2二",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2022/05/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "3",
+    "prize": 15.0
+   },
+   {
+    "date": "2022/05/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2022/04/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "レーゲンボーゲン特別(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ハリケーン特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六 以下",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2022/02/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シュトゥルム特別(3歳)",
+    "finish": "4",
+    "prize": 27.0
+   },
+   {
+    "date": "2022/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパイダー賞(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "カブトムシ特別(2歳)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "3",
+    "prize": 67.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/12/30",
+  "graded": [],
+  "win_races": []
+ }
+}

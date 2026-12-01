@@ -1,0 +1,97 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023107053",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/15",
+    "venue": "5東京4",
+    "circuit": "JRA",
+    "race_name": "オーロC(L)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/12",
+    "venue": "4京都5",
+    "circuit": "JRA",
+    "race_name": "MBS賞スワンS(GII)",
+    "finish": "4",
+    "prize": 890.0
+   },
+   {
+    "date": "2026/07/26",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "関屋記念(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/10",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "NHKマイルC(GI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/04",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "チャーチルダウンズC(GIII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/12",
+    "venue": "1京都5",
+    "circuit": "JRA",
+    "race_name": "日刊スポシンザン記念(GIII)",
+    "finish": "1",
+    "prize": 4157.4
+   },
+   {
+    "date": "2025/11/16",
+    "venue": "4京都4",
+    "circuit": "JRA",
+    "race_name": "黄菊賞(1勝クラス)",
+    "finish": "5",
+    "prize": 111.0
+   },
+   {
+    "date": "2025/09/15",
+    "venue": "4中山5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 750.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/15",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "日刊スポシンザン記念",
+    "grade": "G3",
+    "prize": 4157.4,
+    "date": "2026/01/12",
+    "race_name": "日刊スポシンザン記念(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/01/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/09/15",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

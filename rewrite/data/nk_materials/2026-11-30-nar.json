@@ -2,7 +2,7 @@
  "version": "nk-materials-v14",
  "date": "2026-11-30",
  "source": "netkeiba-forward-collection",
- "generatedAt": "2026-12-01T19:06:11+09:00",
+ "generatedAt": "2026-12-01T20:05:46+09:00",
  "fieldCoverage": {
   "horses": 22,
   "speed": 21,
@@ -10,7 +10,7 @@
   "headToHead": 20,
   "pedigree": 22,
   "press": 22,
-  "sireCourse": 0,
+  "sireCourse": 22,
   "siblings": 22,
   "pace": 22,
   "styleClass": 22,
@@ -29,7 +29,7 @@
   "stableComment": 0,
   "pressRating": 0,
   "courseJockey": 0,
-  "courseTrainer": 0,
+  "courseTrainer": 21,
   "speedSlope": 22,
   "speedDev": 21,
   "speedVol": 22,
@@ -39,7 +39,6 @@
   "speedBias": 19
  },
  "zeroCoverage": [
-  "sireCourse",
   "stretch",
   "firstCorner",
   "nkFormDev",
@@ -49,24 +48,21 @@
   "commentText",
   "stableComment",
   "pressRating",
-  "courseJockey",
-  "courseTrainer"
+  "courseJockey"
  ],
  "zeroCoverageExplained": {
-  "nkAiScore": "master-course-only source, outside the current plan; never produced"
+  "nkAiScore": "master-course-only source, outside the current plan; never produced",
+  "stretch": "the collected pace pages returned no per-horse stretch ratings; nulls are preserved in pace-forecast.json",
+  "oddsWpGap": "collected odds snapshots contain no place-odds cells",
+  "commentText": "no newspaper short comments were present; NAR stable comments were not collected",
+  "stableComment": "the stable-comments phase is currently JRA-only; no NAR stable-comment records were collected",
+  "grade": "the collected NAR newspaper rows contain no training-grade values",
+  "pressRating": "the collected newspaper rows contain no numeric rating values",
+  "nkFormDev": "the nkFormDev collection source is currently JRA-only; no NAR judgement record exists",
+  "courseJockey": "no course-level jockey counts were returned; raw AplFreqSum jockey records remain preserved in horse-analysis.json"
  },
  "zeroCoverageUnexplained": [
-  "sireCourse",
-  "stretch",
-  "firstCorner",
-  "nkFormDev",
-  "oddsWpGap",
-  "grade",
-  "commentText",
-  "stableComment",
-  "pressRating",
-  "courseJockey",
-  "courseTrainer"
+  "firstCorner"
  ],
  "races": {
   "nar-2026-11-30-大井-12": {
@@ -112,7 +108,12 @@
       "sire": "キズナ",
       "dam": "ファイネストシティ",
       "damSire": "City Zip",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 51,
+       "wins": 6,
+       "top3": 14,
+       "winRate": 0.1176
+      },
       "siblings": {
        "count": 5,
        "wins": 20
@@ -162,7 +163,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "上杉昌宏",
+       "starts": 30,
+       "wins": 7,
+       "top3": 9,
+       "winRate": 0.2333
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -211,7 +220,12 @@
       "sire": "サンダースノー",
       "dam": "ドゥーアール",
       "damSire": "サウスヴィグラス",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 22,
+       "wins": 3,
+       "top3": 8,
+       "winRate": 0.1364
+      },
       "siblings": {
        "count": 5,
        "wins": 8
@@ -263,7 +277,15 @@
        "その他": "○"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "米田英世",
+       "starts": 20,
+       "wins": 0,
+       "top3": 5,
+       "winRate": 0.0
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -312,7 +334,12 @@
       "sire": "スマートファルコン",
       "dam": "ブルーフェアプレー",
       "damSire": "アジュディケーティング",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 11,
+       "wins": 0,
+       "top3": 4,
+       "winRate": 0.0
+      },
       "siblings": {
        "count": 8,
        "wins": 13
@@ -362,7 +389,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "佐宗応和",
+       "starts": 17,
+       "wins": 0,
+       "top3": 9,
+       "winRate": 0.0
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -411,7 +446,12 @@
       "sire": "ホッコータルマエ",
       "dam": "リボルトレイダー",
       "damSire": "ワイルドラッシュ",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 69,
+       "wins": 7,
+       "top3": 16,
+       "winRate": 0.1014
+      },
       "siblings": {
        "count": 7,
        "wins": 12
@@ -461,7 +501,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "藤田輝信",
+       "starts": 52,
+       "wins": 4,
+       "top3": 12,
+       "winRate": 0.0769
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -504,7 +552,12 @@
       "sire": "ドゥラメンテ",
       "dam": "フォンタネリーチェ",
       "damSire": "Vale of York",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 7,
+       "wins": 0,
+       "top3": 3,
+       "winRate": 0.0
+      },
       "siblings": {
        "count": 7,
        "wins": 9
@@ -555,7 +608,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "福田真広",
+       "starts": 23,
+       "wins": 2,
+       "top3": 5,
+       "winRate": 0.087
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -604,7 +665,12 @@
       "sire": "デクラレーションオブウォー",
       "dam": "スプリングフェスタ",
       "damSire": "ゼンノロブロイ",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 10,
+       "wins": 1,
+       "top3": 2,
+       "winRate": 0.1
+      },
       "siblings": {
        "count": 9,
        "wins": 33
@@ -654,7 +720,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "的場直之",
+       "starts": 15,
+       "wins": 4,
+       "top3": 6,
+       "winRate": 0.2667
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -703,7 +777,12 @@
       "sire": "マインドユアビスケッツ",
       "dam": "ヴェルジョワーズ",
       "damSire": "ネオユニヴァース",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 10,
+       "wins": 1,
+       "top3": 3,
+       "winRate": 0.1
+      },
       "siblings": {
        "count": 6,
        "wins": 4
@@ -804,7 +883,12 @@
       "sire": "レイデオロ",
       "dam": "メイショウツレヅレ",
       "damSire": "サウスヴィグラス",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 16,
+       "wins": 0,
+       "top3": 6,
+       "winRate": 0.0
+      },
       "siblings": {
        "count": 4,
        "wins": 3
@@ -856,7 +940,15 @@
        "その他": "○"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "阪本一栄",
+       "starts": 29,
+       "wins": 2,
+       "top3": 8,
+       "winRate": 0.069
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -905,7 +997,12 @@
       "sire": "ドレフォン",
       "dam": "ハナライ",
       "damSire": "Medaglia d'Oro",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 21,
+       "wins": 3,
+       "top3": 9,
+       "winRate": 0.1429
+      },
       "siblings": {
        "count": 6,
        "wins": 34
@@ -954,7 +1051,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "澤佳宏",
+       "starts": 30,
+       "wins": 1,
+       "top3": 7,
+       "winRate": 0.0333
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -1003,7 +1108,12 @@
       "sire": "ルーラーシップ",
       "dam": "フィビュラ",
       "damSire": "クロフネ",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 35,
+       "wins": 4,
+       "top3": 10,
+       "winRate": 0.1143
+      },
       "siblings": {
        "count": 6,
        "wins": 5
@@ -1054,7 +1164,15 @@
        "その他": "○"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "渡辺和雄",
+       "starts": 36,
+       "wins": 5,
+       "top3": 12,
+       "winRate": 0.1389
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -1103,7 +1221,12 @@
       "sire": "ホッコータルマエ",
       "dam": "プラチナムーン",
       "damSire": "アドマイヤムーン",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 69,
+       "wins": 7,
+       "top3": 16,
+       "winRate": 0.1014
+      },
       "siblings": {
        "count": 7,
        "wins": 14
@@ -1150,7 +1273,15 @@
        "枠順": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "宗形竹見",
+       "starts": 43,
+       "wins": 0,
+       "top3": 3,
+       "winRate": 0.0
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -1199,7 +1330,12 @@
       "sire": "インカンテーション",
       "dam": "ノースプリンセス",
       "damSire": "アジュディケーティング",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 8,
+       "wins": 0,
+       "top3": 3,
+       "winRate": 0.0
+      },
       "siblings": {
        "count": 11,
        "wins": 27
@@ -1246,7 +1382,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "嶋田幸晴",
+       "starts": 2,
+       "wins": 0,
+       "top3": 0,
+       "winRate": 0.0
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -1503,7 +1647,12 @@
       "sire": "サンダースノー",
       "dam": "ヴィクトワール",
       "damSire": "アドマイヤベガ",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 103,
+       "wins": 6,
+       "top3": 34,
+       "winRate": 0.0583
+      },
       "siblings": {
        "count": 6,
        "wins": 13
@@ -1546,7 +1695,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "室井眞文",
+       "starts": 181,
+       "wins": 5,
+       "top3": 23,
+       "winRate": 0.0276
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -1595,7 +1752,12 @@
       "sire": "アメリカンペイトリオット",
       "dam": "サイズミックレディ",
       "damSire": "サクラバクシンオー",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 113,
+       "wins": 12,
+       "top3": 44,
+       "winRate": 0.1062
+      },
       "siblings": {
        "count": 6,
        "wins": 8
@@ -1646,7 +1808,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "加藤和宏",
+       "starts": 1057,
+       "wins": 159,
+       "top3": 455,
+       "winRate": 0.1504
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -1695,7 +1865,12 @@
       "sire": "オルフェーヴル",
       "dam": "バイナリーコード",
       "damSire": "ネオユニヴァース",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 186,
+       "wins": 13,
+       "top3": 65,
+       "winRate": 0.0699
+      },
       "siblings": {
        "count": 1,
        "wins": 0
@@ -1746,7 +1921,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "菅原欣也",
+       "starts": 887,
+       "wins": 58,
+       "top3": 251,
+       "winRate": 0.0654
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -1789,7 +1972,12 @@
       "sire": "クリソベリル",
       "dam": "アンズチャン",
       "damSire": "フレンチデピュティ",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 15,
+       "wins": 5,
+       "top3": 11,
+       "winRate": 0.3333
+      },
       "siblings": {
        "count": 6,
        "wins": 10
@@ -1841,7 +2029,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "加藤和義",
+       "starts": 1026,
+       "wins": 186,
+       "top3": 452,
+       "winRate": 0.1813
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -1890,7 +2086,12 @@
       "sire": "リオンディーズ",
       "dam": "ティアップレーヴ",
       "damSire": "クロフネ",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 187,
+       "wins": 23,
+       "top3": 64,
+       "winRate": 0.123
+      },
       "siblings": {
        "count": 7,
        "wins": 18
@@ -1939,7 +2140,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "菅原欣也",
+       "starts": 887,
+       "wins": 58,
+       "top3": 251,
+       "winRate": 0.0654
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -1988,7 +2197,12 @@
       "sire": "シャンハイボビー",
       "dam": "レディーファースト",
       "damSire": "ダンスインザダーク",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 40,
+       "wins": 6,
+       "top3": 14,
+       "winRate": 0.15
+      },
       "siblings": {
        "count": 11,
        "wins": 22
@@ -2038,7 +2252,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "堀場裕充",
+       "starts": 398,
+       "wins": 53,
+       "top3": 157,
+       "winRate": 0.1332
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -2087,7 +2309,12 @@
       "sire": "カレンブラックヒル",
       "dam": "フェスティヴマロン",
       "damSire": "クロフネ",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 155,
+       "wins": 14,
+       "top3": 43,
+       "winRate": 0.0903
+      },
       "siblings": {
        "count": 8,
        "wins": 10
@@ -2136,7 +2363,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "室井眞文",
+       "starts": 181,
+       "wins": 5,
+       "top3": 23,
+       "winRate": 0.0276
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -2185,7 +2420,12 @@
       "sire": "ルーラーシップ",
       "dam": "ルージュクール",
       "damSire": "Redoute's Choice",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 229,
+       "wins": 28,
+       "top3": 71,
+       "winRate": 0.1223
+      },
       "siblings": {
        "count": 13,
        "wins": 17
@@ -2237,7 +2477,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "井樋一也",
+       "starts": 875,
+       "wins": 141,
+       "top3": 338,
+       "winRate": 0.1611
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -2286,7 +2534,12 @@
       "sire": "ロードカナロア",
       "dam": "ペイドメルヴェイユ",
       "damSire": "ローエングリン",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 208,
+       "wins": 20,
+       "top3": 71,
+       "winRate": 0.0962
+      },
       "siblings": {
        "count": 4,
        "wins": 0
@@ -2335,7 +2588,15 @@
        "その他": "△"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "菅原欣也",
+       "starts": 887,
+       "wins": 58,
+       "top3": 251,
+       "winRate": 0.0654
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,
@@ -2384,7 +2645,12 @@
       "sire": "バゴ",
       "dam": "ビリオネア",
       "damSire": "タニノギムレット",
-      "sireCourse": null,
+      "sireCourse": {
+       "starts": 84,
+       "wins": 6,
+       "top3": 32,
+       "winRate": 0.0714
+      },
       "siblings": {
        "count": 7,
        "wins": 4
@@ -2437,7 +2703,15 @@
        "その他": "○"
       }
      },
-     "coursePersons": null,
+     "coursePersons": {
+      "trainer": {
+       "name": "鈴木正也",
+       "starts": 439,
+       "wins": 30,
+       "top3": 138,
+       "winRate": 0.0683
+      }
+     },
      "nkFormDev": null,
      "nkAiScore": null,
      "grade": null,

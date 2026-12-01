@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020106588",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2022/11/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "オオカマキリ特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ドラゴンフライ特別(2歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/09/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳OP(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳OP(OP)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ターフチャ(OP)(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ルビー特別(OP)(2歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "パール特別(OP)(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2022/05/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "4",
+    "prize": 16.8
+   },
+   {
+    "date": "2022/05/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "4",
+    "prize": 35.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/11/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/06/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

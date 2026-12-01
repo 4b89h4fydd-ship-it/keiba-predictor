@@ -1,0 +1,168 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019100080",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2022/12/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "岐阜新聞・岐阜放送杯(OP)(3歳)",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2022/12/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "冬霞特別(B)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "照葉賞(B)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2022/09/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "剛勇賞(C1)",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2022/08/29",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鶏頭賞(C1二)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1一 二三(C1二)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1一 二三(C1二)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "サマーダッシュ(B3C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "電光石火賞(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハートビートスプリン(3歳)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2022/01/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "羽根つき特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スコーピオン賞(2歳)",
+    "finish": "4",
+    "prize": 33.0
+   },
+   {
+    "date": "2021/12/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ジュニアスプリント(2歳)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2021/11/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ホーネット賞(2歳)",
+    "finish": "5",
+    "prize": 22.0
+   },
+   {
+    "date": "2021/07/31",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "こだま賞(2歳)",
+    "finish": "1",
+    "prize": 220.0
+   },
+   {
+    "date": "2021/07/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シャイニングスター賞(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ホタル特別(2歳)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2021/05/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "2",
+    "prize": 108.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2022/12/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/11/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/07/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

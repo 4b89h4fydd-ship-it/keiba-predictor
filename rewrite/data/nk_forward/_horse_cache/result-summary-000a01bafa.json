@@ -1,0 +1,81 @@
+{
+ "kind": "result-summary",
+ "horse_id": "000a01bafa",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2021/11/26",
+    "venue": "デルマー",
+    "circuit": "OVS",
+    "race_name": "ハリウッドターフCS(GII)",
+    "finish": "1",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/31",
+    "venue": "サンタアニタパー",
+    "circuit": "OVS",
+    "race_name": "シューメイカーマイル(GI)",
+    "finish": "2",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/17",
+    "venue": "アメリカ",
+    "circuit": "OVS",
+    "race_name": "エルクホーンS(GII)",
+    "finish": "1",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/23",
+    "venue": "アメリカ",
+    "circuit": "OVS",
+    "race_name": "ペガサスWCターフ(GI)",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 2,
+  "last_date": "2021/11/26",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "ハリウッドターフCS",
+    "grade": "G2",
+    "prize": 0.0,
+    "date": "2021/11/26",
+    "race_name": "ハリウッドターフCS(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "シューメイカーマイル",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2021/05/31",
+    "race_name": "シューメイカーマイル(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "エルクホーンS",
+    "grade": "G2",
+    "prize": 0.0,
+    "date": "2021/04/17",
+    "race_name": "エルクホーンS(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2021/11/26",
+    "circuit": "OVS"
+   },
+   {
+    "date": "2021/04/17",
+    "circuit": "OVS"
+   }
+  ]
+ }
+}

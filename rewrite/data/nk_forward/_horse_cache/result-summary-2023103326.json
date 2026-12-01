@@ -1,0 +1,93 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103326",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/24",
+    "venue": "4京都8",
+    "circuit": "JRA",
+    "race_name": "カシオペアS(L)",
+    "finish": "1",
+    "prize": 2834.3
+   },
+   {
+    "date": "2026/09/05",
+    "venue": "4中山1",
+    "circuit": "JRA",
+    "race_name": "京成杯オータムH(GIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "ラジオNIKKEI賞(GIII)",
+    "finish": "2",
+    "prize": 1616.6
+   },
+   {
+    "date": "2026/04/11",
+    "venue": "3中山5",
+    "circuit": "JRA",
+    "race_name": "ニュージーランドT(GII)",
+    "finish": "4",
+    "prize": 810.0
+   },
+   {
+    "date": "2026/03/08",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 820.0
+   },
+   {
+    "date": "2026/01/10",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 590.0
+   },
+   {
+    "date": "2025/07/27",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 300.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/24",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "ラジオNIKKEI賞",
+    "grade": "G3",
+    "prize": 1616.6,
+    "date": "2026/06/28",
+    "race_name": "ラジオNIKKEI賞(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/10/24",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/03/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/01/10",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

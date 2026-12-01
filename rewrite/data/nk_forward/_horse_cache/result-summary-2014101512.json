@@ -1,0 +1,128 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014101512",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2018/05/20",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "丹沢S(1600万下)",
+    "finish": "1",
+    "prize": 1853.6
+   },
+   {
+    "date": "2018/04/28",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "春光S(1600万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/12",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "1",
+    "prize": 1050.0
+   },
+   {
+    "date": "2018/01/20",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "初茜賞(1000万下)",
+    "finish": "4",
+    "prize": 230.0
+   },
+   {
+    "date": "2017/10/22",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "3歳以上1000万下",
+    "finish": "2",
+    "prize": 420.0
+   },
+   {
+    "date": "2017/09/23",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "茨城新聞杯(1000万下)",
+    "finish": "4",
+    "prize": 230.0
+   },
+   {
+    "date": "2017/06/18",
+    "venue": "3東京6",
+    "circuit": "JRA",
+    "race_name": "青梅特別(1000万下)",
+    "finish": "3",
+    "prize": 385.8
+   },
+   {
+    "date": "2017/05/21",
+    "venue": "3京都10",
+    "circuit": "JRA",
+    "race_name": "鳳雛S(OP)",
+    "finish": "2",
+    "prize": 726.6
+   },
+   {
+    "date": "2017/04/02",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "伏竜S(OP)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/19",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "ヒヤシンスS(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/28",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "1",
+    "prize": 720.0
+   },
+   {
+    "date": "2016/11/05",
+    "venue": "5東京1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2018/05/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/05/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/02/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2017/01/28",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/11/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

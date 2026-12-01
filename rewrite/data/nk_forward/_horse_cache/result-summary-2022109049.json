@@ -1,0 +1,180 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022109049",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2025/06/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "5",
+    "prize": 3.4
+   },
+   {
+    "date": "2025/03/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "KYUSHUDREA(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー3組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "KYUSHUDREA(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー4組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー4組",
+    "finish": "3",
+    "prize": 10.8
+   },
+   {
+    "date": "2024/11/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "4",
+    "prize": 7.2
+   },
+   {
+    "date": "2024/09/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "5",
+    "prize": 4.8
+   },
+   {
+    "date": "2024/09/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "愛情あふれる!花郷園(2歳)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2024/07/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/06/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/08/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

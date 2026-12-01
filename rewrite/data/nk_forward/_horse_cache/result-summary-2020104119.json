@@ -1,0 +1,152 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104119",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2025/06/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/10",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1一組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/27",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B1一組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "雪化粧特別(B3)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "OMOTANはだの賞(B2B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "さくらんぼ特別(B3)",
+    "finish": "4",
+    "prize": 36.0
+   },
+   {
+    "date": "2024/04/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カルミア特別(B3)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2024/03/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "桜月特別(B3)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2024/02/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "野島崎特別(B3)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2023/12/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハートビートC(OP)(3歳)",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2023/11/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "「ご縁の国しまね」特(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "若竹賞競走(OP)(3歳)",
+    "finish": "2",
+    "prize": 136.0
+   },
+   {
+    "date": "2023/04/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "クラウンC(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "椿賞(OP)(3歳)",
+    "finish": "3",
+    "prize": 100.0
+   },
+   {
+    "date": "2023/02/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "青鵐特別(3歳)",
+    "finish": "1",
+    "prize": 210.0
+   },
+   {
+    "date": "2022/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 270.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2025/06/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/02/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/12/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,332 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014104971",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2019/04/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "軽暖特別(B)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀桜花特別(B)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀弥生賞(B)",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2019/03/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "仙酔峡賞(B)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "向春特別(B)",
+    "finish": "4",
+    "prize": 3.3
+   },
+   {
+    "date": "2019/02/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "如月賞(B)",
+    "finish": "5",
+    "prize": 3.2
+   },
+   {
+    "date": "2019/01/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "M&Kジョッキーズカ(B)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "菊花特別(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "稲村ヶ崎特別(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "第51回伊勢原観光道(B3)",
+    "finish": "4",
+    "prize": 36.0
+   },
+   {
+    "date": "2018/08/24",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "やまなみ五湖「丹沢湖(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "あつぎジャズナイト2(C1)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2018/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ラベンダー賞(C1)",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2018/06/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ドラゴンポテトグラン(C1)",
+    "finish": "4",
+    "prize": 19.5
+   },
+   {
+    "date": "2018/05/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "山女特別(C1)",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2018/04/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "2",
+    "prize": 45.6
+   },
+   {
+    "date": "2018/03/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1六 七八(C1七)",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2018/02/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "白富士特別(C2)",
+    "finish": "2",
+    "prize": 59.5
+   },
+   {
+    "date": "2018/01/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2六 七八(C2七)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2017/12/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B9組",
+    "finish": "1",
+    "prize": 22.0
+   },
+   {
+    "date": "2017/12/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "王滝渓谷特別(C)",
+    "finish": "1",
+    "prize": 28.0
+   },
+   {
+    "date": "2017/11/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C2組",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2017/10/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2017/10/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "2",
+    "prize": 6.3
+   },
+   {
+    "date": "2017/10/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳6組",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2017/10/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳9組",
+    "finish": "2",
+    "prize": 6.3
+   },
+   {
+    "date": "2017/09/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳9組",
+    "finish": "2",
+    "prize": 6.3
+   },
+   {
+    "date": "2017/08/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋CCラズベリー(3歳)",
+    "finish": "2",
+    "prize": 10.0
+   },
+   {
+    "date": "2017/06/03",
+    "venue": "3阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/13",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2017/04/29",
+    "venue": "1新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/09",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/10",
+    "venue": "4中京3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/03",
+    "venue": "5阪神1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2016/11/12",
+    "venue": "5京都3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 9,
+  "ovs_wins": 0,
+  "last_date": "2019/04/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/07/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/07/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/03/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/01/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/12/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/12/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/11/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/10/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/10/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018100401",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2024/06/15",
+    "venue": "4京都5",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上OP",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/27",
+    "venue": "1新潟1",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上OP",
+    "finish": "4",
+    "prize": 200.0
+   },
+   {
+    "date": "2024/02/25",
+    "venue": "2小倉6",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上未勝利",
+    "finish": "1",
+    "prize": 790.0
+   },
+   {
+    "date": "2024/02/03",
+    "venue": "1小倉7",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上未勝利",
+    "finish": "3",
+    "prize": 200.0
+   },
+   {
+    "date": "2023/11/12",
+    "venue": "3福島4",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2023/09/24",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/03",
+    "venue": "3小倉8",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "3",
+    "prize": 200.0
+   },
+   {
+    "date": "2023/05/07",
+    "venue": "1新潟4",
+    "circuit": "JRA",
+    "race_name": "新潟大賞典(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/12",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "東風S(L)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/02",
+    "venue": "5中京9",
+    "circuit": "JRA",
+    "race_name": "ポートアイランドS(L)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/04",
+    "venue": "3新潟8",
+    "circuit": "JRA",
+    "race_name": "新潟記念(GIII)",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/04",
+    "venue": "4中京1",
+    "circuit": "JRA",
+    "race_name": "鳴尾記念(GIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/08",
+    "venue": "1新潟2",
+    "circuit": "JRA",
+    "race_name": "新潟大賞典(GIII)",
+    "finish": "2",
+    "prize": 1716.0
+   },
+   {
+    "date": "2022/02/12",
+    "venue": "1阪神1",
+    "circuit": "JRA",
+    "race_name": "但馬S(3勝クラス)",
+    "finish": "1",
+    "prize": 1301.7
+   },
+   {
+    "date": "2022/01/08",
+    "venue": "1中京2",
+    "circuit": "JRA",
+    "race_name": "寿S(3勝クラス)",
+    "finish": "3",
+    "prize": 463.6
+   },
+   {
+    "date": "2021/11/28",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "ウェルカムS(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/21",
+    "venue": "4小倉3",
+    "circuit": "JRA",
+    "race_name": "宮崎特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1516.8
+   },
+   {
+    "date": "2021/05/15",
+    "venue": "3中京3",
+    "circuit": "JRA",
+    "race_name": "あずさ賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1031.0
+   },
+   {
+    "date": "2021/04/24",
+    "venue": "2阪神9",
+    "circuit": "JRA",
+    "race_name": "あやめ賞(1勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/06",
+    "venue": "1東京3",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "1",
+    "prize": 600.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/06/15",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "新潟大賞典",
+    "grade": "G3",
+    "prize": 1716.0,
+    "date": "2022/05/08",
+    "race_name": "新潟大賞典(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2024/02/25",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/02/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/08/21",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/05/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/02/06",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

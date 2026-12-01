@@ -1,0 +1,208 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016101839",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2020/06/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京トゥインクルファ(C1C2)",
+    "finish": "1",
+    "prize": 260.0
+   },
+   {
+    "date": "2020/05/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1二 三四(C1三)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1七 八",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2020/04/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "千鳥ヶ淵賞(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2020/03/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ブラッドストーン賞(C1C2)",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2020/02/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2一 二三(C2二)",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2020/01/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2四 五六(C2五)",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2019/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 200万",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2019/10/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JBC浦和カウントダ(B3)",
+    "finish": "4",
+    "prize": 5.5
+   },
+   {
+    "date": "2019/10/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "美唄産「雪蔵工房」新(B3)",
+    "finish": "5",
+    "prize": 2.7
+   },
+   {
+    "date": "2019/10/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "百日草特別(C1)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2019/09/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "クレオメ特別(C2)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2019/08/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "オニユリ特別(C3)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2019/07/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "優駿の里安平町アサヒ(C3)",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2019/07/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高銀聖特別(C3)",
+    "finish": "2",
+    "prize": 8.0
+   },
+   {
+    "date": "2019/06/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2019/06/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー6",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2019/03/31",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/10",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/20",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 8,
+  "ovs_wins": 0,
+  "last_date": "2020/06/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/06/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/04/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/12/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/10/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/09/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/08/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/06/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/06/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

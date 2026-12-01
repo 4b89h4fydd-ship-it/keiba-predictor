@@ -1,0 +1,233 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021103272",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/29",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "ジャパンC(GI)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/04",
+    "venue": "パリロンシャン",
+    "circuit": "OVS",
+    "race_name": "凱旋門賞(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/14",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "宝塚記念(GI)",
+    "finish": "1",
+    "prize": 30378.0
+   },
+   {
+    "date": "2026/04/05",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "大阪杯(GI)",
+    "finish": "2",
+    "prize": 12091.2
+   },
+   {
+    "date": "2025/12/28",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "有馬記念(GI)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/02",
+    "venue": "4東京11",
+    "circuit": "JRA",
+    "race_name": "天皇賞(秋)(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/15",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "宝塚記念(GI)",
+    "finish": "1",
+    "prize": 30361.2
+   },
+   {
+    "date": "2025/04/05",
+    "venue": "メイダン",
+    "circuit": "OVS",
+    "race_name": "ドバイターフ(GI)",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/19",
+    "venue": "1中京7",
+    "circuit": "JRA",
+    "race_name": "日経新春杯(GII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/20",
+    "venue": "5京都6",
+    "circuit": "JRA",
+    "race_name": "菊花賞(GI)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/22",
+    "venue": "3中京7",
+    "circuit": "JRA",
+    "race_name": "神戸新聞杯(GII)",
+    "finish": "1",
+    "prize": 5506.4
+   },
+   {
+    "date": "2024/05/26",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/14",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/23",
+    "venue": "2阪神1",
+    "circuit": "JRA",
+    "race_name": "毎日杯(GIII)",
+    "finish": "1",
+    "prize": 4135.7
+   },
+   {
+    "date": "2024/02/17",
+    "venue": "2京都7",
+    "circuit": "JRA",
+    "race_name": "つばき賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1091.0
+   },
+   {
+    "date": "2024/01/20",
+    "venue": "1京都6",
+    "circuit": "JRA",
+    "race_name": "若駒S(L)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/24",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2023/10/28",
+    "venue": "2京都8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 55.0
+   },
+   {
+    "date": "2023/10/09",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 6,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/29",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "宝塚記念",
+    "grade": "G1",
+    "prize": 30378.0,
+    "date": "2026/06/14",
+    "race_name": "宝塚記念(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "大阪杯",
+    "grade": "G1",
+    "prize": 12091.2,
+    "date": "2026/04/05",
+    "race_name": "大阪杯(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "宝塚記念",
+    "grade": "G1",
+    "prize": 30361.2,
+    "date": "2025/06/15",
+    "race_name": "宝塚記念(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "神戸新聞杯",
+    "grade": "G2",
+    "prize": 5506.4,
+    "date": "2024/09/22",
+    "race_name": "神戸新聞杯(GII)"
+   },
+   {
+    "finish": 1,
+    "name": "毎日杯",
+    "grade": "G3",
+    "prize": 4135.7,
+    "date": "2024/03/23",
+    "race_name": "毎日杯(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/06/14",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/06/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/09/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/03/23",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/02/17",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/12/24",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

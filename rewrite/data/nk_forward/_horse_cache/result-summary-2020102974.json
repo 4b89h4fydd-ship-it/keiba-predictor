@@ -1,0 +1,64 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020102974",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2023/11/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!淡路玉ねぎうし(C1)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2023/10/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬イ",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2023/02/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フリオーソ・メモリア(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "シャスターデイジー賞(3歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/12/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ポインセチアデビュー(2歳)",
+    "finish": "1",
+    "prize": 270.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2023/11/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/10/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/12/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

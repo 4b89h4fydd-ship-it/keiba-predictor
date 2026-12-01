@@ -1,0 +1,109 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104655",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/05/31",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "目黒記念(GII)",
+    "finish": "2",
+    "prize": 2328.8
+   },
+   {
+    "date": "2026/04/11",
+    "venue": "2阪神5",
+    "circuit": "JRA",
+    "race_name": "大阪ーハンブルクC(OP)",
+    "finish": "1",
+    "prize": 2430.1
+   },
+   {
+    "date": "2026/01/31",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "白富士S(L)",
+    "finish": "3",
+    "prize": 703.0
+   },
+   {
+    "date": "2025/11/09",
+    "venue": "5東京2",
+    "circuit": "JRA",
+    "race_name": "イクイノックスM(3勝クラス)",
+    "finish": "1",
+    "prize": 1868.7
+   },
+   {
+    "date": "2025/06/08",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "香港ジョッキーCT(2勝クラス)",
+    "finish": "1",
+    "prize": 1575.9
+   },
+   {
+    "date": "2025/02/09",
+    "venue": "1東京4",
+    "circuit": "JRA",
+    "race_name": "ゆりかもめ賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1134.5
+   },
+   {
+    "date": "2024/11/24",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2024/10/05",
+    "venue": "4東京1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 290.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/05/31",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "目黒記念",
+    "grade": "G2",
+    "prize": 2328.8,
+    "date": "2026/05/31",
+    "race_name": "目黒記念(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/04/11",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/11/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/06/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/02/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/11/24",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

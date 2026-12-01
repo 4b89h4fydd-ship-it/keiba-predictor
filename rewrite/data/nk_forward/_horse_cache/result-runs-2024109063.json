@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024109063",
+ "as_of": "2026-11-30",
+ "value": [
+  {
+   "date": "2026-11-30",
+   "track": "水沢",
+   "raceNumber": 6,
+   "raceId": "202636113006",
+   "title": "2歳",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 89.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-08",
+   "track": "盛岡",
+   "raceNumber": 6,
+   "raceId": "202635110806",
+   "title": "青森県軽種馬生産農業(2歳)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-25",
+   "track": "盛岡",
+   "raceNumber": 6,
+   "raceId": "202635102506",
+   "title": "おいしい!いわての原(2歳)",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 61.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-06",
+   "track": "盛岡",
+   "raceNumber": 5,
+   "raceId": "202635100605",
+   "title": "2歳",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 76.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-30",
+   "track": "盛岡",
+   "raceNumber": 1,
+   "raceId": "202635063001",
+   "title": "ファーストステップ2(2歳)",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 63.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

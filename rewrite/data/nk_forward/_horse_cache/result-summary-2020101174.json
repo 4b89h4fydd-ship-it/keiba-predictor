@@ -1,0 +1,228 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020101174",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/22",
+    "venue": "5東京5",
+    "circuit": "JRA",
+    "race_name": "霜月S(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/12",
+    "venue": "4中山3",
+    "circuit": "JRA",
+    "race_name": "ラジオ日本賞(OP)",
+    "finish": "1",
+    "prize": 2233.6
+   },
+   {
+    "date": "2026/07/19",
+    "venue": "2福島8",
+    "circuit": "JRA",
+    "race_name": "福島テレビ賞(OP)",
+    "finish": "5",
+    "prize": 220.0
+   },
+   {
+    "date": "2026/05/03",
+    "venue": "1新潟2",
+    "circuit": "JRA",
+    "race_name": "越後S(OP)",
+    "finish": "2",
+    "prize": 889.2
+   },
+   {
+    "date": "2026/03/22",
+    "venue": "2中山8",
+    "circuit": "JRA",
+    "race_name": "千葉S(OP)",
+    "finish": "3",
+    "prize": 555.0
+   },
+   {
+    "date": "2026/01/17",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "カーバンクルS(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/28",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "ギャラクシーS(OP)",
+    "finish": "5",
+    "prize": 220.0
+   },
+   {
+    "date": "2025/11/23",
+    "venue": "5東京5",
+    "circuit": "JRA",
+    "race_name": "霜月S(OP)",
+    "finish": "4",
+    "prize": 330.0
+   },
+   {
+    "date": "2025/09/13",
+    "venue": "4中山3",
+    "circuit": "JRA",
+    "race_name": "初風S(3勝クラス)",
+    "finish": "1",
+    "prize": 1861.7
+   },
+   {
+    "date": "2025/08/24",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "長岡S(3勝クラス)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/26",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "新潟日報賞(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/22",
+    "venue": "3東京6",
+    "circuit": "JRA",
+    "race_name": "多摩川S(3勝クラス)",
+    "finish": "3",
+    "prize": 465.1
+   },
+   {
+    "date": "2025/05/25",
+    "venue": "2京都10",
+    "circuit": "JRA",
+    "race_name": "高瀬川S(3勝クラス)",
+    "finish": "5",
+    "prize": 184.0
+   },
+   {
+    "date": "2025/04/06",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "陽春S(3勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/22",
+    "venue": "2中山7",
+    "circuit": "JRA",
+    "race_name": "韓国馬事会杯(3勝クラス)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/23",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "シャングリラS(3勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/27",
+    "venue": "4東京8",
+    "circuit": "JRA",
+    "race_name": "エイシンフラッシュC(3勝クラス)",
+    "finish": "4",
+    "prize": 280.0
+   },
+   {
+    "date": "2024/10/13",
+    "venue": "4東京3",
+    "circuit": "JRA",
+    "race_name": "テレビ静岡賞(3勝クラス)",
+    "finish": "4",
+    "prize": 280.0
+   },
+   {
+    "date": "2024/05/11",
+    "venue": "2東京7",
+    "circuit": "JRA",
+    "race_name": "4歳以上2勝クラス",
+    "finish": "1",
+    "prize": 1140.0
+   },
+   {
+    "date": "2024/04/20",
+    "venue": "1福島5",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2024/03/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2024/03/07",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2024/02/21",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "1",
+    "prize": 56.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/09/13",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/05/11",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/04/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/03/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/03/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/02/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

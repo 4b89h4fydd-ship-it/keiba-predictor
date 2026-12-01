@@ -1,0 +1,141 @@
+{
+ "kind": "result-summary",
+ "horse_id": "000a01c00f",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2023/04/22",
+    "venue": "キーンランド",
+    "circuit": "OVS",
+    "race_name": "ベンアリS(GIII)",
+    "finish": "3",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/18",
+    "venue": "フェアグラウンズ",
+    "circuit": "OVS",
+    "race_name": "マインシャフトS(GIII)",
+    "finish": "1",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/31",
+    "venue": "ガルフストリーム",
+    "circuit": "OVS",
+    "race_name": "ハーランズホリデーS(GIII)",
+    "finish": "2",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/07",
+    "venue": "チャーチルダウン",
+    "circuit": "OVS",
+    "race_name": "ケンタッキーダービー(GI)",
+    "finish": "19",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/26",
+    "venue": "アメリカ",
+    "circuit": "OVS",
+    "race_name": "ルイジアナダービー(GII)",
+    "finish": "3",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/19",
+    "venue": "アメリカ",
+    "circuit": "OVS",
+    "race_name": "リズンスターS(GII)",
+    "finish": "4",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/22",
+    "venue": "アメリカ",
+    "circuit": "OVS",
+    "race_name": "条件戦",
+    "finish": "1",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/22",
+    "venue": "アメリカ",
+    "circuit": "OVS",
+    "race_name": "未勝利戦",
+    "finish": "1",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/31",
+    "venue": "アメリカ",
+    "circuit": "OVS",
+    "race_name": "未勝利戦",
+    "finish": "3",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/06",
+    "venue": "アメリカ",
+    "circuit": "OVS",
+    "race_name": "未勝利戦",
+    "finish": "2",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 3,
+  "last_date": "2023/04/22",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "ベンアリS",
+    "grade": "G3",
+    "prize": 0.0,
+    "date": "2023/04/22",
+    "race_name": "ベンアリS(GIII)"
+   },
+   {
+    "finish": 1,
+    "name": "マインシャフトS",
+    "grade": "G3",
+    "prize": 0.0,
+    "date": "2023/02/18",
+    "race_name": "マインシャフトS(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "ハーランズホリデーS",
+    "grade": "G3",
+    "prize": 0.0,
+    "date": "2022/12/31",
+    "race_name": "ハーランズホリデーS(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "ルイジアナダービー",
+    "grade": "G2",
+    "prize": 0.0,
+    "date": "2022/03/26",
+    "race_name": "ルイジアナダービー(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2023/02/18",
+    "circuit": "OVS"
+   },
+   {
+    "date": "2022/01/22",
+    "circuit": "OVS"
+   },
+   {
+    "date": "2021/12/22",
+    "circuit": "OVS"
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024102971",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ハイセイコー記念競走(重賞)",
+    "finish": "1",
+    "prize": 3000.0
+   },
+   {
+    "date": "2026/10/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "駆け抜けろ粋な街中央(2歳)",
+    "finish": "1",
+    "prize": 340.0
+   },
+   {
+    "date": "2026/09/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ゴールドジュニア競走(重賞)",
+    "finish": "3",
+    "prize": 260.0
+   },
+   {
+    "date": "2026/09/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "はやぶさ特別競走(2歳)",
+    "finish": "1",
+    "prize": 480.0
+   },
+   {
+    "date": "2026/08/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳一 二",
+    "finish": "2",
+    "prize": 136.0
+   },
+   {
+    "date": "2026/07/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "1",
+    "prize": 480.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/10/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/09/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

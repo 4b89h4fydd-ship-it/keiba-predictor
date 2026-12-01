@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017100269",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2020/05/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "白米千枚田賞(3歳)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "曳山奉幣祭特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 4",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "芝桜特別(3歳)",
+    "finish": "4",
+    "prize": 3.0
+   },
+   {
+    "date": "2019/12/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "水仙花賞(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳3",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳5",
+    "finish": "1",
+    "prize": 45.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2020/05/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/10/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

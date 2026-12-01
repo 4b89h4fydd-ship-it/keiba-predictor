@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023106940",
+ "as_of": "2026-11-30",
+ "value": [
+  {
+   "date": "2026-11-30",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202605050911",
+   "title": "初冬S(3勝クラス)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 97.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-19",
+   "track": "阪神",
+   "raceNumber": 11,
+   "raceId": "202609040511",
+   "title": "大阪スポーツ杯(3勝クラス)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 84.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-25",
+   "track": "中京",
+   "raceNumber": 6,
+   "raceId": "202607020106",
+   "title": "四日市特別(2勝クラス)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 83.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-06",
+   "track": "園田",
+   "raceNumber": 11,
+   "raceId": "202650050611",
+   "title": "兵庫チャンピオンシッ(JpnII)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 89.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-05",
+   "track": "阪神",
+   "raceNumber": 9,
+   "raceId": "202609020409",
+   "title": "バイオレットS(OP)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 83.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-01",
+   "track": "京都",
+   "raceNumber": 6,
+   "raceId": "202608020206",
+   "title": "3歳1勝クラス",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 85.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-29",
+   "track": "東京",
+   "raceNumber": 9,
+   "raceId": "202505050709",
+   "title": "カトレアS(OP)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 97.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-18",
+   "track": "京都",
+   "raceNumber": 6,
+   "raceId": "202508030606",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 85.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

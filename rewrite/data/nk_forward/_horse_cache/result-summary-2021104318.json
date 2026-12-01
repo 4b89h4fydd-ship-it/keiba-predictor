@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021104318",
+ "as_of": "2026-11-30",
+ "value": {
+  "races": [
+   {
+    "date": "2025/01/05",
+    "venue": "1中京1",
+    "circuit": "JRA",
+    "race_name": "4歳以上2勝クラス",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/16",
+    "venue": "3中京5",
+    "circuit": "JRA",
+    "race_name": "桑名特別(2勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/25",
+    "venue": "2札幌6",
+    "circuit": "JRA",
+    "race_name": "オールスターJ第4戦(2勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/20",
+    "venue": "1札幌1",
+    "circuit": "JRA",
+    "race_name": "釧路湿原特別(2勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/29",
+    "venue": "1函館7",
+    "circuit": "JRA",
+    "race_name": "北海ハンデキャップ(2勝クラス)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/10",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "アネモネS(L)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/10",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "阪神ジュベナイルF(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/01",
+    "venue": "4中山9",
+    "circuit": "JRA",
+    "race_name": "サフラン賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1085.4
+   },
+   {
+    "date": "2023/09/02",
+    "venue": "2札幌7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/01/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/10/01",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/09/02",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

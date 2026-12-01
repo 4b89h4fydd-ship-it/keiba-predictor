@@ -1,0 +1,23 @@
+{
+ "kind": "ped",
+ "horse_id": "2023103422",
+ "as_of": "2026-11-30",
+ "value": {
+  "sire": "ポエティックフレア",
+  "sireSire": "Dawn Approach",
+  "sireSireSire": "New Approach",
+  "sireSireDam": "Hymn of the Dawn",
+  "sireDam": "Maria Lee",
+  "sireDamSire": "ロックオブジブラルタル",
+  "sireDamDam": "Elida",
+  "dam": "シャドウノエル",
+  "damSire": "Le Havre",
+  "damSireSire": "Noverre",
+  "damSireDam": "Marie Rheinberg",
+  "damDam": "Magic Potion",
+  "damDamSire": "ディヴァインライト",
+  "damDamDam": "Magic Dawn",
+  "dam_id": "2015110046",
+  "sire_id": "000a01ba0e"
+ }
+}

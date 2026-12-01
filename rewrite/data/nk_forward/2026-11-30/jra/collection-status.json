@@ -6,62 +6,305 @@
   "loginCookiePresentAtCollectionEnd": true,
   "premiumDataAccess": "confirmed",
   "premiumDataRaceIds": [
+   "202605050901",
+   "202605050902",
+   "202605050903",
+   "202605050904",
+   "202605050907",
+   "202605050908",
+   "202605050909",
+   "202605050910",
+   "202605050911",
    "202605050912"
   ]
  },
  "materials": {
   "race-entries": {
-   "races": 1,
-   "horses": 18
+   "races": 12,
+   "horses": 179
   },
   "speed": {
-   "races": 1,
-   "horses": 18
+   "races": 10,
+   "horses": 151
   },
   "newspaper": {
-   "races": 1,
-   "horses": 18
+   "races": 12,
+   "horses": 179
   },
   "pace": {
-   "races": 1,
-   "horses": 18
+   "races": 12,
+   "horses": 179
   },
   "pro": {
-   "races": 0,
+   "races": 12,
    "horses": 0
   },
   "course": {
-   "races": 1,
+   "races": 12,
    "horses": 0
   },
   "odds": {
-   "races": 1,
-   "horses": 18
+   "races": 12,
+   "horses": 178
   },
   "judgements": {
-   "races": 1,
-   "horses": 18
+   "races": 12,
+   "horses": 179
   },
   "comments": {
-   "races": 1,
-   "horses": 0
+   "races": 12,
+   "horses": 72
   },
   "analysis": {
-   "races": 1,
-   "horses": 18
+   "races": 10,
+   "horses": 151
   },
   "details": {
-   "races": 1,
-   "horses": 18,
-   "horsesWithRuns": 18,
-   "debutHorses": 0
+   "races": 12,
+   "horses": 179,
+   "horsesWithRuns": 151,
+   "debutHorses": 28
   },
   "profiles": {
-   "horses": 18,
-   "horsesWithSireDam": 18
+   "horses": 179,
+   "horsesWithSireDam": 179
   }
  },
  "failures": [
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050901",
+   "arvexqRaceId": "jra-2026-11-30-東京-01",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 [links: anchors=595 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050901&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050901&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050901&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050901",
+   "arvexqRaceId": "jra-2026-11-30-東京-01",
+   "material": "pro-baba",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 [links: anchors=595 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050901&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050901&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050901&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050902",
+   "arvexqRaceId": "jra-2026-11-30-東京-02",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 [links: anchors=577 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050902&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050902&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050902&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050902",
+   "arvexqRaceId": "jra-2026-11-30-東京-02",
+   "material": "pro-baba",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 [links: anchors=577 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050902&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050902&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050902&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050903",
+   "arvexqRaceId": "jra-2026-11-30-東京-03",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 [links: anchors=537 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050903&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050903&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050903&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050903",
+   "arvexqRaceId": "jra-2026-11-30-東京-03",
+   "material": "pro-baba",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 [links: anchors=537 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050903&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050903&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050903&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050904",
+   "arvexqRaceId": "jra-2026-11-30-東京-04",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 [links: anchors=502 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050904&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050904&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050904&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050904",
+   "arvexqRaceId": "jra-2026-11-30-東京-04",
+   "material": "pro-baba",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 [links: anchors=502 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050904&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050904&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050904&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050905",
+   "arvexqRaceId": "jra-2026-11-30-東京-05",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050905",
+   "arvexqRaceId": "jra-2026-11-30-東京-05",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 [links: anchors=560 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050905&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050905&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050905&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050905",
+   "arvexqRaceId": "jra-2026-11-30-東京-05",
+   "material": "pro-baba",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 [links: anchors=560 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050905&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050905&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050905&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050905",
+   "arvexqRaceId": "jra-2026-11-30-東京-05",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050906",
+   "arvexqRaceId": "jra-2026-11-30-東京-06",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050906",
+   "arvexqRaceId": "jra-2026-11-30-東京-06",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 [links: anchors=504 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050906&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050906&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050906&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050906",
+   "arvexqRaceId": "jra-2026-11-30-東京-06",
+   "material": "pro-baba",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 [links: anchors=504 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050906&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050906&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050906&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050906",
+   "arvexqRaceId": "jra-2026-11-30-東京-06",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050907",
+   "arvexqRaceId": "jra-2026-11-30-東京-07",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 [links: anchors=569 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050907&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050907&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050907&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050907",
+   "arvexqRaceId": "jra-2026-11-30-東京-07",
+   "material": "pro-baba",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 [links: anchors=569 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050907&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050907&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050907&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050908",
+   "arvexqRaceId": "jra-2026-11-30-東京-08",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 [links: anchors=557 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050908&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050908&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050908&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050908",
+   "arvexqRaceId": "jra-2026-11-30-東京-08",
+   "material": "pro-baba",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 [links: anchors=557 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050908&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050908&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050908&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050909",
+   "arvexqRaceId": "jra-2026-11-30-東京-09",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 [links: anchors=734 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050909&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050909&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050909&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050909",
+   "arvexqRaceId": "jra-2026-11-30-東京-09",
+   "material": "pro-baba",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 [links: anchors=734 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050909&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050909&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050909&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050910",
+   "arvexqRaceId": "jra-2026-11-30-東京-10",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 [links: anchors=702 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050910&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050910&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050910&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050910",
+   "arvexqRaceId": "jra-2026-11-30-東京-10",
+   "material": "pro-baba",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 [links: anchors=702 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050910&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050910&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050910&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050911",
+   "arvexqRaceId": "jra-2026-11-30-東京-11",
+   "material": "pro-maria",
+   "reason": "未公開の見込み: pro maria（一覧に yosoka_id=19 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=19 [links: anchors=789 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050911&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050911&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050911&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-30",
+   "circuit": "jra",
+   "raceId": "202605050911",
+   "arvexqRaceId": "jra-2026-11-30-東京-11",
+   "material": "pro-baba",
+   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='' bytes=35958 tables=1 markGlyphs=0 premiumSample=False guideLike=True] final=https://yoso.netkeiba.com/no1/?pid=profile&yid=20 [links: anchors=789 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', '../yoso/mark_list.html?race_id=202605050911&rf=race_submenu', '../yoso/mark_list.html?race_id=202605050911&rf=shutuba_submenu', '../yoso/yoso_pro_opinion_list.html?race_id=202605050911&rf=shutuba_submenu']]",
+   "source": "netkeiba_direct_collect"
+  },
   {
    "date": "2026-11-30",
    "circuit": "jra",
@@ -82,6 +325,50 @@
   }
  ],
  "newspaperCp": {
+  "202605050901": {
+   "listed": true,
+   "marks": 0
+  },
+  "202605050902": {
+   "listed": true,
+   "marks": 4
+  },
+  "202605050903": {
+   "listed": true,
+   "marks": 0
+  },
+  "202605050904": {
+   "listed": true,
+   "marks": 4
+  },
+  "202605050905": {
+   "listed": false,
+   "marks": 0
+  },
+  "202605050906": {
+   "listed": false,
+   "marks": 0
+  },
+  "202605050907": {
+   "listed": true,
+   "marks": 0
+  },
+  "202605050908": {
+   "listed": true,
+   "marks": 4
+  },
+  "202605050909": {
+   "listed": true,
+   "marks": 4
+  },
+  "202605050910": {
+   "listed": true,
+   "marks": 0
+  },
+  "202605050911": {
+   "listed": true,
+   "marks": 0
+  },
   "202605050912": {
    "listed": true,
    "marks": 0
