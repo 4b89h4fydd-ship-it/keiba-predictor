@@ -114,11 +114,11 @@ def pct_rank(vals):
     return out
 
 
-def build_features(race):
+def build_features(race, extra_drop=()):
     """{horse_number: [features]}, feature names — JRA v2 config."""
     sig = race['signals']
     field = race['field']
-    kept = [k for k in SIGNALS if k not in JRA_DROP]
+    kept = [k for k in SIGNALS if k not in JRA_DROP and k not in extra_drop]
     pcts = {k: pct_rank({n: (sig.get(str(n)) or {}).get(k)
                          for n in field})
             for k in kept}
@@ -173,13 +173,14 @@ class DayModel:
     """The model for one target date: trained on all accumulated
     JRA records dated before it."""
 
-    def __init__(self, date, train_races):
+    def __init__(self, date, train_races, extra_drop=()):
+        self.extra_drop = tuple(extra_drop)
         self.date = date
         self.train_races = len(train_races)
         self.train_dates = sorted({r['date'] for r in train_races})
         Xs, ys = [], []
         for r in train_races:
-            X, _ = build_features(r)
+            X, _ = build_features(r, self.extra_drop)
             for n in r['field']:
                 Xs.append(X[n])
                 ys.append(1 if n == r['winner'] else 0)
@@ -194,7 +195,7 @@ class DayModel:
         def score(races):
             out = {}
             for r in races:
-                X, _ = build_features(r)
+                X, _ = build_features(r, self.extra_drop)
                 arr = np.array([X[n] for n in r['field']])
                 s = self.clf.decision_function((arr - self.mu) / self.sd)
                 out[r['race_id']] = {n: float(v) for n, v in
@@ -209,6 +210,35 @@ class DayModel:
         """{str(horse_number): win probability} for one race record."""
         probs = _softmax_probs(self._score([race]), self.temperature)
         return probs[race['race_id']]
+
+
+#: Serving-consistency drop (2026-12-01, user order "予想エンジンも直そう"):
+#: a signal that the target date's own records carry for fewer than
+#: SERVING_MIN_COVERAGE of runners is dropped from BOTH training and
+#: serving for that date, so the model never leans on a material it
+#: will not see. Walk-forward over 2026-11-22..11-30 (bet_shadow races):
+#: NAR logloss 1.873 -> 1.844 (6 of 8 dates better), ◎ win 34.8 -> 36.1%;
+#: JRA 2.285 -> 2.256 (80R).
+SERVING_MIN_COVERAGE = 0.30
+
+
+def serving_drop(day_records):
+    """Signals (among those the lane keeps) the date's records carry
+    for fewer than SERVING_MIN_COVERAGE of runners."""
+    if not day_records:
+        return ()
+    kept = [k for k in SIGNALS if k not in JRA_DROP]
+    tot = 0
+    have = {k: 0 for k in kept}
+    for rec in day_records.values():
+        for n in rec.get('field') or []:
+            tot += 1
+            sig = rec['signals'].get(str(n)) or {}
+            for k in kept:
+                have[k] += sig.get(k) is not None
+    if not tot:
+        return ()
+    return tuple(k for k in kept if have[k] / tot < SERVING_MIN_COVERAGE)
 
 
 _MODEL_CACHE: dict = {}
@@ -229,7 +259,8 @@ def day_model(date, base=None):
                  if r.get('segment') == 'jra' and r['date'] < date
                  and r.get('winner') is not None]
         if len(train) >= MIN_TRAIN_RACES:
-            model = DayModel(date, train)
+            model = DayModel(date, train,
+                             serving_drop(load_day_records(date, base)))
     _MODEL_CACHE[key] = model
     return model
 
@@ -314,4 +345,5 @@ def predict_race(date, race_id, field_names, base=None):
             'coverage': coverage,
             'temperature': model.temperature,
             'train_races': model.train_races,
-            'train_dates': model.train_dates}
+            'train_dates': model.train_dates,
+            'serving_drop': list(model.extra_drop)}
