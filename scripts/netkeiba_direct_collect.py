@@ -5273,7 +5273,7 @@ def resolve_targets(session, args) -> list[tuple[str, str]]:
     circuits = [c.strip() for c in args.circuits.split(",")
                 if c.strip() in ("jra", "nar")]
     for circuit in circuits:
-        log(f"TARGET SCAN START: {circuit} {date}")
+        log(f"TARGET SCAN START: {circuit} {args.date}")
         found = race_list_for_date(session, args.date, circuit)
         log(f"TARGET SCAN END: {circuit} races={len(found)}")
         for rid in found:
