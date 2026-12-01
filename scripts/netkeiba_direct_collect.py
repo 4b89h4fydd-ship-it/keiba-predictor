@@ -5015,6 +5015,16 @@ def run_gate(date: str, day_dir: Path, targets: list[dict],
 # 対象レースの解決と main
 # ------------------------------------------------------------------
 
+def _belongs(rid: str, circuit: str) -> bool:
+    """Venue code 01-10 is JRA. The NAR list also carries JRA races
+    under code 65 (central races shown on the local site, seen on
+    2026-11-16 as 中山 / 京都); they are not NAR races."""
+    code = int(rid[4:6])
+    if circuit == "jra":
+        return 1 <= code <= 10
+    return not (1 <= code <= 10) and code != 65
+
+
 def race_list_for_date(session, date: str, circuit: str) -> list:
     ymd = date.replace("-", "")
     pc = PC_HOST[circuit]
@@ -5024,9 +5034,21 @@ def race_list_for_date(session, date: str, circuit: str) -> list:
             html = fetch(session, url, min_bytes=500)
         except CollectError:
             continue
-        ids = sorted(set(re.findall(r"race_id=(\d{12})", html)))
+        ids = sorted(rid for rid in set(re.findall(r"race_id=(\d{12})", html))
+                     if _belongs(rid, circuit))
         if ids:
             return ids
+    if circuit == "jra":
+        # Past dates: the race-day list pages come back without race
+        # links (2026-11-16 backfill test: jra races=0), while the
+        # results database still lists the day's races.
+        try:
+            html = fetch(session, f"https://db.netkeiba.com/race/list/{ymd}/",
+                         min_bytes=500)
+        except CollectError:
+            return []
+        return sorted(rid for rid in set(re.findall(r"/race/(\d{12})/", html))
+                      if _belongs(rid, circuit))
     return []
 
 

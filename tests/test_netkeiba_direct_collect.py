@@ -13,6 +13,7 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -1464,3 +1465,21 @@ class Run4FixTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RaceListCircuitTests(unittest.TestCase):
+    def test_nar_list_drops_central_code_65_and_jra_codes(self):
+        html = ("race_id=202644111601 race_id=202665111609 "
+                "race_id=202608111609 race_id=202636111602")
+        with mock.patch.object(nk, "fetch", return_value=html):
+            self.assertEqual(nk.race_list_for_date(None, "2026-11-16", "nar"),
+                             ["202636111602", "202644111601"])
+
+    def test_jra_past_date_falls_back_to_the_results_database(self):
+        def fake(_s, url, **_kw):
+            if "db.netkeiba.com" in url:
+                return "/race/202608050611/ /race/202605050611/ /race/202644111601/"
+            return "no links " * 100
+        with mock.patch.object(nk, "fetch", side_effect=fake):
+            self.assertEqual(nk.race_list_for_date(None, "2026-11-16", "jra"),
+                             ["202605050611", "202608050611"])
