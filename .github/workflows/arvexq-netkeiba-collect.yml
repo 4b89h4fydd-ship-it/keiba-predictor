@@ -103,6 +103,7 @@ jobs:
             if [ -f "$BOX/speed-index.json" ]; then
               python scripts/arvexq_nk_materials_build.py \
                 --date "$D" \
+                --circuit "$C" \
                 --speed-index "$BOX/speed-index.json" \
                 --course-analysis "$BOX/course-analysis.json" \
                 --targets "$DAY/course-analysis-targets.json" \
