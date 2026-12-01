@@ -4154,9 +4154,9 @@ class DayCollector:
                 candidates.append(
                     f"https://{sp}/race/modal/horse.html"
                     f"?race_id={race_id}&horse_id={hid}")
-                candidates.append(
-                    f"https://{pc}/race/modal/horse.html"
-                    f"?race_id={race_id}&horse_id={hid}")
+                # PC版モーダルは空シェルを返すことを実走で確認済み。
+                # SP版の実リンクとSP版の標準URLだけを試し、
+                # 毎頭ごとの無駄なPC往復（最大2リクエスト）を除く。
             entry = None
             reason = None
             tried: set = set()
