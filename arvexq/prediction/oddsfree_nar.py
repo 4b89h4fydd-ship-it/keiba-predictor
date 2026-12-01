@@ -69,7 +69,12 @@ NAR_FEATS = ['rot_cat', 'venue_top3s', 'venue_avgfinpct', 'jock_top3r',
 #: Gate axes: the core signals among those the model actually uses.
 #: (maria was a v1/v2-report completeness axis but is NOT a model
 #: input in v2, so it is not a gate axis here.)
-GATE_CORE = ['press_all', 'nk_avg5', 'pace_c3_pct']
+# 2026-12-02 (user order "ちゃんと印でるようにして"): nk_avg5 left the
+# gate. Races heavy with 2-year-olds or transfers lack the speed index
+# for many runners (2026-12-02: 24 of 36 races withheld); the model
+# carries an explicit missing indicator for it, so those races are now
+# issued on the newspaper and pace materials, which every race has.
+GATE_CORE = ['press_all', 'pace_c3_pct']
 GATE_THRESHOLD = 0.90
 MIN_TRAIN_RACES = 20
 
