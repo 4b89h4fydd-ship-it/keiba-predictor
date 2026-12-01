@@ -279,92 +279,58 @@ def to_float(value):
 # ------------------------------------------------------------------
 
 def login() -> requests.Session:
-    """Authenticate through netkeiba's account endpoint and require its auth cookie.
-
-    A public-page HTTP 200 is not evidence of authentication. The account
-    endpoint must issue the nkauth session cookie before collection proceeds.
-    """
+    """Authenticate using the live login form's action and hidden fields."""
     login_id = os.environ.get("NETKEIBA_ID", "").strip()
     password = os.environ.get("NETKEIBA_PASSWORD", "")
     if not login_id or not password:
         raise CollectError("NETKEIBA_ID / NETKEIBA_PASSWORD が未設定")
-
     session = requests.Session()
-    session.headers.update({
-        "User-Agent": UA,
-        "Referer": "https://regist.netkeiba.com/?pid=login",
-        "Origin": "https://regist.netkeiba.com",
-        "Content-Type": "application/x-www-form-urlencoded",
-    })
-    endpoint = "https://regist.netkeiba.com/account/"
-    payload = {
-        "pid": "login",
-        "action": "auth",
-        "login_id": login_id,
-        "pswd": password,
-        "return_url2": "",
-        "mem_tp": "",
-    }
+    session.headers.update({"User-Agent": UA, "Referer": "https://regist.netkeiba.com/?pid=login"})
     try:
-        response = session.post(
-            endpoint, data=payload, allow_redirects=True, timeout=45
-        )
+        page = session.get("https://regist.netkeiba.com/?pid=login", timeout=45)
+        page.raise_for_status()
     except requests.RequestException as exc:
-        raise CollectError(
-            f"netkeiba認証POSTで通信エラー ({type(exc).__name__})"
-        ) from exc
+        raise CollectError(f"netkeibaログイン画面取得失敗 ({type(exc).__name__})") from exc
+    soup = BeautifulSoup(page.text, "html.parser")
+    form = next((f for f in soup.find_all("form")
+                 if f.select_one('input[name="login_id"]')
+                 and f.select_one('input[name="pswd"]')), None)
+    if form is None:
+        forms = [{"action": f.get("action", ""), "method": f.get("method", "get"),
+                  "inputs": [x.get("name") for x in f.select("input[name]")]}
+                 for f in soup.find_all("form")]
+        log(f"netkeiba login form diagnostic: forms={forms[:8]}")
+        raise CollectError("netkeibaログイン画面にID/パスワード入力フォームが見つからない")
+    from urllib.parse import urljoin
+    action = urljoin(page.url, form.get("action") or page.url)
+    method = (form.get("method") or "get").lower()
+    payload = {x.get("name"): x.get("value", "") for x in form.select('input[type="hidden"][name]')}
+    payload["login_id"], payload["pswd"] = login_id, password
+    try:
+        if method == "get":
+            response = session.get(action, params=payload, timeout=45, allow_redirects=True)
+        else:
+            response = session.post(action, data=payload, timeout=45, allow_redirects=True)
+    except requests.RequestException as exc:
+        raise CollectError(f"netkeiba認証送信で通信エラー ({type(exc).__name__})") from exc
     finally:
         payload.clear()
         password = ""
-
-    auth_cookie = session.cookies.get("nkauth")
-    soup = BeautifulSoup(response.text, "html.parser")
-    text_body = soup.get_text(" ", strip=True)
-    explicit_error = any(term in text_body for term in (
-        "ログインIDまたはパスワードが正しくありません",
-        "ログインできませんでした",
-        "認証に失敗しました",
-        "パスワードが正しくありません",
-    ))
-    if response.status_code >= 400 or not auth_cookie or explicit_error:
-        title = clean_text(soup.title.get_text(" ", strip=True))[:100] if soup.title else ""
-        cookie_names = sorted({cookie.name for cookie in session.cookies})
-        final_host = response.url.split("/", 3)[2]
-        log(
-            "login diagnostic: "
-            f"HTTP={response.status_code}; final_host={final_host}; "
-            f"title={title!r}; cookie_names={cookie_names}; "
-            f"login_form_present={soup.select_one('input[name=login_id], input[name=pswd]') is not None}; "
-            f"explicit_error={explicit_error}; body_bytes={len(response.content)}"
-        )
-        raise CollectError(
-            "netkeiba認証失敗: 認証Cookie未発行または認証エラー。"
-            "上記の安全な診断情報で原因を切り分ける"
-        )
-
-    try:
-        check = session.get("https://www.netkeiba.com/", timeout=30)
-    except requests.RequestException as exc:
-        raise CollectError(
-            f"認証Cookie確認で通信エラー ({type(exc).__name__})"
-        ) from exc
-    if check.status_code != 200:
-        raise CollectError(
-            f"認証Cookie確認失敗 (HTTP {check.status_code})"
-        )
-    check_text = BeautifulSoup(check.text, "html.parser").get_text(" ", strip=True)
-    if any(term in check_text for term in (
-        "ログインIDまたはパスワードが正しくありません",
-        "ログインできませんでした",
-    )):
-        raise CollectError("netkeiba認証エラーをトップページで検出")
-
-    log(
-        "login: account POST accepted; nkauth cookie issued; "
-        "main-host session established. Premium endpoint access is checked "
-        "by the material collection gate."
-    )
+    result_soup = BeautifulSoup(response.text, "html.parser")
+    body_text = result_soup.get_text(" ", strip=True)
+    explicit_error = any(term in body_text for term in (
+        "ログインIDまたはパスワードが正しくありません", "ログインできませんでした",
+        "認証に失敗しました", "パスワードが正しくありません"))
+    if response.status_code >= 400 or not session.cookies.get("nkauth") or explicit_error:
+        title = clean_text(result_soup.title.get_text(" ", strip=True))[:100] if result_soup.title else ""
+        log("login diagnostic: " + f"HTTP={response.status_code}; final_host={response.url.split('/', 3)[2]}; "
+            f"title={title!r}; cookie_names={sorted({c.name for c in session.cookies})}; "
+            f"form_action_host={action.split('/', 3)[2]}; form_method={method}; "
+            f"explicit_error={explicit_error}; body_bytes={len(response.content)}")
+        raise CollectError("netkeiba認証失敗: nkauth Cookie未発行または認証エラー")
+    log("login: live account form submitted; nkauth cookie issued")
     return session
+
 def fetch(session: requests.Session, url: str, **kw) -> str:
     """GET して本文だけを返す（fetch_full の薄いラッパ）。"""
     text, _final = fetch_full(session, url, **kw)
