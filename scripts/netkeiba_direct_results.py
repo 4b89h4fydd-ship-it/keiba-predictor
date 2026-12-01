@@ -141,35 +141,13 @@ def clean_text(text: str) -> str:
 # ------------------------------------------------------------------
 
 def login() -> requests.Session:
-    login_id = os.environ.get("NETKEIBA_ID", "")
-    password = os.environ.get("NETKEIBA_PASSWORD", "")
-    if not login_id or not password:
-        raise ResultsError(
-            "NETKEIBA_ID / NETKEIBA_PASSWORD が未設定")
-    s = requests.Session()
-    s.headers.update({"User-Agent": UA})
+    """材料収集側の共通ログイン処理を使用し、認証経路を一本化する。"""
+    # 同じリポジトリの scripts ディレクトリから共通 collector を読み込む。
     try:
-        s.get("https://regist.netkeiba.com/?pid=login", timeout=30)
-        resp = s.post(
-            "https://regist.netkeiba.com/",
-            data={"pid": "login", "action": "auth", "rtn_url": "",
-                  "login_id": login_id, "pswd": password},
-            timeout=30, allow_redirects=True)
-        top = s.get("https://www.netkeiba.com/", timeout=30)
-    except requests.RequestException as exc:
-        raise ResultsError(
-            f"ログインで通信エラー ({type(exc).__name__})") from exc
-    if resp.status_code != 200:
-        raise ResultsError(f"ログインPOSTの応答 {resp.status_code}")
-    html = top.text
-    if 'name="login_id"' in html and "ログアウト" not in html:
-        raise ResultsError("ログインできていない（トップにフォーム）")
-    if "logout" not in html and "ログアウト" not in html \
-            and "mypage" not in html and "マイページ" not in html:
-        raise ResultsError("ログイン状態の目印が見つからない")
-    log("login: OK (session established)")
-    return s
-
+        from netkeiba_direct_collect import login as shared_netkeiba_login
+        return shared_netkeiba_login()
+    except Exception as exc:
+        raise ResultsError(f"netkeiba共通認証に失敗 ({type(exc).__name__}): {exc}") from exc
 
 def fetch(session: requests.Session, url: str, *,
           min_bytes: int = 200) -> str:
