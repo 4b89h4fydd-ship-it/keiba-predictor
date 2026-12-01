@@ -21,6 +21,30 @@ class FullSnapshotTests(unittest.TestCase):
         self.assertLess(len(json.dumps(packed)), len(raw.encode()))
         self.assertFalse(packed['preRacePrediction']['frozen'])
 
+    def test_compact_snapshot_preserves_lossless_career_archive(self):
+        from arvexq.ingest.career_transport import pack_horse, recover_horse
+        import app
+
+        runs = [
+            {'date': f'2026-{month:02d}-01', 'track': '金沢',
+             'raceNumber': 1, 'finish': month}
+            for month in range(1, 8)
+        ]
+        horse = pack_horse({
+            'horseNumber': 1, 'name': 'テスト馬',
+            'allPastRuns': runs, 'recentRaces': runs[:5],
+        }, '2026-10-17')
+        compact = app._compact_display_snapshot({
+            'id': 'nar-2026-10-17-金沢-01', 'date': '2026-10-17',
+            'track': '金沢', 'horses': [horse],
+        })
+        saved = compact['horses'][0]
+        self.assertEqual(len(saved.get('recentRaces') or []), 5)
+        self.assertNotIn('allPastRuns', saved)
+        self.assertIsInstance(saved.get('careerArchive'), dict)
+        recovered = recover_horse(saved, '2026-10-17')
+        self.assertEqual(len(recovered.get('allPastRuns') or []), 7)
+
     def test_tampering_is_rejected(self):
         packed = pack_raw('{"id":"original","unknown":[1,2,3]}')
         for field, replacement in [('sha256','0'*64), ('bytes',1), ('version','other')]:
