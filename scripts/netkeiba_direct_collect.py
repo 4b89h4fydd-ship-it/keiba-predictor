@@ -332,6 +332,31 @@ def login() -> requests.Session:
                 page.wait_for_load_state("domcontentloaded", timeout=30000)
             except PlaywrightTimeoutError:
                 pass
+
+            # First inspect the immediate post-submit page. Navigating away
+            # before checking it can hide login errors or a changed login flow.
+            post_submit_url = page.url.split("?", 1)[0]
+            post_submit_title = page.title()[:120]
+            post_submit_body = page.locator("body").inner_text(timeout=20000)
+            post_submit_form = page.locator(
+                'input[name="login_id"], input[name="pswd"]'
+            ).count() > 0
+            post_submit_markers = {
+                "login_text": ("ログイン" in post_submit_body),
+                "password_error": any(x in post_submit_body for x in
+                    ("パスワードが正しく", "ログインできません", "認証に失敗")),
+                "captcha": any(x in post_submit_body.lower() for x in
+                    ("captcha", "recaptcha", "robot")),
+                "two_factor": any(x in post_submit_body for
+                    x in ("認証コード", "確認コード", "二段階認証")),
+            }
+            log("post-submit diagnostic: " + json.dumps({
+                "url": post_submit_url,
+                "title": post_submit_title,
+                "login_form": post_submit_form,
+                "markers": post_submit_markers,
+            }, ensure_ascii=False))
+
             page.goto(
                 "https://www.netkeiba.com/",
                 wait_until="domcontentloaded",
