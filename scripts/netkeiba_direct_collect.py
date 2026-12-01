@@ -279,34 +279,117 @@ def to_float(value):
 # ------------------------------------------------------------------
 
 def login() -> requests.Session:
+    """Headless Chromium で netkeiba にログインし、Cookie を HTTP セッションへ渡す。
+
+    Safari や手動ログインは不要。GitHub Actions Secrets の認証情報を
+    Playwright の隔離ブラウザへ渡し、ログイン後のCookieだけをrequestsへ
+    移す。認証情報・Cookie・ページHTMLはログへ出さない。
+    """
     login_id = os.environ.get("NETKEIBA_ID", "")
     password = os.environ.get("NETKEIBA_PASSWORD", "")
     if not login_id or not password:
-        raise CollectError(
-            "NETKEIBA_ID / NETKEIBA_PASSWORD が未設定")
-    s = requests.Session()
-    s.headers.update({"User-Agent": UA})
+        raise CollectError("NETKEIBA_ID / NETKEIBA_PASSWORD が未設定")
+
     try:
-        s.get("https://regist.netkeiba.com/?pid=login", timeout=30)
-        resp = s.post(
-            "https://regist.netkeiba.com/",
-            data={"pid": "login", "action": "auth", "rtn_url": "",
-                  "login_id": login_id, "pswd": password},
-            timeout=30, allow_redirects=True)
-        top = s.get("https://www.netkeiba.com/", timeout=30)
+        from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
+        from playwright.sync_api import sync_playwright
+    except ImportError as exc:
+        raise CollectError(
+            "Playwright未導入。workflowのブラウザ依存関係を確認") from exc
+
+    session = requests.Session()
+    session.headers.update({"User-Agent": UA})
+
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True, args=["--no-sandbox"])
+            context = browser.new_context(
+                locale="ja-JP",
+                user_agent=UA,
+                viewport={"width": 1280, "height": 900},
+            )
+            page = context.new_page()
+            page.goto(
+                "https://regist.netkeiba.com/?pid=login",
+                wait_until="domcontentloaded",
+                timeout=60000,
+            )
+            login_field = page.locator('input[name="login_id"]').first
+            password_field = page.locator('input[name="pswd"]').first
+            login_field.wait_for(state="visible", timeout=30000)
+            login_field.fill(login_id)
+            password_field.fill(password)
+
+            submit = page.locator(
+                'button[type="submit"], input[type="submit"]'
+            ).first
+            if submit.count():
+                submit.click(timeout=15000)
+            else:
+                password_field.press("Enter")
+
+            try:
+                page.wait_for_load_state("domcontentloaded", timeout=30000)
+            except PlaywrightTimeoutError:
+                pass
+            page.goto(
+                "https://www.netkeiba.com/",
+                wait_until="domcontentloaded",
+                timeout=60000,
+            )
+            body = page.locator("body").inner_text(timeout=20000)
+            logout_link = page.locator(
+                'a[href*="logout"], a:has-text("ログアウト")'
+            ).count() > 0
+            logged_in = (
+                logout_link
+                or "ログアウト" in body
+                or "マイページ" in body
+            )
+            login_form_still_visible = page.locator(
+                'input[name="login_id"]'
+            ).count() > 0
+            if not logged_in or login_form_still_visible:
+                browser.close()
+                raise CollectError(
+                    "Chromiumログイン確認失敗（認証拒否・追加認証・画面変更の可能性）"
+                )
+
+            # Cookie値は出力せず、同じCookie jarをrequestsへ安全に移送する。
+            for item in context.cookies():
+                session.cookies.set(
+                    item["name"],
+                    item["value"],
+                    domain=item.get("domain"),
+                    path=item.get("path", "/"),
+                    secure=item.get("secure", False),
+                    expires=item.get("expires"),
+                )
+            browser.close()
+    except CollectError:
+        raise
+    except Exception as exc:
+        raise CollectError(
+            f"Chromiumログイン処理で失敗 ({type(exc).__name__})"
+        ) from exc
+
+    # HTTP側にも認証状態が渡ったことを確認する。本文・Cookieは出力しない。
+    try:
+        check = session.get("https://www.netkeiba.com/", timeout=30)
     except requests.RequestException as exc:
         raise CollectError(
-            f"ログインで通信エラー ({type(exc).__name__})") from exc
-    if resp.status_code != 200:
-        raise CollectError(f"ログインPOSTの応答 {resp.status_code}")
-    html = top.text
-    if 'name="login_id"' in html and "ログアウト" not in html:
-        raise CollectError("ログインできていない（トップにフォーム）")
-    if "logout" not in html and "ログアウト" not in html \
-            and "mypage" not in html and "マイページ" not in html:
-        raise CollectError("ログイン状態の目印が見つからない")
-    log("login: OK (session established)")
-    return s
+            f"ログイン後セッション確認で通信エラー ({type(exc).__name__})"
+        ) from exc
+    check_html = check.text
+    if check.status_code != 200 or (
+        "logout" not in check_html
+        and "ログアウト" not in check_html
+        and "mypage" not in check_html
+        and "マイページ" not in check_html
+    ):
+        raise CollectError("ChromiumのログインCookieをHTTPセッションへ引き継げない")
+    log("login: OK (headless Chromium session established)")
+    return session
 
 
 def fetch(session: requests.Session, url: str, **kw) -> str:
