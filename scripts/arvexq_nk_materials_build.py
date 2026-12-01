@@ -1264,6 +1264,30 @@ def _classify_zero_coverage(zero_fields, *, jra_present,
     return explained, unexplained
 
 
+def _stable_unpublished_only(stable_races: dict, target_rows) -> bool:
+    """True when every race this build covers recorded its stable
+    comments as published=false.
+
+    Judged over the build's own target races, not the whole
+    stable-comments file: a day file also carries races outside
+    a race_ids-restricted build, and their published comments
+    must not turn a target race's legitimate absence into an
+    unexplained zero (2026-12-01: 東京12R unpublished, while
+    other 2026-11-30 JRA races in the file were published). A
+    target race missing from the file is not explained.
+    """
+    if not stable_races:
+        return False
+    ids = [str(t.get("netkeiba_race_id") or "")
+           for t in (target_rows or [])]
+    ids = [i for i in ids if i]
+    entries = ([stable_races.get(i) for i in ids] if ids
+               else list(stable_races.values()))
+    return bool(entries) and all(
+        isinstance(e, dict) and e.get("published") is False
+        for e in entries)
+
+
 def _course_geometry_index(payload) -> dict:
     """{(track, surface, distance): firstCornerDistanceMeters}
     from the standing course-geometry records
@@ -1824,9 +1848,8 @@ def build(date: str, speed_index: dict, course_analysis: dict,
                for d in (race_details or {}).values()),
         odds_snapshots=(len(odds) if isinstance(odds, list)
                         else 1 if odds else 0),
-        stable_unpublished_only=bool(stable_races) and all(
-            isinstance(e, dict) and e.get("published") is False
-            for e in stable_races.values()),
+        stable_unpublished_only=_stable_unpublished_only(
+            stable_races, target_rows),
         pace_supplied=bool(pace_races),
         geometry_supplied=course_geometry is not None,
         pro_index_supplied=pro_index is not None,
