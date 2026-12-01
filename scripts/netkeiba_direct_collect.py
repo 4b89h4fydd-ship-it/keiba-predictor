@@ -327,9 +327,19 @@ def login() -> requests.Session:
         "パスワードが正しくありません",
     ))
     if response.status_code >= 400 or not auth_cookie or explicit_error:
+        title = clean_text(soup.title.get_text(" ", strip=True))[:100] if soup.title else ""
+        cookie_names = sorted({cookie.name for cookie in session.cookies})
+        final_host = response.url.split("/", 3)[2]
+        log(
+            "login diagnostic: "
+            f"HTTP={response.status_code}; final_host={final_host}; "
+            f"title={title!r}; cookie_names={cookie_names}; "
+            f"login_form_present={soup.select_one('input[name=login_id], input[name=pswd]') is not None}; "
+            f"explicit_error={explicit_error}; body_bytes={len(response.content)}"
+        )
         raise CollectError(
-            "netkeiba認証失敗: nkauth Cookie未発行、HTTPエラー、"
-            "または認証エラーを検出"
+            "netkeiba認証失敗: 認証Cookie未発行または認証エラー。"
+            "上記の安全な診断情報で原因を切り分ける"
         )
 
     try:
