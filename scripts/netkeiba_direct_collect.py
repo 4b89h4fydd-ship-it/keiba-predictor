@@ -350,9 +350,32 @@ def login() -> requests.Session:
                 'input[name="login_id"]'
             ).count() > 0
             if not logged_in or login_form_still_visible:
+                # 認証情報・Cookie・ページ本文は出さず、失敗原因の判別に
+                # 必要な画面状態だけを記録する。
+                title = page.title()[:120]
+                current_url = page.url.split("?", 1)[0]
+                body_lower = body.lower()
+                markers = {
+                    "login_text": ("ログイン" in body),
+                    "password_error": any(x in body for x in
+                        ("パスワードが正しく", "ログインできません", "認証に失敗")),
+                    "captcha": any(x in body_lower for x in
+                        ("captcha", "recaptcha", "robot")),
+                    "two_factor": any(x in body for x in
+                        ("認証コード", "確認コード", "二段階認証")),
+                    "logout_text": ("ログアウト" in body),
+                    "mypage_text": ("マイページ" in body),
+                }
+                log("login diagnostic: "
+                    + json.dumps({
+                        "url": current_url,
+                        "title": title,
+                        "login_form": login_form_still_visible,
+                        "markers": markers,
+                    }, ensure_ascii=False))
                 browser.close()
                 raise CollectError(
-                    "Chromiumログイン確認失敗（認証拒否・追加認証・画面変更の可能性）"
+                    "Chromiumログイン確認失敗（画面状態の診断ログを参照）"
                 )
 
             # Cookie値は出力せず、同じCookie jarをrequestsへ安全に移送する。
