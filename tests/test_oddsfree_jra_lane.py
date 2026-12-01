@@ -83,12 +83,12 @@ class OddsFreeJraLaneTest(unittest.TestCase):
         expect = [x for k in kept
                   for x in (k + '_pct', k + '_miss')]
         self.assertEqual(names, expect)
-        self.assertEqual(len(names), 16)
+        self.assertEqual(len(names), 14)
         banned = ('odds', 'pop', 'v5', 'market')
         self.assertEqual([x for x in names
                           if any(b in x.lower() for b in banned)], [])
         # The measured JRA drops stay dropped.
-        for dropped in ('nk_avg5', 'form_dev', 'grade', 'maria',
+        for dropped in ('nk_avg5', 'form_dev', 'grade', 'maria', 'baba',
                         'pace_c4_pct'):
             self.assertNotIn(dropped + '_pct', names)
 

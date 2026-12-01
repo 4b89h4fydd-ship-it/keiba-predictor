@@ -261,11 +261,6 @@ class ParserTests(unittest.TestCase):
                          {"本紙": "▲", "CP予想": "◎"})
         self.assertIsNone(result["horses"]["2"]["rating"])
 
-    def test_pro_opinion(self):
-        values = nk.parse_pro_opinion(PRO_HTML, ROSTER)
-        self.assertEqual(values, {"1": 63.37, "2": 41.42,
-                                  "3": 55.01})
-
     def test_course_table(self):
         rows = nk.parse_course_table(COURSE_HTML)
         self.assertEqual(rows[0], ["1枠", 30, 32, 35, 441, 538,
@@ -442,16 +437,6 @@ class RealRunFixTests(unittest.TestCase):
         self.assertEqual(groups["c4"], [[1], [3], [2]])
         self.assertEqual(result["pace_ai"], "S")
 
-    def test_pro_opinion_window_format(self):
-        values = nk.parse_pro_opinion(PRO_WINDOW_HTML, ROSTER)
-        self.assertEqual(values, {"1": 63.37, "2": 41.42,
-                                  "3": 55.01})
-
-    def test_pro_opinion_table_format(self):
-        values = nk.parse_pro_opinion(PRO_TABLE_HTML, ROSTER)
-        self.assertEqual(values, {"1": 63.37, "2": 41.42,
-                                  "3": 55.01})
-
     def test_speed_recent5_not_from_main_table(self):
         # 標準ビューの表（3走前〜前走）を近5走と誤読しない
         self.assertIsNone(
@@ -488,9 +473,6 @@ def make_collector(tmp: Path) -> nk.DayCollector:
         "horses_extra": {n: {"name": e["name"], "stretch": None,
                              "style_class": "先行"}
                          for n, e in ROSTER.items()}}
-    store["pro"][rid] = {"maria": {"1": 63.37, "2": 41.42,
-                                   "3": 55.01},
-                         "baba": {"1": 50.0, "2": 52.0, "3": 48.0}}
     store["odds"][rid] = {"horses": {
         n: {"forecastWin": 3.5} for n in ROSTER}}
     store["course"][rid] = {
@@ -535,9 +517,7 @@ class FinalsFormatTests(unittest.TestCase):
                 set(news["races"]["202605050801"]["horses"]["1"]
                     .keys()),
                 {"name", "marks", "chokyo", "rating"})
-            pro = json.loads((box / "pro-index.json").read_text())
-            self.assertEqual(
-                set(pro["202605050801"].keys()), {"maria", "baba"})
+            self.assertFalse((box / "pro-index.json").exists())
             odds = json.loads((box / "odds.json").read_text())
             self.assertEqual(odds["note"], "予想オッズ（発売前）")
             pace = json.loads(
@@ -551,7 +531,6 @@ class FinalsFormatTests(unittest.TestCase):
                           course["202605050801"])
             # part ファイルも会場別に書かれている
             self.assertTrue((box / "speed-part-tokyo.json").exists())
-            self.assertTrue((box / "pro-part-tokyo.json").exists())
 
     @unittest.skipUnless(REF_BOX.is_dir(), "reference box not found")
     def test_reference_schema_parity(self):
@@ -568,12 +547,6 @@ class FinalsFormatTests(unittest.TestCase):
             set(ref_horse.keys()),
             {"name", "nk_best", "nk_avg5", "nk_dist", "nk_course",
              "nk_recent", "nk_recent5"})
-        ref_pro = json.loads((ref_jra / "pro-index.json").read_text()) \
-            if (ref_jra / "pro-index.json").exists() else None
-        if ref_pro:
-            ref_entry = next(iter(ref_pro.values()))
-            self.assertTrue(
-                set(ref_entry.keys()) <= {"maria", "baba"})
 
 
 class GateTests(unittest.TestCase):
@@ -591,46 +564,9 @@ class GateTests(unittest.TestCase):
             collector.write_finals("jra")
             failures = nk.run_gate(
                 "2026-11-29", tmp / "2026-11-29", self._targets(),
-                0.90, {"speed", "newspaper", "pace", "baba",
+                0.90, {"speed", "newspaper", "pace",
                        "judgements", "comments", "odds", "course"})
             self.assertEqual(failures, [])
-
-    def test_gate_flags_empty_baba(self):
-        with tempfile.TemporaryDirectory() as td:
-            tmp = Path(td)
-            collector = make_collector(tmp)
-            collector.store["jra"]["pro"]["202605050801"]["baba"] \
-                = {}
-            collector.write_finals("jra")
-            failures = nk.run_gate(
-                "2026-11-29", tmp / "2026-11-29", self._targets(),
-                0.90, {"speed", "newspaper", "pace", "baba",
-                       "judgements", "comments", "odds", "course"})
-            baba = [f for f in failures if f["material"] == "baba"]
-            self.assertEqual(len(baba), 1)
-            self.assertEqual(baba[0]["rate"], 0.0)
-            self.assertEqual(baba[0]["race"],
-                             "jra-2026-11-29-東京-01")
-
-    def test_gate_skips_baba_only_when_explicitly_unpublished(self):
-        with tempfile.TemporaryDirectory() as td:
-            tmp = Path(td)
-            collector = make_collector(tmp)
-            collector.store["jra"]["pro"]["202605050801"] = {
-                "maria": {}, "baba": {},
-                "publication": {"maria": "unpublished",
-                                "baba": "unpublished"}}
-            collector.write_finals("jra")
-            failures = nk.run_gate(
-                "2026-11-29", tmp / "2026-11-29", self._targets(),
-                0.90, {"baba"})
-            self.assertFalse(any(
-                failure["material"] == "baba" for failure in failures))
-            saved = json.loads((tmp / "2026-11-29" / "jra"
-                                / "pro-index.json").read_text())
-            self.assertEqual(
-                saved["202605050801"]["publication"]["baba"],
-                "unpublished")
 
     def test_gate_flags_missing_roster(self):
         with tempfile.TemporaryDirectory() as td:
@@ -1193,45 +1129,6 @@ class Run3FixTests(unittest.TestCase):
         self.assertEqual(result["positions_groups"],
                          {"start": [[3, 1, 2]]})
 
-    def test_detail_link_ids(self):
-        found = nk._detail_link_ids(PRO_LIST_PAGE_HTML)
-        self.assertEqual(
-            found["20"],
-            ["yoso_pro_opinion_detail.html"
-             "?race_id=202646113001&yosoka_id=20&rf=list"])
-        # パラメータの並びが違っても yosoka_id で拾える
-        self.assertEqual(len(found["7"]), 1)
-
-    def test_collect_pro_follows_list_link_and_marks_rest(self):
-        # 一覧にリンクがある馬場適正(20)は実 href を辿って
-        # 取得し、リンクが無いマリア(19)は「未公開の見込み」
-        # として parse 失敗と区別して記録する
-        stub = _StubSession([
-            ("yoso_pro_opinion_detail.html"
-             "?race_id=202646113001&yosoka_id=20&rf=list",
-             PRO_DETAIL_HTML),
-            ("yoso_pro_opinion_detail.html",
-             PRO_DETAIL_LIST_LANDING_HTML),
-            ("yoso_pro_opinion_list.html", PRO_LIST_PAGE_HTML),
-            ("mark_list.html", PRO_MARK_LIST_HTML),
-        ])
-        collector = nk.DayCollector(stub, "2026-11-30",
-                                    Path("/tmp"), 0.0,
-                                    nk.ALL_MATERIALS)
-        collector._collect_pro("202646113001", "nar",
-                               "nar-2026-11-30-金沢-01", ROSTER)
-        pro = collector.store["nar"]["pro"]["202646113001"]
-        self.assertEqual(pro["baba"],
-                         {"1": 63.37, "2": 41.42, "3": 55.01})
-        self.assertEqual(pro["maria"], {})
-        maria_fail = [f for f in collector.failures
-                      if f["material"] == "pro-maria"]
-        self.assertEqual(len(maria_fail), 1)
-        self.assertIn("未公開の見込み", maria_fail[0]["reason"])
-        self.assertFalse(any(
-            f["material"] == "pro-baba"
-            for f in collector.failures))
-
     def test_merge_newspaper_keeps_old_columns_and_races(self):
         old = {
             "R1": {"columns": ["本紙", "CP予想"],
@@ -1516,40 +1413,6 @@ class Run4FixTests(unittest.TestCase):
         soup = BeautifulSoup(KYAKU_SP_HTML, "html.parser")
         self.assertEqual(nk._kyaku_styles(soup),
                          {"2": "先行", "1": "差し", "3": "差し"})
-
-    def test_href_inventory(self):
-        page = ('<a href="/race/shutuba.html">出馬表</a>'
-                '<a href="../yoso/yoso_pro_opinion_detail.html'
-                '?race_id=1&yosoka_id=19">マリア</a>'
-                '<a href="https://yoso.netkeiba.com/top/">予想</a>')
-        text = nk._href_inventory([page])
-        self.assertIn("anchors=3", text)
-        self.assertIn("detail_links=1", text)
-        self.assertIn("yoso_pro_opinion_detail", text)
-
-    def test_collect_pro_direct_url_first(self):
-        # 一覧に詳細リンクが無くても、yoso ホストの直接URLを
-        # 第一候補として試す（実走#1で地方マリアが取れた形式）
-        stub = _StubSession([
-            ("yoso.netkeiba.com/yoso/yoso_pro_opinion_detail"
-             ".html", PRO_DETAIL_HTML),
-            ("yoso_pro_opinion_detail.html",
-             PRO_DETAIL_LIST_LANDING_HTML),
-            ("yoso_pro_opinion_list.html", PRO_LIST_PAGE_HTML),
-            ("mark_list.html", PRO_MARK_LIST_HTML),
-        ])
-        collector = nk.DayCollector(stub, "2026-11-30",
-                                    Path("/tmp"), 0.0,
-                                    nk.ALL_MATERIALS)
-        collector._collect_pro("202646113001", "nar",
-                               "nar-2026-11-30-金沢-01", ROSTER)
-        pro = collector.store["nar"]["pro"]["202646113001"]
-        self.assertEqual(pro["maria"],
-                         {"1": 63.37, "2": 41.42, "3": 55.01})
-        detail_calls = [u for u in stub.calls
-                        if "yoso_pro_opinion_detail" in u]
-        self.assertTrue(detail_calls[0].startswith(
-            "https://yoso.netkeiba.com/yoso/"))
 
     def test_gate_cp_column_skipped_when_cp_unpublished(self):
         # 収集時に「CP予想は列にあるが印0件」と記録された

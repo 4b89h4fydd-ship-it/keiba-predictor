@@ -58,8 +58,10 @@ SIGNALS = ['nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
            'pace_c3_pct', 'pace_c4_pct', 'stretch', 'form_dev',
            'best_time', 'siblings_wr', 'course_jockey', 'course_trainer',
            'ha_overall', 'ha_sections', 'grade']
-#: Signals the v2 NAR model drops (measured no-contribution).
-NAR_DROP = ('maria', 'best_time', 'siblings_wr')
+#: Signals the v2 NAR model drops (measured no-contribution; baba
+#: removed 2026-12-01 by user order with its collection — the pro
+#: track-aptitude opinion is not collectable on the account).
+NAR_DROP = ('maria', 'baba', 'best_time', 'siblings_wr')
 #: NAR-only raw features appended after the signal percentiles
 #: (oddsfree-model run_model.NAR_FEATS).
 NAR_FEATS = ['rot_cat', 'venue_top3s', 'venue_avgfinpct', 'jock_top3r',

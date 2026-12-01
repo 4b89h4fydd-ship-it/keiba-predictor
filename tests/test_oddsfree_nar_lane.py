@@ -82,8 +82,8 @@ class OddsFreeNarLaneTest(unittest.TestCase):
     def test_feature_contract(self):
         X, names = lane.build_features(
             _record('x', '2026-11-29', [1, 2, 3], strong=1))
-        self.assertEqual(len(names), 46)
-        self.assertEqual(len(X[1]), 46)
+        self.assertEqual(len(names), 44)
+        self.assertEqual(len(X[1]), 44)
         banned = ('odds', 'pop', 'v5', 'market')
         hits = [n for n in names
                 if any(b in n.lower() for b in banned)]

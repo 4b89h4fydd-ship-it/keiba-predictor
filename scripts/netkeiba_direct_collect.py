@@ -18,7 +18,7 @@
     ログ）に残す。空の値を「取れた」ことにしない。
   * 出力形式は現行の保存形式と同一（netkeiba-forward の
     {jra,nar} 箱：speed-index / newspaper / pace-forecast /
-    pro-index / course-analysis / nk-judgements /
+    course-analysis / nk-judgements /
     stable-comments / odds / race-entries / horse-analysis
     の各 JSON と、会場別 part ファイル群、および日付直下の
     race-details/（持ちタイム・対戦表の元データ）と
@@ -1359,190 +1359,6 @@ def parse_oikiri(html: str) -> dict:
             if critic:
                 out[str(number)] = critic + (grade or "")
     return out
-
-
-# ------------------------------------------------------------------
-# プロ予想詳細（pro-index：マリア指数 / 馬場適正指数）
-# ------------------------------------------------------------------
-
-_PRO_VALUE_RE = re.compile(r"(\d{1,3}\.\d+)")
-
-
-def _pro_value_in(window: str):
-    """指数らしい値（小数つき・0〜100）を窓から1つ拾う。
-    整数（着順・人気・馬番）は拾わない。"""
-    for m in _PRO_VALUE_RE.finditer(window):
-        value = to_float(m.group(1))
-        if value is not None and 0 < value <= 100:
-            return value
-    return None
-
-
-def _href_inventory(pages: list) -> str:
-    """ページ群のリンク目録の要約（プロ予想の切り分け用）。
-
-    全アンカー数・yoso を含む href のサンプル・詳細リンクの
-    有無を短くまとめる。「一覧にリンクが本当に無い」のか
-    「探し方（パターン）が違う」のかを、失敗理由の記録だけ
-    で次回に判定できるようにするためのもの。
-    """
-    total = 0
-    yoso_hrefs: list[str] = []
-    detail = 0
-    for html in pages:
-        soup = BeautifulSoup(html, "html.parser")
-        for a in soup.find_all("a", href=True):
-            total += 1
-            href = a["href"]
-            if "yoso_pro_opinion_detail" in href:
-                detail += 1
-            if "yoso" in href and len(yoso_hrefs) < 5:
-                yoso_hrefs.append(href[:80])
-    return (f"anchors={total} detail_links={detail} "
-            f"yoso_hrefs={yoso_hrefs}")
-
-
-def parse_pro_opinion(html: str, roster: dict) -> dict | None:
-    """プロ予想詳細ページ → {馬番: 指数値}。
-
-    読み取りの正は見解欄の「[馬番]馬名：値」の一覧（収集cronの
-    定義）。ただし実走（2026-11-30）では地方のマリア（19）は
-    この形で読めたが馬場適正（20）は読めず、中央は両方とも
-    読めなかったため、段階的に緩める：
-      1. 厳密形（「N番 馬名：値」「[N]馬名：値」）
-      2. 近傍探索：「[N]」または馬名の出現位置から後方80字以内
-         にある最初の小数値（指数は小数つき・0〜100 の範囲）
-      3. 表形式：馬番セルまたは馬名セルを持つ行から、見出しに
-         「指数」を含む列、無ければ行内の唯一の小数セル
-    どの段でも取れない馬は欠けたままにする（作らない）。
-    """
-    soup = BeautifulSoup(html, "html.parser")
-    text = clean_text(soup.get_text(" ", strip=True))
-    out: dict = {}
-    # 1. 厳密形
-    for number, entry in roster.items():
-        name = (entry or {}).get("name") or ""
-        if not name:
-            continue
-        patterns = (
-            rf"{number}\s*番\s*{re.escape(name)}\s*[：:]\s*"
-            rf"(\d+(?:\.\d+)?)",
-            rf"{re.escape(name)}\s*[：:]\s*(\d+(?:\.\d+)?)",
-            rf"\[{number}\]\s*{re.escape(name)}\s*[：:]?\s*"
-            rf"(\d+(?:\.\d+)?)",
-        )
-        for pattern in patterns:
-            m = re.search(pattern, text)
-            if m:
-                value = to_float(m.group(1))
-                if value is not None:
-                    out[number] = value
-                break
-    # 2. 近傍探索（[馬番] または馬名の直後の窓）
-    for number, entry in roster.items():
-        if number in out:
-            continue
-        name = (entry or {}).get("name") or ""
-        starts: list[int] = []
-        bracket = text.find(f"[{number}]")
-        if bracket >= 0:
-            starts.append(bracket)
-        if name:
-            at = text.find(name)
-            if at >= 0:
-                starts.append(at)
-        for start in starts:
-            window = text[start:start + 80]
-            # 窓の途中で別の馬の項目が始まったら、そこから先の
-            # 数値はその馬のものとして扱い、拾わない。
-            cut = len(window)
-            m_next = re.search(r"\[\d{1,2}\]", window[1:])
-            if m_next:
-                cut = min(cut, m_next.start() + 1)
-            for other_no, other in roster.items():
-                if other_no == number:
-                    continue
-                other_name = (other or {}).get("name") or ""
-                if not other_name:
-                    continue
-                at = window.find(other_name, 1)
-                if at >= 0:
-                    cut = min(cut, at)
-            value = _pro_value_in(window[:cut])
-            if value is not None:
-                out[number] = value
-                break
-    if len(out) >= max(1, len(roster) // 2):
-        return out
-    # 3. 表形式
-    for table in soup.find_all("table"):
-        rows = table_rows(table)
-        if len(rows) < 3:
-            continue
-        header: list[str] = []
-        value_idx = None
-        for cells in rows[:3]:
-            texts = [clean_text(c.get_text(" ", strip=True))
-                     for c in cells]
-            if any("指数" in t for t in texts):
-                header = texts
-                value_idx = header_index(texts, "指数")
-                break
-        for cells in rows:
-            texts = [clean_text(c.get_text(" ", strip=True))
-                     for c in cells]
-            for number, entry in roster.items():
-                name = (entry or {}).get("name") or ""
-                if number in out:
-                    continue
-                hit = (name and any(name == t for t in texts)) \
-                    or (texts and texts[0] == str(number))
-                if not hit:
-                    continue
-                value = None
-                if value_idx is not None \
-                        and len(texts) > value_idx:
-                    value = _pro_value_in(texts[value_idx])
-                if value is None:
-                    decimals = [v for v in
-                                (_pro_value_in(t) for t in texts)
-                                if v is not None]
-                    if len(decimals) == 1:
-                        value = decimals[0]
-                if value is not None:
-                    out[number] = value
-    return out or None
-
-
-def _detail_link_ids(html: str) -> dict[str, list[str]]:
-    """ページ内のプロ予想詳細リンクを yosoka_id ごとに集める。
-
-    戻り値は {yosoka_id(文字列): [href, ...]}（重複なし・
-    出現順）。href のクエリは parse_qs で分解して yosoka_id
-    を照合する（パラメータの並び順や追加パラメータに依存
-    しない）。リンクの実形はログイン状態の一覧でしか見え
-    ないため、形を決め打ちせずここで吸収する。
-    """
-    from urllib.parse import parse_qs, urlsplit
-    found: dict[str, list[str]] = {}
-    soup = BeautifulSoup(html, "html.parser")
-    for a in soup.find_all("a", href=True):
-        href = a["href"]
-        if "yoso_pro_opinion_detail" not in href:
-            continue
-        try:
-            params = parse_qs(urlsplit(href).query)
-        except ValueError:
-            params = {}
-        ids = [str(v) for v in params.get("yosoka_id") or []]
-        if not ids:
-            m = re.search(r"yosoka_id=(\d+)", href)
-            ids = [m.group(1)] if m else []
-        for yid in ids:
-            bucket = found.setdefault(yid, [])
-            if href not in bucket:
-                bucket.append(href)
-    return found
 
 
 # ------------------------------------------------------------------
@@ -3418,7 +3234,7 @@ def parse_horse_analysis_api(api_root: dict, roster: dict,
 # 収集オーケストレーション
 # ------------------------------------------------------------------
 
-ALL_MATERIALS = ("speed", "newspaper", "pace", "pro", "course",
+ALL_MATERIALS = ("speed", "newspaper", "pace", "course",
                  "odds", "judgements", "comments", "analysis",
                  "details", "profiles")
 
@@ -3521,7 +3337,7 @@ class DayCollector:
         # circuit -> material -> {race_id: entry}
         self.store: dict[str, dict[str, dict]] = {
             c: {m: {} for m in
-                ("entries", "speed", "newspaper", "pace", "pro",
+                ("entries", "speed", "newspaper", "pace",
                  "course", "odds", "judgements", "comments",
                  "analysis")}
             for c in ("jra", "nar")}
@@ -3701,8 +3517,6 @@ class DayCollector:
                 race_id, circuit, aq_id, html, roster)),
             ("pace", lambda: self._collect_pace(
                 race_id, circuit, aq_id, roster, html)),
-            ("pro", lambda: self._collect_pro(
-                race_id, circuit, aq_id, roster)),
             ("course", lambda: self._collect_course(
                 race_id, circuit, aq_id, track, meta)),
             ("odds", lambda: self._collect_odds(
@@ -4007,188 +3821,6 @@ class DayCollector:
             self.store[circuit]["pace"][race_id] = best
             return
         self.fail(circuit, race_id, aq_id, "pace", last_error)
-
-    def _pro_list_pages(self, race_id, pc):
-        """プロ予想の一覧ページ群を取得する。
-
-        戻り値は [(ページURL, html)]（取得できたものだけ）。
-        mark_list.html は公開ページで予想ページへの入口、
-        yoso_pro_opinion_list.html がプロ予想一覧（ログイン
-        状態でのみ実体が返る）。mark_list から opinion_list
-        へのリンクも辿る。実走#3 では、詳細URLへの直接
-        アクセスが一覧ページの内容を返した（詳細が無い
-        レースではサーバ側が一覧を返す）。そのため詳細の
-        実リンクは一覧側から抜くのが正道。
-        """
-        from urllib.parse import urljoin
-        pages: list[tuple[str, str]] = []
-        seen: set = set()
-        queue = [
-            f"https://{pc}/yoso/mark_list.html?race_id={race_id}",
-            f"https://{pc}/yoso/yoso_pro_opinion_list.html"
-            f"?race_id={race_id}",
-        ]
-        idx = 0
-        while idx < len(queue):
-            url = queue[idx]
-            idx += 1
-            if url in seen:
-                continue
-            seen.add(url)
-            try:
-                html = self.get(url)
-            except CollectError:
-                continue
-            pages.append((url, html))
-            soup = BeautifulSoup(html, "html.parser")
-            for a in soup.find_all("a", href=True):
-                if "yoso_pro_opinion_list" in a["href"]:
-                    nxt = urljoin(url, a["href"])
-                    if nxt not in seen:
-                        queue.append(nxt)
-                    break
-        return pages
-
-    def _collect_pro(self, race_id, circuit, aq_id, roster):
-        pc = PC_HOST[circuit]
-        sp = SP_HOST[circuit]
-        # 一覧ページ群から詳細リンクを yosoka_id ごとに抜く
-        # （追加パラメータ込みの実 href をそのまま辿る）。
-        from urllib.parse import urljoin
-        links_by_id: dict[str, list[str]] = {}
-        list_pages = self._pro_list_pages(race_id, pc)
-        for page_url, html in list_pages:
-            for yid, hrefs in _detail_link_ids(html).items():
-                bucket = links_by_id.setdefault(yid, [])
-                for href in hrefs:
-                    full = urljoin(page_url, href)
-                    if full not in bucket:
-                        bucket.append(full)
-        # 一覧ページのリンク目録（「リンクが無い」のか
-        # 「探し方が違う」のかを次回実走で切り分けるための
-        # 記録。失敗理由にだけ付ける）。
-        inventory = _href_inventory(
-            [html for _u, html in list_pages])
-        collected: dict[str, dict] = {}
-        publication: dict[str, str] = {}
-        for yosoka_id, key in ((19, "maria"), (20, "baba")):
-            values = None
-            last_facts = ""
-            last_final = ""
-            landed_list = False
-            # 詳細URLの候補は直接URLを先頭に置く：一覧ページは
-            # JS描画で静的HTMLに詳細リンクのアンカーが無く
-            # （実走#4で確認）、一覧経由だけでは永遠に辿れない。
-            # 実走#1 で地方マリアが取れたのは yoso ホストの
-            # 直接URL形式（mark_list ページの JS が組み立てる
-            # ../yoso/yoso_pro_opinion_detail.html と同じ）。
-            candidates: list[str] = []
-            for direct in (
-                    f"https://yoso.netkeiba.com/yoso/"
-                    f"yoso_pro_opinion_detail.html"
-                    f"?race_id={race_id}&yosoka_id={yosoka_id}",
-                    f"https://{pc}/yoso/"
-                    f"yoso_pro_opinion_detail.html"
-                    f"?race_id={race_id}&yosoka_id={yosoka_id}",
-            ):
-                if direct not in candidates:
-                    candidates.append(direct)
-            if circuit == "nar":
-                # 地方SP版の詳細URLは実在する（未ログインでは
-                # プレミアム案内に転送される＝経路自体はある。
-                # 中央SP版は404のため地方だけ候補に足す）。
-                sp_direct = (f"https://{sp}/yoso/"
-                             f"yoso_pro_opinion_detail.html"
-                             f"?race_id={race_id}"
-                             f"&yosoka_id={yosoka_id}")
-                if sp_direct not in candidates:
-                    candidates.append(sp_direct)
-            for href in links_by_id.get(str(yosoka_id)) or []:
-                if href not in candidates:
-                    candidates.append(href)
-            direct = candidates[0]
-            tried: set = set()
-            idx = 0
-            while idx < len(candidates):
-                url = candidates[idx]
-                idx += 1
-                if url in tried:
-                    continue
-                tried.add(url)
-                try:
-                    html, final_url = self.get_full(url)
-                except CollectError as exc:
-                    last_facts = str(exc)
-                    continue
-                last_final = final_url
-                facts = page_facts(html)
-                last_facts = facts_str(facts)
-                title = facts.get("title") or ""
-                if "一覧" in title or facts.get("guideLike"):
-                    # 詳細ではなく一覧/案内が返った。その応答
-                    # 自体から詳細リンクを拾って候補に足す
-                    # （一覧の数字を詳細と誤読しないよう、
-                    # このページはパースしない）。
-                    landed_list = True
-                    for href in _detail_link_ids(html).get(
-                            str(yosoka_id), []):
-                        full = urljoin(final_url, href)
-                        if full not in tried \
-                                and full not in candidates:
-                            candidates.append(full)
-                    continue
-                try:
-                    values = parse_pro_opinion(html, roster)
-                except Exception:  # noqa: BLE001 - 失敗として記録
-                    values = None
-                if values:
-                    break
-            if values:
-                collected[key] = values
-                publication[key] = "published"
-                continue
-            if str(yosoka_id) not in links_by_id and landed_list:
-                publication[key] = "unpublished"
-                # 一覧のどこにも詳細リンクが無く、直接URLも
-                # 一覧に落ちた＝その予想家の見解がまだ出て
-                # いない状態。パース失敗と区別して記録する。
-                found_ids = ",".join(sorted(
-                    links_by_id.keys(), key=lambda s: int(s))) \
-                    or "なし"
-                detail = (f"未公開の見込み: pro {key}"
-                          f"（一覧に yosoka_id={yosoka_id} の"
-                          f"詳細リンクなし。一覧で見つかった"
-                          f"詳細リンクの id: {found_ids}）"
-                          f" [{last_facts}]")
-                if last_final:
-                    detail += f" final={last_final[:150]}"
-                detail += f" [links: {inventory}]"
-            else:
-                detail = f"parse empty: pro {key} [{last_facts}]"
-                publication[key] = "collection_failed"
-                detail += f" [links: {inventory}]"
-                if last_final:
-                    detail += f" final={last_final[:150]}"
-                if landed_list:
-                    detail += (" （詳細が開けず一覧/案内へ"
-                               "転送された）")
-                try:
-                    names = [e.get("name") for e in
-                             list(roster.values())[:2] if e]
-                    html = self.get(direct)
-                    snippets = context_snippets(
-                        html, names + ["指数", "適正", "マリア"])
-                    if snippets:
-                        detail += (" [context: "
-                                   + " // ".join(snippets) + "]")
-                except CollectError:
-                    pass
-            self.fail(circuit, race_id, aq_id, f"pro-{key}",
-                      detail[:700])
-        self.store[circuit]["pro"][race_id] = {
-            "maria": collected.get("maria", {}),
-            "baba": collected.get("baba", {}),
-            "publication": publication}
 
     def _collect_course(self, race_id, circuit, aq_id, track, meta):
         surface = meta.get("surface")
@@ -4813,16 +4445,6 @@ def _merge_race_entry(material: str, old, new):
             "horses_extra": _merge_horses(
                 old.get("horses_extra"), new.get("horses_extra")),
         }
-    if material == "pro":
-        out = {}
-        for key in ("maria", "baba"):
-            merged = dict(old.get(key) or {})
-            merged.update(new.get(key) or {})
-            out[key] = merged
-        out["publication"] = {
-            **(old.get("publication") or {}),
-            **(new.get("publication") or {})}
-        return out
     if material == "course":
         # レース単位の集計表：今回セクションが取れていれば
         # 今回分、無ければ既存を保持する
@@ -4893,7 +4515,6 @@ _PART_SPECS = (
     ("newspaper", "newspaper-part-", "newspaper_marks_per_horse"),
     ("pace", "pace-part-", "pace forecast"),
     ("odds", "odds-part-", "odds forecast"),
-    ("pro", "pro-part-", "pro index"),
     ("course", "course-part-", "course analysis"),
     ("analysis", "analysis-part-", "horse analysis"),
 )
@@ -4999,9 +4620,6 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
                     for h in (r.get("horses_extra") or {}).values()
                     if h.get("style_class") is not None)},
             "races": races})
-    if "pro" in self.materials:
-        _atomic_write(box / "pro-index.json",
-                      merged("pro", "pro-index.json"))
     if "odds" in self.materials:
         races = merged("odds", "odds.json")
         has_actual = any(
@@ -5091,7 +4709,7 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
         status["newspaperCp"] = cp_records
     for key, fname in (("entries", "race-entries"),
                        ("speed", "speed"), ("newspaper", "newspaper"),
-                       ("pace", "pace"), ("pro", "pro"),
+                       ("pace", "pace"),
                        ("course", "course"), ("odds", "odds"),
                        ("judgements", "judgements"),
                        ("comments", "comments"),
@@ -5103,10 +4721,7 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
         for r in races.values():
             if not isinstance(r, dict):
                 continue
-            if key == "pro":
-                horses += len(set((r.get("maria") or {}).keys())
-                              | set((r.get("baba") or {}).keys()))
-            elif key == "course":
+            if key == "course":
                 horses += 0  # コース分析はレース単位の材料
             else:
                 horses += len(r.get("horses")
@@ -5168,7 +4783,6 @@ _GATE_MATERIALS = (
     ("speed", "speed-index.json", "present"),
     ("newspaper", "newspaper.json", "marks-dict"),
     ("pace", "pace-forecast.json", "pace-c3"),
-    ("baba", "pro-index.json", "pro-baba"),
     ("judgements", "nk-judgements.json", "formdev"),
     ("comments", "stable-comments.json", "comments"),
     ("analysis", "horse-analysis.json", "analysis"),
@@ -5196,13 +4810,6 @@ def _gate_values(material: str, entry) -> set | None:
             if isinstance(group, list):
                 out.update(str(n) for n in group)
         return out
-    if material == "baba":
-        publication = entry.get("publication")
-        if isinstance(publication, dict) \
-                and publication.get("baba") == "unpublished":
-            return None
-        return {str(n) for n, v in (entry.get("baba") or {}).items()
-                if _is_num(v)}
     if material == "judgements":
         return {n for n, h in (entry.get("horses") or {}).items()
                 if isinstance(h, dict)
@@ -5540,7 +5147,7 @@ def main() -> int:
         "collector": "netkeiba_direct_collect",
         "failures": collector.failures})
 
-    gate_materials = {{"pro": "baba"}.get(m, m) for m in materials}
+    gate_materials = set(materials)
     failures = run_gate(args.date, day_dir, collector.targets,
                         args.threshold, gate_materials)
     for failure in failures:
