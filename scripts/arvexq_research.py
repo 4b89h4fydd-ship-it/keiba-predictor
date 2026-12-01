@@ -226,6 +226,7 @@ def score_variant(preds, market, rnd):
     res_m = minimize(lambda bb: -sum(math.log(max(blend(r["p"], r["m"], 0.0, bb[0]).get(r["winner"], 1e-12), 1e-12)) for r in rows),
                      [1.0], method="Nelder-Mead")
     ll_mkt = res_m.fun / len(rows)
+    out["_ab"] = [float(a), float(b)]
     out["model_weight"] = round(float(a), 3)
     out["market_weight"] = round(float(b), 3)
     out["gain_vs_market"] = round(ll_mkt - ll_blend, 4)
@@ -306,6 +307,22 @@ def main(argv=None):
             print(seg, v["name"], json.dumps(seg_out["variants"][v["name"]], ensure_ascii=False)[:300], flush=True)
         board["segments"][seg] = seg_out
     os.makedirs(OUT, exist_ok=True)
+    # The app's bets page blends with the production-equivalent variant's
+    # weights (api-static/blend.json), refreshed with every run.
+    blend_out = {"version": "arvexq-blend-v1", "generatedAt": board["generatedAt"],
+                 "note": "q ∝ p_model^a · p_market^b from the nightly research (baseline variant)",
+                 "segments": {}}
+    for seg, s_ in board["segments"].items():
+        base = s_["variants"].get("baseline(本番相当)") or {}
+        ab = base.pop("_ab", None)
+        for v in s_["variants"].values():
+            v.pop("_ab", None)
+        if ab and base.get("market_races", 0) >= 50:
+            blend_out["segments"][seg] = {"a": round(ab[0], 4), "b": round(ab[1], 4),
+                                          "races": base["market_races"]}
+    if blend_out["segments"]:
+        path = os.path.join(ROOT, "arvexq", "ui", "static", "api-static", "blend.json")
+        json.dump(blend_out, open(path, "w"), ensure_ascii=False, indent=1)
     json.dump(board, open(os.path.join(OUT, "leaderboard.json"), "w"), ensure_ascii=False, indent=1)
     lines = [f"# 予想エンジン自動実験の成績表（{board['generatedAt']}）", "",
              "モデルの比重＝オッズと混ぜたときのモデルの重み（0ならオッズ以上の情報なし）。改善幅＝オッズ単独より何だけ予測が良くなったか（大きいほど良い）。", ""]
