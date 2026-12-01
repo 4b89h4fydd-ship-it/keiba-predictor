@@ -48,8 +48,8 @@
    "horses": 0
   },
   "analysis": {
-   "races": 0,
-   "horses": 0
+   "races": 2,
+   "horses": 22
   },
   "details": {
    "races": 2,
@@ -62,26 +62,7 @@
    "horsesWithSireDam": 22
   }
  },
- "failures": [
-  {
-   "date": "2026-11-30",
-   "circuit": "nar",
-   "raceId": "202646113001",
-   "arvexqRaceId": "nar-2026-11-30-金沢-01",
-   "material": "analysis",
-   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10 [shell assets: src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/jquery-1.12.4.min.js src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/route.min.js src:https://cdnv2.netkeiba.com/img.bbs.sp//common/js/bbs.action.utf8.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.colorbox.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.cookie.js src:https://cdnv2.netkeiba.com/img.regist.sp//common/js/monthly_good] [probe: browser-headers status=200 bytes=10272 shell=True final=https://nar.sp.netkeiba.com/modal/horse.html?race_id=202646113001&horse_id=2022101205]",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-11-30",
-   "circuit": "nar",
-   "raceId": "202644113012",
-   "arvexqRaceId": "nar-2026-11-30-大井-12",
-   "material": "analysis",
-   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10,11,12 [shell assets: src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/jquery-1.12.4.min.js src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/route.min.js src:https://cdnv2.netkeiba.com/img.bbs.sp//common/js/bbs.action.utf8.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.colorbox.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.cookie.js src:https://cdnv2.netkeiba.com/img.regist.sp//common/js/monthly_good] [probe: browser-headers status=200 bytes=10280 shell=True final=https://nar.sp.netkeiba.com/modal/horse.html?race_id=202644113012&horse_id=2022104982]",
-   "source": "netkeiba_direct_collect"
-  }
- ],
+ "failures": [],
  "newspaperCp": {
   "202646113001": {
    "listed": true,

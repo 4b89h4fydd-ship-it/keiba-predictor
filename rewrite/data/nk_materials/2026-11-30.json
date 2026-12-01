@@ -2,7 +2,7 @@
  "version": "nk-materials-v14",
  "date": "2026-11-30",
  "source": "netkeiba-forward-collection",
- "generatedAt": "2026-12-01T19:00:16+09:00",
+ "generatedAt": "2026-12-01T19:06:11+09:00",
  "fieldCoverage": {
   "horses": 40,
   "speed": 33,
@@ -23,7 +23,7 @@
   "oddsDrift": 40,
   "oddsWpGap": 18,
   "oddsForecast": 22,
-  "horseAnalysis": 0,
+  "horseAnalysis": 40,
   "grade": 16,
   "commentText": 0,
   "stableComment": 0,
@@ -47,7 +47,6 @@
   "firstCorner",
   "nkAiScore",
   "oddsForecast",
-  "horseAnalysis",
   "commentText",
   "stableComment",
   "pressRating",
@@ -66,7 +65,6 @@
   "stretch",
   "firstCorner",
   "oddsForecast",
-  "horseAnalysis",
   "commentText",
   "pressRating",
   "courseJockey",
@@ -153,7 +151,17 @@
       "placeHigh": 3.7
      },
      "grade": "B",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "A",
+      "sections": {
+       "コース": "○",
+       "距離": "○",
+       "産駒": "△",
+       "ローテ": "○",
+       "枠順": "○",
+       "その他": "○"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -240,7 +248,17 @@
       "placeHigh": 2.2
      },
      "grade": "B",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "A",
+      "sections": {
+       "コース": "○",
+       "距離": "○",
+       "産駒": "○",
+       "ローテ": "○",
+       "枠順": "○",
+       "その他": "◎"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -327,7 +345,17 @@
       "placeHigh": 1.8
      },
      "grade": "C",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "A",
+      "sections": {
+       "コース": "◎",
+       "距離": "○",
+       "産駒": "○",
+       "ローテ": "◎",
+       "枠順": "◎",
+       "その他": "◎"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -414,7 +442,17 @@
       "placeHigh": 7.2
      },
      "grade": "B",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "A",
+      "sections": {
+       "コース": "○",
+       "距離": "○",
+       "産駒": "○",
+       "ローテ": "○",
+       "枠順": "△",
+       "その他": "○"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -493,7 +531,17 @@
       "placeHigh": 6.9
      },
      "grade": "B",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "B",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "○",
+       "枠順": "○",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -572,7 +620,17 @@
       "placeHigh": 49.9
      },
      "grade": "B",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "△",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -659,7 +717,17 @@
       "placeHigh": 6.6
      },
      "grade": "C",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "○",
+       "距離": "○",
+       "産駒": "△",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -746,7 +814,17 @@
       "placeHigh": 2.1
      },
      "grade": "B",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "B",
+      "sections": {
+       "コース": "○",
+       "距離": "○",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "○"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -831,7 +909,17 @@
       "placeHigh": 9.1
      },
      "grade": "B",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "B",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "○",
+       "枠順": "○",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -910,7 +998,17 @@
       "placeHigh": 4.3
      },
      "grade": "B",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "A",
+      "sections": {
+       "コース": "○",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "○",
+       "その他": "○"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -989,7 +1087,17 @@
       "placeHigh": 39.6
      },
      "grade": "D",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "○",
+       "距離": "△",
+       "産駒": "△",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -1074,7 +1182,17 @@
       "placeHigh": 3.8
      },
      "grade": "C",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "B",
+      "sections": {
+       "コース": "○",
+       "距離": "○",
+       "産駒": "△",
+       "ローテ": "△",
+       "枠順": "○",
+       "その他": "○"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -1161,7 +1279,17 @@
       "placeHigh": 8.3
      },
      "grade": "C",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "B",
+      "sections": {
+       "コース": "○",
+       "距離": "○",
+       "産駒": "△",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "○"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -1246,7 +1374,17 @@
       "placeHigh": 25.5
      },
      "grade": "C",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "B",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "○",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -1330,7 +1468,17 @@
       "placeLow": 19.5,
       "placeHigh": 30.0
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "△",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "grade": null,
      "comment_text": null,
@@ -1416,7 +1564,17 @@
       "placeHigh": 28.1
      },
      "grade": "C",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -1495,7 +1653,17 @@
       "placeHigh": 11.5
      },
      "grade": "C",
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "△",
+       "ローテ": "○",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "comment_text": null,
      "stableComment": null,
@@ -1579,7 +1747,17 @@
       "placeLow": 81.2,
       "placeHigh": 125.1
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "grade": null,
      "comment_text": null,
@@ -1973,7 +2151,17 @@
       "placeHigh": null,
       "forecastWin": 8.6
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "B",
+      "sections": {
+       "コース": "○",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -2064,7 +2252,17 @@
       "placeHigh": null,
       "forecastWin": 2.7
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "A",
+      "sections": {
+       "コース": "○",
+       "距離": "○",
+       "産駒": "○",
+       "ローテ": "○",
+       "枠順": "○",
+       "その他": "○"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -2153,7 +2351,17 @@
       "placeHigh": null,
       "forecastWin": 6.1
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "A",
+      "sections": {
+       "コース": "○",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "○",
+       "枠順": "○",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -2242,7 +2450,17 @@
       "placeHigh": null,
       "forecastWin": 17.8
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "B",
+      "sections": {
+       "コース": "○",
+       "距離": "△",
+       "産駒": "△",
+       "ローテ": "○",
+       "枠順": "○",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -2326,7 +2544,17 @@
       "placeHigh": null,
       "forecastWin": 6.6
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "○",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -2415,7 +2643,17 @@
       "placeHigh": null,
       "forecastWin": 21.1
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -2506,7 +2744,17 @@
       "placeHigh": null,
       "forecastWin": 18.5
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "△",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -2597,7 +2845,17 @@
       "placeHigh": null,
       "forecastWin": 31.3
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "A",
+      "sections": {
+       "コース": "○",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "○",
+       "枠順": "○",
+       "その他": "○"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -2685,7 +2943,17 @@
       "placeHigh": null,
       "forecastWin": 55.1
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "B",
+      "sections": {
+       "コース": "○",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -2775,7 +3043,17 @@
       "placeHigh": null,
       "forecastWin": 4.3
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "A",
+      "sections": {
+       "コース": "○",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "○",
+       "その他": "○"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -2863,7 +3141,15 @@
       "placeHigh": null,
       "forecastWin": 723.1
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "距離": "△",
+       "産駒": "△",
+       "ローテ": "△",
+       "枠順": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -2949,7 +3235,17 @@
       "placeHigh": null,
       "forecastWin": 345.4
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -3243,7 +3539,13 @@
       "placeHigh": null,
       "forecastWin": 42.2
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "産駒": "○",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -3333,7 +3635,17 @@
       "placeHigh": null,
       "forecastWin": 7.6
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "A",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -3424,7 +3736,16 @@
       "placeHigh": null,
       "forecastWin": 40.7
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -3509,7 +3830,17 @@
       "placeHigh": null,
       "forecastWin": 1.9
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "B",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -3597,7 +3928,17 @@
       "placeHigh": null,
       "forecastWin": 9.9
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "A",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "○",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -3687,7 +4028,16 @@
       "placeHigh": null,
       "forecastWin": 13.4
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -3775,7 +4125,17 @@
       "placeHigh": null,
       "forecastWin": 48.6
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "B",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "○",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -3866,7 +4226,17 @@
       "placeHigh": null,
       "forecastWin": 24.0
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "C",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -3954,7 +4324,17 @@
       "placeHigh": null,
       "forecastWin": 48.3
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "B",
+      "sections": {
+       "コース": "△",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "△",
+       "その他": "△"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
@@ -4046,7 +4426,17 @@
       "placeHigh": null,
       "forecastWin": 3.7
      },
-     "horseAnalysis": null,
+     "horseAnalysis": {
+      "overall": "A",
+      "sections": {
+       "コース": "○",
+       "距離": "△",
+       "産駒": "○",
+       "ローテ": "△",
+       "枠順": "○",
+       "その他": "○"
+      }
+     },
      "coursePersons": null,
      "nkFormDev": null,
      "nkAiScore": null,
