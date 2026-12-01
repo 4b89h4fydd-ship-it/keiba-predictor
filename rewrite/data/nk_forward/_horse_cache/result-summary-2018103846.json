@@ -1,0 +1,140 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018103846",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2022/09/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "剛勇賞(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "烈火賞(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "閃光賞(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "颯爽賞(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "青玉賞(C1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/31",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "閃光賞(C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "久遠賞(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2021/12/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "寒雷賞(C2)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2021/11/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "爆雷賞(C2)",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2021/10/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "秋雷賞(C2)",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2021/09/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シュテルン賞(3歳)",
+    "finish": "3",
+    "prize": 40.0
+   },
+   {
+    "date": "2021/08/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ソレイユルヴァン賞(3歳)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2021/07/29",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "モルゲンロート賞(3歳)",
+    "finish": "3",
+    "prize": 24.0
+   },
+   {
+    "date": "2021/07/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "エクレール賞(3歳)",
+    "finish": "1",
+    "prize": 120.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/09/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/12/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/08/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/07/07",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

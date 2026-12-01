@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019107019",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/02",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "アザレア賞(1勝クラス)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/21",
+    "venue": "2中山8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/12",
+    "venue": "1阪神9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/04/02",
+  "graded": [],
+  "win_races": []
+ }
+}

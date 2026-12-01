@@ -1,0 +1,512 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010102484",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2015/11/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー24組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー40組",
+    "finish": "5",
+    "prize": 0.3
+   },
+   {
+    "date": "2015/10/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー28組",
+    "finish": "4",
+    "prize": 0.6
+   },
+   {
+    "date": "2015/10/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー39組",
+    "finish": "5",
+    "prize": 0.3
+   },
+   {
+    "date": "2015/10/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー24組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー19組",
+    "finish": "5",
+    "prize": 0.4
+   },
+   {
+    "date": "2015/09/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー11組",
+    "finish": "3",
+    "prize": 1.1
+   },
+   {
+    "date": "2015/08/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー11組",
+    "finish": "4",
+    "prize": 0.6
+   },
+   {
+    "date": "2015/08/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー11組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "チャレンジシリーズ(C2)",
+    "finish": "2",
+    "prize": 2.8
+   },
+   {
+    "date": "2015/07/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー25組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー18組",
+    "finish": "1",
+    "prize": 12.0
+   },
+   {
+    "date": "2015/07/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー17組",
+    "finish": "4",
+    "prize": 0.6
+   },
+   {
+    "date": "2015/06/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー18組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/06/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー17組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー16組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー16組",
+    "finish": "5",
+    "prize": 0.3
+   },
+   {
+    "date": "2015/04/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "チャレンジシリーズ(C2)",
+    "finish": "5",
+    "prize": 0.3
+   },
+   {
+    "date": "2015/04/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー34組",
+    "finish": "3",
+    "prize": 1.0
+   },
+   {
+    "date": "2015/04/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー18組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/03/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー27組",
+    "finish": "1",
+    "prize": 11.0
+   },
+   {
+    "date": "2015/03/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー38組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/02/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー24組",
+    "finish": "5",
+    "prize": 0.3
+   },
+   {
+    "date": "2015/02/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー21組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー37組",
+    "finish": "3",
+    "prize": 1.0
+   },
+   {
+    "date": "2015/01/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー33組",
+    "finish": "3",
+    "prize": 1.0
+   },
+   {
+    "date": "2015/01/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー24組",
+    "finish": "5",
+    "prize": 0.3
+   },
+   {
+    "date": "2014/12/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー26組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー38組",
+    "finish": "2",
+    "prize": 2.5
+   },
+   {
+    "date": "2014/11/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー27組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー33組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー26組",
+    "finish": "2",
+    "prize": 2.5
+   },
+   {
+    "date": "2014/11/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー36組",
+    "finish": "4",
+    "prize": 0.6
+   },
+   {
+    "date": "2014/10/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー25組",
+    "finish": "5",
+    "prize": 0.3
+   },
+   {
+    "date": "2014/10/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー24組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー25組",
+    "finish": "2",
+    "prize": 2.5
+   },
+   {
+    "date": "2014/09/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー10組",
+    "finish": "1",
+    "prize": 11.0
+   },
+   {
+    "date": "2014/08/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー11組",
+    "finish": "4",
+    "prize": 0.6
+   },
+   {
+    "date": "2014/08/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C14組特選",
+    "finish": "4",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "オッズパーク杯",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C13組特選",
+    "finish": "2",
+    "prize": 2.8
+   },
+   {
+    "date": "2014/06/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C14組特選",
+    "finish": "3",
+    "prize": 1.4
+   },
+   {
+    "date": "2014/05/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C12・C15",
+    "finish": "3",
+    "prize": 1.3
+   },
+   {
+    "date": "2014/05/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C17組",
+    "finish": "4",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C15組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C16組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "マックル賞",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "好きです、笠松けいば",
+    "finish": "3",
+    "prize": 1.3
+   },
+   {
+    "date": "2014/02/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラC16組",
+    "finish": "2",
+    "prize": 2.4
+   },
+   {
+    "date": "2014/02/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラC17組",
+    "finish": "2",
+    "prize": 2.4
+   },
+   {
+    "date": "2014/01/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラC20組",
+    "finish": "2",
+    "prize": 2.4
+   },
+   {
+    "date": "2014/01/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "大畑雅章騎手1000",
+    "finish": "2",
+    "prize": 2.4
+   },
+   {
+    "date": "2014/01/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラC18組",
+    "finish": "4",
+    "prize": 0.6
+   },
+   {
+    "date": "2013/12/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "岸本政夫記念",
+    "finish": "3",
+    "prize": 0.9
+   },
+   {
+    "date": "2013/12/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラC16組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/11/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "渡&えり子ウエディン",
+    "finish": "1",
+    "prize": 13.0
+   },
+   {
+    "date": "2013/11/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラC17組",
+    "finish": "2",
+    "prize": 2.4
+   },
+   {
+    "date": "2013/09/28",
+    "venue": "4中山8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/17",
+    "venue": "2新潟7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/06/30",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2015/11/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/07/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/03/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/09/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/11/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

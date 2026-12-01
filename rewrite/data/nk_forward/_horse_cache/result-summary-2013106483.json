@@ -1,0 +1,103 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013106483",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2016/07/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー5(3歳)",
+    "finish": "5",
+    "prize": 0.8
+   },
+   {
+    "date": "2016/07/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3B二走ー4(3歳二走)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー6(3歳)",
+    "finish": "3",
+    "prize": 1.8
+   },
+   {
+    "date": "2016/07/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "スナックモンタナ十周(3歳二走)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー8(3歳)",
+    "finish": "4",
+    "prize": 1.4
+   },
+   {
+    "date": "2016/06/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 二走4(3歳二走)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー9(3歳)",
+    "finish": "2",
+    "prize": 4.0
+   },
+   {
+    "date": "2016/06/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3B二走ー5(3歳二走)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー8(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー8(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/23",
+    "venue": "1福島5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/07/31",
+  "graded": [],
+  "win_races": []
+ }
+}

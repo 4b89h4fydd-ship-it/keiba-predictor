@@ -1,0 +1,136 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012103556",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2015/09/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/28",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2015/07/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2015/06/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2015/05/28",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "4",
+    "prize": 2.4
+   },
+   {
+    "date": "2015/04/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "4",
+    "prize": 2.4
+   },
+   {
+    "date": "2015/03/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 160万",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/02/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 145万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 20万",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2014/12/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2015/09/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/06/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/01/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

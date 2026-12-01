@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024103362",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "千葉天馬誕生日記念(2歳)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/11/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "競走馬の写真家ウオッ(2歳)",
+    "finish": "3",
+    "prize": 10.8
+   },
+   {
+    "date": "2026/10/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "うらかわ優駿ビレッジ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "道産牛肉食べて元気に(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/07/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2026/06/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "3",
+    "prize": 52.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/28",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

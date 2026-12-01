@@ -1,0 +1,53 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011103195",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2013/07/21",
+    "venue": "2函館6",
+    "circuit": "JRA",
+    "race_name": "函館2歳S(GIII)",
+    "finish": "2",
+    "prize": 1216.2
+   },
+   {
+    "date": "2013/07/06",
+    "venue": "2函館1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2013/06/22",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2013/07/21",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "函館2歳S",
+    "grade": "G3",
+    "prize": 1216.2,
+    "date": "2013/07/21",
+    "race_name": "函館2歳S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2013/07/06",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

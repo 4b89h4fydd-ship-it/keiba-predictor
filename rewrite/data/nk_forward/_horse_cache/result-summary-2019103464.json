@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019103464",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2021/08/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2021/07/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2021/07/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "3",
+    "prize": 42.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/08/12",
+  "graded": [],
+  "win_races": []
+ }
+}

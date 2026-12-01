@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106118",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/08/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "有鐘絶望ちゃんデビュ(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 7",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "帝統くんお誕生日おめ(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 7",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2026/06/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "たいち&ももかハッピ(3歳7)",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2026/05/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 6",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 6",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/08/18",
+  "graded": [],
+  "win_races": []
+ }
+}

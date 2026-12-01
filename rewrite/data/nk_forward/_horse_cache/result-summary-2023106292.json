@@ -1,0 +1,199 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106292",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー17組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー17組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー16組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "4",
+    "prize": 7.5
+   },
+   {
+    "date": "2026/05/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "UMATENA賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2026/05/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "よーらいさん来場記念(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "パッカルくんのおとし(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "川上峡特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀にじゅうまる賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "パッカルくんのおとし(3歳)",
+    "finish": "4",
+    "prize": 5.4
+   },
+   {
+    "date": "2026/02/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "2",
+    "prize": 14.4
+   },
+   {
+    "date": "2026/02/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "4",
+    "prize": 5.4
+   },
+   {
+    "date": "2026/01/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "5",
+    "prize": 3.6
+   },
+   {
+    "date": "2026/01/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "3",
+    "prize": 8.1
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー4組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ウマ娘×ゾンビランド(2歳)",
+    "finish": "5",
+    "prize": 4.8
+   },
+   {
+    "date": "2025/11/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー4組",
+    "finish": "2",
+    "prize": 19.2
+   },
+   {
+    "date": "2025/11/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー4組",
+    "finish": "4",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/10/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "鳥栖観光コンベンショ(2歳)",
+    "finish": "3",
+    "prize": 10.8
+   },
+   {
+    "date": "2025/09/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー6組",
+    "finish": "2",
+    "prize": 19.2
+   },
+   {
+    "date": "2025/09/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ホープフルデビュー2(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/09/21",
+  "graded": [],
+  "win_races": []
+ }
+}

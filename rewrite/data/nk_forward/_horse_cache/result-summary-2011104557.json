@@ -1,0 +1,213 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011104557",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2017/09/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "千葉ダートマイル(OP)(3上)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/18",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "函館スプリントS(GIII)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/26",
+    "venue": "2中京6",
+    "circuit": "JRA",
+    "race_name": "高松宮記念(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/04",
+    "venue": "2中山3",
+    "circuit": "JRA",
+    "race_name": "夕刊フジオーシャンS(GIII)",
+    "finish": "3",
+    "prize": 1008.1
+   },
+   {
+    "date": "2017/01/21",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "カーバンクルS(OP)",
+    "finish": "4",
+    "prize": 350.0
+   },
+   {
+    "date": "2016/11/27",
+    "venue": "5京都8",
+    "circuit": "JRA",
+    "race_name": "京阪杯(GIII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/07",
+    "venue": "1札幌4",
+    "circuit": "JRA",
+    "race_name": "UHB賞(OP)",
+    "finish": "1",
+    "prize": 2330.1
+   },
+   {
+    "date": "2016/07/02",
+    "venue": "1函館5",
+    "circuit": "JRA",
+    "race_name": "TVh杯(1600万下)",
+    "finish": "1",
+    "prize": 1846.6
+   },
+   {
+    "date": "2016/04/02",
+    "venue": "3中山3",
+    "circuit": "JRA",
+    "race_name": "船橋S(1600万下)",
+    "finish": "3",
+    "prize": 464.0
+   },
+   {
+    "date": "2016/01/11",
+    "venue": "1中山4",
+    "circuit": "JRA",
+    "race_name": "サンライズS(1600万下)",
+    "finish": "2",
+    "prize": 740.6
+   },
+   {
+    "date": "2015/12/05",
+    "venue": "4中京1",
+    "circuit": "JRA",
+    "race_name": "鳥羽特別(1000万下)",
+    "finish": "1",
+    "prize": 1362.0
+   },
+   {
+    "date": "2014/08/17",
+    "venue": "1札幌8",
+    "circuit": "JRA",
+    "race_name": "UHB賞(OP)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/22",
+    "venue": "1函館4",
+    "circuit": "JRA",
+    "race_name": "函館スプリントS(GIII)",
+    "finish": "3",
+    "prize": 957.3
+   },
+   {
+    "date": "2014/05/25",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "優駿牝馬(GI)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/21",
+    "venue": "2中山7",
+    "circuit": "JRA",
+    "race_name": "フラワーC(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/08",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "阪神ジュベナイルF(GI)",
+    "finish": "4",
+    "prize": 980.0
+   },
+   {
+    "date": "2013/11/02",
+    "venue": "5東京1",
+    "circuit": "JRA",
+    "race_name": "アルテミスS(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/21",
+    "venue": "2函館6",
+    "circuit": "JRA",
+    "race_name": "函館2歳S(GIII)",
+    "finish": "1",
+    "prize": 3056.7
+   },
+   {
+    "date": "2013/06/30",
+    "venue": "1函館6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/09/26",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "夕刊フジオーシャンS",
+    "grade": "G3",
+    "prize": 1008.1,
+    "date": "2017/03/04",
+    "race_name": "夕刊フジオーシャンS(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "函館スプリントS",
+    "grade": "G3",
+    "prize": 957.3,
+    "date": "2014/06/22",
+    "race_name": "函館スプリントS(GIII)"
+   },
+   {
+    "finish": 1,
+    "name": "函館2歳S",
+    "grade": "G3",
+    "prize": 3056.7,
+    "date": "2013/07/21",
+    "race_name": "函館2歳S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2016/08/07",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/07/02",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2015/12/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2013/07/21",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2013/06/30",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

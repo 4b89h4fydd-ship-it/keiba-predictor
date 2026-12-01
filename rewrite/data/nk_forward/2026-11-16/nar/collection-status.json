@@ -1,0 +1,374 @@
+{
+ "date": "2026-11-16",
+ "circuit": "nar",
+ "collector": "netkeiba_direct_collect",
+ "authentication": {
+  "loginCookiePresentAtCollectionEnd": true,
+  "premiumDataAccess": "confirmed",
+  "premiumDataRaceIds": [
+   "202636111601",
+   "202636111602",
+   "202636111603",
+   "202636111604",
+   "202636111605",
+   "202636111606",
+   "202636111607",
+   "202636111608",
+   "202636111609",
+   "202636111610",
+   "202636111611",
+   "202636111612",
+   "202644111601",
+   "202644111605",
+   "202644111606",
+   "202644111607",
+   "202644111608",
+   "202644111609",
+   "202644111610",
+   "202644111611",
+   "202644111612",
+   "202646111601",
+   "202646111602",
+   "202646111603",
+   "202646111604",
+   "202646111605",
+   "202646111606",
+   "202646111607",
+   "202646111608",
+   "202646111609",
+   "202646111610",
+   "202646111611",
+   "202646111612"
+  ]
+ },
+ "materials": {
+  "race-entries": {
+   "races": 38,
+   "horses": 403
+  },
+  "speed": {
+   "races": 33,
+   "horses": 356
+  },
+  "newspaper": {
+   "races": 38,
+   "horses": 403
+  },
+  "pace": {
+   "races": 36,
+   "horses": 384
+  },
+  "course": {
+   "races": 38,
+   "horses": 0
+  },
+  "odds": {
+   "races": 38,
+   "horses": 397
+  },
+  "judgements": {
+   "races": 0,
+   "horses": 0
+  },
+  "comments": {
+   "races": 0,
+   "horses": 0
+  },
+  "analysis": {
+   "races": 33,
+   "horses": 352
+  },
+  "details": {
+   "races": 38,
+   "horses": 403,
+   "horsesWithRuns": 352,
+   "debutHorses": 32
+  },
+  "profiles": {
+   "horses": 384,
+   "horsesWithSireDam": 384
+  }
+ },
+ "failures": [
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202644111602",
+   "arvexqRaceId": "nar-2026-11-16-大井-02",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202644111602",
+   "arvexqRaceId": "nar-2026-11-16-大井-02",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202644111603",
+   "arvexqRaceId": "nar-2026-11-16-大井-03",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202644111603",
+   "arvexqRaceId": "nar-2026-11-16-大井-03",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202644111604",
+   "arvexqRaceId": "nar-2026-11-16-大井-04",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202644111604",
+   "arvexqRaceId": "nar-2026-11-16-大井-04",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202665111602",
+   "arvexqRaceId": "nar-2026-11-16-中山-02",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202665111602",
+   "arvexqRaceId": "nar-2026-11-16-中山-02",
+   "material": "pace",
+   "reason": "404: https://nar.netkeiba.com/race/pace_forecast.html?race_id=202665111602 (final: https://nar.netkeiba.com/race/pace_forecast.html?race_id=202665111602)",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202665111602",
+   "arvexqRaceId": "nar-2026-11-16-中山-02",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202665111602",
+   "arvexqRaceId": "nar-2026-11-16-中山-02",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 1番シロイキバ、2番プリンセスステラ、3番プリンセスルナ、4番ワイルドユリア、5番トウヤノマピュース、6番ヨシノブチコ、7番アアモンドワク、8番トウヤカムニャック、9番ホクセイヤマビコ",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202665111609",
+   "arvexqRaceId": "nar-2026-11-16-京都-09",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202665111609",
+   "arvexqRaceId": "nar-2026-11-16-京都-09",
+   "material": "pace",
+   "reason": "404: https://nar.netkeiba.com/race/pace_forecast.html?race_id=202665111609 (final: https://nar.netkeiba.com/race/pace_forecast.html?race_id=202665111609)",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202665111609",
+   "arvexqRaceId": "nar-2026-11-16-京都-09",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-11-16",
+   "circuit": "nar",
+   "raceId": "202665111609",
+   "arvexqRaceId": "nar-2026-11-16-京都-09",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 1番エレジー、2番プリンセスミミ、3番ホクセイキレイズキ、4番スズカゼ、5番カツブライト、6番トモコ、7番ミオリブロッサム、8番ホクセイボーイ、9番ドラゴンブライアン、10番カワノラクシュミー",
+   "source": "netkeiba_direct_collect"
+  }
+ ],
+ "newspaperCp": {
+  "202636111601": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636111602": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636111603": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636111604": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636111605": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636111606": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636111607": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636111608": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636111609": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636111610": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636111611": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636111612": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644111601": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644111602": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644111603": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644111604": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644111605": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644111606": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644111607": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644111608": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644111609": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644111610": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644111611": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644111612": {
+   "listed": true,
+   "marks": 4
+  },
+  "202646111601": {
+   "listed": true,
+   "marks": 4
+  },
+  "202646111602": {
+   "listed": true,
+   "marks": 4
+  },
+  "202646111603": {
+   "listed": true,
+   "marks": 4
+  },
+  "202646111604": {
+   "listed": true,
+   "marks": 4
+  },
+  "202646111605": {
+   "listed": true,
+   "marks": 4
+  },
+  "202646111606": {
+   "listed": true,
+   "marks": 4
+  },
+  "202646111607": {
+   "listed": true,
+   "marks": 4
+  },
+  "202646111608": {
+   "listed": true,
+   "marks": 4
+  },
+  "202646111609": {
+   "listed": true,
+   "marks": 4
+  },
+  "202646111610": {
+   "listed": true,
+   "marks": 4
+  },
+  "202646111611": {
+   "listed": true,
+   "marks": 4
+  },
+  "202646111612": {
+   "listed": true,
+   "marks": 4
+  },
+  "202665111602": {
+   "listed": false,
+   "marks": 0
+  },
+  "202665111609": {
+   "listed": false,
+   "marks": 0
+  }
+ }
+}

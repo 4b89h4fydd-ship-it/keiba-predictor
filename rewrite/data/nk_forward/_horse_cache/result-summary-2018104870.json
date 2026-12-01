@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018104870",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2022/09/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "B5組",
+    "finish": "4",
+    "prize": 3.5
+   },
+   {
+    "date": "2022/08/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "鍋平高原特別(C)",
+    "finish": "2",
+    "prize": 15.0
+   },
+   {
+    "date": "2022/08/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "乗馬4級合格おめでと(C)",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2022/07/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松けいば金曜日ライ(C)",
+    "finish": "4",
+    "prize": 3.0
+   },
+   {
+    "date": "2022/07/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C6組",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2022/07/01",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C6組",
+    "finish": "3",
+    "prize": 4.5
+   },
+   {
+    "date": "2022/06/17",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "日本ライン賞(C)",
+    "finish": "4",
+    "prize": 3.4
+   },
+   {
+    "date": "2022/06/01",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "相続をちょっとシンプ(C)",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2022/05/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "金華山賞(C)",
+    "finish": "3",
+    "prize": 4.8
+   },
+   {
+    "date": "2022/05/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "赤八汐特別(C)",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2022/04/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C21組",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/06/20",
+    "venue": "1札幌4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/12",
+    "venue": "1札幌1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2021/05/16",
+    "venue": "2新潟4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/07",
+    "venue": "3阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/09/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/08/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/06/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/04/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

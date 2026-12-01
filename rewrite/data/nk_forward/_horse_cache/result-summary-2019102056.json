@@ -1,0 +1,200 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019102056",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2022/12/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヒイラギ特別(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "幌尻岳賞(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "パンジー特別(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町ふるさと納税大(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "デュランタ特別(C3)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2022/08/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ピスカリの森賞(C3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ゲッカビジン特別(C3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "オシロイバナ特別(C3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "岩清水渓谷賞(C4)",
+    "finish": "3",
+    "prize": 9.5
+   },
+   {
+    "date": "2022/07/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "翔けろ!浦河産馬特別(C4)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "クチナシ特別(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "はぼろオロ坊特別(C4)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "早苗月特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件4組40万円",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2022/05/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件4ー2",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件4ー2",
+    "finish": "4",
+    "prize": 8.4
+   },
+   {
+    "date": "2022/04/03",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/29",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "16",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2022/12/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/09/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/05/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

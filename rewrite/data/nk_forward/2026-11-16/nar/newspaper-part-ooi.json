@@ -1,0 +1,1380 @@
+{
+ "date": "2026-11-16",
+ "material": "newspaper_marks_per_horse",
+ "venue": "大井",
+ "races": {
+  "202644111601": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "マリア",
+    "馬場予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "アネラカイカマヒネ",
+     "marks": {
+      "浅野": "○",
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "ツクシ",
+     "marks": {
+      "浅野": "△",
+      "CP予想": "○",
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "ローゼンナイツ",
+     "marks": {
+      "浅野": "◎",
+      "CP予想": "▲",
+      "マリア": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "ブライトゲイザー",
+     "marks": {
+      "マリア": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "ブライトフォース",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "オリリオ",
+     "marks": {
+      "馬場予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "ゴッドモード",
+     "marks": {
+      "馬場予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "ブラックゴエ",
+     "marks": {
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "シューキング",
+     "marks": {
+      "浅野": "▲",
+      "CP予想": "◎",
+      "マリア": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "アイズアフロディテ",
+     "marks": {
+      "馬場予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "11": {
+     "name": "ゴルデューク",
+     "marks": {
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "12": {
+     "name": "ファインスカート",
+     "marks": {
+      "浅野": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "13": {
+     "name": "レッドフローガ",
+     "marks": {
+      "浅野": "☆",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "14": {
+     "name": "セイウンヤタガラス",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "15": {
+     "name": "シャムトラダイコウ",
+     "marks": {
+      "CP予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "16": {
+     "name": "オルチャタ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  },
+  "202644111602": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "マリア",
+    "馬場予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "カリスマリネア",
+     "marks": {
+      "CP予想": "▲",
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "テラノマティアス",
+     "marks": {
+      "CP予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "ホクトポラリス",
+     "marks": {
+      "浅野": "◎",
+      "CP予想": "◎",
+      "マリア": "▲",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "ジャスミンドリーム",
+     "marks": {
+      "浅野": "○",
+      "CP予想": "○",
+      "マリア": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "シンプウリキ",
+     "marks": {
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "ウィルオーラ",
+     "marks": {
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "ルヴァンペルデュ",
+     "marks": {
+      "浅野": "☆",
+      "マリア": "○",
+      "馬場予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "ビートサンライト",
+     "marks": {
+      "浅野": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "イノセントブルー",
+     "marks": {
+      "馬場予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "アルダヴァイン",
+     "marks": {
+      "浅野": "▲",
+      "馬場予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  },
+  "202644111603": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "マリア",
+    "馬場予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "リュウゴジュエル",
+     "marks": {
+      "CP予想": "○",
+      "マリア": "▲",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "ベルクヴェルク",
+     "marks": {
+      "浅野": "☆",
+      "CP予想": "▲",
+      "マリア": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "アベニンスターチス",
+     "marks": {
+      "浅野": "○",
+      "CP予想": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "ジーティーショウカ",
+     "marks": {
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "ナンデアル",
+     "marks": {
+      "浅野": "▲",
+      "マリア": "◎",
+      "馬場予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "ファンキージャズ",
+     "marks": {
+      "浅野": "◎",
+      "CP予想": "◎",
+      "マリア": "○",
+      "馬場予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "ユラカイドウ",
+     "marks": {
+      "馬場予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  },
+  "202644111604": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "マリア",
+    "馬場予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ミナスフレイバー",
+     "marks": {
+      "浅野": "☆",
+      "CP予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "ヤマショウオペラ",
+     "marks": {
+      "CP予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "シンノスケクン",
+     "marks": {
+      "CP予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "ロバスト",
+     "marks": {
+      "浅野": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "サウンドフェアリー",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "オルテガ",
+     "marks": {
+      "マリア": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "カガヤキナナ",
+     "marks": {
+      "CP予想": "▲",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "スターオブクラフト",
+     "marks": {
+      "浅野": "△",
+      "マリア": "◎",
+      "馬場予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "セーリングベッセル",
+     "marks": {
+      "浅野": "○",
+      "マリア": "▲",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "フリートブラック",
+     "marks": {
+      "浅野": "◎",
+      "マリア": "○",
+      "馬場予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "11": {
+     "name": "オレヲヨンデイル",
+     "marks": {
+      "マリア": "△",
+      "馬場予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  },
+  "202644111605": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "マリア",
+    "馬場予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ギャンブルランブル",
+     "marks": {
+      "CP予想": "○",
+      "マリア": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "アイウエオ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "ゴールドレジーナ",
+     "marks": {
+      "浅野": "△",
+      "CP予想": "◎",
+      "マリア": "○",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "キョウエイディーマ",
+     "marks": {
+      "浅野": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "ナックパスカル",
+     "marks": {
+      "浅野": "☆",
+      "CP予想": "△",
+      "マリア": "△",
+      "馬場予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "スカイアリュール",
+     "marks": {
+      "馬場予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "アーヴァイン",
+     "marks": {
+      "浅野": "▲",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "リュニック",
+     "marks": {
+      "浅野": "◎",
+      "マリア": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "マンゴーパフェ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "ジャスミンダイヤ",
+     "marks": {
+      "CP予想": "▲",
+      "マリア": "▲",
+      "馬場予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  },
+  "202644111606": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "マリア",
+    "馬場予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ファジーエンジェル",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "パレルモフレイバー",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "ジェントルバローズ",
+     "marks": {
+      "浅野": "○",
+      "CP予想": "○",
+      "マリア": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "ココミサイル",
+     "marks": {
+      "浅野": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "ビハインドヘッド",
+     "marks": {
+      "馬場予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "トップダイヤ",
+     "marks": {
+      "浅野": "☆"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "アフリカンビート",
+     "marks": {
+      "浅野": "▲",
+      "CP予想": "◎",
+      "マリア": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "ロココ",
+     "marks": {
+      "CP予想": "▲",
+      "馬場予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "サンタピア",
+     "marks": {
+      "浅野": "△",
+      "マリア": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "ニシノロッドマン",
+     "marks": {
+      "浅野": "△",
+      "マリア": "○",
+      "馬場予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "11": {
+     "name": "マジェスティルール",
+     "marks": {
+      "CP予想": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "12": {
+     "name": "ミドルマン",
+     "marks": {
+      "マリア": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  },
+  "202644111607": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "マリア",
+    "馬場予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ココクイック",
+     "marks": {
+      "浅野": "☆",
+      "CP予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "メイクイット",
+     "marks": {
+      "浅野": "◎",
+      "CP予想": "◎",
+      "マリア": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "プリモスフィーダ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "グランドターギー",
+     "marks": {
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "ラストフロンティア",
+     "marks": {
+      "馬場予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "グリンバーム",
+     "marks": {
+      "馬場予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "ナツリュウオー",
+     "marks": {
+      "浅野": "○",
+      "CP予想": "○",
+      "マリア": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "リオマダムレッド",
+     "marks": {
+      "浅野": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "ジュリ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "ジーティークィーン",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "11": {
+     "name": "セイウンダイフク",
+     "marks": {
+      "浅野": "▲",
+      "CP予想": "△",
+      "マリア": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "12": {
+     "name": "ローゼンブルーム",
+     "marks": {
+      "浅野": "△",
+      "マリア": "▲",
+      "馬場予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "13": {
+     "name": "アオイノコスメ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "14": {
+     "name": "プレインコート",
+     "marks": {
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  },
+  "202644111608": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "マリア",
+    "馬場予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "アーティキュレート",
+     "marks": {
+      "浅野": "○",
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "ミラクルロマンス",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "リアライズブルーム",
+     "marks": {
+      "浅野": "◎",
+      "CP予想": "◎",
+      "マリア": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "ロジマギー",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "トーセンディーン",
+     "marks": {
+      "浅野": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "モンゲーヴィーナス",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "ブラックパロット",
+     "marks": {
+      "マリア": "◎",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "ミュークエンペラー",
+     "marks": {
+      "馬場予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "ルネサンスクラブ",
+     "marks": {
+      "浅野": "☆",
+      "CP予想": "△",
+      "馬場予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "マルチキータ",
+     "marks": {
+      "馬場予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "11": {
+     "name": "スマートシエラ",
+     "marks": {
+      "浅野": "△",
+      "CP予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "12": {
+     "name": "ブラーヴジャン",
+     "marks": {
+      "CP予想": "○",
+      "マリア": "○",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "13": {
+     "name": "テリコス",
+     "marks": {
+      "浅野": "△",
+      "マリア": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "14": {
+     "name": "ディープマウンテン",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  },
+  "202644111609": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "マリア",
+    "馬場予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ゴールデンルチル",
+     "marks": {
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "イオリ",
+     "marks": {
+      "浅野": "☆",
+      "馬場予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "オレンジリバー",
+     "marks": {
+      "浅野": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "メガコウチャハイ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "フォルストランキル",
+     "marks": {
+      "CP予想": "○",
+      "マリア": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "ショウサンレックス",
+     "marks": {
+      "浅野": "◎",
+      "CP予想": "◎",
+      "マリア": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "ポリループ",
+     "marks": {
+      "浅野": "△",
+      "CP予想": "△",
+      "マリア": "○",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "エスカラムサ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "クロチャダル",
+     "marks": {
+      "馬場予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "ベルバード",
+     "marks": {
+      "浅野": "▲",
+      "マリア": "▲",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "11": {
+     "name": "ミッキーパラソル",
+     "marks": {
+      "浅野": "○",
+      "CP予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "12": {
+     "name": "ポンペルモ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "13": {
+     "name": "アーメダバード",
+     "marks": {
+      "馬場予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  },
+  "202644111610": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "吉川",
+    "マリア",
+    "馬場予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ハッチトポッチ",
+     "marks": {
+      "馬場予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "ヴォンサクレ",
+     "marks": {
+      "浅野": "◎",
+      "吉川": "◎",
+      "マリア": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "ニシノコヌカアメ",
+     "marks": {
+      "浅野": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "トゥーナウィッシュ",
+     "marks": {
+      "吉川": "▲",
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "ルトラセ",
+     "marks": {
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "フラワーキングエス",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "クリノフラッグ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "コウソクユノ",
+     "marks": {
+      "CP予想": "○",
+      "吉川": "△",
+      "馬場予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "フローラルデザイン",
+     "marks": {
+      "浅野": "▲",
+      "吉川": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "ジャスティンレビン",
+     "marks": {
+      "浅野": "○",
+      "CP予想": "◎",
+      "吉川": "○",
+      "マリア": "◎",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "11": {
+     "name": "グリスタン",
+     "marks": {
+      "浅野": "△",
+      "CP予想": "△",
+      "吉川": "△",
+      "馬場予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "12": {
+     "name": "ウインデイブレイク",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "13": {
+     "name": "タリスマンチャント",
+     "marks": {
+      "マリア": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "14": {
+     "name": "ユーロハートビート",
+     "marks": {
+      "浅野": "☆",
+      "CP予想": "▲",
+      "吉川": "☆",
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  },
+  "202644111611": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "吉川",
+    "マリア",
+    "馬場予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "サヨノトレイダー",
+     "marks": {
+      "吉川": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "マイネルボンバー",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "ゴールドジャッジ",
+     "marks": {
+      "マリア": "▲",
+      "馬場予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "ホウオウカブキ",
+     "marks": {
+      "浅野": "◎",
+      "吉川": "◎",
+      "マリア": "○",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "ブルマリンシェール",
+     "marks": {
+      "CP予想": "○",
+      "吉川": "☆",
+      "馬場予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "スパルタレオニダス",
+     "marks": {
+      "浅野": "▲",
+      "CP予想": "△",
+      "吉川": "▲",
+      "マリア": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "ポッドフェスタ",
+     "marks": {
+      "浅野": "△",
+      "吉川": "△",
+      "マリア": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "セイエイ",
+     "marks": {
+      "浅野": "☆",
+      "CP予想": "◎",
+      "吉川": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "ヴュルディヒ",
+     "marks": {
+      "浅野": "○",
+      "CP予想": "▲",
+      "吉川": "○",
+      "マリア": "△",
+      "馬場予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  },
+  "202644111612": {
+   "columns": [
+    "浅野",
+    "CP予想",
+    "吉川",
+    "マリア",
+    "馬場予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "アトモスフィア",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "リュウワンカノア",
+     "marks": {
+      "マリア": "▲",
+      "馬場予想": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "メビウスロマンス",
+     "marks": {
+      "浅野": "△",
+      "吉川": "☆",
+      "マリア": "△",
+      "馬場予想": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "コパノトーマス",
+     "marks": {
+      "浅野": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "フェスティヴルディ",
+     "marks": {
+      "吉川": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "ゴールドカグヤヒメ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "メイショウアキカゼ",
+     "marks": {
+      "浅野": "☆",
+      "CP予想": "◎",
+      "吉川": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "ヘイシリン",
+     "marks": {
+      "浅野": "◎",
+      "吉川": "○",
+      "マリア": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "オーケーダイナ",
+     "marks": {
+      "マリア": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "スナイプフレイバー",
+     "marks": {
+      "浅野": "▲",
+      "吉川": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "11": {
+     "name": "バーバリオン",
+     "marks": {
+      "浅野": "○",
+      "CP予想": "○",
+      "吉川": "◎",
+      "マリア": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "12": {
+     "name": "サムデイ",
+     "marks": {
+      "馬場予想": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "13": {
+     "name": "ティーズアペックス",
+     "marks": {
+      "CP予想": "△",
+      "馬場予想": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "14": {
+     "name": "エイシンラセーヌ",
+     "marks": {
+      "CP予想": "▲",
+      "吉川": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  }
+ }
+}

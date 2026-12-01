@@ -1,0 +1,132 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012100272",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2015/05/02",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/25",
+    "venue": "2東京1",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/04",
+    "venue": "3中山3",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/03/14",
+    "venue": "2中山5",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/02/07",
+    "venue": "1東京3",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/25",
+    "venue": "1中山9",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/10",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "朱竹賞(500万下)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走九州ジ(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "シリウス特別",
+    "finish": "2",
+    "prize": 12.0
+   },
+   {
+    "date": "2014/09/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA認定2歳ー1組",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2014/08/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀プリンス賞(OP)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2014/08/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2014/07/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組新馬",
+    "finish": "3",
+    "prize": 5.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2015/05/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/09/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/08/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/08/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

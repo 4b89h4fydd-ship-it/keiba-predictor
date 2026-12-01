@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019104238",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2022/08/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川蝉特別(3歳)",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2022/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "珠鷸特別(3歳)",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2022/06/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "三光鳥特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/31",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインベスト特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アウラー特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アルコバレーノ賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳三 四",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2022/02/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "河原鶸特別(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "青鵐特別(3歳)",
+    "finish": "5",
+    "prize": 21.0
+   },
+   {
+    "date": "2022/01/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳10",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2021/11/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "4",
+    "prize": 40.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/08/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/01/07",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

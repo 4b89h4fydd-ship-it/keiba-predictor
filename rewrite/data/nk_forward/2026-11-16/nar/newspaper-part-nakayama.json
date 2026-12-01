@@ -1,0 +1,94 @@
+{
+ "date": "2026-11-16",
+ "material": "newspaper_marks_per_horse",
+ "venue": "中山",
+ "races": {
+  "202665111602": {
+   "columns": [
+    "小寺",
+    "安田",
+    "若原"
+   ],
+   "horses": {
+    "1": {
+     "name": "シロイキバ",
+     "marks": {
+      "小寺": "○",
+      "安田": "○",
+      "若原": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "プリンセスステラ",
+     "marks": {
+      "小寺": "△",
+      "安田": "△",
+      "若原": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "プリンセスルナ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "ワイルドユリア",
+     "marks": {
+      "小寺": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "トウヤノマピュース",
+     "marks": {
+      "安田": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "ヨシノブチコ",
+     "marks": {
+      "安田": "◎",
+      "若原": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "アアモンドワク",
+     "marks": {
+      "小寺": "▲",
+      "安田": "☆",
+      "若原": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "トウヤカムニャック",
+     "marks": {
+      "安田": "△",
+      "若原": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "ホクセイヤマビコ",
+     "marks": {
+      "小寺": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  }
+ }
+}

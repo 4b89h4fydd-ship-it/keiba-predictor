@@ -1,0 +1,336 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016100780",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2021/06/19",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "Bー3",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/29",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "Bー2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/16",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "Bー3",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "Bー2",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "Aー3",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/14",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "Aー4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/20",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "AB混合",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2020/12/06",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "岡山県吉備の温羅特別(AB)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/23",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ふくたん地方巡礼特別(A)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "愛園愛美爆誕特別(A)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/25",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "そら豆指数一周年特別(AB)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/11",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "愛媛道後特別(AB)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "Aー4",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2020/08/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "Aー3",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "国分川特別(B)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2020/05/31",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "奈半利川特別(B)",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2020/05/16",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "弁天池特別(B)",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2020/05/03",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "神峯山特別(B)",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2020/04/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "Bー2",
+    "finish": "2",
+    "prize": 24.5
+   },
+   {
+    "date": "2020/03/30",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "Tp堤麻子誕生日特別(B)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2020/03/11",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "アメガエリの滝特別(C1)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2020/02/26",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "足摺岬特別(C1)",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2020/02/12",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "神幸橋特別(C1)",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2020/01/22",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C1ー5",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2019/12/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "依存症無料相談会特別(C1C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/14",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "土佐寒蘭特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/30",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "満天星特別(3歳)",
+    "finish": "2",
+    "prize": 35.0
+   },
+   {
+    "date": "2019/11/17",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "土佐秋月賞(重賞)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2019/10/19",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "岩崎夢生お誕生日特別(C2)",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2019/10/06",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "魚梁瀬杉特別(3歳)",
+    "finish": "2",
+    "prize": 35.0
+   },
+   {
+    "date": "2019/08/17",
+    "venue": "2小倉7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/04",
+    "venue": "2小倉4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2019/07/13",
+    "venue": "2福島5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2019/06/23",
+    "venue": "3阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/20",
+    "venue": "3京都1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2019/03/30",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2019/03/10",
+    "venue": "1阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2019/02/23",
+    "venue": "1阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "4",
+    "prize": 90.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2021/06/19",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/07/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/03/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/03/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/01/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

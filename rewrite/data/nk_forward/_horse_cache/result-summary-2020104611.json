@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104611",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2024/01/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ウインター争覇(重賞)",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2023/12/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "岐阜新聞・岐阜放送杯(OP)(3歳)",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2023/11/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "紅葉の帳特別(B)",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2023/11/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "フェルマー特別(B)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/10/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ペルセウス特別(C)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/09/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "夜長特別(3歳)",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2023/08/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "岐阜金賞(重賞)",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2023/08/04",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松プリンシパルカッ(OP)(3歳)",
+    "finish": "2",
+    "prize": 38.5
+   },
+   {
+    "date": "2023/06/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "桔梗賞(3歳)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2023/05/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ブレイクスルー伊藤純(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2023/04/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2023/03/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳未勝利戦",
+    "finish": "1",
+    "prize": 36.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 9,
+  "ovs_wins": 0,
+  "last_date": "2024/01/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/12/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/11/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/11/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/09/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/06/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/05/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/04/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/03/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

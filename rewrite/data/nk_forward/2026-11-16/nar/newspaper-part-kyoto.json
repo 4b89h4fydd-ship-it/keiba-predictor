@@ -1,0 +1,100 @@
+{
+ "date": "2026-11-16",
+ "material": "newspaper_marks_per_horse",
+ "venue": "京都",
+ "races": {
+  "202665111609": {
+   "columns": [
+    "小寺",
+    "安田",
+    "若原"
+   ],
+   "horses": {
+    "1": {
+     "name": "エレジー",
+     "marks": {
+      "小寺": "○",
+      "安田": "◎",
+      "若原": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "2": {
+     "name": "プリンセスミミ",
+     "marks": {
+      "小寺": "◎",
+      "安田": "○",
+      "若原": "▲"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "ホクセイキレイズキ",
+     "marks": {
+      "安田": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "4": {
+     "name": "スズカゼ",
+     "marks": {
+      "小寺": "△",
+      "安田": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "5": {
+     "name": "カツブライト",
+     "marks": {
+      "小寺": "▲",
+      "安田": "▲",
+      "若原": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "6": {
+     "name": "トモコ",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "7": {
+     "name": "ミオリブロッサム",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "8": {
+     "name": "ホクセイボーイ",
+     "marks": {
+      "小寺": "△",
+      "安田": "△",
+      "若原": "○"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "ドラゴンブライアン",
+     "marks": {},
+     "chokyo": null,
+     "rating": null
+    },
+    "10": {
+     "name": "カワノラクシュミー",
+     "marks": {
+      "安田": "☆",
+      "若原": "◎"
+     },
+     "chokyo": null,
+     "rating": null
+    }
+   }
+  }
+ }
+}

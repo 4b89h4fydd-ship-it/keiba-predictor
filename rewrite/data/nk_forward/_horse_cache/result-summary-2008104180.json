@@ -1,0 +1,160 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2008104180",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2014/06/14",
+    "venue": "1函館1",
+    "circuit": "JRA",
+    "race_name": "駒ケ岳特別(500万下)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/25",
+    "venue": "1新潟8",
+    "circuit": "JRA",
+    "race_name": "荒川峡特別(500万下)",
+    "finish": "2",
+    "prize": 361.6
+   },
+   {
+    "date": "2014/04/27",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "2",
+    "prize": 300.0
+   },
+   {
+    "date": "2013/09/28",
+    "venue": "4阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2013/07/27",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "2",
+    "prize": 290.0
+   },
+   {
+    "date": "2013/07/14",
+    "venue": "3中京6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "2",
+    "prize": 290.0
+   },
+   {
+    "date": "2013/06/09",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "香住特別(500万下)",
+    "finish": "3",
+    "prize": 253.4
+   },
+   {
+    "date": "2012/12/22",
+    "venue": "5阪神7",
+    "circuit": "JRA",
+    "race_name": "江坂特別(1000万下)",
+    "finish": "5",
+    "prize": 140.0
+   },
+   {
+    "date": "2012/12/01",
+    "venue": "3中京1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/06/02",
+    "venue": "3阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "2",
+    "prize": 290.0
+   },
+   {
+    "date": "2012/05/06",
+    "venue": "3京都6",
+    "circuit": "JRA",
+    "race_name": "白川特別(1000万下)",
+    "finish": "2",
+    "prize": 567.4
+   },
+   {
+    "date": "2012/04/22",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "1",
+    "prize": 720.0
+   },
+   {
+    "date": "2011/07/09",
+    "venue": "4京都3",
+    "circuit": "JRA",
+    "race_name": "樟葉特別(500万下)",
+    "finish": "5",
+    "prize": 105.0
+   },
+   {
+    "date": "2011/06/25",
+    "venue": "4阪神3",
+    "circuit": "JRA",
+    "race_name": "香住特別(500万下)",
+    "finish": "5",
+    "prize": 105.0
+   },
+   {
+    "date": "2011/06/11",
+    "venue": "3阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2011/05/22",
+    "venue": "3京都10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2011/03/19",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2014/06/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2012/04/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2011/06/11",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

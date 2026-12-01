@@ -1,0 +1,156 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020103798",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2024/06/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B23",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B23 特別編成(B2特別)",
+    "finish": "2",
+    "prize": 14.4
+   },
+   {
+    "date": "2024/04/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登半島地震復興支援(C1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/04/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登半島地震復興支援(C1)",
+    "finish": "2",
+    "prize": 13.4
+   },
+   {
+    "date": "2024/03/06",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/20",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/30",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2023/12/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C27",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/12/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "いなほ1周年おめでと(C2)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/11/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "無料ネット新聞うまか(C2)",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2023/09/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "チロロの巨石賞(C4)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/19",
+    "venue": "2中京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/25",
+    "venue": "2中山1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/24",
+    "venue": "6阪神7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2024/06/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/04/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/12/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/12/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104565",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "金木犀特別(C1)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/09/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "おいしい梨がてんこも(C1)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2026/07/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインベスト特別(3歳)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/05/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナイスサドル特別(3歳未格)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2026/03/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2025/11/08",
+    "venue": "5東京1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/12",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/10/19",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/04/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

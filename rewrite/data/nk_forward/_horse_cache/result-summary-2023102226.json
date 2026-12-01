@@ -1,0 +1,192 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102226",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C24",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "酒井敏希爆裂誕生記念(3歳9)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "祝新太郎&千紘結婚し(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "石川門C(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2026/07/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "イエローダイヤモンド(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 4",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "あかねこちゃんねる五(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "祝!黒まめくん3回目(3歳6)",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2026/05/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 3",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2026/05/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "バイオレットスターサ(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/03/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "神子原特別(3歳)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2026/03/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ピンクスピネル特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "蝋梅特別(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "あての木賞(2歳)",
+    "finish": "4",
+    "prize": 16.8
+   },
+   {
+    "date": "2025/12/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走スフェ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ネクストスター金沢(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 160.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/10/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/04/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/09/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

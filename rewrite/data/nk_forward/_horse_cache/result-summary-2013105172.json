@@ -1,0 +1,168 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105172",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2019/05/26",
+    "venue": "3京都12",
+    "circuit": "JRA",
+    "race_name": "東大路S(1600万下)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/29",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "薩摩S(1600万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/07",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "ブリリアントS(OP)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/26",
+    "venue": "3中山2",
+    "circuit": "JRA",
+    "race_name": "マーチS(GIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/11",
+    "venue": "1阪神5",
+    "circuit": "JRA",
+    "race_name": "仁川S(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/17",
+    "venue": "1京都5",
+    "circuit": "JRA",
+    "race_name": "雅S(1600万下)",
+    "finish": "1",
+    "prize": 1855.0
+   },
+   {
+    "date": "2016/12/24",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "摩耶S(1600万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/30",
+    "venue": "4京都9",
+    "circuit": "JRA",
+    "race_name": "御陵S(1600万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/02",
+    "venue": "4阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳以上1000万下",
+    "finish": "1",
+    "prize": 1050.0
+   },
+   {
+    "date": "2016/07/31",
+    "venue": "2小倉2",
+    "circuit": "JRA",
+    "race_name": "響灘特別(1000万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/02",
+    "venue": "3中京1",
+    "circuit": "JRA",
+    "race_name": "濃尾特別(1000万下)",
+    "finish": "2",
+    "prize": 610.6
+   },
+   {
+    "date": "2016/05/22",
+    "venue": "3京都10",
+    "circuit": "JRA",
+    "race_name": "鳳雛S(OP)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/02/21",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "ヒヤシンスS(OP)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/31",
+    "venue": "2京都2",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "1",
+    "prize": 720.0
+   },
+   {
+    "date": "2016/01/16",
+    "venue": "1京都5",
+    "circuit": "JRA",
+    "race_name": "白梅賞(500万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/12",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "2歳500万下",
+    "finish": "2",
+    "prize": 290.0
+   },
+   {
+    "date": "2015/07/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リアトリスデビュー(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2019/05/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/01/17",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/10/02",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/01/31",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2015/07/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021102429",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3三",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/10/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3三 四",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2026/04/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3四 五",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3五 六",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2026/02/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3八 九",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2023/09/24",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2023/09/18",
+    "venue": "4阪神5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/06",
+    "venue": "2新潟4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

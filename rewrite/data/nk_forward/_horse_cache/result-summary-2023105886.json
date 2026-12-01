@@ -1,0 +1,176 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105886",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "立冬特別競走(C2)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "YJSトライアルラウ(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "バーバラ賞(C213)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳四 五",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳八 九十(3歳九)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳六 七八(3歳七)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳八 九十(3歳九)",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2026/06/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "牛兄、係長でも頑張れ(3歳)",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2026/06/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "優駿DAYオープニン(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "薫風賞(3歳)",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2026/04/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋CCチェリー賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "桜餅賞(3歳)",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2026/03/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "1",
+    "prize": 58.0
+   },
+   {
+    "date": "2026/03/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/10",
+    "venue": "2京都4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "フェブラリーフラワー(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/10",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/13",
+    "venue": "5中山3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/23",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

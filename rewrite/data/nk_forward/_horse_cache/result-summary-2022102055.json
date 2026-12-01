@@ -1,0 +1,208 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102055",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "スレッジ・ハンマー賞(C2)",
+    "finish": "4",
+    "prize": 25.5
+   },
+   {
+    "date": "2026/10/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C214 1516(C215)",
+    "finish": "2",
+    "prize": 68.0
+   },
+   {
+    "date": "2026/10/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ピンク・スクアーレル(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2十 11",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2八 九十(C2九)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "エバ・グリーン賞(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3四 五",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/03/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C213 1415(C214)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C212 1314(C213)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C215 16",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2025/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二",
+    "finish": "3",
+    "prize": 35.0
+   },
+   {
+    "date": "2025/10/31",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ハロウィン・ナイト特(C)",
+    "finish": "3",
+    "prize": 17.0
+   },
+   {
+    "date": "2025/10/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C9組",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2025/10/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "5",
+    "prize": 5.5
+   },
+   {
+    "date": "2025/09/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "2",
+    "prize": 19.3
+   },
+   {
+    "date": "2025/08/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "3",
+    "prize": 11.0
+   },
+   {
+    "date": "2025/07/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "2",
+    "prize": 19.3
+   },
+   {
+    "date": "2025/07/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳9組",
+    "finish": "2",
+    "prize": 19.3
+   },
+   {
+    "date": "2025/02/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋CCストロベリ(3歳)",
+    "finish": "2",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/11/23",
+    "venue": "6京都7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/16",
+    "venue": "3中京5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/15",
+    "venue": "4京都5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/07/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

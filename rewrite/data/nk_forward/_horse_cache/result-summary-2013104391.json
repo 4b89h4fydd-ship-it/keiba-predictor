@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013104391",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2016/04/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "2",
+    "prize": 10.8
+   },
+   {
+    "date": "2016/04/05",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "3",
+    "prize": 5.4
+   },
+   {
+    "date": "2016/03/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "3",
+    "prize": 4.8
+   },
+   {
+    "date": "2016/03/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "3",
+    "prize": 4.8
+   },
+   {
+    "date": "2016/02/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2016/02/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "リミテッド競走3歳C(C2)",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2015/12/30",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳四組",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2015/12/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳四組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳四組",
+    "finish": "2",
+    "prize": 11.3
+   },
+   {
+    "date": "2015/10/28",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "初出走",
+    "finish": "4",
+    "prize": 6.4
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2016/04/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/01/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

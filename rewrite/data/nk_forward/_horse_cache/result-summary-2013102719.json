@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013102719",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2016/10/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "築地賞(C2)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "江戸川区のおいしい小(C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 205万",
+    "finish": "2",
+    "prize": 56.0
+   },
+   {
+    "date": "2016/08/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 230万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 230万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 180万",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 220万",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 235万",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 205万",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 230万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 215万",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 75万",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2015/11/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "4",
+    "prize": 37.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2016/10/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/04/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

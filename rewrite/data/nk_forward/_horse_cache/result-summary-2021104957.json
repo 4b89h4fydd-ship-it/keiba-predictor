@@ -1,0 +1,388 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021104957",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B25",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2026/10/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B26",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/10/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "石川県畜産協会長賞(B2)",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2026/10/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C12",
+    "finish": "2",
+    "prize": 15.3
+   },
+   {
+    "date": "2026/09/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "フォーラブえみ&こう(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "芝柏42期生!朝の教(C1)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2026/08/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C13",
+    "finish": "2",
+    "prize": 15.3
+   },
+   {
+    "date": "2026/08/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "超光速微粒子の可能性(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬で馬券を買お(C1C2)",
+    "finish": "5",
+    "prize": 4.8
+   },
+   {
+    "date": "2026/07/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ホップステップぴんみ(C1)",
+    "finish": "3",
+    "prize": 8.1
+   },
+   {
+    "date": "2026/06/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C12",
+    "finish": "4",
+    "prize": 5.8
+   },
+   {
+    "date": "2026/06/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C16",
+    "finish": "3",
+    "prize": 8.1
+   },
+   {
+    "date": "2026/05/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C17",
+    "finish": "3",
+    "prize": 8.1
+   },
+   {
+    "date": "2026/05/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬で馬券を買お(C2)",
+    "finish": "2",
+    "prize": 15.3
+   },
+   {
+    "date": "2026/05/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C17",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C18",
+    "finish": "4",
+    "prize": 5.8
+   },
+   {
+    "date": "2026/04/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C17",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C17",
+    "finish": "2",
+    "prize": 15.3
+   },
+   {
+    "date": "2026/03/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C13",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2025/12/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "祝5周年エモエモ90(C1)",
+    "finish": "2",
+    "prize": 14.4
+   },
+   {
+    "date": "2025/12/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B25",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B26",
+    "finish": "4",
+    "prize": 6.0
+   },
+   {
+    "date": "2025/11/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "マルボカ!10周年記(B2特別)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登復興支援能登演劇(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "柚希くんお誕生日おめ(B2)",
+    "finish": "3",
+    "prize": 8.0
+   },
+   {
+    "date": "2025/09/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B22",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢の中山間朝市がん(B2)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2025/08/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢競馬B2プレミア",
+    "finish": "4",
+    "prize": 7.8
+   },
+   {
+    "date": "2025/07/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "夏のドーナツは最高記(B2)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2025/06/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "祝酒井一圭生誕50年(C1)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/06/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C19",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/05/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "尻山でんぶ生誕40周(C2)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2025/05/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C24 特別編成(C2特別)",
+    "finish": "2",
+    "prize": 13.7
+   },
+   {
+    "date": "2025/04/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C211",
+    "finish": "3",
+    "prize": 6.8
+   },
+   {
+    "date": "2025/04/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C29",
+    "finish": "4",
+    "prize": 5.1
+   },
+   {
+    "date": "2025/03/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "飲め!結月杯byよこ(C2)",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2025/03/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C29",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2025/02/02",
+    "venue": "1小倉4",
+    "circuit": "JRA",
+    "race_name": "戸畑特別(1勝クラス)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/09",
+    "venue": "3福島3",
+    "circuit": "JRA",
+    "race_name": "二本松特別(1勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/02",
+    "venue": "3福島1",
+    "circuit": "JRA",
+    "race_name": "三春駒特別(1勝クラス)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/27",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/21",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/26",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/05/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018101664",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2022/06/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "見返り美人特別(B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "昇龍特別(B3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "千客万来特別(B3)",
+    "finish": "3",
+    "prize": 60.0
+   },
+   {
+    "date": "2021/12/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "開設11周年記念ジョ(B2B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "神楽月特別(B3C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "初霜特別(B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "紫苑賞(B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "芙蓉賞(OP)(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "東京湾C(重賞)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "クラウンC(重賞)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインマッチ特別(3歳)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2021/01/25",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "青鵐特別(3歳)",
+    "finish": "1",
+    "prize": 210.0
+   },
+   {
+    "date": "2021/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ニューフェイス賞(3歳)",
+    "finish": "1",
+    "prize": 250.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/06/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/02/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/01/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/01/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

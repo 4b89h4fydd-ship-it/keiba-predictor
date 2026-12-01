@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012103084",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2016/08/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "リミテッド競走C2",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2016/07/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "2",
+    "prize": 7.2
+   },
+   {
+    "date": "2016/07/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "2",
+    "prize": 7.2
+   },
+   {
+    "date": "2016/06/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2016/04/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "2",
+    "prize": 7.2
+   },
+   {
+    "date": "2016/03/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "3",
+    "prize": 2.0
+   },
+   {
+    "date": "2016/02/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3二",
+    "finish": "2",
+    "prize": 4.0
+   },
+   {
+    "date": "2016/02/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "リミテッド競走C3",
+    "finish": "5",
+    "prize": 0.8
+   },
+   {
+    "date": "2016/01/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3二",
+    "finish": "4",
+    "prize": 1.2
+   },
+   {
+    "date": "2015/06/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2015/01/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "1",
+    "prize": 30.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2016/08/19",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/06/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/06/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/01/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

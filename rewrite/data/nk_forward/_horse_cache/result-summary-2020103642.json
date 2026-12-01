@@ -1,0 +1,388 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020103642",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/16",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ノベンバーC(B2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/04",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B2一組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/19",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/23",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1二組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/08",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1二組",
+    "finish": "5",
+    "prize": 5.6
+   },
+   {
+    "date": "2026/08/23",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B1二組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/10",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "宵波特別(A)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "夏越大空特別(A)",
+    "finish": "3",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/06/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "七変化雨彩特別(A)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "小満特別(A)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/07",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "バック・トゥ・ザ・デ(A)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/24",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "スイートピー特別(A)",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2026/04/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "八重桜特別(A)",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2026/02/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "麗月特別(A)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "アメジストOP(A)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "金縷梅特別(A)",
+    "finish": "2",
+    "prize": 42.0
+   },
+   {
+    "date": "2026/01/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "慶春特別(B)",
+    "finish": "1",
+    "prize": 85.0
+   },
+   {
+    "date": "2025/12/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "巳年納特別(A)",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2025/12/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "冬霞特別(A)",
+    "finish": "2",
+    "prize": 35.0
+   },
+   {
+    "date": "2025/10/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "大自然の恵み。らんこ(A2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "赤井川オーガニックか(A2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道コンサドーレ札(A2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "江差追分全国大会特別(A1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サートゥルナーリア・(A1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "優駿の里安平町夢民舎(A1)",
+    "finish": "4",
+    "prize": 28.0
+   },
+   {
+    "date": "2025/06/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "狭山湖特別(B1B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B1二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/26",
+    "venue": "1中京9",
+    "circuit": "JRA",
+    "race_name": "茶臼山高原特別(2勝クラス)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/06",
+    "venue": "1中山2",
+    "circuit": "JRA",
+    "race_name": "初茜賞(2勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/15",
+    "venue": "4中京6",
+    "circuit": "JRA",
+    "race_name": "一宮特別(2勝クラス)",
+    "finish": "3",
+    "prize": 393.1
+   },
+   {
+    "date": "2024/08/04",
+    "venue": "1札幌6",
+    "circuit": "JRA",
+    "race_name": "HTB賞(2勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/29",
+    "venue": "1函館7",
+    "circuit": "JRA",
+    "race_name": "北海ハンデキャップ(2勝クラス)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/04",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "鴨川特別(2勝クラス)",
+    "finish": "5",
+    "prize": 155.0
+   },
+   {
+    "date": "2024/03/16",
+    "venue": "2中山7",
+    "circuit": "JRA",
+    "race_name": "館山特別(2勝クラス)",
+    "finish": "3",
+    "prize": 393.5
+   },
+   {
+    "date": "2024/02/03",
+    "venue": "1小倉7",
+    "circuit": "JRA",
+    "race_name": "別府特別(2勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/02",
+    "venue": "5阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "4",
+    "prize": 170.0
+   },
+   {
+    "date": "2023/11/19",
+    "venue": "3京都6",
+    "circuit": "JRA",
+    "race_name": "近江特別(2勝クラス)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/09",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2023/08/27",
+    "venue": "3小倉6",
+    "circuit": "JRA",
+    "race_name": "英彦山特別(1勝クラス)",
+    "finish": "2",
+    "prize": 449.8
+   },
+   {
+    "date": "2023/06/17",
+    "venue": "3阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/28",
+    "venue": "1京都12",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/26",
+    "venue": "2中京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2023/03/11",
+    "venue": "1阪神9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2023/01/09",
+    "venue": "1中京4",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/01/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/09/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/03/26",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

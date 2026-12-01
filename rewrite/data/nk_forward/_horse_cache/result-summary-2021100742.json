@@ -1,0 +1,452 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021100742",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B25",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "龍馬くん夏香ちゃん結(B2)",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2026/10/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B22",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "社会貢献と金沢競馬う(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登復興支援機具岩賞(B1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登復興支援皆月海岸(B1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "新鮮野菜がいっぱい金(B2)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2026/07/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B23",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24",
+    "finish": "4",
+    "prize": 6.5
+   },
+   {
+    "date": "2026/06/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "あづ聖誕つにてんてん(B2)",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2026/06/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "もりもり食べよう加賀(B2特別)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B23",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B23",
+    "finish": "4",
+    "prize": 6.5
+   },
+   {
+    "date": "2026/04/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24",
+    "finish": "2",
+    "prize": 17.0
+   },
+   {
+    "date": "2026/04/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "結翔入学おめでとう!(B2)",
+    "finish": "4",
+    "prize": 6.5
+   },
+   {
+    "date": "2026/03/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "リオ&ユンケル結婚お(B2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "しょうまなつき結婚記(B1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "遠征!ソノ騎手をアイ(C1)",
+    "finish": "4",
+    "prize": 5.4
+   },
+   {
+    "date": "2025/12/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C15",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ポイントでネット投票(C1特別)",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/11/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24 特別編成(B2特別)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "石川県畜産協会長賞(B2)",
+    "finish": "4",
+    "prize": 6.0
+   },
+   {
+    "date": "2025/10/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B28",
+    "finish": "4",
+    "prize": 6.0
+   },
+   {
+    "date": "2025/09/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "競走馬の写真家VOD(C1)",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/09/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C13",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ご当地Vきゃらンジャ(C1)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2025/06/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C12",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B26",
+    "finish": "4",
+    "prize": 6.0
+   },
+   {
+    "date": "2025/06/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C12",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/05/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C15 特別編成(C1特別)",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/05/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "恋路賞アッパーチャレ(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ポイントでネット投票(C1)",
+    "finish": "3",
+    "prize": 7.6
+   },
+   {
+    "date": "2025/04/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "雄大・恵里加ご結婚お(B2)",
+    "finish": "4",
+    "prize": 6.0
+   },
+   {
+    "date": "2025/03/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "今からゆきのにプロポ(B2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "応援ありがとう能登賞(B2)",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2024/12/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登半島地震復興応援(B1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "キルタンサス賞(B2以下)",
+    "finish": "1",
+    "prize": 46.0
+   },
+   {
+    "date": "2024/12/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "熱男!富士男!!祝、(B2)",
+    "finish": "2",
+    "prize": 14.4
+   },
+   {
+    "date": "2024/11/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "とおるの地方競馬ほぼ(C1特別)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/11/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B29",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2024/10/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "サラブレッド大賞典(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登半島地震復興応援(B2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "第2回浪江祐次のパラ(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "サラブレッド大賞典ト(3歳)",
+    "finish": "1",
+    "prize": 58.0
+   },
+   {
+    "date": "2024/07/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "釜田大輔生誕祭記念(3歳)",
+    "finish": "1",
+    "prize": 48.0
+   },
+   {
+    "date": "2024/07/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢競馬3歳Bプレミ",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/06/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 6",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/05/26",
+    "venue": "3京都12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/31",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/17",
+    "venue": "1阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/03",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 7,
+  "ovs_wins": 0,
+  "last_date": "2026/11/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/07/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/12/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/11/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/07/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/07/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/06/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

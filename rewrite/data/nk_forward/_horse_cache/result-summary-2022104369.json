@@ -1,0 +1,47 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104369",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2024/08/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道スポーツクラブ(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/08/13",
+  "graded": [],
+  "win_races": []
+ }
+}

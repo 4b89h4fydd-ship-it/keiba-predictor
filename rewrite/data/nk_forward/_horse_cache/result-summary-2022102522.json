@@ -1,0 +1,47 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102522",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2024/11/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "今年のJBCは佐賀と(2歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/11/04",
+  "graded": [],
+  "win_races": []
+ }
+}

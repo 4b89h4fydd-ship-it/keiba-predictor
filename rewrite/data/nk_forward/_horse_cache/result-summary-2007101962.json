@@ -1,0 +1,192 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2007101962",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2011/06/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー5組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2011/05/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー6組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2011/05/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー6組",
+    "finish": "2",
+    "prize": 3.5
+   },
+   {
+    "date": "2011/04/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー7組",
+    "finish": "3",
+    "prize": 1.4
+   },
+   {
+    "date": "2011/03/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー2組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2011/02/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー6組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2011/01/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー6組",
+    "finish": "4",
+    "prize": 0.8
+   },
+   {
+    "date": "2011/01/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー10組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2010/12/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー27組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2010/12/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー11組",
+    "finish": "2",
+    "prize": 3.5
+   },
+   {
+    "date": "2010/11/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー33組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2010/11/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー20組",
+    "finish": "2",
+    "prize": 3.5
+   },
+   {
+    "date": "2010/11/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー34組",
+    "finish": "2",
+    "prize": 3.5
+   },
+   {
+    "date": "2010/10/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー27組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2010/10/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー23組",
+    "finish": "5",
+    "prize": 0.5
+   },
+   {
+    "date": "2010/09/19",
+    "venue": "4阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/08/21",
+    "venue": "2小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/07/25",
+    "venue": "1小倉4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 8,
+  "ovs_wins": 0,
+  "last_date": "2011/06/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2011/06/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2011/05/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2011/03/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2011/02/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2011/01/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2010/12/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2010/11/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2010/10/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

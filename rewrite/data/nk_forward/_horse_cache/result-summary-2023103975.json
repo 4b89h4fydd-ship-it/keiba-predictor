@@ -1,0 +1,64 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103975",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "イエロー・パロット賞(C1八)",
+    "finish": "3",
+    "prize": 57.5
+   },
+   {
+    "date": "2026/08/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "テキーラ・サンセット(3歳二)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2026/02/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "クロッカス特別競走(3歳)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2025/11/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "スターレット賞(2歳)",
+    "finish": "4",
+    "prize": 48.0
+   },
+   {
+    "date": "2025/10/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "1",
+    "prize": 450.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/19",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020106964",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2023/03/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ハリケーン特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "沖縄まーさん杯(3歳)",
+    "finish": "3",
+    "prize": 6.7
+   },
+   {
+    "date": "2023/01/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "七福神賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "2",
+    "prize": 17.6
+   },
+   {
+    "date": "2022/11/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "朔風賞(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "天山酒造「天山」賞(2歳)",
+    "finish": "3",
+    "prize": 9.9
+   },
+   {
+    "date": "2022/10/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀競馬移転開設50(2歳)",
+    "finish": "2",
+    "prize": 17.6
+   },
+   {
+    "date": "2022/10/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀競馬移転開設50(2歳)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2022/09/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー5組",
+    "finish": "3",
+    "prize": 9.9
+   },
+   {
+    "date": "2022/09/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー5組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/13",
+    "venue": "3新潟1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "中",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/03/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/10/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

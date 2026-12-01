@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022101913",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "オフト大郷賞競走(B1B2)",
+    "finish": "1",
+    "prize": 480.0
+   },
+   {
+    "date": "2026/10/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "伝統と未来、躍進する(B1B2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アーバンステージ卯月(B2B3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アクアマリン賞競走(B2)",
+    "finish": "1",
+    "prize": 440.0
+   },
+   {
+    "date": "2026/01/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "白富士賞競走(B2B3)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2025/08/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "黒潮盃競走(重賞)",
+    "finish": "2",
+    "prize": 595.0
+   },
+   {
+    "date": "2025/07/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "明星賞競走(B2)",
+    "finish": "1",
+    "prize": 440.0
+   },
+   {
+    "date": "2025/02/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳三 四",
+    "finish": "1",
+    "prize": 280.0
+   },
+   {
+    "date": "2025/01/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳四 五",
+    "finish": "2",
+    "prize": 112.0
+   },
+   {
+    "date": "2025/01/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳12 13",
+    "finish": "1",
+    "prize": 280.0
+   },
+   {
+    "date": "2024/12/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2026/11/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/02/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/01/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

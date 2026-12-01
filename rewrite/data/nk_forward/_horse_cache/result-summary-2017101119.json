@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017101119",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2020/03/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ベストビット特別(3歳未格)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2020/01/26",
+    "venue": "1中山9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/06",
+    "venue": "1中山2",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "4",
+    "prize": 90.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/03/11",
+  "graded": [],
+  "win_races": []
+ }
+}

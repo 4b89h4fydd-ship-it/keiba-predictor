@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021103399",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2024/10/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "直杜&捺妃大宴会杯(C2)",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2024/09/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3特編(3歳3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "たんパンやろう生誕!(3歳)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/08/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "おぱ村上お誕生日おめ(3歳)",
+    "finish": "4",
+    "prize": 4.8
+   },
+   {
+    "date": "2024/07/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 5",
+    "finish": "4",
+    "prize": 4.8
+   },
+   {
+    "date": "2024/07/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "隆惟・杏奈結婚式記念(3歳7)",
+    "finish": "3",
+    "prize": 6.4
+   },
+   {
+    "date": "2024/02/11",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/10/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/08/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

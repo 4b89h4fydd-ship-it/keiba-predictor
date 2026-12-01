@@ -1,0 +1,140 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016103080",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2023/05/28",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "青嵐賞(2勝クラス)",
+    "finish": "1",
+    "prize": 1573.8
+   },
+   {
+    "date": "2023/04/16",
+    "venue": "1福島4",
+    "circuit": "JRA",
+    "race_name": "奥の細道特別(2勝クラス)",
+    "finish": "4",
+    "prize": 230.0
+   },
+   {
+    "date": "2023/02/11",
+    "venue": "1東京5",
+    "circuit": "JRA",
+    "race_name": "箱根特別(2勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/25",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "グッドラックH(2勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/12",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "4",
+    "prize": 170.0
+   },
+   {
+    "date": "2022/04/30",
+    "venue": "1福島5",
+    "circuit": "JRA",
+    "race_name": "雄国沼特別(2勝クラス)",
+    "finish": "2",
+    "prize": 608.0
+   },
+   {
+    "date": "2021/07/03",
+    "venue": "1福島1",
+    "circuit": "JRA",
+    "race_name": "開成山特別(1勝クラス)",
+    "finish": "1",
+    "prize": 1081.7
+   },
+   {
+    "date": "2021/05/23",
+    "venue": "2新潟6",
+    "circuit": "JRA",
+    "race_name": "二王子特別(1勝クラス)",
+    "finish": "3",
+    "prize": 275.2
+   },
+   {
+    "date": "2021/04/11",
+    "venue": "1新潟2",
+    "circuit": "JRA",
+    "race_name": "石打特別(1勝クラス)",
+    "finish": "3",
+    "prize": 275.6
+   },
+   {
+    "date": "2020/04/05",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "3",
+    "prize": 190.0
+   },
+   {
+    "date": "2020/03/08",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/05",
+    "venue": "3新潟1",
+    "circuit": "JRA",
+    "race_name": "瓢湖特別(1勝クラス)",
+    "finish": "2",
+    "prize": 428.8
+   },
+   {
+    "date": "2019/08/31",
+    "venue": "2新潟11",
+    "circuit": "JRA",
+    "race_name": "糸魚川特別(1勝クラス)",
+    "finish": "4",
+    "prize": 160.0
+   },
+   {
+    "date": "2019/07/13",
+    "venue": "2福島5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/05/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/05/28",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/07/03",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/07/13",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

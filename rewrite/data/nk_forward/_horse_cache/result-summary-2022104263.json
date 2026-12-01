@@ -1,0 +1,224 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104263",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B26",
+    "finish": "2",
+    "prize": 17.0
+   },
+   {
+    "date": "2026/10/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B25",
+    "finish": "4",
+    "prize": 6.5
+   },
+   {
+    "date": "2026/10/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天ポイントが貯まる(B2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B25",
+    "finish": "2",
+    "prize": 17.0
+   },
+   {
+    "date": "2026/08/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B22",
+    "finish": "4",
+    "prize": 6.5
+   },
+   {
+    "date": "2026/08/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B23",
+    "finish": "2",
+    "prize": 17.0
+   },
+   {
+    "date": "2026/07/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B25",
+    "finish": "4",
+    "prize": 6.5
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "あづ聖誕つにてんてん(B2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "いっぱい食べよう海幸(B2特別)",
+    "finish": "4",
+    "prize": 6.5
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B23",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B23",
+    "finish": "4",
+    "prize": 6.5
+   },
+   {
+    "date": "2026/04/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C12",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/03/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "青島カップ感謝と愛を(C1)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/03/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "富山の酪農応援賞(C2)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2025/12/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C27",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "柊果ちゃん誕生おめで(C2)",
+    "finish": "4",
+    "prize": 5.1
+   },
+   {
+    "date": "2025/11/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C25",
+    "finish": "2",
+    "prize": 13.7
+   },
+   {
+    "date": "2025/11/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C25 特別編成(C2特別)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2025/10/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C216",
+    "finish": "2",
+    "prize": 13.7
+   },
+   {
+    "date": "2025/09/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フォーチュネイトむく(C13歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/03",
+    "venue": "2新潟4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/26",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/27",
+    "venue": "1福島6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/04/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

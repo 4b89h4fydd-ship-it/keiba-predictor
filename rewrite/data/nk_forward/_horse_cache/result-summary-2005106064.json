@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2005106064",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2008/08/17",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2一組二組",
+    "finish": "5",
+    "prize": 0.7
+   },
+   {
+    "date": "2008/06/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2二組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2008/06/21",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2三組",
+    "finish": "3",
+    "prize": 2.0
+   },
+   {
+    "date": "2008/06/08",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2二組",
+    "finish": "2",
+    "prize": 3.5
+   },
+   {
+    "date": "2008/05/26",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2四組",
+    "finish": "2",
+    "prize": 3.5
+   },
+   {
+    "date": "2008/04/13",
+    "venue": "1福島2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/03/16",
+    "venue": "1中京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/02/17",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/01/19",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2007/12/22",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2007/12/15",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2008/08/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2008/06/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

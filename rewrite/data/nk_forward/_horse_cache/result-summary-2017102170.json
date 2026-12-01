@@ -1,0 +1,373 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017102170",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2024/12/22",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "有馬記念(GI)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/06",
+    "venue": "5京都2",
+    "circuit": "JRA",
+    "race_name": "京都大賞典(GII)",
+    "finish": "2",
+    "prize": 2722.0
+   },
+   {
+    "date": "2024/06/23",
+    "venue": "4京都8",
+    "circuit": "JRA",
+    "race_name": "宝塚記念(GI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/28",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "天皇賞(春)(GI)",
+    "finish": "3",
+    "prize": 5554.0
+   },
+   {
+    "date": "2024/03/17",
+    "venue": "1阪神8",
+    "circuit": "JRA",
+    "race_name": "阪神大賞典(GII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/24",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "有馬記念(GI)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/26",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "ジャパンC(GI)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/09",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "京都大賞典(GII)",
+    "finish": "3",
+    "prize": 1714.2
+   },
+   {
+    "date": "2023/06/25",
+    "venue": "3阪神8",
+    "circuit": "JRA",
+    "race_name": "宝塚記念(GI)",
+    "finish": "5",
+    "prize": 2200.0
+   },
+   {
+    "date": "2023/04/30",
+    "venue": "1京都4",
+    "circuit": "JRA",
+    "race_name": "天皇賞(春)(GI)",
+    "finish": "2",
+    "prize": 8902.0
+   },
+   {
+    "date": "2023/03/19",
+    "venue": "1阪神12",
+    "circuit": "JRA",
+    "race_name": "阪神大賞典(GII)",
+    "finish": "5",
+    "prize": 670.0
+   },
+   {
+    "date": "2022/12/25",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "有馬記念(GI)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/02",
+    "venue": "パリロンシャン",
+    "circuit": "OVS",
+    "race_name": "凱旋門賞(GI)",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/26",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "宝塚記念(GI)",
+    "finish": "4",
+    "prize": 3000.0
+   },
+   {
+    "date": "2022/05/01",
+    "venue": "2阪神12",
+    "circuit": "JRA",
+    "race_name": "天皇賞(春)(GI)",
+    "finish": "2",
+    "prize": 8108.0
+   },
+   {
+    "date": "2022/03/20",
+    "venue": "1阪神12",
+    "circuit": "JRA",
+    "race_name": "阪神大賞典(GII)",
+    "finish": "1",
+    "prize": 6792.4
+   },
+   {
+    "date": "2021/12/26",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "有馬記念(GI)",
+    "finish": "2",
+    "prize": 12096.0
+   },
+   {
+    "date": "2021/10/03",
+    "venue": "パリロンシャン",
+    "circuit": "OVS",
+    "race_name": "凱旋門賞(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/12",
+    "venue": "パリロンシャン",
+    "circuit": "OVS",
+    "race_name": "フォワ賞(GII)",
+    "finish": "1",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/02",
+    "venue": "2阪神12",
+    "circuit": "JRA",
+    "race_name": "天皇賞(春)(GI)",
+    "finish": "2",
+    "prize": 6102.0
+   },
+   {
+    "date": "2021/03/21",
+    "venue": "1阪神12",
+    "circuit": "JRA",
+    "race_name": "阪神大賞典(GII)",
+    "finish": "1",
+    "prize": 6792.4
+   },
+   {
+    "date": "2021/01/05",
+    "venue": "1中山1",
+    "circuit": "JRA",
+    "race_name": "日刊スポ賞中山金杯(GIII)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/25",
+    "venue": "4京都6",
+    "circuit": "JRA",
+    "race_name": "菊花賞(GI)",
+    "finish": "4",
+    "prize": 1800.0
+   },
+   {
+    "date": "2020/09/27",
+    "venue": "2中京7",
+    "circuit": "JRA",
+    "race_name": "神戸新聞杯(GII)",
+    "finish": "4",
+    "prize": 810.0
+   },
+   {
+    "date": "2020/05/31",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "5",
+    "prize": 2000.0
+   },
+   {
+    "date": "2020/05/09",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "京都新聞杯(GII)",
+    "finish": "1",
+    "prize": 5496.6
+   },
+   {
+    "date": "2020/04/19",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/04",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "アザレア賞(1勝クラス)",
+    "finish": "2",
+    "prize": 405.2
+   },
+   {
+    "date": "2020/01/05",
+    "venue": "1京都1",
+    "circuit": "JRA",
+    "race_name": "福寿草特別(1勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/03",
+    "venue": "5京都2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2019/10/13",
+    "venue": "4京都4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 1,
+  "last_date": "2024/12/22",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "京都大賞典",
+    "grade": "G2",
+    "prize": 2722.0,
+    "date": "2024/10/06",
+    "race_name": "京都大賞典(GII)"
+   },
+   {
+    "finish": 3,
+    "name": "天皇賞(春)",
+    "grade": "G1",
+    "prize": 5554.0,
+    "date": "2024/04/28",
+    "race_name": "天皇賞(春)(GI)"
+   },
+   {
+    "finish": 3,
+    "name": "京都大賞典",
+    "grade": "G2",
+    "prize": 1714.2,
+    "date": "2023/10/09",
+    "race_name": "京都大賞典(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "天皇賞(春)",
+    "grade": "G1",
+    "prize": 8902.0,
+    "date": "2023/04/30",
+    "race_name": "天皇賞(春)(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "天皇賞(春)",
+    "grade": "G1",
+    "prize": 8108.0,
+    "date": "2022/05/01",
+    "race_name": "天皇賞(春)(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "阪神大賞典",
+    "grade": "G2",
+    "prize": 6792.4,
+    "date": "2022/03/20",
+    "race_name": "阪神大賞典(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "有馬記念",
+    "grade": "G1",
+    "prize": 12096.0,
+    "date": "2021/12/26",
+    "race_name": "有馬記念(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "フォワ賞",
+    "grade": "G2",
+    "prize": 0.0,
+    "date": "2021/09/12",
+    "race_name": "フォワ賞(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "天皇賞(春)",
+    "grade": "G1",
+    "prize": 6102.0,
+    "date": "2021/05/02",
+    "race_name": "天皇賞(春)(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "阪神大賞典",
+    "grade": "G2",
+    "prize": 6792.4,
+    "date": "2021/03/21",
+    "race_name": "阪神大賞典(GII)"
+   },
+   {
+    "finish": 1,
+    "name": "京都新聞杯",
+    "grade": "G2",
+    "prize": 5496.6,
+    "date": "2020/05/09",
+    "race_name": "京都新聞杯(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2022/03/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/09/12",
+    "circuit": "OVS"
+   },
+   {
+    "date": "2021/03/21",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/05/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/11/03",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

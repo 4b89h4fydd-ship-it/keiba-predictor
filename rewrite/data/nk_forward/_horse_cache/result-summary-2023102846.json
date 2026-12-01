@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102846",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "汐見坂賞競走(B3)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2026/08/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "宮益坂賞競走(B3)",
+    "finish": "3",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "黒潮盃競走(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "明星賞競走(B2)",
+    "finish": "1",
+    "prize": 460.0
+   },
+   {
+    "date": "2026/04/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "クラシックチャレンジ(OP)(3歳)",
+    "finish": "3",
+    "prize": 150.0
+   },
+   {
+    "date": "2026/03/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "1",
+    "prize": 280.0
+   },
+   {
+    "date": "2026/02/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "境川賞(3歳七)",
+    "finish": "1",
+    "prize": 280.0
+   },
+   {
+    "date": "2025/11/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "2",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

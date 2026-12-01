@@ -1,0 +1,265 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102078",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2022/01/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "チバテレ盃(OP)(4上)",
+    "finish": "5",
+    "prize": 60.0
+   },
+   {
+    "date": "2021/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京シンデレラマイル(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "JBCレディスクラシ(JpnI)",
+    "finish": "5",
+    "prize": 205.0
+   },
+   {
+    "date": "2021/10/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "レディスプレリュード(JpnII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/29",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ビューチフルドリーマ(重賞)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2021/07/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫サマークイーン賞(重賞)",
+    "finish": "2",
+    "prize": 240.0
+   },
+   {
+    "date": "2021/07/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和スプリントオープ(OP)(3上)",
+    "finish": "4",
+    "prize": 90.0
+   },
+   {
+    "date": "2020/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京シンデレラマイル(重賞)",
+    "finish": "4",
+    "prize": 130.0
+   },
+   {
+    "date": "2020/12/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クイーン賞(JpnIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/11",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "グリーンチャンネルC(L)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/20",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "ラジオ日本賞(OP)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/12",
+    "venue": "2函館4",
+    "circuit": "JRA",
+    "race_name": "マリーンS(OP)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "マリーンC(JpnIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "エンプレス杯(JpnII)",
+    "finish": "5",
+    "prize": 175.0
+   },
+   {
+    "date": "2020/02/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀記念(JpnIII)",
+    "finish": "4",
+    "prize": 138.0
+   },
+   {
+    "date": "2019/12/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クイーン賞(JpnIII)",
+    "finish": "3",
+    "prize": 420.0
+   },
+   {
+    "date": "2019/10/12",
+    "venue": "4京都3",
+    "circuit": "JRA",
+    "race_name": "太秦S(OP)",
+    "finish": "4",
+    "prize": 330.0
+   },
+   {
+    "date": "2019/08/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ブリーダーズゴールド(JpnIII)",
+    "finish": "3",
+    "prize": 465.0
+   },
+   {
+    "date": "2019/06/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "関東オークス【指定交(JpnII)",
+    "finish": "1",
+    "prize": 3200.0
+   },
+   {
+    "date": "2019/03/31",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "伏竜S(OP)",
+    "finish": "3",
+    "prize": 452.6
+   },
+   {
+    "date": "2019/02/23",
+    "venue": "1小倉5",
+    "circuit": "JRA",
+    "race_name": "くすのき賞(500万下)",
+    "finish": "1",
+    "prize": 1035.7
+   },
+   {
+    "date": "2019/01/26",
+    "venue": "1中京3",
+    "circuit": "JRA",
+    "race_name": "はこべら賞(500万下)",
+    "finish": "5",
+    "prize": 100.0
+   },
+   {
+    "date": "2018/11/24",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "カトレア賞(500万下)",
+    "finish": "5",
+    "prize": 100.0
+   },
+   {
+    "date": "2018/10/13",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "プラタナス賞(500万下)",
+    "finish": "3",
+    "prize": 253.0
+   },
+   {
+    "date": "2018/08/04",
+    "venue": "2新潟3",
+    "circuit": "JRA",
+    "race_name": "ダリア賞(OP)",
+    "finish": "5",
+    "prize": 160.0
+   },
+   {
+    "date": "2018/06/16",
+    "venue": "3東京5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2022/01/12",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "クイーン賞",
+    "grade": "G3",
+    "prize": 420.0,
+    "date": "2019/12/11",
+    "race_name": "クイーン賞(JpnIII)"
+   },
+   {
+    "finish": 3,
+    "name": "ブリーダーズゴールド",
+    "grade": "G3",
+    "prize": 465.0,
+    "date": "2019/08/15",
+    "race_name": "ブリーダーズゴールド(JpnIII)"
+   },
+   {
+    "finish": 1,
+    "name": "関東オークス",
+    "grade": "G2",
+    "prize": 3200.0,
+    "date": "2019/06/12",
+    "race_name": "関東オークス【指定交(JpnII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2021/08/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/06/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/02/23",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/06/16",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

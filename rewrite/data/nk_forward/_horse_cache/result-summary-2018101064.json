@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018101064",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2021/04/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳九",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2021/02/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳十",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2021/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八 未出走(未出走)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "パプリカデビュー(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/04/09",
+  "graded": [],
+  "win_races": []
+ }
+}

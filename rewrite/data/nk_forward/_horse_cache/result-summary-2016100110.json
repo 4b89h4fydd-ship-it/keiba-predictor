@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016100110",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2019/01/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "冬将軍賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/21",
+    "venue": "3中京7",
+    "circuit": "JRA",
+    "race_name": "報知杯中京2歳S(OP)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/07",
+    "venue": "2福島3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/01/24",
+  "graded": [],
+  "win_races": []
+ }
+}

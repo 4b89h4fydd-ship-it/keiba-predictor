@@ -1,0 +1,160 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019100240",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2023/06/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スペリオーレ賞(C1二)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2023/05/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "クラセアルタ賞(C1二)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "牡丹特別(C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "藤袴賞(C1二)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2022/10/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "地方競馬教養C第10(C1二)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2022/09/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "葉鶏頭賞(C1二)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "やまなみ五湖「相模湖(C1五)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2022/08/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "マーチフラワー賞(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フリオーソ・メモリア(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ガーネットフラワー賞(3歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/01/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "だるま落とし特別(3歳)",
+    "finish": "3",
+    "prize": 52.5
+   },
+   {
+    "date": "2021/12/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アリジゴク特別(2歳)",
+    "finish": "1",
+    "prize": 190.0
+   },
+   {
+    "date": "2021/10/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳4",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2021/09/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "未受賞(2歳)",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2021/08/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2023/06/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/08/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/12/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

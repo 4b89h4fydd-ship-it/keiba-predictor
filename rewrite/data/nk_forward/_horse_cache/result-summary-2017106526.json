@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017106526",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2020/10/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー19組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 5",
+    "finish": "3",
+    "prize": 3.7
+   },
+   {
+    "date": "2020/08/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 7",
+    "finish": "3",
+    "prize": 3.7
+   },
+   {
+    "date": "2020/08/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 7",
+    "finish": "3",
+    "prize": 3.7
+   },
+   {
+    "date": "2020/08/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 二走1(3歳二走)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 6",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2020/06/27",
+    "venue": "3東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/29",
+    "venue": "2中山1",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/10/04",
+  "graded": [],
+  "win_races": []
+ }
+}

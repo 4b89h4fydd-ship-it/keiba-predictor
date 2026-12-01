@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015104095",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2019/12/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "メリークリスマス賞(C111)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "すみだ賞(C1)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬いぞニンニク3連単(C1)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2018/10/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1三 四",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2018/08/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "テーブルマジックLU(3歳)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2018/07/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "西瓜特別(3歳)",
+    "finish": "4",
+    "prize": 27.0
+   },
+   {
+    "date": "2018/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "メビウス杯(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "3",
+    "prize": 28.0
+   },
+   {
+    "date": "2017/12/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カトレアデビュー(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2019/12/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/08/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/12/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

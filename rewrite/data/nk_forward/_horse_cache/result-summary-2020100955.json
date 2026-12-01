@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100955",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2025/04/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ダイヤモンド特選(C1)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー5組",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/06/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "旦月賞(C1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/06/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー13組",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/05/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー8組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/04/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー16組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/03/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ちばりよ?沖縄酪農応(C2)",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2024/02/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー26組",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2023/09/18",
+    "venue": "4阪神5",
+    "circuit": "JRA",
+    "race_name": "生田特別(1勝クラス)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/19",
+    "venue": "3小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 7,
+  "ovs_wins": 0,
+  "last_date": "2025/04/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/07/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/06/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/06/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/05/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/04/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/03/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/02/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

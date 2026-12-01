@@ -1,0 +1,40 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104363",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "びらとり和牛・トマト(C4)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/08/11",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/09/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

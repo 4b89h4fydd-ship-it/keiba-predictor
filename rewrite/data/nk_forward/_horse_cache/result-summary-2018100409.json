@@ -1,0 +1,60 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018100409",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2022/01/05",
+    "venue": "1中山1",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/30",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "5",
+    "prize": 76.0
+   },
+   {
+    "date": "2021/03/27",
+    "venue": "3中山1",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "2",
+    "prize": 290.0
+   },
+   {
+    "date": "2020/11/23",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "東京スポーツ杯2歳S(GIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/26",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/01/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/07/26",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

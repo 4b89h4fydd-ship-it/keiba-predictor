@@ -1,0 +1,280 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017100834",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2021/12/14",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1四組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "但馬牛特別B1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "A2B1",
+    "finish": "4",
+    "prize": 27.0
+   },
+   {
+    "date": "2021/10/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/22",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "メトロポリタン盛岡N(B1)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2021/08/09",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "楽天競馬で岩手競馬L(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/27",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "マルカブ賞(B2)",
+    "finish": "5",
+    "prize": 2.3
+   },
+   {
+    "date": "2021/06/28",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ゴールドドリーム特別(B2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/14",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2021/05/31",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/16",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "2",
+    "prize": 15.8
+   },
+   {
+    "date": "2021/05/05",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "2",
+    "prize": 15.8
+   },
+   {
+    "date": "2021/04/19",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ブルースピネル賞(B2)",
+    "finish": "5",
+    "prize": 2.3
+   },
+   {
+    "date": "2021/03/12",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "復興応援ありがとう陸(B2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/11",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2一組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/31",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2二組",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2020/12/21",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2二組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/07",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2七組",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2020/11/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2七組",
+    "finish": "3",
+    "prize": 4.0
+   },
+   {
+    "date": "2020/11/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2八組",
+    "finish": "2",
+    "prize": 7.0
+   },
+   {
+    "date": "2020/11/07",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2九組",
+    "finish": "2",
+    "prize": 7.0
+   },
+   {
+    "date": "2020/10/31",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2九組",
+    "finish": "3",
+    "prize": 4.0
+   },
+   {
+    "date": "2020/10/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2八組",
+    "finish": "3",
+    "prize": 4.0
+   },
+   {
+    "date": "2020/08/02",
+    "venue": "2新潟4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/18",
+    "venue": "2阪神7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/14",
+    "venue": "1阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/22",
+    "venue": "2京都7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "雪割草賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/02",
+    "venue": "5京都1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2021/12/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/08/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/06/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/12/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/12/07",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020106267",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2023/05/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ぎふ清流C(重賞)",
+    "finish": "4",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/05/05",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2023/04/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "若草賞土古記念(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/26",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "兵庫クイーンセレクシ(重賞)",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2022/12/31",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2022/12/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2022/09/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "園田プリンセスC(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳OP(OP)",
+    "finish": "5",
+    "prize": 4.9
+   },
+   {
+    "date": "2022/07/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フルールカップ〔H3(重賞)",
+    "finish": "3",
+    "prize": 63.0
+   },
+   {
+    "date": "2022/06/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(OP)(2歳)",
+    "finish": "4",
+    "prize": 30.8
+   },
+   {
+    "date": "2022/05/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2022/05/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "2",
+    "prize": 33.6
+   },
+   {
+    "date": "2022/04/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "3",
+    "prize": 52.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2023/05/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/12/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/12/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/05/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

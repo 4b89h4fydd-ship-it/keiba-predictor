@@ -1,0 +1,119 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019104131",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2022/11/20",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー20",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2022/11/06",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー21",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/23",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー21",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/10",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー24",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー7",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/03",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー7",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ファイナルレース(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/30",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー6",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/22",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "続玉ちゃん大好き特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー4",
+    "finish": "4",
+    "prize": 7.5
+   },
+   {
+    "date": "2022/01/09",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/25",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/16",
+    "venue": "4東京3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/11/20",
+  "graded": [],
+  "win_races": []
+ }
+}

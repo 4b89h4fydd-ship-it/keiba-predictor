@@ -1,0 +1,145 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020101678",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2025/10/26",
+    "venue": "4新潟4",
+    "circuit": "JRA",
+    "race_name": "ルミエールオータムD(L)",
+    "finish": "5",
+    "prize": 270.0
+   },
+   {
+    "date": "2025/05/25",
+    "venue": "1新潟8",
+    "circuit": "JRA",
+    "race_name": "韋駄天S(OP)",
+    "finish": "2",
+    "prize": 929.8
+   },
+   {
+    "date": "2025/03/23",
+    "venue": "2中京4",
+    "circuit": "JRA",
+    "race_name": "愛知杯(GIII)",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/18",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "カーバンクルS(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/27",
+    "venue": "4新潟8",
+    "circuit": "JRA",
+    "race_name": "ルミエールオータムD(L)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/19",
+    "venue": "1新潟8",
+    "circuit": "JRA",
+    "race_name": "韋駄天S(OP)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/28",
+    "venue": "2京都2",
+    "circuit": "JRA",
+    "race_name": "シルクロードS(GIII)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/08",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "カーバンクルS(OP)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/11",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "函館スプリントS(GIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/12",
+    "venue": "1阪神10",
+    "circuit": "JRA",
+    "race_name": "フィリーズレビュー(GII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/11",
+    "venue": "6阪神4",
+    "circuit": "JRA",
+    "race_name": "阪神ジュベナイルF(GI)",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/05",
+    "venue": "5阪神1",
+    "circuit": "JRA",
+    "race_name": "KBSファンタジーS(GIII)",
+    "finish": "1",
+    "prize": 2945.5
+   },
+   {
+    "date": "2022/08/14",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 520.0
+   },
+   {
+    "date": "2022/07/17",
+    "venue": "2福島6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/10/26",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "KBSファンタジーS",
+    "grade": "G3",
+    "prize": 2945.5,
+    "date": "2022/11/05",
+    "race_name": "KBSファンタジーS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2022/11/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/08/14",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

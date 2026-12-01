@@ -1,0 +1,69 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019105431",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2023/06/18",
+    "venue": "3東京6",
+    "circuit": "JRA",
+    "race_name": "多摩川S(3勝クラス)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/03",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "ラジオNIKKEI賞(GIII)",
+    "finish": "4",
+    "prize": 600.0
+   },
+   {
+    "date": "2022/05/08",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "NHKマイルC(GI)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/13",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "デイリー杯2歳S(GII)",
+    "finish": "2",
+    "prize": 1507.2
+   },
+   {
+    "date": "2021/08/28",
+    "venue": "4新潟5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/06/18",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "デイリー杯2歳S",
+    "grade": "G2",
+    "prize": 1507.2,
+    "date": "2021/11/13",
+    "race_name": "デイリー杯2歳S(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2021/08/28",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

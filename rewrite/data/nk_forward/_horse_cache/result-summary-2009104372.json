@@ -1,0 +1,177 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009104372",
+ "as_of": "2026-11-16",
+ "value": {
+  "races": [
+   {
+    "date": "2015/08/08",
+    "venue": "2新潟3",
+    "circuit": "JRA",
+    "race_name": "阿賀野川特別(1000万下)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/02",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "陣馬特別(1000万下)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/04",
+    "venue": "3中山3",
+    "circuit": "JRA",
+    "race_name": "安房特別(1000万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/03/14",
+    "venue": "2中山5",
+    "circuit": "JRA",
+    "race_name": "館山特別(1000万下)",
+    "finish": "3",
+    "prize": 382.8
+   },
+   {
+    "date": "2015/02/07",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "木津川特別(1000万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/12",
+    "venue": "4京都2",
+    "circuit": "JRA",
+    "race_name": "清滝特別(1000万下)",
+    "finish": "3",
+    "prize": 373.6
+   },
+   {
+    "date": "2014/09/21",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳以上1000万下",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/20",
+    "venue": "2東京1",
+    "circuit": "JRA",
+    "race_name": "メトロポリタンS(OP)",
+    "finish": "4",
+    "prize": 330.0
+   },
+   {
+    "date": "2012/10/21",
+    "venue": "4京都7",
+    "circuit": "JRA",
+    "race_name": "菊花賞(GI)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/09/17",
+    "venue": "4中山5",
+    "circuit": "JRA",
+    "race_name": "セントライト記念(GII)",
+    "finish": "4",
+    "prize": 780.0
+   },
+   {
+    "date": "2012/05/27",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/04/28",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "テレビ東京杯青葉賞(GII)",
+    "finish": "2",
+    "prize": 2135.6
+   },
+   {
+    "date": "2012/03/31",
+    "venue": "3中山3",
+    "circuit": "JRA",
+    "race_name": "山吹賞(500万下)",
+    "finish": "1",
+    "prize": 972.4
+   },
+   {
+    "date": "2012/01/28",
+    "venue": "2京都1",
+    "circuit": "JRA",
+    "race_name": "梅花賞(500万下)",
+    "finish": "3",
+    "prize": 242.7
+   },
+   {
+    "date": "2012/01/09",
+    "venue": "1京都3",
+    "circuit": "JRA",
+    "race_name": "福寿草特別(500万下)",
+    "finish": "5",
+    "prize": 95.0
+   },
+   {
+    "date": "2011/12/24",
+    "venue": "6阪神7",
+    "circuit": "JRA",
+    "race_name": "ラジオNIKKEI杯(GIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/10/29",
+    "venue": "5京都7",
+    "circuit": "JRA",
+    "race_name": "萩S(OP)",
+    "finish": "3",
+    "prize": 402.8
+   },
+   {
+    "date": "2011/09/19",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2015/08/08",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "テレビ東京杯青葉賞",
+    "grade": "G2",
+    "prize": 2135.6,
+    "date": "2012/04/28",
+    "race_name": "テレビ東京杯青葉賞(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2012/03/31",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2011/09/19",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}
