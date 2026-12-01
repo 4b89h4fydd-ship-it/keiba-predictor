@@ -1,0 +1,119 @@
+name: arvexq-backfill
+
+# Research backfill (2026-12-01, user order "過去データを集め直して").
+# One past date per run: collect the pre-race netkeiba materials and the
+# results for that date, convert them into odds-free lane records with
+# results plus market rows (rewrite/data/research), commit only those,
+# then dispatch itself for the previous date until FLOOR. The raw
+# collection (nk_forward, horse cache) is NOT committed — the horse
+# cache is kept in the Actions cache instead. The production training
+# set and the published product are untouched.
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Date YYYY-MM-DD (blank = the day before the earliest backfilled date)"
+        required: false
+        type: string
+      chain:
+        description: "Dispatch the previous date when done"
+        required: false
+        default: "true"
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: arvexq-backfill
+  cancel-in-progress: false
+
+env:
+  FLOOR: "2026-08-01"
+
+jobs:
+  backfill:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install -q requests beautifulsoup4
+      - name: Pick the date
+        id: d
+        run: |
+          D="${{ inputs.date }}"
+          if [ -z "$D" ]; then
+            FIRST=$(ls rewrite/data/research/backfill/nar 2>/dev/null | sed 's/\.json$//' | sort | head -1)
+            [ -n "$FIRST" ] || FIRST=2026-11-17
+            D=$(date -d "$FIRST -1 day" +%F)
+          fi
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          echo "backfill date: $D"
+          if [[ "$D" < "$FLOOR" ]]; then echo "stop=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Restore the horse cache
+        if: steps.d.outputs.stop != '1'
+        uses: actions/cache@v4
+        with:
+          path: rewrite/data/nk_forward/_horse_cache
+          key: nk-horse-cache-${{ github.run_id }}
+          restore-keys: nk-horse-cache-
+      - name: Collect materials and results
+        if: steps.d.outputs.stop != '1'
+        env:
+          NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
+          NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          D="${{ steps.d.outputs.date }}"
+          python scripts/netkeiba_direct_collect.py --date "$D" \
+            --out-root rewrite/data/nk_forward --circuits jra,nar \
+            --delay-sec 0.3 --no-gate || echo "collect exited $? (kept what was collected)"
+          python scripts/netkeiba_direct_results.py --date "$D" \
+            --out-root rewrite/data/nk_results --circuits jra,nar || echo "results exited $?"
+          # the JRA record builder reads course persons from the date's nk materials
+          DAY="rewrite/data/nk_forward/$D"
+          if [ -d "$DAY/jra" ]; then
+            BOX="$DAY/jra"
+            python scripts/arvexq_nk_materials_build.py --date "$D" --circuit jra \
+              --speed-index "$BOX/speed-index.json" --course-analysis "$BOX/course-analysis.json" \
+              --targets "$DAY/course-analysis-targets.json" --newspaper "$BOX/newspaper.json" \
+              --pace-forecast "$BOX/pace-forecast.json" --nk-judgements "$BOX/nk-judgements.json" \
+              --stable-comments "$BOX/stable-comments.json" --odds "$BOX/odds.json" \
+              --horse-analysis "$BOX/horse-analysis.json" --race-entries "$BOX/race-entries.json" \
+              --race-details-dir "$DAY/race-details" --horse-profiles "$DAY/horse-profiles.json" \
+              --out "rewrite/data/nk_materials/$D-jra.json" || true
+          fi
+      - name: Convert and commit the research rows
+        if: steps.d.outputs.stop != '1'
+        run: |
+          D="${{ steps.d.outputs.date }}"
+          python scripts/arvexq_backfill_build.py --date "$D"
+          # an empty day (no races) still marks the date as done
+          mkdir -p rewrite/data/research/backfill/nar
+          [ -f "rewrite/data/research/backfill/nar/$D.json" ] || echo "[]" > "rewrite/data/research/backfill/nar/$D.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git add rewrite/data/research/backfill rewrite/data/research/market_rows.jsonl
+            git diff --cached --quiet && break
+            git commit -q -m "data: research backfill $D"
+            git push -q origin HEAD:main && break
+            git reset -q --soft HEAD~1
+            git fetch -q origin main && git reset -q --hard origin/main
+            python scripts/arvexq_backfill_build.py --date "$D"
+            [ -f "rewrite/data/research/backfill/nar/$D.json" ] || echo "[]" > "rewrite/data/research/backfill/nar/$D.json"
+            sleep $((attempt * 5))
+          done
+      - name: Continue with the previous date
+        if: steps.d.outputs.stop != '1' && (inputs.chain || 'true') == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          PREV=$(date -d "${{ steps.d.outputs.date }} -1 day" +%F)
+          gh workflow run arvexq-backfill.yml --ref main -f date="$PREV" -f chain=true
