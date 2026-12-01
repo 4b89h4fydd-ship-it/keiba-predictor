@@ -2,7 +2,7 @@
  "version": "nk-materials-v14",
  "date": "2026-11-30",
  "source": "netkeiba-forward-collection",
- "generatedAt": "2026-12-01T20:10:21+09:00",
+ "generatedAt": "2026-12-01T20:13:37+09:00",
  "fieldCoverage": {
   "horses": 40,
   "speed": 33,
@@ -55,6 +55,7 @@
   "mariaIndex": "all target races explicitly recorded the Maria opinion as unpublished",
   "babaIndex": "all target races explicitly recorded the track-aptitude opinion as unpublished",
   "nkAiScore": "master-course-only source, outside the current plan; never produced",
+  "stableComment": "the source published no stable comments for these races (published=false)",
   "styleClass": "the collected pace pages returned no per-horse style labels; nulls are preserved in pace-forecast.json",
   "stretch": "the collected pace pages returned no per-horse stretch ratings; nulls are preserved in pace-forecast.json",
   "firstCorner": "no exact track/surface/distance match exists in the supplied course-geometry records",
@@ -63,9 +64,7 @@
   "pressRating": "the collected newspaper rows contain no numeric rating values",
   "courseJockey": "no course-level jockey counts were returned; raw AplFreqSum jockey records remain preserved in horse-analysis.json"
  },
- "zeroCoverageUnexplained": [
-  "stableComment"
- ],
+ "zeroCoverageUnexplained": [],
  "races": {
   "jra-2026-11-30-東京-12": {
    "netkeibaRaceId": "202605050912",
