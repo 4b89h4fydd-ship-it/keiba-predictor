@@ -175,6 +175,47 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(result["meta"]["surface"], "ダート")
         self.assertEqual(result["meta"]["distance"], 1600)
 
+    def test_shutuba_keeps_obstacle_races_in_scope(self):
+        html = (SHUTUBA_HTML.replace("東京", "中山")
+                .replace("ダート1600m", "障害2880m"))
+        result = nk.parse_shutuba(html)
+        self.assertEqual(result["meta"]["surface"], "障害")
+        self.assertEqual(result["meta"]["distance"], 2880)
+
+    def test_banei_race_is_excluded_before_persistence(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            collector = nk.DayCollector(
+                None, "2026-11-30", Path(tmp), 0.0, nk.ALL_MATERIALS)
+            collector.get = lambda _url, **_kw: SHUTUBA_HTML.replace(
+                "東京", "帯広")
+            collector.collect_race("202646113001", "nar")
+            self.assertEqual(collector.targets, [])
+            self.assertEqual(collector.store["nar"]["entries"], {})
+            self.assertFalse((Path(tmp) / "2026-11-30").exists())
+
+    def test_banei_history_is_excluded_from_horse_materials(self):
+        summary_cells = [
+            "2026/10/20", "帯広ば", "1", "", "ばんえい記念",
+            "", "", "", "", "", "", "1", "1000000"]
+        summary_html = (
+            '<table class="db_h_race_results"><tr><th>header</th></tr>'
+            "<tr>" + "".join(
+                f"<td>{value}</td>" for value in summary_cells)
+            + "</tr></table>")
+        self.assertEqual(
+            nk.parse_db_results_summary(summary_html)["races"], [])
+
+        runs_html = """
+          <table class="db_h_race_results">
+          <tr><th>日付</th><th>開催</th><th>R</th><th>レース名</th>
+          <th>着順</th><th>距離</th><th>馬場</th><th>タイム</th></tr>
+          <tr><td>2026/10/20</td><td>帯広ばんえい</td><td>1</td>
+          <td>ばんえい記念</td><td>1</td><td>直200m</td>
+          <td>不明</td><td>2:00.0</td></tr>
+          </table>
+        """
+        self.assertEqual(nk.parse_db_result_runs(runs_html), [])
+
     def test_shutuba_odds_forecast(self):
         cells = nk.parse_shutuba_odds(SHUTUBA_HTML)
         self.assertEqual(cells["1"], {"forecastWin": 3.5})
@@ -853,6 +894,17 @@ class _FakeResp:
         self.status_code = status
 
 
+class _AuthenticatedFetchSession:
+    def __init__(self, text, url, status=200, authenticated=True):
+        self.text = text
+        self.url = url
+        self.status = status
+        self.cookies = {"nkauth": "test-cookie"} if authenticated else {}
+
+    def get(self, url, timeout=None, headers=None):
+        return _FakeResp(self.text, self.url, status=self.status)
+
+
 class _StubSession:
     """URL の部分一致で応答を返すセッションの代役。
     呼ばれた URL を記録する（試行経路の検証用）。"""
@@ -923,6 +975,41 @@ class Run3FixTests(unittest.TestCase):
         # 入れ替えパス（/api/）も実際に試している
         self.assertTrue(any("/api/" in u for u in stub.calls))
         self.assertTrue(any("/yoso/" in u for u in stub.calls))
+
+    def test_fetch_distinguishes_expired_session(self):
+        session = _AuthenticatedFetchSession(
+            "access denied", "https://race.netkeiba.com/race/speed.html",
+            status=403, authenticated=False)
+        with self.assertRaisesRegex(nk.CollectError, "SESSION_EXPIRED"):
+            nk.fetch_full(session, "https://race.netkeiba.com/race/speed.html")
+
+    def test_fetch_distinguishes_premium_denial(self):
+        session = _AuthenticatedFetchSession(
+            "access denied", "https://race.netkeiba.com/race/speed.html",
+            status=403)
+        with self.assertRaisesRegex(
+                nk.CollectError, "PREMIUM_ACCESS_DENIED"):
+            nk.fetch_full(session, "https://race.netkeiba.com/race/speed.html")
+
+    def test_fetch_detects_premium_gate_page(self):
+        session = _AuthenticatedFetchSession(
+            "<html>プレミアム会員限定コンテンツ</html>",
+            "https://race.netkeiba.com/race/speed.html")
+        with self.assertRaisesRegex(
+                nk.CollectError, "PREMIUM_ACCESS_DENIED"):
+            nk.fetch_full(session, "https://race.netkeiba.com/race/speed.html")
+
+    def test_fetch_detects_login_redirect(self):
+        session = _AuthenticatedFetchSession(
+            "login", "https://regist.netkeiba.com/?pid=login")
+        with self.assertRaisesRegex(nk.CollectError, "SESSION_EXPIRED"):
+            nk.fetch_full(session, "https://race.netkeiba.com/race/speed.html")
+
+    def test_fetch_allows_authenticated_data_page(self):
+        body = "<html>" + ("speed index " * 30) + "</html>"
+        url = "https://race.netkeiba.com/race/speed.html"
+        session = _AuthenticatedFetchSession(body, url)
+        self.assertEqual(nk.fetch_full(session, url), (body, url))
 
     def test_pace_develop_img_phases(self):
         # AiTenkai の DevelopImg が正しい時点に帰属する

@@ -2,11 +2,6 @@ name: netkeiba-login-smoke
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/netkeiba-login-smoke.yml
-      - scripts/netkeiba_direct_collect.py
 
 permissions:
   contents: read

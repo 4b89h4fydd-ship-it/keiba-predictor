@@ -337,6 +337,29 @@ def fetch(session: requests.Session, url: str, **kw) -> str:
     return text
 
 
+def _access_failure(session: requests.Session, final_url: str,
+                    status: int, text: str) -> str | None:
+    """Distinguish an expired login from an authenticated Premium denial."""
+    cookies = getattr(session, "cookies", None)
+    if cookies is not None and not cookies.get("nkauth"):
+        return "SESSION_EXPIRED: nkauth cookie is no longer present"
+    if ("regist.netkeiba.com" in final_url
+            and re.search(r"[?&]pid=login(?:&|$)", final_url)):
+        return "SESSION_EXPIRED: redirected to the login page"
+    if status in (401, 403):
+        return f"PREMIUM_ACCESS_DENIED: HTTP {status}"
+    premium_gates = (
+        "プレミアム会員限定コンテンツ",
+        "プレミアム会員限定",
+        "有料会員限定コンテンツ",
+        "有料会員限定",
+        "会員限定コンテンツ",
+    )
+    if any(marker in text for marker in premium_gates):
+        return "PREMIUM_ACCESS_DENIED: membership gate in response"
+    return None
+
+
 def fetch_full(session: requests.Session, url: str, *,
                min_bytes: int = 200, referer: str | None = None,
                headers: dict | None = None) -> tuple[str, str]:
@@ -359,6 +382,11 @@ def fetch_full(session: requests.Session, url: str, *,
             resp = session.get(url, timeout=30,
                                headers=req_headers or None)
             final_url = resp.url
+            access_failure = _access_failure(
+                session, final_url, resp.status_code, resp.text)
+            if access_failure:
+                raise CollectError(
+                    f"{access_failure}: {url} (final: {final_url})")
             if resp.status_code == 404:
                 raise CollectError(f"404: {url} (final: {final_url})")
             if resp.status_code != 200:
@@ -2569,11 +2597,18 @@ _DB_JRA_VENUES = {"札幌", "函館", "福島", "新潟", "東京", "中山",
                   "中京", "京都", "阪神", "小倉"}
 _DB_NAR_VENUES = {"門別", "盛岡", "水沢", "浦和", "船橋", "大井",
                   "川崎", "金沢", "笠松", "名古屋", "園田", "姫路",
-                  "佐賀", "高知", "帯広"}
+                  "佐賀", "高知"}
 _DB_GRADE_RE = re.compile(r"\((JG|Jpn|G)(I{1,3}|[123])\)")
 _DB_LVL = {"I": 1, "II": 2, "III": 3, "1": 1, "2": 2, "3": 3}
 _DB_SPONSOR_PREFIXES = ["東京中日スポーツ杯", "東京中日S杯",
                         "TV西日本", "テレ玉杯"]
+
+
+def _is_banei_venue(venue):
+    normalized = clean_text(str(venue or ""))
+    folded = normalized.casefold()
+    return ("帯広" in normalized or "ばんえい" in normalized
+            or "obihiro" in folded or "banei" in folded)
 
 
 def _db_circuit_of(venue):
@@ -2622,6 +2657,8 @@ def parse_db_results_summary(html: str):
         date, venue = cells[0], cells[1]
         race_name, finish = cells[4], cells[11]
         if not re.match(r"^\d{4}/\d{2}/\d{2}$", date):
+            continue
+        if _is_banei_venue(venue):
             continue
         circuit = _db_circuit_of(venue)
         prize = 0.0
@@ -2718,6 +2755,8 @@ def parse_db_result_runs(html: str):
         venue_raw = text_at(i_venue)
         track = re.sub(r"^\d+", "", re.sub(r"\d+$", "", venue_raw)) \
             or venue_raw
+        if _is_banei_venue(track):
+            continue
         title = text_at(i_title)
         race_id = None
         if i_title is not None:
@@ -3347,6 +3386,8 @@ class DayCollector:
             for c in ("jra", "nar")}
         self.course_cache: dict[tuple, dict] = {}
         self.failures: list[dict] = []
+        self.premium_data_races: dict[str, set[str]] = {
+            "jra": set(), "nar": set()}
         # 新聞APIにおける CP予想 の掲載状態（race_id ->
         # {"listed": bool, "marks": int}）。CP が印を出して
         # いないレースをゲートの CP列チェックで落とさない
@@ -3401,6 +3442,10 @@ class DayCollector:
         try:
             resp = self.session.get(url, timeout=30,
                                     headers=req_headers or None)
+            access_failure = _access_failure(
+                self.session, resp.url, resp.status_code, resp.text or "")
+            if access_failure:
+                log(f"ACCESS FAILURE {access_failure}: {url}")
             return resp.status_code, resp.text or "", resp.url
         except requests.RequestException as exc:
             return None, "", f"{url} ({type(exc).__name__})"
@@ -3558,6 +3603,9 @@ class DayCollector:
                 main = _speed_table_parse(html, want_recent5=False)
             if main is None:
                 raise CollectError("speed parse empty")
+            self.premium_data_races[circuit].add(race_id)
+            log(f"PREMIUM_DATA_ACCESS_OK circuit={circuit} "
+                f"race_id={race_id} horse_rows={len(main)}")
             # 近5走：切替先は mode=past（実ページで確定：
             # PC/SP とも「近5走」リンクが
             # ?race_id=…&type=shutuba&mode=past を指す）。
@@ -4903,9 +4951,21 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
                 "horsesAbsentConfirmed": sum(
                     len(r.get("analysis_absent") or {})
                     for r in races.values())}})
+    session_cookies = getattr(
+        getattr(self, "session", None), "cookies", None)
     status = {
         "date": date, "circuit": circuit,
         "collector": "netkeiba_direct_collect",
+        "authentication": {
+            "loginCookiePresentAtCollectionEnd": bool(
+                session_cookies is not None
+                and session_cookies.get("nkauth")),
+            "premiumDataAccess": (
+                "confirmed" if self.premium_data_races[circuit]
+                else "not-confirmed"),
+            "premiumDataRaceIds": sorted(
+                self.premium_data_races[circuit]),
+        },
         "materials": {},
         "failures": [f for f in self.failures
                      if f["circuit"] == circuit],
