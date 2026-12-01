@@ -2131,7 +2131,8 @@ def main() -> int:
                     stable_comments=_load(args.stable_comments),
                     race_entries=_load(args.race_entries),
                     course_geometry=geometry_payload,
-                    pro_index=_load(args.pro_index),
+                    pro_index=(_load(args.pro_index)
+                               if args.pro_index else None),
                     circuit=args.circuit)
     out = (Path(args.out) if args.out else
            ROOT / "rewrite" / "data" / "nk_materials" / f"{args.date}.json")
@@ -2152,6 +2153,12 @@ def main() -> int:
                   f"{field}: {reason}"
                   for field, reason in explained.items()))
     unexplained = payload.get("zeroCoverageUnexplained") or []
+    if unexplained and not payload.get("races"):
+        # A circuit with no races that day (JRA midweek) has nothing to
+        # cover: every zero is the empty card, not a missing material.
+        print("NO RACES for this circuit on this date — empty build, "
+              "nothing to place")
+        return 0
     if unexplained:
         # The file above stays on disk as the record, but the
         # build is NOT a success: the placing procedure must stop
