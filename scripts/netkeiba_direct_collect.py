@@ -347,7 +347,7 @@ def login() -> requests.Session:
     cookie_names = sorted({cookie.name for cookie in session.cookies})
     log(
         "login: submitted current official form; "
-        f"HTTP {response.status_code}; final_host={urlparse(response.url).hostname}; "
+        f"HTTP {response.status_code}; final_host={response.url.split("/", 3)[2]}; "
         f"login_form_present={login_form_present}; cookie_names={cookie_names}"
     )
     return session
