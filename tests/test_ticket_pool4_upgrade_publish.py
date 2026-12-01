@@ -344,7 +344,9 @@ class FreshPublicationFormationTests(TestCase):
     def test_formation_constant(self):
         self.assertEqual(NAR_TRIFECTA_FORMATION, "P4A2")
 
-    def test_nar_fresh_publication_builds_pool4(self):
+    def test_nar_fresh_publication_issues_place_bet_only(self):
+        # 2026-12-01 user order: NAR publishes the ◎ place bet alone
+        # (walk-forward: 49-point plan 59-66% vs ◎ place 81-82%).
         new, receipt = _fresh_build(
             fresh_detail(),
             {"race_id": FRESH_RACE_ID, "id": FRESH_RACE_ID},
@@ -352,11 +354,11 @@ class FreshPublicationFormationTests(TestCase):
         self.assertIsNotNone(new, receipt)
         marks = _mark_order_of(new)
         self.assertEqual(len(marks), 5)
-        trifecta = next(b for b in new["recommendedBets"]
-                        if b["kind"] == "3連単")
-        self.assertEqual(trifecta["points"], 12)
-        self.assertEqual({tuple(c) for c in trifecta["combos"]},
-                         set(formation_pool4_axis2_selections(marks)))
+        self.assertEqual([(b["kind"], b["combos"], b["points"])
+                          for b in new["recommendedBets"]],
+                         [("複勝", [[marks[0]]], 1)])
+        self.assertEqual(new["preRaceBet"]["items"],
+                         new["recommendedBets"])
         self.assertEqual(
             new["preparedMeta"]["rewritePublish"]["ticketFormation"],
             {"formation": "P4A2", "scope": "nar-only"})

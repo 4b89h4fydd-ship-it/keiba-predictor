@@ -1644,6 +1644,25 @@ def _stored_mark_order(old: dict) -> list[int] | None:
     return top
 
 
+# NAR ticket plan (2026-12-01, user order "おすすめで"): the
+# all-kinds 49-point plan is replaced by the ◎ place bet alone.
+# Walk-forward on the odds-free NAR lane over the saved payouts
+# (2026-11-23..11-30, 178-241 races): the 49-point plan returned
+# 59-66%, the ◎ place bet 81-82% (date-bootstrap 95% CI about
+# 72-92%). Neither clears 100%; this narrows the loss, it does not
+# claim a profit. ◎ is the top win probability, the same order the
+# marks use. JRA keeps its plan (too few races to judge).
+NAR_PLACE_PLAN_REASON = (
+    "地方は◎の複勝1点（2026-12-01検証：全券種49点の回収率59〜66%に対し"
+    "◎複勝は81〜82%。100%超えは未確認）")
+
+
+def _nar_place_plan(win: dict) -> list:
+    top = max(sorted(win), key=lambda n: win[n])
+    return [{"kind": "複勝", "combos": [[int(top)]], "points": 1,
+             "reason": NAR_PLACE_PLAN_REASON}]
+
+
 def _ticket_r24_upgrade_info(old: dict, now: datetime) -> dict | None:
     """Facts for the one-time ticket-R24 upgrade of a frozen race.
 
@@ -2894,6 +2913,8 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
         {"kind": kind, "combos": combos, "points": len(combos),
          "reason": "同一モデルの結合確率上位。期待値は券種別実オッズ不足と確率校正未検証のため表示しない"}
         for kind, combos in grouped.items()]
+    if str(old.get("id") or "").startswith("nar-") and win:
+        recommended = _nar_place_plan(win)
     minutes = int((post - now).total_seconds() // 60)
     prediction = {
         "raceId": old["id"], "date": old["date"],
