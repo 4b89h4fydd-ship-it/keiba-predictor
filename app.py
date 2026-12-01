@@ -3464,6 +3464,13 @@ def _compact_display_snapshot(detail: dict) -> dict:
     """Serve facts and fresh pre-off provisional marks, never obsolete archives."""
     if not isinstance(detail,dict):return detail
     from arvexq.forecast.publication import public_race
+    # Keep the original per-horse source rows available for lossless internal
+    # career archives. public_race intentionally emits a compact display shape.
+    source_horses = {
+        str(h.get("name") or "").strip(): h
+        for h in (detail.get("horses") or [])
+        if isinstance(h, dict) and str(h.get("name") or "").strip()
+    }
     out=public_race(detail)
     detail=out
     active_marks={}
@@ -3482,6 +3489,15 @@ def _compact_display_snapshot(detail: dict) -> dict:
     for h in detail.get("horses",[]) or []:
         if not isinstance(h,dict):continue
         z=_sanitize_horse_measurements(h)
+        # The public/display projection keeps only five visible runs. Preserve
+        # the compressed lossless archive alongside it so internal analysis can
+        # recover the complete career after a PreparedRaceStore round-trip.
+        source = source_horses.get(str(h.get("name") or "").strip())
+        if isinstance(source, dict):
+            if isinstance(source.get("careerArchive"), dict):
+                z["careerArchive"] = copy.deepcopy(source["careerArchive"])
+            if isinstance(source.get("careerTransport"), dict):
+                z["careerTransport"] = copy.deepcopy(source["careerTransport"])
         runs=list(z.get("allPastRuns") or z.get("recentRaces") or [])
         z["recentRaces"]=runs[:5]
         z.pop("allPastRuns",None)
