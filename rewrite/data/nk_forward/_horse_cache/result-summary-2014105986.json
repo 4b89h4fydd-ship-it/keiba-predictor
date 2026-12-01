@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014105986",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2018/09/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町建設協会2特別(C1)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町商工会特別(B4)",
+    "finish": "5",
+    "prize": 2.7
+   },
+   {
+    "date": "2018/07/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アナベル特別(C1)",
+    "finish": "5",
+    "prize": 2.2
+   },
+   {
+    "date": "2018/07/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町建設協会特別(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "くちなし特別(C2)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2018/06/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "シラネアオイ特別(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ニリンソウ特別(C3)",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2018/05/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ふきのとう特別(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高道日高厚賀IC開(C2)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/16",
+    "venue": "4阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2017/07/22",
+    "venue": "3中京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/04",
+    "venue": "3阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2018/09/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/06/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

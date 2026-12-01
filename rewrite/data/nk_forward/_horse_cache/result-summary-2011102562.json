@@ -1,0 +1,152 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011102562",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2015/12/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "向寒特別(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2一 特選",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "鴻巣市観光協会賞(C2)",
+    "finish": "5",
+    "prize": 11.0
+   },
+   {
+    "date": "2015/05/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "金目鯛賞(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ハナミズキ賞(C1)",
+    "finish": "3",
+    "prize": 18.7
+   },
+   {
+    "date": "2015/03/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "幸手権現堂桜堤賞(C1)",
+    "finish": "2",
+    "prize": 33.0
+   },
+   {
+    "date": "2015/02/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "越生野梅賞",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2015/01/08",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2014/12/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2014/12/09",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2五 六",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2014/11/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2九 十",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2014/09/06",
+    "venue": "2新潟11",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/03",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/19",
+    "venue": "2福島5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 46.0
+   },
+   {
+    "date": "2014/04/06",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2014/03/09",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "4",
+    "prize": 90.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2015/12/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/02/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/01/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

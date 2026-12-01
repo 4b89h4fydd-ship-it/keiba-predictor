@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022107384",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/02/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "茂樹・愛弓結婚記念日(C)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "かずちゃん生誕49周(3歳)",
+    "finish": "3",
+    "prize": 11.0
+   },
+   {
+    "date": "2025/09/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "5",
+    "prize": 5.5
+   },
+   {
+    "date": "2025/08/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2025/07/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "3",
+    "prize": 11.0
+   },
+   {
+    "date": "2025/06/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳9組",
+    "finish": "5",
+    "prize": 5.8
+   },
+   {
+    "date": "2025/05/11",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/09",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/08",
+    "venue": "1東京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 56.0
+   },
+   {
+    "date": "2024/12/15",
+    "venue": "5中山6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/02/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/08/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

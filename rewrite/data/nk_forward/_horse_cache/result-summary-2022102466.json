@@ -1,0 +1,136 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102466",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2025/02/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "サルビア特別競走(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ひばり特別競走(2歳)",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2024/12/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジェムストーン賞競走(重賞)",
+    "finish": "5",
+    "prize": 65.0
+   },
+   {
+    "date": "2024/10/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走ウィナ(OP)(2歳)",
+    "finish": "5",
+    "prize": 17.5
+   },
+   {
+    "date": "2024/10/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ネクストスター門別〔(重賞)",
+    "finish": "5",
+    "prize": 70.0
+   },
+   {
+    "date": "2024/09/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ブルーサファイア特別(OP)(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サードニクス特別(OP)(2歳)",
+    "finish": "4",
+    "prize": 14.0
+   },
+   {
+    "date": "2024/08/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2024/08/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "3",
+    "prize": 25.2
+   },
+   {
+    "date": "2024/07/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "2",
+    "prize": 33.6
+   },
+   {
+    "date": "2024/07/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2024/06/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "2",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2025/02/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/08/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/07/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

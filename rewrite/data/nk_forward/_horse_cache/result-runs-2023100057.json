@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100057",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-11-11",
+   "track": "園田",
+   "raceNumber": 9,
+   "raceId": "202650111109",
+   "title": "C2一",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-22",
+   "track": "園田",
+   "raceNumber": 8,
+   "raceId": "202650102208",
+   "title": "C2二",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 91.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-16",
+   "track": "大井",
+   "raceNumber": 10,
+   "raceId": "202644091610",
+   "title": "フォーチュネイトりん(3歳C1)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 75.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-26",
+   "track": "中京",
+   "raceNumber": 5,
+   "raceId": "202607020205",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 87.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-22",
+   "track": "阪神",
+   "raceNumber": 1,
+   "raceId": "202609011001",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 87.1,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

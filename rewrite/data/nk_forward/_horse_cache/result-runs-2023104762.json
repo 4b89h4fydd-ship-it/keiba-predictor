@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023104762",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-10-27",
+   "track": "大井",
+   "raceNumber": 9,
+   "raceId": "202644102709",
+   "title": "稲荷坂賞競走(B3)",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 60.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-20",
+   "track": "大井",
+   "raceNumber": 5,
+   "raceId": "202644022005",
+   "title": "3歳一 二三(3歳二)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 84.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-09-04",
+   "track": "大井",
+   "raceNumber": 11,
+   "raceId": "202544090411",
+   "title": "ゴールドジュニア競走(重賞)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 89.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-08-14",
+   "track": "大井",
+   "raceNumber": 4,
+   "raceId": "202544081404",
+   "title": "フレッシュスター特別(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 87.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-06-10",
+   "track": "大井",
+   "raceNumber": 3,
+   "raceId": "202544061003",
+   "title": "2歳一",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 73.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-05-19",
+   "track": "大井",
+   "raceNumber": 5,
+   "raceId": "202544051905",
+   "title": "2歳 新馬",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 60.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

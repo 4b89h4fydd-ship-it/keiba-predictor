@@ -1,0 +1,115 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100344",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-11-18",
+   "track": "大井",
+   "raceNumber": 3,
+   "raceId": "202644111803",
+   "title": "3歳一 二",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-27",
+   "track": "大井",
+   "raceNumber": 5,
+   "raceId": "202644102705",
+   "title": "目黒区賞(3歳)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 76.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-14",
+   "track": "小倉",
+   "raceNumber": 3,
+   "raceId": "202610010703",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 60.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-10",
+   "track": "中山",
+   "raceNumber": 3,
+   "raceId": "202606010303",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-12-14",
+   "track": "中山",
+   "raceNumber": 1,
+   "raceId": "202506050401",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 73.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-30",
+   "track": "東京",
+   "raceNumber": 3,
+   "raceId": "202505050803",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 102.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-08-24",
+   "track": "札幌",
+   "raceNumber": 2,
+   "raceId": "202501020202",
+   "title": "2歳未勝利",
+   "surface": "芝",
+   "distance": 1500,
+   "timeSeconds": 92.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-07-26",
+   "track": "札幌",
+   "raceNumber": 1,
+   "raceId": "202501010101",
+   "title": "2歳未勝利",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 70.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-06-28",
+   "track": "函館",
+   "raceNumber": 5,
+   "raceId": "202502010505",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 71.1,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

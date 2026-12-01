@@ -1,0 +1,196 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019101783",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2025/06/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー19組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "むかわ町長杯鵡川しし(B4)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "静内軽種馬生産振興会(B4)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "夏秋いちご品種すずあ(B4)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "門別プロパンガス事業(B4)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2024/08/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "オケクラフト特別(B4)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "うらかわ馬フェスタ特(C1)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2024/06/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ハマナス特別(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "スターチス特別(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ブルースター特別(C3)",
+    "finish": "3",
+    "prize": 11.6
+   },
+   {
+    "date": "2023/11/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヒイラギ特別(C1)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "カムイエクウチカウシ(C2)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/09/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/08/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2023/06/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2023/05/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "rapora賞(C4)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "1",
+    "prize": 40.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2025/06/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/09/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/07/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/09/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/05/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021102159",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2025/08/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "JBC船橋まであと6(B2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "虹色スプリント(B2)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2025/07/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "モクレンスプリント(B2)",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2024/08/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "黒潮盃競走(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "東京湾C(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "椿(OP)(3歳)",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2024/02/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋フューチュリティ(3歳)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2024/01/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ブルーバードC(JpnIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "チバテレ盃(OP)(2歳)",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2023/10/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "平和賞(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "トーシンブリザード・(2歳)",
+    "finish": "1",
+    "prize": 450.0
+   },
+   {
+    "date": "2023/07/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二 三",
+    "finish": "1",
+    "prize": 280.0
+   },
+   {
+    "date": "2023/06/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ライラックデビュー(2歳)",
+    "finish": "2",
+    "prize": 160.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2025/08/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/02/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/11/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/09/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/07/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102677",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2025/10/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金箔雪吊りライトアッ(C2)",
+    "finish": "4",
+    "prize": 5.1
+   },
+   {
+    "date": "2025/10/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ラジ96☆5周年おめ(C2)",
+    "finish": "4",
+    "prize": 5.1
+   },
+   {
+    "date": "2025/09/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C29",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2025/09/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3",
+    "finish": "4",
+    "prize": 5.1
+   },
+   {
+    "date": "2025/07/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "7月21日は可憐な小(3歳)",
+    "finish": "2",
+    "prize": 13.7
+   },
+   {
+    "date": "2025/07/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 4特編(3歳4)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "鈴木家&海野家WED(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "あかねこちゃんねる四(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3",
+    "finish": "2",
+    "prize": 13.7
+   },
+   {
+    "date": "2025/05/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 4",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2025/05/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 5特編(3歳5)",
+    "finish": "3",
+    "prize": 6.8
+   },
+   {
+    "date": "2025/04/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "毎月初めてのことをや(3歳)",
+    "finish": "5",
+    "prize": 4.3
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/10/21",
+  "graded": [],
+  "win_races": []
+ }
+}

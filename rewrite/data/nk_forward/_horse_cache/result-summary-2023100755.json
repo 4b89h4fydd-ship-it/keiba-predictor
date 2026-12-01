@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100755",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/04/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流神鍋山特別",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/06",
+    "venue": "5阪神1",
+    "circuit": "JRA",
+    "race_name": "さざんか賞(1勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/30",
+    "venue": "4京都8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/04/08",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-02",
+ "collector": "netkeiba_direct_collect",
+ "failures": [
+  {
+   "date": "2026-12-02",
+   "circuit": "nar",
+   "raceId": "202647120201",
+   "arvexqRaceId": "nar-2026-12-02-笠松-01",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 2番キャシー、3番トーセンアマルフィ、8番レガーレダイヤ",
+   "source": "netkeiba_direct_collect"
+  }
+ ]
+}

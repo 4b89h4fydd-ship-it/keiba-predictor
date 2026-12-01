@@ -1,0 +1,212 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011100571",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2015/04/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2八 九十(C2九)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2八 九",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/02/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/02/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2七 八九",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七八",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ホワイトクリスマス賞",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1 C2 選抜馬",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "千鳥ヶ淵賞",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 325万",
+    "finish": "4",
+    "prize": 15.6
+   },
+   {
+    "date": "2014/09/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "すすき特別競走",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 310万",
+    "finish": "4",
+    "prize": 15.6
+   },
+   {
+    "date": "2014/08/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 305万",
+    "finish": "4",
+    "prize": 15.6
+   },
+   {
+    "date": "2014/07/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 305万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 385万",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 305万",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "パンジー特別競走",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "菜の花特別競走",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "クロッカス特別競走",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2014/01/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ゆきやなぎ特別競走",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 155万",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2013/11/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 85万",
+    "finish": "3",
+    "prize": 32.0
+   },
+   {
+    "date": "2013/11/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "赤羽特別競走",
+    "finish": "3",
+    "prize": 32.0
+   },
+   {
+    "date": "2013/10/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "4",
+    "prize": 37.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2015/04/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2013/12/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021102378",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2024/07/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳B1",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "山桃特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "東海クイーンC(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/28",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ネクストスター西日本(重賞)",
+    "finish": "5",
+    "prize": 120.0
+   },
+   {
+    "date": "2023/12/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "フォーマルハウト賞(重賞)",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2023/10/29",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ネクストスター高知(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/30",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "JRA認定潮菊特別(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2023/09/09",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "JRA認定堆金菊特別(2歳)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2023/08/27",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 240.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2024/07/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/09/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/08/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

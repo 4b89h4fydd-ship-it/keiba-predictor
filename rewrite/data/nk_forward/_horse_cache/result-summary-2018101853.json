@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018101853",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2021/09/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ステッラ特別(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ファンタスティックリ(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "小千鳥特別(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/31",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/10",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "のびのびシティさいた(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2021/09/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/12/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

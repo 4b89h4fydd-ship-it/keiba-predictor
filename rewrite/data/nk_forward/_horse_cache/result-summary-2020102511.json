@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020102511",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2023/08/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳九",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2023/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳十",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳十",
+    "finish": "4",
+    "prize": 24.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/08/07",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014101097",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2018/08/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "立秋特選(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー6組",
+    "finish": "1",
+    "prize": 22.0
+   },
+   {
+    "date": "2018/07/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー9組",
+    "finish": "3",
+    "prize": 2.2
+   },
+   {
+    "date": "2018/06/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー15組",
+    "finish": "1",
+    "prize": 21.0
+   },
+   {
+    "date": "2018/06/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー21組",
+    "finish": "1",
+    "prize": 21.0
+   },
+   {
+    "date": "2018/05/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー22組",
+    "finish": "3",
+    "prize": 2.1
+   },
+   {
+    "date": "2018/05/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー24組",
+    "finish": "4",
+    "prize": 1.3
+   },
+   {
+    "date": "2018/04/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー36組",
+    "finish": "2",
+    "prize": 6.3
+   },
+   {
+    "date": "2018/04/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー27組",
+    "finish": "4",
+    "prize": 1.3
+   },
+   {
+    "date": "2018/03/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "特選(C3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "特選(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "特選(C3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3 4歳",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2018/08/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/07/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/06/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/06/05",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

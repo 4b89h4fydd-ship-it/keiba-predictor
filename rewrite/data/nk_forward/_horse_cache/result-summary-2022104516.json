@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104516",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2025/09/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C216",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 8",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 8",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "末包スプリント3歳C(C1C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/05",
+    "venue": "3中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/09/20",
+  "graded": [],
+  "win_races": []
+ }
+}

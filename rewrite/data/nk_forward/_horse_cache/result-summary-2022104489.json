@@ -1,0 +1,224 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104489",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B12組",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/10/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "49歳無職でもハワイ(B)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B12組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "星月夜賞(B)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B5組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "秀哉&晏菜ガチガチ愛(B)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B5組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B4組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B13組",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/06/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "金シャチ最終戦(C)",
+    "finish": "1",
+    "prize": 57.0
+   },
+   {
+    "date": "2026/05/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "油ヶ淵賞(C)",
+    "finish": "3",
+    "prize": 11.4
+   },
+   {
+    "date": "2026/04/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C12組",
+    "finish": "1",
+    "prize": 57.0
+   },
+   {
+    "date": "2026/04/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C15組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C22組",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2025/12/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C25組",
+    "finish": "3",
+    "prize": 11.0
+   },
+   {
+    "date": "2025/11/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C19組",
+    "finish": "4",
+    "prize": 8.3
+   },
+   {
+    "date": "2025/11/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "やすくん35歳おめで(C)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C25組",
+    "finish": "2",
+    "prize": 19.3
+   },
+   {
+    "date": "2025/10/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C23組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳16組",
+    "finish": "3",
+    "prize": 11.0
+   },
+   {
+    "date": "2025/09/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳13組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳15組",
+    "finish": "4",
+    "prize": 8.3
+   },
+   {
+    "date": "2025/05/03",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/01",
+    "venue": "1小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/23",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

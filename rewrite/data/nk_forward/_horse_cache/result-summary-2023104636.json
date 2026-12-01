@@ -1,0 +1,36 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104636",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "HEARTBEATD(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 未出走(未出走)",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/05/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/02/13",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

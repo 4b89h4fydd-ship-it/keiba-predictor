@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019103443",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2021/12/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳4",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳4",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/21",
+    "venue": "5東京6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/14",
+    "venue": "5東京4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/06",
+    "venue": "2福島1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/23",
+    "venue": "5新潟5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/05",
+    "venue": "4新潟8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "17",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/12/28",
+  "graded": [],
+  "win_races": []
+ }
+}

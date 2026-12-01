@@ -1,0 +1,120 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021107360",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "小春日和ダッシュ(C2C3)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2026/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アンドロメダスプリン(C2二)",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2025/10/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ポットマム特別(B3)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2025/09/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ルシナ特別(B4)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2025/08/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(C2)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2025/08/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サマーセール平取産馬(C2)",
+    "finish": "3",
+    "prize": 11.6
+   },
+   {
+    "date": "2025/07/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(C3)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2025/05/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(C3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(C3)",
+    "finish": "2",
+    "prize": 15.4
+   },
+   {
+    "date": "2023/09/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "1",
+    "prize": 400.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 6,
+  "ovs_wins": 0,
+  "last_date": "2026/11/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/09/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/08/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/09/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

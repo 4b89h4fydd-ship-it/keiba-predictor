@@ -1,0 +1,196 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022100369",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(B4)",
+    "finish": "2",
+    "prize": 18.2
+   },
+   {
+    "date": "2026/10/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(B4)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2026/10/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "オンコ特別(B4)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "門別で4倍!SPAT(B4)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "インパチェンス特別(C3)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2026/08/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(C3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2026/07/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "道産子ポイントガード(C4)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/06/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "とみくるマルシェ賞(C4)",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2026/06/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "5",
+    "prize": 2.8
+   },
+   {
+    "date": "2026/05/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ウツギ特別(C4)",
+    "finish": "2",
+    "prize": 15.4
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2025/11/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "3",
+    "prize": 8.4
+   },
+   {
+    "date": "2025/10/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "3",
+    "prize": 8.4
+   },
+   {
+    "date": "2025/10/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "うらかわ優駿ビレッジ(C3)",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2025/09/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/08/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "新冠産米「判官伝説」(C4)",
+    "finish": "3",
+    "prize": 8.4
+   },
+   {
+    "date": "2025/07/13",
+    "venue": "2小倉6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/23",
+    "venue": "1京都8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/09",
+    "venue": "1京都4",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/09/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

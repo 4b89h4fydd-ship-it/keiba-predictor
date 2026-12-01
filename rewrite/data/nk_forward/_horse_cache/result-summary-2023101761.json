@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023101761",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "松村家安産祈願みなみ(C)",
+    "finish": "4",
+    "prize": 8.6
+   },
+   {
+    "date": "2026/10/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C12組",
+    "finish": "5",
+    "prize": 5.7
+   },
+   {
+    "date": "2026/10/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C15組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "金シャチ最終戦(3歳)",
+    "finish": "1",
+    "prize": 57.0
+   },
+   {
+    "date": "2026/09/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳12組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "金シャチ最終戦(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/24",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳11組",
+    "finish": "2",
+    "prize": 20.0
+   },
+   {
+    "date": "2026/07/19",
+    "venue": "1函館12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/05",
+    "venue": "1函館8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/14",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/02",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

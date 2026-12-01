@@ -1,0 +1,64 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012104528",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2015/12/19",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "一般戦C2七組",
+    "finish": "1",
+    "prize": 10.0
+   },
+   {
+    "date": "2015/12/06",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "選抜戦C2三組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/14",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "広げよう感動!希望郷(C2)",
+    "finish": "4",
+    "prize": 0.7
+   },
+   {
+    "date": "2015/10/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十一組",
+    "finish": "1",
+    "prize": 10.0
+   },
+   {
+    "date": "2015/10/10",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十五組",
+    "finish": "2",
+    "prize": 2.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2015/12/19",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/12/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/10/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

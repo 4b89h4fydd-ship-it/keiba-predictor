@@ -1,0 +1,156 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105104",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "志村坂賞競走(B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "稲荷坂賞競走(B3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "紀尾井坂賞競走(B3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "貴船坂賞競走(B3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "サンパラソル賞(B3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "六角坂賞競走(B3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "優駿スプリント競走(重賞)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "リキラリアット賞競走(B3)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 選抜牝馬",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 選抜牝馬",
+    "finish": "3",
+    "prize": 70.0
+   },
+   {
+    "date": "2025/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京2歳優駿牝馬競走(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジェムストーン賞競走(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "スターレット賞(2歳)",
+    "finish": "1",
+    "prize": 320.0
+   },
+   {
+    "date": "2025/10/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳二 三",
+    "finish": "1",
+    "prize": 320.0
+   },
+   {
+    "date": "2025/09/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ゴールドジュニア競走(重賞)",
+    "finish": "5",
+    "prize": 65.0
+   },
+   {
+    "date": "2025/08/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "1",
+    "prize": 450.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/11/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/08/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

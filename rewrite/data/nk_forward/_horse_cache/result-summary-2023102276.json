@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102276",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2025/12/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/31",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "3",
+    "prize": 14.0
+   },
+   {
+    "date": "2025/09/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2025/06/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "推しウマ探せ!おひさ(2歳)",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2025/05/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/12/09",
+  "graded": [],
+  "win_races": []
+ }
+}

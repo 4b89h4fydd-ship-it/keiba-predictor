@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016106528",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2019/09/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ミューザ川崎シンフォ(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳4",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "夏休みファミリーフェ(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳6",
+    "finish": "3",
+    "prize": 27.5
+   },
+   {
+    "date": "2019/06/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "2",
+    "prize": 45.6
+   },
+   {
+    "date": "2019/05/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳9",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳9",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "4",
+    "prize": 40.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/09/06",
+  "graded": [],
+  "win_races": []
+ }
+}

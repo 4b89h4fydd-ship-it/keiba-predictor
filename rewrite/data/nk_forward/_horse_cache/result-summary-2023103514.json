@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103514",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C17組",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/11/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "加藤誓二騎手生誕祭☆(C)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2八組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/30",
+    "venue": "2東京11",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/16",
+    "venue": "2東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/26",
+    "venue": "2東京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/29",
+    "venue": "1中京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/07",
+    "venue": "2中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/24",
+    "venue": "5東京6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/18",
+  "graded": [],
+  "win_races": []
+ }
+}

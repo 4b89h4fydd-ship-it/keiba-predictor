@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021100861",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2024/10/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "大日本最年長レスラー(C3)",
+    "finish": "4",
+    "prize": 8.4
+   },
+   {
+    "date": "2024/09/05",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "YJSトライアルラウ(C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "3",
+    "prize": 14.0
+   },
+   {
+    "date": "2024/07/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2024/06/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1C2",
+    "finish": "3",
+    "prize": 16.0
+   },
+   {
+    "date": "2023/11/19",
+    "venue": "3福島6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "16",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/10/18",
+  "graded": [],
+  "win_races": []
+ }
+}

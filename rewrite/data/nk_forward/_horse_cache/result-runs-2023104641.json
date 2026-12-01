@@ -1,0 +1,127 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023104641",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-11-18",
+   "track": "笠松",
+   "raceNumber": 2,
+   "raceId": "202647111802",
+   "title": "C18組",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 95.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-23",
+   "track": "浦和",
+   "raceNumber": 1,
+   "raceId": "202642102301",
+   "title": "3歳四 選抜馬イ",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 86.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-25",
+   "track": "浦和",
+   "raceNumber": 1,
+   "raceId": "202642092501",
+   "title": "ランチタイム(3歳)",
+   "surface": "ダート",
+   "distance": 800,
+   "timeSeconds": 50.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-20",
+   "track": "大井",
+   "raceNumber": 6,
+   "raceId": "202644072006",
+   "title": "3歳11 12",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 79.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-29",
+   "track": "大井",
+   "raceNumber": 1,
+   "raceId": "202644062901",
+   "title": "3歳11 12",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-08",
+   "track": "大井",
+   "raceNumber": 5,
+   "raceId": "202644060805",
+   "title": "3歳12 13",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 81.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-27",
+   "track": "大井",
+   "raceNumber": 3,
+   "raceId": "202644012703",
+   "title": "3歳十 11",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-13",
+   "track": "大井",
+   "raceNumber": 4,
+   "raceId": "202644011304",
+   "title": "蛇崩川賞(3歳)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 80.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-12-24",
+   "track": "大井",
+   "raceNumber": 5,
+   "raceId": "202544122405",
+   "title": "2歳九 十",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 78.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-12-01",
+   "track": "大井",
+   "raceNumber": 4,
+   "raceId": "202544120104",
+   "title": "2歳 新馬",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 78.3,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

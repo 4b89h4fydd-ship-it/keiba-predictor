@@ -1,0 +1,160 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009104263",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2012/10/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳6組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/09/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳5組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/08/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳5組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/08/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳5組",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳4組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳4組",
+    "finish": "2",
+    "prize": 3.6
+   },
+   {
+    "date": "2012/06/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳4組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/06/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳5組",
+    "finish": "3",
+    "prize": 1.8
+   },
+   {
+    "date": "2012/05/21",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳7組",
+    "finish": "1",
+    "prize": 18.0
+   },
+   {
+    "date": "2012/05/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳6組",
+    "finish": "3",
+    "prize": 1.8
+   },
+   {
+    "date": "2012/04/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳6組",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/03/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳7組",
+    "finish": "1",
+    "prize": 18.0
+   },
+   {
+    "date": "2012/03/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳7組",
+    "finish": "2",
+    "prize": 3.6
+   },
+   {
+    "date": "2011/08/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/08/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/07/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳 未勝利",
+    "finish": "2",
+    "prize": 6.0
+   },
+   {
+    "date": "2011/05/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2012/10/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2012/05/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2012/03/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

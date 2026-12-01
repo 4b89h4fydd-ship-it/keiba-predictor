@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017101647",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2021/04/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3七 八九(C3八)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/30",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3 4歳ウ",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3七 八",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/08",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3 4歳カ",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2020/12/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳四 選抜馬エ",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/27",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "4",
+    "prize": 21.0
+   },
+   {
+    "date": "2020/05/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "2",
+    "prize": 53.2
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/04/19",
+  "graded": [],
+  "win_races": []
+ }
+}

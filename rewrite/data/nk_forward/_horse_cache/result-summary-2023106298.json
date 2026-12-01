@@ -1,0 +1,72 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106298",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/08",
+    "venue": "3福島2",
+    "circuit": "JRA",
+    "race_name": "河北新報杯(2勝クラス)",
+    "finish": "3",
+    "prize": 405.1
+   },
+   {
+    "date": "2026/10/18",
+    "venue": "4京都7",
+    "circuit": "JRA",
+    "race_name": "聚楽第特別(2勝クラス)",
+    "finish": "4",
+    "prize": 240.0
+   },
+   {
+    "date": "2026/07/12",
+    "venue": "2小倉6",
+    "circuit": "JRA",
+    "race_name": "八女特別(2勝クラス)",
+    "finish": "3",
+    "prize": 403.3
+   },
+   {
+    "date": "2026/06/27",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 820.0
+   },
+   {
+    "date": "2026/03/15",
+    "venue": "1中京2",
+    "circuit": "JRA",
+    "race_name": "昇竜S(OP)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/17",
+    "venue": "1京都6",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "1",
+    "prize": 650.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/27",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/01/17",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

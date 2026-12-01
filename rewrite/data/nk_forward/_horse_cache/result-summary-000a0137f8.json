@@ -1,0 +1,40 @@
+{
+ "kind": "result-summary",
+ "horse_id": "000a0137f8",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2018/02/24",
+    "venue": "イギリス",
+    "circuit": "OVS",
+    "race_name": "ウインターダービーS(GIII)",
+    "finish": "2",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/26",
+    "venue": "メイダン",
+    "circuit": "OVS",
+    "race_name": "アルラシディヤ(GII)",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2018/02/24",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "ウインターダービーS",
+    "grade": "G3",
+    "prize": 0.0,
+    "date": "2018/02/24",
+    "race_name": "ウインターダービーS(GIII)"
+   }
+  ],
+  "win_races": []
+ }
+}

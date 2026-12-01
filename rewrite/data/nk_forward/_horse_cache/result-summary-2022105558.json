@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022105558",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/14",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "奥多摩S(3勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/12",
+    "venue": "4中山3",
+    "circuit": "JRA",
+    "race_name": "御宿特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1611.5
+   },
+   {
+    "date": "2026/07/26",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 820.0
+   },
+   {
+    "date": "2026/05/23",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/02",
+    "venue": "1新潟1",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/21",
+    "venue": "1阪神1",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "2",
+    "prize": 330.0
+   },
+   {
+    "date": "2026/01/25",
+    "venue": "1小倉2",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "2",
+    "prize": 330.0
+   },
+   {
+    "date": "2025/11/15",
+    "venue": "4京都3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/21",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/28",
+    "venue": "3中京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/07/26",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/09/28",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

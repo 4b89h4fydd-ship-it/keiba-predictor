@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017100274",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2021/10/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3四 五",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3六",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3六",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3四 五",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3八",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2021/03/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3十",
+    "finish": "2",
+    "prize": 31.2
+   },
+   {
+    "date": "2021/02/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 4歳",
+    "finish": "3",
+    "prize": 22.5
+   },
+   {
+    "date": "2021/01/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3十二",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2020/12/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2021/10/19",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/04/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

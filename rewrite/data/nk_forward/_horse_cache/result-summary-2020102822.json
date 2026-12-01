@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020102822",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2023/04/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 二走1(3歳二走)",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2023/04/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 3",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ホースガーデンしらお(3歳)",
+    "finish": "4",
+    "prize": 5.4
+   },
+   {
+    "date": "2023/03/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ダイコンちゃんしか勝(3歳)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/03/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "待ってました!金沢競(3歳)",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2023/01/21",
+    "venue": "1小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/30",
+    "venue": "4阪神9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/20",
+    "venue": "4小倉3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/04/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/03/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

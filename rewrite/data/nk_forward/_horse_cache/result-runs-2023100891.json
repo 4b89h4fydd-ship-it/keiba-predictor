@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100891",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-10-21",
+   "track": "笠松",
+   "raceNumber": 1,
+   "raceId": "202647102101",
+   "title": "C16組",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-06",
+   "track": "笠松",
+   "raceNumber": 4,
+   "raceId": "202647100604",
+   "title": "令和8年熊本地震被災(C)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-29",
+   "track": "新潟",
+   "raceNumber": 11,
+   "raceId": "202604030311",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 124.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-04",
+   "track": "福島",
+   "raceNumber": 3,
+   "raceId": "202603020303",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 108.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-25",
+   "track": "福島",
+   "raceNumber": 1,
+   "raceId": "202603010501",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 110.8,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

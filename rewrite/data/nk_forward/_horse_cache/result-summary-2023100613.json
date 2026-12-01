@@ -1,0 +1,48 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100613",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/04/05",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "バイオレットS(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/21",
+    "venue": "1東京7",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 820.0
+   },
+   {
+    "date": "2026/01/24",
+    "venue": "1中山8",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "1",
+    "prize": 650.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/04/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/02/21",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/01/24",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

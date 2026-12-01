@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018101862",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2021/03/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 3",
+    "finish": "3",
+    "prize": 5.2
+   },
+   {
+    "date": "2020/12/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "内田健介くん出生記念(2歳)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2020/11/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "アルゴバトラー結婚お(2歳)",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2020/11/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "中地けんじろう来場記(2歳)",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2020/10/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳4",
+    "finish": "4",
+    "prize": 5.0
+   },
+   {
+    "date": "2020/10/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2020/09/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "SPAT4プレミアム(2歳)",
+    "finish": "5",
+    "prize": 4.4
+   },
+   {
+    "date": "2020/09/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "準重賞くろゆり賞(2歳)",
+    "finish": "5",
+    "prize": 9.6
+   },
+   {
+    "date": "2020/09/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "JRA認定サファイア(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ドリーム2歳新馬",
+    "finish": "2",
+    "prize": 44.8
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2021/03/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/12/06",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

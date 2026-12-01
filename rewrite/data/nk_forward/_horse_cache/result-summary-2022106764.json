@@ -1,0 +1,208 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106764",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "コウテイダリア特別(B)",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2026/10/21",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "つる座特別(B)",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "第41回畜産フェア特(B)",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "瀬古順二お疲れチャン(B)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ふくたん地方競馬巡礼(B)",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/03/16",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "B3組",
+    "finish": "2",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/03/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "SKE48太田彩夏の(B)",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2026/02/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "B7組",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/12/16",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "秀汰朗くん二十歳おめ(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/12/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "師走特別(C)",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2025/11/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "野山の錦特別(C)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/10/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "祝!翔&亜季ウエディ(CC)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/10/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "秋宵賞(C)",
+    "finish": "2",
+    "prize": 16.8
+   },
+   {
+    "date": "2025/09/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "4",
+    "prize": 6.7
+   },
+   {
+    "date": "2025/09/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "台場ウエディングレセ(3歳)",
+    "finish": "2",
+    "prize": 18.0
+   },
+   {
+    "date": "2025/08/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "騎手を目指すナリちゃ(3歳)",
+    "finish": "2",
+    "prize": 18.0
+   },
+   {
+    "date": "2025/08/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "楽天競馬×楽天モバイ(3歳)",
+    "finish": "2",
+    "prize": 18.0
+   },
+   {
+    "date": "2025/05/31",
+    "venue": "2京都11",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/18",
+    "venue": "2京都8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 56.0
+   },
+   {
+    "date": "2025/05/04",
+    "venue": "2京都4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/20",
+    "venue": "2阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 6,
+  "ovs_wins": 0,
+  "last_date": "2026/11/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/08/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

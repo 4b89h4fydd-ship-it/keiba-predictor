@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104641",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C18組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/10/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳四 選抜馬イ",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイム(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳11 12",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳11 12",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳12 13",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳十 11",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "蛇崩川賞(3歳)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳九 十",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2025/12/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

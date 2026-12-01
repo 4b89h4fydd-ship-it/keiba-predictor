@@ -1,0 +1,208 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014104471",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2020/03/28",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2十五組",
+    "finish": "2",
+    "prize": 7.0
+   },
+   {
+    "date": "2020/01/07",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "睦月特別(A)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/31",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2019ファイナル特(A)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/16",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "白嶺賞(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "絆C(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/04",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "霜月特別(A)",
+    "finish": "4",
+    "prize": 8.5
+   },
+   {
+    "date": "2019/10/20",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "金華特別(A)",
+    "finish": "5",
+    "prize": 4.2
+   },
+   {
+    "date": "2019/10/07",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "神無月特別(A)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/23",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "秋分特別(A)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "オーガストスター賞(B2B3)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "水が育む愛の町愛川町(B2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/22",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ばん馬が川崎競馬場に(B2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "織姫・彦星特別(B2B3)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/11",
+    "venue": "2東京7",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/28",
+    "venue": "2東京4",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/19",
+    "venue": "2小倉8",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/10",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/26",
+    "venue": "3京都11",
+    "circuit": "JRA",
+    "race_name": "與杼特別(1000万下)",
+    "finish": "3",
+    "prize": 384.9
+   },
+   {
+    "date": "2018/01/06",
+    "venue": "1京都1",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "2",
+    "prize": 420.0
+   },
+   {
+    "date": "2017/06/18",
+    "venue": "3東京6",
+    "circuit": "JRA",
+    "race_name": "ユニコーンS(GIII)",
+    "finish": "4",
+    "prize": 530.0
+   },
+   {
+    "date": "2017/04/22",
+    "venue": "3京都1",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "1",
+    "prize": 720.0
+   },
+   {
+    "date": "2017/02/26",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2017/02/04",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "1",
+    "prize": 600.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/03/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/04/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2017/02/04",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017101249",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2022/08/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1六 七八(C1七)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2二 三四(C2三)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/03/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1八 九",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/01/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2十 11",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2021/12/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "キャロル賞(C111)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1九 十11(C1十)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2020/11/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2一 二三(C2二)",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2020/09/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 250万",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2020/09/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 180万",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2020/08/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 90万円",
+    "finish": "1",
+    "prize": 160.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 6,
+  "ovs_wins": 0,
+  "last_date": "2022/08/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/07/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/02/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/01/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/11/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/09/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/08/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

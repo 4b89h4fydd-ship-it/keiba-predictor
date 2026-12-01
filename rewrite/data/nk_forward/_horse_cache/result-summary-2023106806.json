@@ -1,0 +1,72 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106806",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ブバルディア特別(C1)",
+    "finish": "2",
+    "prize": 72.0
+   },
+   {
+    "date": "2026/10/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "オータムスプリント(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1二 三",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クラーベセクレタ・メ(2歳)",
+    "finish": "1",
+    "prize": 450.0
+   },
+   {
+    "date": "2025/10/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "マキバスナイパー・メ(2歳)",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2025/08/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハイビスカスデビュー(2歳)",
+    "finish": "1",
+    "prize": 410.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/12/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/08/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

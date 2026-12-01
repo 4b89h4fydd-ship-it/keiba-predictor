@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014104688",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2016/10/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳6",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/18",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/07",
+    "venue": "2新潟4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/10/30",
+  "graded": [],
+  "win_races": []
+ }
+}

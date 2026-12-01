@@ -1,0 +1,224 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022107411",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ツワブキ賞C2一",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "本田7ハロンC1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "秋の駒賞C1",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "キンモクセイ賞C1",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1二",
+    "finish": "4",
+    "prize": 16.5
+   },
+   {
+    "date": "2026/07/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "青馬ひすみ☆ナイター(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1二",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/05/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/02/03",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ビオラ賞C1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1二",
+    "finish": "2",
+    "prize": 44.0
+   },
+   {
+    "date": "2025/11/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "野島断層ダッシュC2",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2025/10/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "4",
+    "prize": 10.5
+   },
+   {
+    "date": "2025/08/31",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/23",
+    "venue": "2札幌1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 56.0
+   },
+   {
+    "date": "2025/07/26",
+    "venue": "1札幌1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/12",
+    "venue": "1函館9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2025/06/29",
+    "venue": "1函館6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2025/06/14",
+    "venue": "1函館1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2025/05/18",
+    "venue": "2京都8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/22",
+    "venue": "2中京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/02",
+    "venue": "1小倉12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/13",
+    "venue": "1中京5",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/05/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

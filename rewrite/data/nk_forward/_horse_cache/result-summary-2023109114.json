@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023109114",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳 未格付",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/08/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "第1回水田帰省記念(3歳)",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/07/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳6組",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/07/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳6組",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2026/06/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "村田先生ご退職記念み(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA交流たんぽぽ賞(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/21",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/01/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/10/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松デビュー馬未勝利(2歳)",
+    "finish": "2",
+    "prize": 24.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/01/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

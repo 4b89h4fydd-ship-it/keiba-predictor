@@ -1,0 +1,88 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022101827",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2025/12/28",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "サンクフルS(3勝クラス)",
+    "finish": "1",
+    "prize": 1863.8
+   },
+   {
+    "date": "2025/10/13",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "堀川特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1572.4
+   },
+   {
+    "date": "2025/09/28",
+    "venue": "4阪神9",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2025/03/22",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "若葉S(L)",
+    "finish": "2",
+    "prize": 805.8
+   },
+   {
+    "date": "2025/02/22",
+    "venue": "1京都7",
+    "circuit": "JRA",
+    "race_name": "つばき賞(1勝クラス)",
+    "finish": "2",
+    "prize": 445.6
+   },
+   {
+    "date": "2024/11/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JBC2歳優駿(JpnIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/28",
+    "venue": "3中京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/12/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/12/28",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/10/13",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/09/28",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/09/28",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

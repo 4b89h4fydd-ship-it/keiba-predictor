@@ -1,0 +1,364 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010103468",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2015/02/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "立春特選",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "M&Kジョッキーズカ",
+    "finish": "2",
+    "prize": 3.5
+   },
+   {
+    "date": "2015/01/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "福寿草賞",
+    "finish": "4",
+    "prize": 0.8
+   },
+   {
+    "date": "2014/12/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー4組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "春待月特選",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2014/11/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "神楽月特選",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー3組",
+    "finish": "1",
+    "prize": 11.0
+   },
+   {
+    "date": "2014/10/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー4組",
+    "finish": "1",
+    "prize": 11.0
+   },
+   {
+    "date": "2014/10/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー5組",
+    "finish": "3",
+    "prize": 1.0
+   },
+   {
+    "date": "2014/09/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー4組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2014/08/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー5組",
+    "finish": "5",
+    "prize": 0.5
+   },
+   {
+    "date": "2014/08/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "さそり座特選",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2014/07/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "こと座特選",
+    "finish": "5",
+    "prize": 0.5
+   },
+   {
+    "date": "2014/07/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "いて座特選",
+    "finish": "2",
+    "prize": 3.5
+   },
+   {
+    "date": "2014/06/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "風待月特選",
+    "finish": "4",
+    "prize": 1.0
+   },
+   {
+    "date": "2014/06/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "こぐま座特選",
+    "finish": "3",
+    "prize": 1.4
+   },
+   {
+    "date": "2014/06/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー3組",
+    "finish": "2",
+    "prize": 2.5
+   },
+   {
+    "date": "2014/05/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー3組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー3組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー4組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー3組",
+    "finish": "4",
+    "prize": 0.5
+   },
+   {
+    "date": "2014/03/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー3組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー3組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー2組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "夕日に愛されたまち玄",
+    "finish": "4",
+    "prize": 0.5
+   },
+   {
+    "date": "2013/11/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー3組",
+    "finish": "3",
+    "prize": 0.9
+   },
+   {
+    "date": "2013/11/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー5組",
+    "finish": "1",
+    "prize": 10.0
+   },
+   {
+    "date": "2013/10/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー5組",
+    "finish": "5",
+    "prize": 0.3
+   },
+   {
+    "date": "2013/09/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー3組",
+    "finish": "3",
+    "prize": 1.9
+   },
+   {
+    "date": "2013/08/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2013/07/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "5",
+    "prize": 0.5
+   },
+   {
+    "date": "2013/07/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー6組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2013/06/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー9組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2013/06/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー10組",
+    "finish": "3",
+    "prize": 1.4
+   },
+   {
+    "date": "2013/05/11",
+    "venue": "2東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/28",
+    "venue": "1福島8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/16",
+    "venue": "1小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/01/21",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 9,
+  "ovs_wins": 0,
+  "last_date": "2015/02/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/12/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/11/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/10/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/09/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/08/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/11/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/08/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/07/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/06/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

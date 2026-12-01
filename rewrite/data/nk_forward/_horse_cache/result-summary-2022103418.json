@@ -1,0 +1,104 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022103418",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C4組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C6組",
+    "finish": "3",
+    "prize": 11.4
+   },
+   {
+    "date": "2026/10/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C7組",
+    "finish": "3",
+    "prize": 11.4
+   },
+   {
+    "date": "2026/09/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C10組",
+    "finish": "1",
+    "prize": 57.0
+   },
+   {
+    "date": "2026/09/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C14組",
+    "finish": "1",
+    "prize": 57.0
+   },
+   {
+    "date": "2026/08/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C14組",
+    "finish": "3",
+    "prize": 11.4
+   },
+   {
+    "date": "2025/11/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "LJS名古屋ラウンド(C)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C28組",
+    "finish": "2",
+    "prize": 19.3
+   },
+   {
+    "date": "2025/04/19",
+    "venue": "3中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/16",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/09/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

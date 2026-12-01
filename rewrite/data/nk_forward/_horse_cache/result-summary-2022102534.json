@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102534",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2025/10/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "山口勲騎手監修「がば(C2)",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/09/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "AIパッカル賞(C2)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/09/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー25組",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2025/08/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー29組",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/07/27",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/13",
+    "venue": "2福島6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナイスビット特別(3歳未格)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/17",
+    "venue": "1新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/19",
+    "venue": "3中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/06",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/25",
+    "venue": "1小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/11",
+    "venue": "1中京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/22",
+    "venue": "7京都8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/10/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/09/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

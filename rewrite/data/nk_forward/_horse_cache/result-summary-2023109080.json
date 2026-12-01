@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023109080",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "四十雀賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "谷津干潟特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "木菟賞(3歳)",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2026/09/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳6",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2026/08/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 4",
+    "finish": "2",
+    "prize": 17.0
+   },
+   {
+    "date": "2026/08/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 4",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/07/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "海月雲ろあ1周年記念(3歳)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/06/21",
+    "venue": "3東京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/10",
+    "venue": "1東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/24",
+    "venue": "1中山8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/11",
+    "venue": "1中山4",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

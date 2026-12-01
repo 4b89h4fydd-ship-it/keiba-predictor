@@ -1,0 +1,117 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100724",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/25",
+    "venue": "4京都9",
+    "circuit": "JRA",
+    "race_name": "菊花賞(GI)",
+    "finish": "4",
+    "prize": 3000.0
+   },
+   {
+    "date": "2026/09/13",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "朝日セントライト記念(GII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "ラジオNIKKEI賞(GIII)",
+    "finish": "1",
+    "prize": 4158.1
+   },
+   {
+    "date": "2026/04/19",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/15",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "フジTVスプリングS(GII)",
+    "finish": "5",
+    "prize": 540.0
+   },
+   {
+    "date": "2026/02/15",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "共同通信杯(GIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/06",
+    "venue": "5中山1",
+    "circuit": "JRA",
+    "race_name": "葉牡丹賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1133.1
+   },
+   {
+    "date": "2025/08/24",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "新潟2歳S(GIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/22",
+    "venue": "3東京6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 750.0
+   },
+   {
+    "date": "2025/06/08",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/25",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "ラジオNIKKEI賞",
+    "grade": "G3",
+    "prize": 4158.1,
+    "date": "2026/06/28",
+    "race_name": "ラジオNIKKEI賞(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/06/28",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/12/06",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/06/22",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024105507",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "チャレンジ(OP)(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "日刊スポーツ極ウマく(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ネクストスター笠松(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ビオラ特別(2歳)",
+    "finish": "4",
+    "prize": 12.3
+   },
+   {
+    "date": "2026/08/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "線香花火特別(2歳)",
+    "finish": "2",
+    "prize": 32.8
+   },
+   {
+    "date": "2026/07/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "月下美人特別(2歳)",
+    "finish": "2",
+    "prize": 32.8
+   },
+   {
+    "date": "2026/06/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 30.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/20",
+  "graded": [],
+  "win_races": []
+ }
+}

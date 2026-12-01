@@ -1,0 +1,81 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023107377",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/05/31",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "2",
+    "prize": 12774.4
+   },
+   {
+    "date": "2026/04/19",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/24",
+    "venue": "5東京6",
+    "circuit": "JRA",
+    "race_name": "東京スポーツ杯2歳S(GII)",
+    "finish": "1",
+    "prize": 3844.1
+   },
+   {
+    "date": "2025/09/21",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 560.0
+   },
+   {
+    "date": "2025/08/02",
+    "venue": "2新潟3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 300.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/05/31",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "東京優駿",
+    "grade": "G1",
+    "prize": 12774.4,
+    "date": "2026/05/31",
+    "race_name": "東京優駿(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "東京スポーツ杯2歳S",
+    "grade": "G2",
+    "prize": 3844.1,
+    "date": "2025/11/24",
+    "race_name": "東京スポーツ杯2歳S(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/11/24",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/09/21",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

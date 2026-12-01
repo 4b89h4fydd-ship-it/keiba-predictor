@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102842",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳四 選抜馬イ",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳七 選抜馬イ",
+    "finish": "5",
+    "prize": 15.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/23",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024106900",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-11-20",
+   "track": "大井",
+   "raceNumber": 2,
+   "raceId": "202644112002",
+   "title": "スターレット賞(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-29",
+   "track": "大井",
+   "raceNumber": 3,
+   "raceId": "202644102903",
+   "title": "ふるさと応援!新宿賞(2歳)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 106.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-21",
+   "track": "大井",
+   "raceNumber": 4,
+   "raceId": "202644072104",
+   "title": "2歳 新馬",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-02",
+ "circuit": "nar",
+ "collector": "netkeiba_direct_collect",
+ "authentication": {
+  "loginCookiePresentAtCollectionEnd": true,
+  "premiumDataAccess": "confirmed",
+  "premiumDataRaceIds": [
+   "202644120201",
+   "202644120202",
+   "202644120203",
+   "202644120204",
+   "202644120205",
+   "202644120206",
+   "202644120207",
+   "202644120208",
+   "202644120209",
+   "202644120210",
+   "202644120211",
+   "202644120212",
+   "202647120201",
+   "202647120202",
+   "202647120203",
+   "202647120204",
+   "202647120205",
+   "202647120206",
+   "202647120207",
+   "202647120208",
+   "202647120209",
+   "202647120210",
+   "202647120211",
+   "202647120212",
+   "202650120201",
+   "202650120202",
+   "202650120203",
+   "202650120204",
+   "202650120205",
+   "202650120206",
+   "202650120207",
+   "202650120208",
+   "202650120209",
+   "202650120210",
+   "202650120211",
+   "202650120212"
+  ]
+ },
+ "materials": {
+  "race-entries": {
+   "races": 36,
+   "horses": 391
+  },
+  "speed": {
+   "races": 36,
+   "horses": 391
+  },
+  "newspaper": {
+   "races": 36,
+   "horses": 391
+  },
+  "pace": {
+   "races": 36,
+   "horses": 391
+  },
+  "course": {
+   "races": 36,
+   "horses": 0
+  },
+  "odds": {
+   "races": 36,
+   "horses": 389
+  },
+  "judgements": {
+   "races": 0,
+   "horses": 0
+  },
+  "comments": {
+   "races": 0,
+   "horses": 0
+  },
+  "analysis": {
+   "races": 36,
+   "horses": 388
+  },
+  "details": {
+   "races": 36,
+   "horses": 391,
+   "horsesWithRuns": 388,
+   "debutHorses": 0
+  },
+  "profiles": {
+   "horses": 391,
+   "horsesWithSireDam": 391
+  }
+ },
+ "failures": [
+  {
+   "date": "2026-12-02",
+   "circuit": "nar",
+   "raceId": "202647120201",
+   "arvexqRaceId": "nar-2026-12-02-笠松-01",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 2番キャシー、3番トーセンアマルフィ、8番レガーレダイヤ",
+   "source": "netkeiba_direct_collect"
+  }
+ ],
+ "newspaperCp": {
+  "202644120201": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644120202": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644120203": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644120204": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644120205": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644120206": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644120207": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644120208": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644120209": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644120210": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644120211": {
+   "listed": true,
+   "marks": 4
+  },
+  "202644120212": {
+   "listed": true,
+   "marks": 4
+  },
+  "202647120201": {
+   "listed": true,
+   "marks": 4
+  },
+  "202647120202": {
+   "listed": true,
+   "marks": 4
+  },
+  "202647120203": {
+   "listed": true,
+   "marks": 4
+  },
+  "202647120204": {
+   "listed": true,
+   "marks": 4
+  },
+  "202647120205": {
+   "listed": true,
+   "marks": 4
+  },
+  "202647120206": {
+   "listed": true,
+   "marks": 4
+  },
+  "202647120207": {
+   "listed": true,
+   "marks": 4
+  },
+  "202647120208": {
+   "listed": true,
+   "marks": 4
+  },
+  "202647120209": {
+   "listed": true,
+   "marks": 4
+  },
+  "202647120210": {
+   "listed": true,
+   "marks": 4
+  },
+  "202647120211": {
+   "listed": true,
+   "marks": 4
+  },
+  "202647120212": {
+   "listed": true,
+   "marks": 4
+  },
+  "202650120201": {
+   "listed": true,
+   "marks": 4
+  },
+  "202650120202": {
+   "listed": true,
+   "marks": 4
+  },
+  "202650120203": {
+   "listed": true,
+   "marks": 4
+  },
+  "202650120204": {
+   "listed": true,
+   "marks": 4
+  },
+  "202650120205": {
+   "listed": true,
+   "marks": 4
+  },
+  "202650120206": {
+   "listed": true,
+   "marks": 4
+  },
+  "202650120207": {
+   "listed": true,
+   "marks": 4
+  },
+  "202650120208": {
+   "listed": true,
+   "marks": 4
+  },
+  "202650120209": {
+   "listed": true,
+   "marks": 4
+  },
+  "202650120210": {
+   "listed": true,
+   "marks": 4
+  },
+  "202650120211": {
+   "listed": true,
+   "marks": 4
+  },
+  "202650120212": {
+   "listed": true,
+   "marks": 4
+  }
+ }
+}

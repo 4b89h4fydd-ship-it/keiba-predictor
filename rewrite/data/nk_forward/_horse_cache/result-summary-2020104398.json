@@ -1,0 +1,103 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104398",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2024/07/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3七 八九(C3八)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "三峰山特別(C3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新緑特別(C3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3六 七",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3八",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3九",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3九",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 91.5",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 55.5",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 31.5",
+    "finish": "4",
+    "prize": 25.5
+   },
+   {
+    "date": "2022/11/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "5",
+    "prize": 24.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/07/12",
+  "graded": [],
+  "win_races": []
+ }
+}

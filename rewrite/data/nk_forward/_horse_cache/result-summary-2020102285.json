@@ -1,0 +1,176 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020102285",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2024/05/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "2024高岡綾子米寿(C)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C級セレクション",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/17",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C16組",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2024/03/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "第3回山本春輝誕生記(C)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "かなと2歳おめでとう(C)",
+    "finish": "4",
+    "prize": 4.0
+   },
+   {
+    "date": "2024/02/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "好きです笠松競馬(C)",
+    "finish": "3",
+    "prize": 8.0
+   },
+   {
+    "date": "2024/02/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "好きです笠松競馬(C)",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2024/01/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C18組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C18組",
+    "finish": "4",
+    "prize": 4.0
+   },
+   {
+    "date": "2023/12/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "冬木立賞(C)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "マックル賞(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/04/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "芝桜賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "奈良津桜賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "春三日月賞(3歳)",
+    "finish": "3",
+    "prize": 6.8
+   },
+   {
+    "date": "2023/02/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "クロッカス賞(3歳)",
+    "finish": "5",
+    "prize": 2.2
+   },
+   {
+    "date": "2023/01/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "若菜野賞(3歳)",
+    "finish": "5",
+    "prize": 2.2
+   },
+   {
+    "date": "2022/12/31",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松デビュー馬未勝利(2歳)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2022/06/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松デビュー馬未勝利(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "新馬戦(2歳)",
+    "finish": "3",
+    "prize": 24.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2024/05/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/11/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/12/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

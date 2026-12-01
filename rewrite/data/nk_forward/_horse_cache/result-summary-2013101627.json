@@ -1,0 +1,140 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013101627",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2016/07/27",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "第65回橋本七夕まつ(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ルビーフラワー賞(3歳C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "大磯照ヶ崎特別(3歳)",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2016/02/29",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "うぐいす特別(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ジャニュアリーフラワ(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "門松特別(3歳)",
+    "finish": "1",
+    "prize": 220.0
+   },
+   {
+    "date": "2015/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "サウンドホース賞(2歳)",
+    "finish": "5",
+    "prize": 20.0
+   },
+   {
+    "date": "2015/11/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "紅葉特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シャイニングフューチ(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "若武者賞(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ゴールデンルーキー賞(2歳)",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2015/07/24",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "新星特別(2歳)",
+    "finish": "2",
+    "prize": 75.0
+   },
+   {
+    "date": "2015/07/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "3",
+    "prize": 45.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2016/07/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/01/03",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

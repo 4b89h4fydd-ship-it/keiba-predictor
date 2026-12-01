@@ -1,0 +1,200 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011104601",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2016/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3一 二三(C3二)",
+    "finish": "4",
+    "prize": 9.6
+   },
+   {
+    "date": "2015/12/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2三 四五(C2四)",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2015/11/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "宇宙ロボットキングジ(C2)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2015/07/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2五 六",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/06/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/06/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2015/05/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2六 七八(C2七)",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2015/04/30",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "チューリップ賞(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "チューリップ賞(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/03/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/29",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C211 1213",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2015/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2八 九",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2014/12/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2八 九十",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2014/11/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2九 十",
+    "finish": "4",
+    "prize": 13.0
+   },
+   {
+    "date": "2014/11/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2八 九",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "カツマルくんC",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2014/08/31",
+    "venue": "2新潟10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/16",
+    "venue": "2新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2014/07/19",
+    "venue": "2福島5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/14",
+    "venue": "3東京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/26",
+    "venue": "1福島5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/02",
+    "venue": "2京都2",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2016/01/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/11/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/10/13",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

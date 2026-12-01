@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100269",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2023/11/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "聡一くん28歳お誕生(C)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/23",
+    "venue": "1札幌2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 55.0
+   },
+   {
+    "date": "2023/07/09",
+    "venue": "2函館4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登舳倉島賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/14",
+    "venue": "1新潟6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/08",
+    "venue": "1福島1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/11/14",
+  "graded": [],
+  "win_races": []
+ }
+}

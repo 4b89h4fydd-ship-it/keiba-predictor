@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022100254",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2025/02/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳八 九",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳十 11",
+    "finish": "5",
+    "prize": 28.0
+   },
+   {
+    "date": "2025/01/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳八 九",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳九 十",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳三 四",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "3",
+    "prize": 80.0
+   },
+   {
+    "date": "2024/06/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/02/18",
+  "graded": [],
+  "win_races": []
+ }
+}

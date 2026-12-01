@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016109082",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2018/11/27",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ラピッド賞(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ロケット賞(2歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "A’BOOKitch(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳5",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳5",
+    "finish": "5",
+    "prize": 18.0
+   },
+   {
+    "date": "2018/07/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳4",
+    "finish": "5",
+    "prize": 18.0
+   },
+   {
+    "date": "2018/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳3",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2018/11/27",
+  "graded": [],
+  "win_races": []
+ }
+}

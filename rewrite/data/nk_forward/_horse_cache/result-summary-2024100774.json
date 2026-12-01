@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024100774",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ラブミーチャン記念(重賞)",
+    "finish": "4",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/10/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ネクストスター笠松(重賞)",
+    "finish": "3",
+    "prize": 250.0
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ジュニアクラウン(OP)(2歳)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2026/08/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "夏の終わり特別(2歳)",
+    "finish": "1",
+    "prize": 82.0
+   },
+   {
+    "date": "2026/08/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ミルクスイーツフェス(2歳)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/06/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 10.5
+   },
+   {
+    "date": "2026/04/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/08/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

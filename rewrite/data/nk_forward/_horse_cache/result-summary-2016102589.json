@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102589",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2021/01/11",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "トウケイニセイ記念(重賞)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/07",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "北上川大賞典(重賞)",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2020/08/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ビューチフルドリーマ(重賞)",
+    "finish": "5",
+    "prize": 24.0
+   },
+   {
+    "date": "2020/07/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ノースクイーンC(重賞)",
+    "finish": "3",
+    "prize": 105.0
+   },
+   {
+    "date": "2020/04/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "マリーンC(JpnIII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ロジータ記念(重賞)",
+    "finish": "1",
+    "prize": 2200.0
+   },
+   {
+    "date": "2019/10/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "サルビアC(OP)(3歳)",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2019/09/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1一 二三(C1二)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ジーナフォンテン・メ(3歳)",
+    "finish": "3",
+    "prize": 62.5
+   },
+   {
+    "date": "2019/04/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京プリンセス賞競走(重賞)",
+    "finish": "5",
+    "prize": 100.0
+   },
+   {
+    "date": "2019/03/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若草特別(3歳)",
+    "finish": "4",
+    "prize": 33.0
+   },
+   {
+    "date": "2018/12/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クラーベセクレタ・メ(2歳)",
+    "finish": "2",
+    "prize": 140.0
+   },
+   {
+    "date": "2018/11/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "シーサイドジュニア特(2歳)",
+    "finish": "3",
+    "prize": 67.5
+   },
+   {
+    "date": "2018/10/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "小町特別(2歳)",
+    "finish": "3",
+    "prize": 62.5
+   },
+   {
+    "date": "2018/07/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "特選(2歳)",
+    "finish": "3",
+    "prize": 57.5
+   },
+   {
+    "date": "2018/06/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "2",
+    "prize": 116.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2021/01/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/11/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

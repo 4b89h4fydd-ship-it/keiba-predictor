@@ -1,0 +1,232 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010103951",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2015/04/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "りょうけん座特別競走(C1)",
+    "finish": "1",
+    "prize": 210.0
+   },
+   {
+    "date": "2015/03/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "八丈富士賞競走(C1)",
+    "finish": "3",
+    "prize": 42.0
+   },
+   {
+    "date": "2015/02/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "キャピタルステッキ賞(C1)",
+    "finish": "4",
+    "prize": 25.2
+   },
+   {
+    "date": "2015/01/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2014/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "スノーフレーク特別競",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "中野区特別競走",
+    "finish": "2",
+    "prize": 63.0
+   },
+   {
+    "date": "2014/11/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "2",
+    "prize": 39.0
+   },
+   {
+    "date": "2014/10/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "花いっぱいのまち葛飾",
+    "finish": "2",
+    "prize": 39.0
+   },
+   {
+    "date": "2014/10/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1三 四",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1五 六",
+    "finish": "4",
+    "prize": 15.6
+   },
+   {
+    "date": "2014/08/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1六 七八",
+    "finish": "4",
+    "prize": 15.6
+   },
+   {
+    "date": "2014/08/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1六 七八",
+    "finish": "4",
+    "prize": 15.6
+   },
+   {
+    "date": "2014/07/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1五 六七",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2014/06/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "薄暑特別競走",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2014/06/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "万緑特別競走",
+    "finish": "5",
+    "prize": 13.6
+   },
+   {
+    "date": "2014/05/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "牡丹特別競走",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1九 十",
+    "finish": "2",
+    "prize": 39.0
+   },
+   {
+    "date": "2013/11/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1九",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/11/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "新宿区特別競走",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2013/09/22",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 40.0
+   },
+   {
+    "date": "2013/09/01",
+    "venue": "2小倉12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 46.0
+   },
+   {
+    "date": "2013/07/13",
+    "venue": "3中京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/20",
+    "venue": "3京都1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/31",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2012/12/23",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2015/04/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/04/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/01/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/06/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/11/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

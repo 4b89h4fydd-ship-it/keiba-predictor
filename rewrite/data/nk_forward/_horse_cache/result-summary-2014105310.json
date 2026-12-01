@@ -1,0 +1,183 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014105310",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2019/05/30",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "マルチメモリアル特別(B2B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "早蕨特別(B2B3)",
+    "finish": "3",
+    "prize": 65.0
+   },
+   {
+    "date": "2018/10/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "TOKYOTIMET(B2)",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2018/09/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "あつぎ国際大道芸20(B2B3)",
+    "finish": "5",
+    "prize": 26.0
+   },
+   {
+    "date": "2018/08/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "大井のSPAT4プレ(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アルタイル賞競走(B3)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2018/06/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ロマンティックナイト(B3)",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2018/06/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "麦秋賞競走(B2B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "つばめ賞競走(B3)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2018/05/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "よみうりランド☆ハシ(B3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "玄鳥賞(B3)",
+    "finish": "5",
+    "prize": 21.0
+   },
+   {
+    "date": "2018/03/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "桜月賞(B3)",
+    "finish": "5",
+    "prize": 21.0
+   },
+   {
+    "date": "2018/02/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "風来特別(C1)",
+    "finish": "2",
+    "prize": 70.0
+   },
+   {
+    "date": "2018/01/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "初富特別(C1)",
+    "finish": "2",
+    "prize": 70.0
+   },
+   {
+    "date": "2018/01/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "初日の出特別(C1)",
+    "finish": "2",
+    "prize": 70.0
+   },
+   {
+    "date": "2017/12/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "初雪特別(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/10",
+    "venue": "4阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2017/08/13",
+    "venue": "2小倉6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2017/07/16",
+    "venue": "3中京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2017/06/17",
+    "venue": "3阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/20",
+    "venue": "1新潟7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/05/30",
+  "graded": [],
+  "win_races": []
+ }
+}

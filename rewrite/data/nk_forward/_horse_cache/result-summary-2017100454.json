@@ -1,0 +1,343 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017100454",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2021/08/22",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2九組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2九組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/08",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十組",
+    "finish": "5",
+    "prize": 1.4
+   },
+   {
+    "date": "2021/07/05",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "5",
+    "prize": 1.4
+   },
+   {
+    "date": "2021/06/29",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/07",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/31",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/17",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/10",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/03",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "5",
+    "prize": 1.4
+   },
+   {
+    "date": "2021/04/26",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/19",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/12",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/05",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/28",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/21",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/12",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "春の水沢競馬オープニ(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/02",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2十二組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/21",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/15",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/06",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2九組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2九組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/22",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2九組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/07",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2九組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/31",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2九組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/25",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2七組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2八組",
+    "finish": "5",
+    "prize": 1.5
+   },
+   {
+    "date": "2020/10/11",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2七組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/04",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2七組",
+    "finish": "5",
+    "prize": 1.5
+   },
+   {
+    "date": "2020/09/26",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2七組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/20",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2八組",
+    "finish": "2",
+    "prize": 7.0
+   },
+   {
+    "date": "2020/08/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー6",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2020/08/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー6",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2020/07/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "3",
+    "prize": 6.3
+   },
+   {
+    "date": "2020/07/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "天馬街道賞(C4)",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2020/05/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件未勝利",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/08/22",
+  "graded": [],
+  "win_races": []
+ }
+}

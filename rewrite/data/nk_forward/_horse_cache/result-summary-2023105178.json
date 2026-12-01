@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105178",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "’26まがたま盃(A2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "秋陽特別(B2B3)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2026/05/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ポピー特別(3歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "たんぽぽ特別(3歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2025/12/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジェムストーン賞競走(重賞)",
+    "finish": "5",
+    "prize": 65.0
+   },
+   {
+    "date": "2025/10/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新鋭特別(2歳)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2025/06/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(2歳)",
+    "finish": "2",
+    "prize": 112.0
+   },
+   {
+    "date": "2025/05/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "1",
+    "prize": 420.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/05/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

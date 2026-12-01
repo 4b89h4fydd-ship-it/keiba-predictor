@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024104242",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-11-20",
+   "track": "笠松",
+   "raceNumber": 3,
+   "raceId": "202647112003",
+   "title": "みこちゃんハーフバー(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 98.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-05",
+   "track": "笠松",
+   "raceNumber": 1,
+   "raceId": "202647110501",
+   "title": "笠松デビュー馬未勝利(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 99.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-23",
+   "track": "笠松",
+   "raceNumber": 1,
+   "raceId": "202647102301",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 800,
+   "timeSeconds": 52.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

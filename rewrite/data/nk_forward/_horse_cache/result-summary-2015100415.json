@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015100415",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2018/09/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "こだま賞(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "サテライト賞(3歳)",
+    "finish": "3",
+    "prize": 32.5
+   },
+   {
+    "date": "2018/07/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "串揚げ処串英開業三周(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ジェット賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "青嵐賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/22",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シャイニングフューチ(2歳)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ゴールデンルーキー賞(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2018/09/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/07/07",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

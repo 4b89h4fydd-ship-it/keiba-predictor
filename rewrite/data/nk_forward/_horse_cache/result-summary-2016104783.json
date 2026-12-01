@@ -1,0 +1,160 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104783",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2020/05/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C16組",
+    "finish": "4",
+    "prize": 3.6
+   },
+   {
+    "date": "2020/05/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C15組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C14組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "矢作古川特別(C)",
+    "finish": "2",
+    "prize": 8.7
+   },
+   {
+    "date": "2020/02/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C29組",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2020/01/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "堀川特別(C)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "第8回市川豊馬術一級(C)",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2019/12/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C23組",
+    "finish": "5",
+    "prize": 1.6
+   },
+   {
+    "date": "2019/11/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "森篤史誕生日記念(C)",
+    "finish": "4",
+    "prize": 2.7
+   },
+   {
+    "date": "2019/10/31",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳13組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/01",
+    "venue": "2新潟12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/18",
+    "venue": "2新潟8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2019/06/22",
+    "venue": "3東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/26",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/07",
+    "venue": "3中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/09",
+    "venue": "2中山5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/22",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2020/05/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/02/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/01/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

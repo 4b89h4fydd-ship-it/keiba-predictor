@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019102287",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2022/05/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "リュフトヒエン賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳九 選抜馬ア",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ニューフェイス賞(3歳)",
+    "finish": "5",
+    "prize": 21.0
+   },
+   {
+    "date": "2022/02/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ニューフェイス賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/05/16",
+  "graded": [],
+  "win_races": []
+ }
+}

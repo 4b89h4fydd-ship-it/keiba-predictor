@@ -1,0 +1,280 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014102046",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2017/05/31",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "木曽川特別(3歳)",
+    "finish": "4",
+    "prize": 2.8
+   },
+   {
+    "date": "2017/05/20",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "小瀬特別(3歳)",
+    "finish": "3",
+    "prize": 4.0
+   },
+   {
+    "date": "2017/05/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫チャンピオンシッ(JpnII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ダイヤモンド特別(3歳)",
+    "finish": "3",
+    "prize": 4.0
+   },
+   {
+    "date": "2017/04/16",
+    "venue": "2阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "新緑賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "桜花賞(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "桜月特別(3歳)",
+    "finish": "2",
+    "prize": 8.8
+   },
+   {
+    "date": "2017/03/11",
+    "venue": "1阪神5",
+    "circuit": "JRA",
+    "race_name": "ゆきやなぎ賞(500万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳キング",
+    "finish": "4",
+    "prize": 2.7
+   },
+   {
+    "date": "2017/02/19",
+    "venue": "2京都8",
+    "circuit": "JRA",
+    "race_name": "つばき賞(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "スイートピー特別(3歳)",
+    "finish": "2",
+    "prize": 8.8
+   },
+   {
+    "date": "2017/01/31",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "梅桜賞(重賞)",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2017/01/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "園田クイーンセレクシ(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "若松特別(3歳)",
+    "finish": "2",
+    "prize": 8.8
+   },
+   {
+    "date": "2016/12/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ライデンリーダー記念(重賞)",
+    "finish": "3",
+    "prize": 16.5
+   },
+   {
+    "date": "2016/12/25",
+    "venue": "5阪神9",
+    "circuit": "JRA",
+    "race_name": "2歳500万下",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川崎ジュニアOP(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/04",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "シクラメン賞(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "紅葉賞(2歳)",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2016/11/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ローレル賞【地方交流(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系2歳2組特選",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2016/10/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "北国新聞社杯金沢シン(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ジュニアクラウン(OP)(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "園田プリンセスC(重賞)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "マックル賞(2歳)",
+    "finish": "1",
+    "prize": 39.0
+   },
+   {
+    "date": "2016/07/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ターフチャ(OP)(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "栄冠賞〔H2〕(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/05/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2016/04/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定スーパーフ(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2017/05/31",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/09/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/05/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021101435",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2024/12/23",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ハヤテ特別(OP)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/11",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "スプリント特別(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/02",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ウイナーC(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/19",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "イーハトーブマイル(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/21",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "留守杯日高賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/07",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "スプリングC(重賞)",
+    "finish": "4",
+    "prize": 45.5
+   },
+   {
+    "date": "2023/12/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "金杯(重賞)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2023/11/27",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "太夫黒特別(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2023/10/29",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "プリンセスC(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/20",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ビギナーズC(重賞)",
+    "finish": "2",
+    "prize": 105.0
+   },
+   {
+    "date": "2023/08/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "若鮎賞(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/04",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "1",
+    "prize": 75.0
+   },
+   {
+    "date": "2023/06/04",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2023/05/21",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "除",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2024/12/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/12/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/11/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/07/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/06/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

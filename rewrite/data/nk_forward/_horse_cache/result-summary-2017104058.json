@@ -1,0 +1,109 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017104058",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2022/01/30",
+    "venue": "1中京10",
+    "circuit": "JRA",
+    "race_name": "シルクロードS(GIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/05",
+    "venue": "5中山2",
+    "circuit": "JRA",
+    "race_name": "ラピスラズリS(L)",
+    "finish": "1",
+    "prize": 2538.5
+   },
+   {
+    "date": "2021/05/15",
+    "venue": "2東京7",
+    "circuit": "JRA",
+    "race_name": "京王杯スプリングC(GII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/10",
+    "venue": "2阪神5",
+    "circuit": "JRA",
+    "race_name": "サンスポ杯阪神牝馬S(GII)",
+    "finish": "5",
+    "prize": 550.0
+   },
+   {
+    "date": "2020/04/12",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/15",
+    "venue": "1阪神6",
+    "circuit": "JRA",
+    "race_name": "フィリーズレビュー(GII)",
+    "finish": "1",
+    "prize": 5337.2
+   },
+   {
+    "date": "2020/02/08",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "エルフィンS(L)",
+    "finish": "4",
+    "prize": 300.0
+   },
+   {
+    "date": "2020/01/19",
+    "venue": "1京都7",
+    "circuit": "JRA",
+    "race_name": "白梅賞(1勝クラス)",
+    "finish": "5",
+    "prize": 101.0
+   },
+   {
+    "date": "2019/12/14",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/01/30",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "フィリーズレビュー",
+    "grade": "G2",
+    "prize": 5337.2,
+    "date": "2020/03/15",
+    "race_name": "フィリーズレビュー(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2021/12/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/03/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/12/14",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

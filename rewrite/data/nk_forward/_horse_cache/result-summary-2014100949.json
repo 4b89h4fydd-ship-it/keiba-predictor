@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014100949",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2017/05/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳10 未受賞(未出走)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "BS生中継記念(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 未受賞(未出走)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/05/18",
+  "graded": [],
+  "win_races": []
+ }
+}

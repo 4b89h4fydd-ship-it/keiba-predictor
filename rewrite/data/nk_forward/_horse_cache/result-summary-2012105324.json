@@ -1,0 +1,456 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012105324",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2019/10/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JBC浦和カウントダ(C1)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道ブランドきらり(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヤングジョッキーズT(C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "第50回チプサンケ特(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "カスミソウ特別(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ジャスミン特別(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "チューリップ特別(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ナポリンでカンパイし(C1)",
+    "finish": "3",
+    "prize": 6.8
+   },
+   {
+    "date": "2019/04/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ビヤパーティーAib(C2)",
+    "finish": "5",
+    "prize": 2.2
+   },
+   {
+    "date": "2018/11/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "シクラメン特別(B3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "つぼ八特別2(B4)",
+    "finish": "3",
+    "prize": 8.3
+   },
+   {
+    "date": "2018/09/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JA共済ホール50周(B4)",
+    "finish": "4",
+    "prize": 5.5
+   },
+   {
+    "date": "2018/08/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "えりもの灯台まつり特(B4)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "朝顔特別(C1)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2018/06/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "シャクヤク特別(C1)",
+    "finish": "4",
+    "prize": 4.5
+   },
+   {
+    "date": "2018/05/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ナナカマド特別(B4)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ノーザンホースパーク(B4)",
+    "finish": "2",
+    "prize": 11.0
+   },
+   {
+    "date": "2018/04/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ひなげし特別(B4)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "胆振軽種馬農業協同組(B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "クリーンエコロジー賞(B2)",
+    "finish": "4",
+    "prize": 5.0
+   },
+   {
+    "date": "2017/10/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道とともに、世界(B3)",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2017/09/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道厩務員会特別(B3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "一般社団法人東京馬主(B3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JA共済3QC(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ポピー特別(B4)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "おしゃまんべ毛がにま(B3)",
+    "finish": "4",
+    "prize": 4.0
+   },
+   {
+    "date": "2017/05/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "平取町すずらん観賞会(B4)",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2017/04/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ビヤパーティーAib(B4)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道新幹線×nit(B3)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2016/10/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヤマボウシ特別(B4)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町建設協会特別(B4)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2016/08/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "一般社団法人東京馬主(C1)",
+    "finish": "4",
+    "prize": 3.5
+   },
+   {
+    "date": "2016/07/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ストロングリターン賞(C1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "浜頓別スワットン特別(C1)",
+    "finish": "2",
+    "prize": 7.0
+   },
+   {
+    "date": "2016/05/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "地獄の谷の鬼花火特別(C2)",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2016/05/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "Ribbonナポリン(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "水芭蕉特別(C2)",
+    "finish": "2",
+    "prize": 7.0
+   },
+   {
+    "date": "2015/11/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "つわぶき特別(C2)",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2015/10/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高山脈神威岳賞(C2)",
+    "finish": "2",
+    "prize": 4.0
+   },
+   {
+    "date": "2015/10/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2015/09/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "根室さんま祭り賞(C3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ししゃもとやまべ日高(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2015/07/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2015/06/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2015/05/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件1?4ー1",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件1?4ー1",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2014/11/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳5組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳5組",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2014/09/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 50.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 10,
+  "ovs_wins": 0,
+  "last_date": "2019/10/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/07/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/11/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/09/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/05/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/11/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/10/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/07/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/07/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/06/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/09/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

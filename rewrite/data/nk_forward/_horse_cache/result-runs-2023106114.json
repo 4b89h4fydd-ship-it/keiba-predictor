@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023106114",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-04-22",
+   "track": "園田",
+   "raceNumber": 10,
+   "raceId": "202650042210",
+   "title": "3歳C1",
+   "surface": "ダート",
+   "distance": 820,
+   "timeSeconds": 51.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-02",
+   "track": "園田",
+   "raceNumber": 4,
+   "raceId": "202650040204",
+   "title": "口銀谷ダッシュ3歳C(C1C2)",
+   "surface": "ダート",
+   "distance": 820,
+   "timeSeconds": 52.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-12",
+   "track": "姫路",
+   "raceNumber": 5,
+   "raceId": "202651031205",
+   "title": "小阪田7ハロン3歳C(C1)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 98.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-25",
+   "track": "中山",
+   "raceNumber": 3,
+   "raceId": "202606010903",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 76.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-06-22",
+   "track": "東京",
+   "raceNumber": 6,
+   "raceId": "202505030606",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 88.1,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

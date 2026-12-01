@@ -1,0 +1,73 @@
+{
+ "kind": "result-summary",
+ "horse_id": "000a01eb6d",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2022/11/04",
+    "venue": "キーンランド",
+    "circuit": "OVS",
+    "race_name": "BCジュベナイル(GI)",
+    "finish": "2",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/08",
+    "venue": "サンタアニタパー",
+    "circuit": "OVS",
+    "race_name": "アメリカンファラオS(GI)",
+    "finish": "1",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/11",
+    "venue": "デルマー",
+    "circuit": "OVS",
+    "race_name": "デルマーフューチュリ(GI)",
+    "finish": "1",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 2,
+  "last_date": "2022/11/04",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "BCジュベナイル",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2022/11/04",
+    "race_name": "BCジュベナイル(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "アメリカンファラオS",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2022/10/08",
+    "race_name": "アメリカンファラオS(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "デルマーフューチュリ",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2022/09/11",
+    "race_name": "デルマーフューチュリ(GI)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2022/10/08",
+    "circuit": "OVS"
+   },
+   {
+    "date": "2022/09/11",
+    "circuit": "OVS"
+   }
+  ]
+ }
+}

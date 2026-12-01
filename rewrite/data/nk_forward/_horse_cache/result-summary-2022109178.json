@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022109178",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2024/07/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "4",
+    "prize": 34.5
+   },
+   {
+    "date": "2024/06/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アジサイデビュー(2歳)",
+    "finish": "3",
+    "prize": 102.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/07/19",
+  "graded": [],
+  "win_races": []
+ }
+}

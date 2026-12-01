@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023106787",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-11-18",
+   "track": "笠松",
+   "raceNumber": 1,
+   "raceId": "202647111801",
+   "title": "C17組",
+   "surface": "ダート",
+   "distance": 800,
+   "timeSeconds": 50.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-19",
+   "track": "福島",
+   "raceNumber": 7,
+   "raceId": "202603020807",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 108.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-06",
+   "track": "東京",
+   "raceNumber": 3,
+   "raceId": "202605030103",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 87.1,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

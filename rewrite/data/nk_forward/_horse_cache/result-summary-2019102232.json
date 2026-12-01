@@ -1,0 +1,224 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019102232",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2024/01/14",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/07",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/09",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー2",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/26",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C1C2混合",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/11",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー2",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/14",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー2",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/24",
+    "venue": "3東京7",
+    "circuit": "JRA",
+    "race_name": "清里特別(2勝クラス)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和競馬場はくぼ照明(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "氷瀑特別(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "福寿草特別(B3)",
+    "finish": "3",
+    "prize": 48.0
+   },
+   {
+    "date": "2022/11/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(B3)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2022/10/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "地方競馬教養センター(C1)",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2022/08/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "夕涼み特別(C1)",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2022/06/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(3歳)",
+    "finish": "3",
+    "prize": 32.0
+   },
+   {
+    "date": "2022/03/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハナビシソウ特別(3歳)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2022/03/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若草特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若盛特別(3歳)",
+    "finish": "2",
+    "prize": 87.5
+   },
+   {
+    "date": "2022/01/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(3歳)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2021/10/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(OP)(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フローラルカップ〔H(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "リリーカップ〔H3〕(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フルールカップ〔H3(重賞)",
+    "finish": "5",
+    "prize": 21.0
+   },
+   {
+    "date": "2021/07/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2024/01/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/11/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/10/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/01/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/07/07",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

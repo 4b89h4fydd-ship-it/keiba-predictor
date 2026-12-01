@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021100890",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2025/08/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "風かおる優駿桜国しん(OP)(一般)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ポラリスサマースプリ(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町建設協会特別(B3)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2025/06/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ノーブルミッション賞(B3)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2025/05/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヒダカソウカップ〔H(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アマリリス特別(B4)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2024/05/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フロイラインスプリン(重賞)",
+    "finish": "5",
+    "prize": 35.0
+   },
+   {
+    "date": "2024/04/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ネクストスター北日本(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フルールカップ〔H3(重賞)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2023/08/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2023/07/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "2",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2025/08/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/06/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/04/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/08/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/08/03",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

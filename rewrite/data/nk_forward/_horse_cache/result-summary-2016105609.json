@@ -1,0 +1,208 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016105609",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2019/12/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "北斗七星特別(A2)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "石川ダービー(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "北日本新聞杯(重賞)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "マイマイ結婚おめでと(3歳)",
+    "finish": "4",
+    "prize": 4.0
+   },
+   {
+    "date": "2019/04/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登金剛賞(3歳)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2019/03/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "準重賞若駒賞(3歳)",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2019/02/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "スプリングC(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "スズナ特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ゴールドジュニア(重賞)",
+    "finish": "3",
+    "prize": 22.0
+   },
+   {
+    "date": "2019/01/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "若松特別(3歳)",
+    "finish": "2",
+    "prize": 10.2
+   },
+   {
+    "date": "2018/12/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢芸妓の舞特別(2歳)",
+    "finish": "2",
+    "prize": 11.5
+   },
+   {
+    "date": "2018/12/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢ヤングチャンピオ(重賞)",
+    "finish": "3",
+    "prize": 36.0
+   },
+   {
+    "date": "2018/11/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2018/11/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "4",
+    "prize": 4.0
+   },
+   {
+    "date": "2018/10/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "雑穀の穂がち特別(2歳)",
+    "finish": "2",
+    "prize": 11.5
+   },
+   {
+    "date": "2018/09/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2018/09/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2018/08/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2018/07/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 2.5
+   },
+   {
+    "date": "2018/07/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "5",
+    "prize": 7.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2019/12/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/04/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/11/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/09/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/08/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103268",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/22",
+    "venue": "5京都6",
+    "circuit": "JRA",
+    "race_name": "マイルチャンピオンS(GI)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/01",
+    "venue": "4京都11",
+    "circuit": "JRA",
+    "race_name": "まほろばS(L)",
+    "finish": "1",
+    "prize": 2727.3
+   },
+   {
+    "date": "2026/10/12",
+    "venue": "4京都5",
+    "circuit": "JRA",
+    "race_name": "MBS賞スワンS(GII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/05",
+    "venue": "4中山1",
+    "circuit": "JRA",
+    "race_name": "京成杯オータムH(GIII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/10",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "NHKマイルC(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/11",
+    "venue": "3中山5",
+    "circuit": "JRA",
+    "race_name": "ニュージーランドT(GII)",
+    "finish": "1",
+    "prize": 5507.8
+   },
+   {
+    "date": "2026/03/07",
+    "venue": "1阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 590.0
+   },
+   {
+    "date": "2026/02/15",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 240.0
+   },
+   {
+    "date": "2025/11/22",
+    "venue": "4京都5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/08",
+    "venue": "4京都1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 84.0
+   },
+   {
+    "date": "2025/10/13",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "中",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/22",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "ニュージーランドT",
+    "grade": "G2",
+    "prize": 5507.8,
+    "date": "2026/04/11",
+    "race_name": "ニュージーランドT(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/11/01",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/04/11",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/03/07",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

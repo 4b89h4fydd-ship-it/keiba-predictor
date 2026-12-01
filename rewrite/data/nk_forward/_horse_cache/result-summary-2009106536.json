@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009106536",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2012/07/22",
+    "venue": "2新潟4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/01/21",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/12/03",
+    "venue": "5中山1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2012/07/22",
+  "graded": [],
+  "win_races": []
+ }
+}

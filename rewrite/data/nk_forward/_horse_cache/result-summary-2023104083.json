@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104083",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "加古川靴下特別C1",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2026/07/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2026/06/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流氷ノ山特別",
+    "finish": "3",
+    "prize": 37.5
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫優駿(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/09",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "陽炎特別3歳AB",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2026/03/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/02/27",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "那波7ハロン3歳C2",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/02/12",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "新島7ハロン3歳C2",
+    "finish": "1",
+    "prize": 60.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 6,
+  "ovs_wins": 0,
+  "last_date": "2026/11/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

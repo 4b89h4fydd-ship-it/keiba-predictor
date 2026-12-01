@@ -1,0 +1,161 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104778",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2021/07/11",
+    "venue": "1福島4",
+    "circuit": "JRA",
+    "race_name": "七夕賞(GIII)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/05",
+    "venue": "4中京1",
+    "circuit": "JRA",
+    "race_name": "鳴尾記念(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/28",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "中山記念(GII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/17",
+    "venue": "1中京6",
+    "circuit": "JRA",
+    "race_name": "日経新春杯(GII)",
+    "finish": "3",
+    "prize": 1417.2
+   },
+   {
+    "date": "2020/11/21",
+    "venue": "5阪神5",
+    "circuit": "JRA",
+    "race_name": "アンドロメダS(L)",
+    "finish": "2",
+    "prize": 1009.2
+   },
+   {
+    "date": "2020/11/01",
+    "venue": "4京都8",
+    "circuit": "JRA",
+    "race_name": "カシオペアS(L)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/16",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "京都記念(GII)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/26",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/14",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "5",
+    "prize": 1100.0
+   },
+   {
+    "date": "2019/02/10",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "共同通信杯(GIII)",
+    "finish": "3",
+    "prize": 953.6
+   },
+   {
+    "date": "2018/11/24",
+    "venue": "5京都7",
+    "circuit": "JRA",
+    "race_name": "ラジオN杯京都2歳S(GIII)",
+    "finish": "1",
+    "prize": 3332.9
+   },
+   {
+    "date": "2018/09/01",
+    "venue": "2札幌5",
+    "circuit": "JRA",
+    "race_name": "札幌2歳S(GIII)",
+    "finish": "3",
+    "prize": 787.0
+   },
+   {
+    "date": "2018/07/29",
+    "venue": "1札幌2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/07/11",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "日経新春杯",
+    "grade": "G2",
+    "prize": 1417.2,
+    "date": "2021/01/17",
+    "race_name": "日経新春杯(GII)"
+   },
+   {
+    "finish": 3,
+    "name": "共同通信杯",
+    "grade": "G3",
+    "prize": 953.6,
+    "date": "2019/02/10",
+    "race_name": "共同通信杯(GIII)"
+   },
+   {
+    "finish": 1,
+    "name": "ラジオN杯京都2歳S",
+    "grade": "G3",
+    "prize": 3332.9,
+    "date": "2018/11/24",
+    "race_name": "ラジオN杯京都2歳S(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "札幌2歳S",
+    "grade": "G3",
+    "prize": 787.0,
+    "date": "2018/09/01",
+    "race_name": "札幌2歳S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2018/11/24",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/07/29",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

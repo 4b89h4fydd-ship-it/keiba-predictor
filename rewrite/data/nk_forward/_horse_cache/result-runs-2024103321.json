@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024103321",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-11-19",
+   "track": "大井",
+   "raceNumber": 4,
+   "raceId": "202644111904",
+   "title": "2歳三 四",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 76.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-30",
+   "track": "大井",
+   "raceNumber": 1,
+   "raceId": "202644063001",
+   "title": "2歳一",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 89.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-09",
+   "track": "大井",
+   "raceNumber": 3,
+   "raceId": "202644060903",
+   "title": "2歳一",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 76.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-18",
+   "track": "大井",
+   "raceNumber": 4,
+   "raceId": "202644051804",
+   "title": "2歳 新馬",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 76.3,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

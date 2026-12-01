@@ -1,0 +1,232 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019100160",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2023/12/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "KDB陽子初金沢競馬(B1特別)",
+    "finish": "1",
+    "prize": 46.0
+   },
+   {
+    "date": "2023/11/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "イイニクの日能登牛て(B1)",
+    "finish": "3",
+    "prize": 7.3
+   },
+   {
+    "date": "2023/10/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "恋路賞(B1)",
+    "finish": "4",
+    "prize": 10.0
+   },
+   {
+    "date": "2023/10/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天ポイントでネット(B1特別)",
+    "finish": "2",
+    "prize": 14.7
+   },
+   {
+    "date": "2023/10/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "サケマルシェ2023(B1)",
+    "finish": "5",
+    "prize": 5.5
+   },
+   {
+    "date": "2023/09/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "移転50周年記念パネ(B1)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2023/09/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "百万石の極み加賀しず(B1)",
+    "finish": "4",
+    "prize": 6.0
+   },
+   {
+    "date": "2023/07/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬ならポイント(A2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登島向田の火祭特別(B1)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2023/06/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "OEK定期会員募集開(B1)",
+    "finish": "2",
+    "prize": 14.7
+   },
+   {
+    "date": "2023/06/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢ひがし茶屋街特別(B2)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2023/05/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B25",
+    "finish": "1",
+    "prize": 44.0
+   },
+   {
+    "date": "2023/04/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "競走馬の写真家VOD(B2)",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2023/04/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "開山!宝達山特別(C2)",
+    "finish": "1",
+    "prize": 41.0
+   },
+   {
+    "date": "2023/03/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C25",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/02/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー9",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2023/01/25",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "西川厩舎スタート特別(C3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/11",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー11",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2023/01/01",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー17",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2022/07/31",
+    "venue": "1札幌4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/12",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/14",
+    "venue": "2東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/01",
+    "venue": "2東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/02",
+    "venue": "3中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 6,
+  "ovs_wins": 0,
+  "last_date": "2023/12/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/12/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/06/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/05/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/04/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/03/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/01/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

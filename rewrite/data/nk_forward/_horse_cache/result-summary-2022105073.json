@@ -1,0 +1,141 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022105073",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/04",
+    "venue": "4京都2",
+    "circuit": "JRA",
+    "race_name": "京都大賞典(GII)",
+    "finish": "1",
+    "prize": 6826.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "1函館6",
+    "circuit": "JRA",
+    "race_name": "函館記念(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/05",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "大阪杯(GI)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/15",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "京都記念(GII)",
+    "finish": "3",
+    "prize": 1612.4
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "オリオンS(3勝クラス)",
+    "finish": "1",
+    "prize": 1871.5
+   },
+   {
+    "date": "2025/11/01",
+    "venue": "3京都10",
+    "circuit": "JRA",
+    "race_name": "北野特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1575.9
+   },
+   {
+    "date": "2025/09/14",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "能勢特別(2勝クラス)",
+    "finish": "3",
+    "prize": 393.1
+   },
+   {
+    "date": "2025/06/15",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2025/03/29",
+    "venue": "2阪神1",
+    "circuit": "JRA",
+    "race_name": "毎日杯(GIII)",
+    "finish": "5",
+    "prize": 410.0
+   },
+   {
+    "date": "2025/01/05",
+    "venue": "1中京1",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "3",
+    "prize": 200.0
+   },
+   {
+    "date": "2024/11/10",
+    "venue": "6京都4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/04",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "京都大賞典",
+    "grade": "G2",
+    "prize": 6826.0,
+    "date": "2026/10/04",
+    "race_name": "京都大賞典(GII)"
+   },
+   {
+    "finish": 3,
+    "name": "京都記念",
+    "grade": "G2",
+    "prize": 1612.4,
+    "date": "2026/02/15",
+    "race_name": "京都記念(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/10/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/12/14",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/11/01",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/06/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/11/10",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

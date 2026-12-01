@@ -1,0 +1,212 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014103991",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2018/03/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "スプリングタイム賞競(B1B2)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "紅梅賞競走(B2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "春隣賞競走(B2)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "圧巻のSPAT4プレ(B1B2)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/17",
+    "venue": "5中山6",
+    "circuit": "JRA",
+    "race_name": "香取特別(1000万下)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/19",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ダービーグランプリ(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/21",
+    "venue": "4東京6",
+    "circuit": "JRA",
+    "race_name": "3歳以上1000万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "戸塚記念(重賞)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "黒潮盃競走(重賞)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京ダービー競走(重賞)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "東京湾C(重賞)",
+    "finish": "3",
+    "prize": 300.0
+   },
+   {
+    "date": "2017/04/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "クラウンC(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "クラシックトライアル(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/12",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "共同通信杯(GIII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ニューイヤーC(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ハイセイコー記念競走(重賞)",
+    "finish": "3",
+    "prize": 360.0
+   },
+   {
+    "date": "2016/11/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川崎若駒OP(2歳)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2016/10/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鎌倉記念(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "若武者賞(2歳)",
+    "finish": "3",
+    "prize": 54.0
+   },
+   {
+    "date": "2016/08/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "特選(2歳)",
+    "finish": "1",
+    "prize": 210.0
+   },
+   {
+    "date": "2016/08/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "はやぶさ特別競走(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 未受賞",
+    "finish": "1",
+    "prize": 190.0
+   },
+   {
+    "date": "2016/07/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2018/03/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/11/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/08/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/08/02",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

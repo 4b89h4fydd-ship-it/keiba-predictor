@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023106513",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-11-18",
+   "track": "笠松",
+   "raceNumber": 2,
+   "raceId": "202647111802",
+   "title": "C18組",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 96.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-02",
+   "track": "笠松",
+   "raceNumber": 1,
+   "raceId": "202647110201",
+   "title": "C級未勝利",
+   "surface": "ダート",
+   "distance": 800,
+   "timeSeconds": 50.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-21",
+   "track": "笠松",
+   "raceNumber": 2,
+   "raceId": "202647102102",
+   "title": "C18組",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 95.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-06",
+   "track": "笠松",
+   "raceNumber": 2,
+   "raceId": "202647100602",
+   "title": "くすのき復活記念(C)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 97.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-24",
+   "track": "笠松",
+   "raceNumber": 1,
+   "raceId": "202547102401",
+   "title": "笠松デビュー馬未勝利(2歳)",
+   "surface": "ダート",
+   "distance": 800,
+   "timeSeconds": 51.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-08-29",
+   "track": "笠松",
+   "raceNumber": 2,
+   "raceId": "202547082902",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 800,
+   "timeSeconds": null,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

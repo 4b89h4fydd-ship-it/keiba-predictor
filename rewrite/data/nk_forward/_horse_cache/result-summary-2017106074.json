@@ -1,0 +1,80 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017106074",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2020/06/28",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ウイナーC(重賞)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2020/06/07",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "東北優駿(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ORO開幕特別(3歳)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2020/04/21",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳B2一組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2020/03/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2019/07/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2020/06/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/06/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/05/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/04/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/03/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

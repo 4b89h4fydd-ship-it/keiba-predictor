@@ -1,0 +1,115 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023101751",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-11-13",
+   "track": "園田",
+   "raceNumber": 4,
+   "raceId": "202650111304",
+   "title": "ダブル・ダブル・スタ(C3)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-28",
+   "track": "園田",
+   "raceNumber": 7,
+   "raceId": "202650102807",
+   "title": "C2二",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-03",
+   "track": "園田",
+   "raceNumber": 9,
+   "raceId": "202650090309",
+   "title": "C2二",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 94.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-12",
+   "track": "園田",
+   "raceNumber": 5,
+   "raceId": "202650081205",
+   "title": "芝田7ハロンC2二",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-22",
+   "track": "園田",
+   "raceNumber": 2,
+   "raceId": "202650072202",
+   "title": "C2二",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-30",
+   "track": "京都",
+   "raceNumber": 4,
+   "raceId": "202608031104",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 2400,
+   "timeSeconds": 148.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-15",
+   "track": "中京",
+   "raceNumber": 2,
+   "raceId": "202607010202",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 117.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-12-21",
+   "track": "阪神",
+   "raceNumber": 4,
+   "raceId": "202509050604",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 116.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-25",
+   "track": "京都",
+   "raceNumber": 5,
+   "raceId": "202508030805",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 97.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

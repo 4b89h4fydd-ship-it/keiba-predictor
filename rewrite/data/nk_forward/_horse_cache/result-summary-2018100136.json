@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018100136",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3七 八",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3八 九",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3七 八",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3七 八九(C3八)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 4歳(未出走)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2022/01/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "四扇賞(C3十四)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/04/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/01/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

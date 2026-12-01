@@ -1,0 +1,160 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013101253",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2019/04/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ダービースタリオンマ(C1八)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1六 七八(C1七)",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2018/10/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B3五",
+    "finish": "3",
+    "prize": 52.5
+   },
+   {
+    "date": "2018/10/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "TWINKLETUN(C1二)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2018/09/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "26日・27日は浦和(C1九)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2018/08/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "Thanksgivi(C1五)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ホーリーナイト賞(C1)",
+    "finish": "3",
+    "prize": 40.0
+   },
+   {
+    "date": "2017/11/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "FIワールドチャンピ(C1)",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2017/11/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1七 八九(C1八)",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2017/10/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "すみだ特別競走(C2二)",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2017/09/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2017/08/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "3",
+    "prize": 27.5
+   },
+   {
+    "date": "2017/07/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3三 四",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/05/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 280万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "1",
+    "prize": 250.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 6,
+  "ovs_wins": 0,
+  "last_date": "2019/04/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/10/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/09/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/11/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/09/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/07/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/12/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

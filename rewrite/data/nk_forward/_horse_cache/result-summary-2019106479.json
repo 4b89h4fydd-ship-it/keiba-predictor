@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106479",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2023/03/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "桜のまち幸手賞(C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/27",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "大甘菜賞(C1)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "みんなのアイドルなま(C1)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/31",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "桜草賞(C1五)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/10",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "吉見町町制施行50周(C1C2)",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2022/12/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "深谷『渋沢栄一』賞(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "よみラン☆ジュエルミ(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1七",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "フォレストシティ三芳(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "コウノトリの住めるま(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1六",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/08",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1五",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(3歳)",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2022/02/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若盛特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "シンデレラOP(OP)(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和ジュニアチャンピ(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新風特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ローレル賞(重賞)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新鋭特別(2歳)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/08/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2021/07/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新星特別(2歳)",
+    "finish": "3",
+    "prize": 60.0
+   },
+   {
+    "date": "2021/07/02",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "2",
+    "prize": 101.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/03/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/08/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

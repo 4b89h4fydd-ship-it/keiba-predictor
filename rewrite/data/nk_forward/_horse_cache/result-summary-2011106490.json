@@ -1,0 +1,928 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011106490",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2020/01/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "新春特別(B)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "師走賞(B)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "木枯らし賞(B)",
+    "finish": "4",
+    "prize": 2.0
+   },
+   {
+    "date": "2019/11/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "クレセントC",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "エトワール賞",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "十五夜賞",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "葉月賞(B)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "季夏特別(B)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "開聞岳賞(B)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "あじさい特別(B)",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2019/05/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "若葉特別(B)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "カーネーション特別(B)",
+    "finish": "2",
+    "prize": 18.0
+   },
+   {
+    "date": "2019/04/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "春陽特別(B)",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2019/03/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀弥生賞(B)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "春望賞(B)",
+    "finish": "5",
+    "prize": 3.2
+   },
+   {
+    "date": "2019/01/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "そのだは面白い!第9(B2C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫馬事畜産特別B2",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "秋晴れ賞(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "スターサファイア賞(C1六)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "レジェンド賞(C1五)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ファンタジーナイト賞(C1)",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2018/08/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "明日は朝からサマード(C1)",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2018/07/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "オーストラリアターフ(C1八)",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2018/06/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1三 四五(C1四)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1一 二三(C1二)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1一 二三(C1二)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五六(C1五)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1三 四",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1一 二三(C1二)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1三 四",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2017/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "カストル賞(B3)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "小春賞(B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "シトリン賞(B3)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "シーブリーズ賞競走(B3)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アルタイル賞競走(B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "青嶺賞競走(B2B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アレキサンドライト賞(B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "つばめ賞(B3)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "キャロッタ大井来場記(B3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "エイプリル賞競走(B3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "陽春賞競走(B3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "黄梅賞競走(B3)",
+    "finish": "5",
+    "prize": 28.0
+   },
+   {
+    "date": "2017/02/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アメジスト賞競走(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B3四",
+    "finish": "3",
+    "prize": 47.5
+   },
+   {
+    "date": "2016/12/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "SEGAスターホース(B3)",
+    "finish": "1",
+    "prize": 280.0
+   },
+   {
+    "date": "2016/11/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "カノープス賞競走(B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "うさぎ座特別競走(C1)",
+    "finish": "4",
+    "prize": 34.5
+   },
+   {
+    "date": "2016/10/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "水彩都市・江東特別競(C1)",
+    "finish": "4",
+    "prize": 34.5
+   },
+   {
+    "date": "2016/09/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2016/09/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2016/08/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1五 六七(C1六)",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2016/08/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五六(C1五)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1七 C2四(C1C2)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2016/06/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五六(C1五)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "風待月特別競走(C2)",
+    "finish": "3",
+    "prize": 47.5
+   },
+   {
+    "date": "2016/05/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2016/04/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2八 九",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2016/03/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2016/02/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/02/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2八 九",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2016/01/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七八(C2七)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C111 12",
+    "finish": "4",
+    "prize": 15.6
+   },
+   {
+    "date": "2015/11/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "霜月特別(B)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2015/10/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "さざんか特別(B)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2015/09/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長月賞(重賞)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2015/08/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "もみじ特別(B)",
+    "finish": "2",
+    "prize": 9.2
+   },
+   {
+    "date": "2015/08/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "新涼賞(重賞)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2015/08/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "葉月特別(B)",
+    "finish": "2",
+    "prize": 11.5
+   },
+   {
+    "date": "2015/07/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道原田宿特選(C1)",
+    "finish": "1",
+    "prize": 22.0
+   },
+   {
+    "date": "2015/06/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道山家宿特選(C1)",
+    "finish": "1",
+    "prize": 22.0
+   },
+   {
+    "date": "2015/06/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "パール特選(C1)",
+    "finish": "2",
+    "prize": 6.2
+   },
+   {
+    "date": "2015/05/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "セレブレイトC(C1)",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2015/04/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー4組",
+    "finish": "1",
+    "prize": 15.0
+   },
+   {
+    "date": "2015/04/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "花まつり特選(C2)",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2015/03/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ふたご座特選(C2)",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2015/03/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー6組",
+    "finish": "1",
+    "prize": 11.0
+   },
+   {
+    "date": "2015/02/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー6組",
+    "finish": "2",
+    "prize": 2.5
+   },
+   {
+    "date": "2015/01/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "M&Kジョッキーズカ",
+    "finish": "5",
+    "prize": 0.5
+   },
+   {
+    "date": "2015/01/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー6組",
+    "finish": "1",
+    "prize": 11.0
+   },
+   {
+    "date": "2014/12/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー11組",
+    "finish": "1",
+    "prize": 11.0
+   },
+   {
+    "date": "2014/12/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー16組",
+    "finish": "1",
+    "prize": 11.0
+   },
+   {
+    "date": "2014/11/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "5",
+    "prize": 0.8
+   },
+   {
+    "date": "2014/10/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高山脈ペンケヌーシ",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "4",
+    "prize": 1.6
+   },
+   {
+    "date": "2014/05/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "2",
+    "prize": 3.2
+   },
+   {
+    "date": "2014/04/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2014/03/29",
+    "venue": "2阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/15",
+    "venue": "2中京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/17",
+    "venue": "1東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/22",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/19",
+    "venue": "4東京6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/05",
+    "venue": "4東京1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/31",
+    "venue": "2新潟11",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/11",
+    "venue": "2新潟6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 20,
+  "ovs_wins": 0,
+  "last_date": "2020/01/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/04/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/12/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/09/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/07/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/05/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/11/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/10/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/09/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/08/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/07/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/06/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/05/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/04/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/04/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/03/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/03/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/01/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/12/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/12/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/04/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

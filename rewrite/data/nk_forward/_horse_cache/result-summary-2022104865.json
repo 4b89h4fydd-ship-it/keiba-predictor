@@ -1,0 +1,88 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104865",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/14",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "武蔵野S(GIII)",
+    "finish": "4",
+    "prize": 600.0
+   },
+   {
+    "date": "2026/10/03",
+    "venue": "4東京1",
+    "circuit": "JRA",
+    "race_name": "グリーンチャンネルC(L)",
+    "finish": "2",
+    "prize": 969.6
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "1札幌4",
+    "circuit": "JRA",
+    "race_name": "ポプラS(3勝クラス)",
+    "finish": "1",
+    "prize": 1893.8
+   },
+   {
+    "date": "2026/05/24",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "三峰山特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1617.1
+   },
+   {
+    "date": "2025/02/01",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2025/01/12",
+    "venue": "1中京4",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2024/11/23",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/02",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/05/24",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/02/01",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/11/23",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

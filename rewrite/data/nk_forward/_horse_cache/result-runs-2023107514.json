@@ -1,0 +1,91 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023107514",
+ "as_of": "2026-12-02",
+ "value": [
+  {
+   "date": "2026-11-18",
+   "track": "園田",
+   "raceNumber": 5,
+   "raceId": "202650111805",
+   "title": "リゲル賞C2",
+   "surface": "ダート",
+   "distance": 1230,
+   "timeSeconds": 82.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-28",
+   "track": "園田",
+   "raceNumber": 6,
+   "raceId": "202650102806",
+   "title": "C2",
+   "surface": "ダート",
+   "distance": 820,
+   "timeSeconds": 52.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-02",
+   "track": "園田",
+   "raceNumber": 5,
+   "raceId": "202650100205",
+   "title": "C2二",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 96.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-26",
+   "track": "笠松",
+   "raceNumber": 8,
+   "raceId": "202647082608",
+   "title": "大湫宿特別(3歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-11",
+   "track": "小倉",
+   "raceNumber": 6,
+   "raceId": "202610020506",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 69.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-26",
+   "track": "金沢",
+   "raceNumber": 6,
+   "raceId": "202646052606",
+   "title": "加賀医王山賞(3歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 100.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-25",
+   "track": "小倉",
+   "raceNumber": 5,
+   "raceId": "202610010205",
+   "title": "3歳新馬",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 71.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

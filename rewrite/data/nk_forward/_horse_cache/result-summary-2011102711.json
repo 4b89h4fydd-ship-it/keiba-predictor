@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011102711",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2014/09/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー7組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー7組",
+    "finish": "4",
+    "prize": 0.8
+   },
+   {
+    "date": "2014/07/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー6組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー7組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー7組",
+    "finish": "2",
+    "prize": 3.5
+   },
+   {
+    "date": "2014/04/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー6組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー7組",
+    "finish": "2",
+    "prize": 3.5
+   },
+   {
+    "date": "2014/03/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー10組",
+    "finish": "1",
+    "prize": 15.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2014/09/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/03/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

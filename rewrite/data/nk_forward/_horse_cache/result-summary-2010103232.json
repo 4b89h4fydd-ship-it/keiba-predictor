@@ -1,0 +1,532 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010103232",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2017/10/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C14",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "相奈まい生誕記念(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C14",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C22",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2017/07/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "あばれ祭特別(C2)",
+    "finish": "5",
+    "prize": 1.4
+   },
+   {
+    "date": "2017/06/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C17",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "第8回ビッグゴールド(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "輪島市民まつり賞(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2二走 3",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2017/05/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C24",
+    "finish": "3",
+    "prize": 2.4
+   },
+   {
+    "date": "2017/04/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C25",
+    "finish": "4",
+    "prize": 1.8
+   },
+   {
+    "date": "2017/04/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2二走 3",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C25",
+    "finish": "3",
+    "prize": 2.4
+   },
+   {
+    "date": "2017/03/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C26",
+    "finish": "2",
+    "prize": 4.6
+   },
+   {
+    "date": "2016/12/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C27",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2016/12/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C29",
+    "finish": "4",
+    "prize": 1.4
+   },
+   {
+    "date": "2016/11/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C29",
+    "finish": "4",
+    "prize": 1.4
+   },
+   {
+    "date": "2016/11/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C28",
+    "finish": "4",
+    "prize": 1.4
+   },
+   {
+    "date": "2016/10/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2二走 3",
+    "finish": "3",
+    "prize": 1.8
+   },
+   {
+    "date": "2016/10/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C29",
+    "finish": "4",
+    "prize": 1.4
+   },
+   {
+    "date": "2016/10/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C211",
+    "finish": "5",
+    "prize": 0.8
+   },
+   {
+    "date": "2016/10/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2二走 5",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C211",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C25",
+    "finish": "5",
+    "prize": 0.6
+   },
+   {
+    "date": "2015/12/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2二走ー2",
+    "finish": "5",
+    "prize": 0.6
+   },
+   {
+    "date": "2015/11/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C24",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2ー2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2二走ー2",
+    "finish": "3",
+    "prize": 1.4
+   },
+   {
+    "date": "2015/10/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2ー5",
+    "finish": "5",
+    "prize": 0.6
+   },
+   {
+    "date": "2015/10/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C25",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "福盛杯C2二走ー2",
+    "finish": "4",
+    "prize": 1.1
+   },
+   {
+    "date": "2015/09/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2ー5",
+    "finish": "4",
+    "prize": 1.1
+   },
+   {
+    "date": "2015/09/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "太田裕貴広美結婚記念(C2)",
+    "finish": "2",
+    "prize": 3.2
+   },
+   {
+    "date": "2015/09/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2二走 2",
+    "finish": "2",
+    "prize": 3.2
+   },
+   {
+    "date": "2015/08/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C25",
+    "finish": "2",
+    "prize": 3.2
+   },
+   {
+    "date": "2014/10/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C1ー6",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "シャシャムシャ踊り特",
+    "finish": "5",
+    "prize": 0.6
+   },
+   {
+    "date": "2014/08/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "シャシャムシャ踊り特",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "山代大田楽特別",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ジェットスキー・千里",
+    "finish": "5",
+    "prize": 0.6
+   },
+   {
+    "date": "2013/08/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー1",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Aー3",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Aー2",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2013/06/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー2",
+    "finish": "1",
+    "prize": 16.0
+   },
+   {
+    "date": "2013/06/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/05/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 1",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/05/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 1",
+    "finish": "3",
+    "prize": 1.4
+   },
+   {
+    "date": "2013/04/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 1",
+    "finish": "2",
+    "prize": 3.2
+   },
+   {
+    "date": "2013/04/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー1",
+    "finish": "2",
+    "prize": 3.2
+   },
+   {
+    "date": "2013/03/18",
+    "venue": "福山",
+    "circuit": "OVS",
+    "race_name": "3歳条件3",
+    "finish": "3",
+    "prize": 1.6
+   },
+   {
+    "date": "2013/03/09",
+    "venue": "福山",
+    "circuit": "OVS",
+    "race_name": "3歳条件2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/03",
+    "venue": "福山",
+    "circuit": "OVS",
+    "race_name": "3歳条件2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/24",
+    "venue": "福山",
+    "circuit": "OVS",
+    "race_name": "3歳条件3",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/16",
+    "venue": "福山",
+    "circuit": "OVS",
+    "race_name": "3歳条件2",
+    "finish": "1",
+    "prize": 16.0
+   },
+   {
+    "date": "2013/02/10",
+    "venue": "福山",
+    "circuit": "OVS",
+    "race_name": "3歳条件2",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/02",
+    "venue": "福山",
+    "circuit": "OVS",
+    "race_name": "3歳条件",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/01/19",
+    "venue": "福山",
+    "circuit": "OVS",
+    "race_name": "3歳条件3",
+    "finish": "4",
+    "prize": 0.8
+   },
+   {
+    "date": "2013/01/13",
+    "venue": "福山",
+    "circuit": "OVS",
+    "race_name": "3歳条件2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳7",
+    "finish": "2",
+    "prize": 8.0
+   },
+   {
+    "date": "2012/12/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳7",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2ー7",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 1,
+  "last_date": "2017/10/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/07/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/05/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/12/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/06/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/02/16",
+    "circuit": "OVS"
+   }
+  ]
+ }
+}

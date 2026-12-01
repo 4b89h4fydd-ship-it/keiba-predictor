@@ -1,0 +1,168 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021100810",
+ "as_of": "2026-12-02",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "埼玉栄冠(重賞)",
+    "finish": "3",
+    "prize": 260.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フリオーソレジェンド(重賞)",
+    "finish": "2",
+    "prize": 525.0
+   },
+   {
+    "date": "2026/06/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "短夜賞(OP)(3上)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "大井記念競走(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ブリリアントカップ競(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "勝島王冠競走(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ブリリアントカップ競(重賞)",
+    "finish": "5",
+    "prize": 75.0
+   },
+   {
+    "date": "2025/02/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "品川オープン競走(OP)(4上)",
+    "finish": "1",
+    "prize": 700.0
+   },
+   {
+    "date": "2024/08/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "黒潮盃競走(重賞)",
+    "finish": "1",
+    "prize": 1700.0
+   },
+   {
+    "date": "2024/07/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "赤兎馬賞競走(OP)(3歳)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2023/10/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ハイセイコー記念競走(重賞)",
+    "finish": "1",
+    "prize": 2200.0
+   },
+   {
+    "date": "2023/10/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "とき特別競走(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2023/09/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "つばめ特別競走(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2023/06/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳一",
+    "finish": "1",
+    "prize": 320.0
+   },
+   {
+    "date": "2023/05/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "1",
+    "prize": 400.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 8,
+  "ovs_wins": 0,
+  "last_date": "2026/10/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/02/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/07/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/09/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/06/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/05/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}
