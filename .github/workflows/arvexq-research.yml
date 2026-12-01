@@ -1,0 +1,47 @@
+name: arvexq-research
+
+# Automatic engine research (2026-12-01, user order "試しまくって").
+# Runs every engine variant through the same walk-forward and scores it
+# against the market (Benter second stage) and saved payouts. Writes
+# rewrite/data/research/leaderboard.{json,md}. Never touches the
+# published product.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 16 * * *"   # 01:23 JST
+    - cron: "23 19 * * *"   # 04:23 JST (the scheduler drops slots)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-research
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install -q "scikit-learn>=1.7,<2" "numpy>=1.26" "scipy>=1.11" "lightgbm>=4"
+      - name: Run research and commit the leaderboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python scripts/arvexq_research.py
+          for attempt in 1 2 3 4 5; do
+            git add rewrite/data/research
+            git diff --cached --quiet && { echo "RESEARCH_UNCHANGED"; exit 0; }
+            git commit -q -m "data: engine research leaderboard"
+            git push -q origin HEAD:main && { echo "RESEARCH_PUBLISHED"; exit 0; }
+            git reset -q --soft HEAD~1
+            git fetch -q origin main && git rebase -q origin/main || git rebase --abort
+            sleep $((attempt * 5))
+          done
+          exit 1

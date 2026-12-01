@@ -1,0 +1,1041 @@
+{
+ "generatedAt": "2026-12-01T23:50:41+0900",
+ "segments": {
+  "nar": {
+   "races": 273,
+   "dates": 9,
+   "variants": {
+    "baseline(本番相当)": {
+     "races": 237,
+     "logloss": 1.8491,
+     "top_win": 0.3586,
+     "market_races": 233,
+     "model_weight": 0.001,
+     "market_weight": 1.165,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.134,
+      0.167
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.723
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.819
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "C=0.1(強い正則化)": {
+     "races": 237,
+     "logloss": 1.8162,
+     "top_win": 0.3797,
+     "market_races": 233,
+     "model_weight": -0.034,
+     "market_weight": 1.188,
+     "gain_vs_market": 0.0003,
+     "model_weight_ci": [
+      -0.124,
+      0.141
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.782
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.819
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "C=0.3": {
+     "races": 237,
+     "logloss": 1.833,
+     "top_win": 0.3629,
+     "market_races": 233,
+     "model_weight": -0.013,
+     "market_weight": 1.174,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.158,
+      0.084
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.733
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.815
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "C=3": {
+     "races": 237,
+     "logloss": 1.8643,
+     "top_win": 0.3502,
+     "market_races": 233,
+     "model_weight": 0.01,
+     "market_weight": 1.159,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.156,
+      0.122
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.702
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.827
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "in-sample温度": {
+     "races": 237,
+     "logloss": 1.8562,
+     "top_win": 0.3586,
+     "market_races": 233,
+     "model_weight": -0.007,
+     "market_weight": 1.171,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.087,
+      0.127
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.723
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.819
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "LightGBMランキング": {
+     "races": 237,
+     "logloss": 4.991,
+     "top_win": 0.3797,
+     "market_races": 233,
+     "model_weight": 0.025,
+     "market_weight": 1.141,
+     "gain_vs_market": 0.0025,
+     "model_weight_ci": [
+      0.005,
+      0.059
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.806
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.833
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-nk_recent5": {
+     "races": 237,
+     "logloss": 1.8394,
+     "top_win": 0.3586,
+     "market_races": 233,
+     "model_weight": -0.002,
+     "market_weight": 1.167,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.179,
+      0.072
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.725
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.799
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-nk_avg5": {
+     "races": 237,
+     "logloss": 1.844,
+     "top_win": 0.3629,
+     "market_races": 233,
+     "model_weight": -0.018,
+     "market_weight": 1.177,
+     "gain_vs_market": 0.0001,
+     "model_weight_ci": [
+      -0.149,
+      0.157
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.735
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.821
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-nk_best": {
+     "races": 237,
+     "logloss": 1.865,
+     "top_win": 0.3502,
+     "market_races": 233,
+     "model_weight": -0.072,
+     "market_weight": 1.21,
+     "gain_vs_market": 0.0011,
+     "model_weight_ci": [
+      -0.234,
+      0.069
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.727
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.813
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 3,
+       "roi": 0.0
+      }
+     }
+    },
+    "-nk_dist": {
+     "races": 237,
+     "logloss": 1.8364,
+     "top_win": 0.3586,
+     "market_races": 233,
+     "model_weight": 0.022,
+     "market_weight": 1.152,
+     "gain_vs_market": 0.0001,
+     "model_weight_ci": [
+      -0.094,
+      0.164
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.745
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.827
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-nk_course": {
+     "races": 237,
+     "logloss": 1.8382,
+     "top_win": 0.3713,
+     "market_races": 233,
+     "model_weight": 0.004,
+     "market_weight": 1.163,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.127,
+      0.117
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.753
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.81
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-press_all": {
+     "races": 237,
+     "logloss": 1.8761,
+     "top_win": 0.3629,
+     "market_races": 233,
+     "model_weight": 0.003,
+     "market_weight": 1.164,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.06,
+      0.198
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.688
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.79
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-press_cp": {
+     "races": 237,
+     "logloss": 1.8487,
+     "top_win": 0.3629,
+     "market_races": 233,
+     "model_weight": -0.002,
+     "market_weight": 1.167,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.115,
+      0.161
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.739
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.836
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-pace_start_pct": {
+     "races": 237,
+     "logloss": 1.8403,
+     "top_win": 0.3544,
+     "market_races": 233,
+     "model_weight": -0.006,
+     "market_weight": 1.17,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.109,
+      0.153
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.729
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.812
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-pace_c3_pct": {
+     "races": 237,
+     "logloss": 1.8425,
+     "top_win": 0.3671,
+     "market_races": 233,
+     "model_weight": -0.0,
+     "market_weight": 1.166,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.106,
+      0.131
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.749
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.83
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-pace_c4_pct": {
+     "races": 237,
+     "logloss": 1.8415,
+     "top_win": 0.3586,
+     "market_races": 233,
+     "model_weight": 0.009,
+     "market_weight": 1.16,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.106,
+      0.152
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.723
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.818
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-stretch": {
+     "races": 237,
+     "logloss": 1.8487,
+     "top_win": 0.3671,
+     "market_races": 233,
+     "model_weight": -0.004,
+     "market_weight": 1.169,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.098,
+      0.123
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.737
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.815
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-form_dev": {
+     "races": 237,
+     "logloss": 1.8491,
+     "top_win": 0.3586,
+     "market_races": 233,
+     "model_weight": 0.001,
+     "market_weight": 1.165,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.154,
+      0.239
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.723
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.819
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-course_jockey": {
+     "races": 237,
+     "logloss": 1.8494,
+     "top_win": 0.3586,
+     "market_races": 233,
+     "model_weight": 0.0,
+     "market_weight": 1.166,
+     "gain_vs_market": -0.0,
+     "model_weight_ci": [
+      -0.147,
+      0.125
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.723
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.819
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-course_trainer": {
+     "races": 237,
+     "logloss": 1.849,
+     "top_win": 0.3586,
+     "market_races": 233,
+     "model_weight": 0.001,
+     "market_weight": 1.165,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.122,
+      0.154
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.723
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.819
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-ha_overall": {
+     "races": 237,
+     "logloss": 1.8491,
+     "top_win": 0.3586,
+     "market_races": 233,
+     "model_weight": 0.001,
+     "market_weight": 1.165,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.114,
+      0.171
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.723
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.819
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-ha_sections": {
+     "races": 237,
+     "logloss": 1.8491,
+     "top_win": 0.3586,
+     "market_races": 233,
+     "model_weight": 0.001,
+     "market_weight": 1.165,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.091,
+      0.126
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.723
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.819
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    },
+    "-grade": {
+     "races": 237,
+     "logloss": 1.8491,
+     "top_win": 0.3586,
+     "market_races": 233,
+     "model_weight": 0.001,
+     "market_weight": 1.165,
+     "gain_vs_market": 0.0,
+     "model_weight_ci": [
+      -0.143,
+      0.158
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 233,
+       "roi": 0.723
+      },
+      "◎複勝": {
+       "bets": 233,
+       "roi": 0.819
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 2,
+       "roi": 0.0
+      }
+     }
+    }
+   }
+  },
+  "jra": {
+   "races": 121,
+   "dates": 6,
+   "variants": {
+    "baseline(本番相当)": {
+     "races": 99,
+     "logloss": 2.3203,
+     "top_win": 0.2525,
+     "market_races": 80,
+     "model_weight": 0.129,
+     "market_weight": 0.783,
+     "gain_vs_market": 0.0033,
+     "model_weight_ci": [
+      -0.13,
+      1.562
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 0.83
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.897
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 34,
+       "roi": 2.006
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 6,
+       "roi": 5.95
+      }
+     }
+    },
+    "C=0.1(強い正則化)": {
+     "races": 99,
+     "logloss": 2.2386,
+     "top_win": 0.2727,
+     "market_races": 80,
+     "model_weight": 0.314,
+     "market_weight": 0.666,
+     "gain_vs_market": 0.0189,
+     "model_weight_ci": [
+      -0.076,
+      1.143
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 0.856
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.989
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 98,
+       "roi": 1.423
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 27,
+       "roi": 2.156
+      }
+     }
+    },
+    "C=0.3": {
+     "races": 99,
+     "logloss": 2.2833,
+     "top_win": 0.2727,
+     "market_races": 80,
+     "model_weight": 0.2,
+     "market_weight": 0.737,
+     "gain_vs_market": 0.0079,
+     "model_weight_ci": [
+      -0.068,
+      1.55
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 0.856
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.911
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 65,
+       "roi": 1.358
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 12,
+       "roi": 3.175
+      }
+     }
+    },
+    "C=3": {
+     "races": 99,
+     "logloss": 2.3373,
+     "top_win": 0.2525,
+     "market_races": 80,
+     "model_weight": 0.099,
+     "market_weight": 0.802,
+     "gain_vs_market": 0.0019,
+     "model_weight_ci": [
+      -0.116,
+      1.585
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 0.83
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.899
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 25,
+       "roi": 2.728
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 6,
+       "roi": 5.95
+      }
+     }
+    },
+    "in-sample温度": {
+     "races": 99,
+     "logloss": 2.2486,
+     "top_win": 0.2525,
+     "market_races": 80,
+     "model_weight": 0.295,
+     "market_weight": 0.656,
+     "gain_vs_market": 0.0205,
+     "model_weight_ci": [
+      -0.055,
+      1.033
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 0.83
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.897
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 105,
+       "roi": 1.329
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 33,
+       "roi": 2.676
+      }
+     }
+    },
+    "LightGBMランキング": {
+     "races": 99,
+     "logloss": 11.675,
+     "top_win": 0.1414,
+     "market_races": 80,
+     "model_weight": -0.022,
+     "market_weight": 0.88,
+     "gain_vs_market": 0.0024,
+     "model_weight_ci": [
+      -0.071,
+      0.026
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 0.555
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.585
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 11,
+       "roi": 3.245
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 5,
+       "roi": 7.14
+      }
+     }
+    },
+    "-press_all": {
+     "races": 99,
+     "logloss": 2.653,
+     "top_win": 0.1111,
+     "market_races": 80,
+     "model_weight": 0.054,
+     "market_weight": 0.858,
+     "gain_vs_market": 0.0002,
+     "model_weight_ci": [
+      -0.142,
+      1.714
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 0.532
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.688
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 10,
+       "roi": 3.57
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 5,
+       "roi": 7.14
+      }
+     }
+    },
+    "-press_cp": {
+     "races": 99,
+     "logloss": 2.3203,
+     "top_win": 0.2525,
+     "market_races": 80,
+     "model_weight": 0.129,
+     "market_weight": 0.783,
+     "gain_vs_market": 0.0033,
+     "model_weight_ci": [
+      -0.107,
+      1.736
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 0.83
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.897
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 34,
+       "roi": 2.006
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 6,
+       "roi": 5.95
+      }
+     }
+    },
+    "-pace_start_pct": {
+     "races": 99,
+     "logloss": 2.3149,
+     "top_win": 0.2727,
+     "market_races": 80,
+     "model_weight": 0.141,
+     "market_weight": 0.776,
+     "gain_vs_market": 0.0039,
+     "model_weight_ci": [
+      -0.101,
+      0.654
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 0.849
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.904
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 39,
+       "roi": 2.264
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 6,
+       "roi": 5.95
+      }
+     }
+    },
+    "-pace_c3_pct": {
+     "races": 99,
+     "logloss": 2.3275,
+     "top_win": 0.2525,
+     "market_races": 80,
+     "model_weight": 0.103,
+     "market_weight": 0.799,
+     "gain_vs_market": 0.0021,
+     "model_weight_ci": [
+      -0.065,
+      0.647
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 1.018
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.934
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 25,
+       "roi": 2.728
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 6,
+       "roi": 5.95
+      }
+     }
+    },
+    "-stretch": {
+     "races": 99,
+     "logloss": 2.3203,
+     "top_win": 0.2525,
+     "market_races": 80,
+     "model_weight": 0.129,
+     "market_weight": 0.783,
+     "gain_vs_market": 0.0033,
+     "model_weight_ci": [
+      -0.087,
+      0.802
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 0.83
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.897
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 34,
+       "roi": 2.006
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 6,
+       "roi": 5.95
+      }
+     }
+    },
+    "-course_jockey": {
+     "races": 99,
+     "logloss": 2.3085,
+     "top_win": 0.2828,
+     "market_races": 80,
+     "model_weight": 0.126,
+     "market_weight": 0.784,
+     "gain_vs_market": 0.003,
+     "model_weight_ci": [
+      -0.129,
+      2.059
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 0.839
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.874
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 32,
+       "roi": 2.759
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 6,
+       "roi": 5.95
+      }
+     }
+    },
+    "-course_trainer": {
+     "races": 99,
+     "logloss": 2.301,
+     "top_win": 0.2626,
+     "market_races": 80,
+     "model_weight": 0.163,
+     "market_weight": 0.762,
+     "gain_vs_market": 0.005,
+     "model_weight_ci": [
+      -0.042,
+      1.602
+     ],
+     "roi": {
+      "◎単勝": {
+       "bets": 80,
+       "roi": 1.279
+      },
+      "◎複勝": {
+       "bets": 80,
+       "roi": 0.896
+      },
+      "混合EV≥1.1単勝(3-50倍)": {
+       "bets": 48,
+       "roi": 1.84
+      },
+      "混合EV≥1.3単勝(3-50倍)": {
+       "bets": 6,
+       "roi": 5.95
+      }
+     }
+    }
+   }
+  }
+ }
+}
