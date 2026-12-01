@@ -2,16 +2,16 @@
  "version": "nk-materials-v14",
  "date": "2026-11-30",
  "source": "netkeiba-forward-collection",
- "generatedAt": "2026-12-01T18:53:38+09:00",
+ "generatedAt": "2026-12-01T19:00:16+09:00",
  "fieldCoverage": {
-  "horses": 80,
+  "horses": 40,
   "speed": 33,
-  "bestTime": 80,
-  "headToHead": 66,
-  "pedigree": 80,
+  "bestTime": 40,
+  "headToHead": 33,
+  "pedigree": 40,
   "press": 40,
   "sireCourse": 0,
-  "siblings": 80,
+  "siblings": 40,
   "pace": 40,
   "styleClass": 22,
   "stretch": 0,
@@ -77,11 +77,24 @@
    "netkeibaRaceId": "202605050912",
    "horses": {
     "1": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_best": 86,
+     "nk_avg5": 81,
+     "nk_dist": 86,
+     "nk_course": 88,
+     "nk_recent": [
+      88,
+      84,
+      77,
+      70,
+      86
+     ],
+     "nk_recent5": [
+      88,
+      84,
+      77,
+      70,
+      86
+     ],
      "bestTime": {
       "seconds": 80.9,
       "tier": 2,
@@ -109,14 +122,39 @@
        "wins": 2
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "ピエドゥラパン",
+      "marks": {
+       "本紙": "▲"
+      },
+      "chokyo": "好調子B",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 15,
+       "pct": 0.8333
+      },
+      "corner3": {
+       "rank": 15,
+       "pct": 0.8333
+      },
+      "corner4": {
+       "rank": 15,
+       "pct": 0.8333
+      }
+     },
+     "nkFormDev": 53.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 8.3,
+      "finalWin": 8.3,
+      "placeLow": 2.6,
+      "placeHigh": 3.7
+     },
+     "grade": "B",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -126,11 +164,24 @@
      "babaIndex": null
     },
     "2": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_best": 97,
+     "nk_avg5": 85,
+     "nk_dist": 97,
+     "nk_course": 85,
+     "nk_recent": [
+      85,
+      77,
+      85,
+      97,
+      83
+     ],
+     "nk_recent5": [
+      85,
+      77,
+      85,
+      97,
+      83
+     ],
      "bestTime": {
       "seconds": 81.0,
       "tier": 2,
@@ -158,14 +209,39 @@
        "wins": 28
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "ヤマニンアレシス",
+      "marks": {
+       "本紙": "○"
+      },
+      "chokyo": "上積十分B",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 3,
+       "pct": 0.1667
+      },
+      "corner3": {
+       "rank": 3,
+       "pct": 0.1667
+      },
+      "corner4": {
+       "rank": 3,
+       "pct": 0.1667
+      }
+     },
+     "nkFormDev": 56.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 5.9,
+      "finalWin": 5.9,
+      "placeLow": 1.6,
+      "placeHigh": 2.2
+     },
+     "grade": "B",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -175,11 +251,24 @@
      "babaIndex": null
     },
     "3": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_best": 89,
+     "nk_avg5": 86,
+     "nk_dist": 89,
+     "nk_course": 86,
+     "nk_recent": [
+      88,
+      84,
+      85,
+      89,
+      86
+     ],
+     "nk_recent5": [
+      88,
+      84,
+      85,
+      89,
+      86
+     ],
      "bestTime": {
       "seconds": 80.8,
       "tier": 2,
@@ -207,14 +296,39 @@
        "wins": 4
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "ワディアルリヤハ",
+      "marks": {
+       "本紙": "◎"
+      },
+      "chokyo": "まずまずC",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 6,
+       "pct": 0.3333
+      },
+      "corner3": {
+       "rank": 6,
+       "pct": 0.3333
+      },
+      "corner4": {
+       "rank": 5,
+       "pct": 0.2778
+      }
+     },
+     "nkFormDev": 56.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 3.8,
+      "finalWin": 3.8,
+      "placeLow": 1.4,
+      "placeHigh": 1.8
+     },
+     "grade": "C",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -224,11 +338,24 @@
      "babaIndex": null
     },
     "4": {
-     "nk_best": null,
-     "nk_avg5": null,
+     "nk_best": 89,
+     "nk_avg5": 81,
      "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_course": 87,
+     "nk_recent": [
+      84,
+      66,
+      79,
+      87,
+      89
+     ],
+     "nk_recent5": [
+      84,
+      66,
+      79,
+      87,
+      89
+     ],
      "bestTime": {
       "seconds": 94.1,
       "tier": 2,
@@ -256,14 +383,39 @@
        "wins": 6
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "ラヴノー",
+      "marks": {
+       "本紙": "△"
+      },
+      "chokyo": "キビキビB",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 5,
+       "pct": 0.2778
+      },
+      "corner3": {
+       "rank": 10,
+       "pct": 0.5556
+      },
+      "corner4": {
+       "rank": 10,
+       "pct": 0.5556
+      }
+     },
+     "nkFormDev": 56.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 28.6,
+      "finalWin": 28.6,
+      "placeLow": 4.8,
+      "placeHigh": 7.2
+     },
+     "grade": "B",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -273,11 +425,24 @@
      "babaIndex": null
     },
     "5": {
-     "nk_best": null,
-     "nk_avg5": null,
+     "nk_best": 97,
+     "nk_avg5": 73,
      "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_course": 90,
+     "nk_recent": [
+      97,
+      80,
+      58,
+      73,
+      59
+     ],
+     "nk_recent5": [
+      97,
+      80,
+      58,
+      73,
+      59
+     ],
      "bestTime": {
       "seconds": 93.9,
       "tier": 2,
@@ -299,14 +464,37 @@
        "wins": 12
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "シャンクス",
+      "marks": {},
+      "chokyo": "動き軽快B",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 12,
+       "pct": 0.6667
+      },
+      "corner3": {
+       "rank": 8,
+       "pct": 0.4444
+      },
+      "corner4": {
+       "rank": 7,
+       "pct": 0.3889
+      }
+     },
+     "nkFormDev": 66.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 24.9,
+      "finalWin": 24.9,
+      "placeLow": 4.6,
+      "placeHigh": 6.9
+     },
+     "grade": "B",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -316,11 +504,24 @@
      "babaIndex": null
     },
     "6": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_best": 87,
+     "nk_avg5": 77,
+     "nk_dist": 87,
+     "nk_course": 87,
+     "nk_recent": [
+      87,
+      72,
+      76,
+      78,
+      74
+     ],
+     "nk_recent5": [
+      87,
+      72,
+      76,
+      78,
+      74
+     ],
      "bestTime": {
       "seconds": 81.4,
       "tier": 2,
@@ -342,14 +543,37 @@
        "wins": 2
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "ホットゥトロット",
+      "marks": {},
+      "chokyo": "キビキビB",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 2,
+       "pct": 0.1111
+      },
+      "corner3": {
+       "rank": 2,
+       "pct": 0.1111
+      },
+      "corner4": {
+       "rank": 2,
+       "pct": 0.1111
+      }
+     },
+     "nkFormDev": 52.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 281.3,
+      "finalWin": 281.3,
+      "placeLow": 32.4,
+      "placeHigh": 49.9
+     },
+     "grade": "B",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -359,11 +583,24 @@
      "babaIndex": null
     },
     "7": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_best": 91,
+     "nk_avg5": 78,
+     "nk_dist": 91,
+     "nk_course": 87,
+     "nk_recent": [
+      65,
+      86,
+      91,
+      75,
+      72
+     ],
+     "nk_recent5": [
+      65,
+      86,
+      91,
+      75,
+      72
+     ],
      "bestTime": {
       "seconds": 93.7,
       "tier": 2,
@@ -391,14 +628,39 @@
        "wins": 15
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "ルクスアドラー",
+      "marks": {
+       "本紙": "☆"
+      },
+      "chokyo": "順調C",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 4,
+       "pct": 0.2222
+      },
+      "corner3": {
+       "rank": 13,
+       "pct": 0.7222
+      },
+      "corner4": {
+       "rank": 13,
+       "pct": 0.7222
+      }
+     },
+     "nkFormDev": 54.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 20.5,
+      "finalWin": 20.5,
+      "placeLow": 4.4,
+      "placeHigh": 6.6
+     },
+     "grade": "C",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -408,11 +670,24 @@
      "babaIndex": null
     },
     "8": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
+     "nk_best": 99,
+     "nk_avg5": 95,
+     "nk_dist": 99,
      "nk_course": null,
-     "nk_recent": null,
+     "nk_recent": [
+      96,
+      90,
+      99,
+      94,
+      98
+     ],
+     "nk_recent5": [
+      96,
+      90,
+      99,
+      94,
+      98
+     ],
      "bestTime": {
       "seconds": 79.6,
       "tier": 3,
@@ -440,14 +715,39 @@
        "wins": 15
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "ペールノエル",
+      "marks": {
+       "本紙": "△"
+      },
+      "chokyo": "動き上々B",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 13,
+       "pct": 0.7222
+      },
+      "corner3": {
+       "rank": 4,
+       "pct": 0.2222
+      },
+      "corner4": {
+       "rank": 9,
+       "pct": 0.5
+      }
+     },
+     "nkFormDev": 66.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 3.7,
+      "finalWin": 3.7,
+      "placeLow": 1.6,
+      "placeHigh": 2.1
+     },
+     "grade": "B",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -457,11 +757,24 @@
      "babaIndex": null
     },
     "9": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_best": 88,
+     "nk_avg5": 82,
+     "nk_dist": 88,
+     "nk_course": 81,
+     "nk_recent": [
+      72,
+      88,
+      81,
+      88,
+      81
+     ],
+     "nk_recent5": [
+      72,
+      88,
+      81,
+      88,
+      81
+     ],
      "bestTime": {
       "seconds": 81.3,
       "tier": 2,
@@ -489,14 +802,37 @@
        "wins": 1
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "カフェラバー",
+      "marks": {},
+      "chokyo": "出来は良B",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 9,
+       "pct": 0.5
+      },
+      "corner3": {
+       "rank": 18,
+       "pct": 1.0
+      },
+      "corner4": {
+       "rank": 18,
+       "pct": 1.0
+      }
+     },
+     "nkFormDev": 53.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 36.4,
+      "finalWin": 36.4,
+      "placeLow": 6.0,
+      "placeHigh": 9.1
+     },
+     "grade": "B",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -506,11 +842,24 @@
      "babaIndex": null
     },
     "10": {
-     "nk_best": null,
+     "nk_best": 85,
      "nk_avg5": null,
      "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_course": 85,
+     "nk_recent": [
+      null,
+      85,
+      81,
+      72,
+      41
+     ],
+     "nk_recent5": [
+      null,
+      85,
+      81,
+      72,
+      41
+     ],
      "bestTime": {
       "seconds": 106.9,
       "tier": 2,
@@ -532,14 +881,37 @@
        "wins": 3
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "ペプチドドリーム",
+      "marks": {},
+      "chokyo": "変身注B",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 10,
+       "pct": 0.5556
+      },
+      "corner3": {
+       "rank": 5,
+       "pct": 0.2778
+      },
+      "corner4": {
+       "rank": 4,
+       "pct": 0.2222
+      }
+     },
+     "nkFormDev": 61.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 10.9,
+      "finalWin": 10.9,
+      "placeLow": 2.9,
+      "placeHigh": 4.3
+     },
+     "grade": "B",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -549,11 +921,24 @@
      "babaIndex": null
     },
     "11": {
-     "nk_best": null,
+     "nk_best": 57,
      "nk_avg5": null,
      "nk_dist": null,
      "nk_course": null,
-     "nk_recent": null,
+     "nk_recent": [
+      56,
+      73,
+      75,
+      79,
+      57
+     ],
+     "nk_recent5": [
+      56,
+      73,
+      75,
+      79,
+      57
+     ],
      "bestTime": {
       "seconds": 85.9,
       "tier": 2,
@@ -575,14 +960,37 @@
        "wins": 4
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "ユキノグラス",
+      "marks": {},
+      "chokyo": "いま一息D",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 8,
+       "pct": 0.4444
+      },
+      "corner3": {
+       "rank": 12,
+       "pct": 0.6667
+      },
+      "corner4": {
+       "rank": 12,
+       "pct": 0.6667
+      }
+     },
+     "nkFormDev": 52.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 115.8,
+      "finalWin": 115.8,
+      "placeLow": 25.7,
+      "placeHigh": 39.6
+     },
+     "grade": "D",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -592,11 +1000,24 @@
      "babaIndex": null
     },
     "12": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_best": 93,
+     "nk_avg5": 79,
+     "nk_dist": 85,
+     "nk_course": 93,
+     "nk_recent": [
+      60,
+      79,
+      85,
+      93,
+      79
+     ],
+     "nk_recent5": [
+      60,
+      79,
+      85,
+      93,
+      79
+     ],
      "bestTime": {
       "seconds": 81.1,
       "tier": 2,
@@ -624,14 +1045,37 @@
        "wins": 5
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "カズノダイジョウ",
+      "marks": {},
+      "chokyo": "先着平凡C",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 16,
+       "pct": 0.8889
+      },
+      "corner3": {
+       "rank": 16,
+       "pct": 0.8889
+      },
+      "corner4": {
+       "rank": 16,
+       "pct": 0.8889
+      }
+     },
+     "nkFormDev": 66.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 13.5,
+      "finalWin": 13.5,
+      "placeLow": 2.6,
+      "placeHigh": 3.8
+     },
+     "grade": "C",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -641,11 +1085,24 @@
      "babaIndex": null
     },
     "13": {
-     "nk_best": null,
+     "nk_best": 82,
      "nk_avg5": null,
      "nk_dist": null,
      "nk_course": null,
-     "nk_recent": null,
+     "nk_recent": [
+      null,
+      null,
+      null,
+      82,
+      46
+     ],
+     "nk_recent5": [
+      null,
+      null,
+      null,
+      82,
+      46
+     ],
      "bestTime": {
       "seconds": 94.0,
       "tier": 3,
@@ -673,14 +1130,39 @@
        "wins": 0
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "ホウオウギンガ",
+      "marks": {
+       "本紙": "△"
+      },
+      "chokyo": "気配平凡C",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 18,
+       "pct": 1.0
+      },
+      "corner3": {
+       "rank": 9,
+       "pct": 0.5
+      },
+      "corner4": {
+       "rank": 8,
+       "pct": 0.4444
+      }
+     },
+     "nkFormDev": 60.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 36.2,
+      "finalWin": 36.2,
+      "placeLow": 5.5,
+      "placeHigh": 8.3
+     },
+     "grade": "C",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -690,11 +1172,24 @@
      "babaIndex": null
     },
     "14": {
-     "nk_best": null,
-     "nk_avg5": null,
+     "nk_best": 91,
+     "nk_avg5": 70,
      "nk_dist": null,
      "nk_course": null,
-     "nk_recent": null,
+     "nk_recent": [
+      91,
+      81,
+      75,
+      46,
+      57
+     ],
+     "nk_recent5": [
+      91,
+      81,
+      75,
+      46,
+      57
+     ],
      "bestTime": {
       "seconds": 68.5,
       "tier": 3,
@@ -722,14 +1217,37 @@
        "wins": 1
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "ディーズメンフィス",
+      "marks": {},
+      "chokyo": "順調C",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 14,
+       "pct": 0.7778
+      },
+      "corner3": {
+       "rank": 14,
+       "pct": 0.7778
+      },
+      "corner4": {
+       "rank": 14,
+       "pct": 0.7778
+      }
+     },
+     "nkFormDev": 51.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 103.1,
+      "finalWin": 103.1,
+      "placeLow": 16.6,
+      "placeHigh": 25.5
+     },
+     "grade": "C",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -739,11 +1257,24 @@
      "babaIndex": null
     },
     "15": {
-     "nk_best": null,
-     "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_best": 96,
+     "nk_avg5": 75,
+     "nk_dist": 92,
+     "nk_course": 92,
+     "nk_recent": [
+      96,
+      89,
+      78,
+      69,
+      43
+     ],
+     "nk_recent5": [
+      96,
+      89,
+      78,
+      69,
+      43
+     ],
      "bestTime": {
       "seconds": 81.1,
       "tier": 2,
@@ -771,13 +1302,36 @@
        "wins": 12
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "クレセントウイング",
+      "marks": {},
+      "chokyo": null,
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 1,
+       "pct": 0.0556
+      },
+      "corner3": {
+       "rank": 1,
+       "pct": 0.0556
+      },
+      "corner4": {
+       "rank": 1,
+       "pct": 0.0556
+      }
+     },
+     "nkFormDev": 61.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 161.8,
+      "finalWin": 161.8,
+      "placeLow": 19.5,
+      "placeHigh": 30.0
+     },
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -788,11 +1342,24 @@
      "babaIndex": null
     },
     "16": {
-     "nk_best": null,
+     "nk_best": 68,
      "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_dist": 76,
+     "nk_course": 68,
+     "nk_recent": [
+      56,
+      41,
+      65,
+      95,
+      68
+     ],
+     "nk_recent5": [
+      56,
+      41,
+      65,
+      95,
+      68
+     ],
      "bestTime": {
       "seconds": 82.3,
       "tier": 2,
@@ -820,14 +1387,37 @@
        "wins": 2
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "ベルヴィヴァン",
+      "marks": {},
+      "chokyo": "平行線C",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 17,
+       "pct": 0.9444
+      },
+      "corner3": {
+       "rank": 17,
+       "pct": 0.9444
+      },
+      "corner4": {
+       "rank": 17,
+       "pct": 0.9444
+      }
+     },
+     "nkFormDev": 63.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 76.6,
+      "finalWin": 76.6,
+      "placeLow": 18.3,
+      "placeHigh": 28.1
+     },
+     "grade": "C",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -839,9 +1429,22 @@
     "17": {
      "nk_best": null,
      "nk_avg5": null,
-     "nk_dist": null,
+     "nk_dist": 73,
      "nk_course": null,
-     "nk_recent": null,
+     "nk_recent": [
+      31,
+      30,
+      25,
+      46,
+      36
+     ],
+     "nk_recent5": [
+      31,
+      30,
+      25,
+      46,
+      36
+     ],
      "bestTime": {
       "seconds": 69.1,
       "tier": 3,
@@ -863,14 +1466,37 @@
        "wins": 10
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "テキサスツイスター",
+      "marks": {},
+      "chokyo": "気配平凡C",
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 11,
+       "pct": 0.6111
+      },
+      "corner3": {
+       "rank": 11,
+       "pct": 0.6111
+      },
+      "corner4": {
+       "rank": 11,
+       "pct": 0.6111
+      }
+     },
+     "nkFormDev": 53.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 18.5,
+      "finalWin": 18.5,
+      "placeLow": 7.6,
+      "placeHigh": 11.5
+     },
+     "grade": "C",
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
-     "grade": null,
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
@@ -882,9 +1508,22 @@
     "18": {
      "nk_best": null,
      "nk_avg5": null,
-     "nk_dist": null,
-     "nk_course": null,
-     "nk_recent": null,
+     "nk_dist": 87,
+     "nk_course": 87,
+     "nk_recent": [
+      49,
+      60,
+      60,
+      57,
+      60
+     ],
+     "nk_recent5": [
+      49,
+      60,
+      60,
+      57,
+      60
+     ],
      "bestTime": {
       "seconds": 78.2,
       "tier": 2,
@@ -912,13 +1551,36 @@
        "wins": 28
       }
      },
-     "press": null,
-     "pace": null,
+     "press": {
+      "name": "カップッチョ",
+      "marks": {},
+      "chokyo": null,
+      "rating": null
+     },
+     "pace": {
+      "start": {
+       "rank": 7,
+       "pct": 0.3889
+      },
+      "corner3": {
+       "rank": 7,
+       "pct": 0.3889
+      },
+      "corner4": {
+       "rank": 6,
+       "pct": 0.3333
+      }
+     },
+     "nkFormDev": 59.0,
+     "nkAiScore": null,
+     "odds": {
+      "publishWin": 639.7,
+      "finalWin": 639.7,
+      "placeLow": 81.2,
+      "placeHigh": 125.1
+     },
      "horseAnalysis": null,
      "coursePersons": null,
-     "nkFormDev": null,
-     "nkAiScore": null,
-     "odds": null,
      "grade": null,
      "comment_text": null,
      "stableComment": null,
@@ -929,8 +1591,304 @@
      "babaIndex": null
     }
    },
-   "courseAnalysis": null,
-   "paceLabel": null,
+   "courseAnalysis": {
+    "コース": "東京芝1400m",
+    "集計期間": "過去3年間",
+    "得意な調教師": {
+     "行": [
+      [
+       "1",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "千葉直人",
+       0,
+       3,
+       4,
+       21,
+       28,
+       "0%",
+       "10%",
+       "25%",
+       "0%",
+       "59%",
+       "ピエドゥラパン"
+      ],
+      [
+       "2",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "堀内岳志",
+       1,
+       3,
+       1,
+       14,
+       19,
+       "5%",
+       "21%",
+       "26%",
+       "29%",
+       "68%",
+       "ヤマニンアレシス"
+      ],
+      [
+       "3",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "三樹",
+       0,
+       0,
+       0,
+       0,
+       0,
+       "0%",
+       "0%",
+       "0%",
+       "0%",
+       "0%",
+       "ワディアルリヤハ"
+      ],
+      [
+       "4",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "林徹",
+       1,
+       1,
+       0,
+       10,
+       12,
+       "8%",
+       "16%",
+       "16%",
+       "100%",
+       "54%",
+       "ラヴノー"
+      ],
+      [
+       "5",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "森一誠",
+       5,
+       3,
+       2,
+       8,
+       18,
+       "27%",
+       "44%",
+       "55%",
+       "72%",
+       "78%",
+       "シャンクス"
+      ],
+      [
+       "6",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "堀内岳志",
+       1,
+       3,
+       1,
+       14,
+       19,
+       "5%",
+       "21%",
+       "26%",
+       "29%",
+       "68%",
+       "ホットゥトロット"
+      ],
+      [
+       "7",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "平岩大典",
+       1,
+       1,
+       0,
+       1,
+       3,
+       "33%",
+       "66%",
+       "66%",
+       "50%",
+       "263%",
+       "ルクスアドラー"
+      ],
+      [
+       "8",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "西村真幸",
+       1,
+       0,
+       0,
+       3,
+       4,
+       "25%",
+       "25%",
+       "25%",
+       "5180%",
+       "888%",
+       "ペールノエル"
+      ],
+      [
+       "9",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "和田正一",
+       2,
+       0,
+       4,
+       18,
+       24,
+       "8%",
+       "8%",
+       "25%",
+       "237%",
+       "173%",
+       "カフェラバー"
+      ],
+      [
+       "10",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "松尾卓哉",
+       0,
+       0,
+       0,
+       3,
+       3,
+       "0%",
+       "0%",
+       "0%",
+       "0%",
+       "0%",
+       "ペプチドドリーム"
+      ],
+      [
+       "11",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "小笠倫弘",
+       0,
+       0,
+       0,
+       7,
+       7,
+       "0%",
+       "0%",
+       "0%",
+       "0%",
+       "0%",
+       "ユキノグラス"
+      ],
+      [
+       "12",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "浅利英明",
+       1,
+       1,
+       1,
+       10,
+       13,
+       "7%",
+       "15%",
+       "23%",
+       "71%",
+       "59%",
+       "カズノダイジョウ"
+      ],
+      [
+       "13",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "大竹正博",
+       3,
+       4,
+       2,
+       39,
+       48,
+       "6%",
+       "14%",
+       "18%",
+       "86%",
+       "72%",
+       "ホウオウギンガ"
+      ],
+      [
+       "14",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "村田一誠",
+       0,
+       1,
+       0,
+       16,
+       17,
+       "0%",
+       "5%",
+       "5%",
+       "0%",
+       "11%",
+       "ディーズメンフィス"
+      ],
+      [
+       "15",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "高橋文雅",
+       0,
+       0,
+       0,
+       14,
+       14,
+       "0%",
+       "0%",
+       "0%",
+       "0%",
+       "0%",
+       "クレセントウイング"
+      ],
+      [
+       "16",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "戸田博文",
+       1,
+       4,
+       1,
+       19,
+       25,
+       "4%",
+       "20%",
+       "24%",
+       "10%",
+       "44%",
+       "ベルヴィヴァン"
+      ],
+      [
+       "17",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "平岩大典",
+       1,
+       1,
+       0,
+       1,
+       3,
+       "33%",
+       "66%",
+       "66%",
+       "50%",
+       "263%",
+       "テキサスツイスター"
+      ],
+      [
+       "18",
+       "-- ◎ ◯ ▲ △ ☆ &#10003 消",
+       "佐藤吉勝",
+       0,
+       0,
+       0,
+       22,
+       22,
+       "0%",
+       "0%",
+       "0%",
+       "0%",
+       "0%",
+       "カップッチョ"
+      ]
+     ]
+    },
+    "_note": "netkeiba_direct_collect"
+   },
+   "paceLabel": "M",
    "firstCornerMeters": null
   },
   "nar-2026-11-30-大井-12": {
