@@ -25,13 +25,10 @@
     horse-profiles.json（血統、arvexq-horse-profiles-v1））。
     ビルダー（scripts/arvexq_nk_materials_build.py）がそのまま
     読める。
-  * 各馬評価（horse-analysis）は SP 版出馬表の馬モーダル
-    （modal/horse.html、tab=2 がデータ分析）の裏側を、サイン
-    イン済みセッションの直接 HTTP で取得する。PC 版モーダルが
-    空シェルしか返さないことは既存記録にあるため、取得先は
-    SP 版に固定し、シェルしか返らない場合は NK_DEBUG の構造
-    診断（スクリプト src・リンク一覧）を残して名前つき失敗に
-    する。
+  * 各馬評価（horse-analysis）は、SP 版画面が使う race_api
+    AplFreqSum JSON API からレース単位で取得する。各馬の評価と
+    API が返す血統・調教師情報を保存し、API状態・未取得馬を
+    名前つきで失敗記録に残す。
   * 血統と過去走は db.netkeiba.com の公開ページ（ログイン
     不要）から取る。過去走は馬ごとの全履歴（result ページ）
     をパースし、race-details の allPastRuns / recentRaces に
@@ -92,27 +89,6 @@ UA = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 )
 DEBUG = os.environ.get("NK_DEBUG") == "1"
-
-# 各馬評価モーダルの URL テンプレート上書き（検証用）。
-# 例: NK_ANALYSIS_URL_TEMPLATE="https://{sp}/race/modal/horse.html?race_id={rid}&horse_id={hid}&tab=2"
-ANALYSIS_URL_TEMPLATE = os.environ.get("NK_ANALYSIS_URL_TEMPLATE", "")
-
-# ブラウザ（colorbox の Ajax 読み込み）が実際に送るヘッダの再現。
-# 従来の X-Requested-With のみではシェル応答だったため、切り分け
-# 用に Sec-Fetch-* / Accept / Referer（SP出馬表）まで揃えた試行を
-# 追加する。UA は既存の UA 定数（Chrome/120）と揃える。
-BROWSER_MODAL_HEADERS = {
-    "X-Requested-With": "XMLHttpRequest",
-    "Accept": "text/html, */*; q=0.01",
-    "Accept-Language": "ja,en-US;q=0.7,en;q=0.3",
-    "Sec-Fetch-Dest": "empty",
-    "Sec-Fetch-Mode": "cors",
-    "Sec-Fetch-Site": "same-origin",
-    "sec-ch-ua": '"Not_A Brand";v="8", "Chromium";v="120", '
-                 '"Google Chrome";v="120"',
-    "sec-ch-ua-mobile": "?0",
-    "sec-ch-ua-platform": '"Windows"',
-}
 
 PC_HOST = {"jra": "race.netkeiba.com", "nar": "nar.netkeiba.com"}
 SP_HOST = {"jra": "race.sp.netkeiba.com", "nar": "nar.sp.netkeiba.com"}
@@ -406,6 +382,53 @@ def fetch_full(session: requests.Session, url: str, *,
             last = exc
             time.sleep(2 + attempt * 2)
     raise CollectError(f"fetch failed: {url} ({last})")
+
+
+def post_json(session: requests.Session, url: str, data: dict, *,
+              referer: str | None = None,
+              headers: dict | None = None) -> tuple[dict, str]:
+    """POST an XHR JSON request, retrying transport failures only."""
+    req_headers = {
+        "X-Requested-With": "XMLHttpRequest",
+        "Accept": "application/json",
+    }
+    if headers:
+        req_headers.update(headers)
+    if referer:
+        req_headers.setdefault("Referer", referer)
+    last: Exception | None = None
+    for attempt in range(3):
+        try:
+            response = session.post(
+                url, data=data, timeout=30, headers=req_headers)
+            final_url = response.url
+            text = response.text or ""
+            access_failure = _access_failure(
+                session, final_url, response.status_code, text)
+            if access_failure:
+                raise CollectError(
+                    f"{access_failure}: {url} (final: {final_url})")
+            if response.status_code != 200:
+                raise CollectError(
+                    f"HTTP {response.status_code}: {url} "
+                    f"(final: {final_url})")
+            try:
+                payload = json.loads(text)
+            except (TypeError, ValueError) as exc:
+                raise CollectError(
+                    f"JSON response parse failed: {url} "
+                    f"(final: {final_url}, bytes={len(text)})") from exc
+            if not isinstance(payload, dict):
+                raise CollectError(
+                    f"JSON response is not an object: {url}")
+            return payload, final_url
+        except requests.RequestException as exc:
+            last = exc
+            if attempt < 2:
+                time.sleep(2 + attempt * 2)
+    raise CollectError(
+        f"POST failed after 3 attempts: {url} "
+        f"({type(last).__name__ if last else 'unknown error'})")
 
 
 def fetch_and_parse(session, url, parser, label, **kw):
@@ -3072,14 +3095,8 @@ def parse_race_head(html: str) -> dict:
 
 
 # ------------------------------------------------------------------
-# 各馬評価（horse-analysis：SP 版モーダルのデータ分析タブ）
-# 入口は SP 版出馬表の馬名リンク（modal/horse.html、horse_id
-# を含む）。モーダルは colorbox の Ajax 読み込みが本来の
-# 経路のため、取得には Ajax ヘッダを付ける。PC 版モーダルは
-# 直接 HTTP で空シェルしか返らないことが既存記録にあるため
-# 主経路は SP 版とし、PC 版は追加候補に留める。シェルしか
-# 返らない場合は、その資産一覧（スクリプト src 等）を
-# 失敗理由に残し、裏側の取得先を次回特定できるようにする。
+# 旧形式の horse-analysis HTML パーサー。
+# 現行収集は race_api AplFreqSum を使い、modal HTML は取得しない。
 # ------------------------------------------------------------------
 
 def discover_modal_links(html: str, base_url: str = "") -> dict:
@@ -3273,6 +3290,125 @@ def analysis_absent_reason(html: str):
     return None
 
 
+def _analysis_score_mark(value, *, blood: bool = False):
+    """netkeiba の表示スコアを、画面上の印に対応させる。"""
+    try:
+        score = float(str(value).strip())
+    except (TypeError, ValueError):
+        return None
+    if blood:
+        if 6.1 <= score <= 10:
+            return "◎"
+        if 3.1 <= score <= 6:
+            return "○"
+        if 1 <= score <= 3:
+            return "△"
+    else:
+        if 6.5 <= score <= 10:
+            return "◎"
+        if 4.1 <= score <= 6.4:
+            return "○"
+        if 2 <= score <= 4:
+            return "△"
+    return None
+
+
+def _analysis_api_subrow(root: dict, key: str, horse_id: str):
+    rows = root.get(key)
+    if isinstance(rows, dict):
+        row = rows.get(horse_id)
+        return row if isinstance(row, dict) else None
+    if isinstance(rows, list):
+        return next((row for row in rows
+                     if isinstance(row, dict)
+                     and str(row.get("horse_id") or "") == horse_id),
+                    None)
+    return None
+
+
+def parse_horse_analysis_api(api_root: dict, roster: dict,
+                             horse_ids: dict | None = None):
+    """AplFreqSum API response を保存・予想用の馬番別データにする。"""
+    rows = api_root.get("freq_horse")
+    if not isinstance(rows, list):
+        raise CollectError("AplFreqSum に freq_horse 配列がない")
+    by_id: dict[str, dict] = {}
+    by_name: dict[str, list[dict]] = {}
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        horse_id = str(row.get("horse_id") or "")
+        if horse_id:
+            by_id[horse_id] = row
+        name = clean_text(str(row.get("horse_name") or ""))
+        if name:
+            by_name.setdefault(name, []).append(row)
+
+    horses: dict[str, dict] = {}
+    absent: dict[str, str] = {}
+    missing: list[str] = []
+    horse_ids = horse_ids or {}
+    sections = (
+        ("コース", "course_score", False),
+        ("距離", "kyori_score", False),
+        ("産駒", "blood_score", True),
+        ("ローテ", "rotate_score", False),
+        ("枠順", "waku_score", False),
+        ("その他", "other_score", False),
+    )
+    for number, runner in roster.items():
+        number = str(number)
+        runner = runner if isinstance(runner, dict) else {}
+        horse_id = str(horse_ids.get(number) or "")
+        row = by_id.get(horse_id) if horse_id else None
+        if row is None:
+            name = clean_text(str(runner.get("name") or ""))
+            matches = by_name.get(name, [])
+            if len(matches) == 1:
+                row = matches[0]
+                horse_id = str(row.get("horse_id") or "")
+        if row is None:
+            # The frontend renders "初出走" when AplFreqSum has no
+            # row for the requested horse ID.
+            absent[number] = "AplFreqSumに当該馬の評価行なし（初出走表示）"
+            continue
+
+        grade = str(row.get("total_eval") or "").strip().upper()
+        if grade not in ("A", "B", "C", "D", "E"):
+            grade = None
+        entry: dict = {
+            "name": row.get("horse_name") or runner.get("name"),
+            "総合評価": grade,
+            "api": {"freq_horse": row},
+        }
+        for key in ("freq_sire", "freq_bms", "freq_trainer"):
+            child = _analysis_api_subrow(api_root, key, horse_id)
+            if child is not None:
+                entry["api"][key] = child
+        has_score = grade is not None
+        for section, field, blood in sections:
+            raw_score = row.get(field)
+            mark = _analysis_score_mark(raw_score, blood=blood)
+            if raw_score not in (None, ""):
+                entry[section] = {"score": raw_score}
+                if mark:
+                    entry[section]["判定"] = mark
+                has_score = True
+        if has_score:
+            horses[number] = entry
+            continue
+
+        try:
+            starts = int(row.get("race_count") or 0)
+        except (TypeError, ValueError):
+            starts = None
+        if starts == 0:
+            absent[number] = "AplFreqSumに評価スコアなし（出走歴なし）"
+        else:
+            missing.append(number)
+    return horses, absent, missing
+
+
 # ------------------------------------------------------------------
 # 収集オーケストレーション
 # ------------------------------------------------------------------
@@ -3449,6 +3585,11 @@ class DayCollector:
             return resp.status_code, resp.text or "", resp.url
         except requests.RequestException as exc:
             return None, "", f"{url} ({type(exc).__name__})"
+
+    def post_json(self, url: str, data: dict, **kw) -> tuple[dict, str]:
+        if self.delay:
+            time.sleep(self.delay)
+        return post_json(self.session, url, data, **kw)
 
     def _api_payload(self, base_paths, endpoint, race_id, *,
                      referer=None):
@@ -4177,130 +4318,60 @@ class DayCollector:
             self.store["jra"]["comments"][race_id] = {
                 "horses": {}, "published": False}
 
-    # -- 各馬評価（SP 版モーダル、tab=2） ------------------------
+    # -- 各馬評価（race_api AplFreqSum） -------------------------
+    def _analysis_api_payload(self, race_id, circuit):
+        host = SP_HOST[circuit]
+        url = f"https://{host}/race_api/"
+        referer = (f"https://{host}/modal/horse.html"
+                   f"?race_id={race_id}&tab=2")
+        payload, _final = self.post_json(
+            url,
+            {
+                "input": "UTF-8",
+                "output": "json",
+                "class": "AplFreqSum",
+                "method": "get",
+                "compress": "0",
+                "race_id": race_id,
+            },
+            referer=referer,
+            headers={"Origin": f"https://{host}"})
+        if payload.get("status") != "OK":
+            reason = clean_text(str(payload.get("reason") or ""))[:120]
+            detail = f": {reason}" if reason else ""
+            raise CollectError(
+                f"AplFreqSum API status={payload.get('status')!r}{detail}")
+        key = f"nkrace_freq_sum::{race_id}"
+        data = payload.get("data")
+        if not isinstance(data, dict):
+            raise CollectError("AplFreqSum API response has no data object")
+        root = data.get(key)
+        if not isinstance(root, dict):
+            raise CollectError(
+                f"AplFreqSum API has no race data for {race_id}")
+        return root
+
     def _collect_analysis(self, race_id, circuit, aq_id, roster):
-        sp = SP_HOST[circuit]
-        sp_shutuba = (f"https://{sp}/race/shutuba.html"
-                      f"?race_id={race_id}")
-        links: dict = {}
         try:
-            html = self.get(sp_shutuba)
-            describe_tables(html, f"sp shutuba {race_id}")
-            links = discover_modal_links(html, sp_shutuba)
-            for number, (hid, _url) in links.items():
-                self.horse_ids.setdefault(race_id, {}) \
-                    .setdefault(number, hid)
+            root = self._analysis_api_payload(race_id, circuit)
+            horses, absent, missing = parse_horse_analysis_api(
+                root, roster,
+                self.horse_ids.get(race_id, {}))
         except CollectError as exc:
-            self.fail(circuit, race_id, aq_id, "analysis",
-                      f"SP出馬表が取得できない: {exc}")
+            self.fail(circuit, race_id, aq_id, "analysis", str(exc))
             return
-        horses: dict = {}
-        absent: dict = {}
-        missing: list[str] = []
-        shell_seen = False
-        shell_summary = ""
-        probe_memos: list[str] = []
-        pc = PC_HOST[circuit]
-        for number in sorted(roster, key=lambda n: int(n)):
-            name = (roster.get(number) or {}).get("name")
-            hid = (links.get(number) or (None, None))[0] \
-                or self.horse_ids.get(race_id, {}).get(number)
-            candidates: list[str] = []
-            if ANALYSIS_URL_TEMPLATE and hid:
-                candidates.append(ANALYSIS_URL_TEMPLATE.format(
-                    sp=sp, pc=pc, rid=race_id, hid=hid))
-            if number in links:
-                candidates.append(links[number][1])
-            if hid:
-                candidates.append(
-                    f"https://{sp}/race/modal/horse.html"
-                    f"?race_id={race_id}&horse_id={hid}")
-                # PC版モーダルは空シェルを返すことを実走で確認済み。
-                # SP版の実リンクとSP版の標準URLだけを試し、
-                # 毎頭ごとの無駄なPC往復（最大2リクエスト）を除く。
-            entry = None
-            reason = None
-            tried: set = set()
-            for url in candidates:
-                for variant in (url, None):
-                    if variant is None:
-                        # tab=2（データ分析）を明示した形も試す
-                        if "tab=" in url:
-                            variant = re.sub(r"tab=\d+", "tab=2",
-                                             url)
-                        else:
-                            variant = url + ("&" if "?" in url
-                                             else "?") + "tab=2"
-                    if variant in tried:
-                        continue
-                    tried.add(variant)
-                    try:
-                        # モーダルは colorbox の Ajax 読み込みが
-                        # 本来の経路。Ajax ヘッダつきで取る。
-                        mhtml = self.get(
-                            variant, headers={
-                                "X-Requested-With":
-                                    "XMLHttpRequest"})
-                    except CollectError:
-                        continue
-                    entry = parse_horse_analysis(mhtml, name)
-                    if entry is None and not probe_memos:
-                        # 切り分け用: ブラウザ相当ヘッダでもう一度
-                        # 取り、試行メモ（ステータス・バイト数・
-                        # 最終URL・シェルか否か）を残す。
-                        status, bhtml, final = self.get_raw(
-                            variant, referer=sp_shutuba,
-                            headers=BROWSER_MODAL_HEADERS)
-                        is_shell = len(bhtml) < 3000 or \
-                            "総合評価" not in bhtml
-                        probe_memos.append(
-                            f"browser-headers status={status} "
-                            f"bytes={len(bhtml)} shell={is_shell} "
-                            f"final={final}")
-                        if bhtml:
-                            entry = parse_horse_analysis(
-                                bhtml, name)
-                            if entry is not None:
-                                mhtml = bhtml
-                    if entry is not None:
-                        break
-                    reason = analysis_absent_reason(mhtml)
-                    if reason:
-                        break
-                    if len(mhtml) < 3000 or \
-                            "総合評価" not in mhtml:
-                        shell_seen = True
-                        if not shell_summary:
-                            shell_summary = page_asset_summary(
-                                mhtml)
-                        describe_page_assets(
-                            mhtml, f"modal {race_id}/{number}")
-                if entry is not None or reason:
-                    break
-            if entry is not None:
-                horses[number] = entry
-            elif reason:
-                absent[number] = reason
-            else:
-                missing.append(number)
-        if horses or absent:
-            saved = {"horses": horses}
-            if absent:
-                saved["analysis_absent"] = absent
-            self.store[circuit]["analysis"][race_id] = saved
+
+        saved = {
+            "source": "netkeiba race_api AplFreqSum",
+            "horses": horses,
+        }
+        if absent:
+            saved["analysis_absent"] = absent
+        self.store[circuit]["analysis"][race_id] = saved
         if missing:
-            reason = "モーダルから評価が読めなかった" \
-                + ("（シェル応答あり）" if shell_seen else "") \
-                + f": 馬番 {','.join(missing)}"
-            if shell_summary:
-                reason += f" [shell assets: {shell_summary}]"
-            if probe_memos:
-                reason += f" [probe: {'; '.join(probe_memos)}]"
-            self.fail(circuit, race_id, aq_id, "analysis", reason)
-        elif not horses and not absent:
             self.fail(circuit, race_id, aq_id, "analysis",
-                      "モーダルの入口が見つからなかった"
-                      "（SP出馬表にリンクなし・候補URLも不発）")
+                      "AplFreqSumに評価スコアがない馬番: "
+                      + ",".join(missing))
 
     # -- db.netkeiba（血統・過去走） ------------------------------
     def _disk_fresh(self, kind: str, entry) -> bool:
