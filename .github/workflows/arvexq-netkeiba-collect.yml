@@ -77,7 +77,8 @@ jobs:
         env:
           NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
           NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
-          NK_DEBUG: "1"
+          NK_DEBUG: "0"
+          PYTHONUNBUFFERED: "1"
         run: |
           CIRCUITS="${{ inputs.circuits }}"
           if [ -z "$CIRCUITS" ]; then CIRCUITS="jra,nar"; fi
@@ -86,8 +87,10 @@ jobs:
             python scripts/netkeiba_direct_collect.py \
               --date "${{ steps.target.outputs.date }}" \
               --out-root rewrite/data/nk_forward \
-              --circuits "$CIRCUITS" \
-              --race-ids "${{ inputs.race_ids }}"
+              --circuits "$CIRCUITS" \\
+              --delay-sec 0.3 \
+              --race-ids "${{ inputs.race_ids }}" \\
+              --delay-sec 0.3
           else
             python scripts/netkeiba_direct_collect.py \
               --date "${{ steps.target.outputs.date }}" \
