@@ -53,6 +53,9 @@
   function staticWin5Url(date) {
     return arvexqBasePath() + 'api-static/win5/' + encodeURIComponent(String(date || '')) + '.json';
   }
+  function staticLiveOddsUrl(id) {
+    return arvexqBasePath() + 'api-static/live-odds/' + encodeURIComponent(String(id || '')) + '.json';
+  }
   function staticTripleUrl(date) {
     return arvexqBasePath() + 'api-static/triple-umantan/' + encodeURIComponent(String(date || '')) + '.json';
   }
@@ -633,47 +636,81 @@
 
   function pct1(x) { return (Math.round(x * 1000) / 10).toFixed(1) + '%'; }
 
-  /* WIN5: per leg the ◎ (honsen) first, then the reviewed picks, then
-     the next candidates by win probability. Horses are added one at a
-     time where they raise the model's hit chance most per extra point,
-     within WIN5_POINT_CAP points. The hit chance is the product of each
-     leg's summed win probabilities — an unverified model estimate. */
+  /* Market win probabilities of a race from the live odds file
+     (normalised 1/odds), or null when no odds are published yet. */
+  function loadMarket(raceId) {
+    return fetchJson(staticLiveOddsUrl(raceId)).then(function (body) {
+      var rows = body && Array.isArray(body.odds) ? body.odds : [];
+      var inv = {}, tot = 0;
+      rows.forEach(function (o) {
+        var od = Number(o.win_odds);
+        if (o.scratched || !(od > 1)) return;
+        inv[Number(o.horse_no)] = 1 / od; tot += 1 / od;
+      });
+      if (!(tot > 0)) return null;
+      Object.keys(inv).forEach(function (k) { inv[k] /= tot; });
+      return inv;
+    }).catch(function () { return null; });
+  }
+
+  /* WIN5 (redesigned 2026-12-01 from the published WIN5 record: the
+     1st favourite wins only 25-33% of legs, and a ticket the
+     favourites carry pays little). Each horse's "value" is the model
+     win probability over the market's (from live odds). A leg starts
+     from its best-value horse among those the model gives >= 8%; more
+     horses are added one at a time where the model hit chance rises
+     most per extra point, among horses with value >= 1 (not
+     over-bet) and model >= 5%, within WIN5_POINT_CAP points. No return
+     estimate is shown: the model is overconfident on its top picks, so
+     model/market ratios overstate value. Without live odds the plan
+     falls back to model probability only. */
   var WIN5_POINT_CAP = 48;
-  function win5Plan(races) {
-    var legs = races.map(function (race) {
-      var probOf = {};
-      (race.candidates || []).forEach(function (c) { probOf[Number(c.number)] = Number(c.winProbability) || 0; });
+  function win5Plan(races, markets) {
+    var legs = races.map(function (race, i) {
+      var mk = markets[i];
       var pool = [], seen = {};
-      function push(n, name, mark) {
-        n = Number(n);
-        if (seen[n] || !(n > 0)) return;
-        seen[n] = 1;
-        pool.push({ number: n, name: String(name || ''), mark: mark || '', p: probOf[n] || 0 });
-      }
+      var marks = {};
       var h = win5Honsen(race);
-      if (h) push(h.number, h.name, h.mark);
-      (race.selected || []).slice().sort(function (a, b) { return (b.winProb || 0) - (a.winProb || 0); })
-        .forEach(function (x) { push(x.number, x.name, x.mark); });
-      (race.candidates || []).slice(0, 5).forEach(function (c) { push(c.number, c.name, ''); });
-      return { race: race, pool: pool, take: pool.length ? 1 : 0 };
+      if (h) marks[Number(h.number)] = h.mark || '◎';
+      (race.selected || []).forEach(function (x) { if (x.mark) marks[Number(x.number)] = x.mark; });
+      (race.candidates || []).forEach(function (c) {
+        var n = Number(c.number);
+        if (seen[n]) return; seen[n] = 1;
+        var p = Number(c.winProbability) || 0;
+        var q = mk ? (mk[n] || 0) : 0;
+        pool.push({ number: n, name: String(c.name || ''), mark: marks[n] || '', p: p, q: q, r: q > 0 ? p / q : null });
+      });
+      var start;
+      if (mk) {
+        var cands = pool.filter(function (x) { return x.p >= 0.08 && x.r != null; });
+        cands.sort(function (a, b) { return b.r - a.r; });
+        start = cands[0];
+      }
+      if (!start) start = pool.slice().sort(function (a, b) { return b.p - a.p; })[0];
+      var rest = pool.filter(function (x) {
+        return x !== start && x.p >= 0.05 && (!mk || (x.r != null && x.r >= 1));
+      }).sort(function (a, b) { return b.p - a.p; });
+      return { race: race, chosen: start ? [start] : [], rest: rest };
     });
-    var points = function () { return legs.reduce(function (n, l) { return n * Math.max(1, l.take); }, 1); };
-    var sumP = function (l, k) { return l.pool.slice(0, k).reduce(function (s, x) { return s + x.p; }, 0); };
+    var points = function () { return legs.reduce(function (n, l) { return n * Math.max(1, l.chosen.length); }, 1); };
+    var sumP = function (arr) { return arr.reduce(function (s, x) { return s + x.p; }, 0); };
     for (;;) {
       var best = null, bestRatio = 0;
       legs.forEach(function (l) {
-        if (l.take >= l.pool.length) return;
-        if (points() / l.take * (l.take + 1) > WIN5_POINT_CAP) return;
-        var a = sumP(l, l.take), b = sumP(l, l.take + 1);
-        if (!(a > 0) || !(b > a)) return;
-        var ratio = Math.log(b / a) / Math.log((l.take + 1) / l.take);
+        if (!l.rest.length) return;
+        var k = l.chosen.length;
+        if (points() / k * (k + 1) > WIN5_POINT_CAP) return;
+        var a = sumP(l.chosen), b = a + l.rest[0].p;
+        if (!(a > 0)) return;
+        var ratio = Math.log(b / a) / Math.log((k + 1) / k);
         if (ratio > bestRatio) { bestRatio = ratio; best = l; }
       });
       if (!best) break;
-      best.take += 1;
+      best.chosen.push(best.rest.shift());
     }
-    var hit = legs.reduce(function (h, l) { return h * sumP(l, l.take); }, 1);
-    return { legs: legs, points: points(), hit: hit };
+    var hit = legs.reduce(function (h, l) { return h * sumP(l.chosen); }, 1);
+    var withOdds = markets.every(function (m) { return !!m; });
+    return { legs: legs, points: points(), hit: hit, withOdds: withOdds };
   }
 
   function renderWin5Bets() {
@@ -681,56 +718,95 @@
       var races = body && Array.isArray(body.races) ? body.races : [];
       betShell('#/win5', '← WIN5', 'WIN5　買い目');
       if (races.length !== 5) { app.appendChild(el('p', 'jushoshiki-none', 'WIN5：本日対象なし')); return; }
-      var plan = win5Plan(races);
-      var box = el('section', 'bets');
-      var list = el('ul', 'bets-list');
-      plan.legs.forEach(function (l, i) {
-        var li = el('li', 'bets-row');
-        li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目'));
-        var cells = el('span', 'bets-combos');
-        cells.appendChild(el('span', 'bets-leg', String(l.race.track || '') + String(l.race.raceNumber) + 'R'));
-        l.pool.slice(0, l.take).forEach(function (x) {
-          cells.appendChild(el('span', 'bets-combo', (x.mark || '') + x.number + ' ' + x.name));
+      Promise.all(races.map(function (r) { return loadMarket(r.raceId); })).then(function (markets) {
+        var plan = win5Plan(races, markets);
+        var box = el('section', 'bets');
+        var list = el('ul', 'bets-list');
+        plan.legs.forEach(function (l, i) {
+          var li = el('li', 'bets-row');
+          li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目'));
+          var cells = el('span', 'bets-combos');
+          cells.appendChild(el('span', 'bets-leg', String(l.race.track || '') + String(l.race.raceNumber) + 'R'));
+          l.chosen.forEach(function (x) {
+            var fav = l.chosen.concat(l.rest).every(function (y) { return !(y.q > x.q); });
+            var tag = x.r != null && x.r >= 1.5 && !fav ? ' 妙味' : '';
+            cells.appendChild(el('span', 'bets-combo' + (tag ? ' value' : ''), (x.mark || '') + x.number + ' ' + x.name + tag));
+          });
+          li.appendChild(cells);
+          list.appendChild(li);
         });
-        li.appendChild(cells);
-        list.appendChild(li);
+        box.appendChild(list);
+        box.appendChild(el('p', 'bets-sum', '合計 ' + plan.points + '点（' + (plan.points * 100).toLocaleString('ja-JP') + '円）'));
+        var note = plan.withOdds
+          ? '人気のわりに勝つ見込みが高い馬を軸に、売れすぎてる馬は外して' + WIN5_POINT_CAP + '点以内で組んでいます。「妙味」は予想の勝率がオッズの1.5倍以上ある1番人気以外の馬です。予想上の的中目安 ' + pct1(plan.hit) + '（未検証の推定値です）'
+          : 'オッズがまだ出ていないため、勝つ見込みの高い順で暫定的に組んでいます（予想上の的中目安 ' + pct1(plan.hit) + '、未検証）。発売が始まると、人気との差を見て組み直します。';
+        box.appendChild(el('p', 'bets-note', note));
+        app.appendChild(box);
       });
-      box.appendChild(list);
-      box.appendChild(el('p', 'bets-sum', '合計 ' + plan.points + '点（' + (plan.points * 100).toLocaleString('ja-JP') + '円）'));
-      box.appendChild(el('p', 'bets-note', '◎を軸に、的中の見込みが一番上がる馬から1頭ずつ足して' + WIN5_POINT_CAP + '点以内に収めています。予想上の的中目安 ' + pct1(plan.hit) + '（勝率は未検証の推定値です）'));
-      app.appendChild(box);
     }).catch(function () {
       betShell('#/win5', '← WIN5', 'WIN5　買い目');
       app.appendChild(el('p', 'jushoshiki-none', 'WIN5：本日対象なし'));
     });
   }
 
+  /* Triple-umantan: per leg the reviewed exactas plus, when live odds
+     exist, the model's top exactas whose market share (Harville from
+     the win odds) is below the model's — up to 3 per leg. */
+  function harvilleExacta(pr, a, b) {
+    var pa = pr[a] || 0, pb = pr[b] || 0;
+    return pa < 1 ? pa * pb / (1 - pa) : 0;
+  }
   function renderTripleBets() {
     fetchJson(staticTripleUrl(todayJst())).then(function (body) {
       var races = body && Array.isArray(body.races) ? body.races : [];
       betShell('#/triple', '← トリプル馬単', 'トリプル馬単　買い目');
       if (races.length !== 3) { app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし')); return; }
-      var points = 1, hit = 1;
-      var box = el('section', 'bets');
-      var list = el('ul', 'bets-list');
-      races.forEach(function (race, i) {
-        var sel = Array.isArray(race.selected) ? race.selected : [];
-        points *= Math.max(1, sel.length);
-        hit *= sel.reduce(function (s, x) { return s + (Number(x.prob) || 0); }, 0);
-        var li = el('li', 'bets-row');
-        li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目'));
-        var cells = el('span', 'bets-combos');
-        cells.appendChild(el('span', 'bets-leg', String(race.track || '') + String(race.raceNumber) + 'R'));
-        sel.forEach(function (x) {
-          cells.appendChild(el('span', 'bets-combo', String(x.firstNumber) + '→' + String(x.secondNumber)));
+      Promise.all(races.map(function (r) { return loadMarket(r.raceId); })).then(function (markets) {
+        var points = 1, hit = 1;
+        var box = el('section', 'bets');
+        var list = el('ul', 'bets-list');
+        races.forEach(function (race, i) {
+          var mk = markets[i];
+          var pm = {};
+          (race.candidates || []).forEach(function (c) { pm[Number(c.number)] = Number(c.winProbability) || 0; });
+          var picks = [], seen = {};
+          function add(a, b, reviewed) {
+            var key = a + '-' + b;
+            if (seen[key] || a === b) return;
+            seen[key] = 1;
+            var p = harvilleExacta(pm, a, b), q = mk ? harvilleExacta(mk, a, b) : 0;
+            picks.push({ a: a, b: b, p: p, r: q > 0 ? p / q : null, reviewed: reviewed });
+          }
+          (race.selected || []).forEach(function (x) { add(Number(x.firstNumber), Number(x.secondNumber), true); });
+          if (mk) {
+            var tops = Object.keys(pm).map(Number).sort(function (x, y) { return pm[y] - pm[x]; }).slice(0, 5);
+            var extra = [];
+            tops.forEach(function (a) { tops.forEach(function (b) {
+              if (a === b) return;
+              var p = harvilleExacta(pm, a, b), q = harvilleExacta(mk, a, b);
+              if (p >= 0.03 && q > 0 && p / q >= 2) extra.push({ a: a, b: b, p: p });
+            }); });
+            extra.sort(function (x, y) { return y.p - x.p; });
+            extra.forEach(function (x) { if (picks.length < 3) add(x.a, x.b, false); });
+          }
+          points *= Math.max(1, picks.length);
+          hit *= picks.reduce(function (s, x) { return s + x.p; }, 0);
+          var li = el('li', 'bets-row');
+          li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目'));
+          var cells = el('span', 'bets-combos');
+          cells.appendChild(el('span', 'bets-leg', String(race.track || '') + String(race.raceNumber) + 'R'));
+          picks.forEach(function (x) {
+            var tag = x.r != null && x.r >= 2 ? ' 妙味' : '';
+            cells.appendChild(el('span', 'bets-combo' + (tag ? ' value' : ''), x.a + '→' + x.b + tag));
+          });
+          li.appendChild(cells);
+          list.appendChild(li);
         });
-        li.appendChild(cells);
-        list.appendChild(li);
+        box.appendChild(list);
+        box.appendChild(el('p', 'bets-sum', '合計 ' + points + '点（' + (points * 100).toLocaleString('ja-JP') + '円）'));
+        box.appendChild(el('p', 'bets-note', '各レースで選んだ馬単に、オッズが出ていれば「人気のわりに来る見込みが高い組み合わせ」を足して最大3点ずつ。予想上の的中目安 ' + pct1(hit) + '（未検証の推定値です）'));
+        app.appendChild(box);
       });
-      box.appendChild(list);
-      box.appendChild(el('p', 'bets-sum', '合計 ' + points + '点（' + (points * 100).toLocaleString('ja-JP') + '円）'));
-      box.appendChild(el('p', 'bets-note', '各レースで選んだ馬単の組み合わせを全部つないだ買い方です。予想上の的中目安 ' + pct1(hit) + '（未検証の推定値です）'));
-      app.appendChild(box);
     }).catch(function () {
       betShell('#/triple', '← トリプル馬単', 'トリプル馬単　買い目');
       app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし'));
