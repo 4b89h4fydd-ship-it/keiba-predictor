@@ -279,12 +279,10 @@ def to_float(value):
 # ------------------------------------------------------------------
 
 def login() -> requests.Session:
-    """Submit the live netkeiba login form and retain its authenticated cookies.
+    """Authenticate through netkeiba's account endpoint and require its auth cookie.
 
-    The current public form is:
-      GET  https://regist.netkeiba.com/?pid=login
-      POST https://regist.netkeiba.com/ with login_id and pswd
-    Do not invent account/ endpoint parameters or assume a cookie name.
+    A public-page HTTP 200 is not evidence of authentication. The account
+    endpoint must issue the nkauth session cookie before collection proceeds.
     """
     login_id = os.environ.get("NETKEIBA_ID", "").strip()
     password = os.environ.get("NETKEIBA_PASSWORD", "")
@@ -294,61 +292,67 @@ def login() -> requests.Session:
     session = requests.Session()
     session.headers.update({
         "User-Agent": UA,
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        "Accept-Language": "ja,en-US;q=0.7,en;q=0.3",
+        "Referer": "https://regist.netkeiba.com/?pid=login",
+        "Origin": "https://regist.netkeiba.com",
+        "Content-Type": "application/x-www-form-urlencoded",
     })
-    login_url = "https://regist.netkeiba.com/?pid=login"
-    endpoint = "https://regist.netkeiba.com/"
+    endpoint = "https://regist.netkeiba.com/account/"
+    payload = {
+        "pid": "login",
+        "action": "auth",
+        "login_id": login_id,
+        "pswd": password,
+        "return_url2": "",
+        "mem_tp": "",
+    }
     try:
-        page = session.get(login_url, timeout=45)
-        if page.status_code >= 400:
-            raise CollectError(f"netkeibaログインフォーム取得失敗 (HTTP {page.status_code})")
-        form = BeautifulSoup(page.text, "html.parser").select_one(
-            'form[action="https://regist.netkeiba.com/"][method="post"]'
-        )
-        if form is None:
-            raise CollectError("netkeibaログインフォームの構造が公式ページと一致しない")
-
-        # The live form contains only login_id and pswd; its image submit has no name.
         response = session.post(
-            endpoint,
-            data={"login_id": login_id, "pswd": password},
-            headers={"Referer": login_url, "Origin": "https://regist.netkeiba.com"},
-            allow_redirects=True,
-            timeout=45,
+            endpoint, data=payload, allow_redirects=True, timeout=45
         )
     except requests.RequestException as exc:
         raise CollectError(
-            f"netkeiba認証通信エラー ({type(exc).__name__})"
+            f"netkeiba認証POSTで通信エラー ({type(exc).__name__})"
         ) from exc
     finally:
+        payload.clear()
         password = ""
 
-    body = response.text
-    soup = BeautifulSoup(body, "html.parser")
+    auth_cookie = session.cookies.get("nkauth")
+    soup = BeautifulSoup(response.text, "html.parser")
     text_body = soup.get_text(" ", strip=True)
-    login_form_present = soup.select_one(
-        'input[name="login_id"], input[name="pswd"]'
-    ) is not None
     explicit_error = any(term in text_body for term in (
         "ログインIDまたはパスワードが正しくありません",
         "ログインできませんでした",
         "認証に失敗しました",
         "パスワードが正しくありません",
     ))
-    if response.status_code >= 400 or explicit_error:
+    if response.status_code >= 400 or not auth_cookie or explicit_error:
         raise CollectError(
-            f"netkeiba認証失敗 (HTTP {response.status_code}; "
-            f"login_form_present={login_form_present})"
+            "netkeiba認証失敗: nkauth Cookie未発行、HTTPエラー、"
+            "または認証エラーを検出"
         )
 
-    # Record only cookie names, never values. Authentication must be validated
-    # by the downstream member-only collection gate, not by a guessed cookie.
-    cookie_names = sorted({cookie.name for cookie in session.cookies})
+    try:
+        check = session.get("https://www.netkeiba.com/", timeout=30)
+    except requests.RequestException as exc:
+        raise CollectError(
+            f"認証Cookie確認で通信エラー ({type(exc).__name__})"
+        ) from exc
+    if check.status_code != 200:
+        raise CollectError(
+            f"認証Cookie確認失敗 (HTTP {check.status_code})"
+        )
+    check_text = BeautifulSoup(check.text, "html.parser").get_text(" ", strip=True)
+    if any(term in check_text for term in (
+        "ログインIDまたはパスワードが正しくありません",
+        "ログインできませんでした",
+    )):
+        raise CollectError("netkeiba認証エラーをトップページで検出")
+
     log(
-        "login: submitted current official form; "
-        f"HTTP {response.status_code}; final_host={response.url.split("/", 3)[2]}; "
-        f"login_form_present={login_form_present}; cookie_names={cookie_names}"
+        "login: account POST accepted; nkauth cookie issued; "
+        "main-host session established. Premium endpoint access is checked "
+        "by the material collection gate."
     )
     return session
 def fetch(session: requests.Session, url: str, **kw) -> str:
