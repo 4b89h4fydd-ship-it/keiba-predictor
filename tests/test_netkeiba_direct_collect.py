@@ -923,6 +923,120 @@ class _StubSession:
         return _FakeResp("", url, status=404)
 
 
+class _AnalysisPostSession:
+    def __init__(self, payload, status=200):
+        self.payload = json.dumps(payload, ensure_ascii=False)
+        self.status = status
+        self.cookies = {"nkauth": "fake-cookie"}
+        self.calls = []
+
+    def post(self, url, data=None, timeout=None, headers=None):
+        self.calls.append({
+            "url": url, "data": data, "timeout": timeout,
+            "headers": headers})
+        return _FakeResp(self.payload, url, status=self.status)
+
+
+class AnalysisApiTests(unittest.TestCase):
+    def test_analysis_scores_match_frontend_icons_and_keep_api_rows(self):
+        root = {
+            "freq_horse": [
+                {
+                    "horse_id": "H1", "horse_name": "テストウマ",
+                    "race_count": "3", "total_eval": "A",
+                    "course_score": "6.5", "kyori_score": "4.1",
+                    "blood_score": "6.1", "rotate_score": "2",
+                    "waku_score": "4", "other_score": "0",
+                },
+                {
+                    "horse_id": "H2", "horse_name": "評価欠損",
+                    "race_count": "8", "total_eval": "",
+                },
+            ],
+            "freq_sire": {"H1": {"sire_name": "種牡馬"}},
+            "freq_bms": {"H1": {"bms_name": "母父"}},
+            "freq_trainer": {"H1": {"trainer_name": "調教師"}},
+        }
+        horses, absent, missing = nk.parse_horse_analysis_api(
+            root,
+            {"1": {"name": "テストウマ"},
+             "2": {"name": "評価欠損"},
+             "3": {"name": "初出走"}},
+            {"1": "H1", "2": "H2"},
+        )
+        entry = horses["1"]
+        self.assertEqual(entry["総合評価"], "A")
+        self.assertEqual(entry["コース"]["判定"], "◎")
+        self.assertEqual(entry["距離"]["判定"], "○")
+        self.assertEqual(entry["産駒"]["判定"], "◎")
+        self.assertEqual(entry["ローテ"]["判定"], "△")
+        self.assertEqual(entry["枠順"]["判定"], "△")
+        self.assertNotIn("判定", entry["その他"])
+        self.assertEqual(entry["api"]["freq_sire"]["sire_name"], "種牡馬")
+        self.assertEqual(entry["api"]["freq_bms"]["bms_name"], "母父")
+        self.assertEqual(entry["api"]["freq_trainer"]["trainer_name"],
+                         "調教師")
+        self.assertEqual(entry["api"]["freq_horse"]["course_score"], "6.5")
+        self.assertEqual(absent, {
+            "3": "AplFreqSumに当該馬の評価行なし（初出走表示）"})
+        self.assertEqual(missing, ["2"])
+
+    def test_analysis_api_uses_circuit_endpoint_and_json_post(self):
+        race_id = "202605050912"
+        root = {"freq_horse": []}
+        session = _AnalysisPostSession({
+            "status": "OK",
+            "data": {f"nkrace_freq_sum::{race_id}": root},
+        })
+        collector = nk.DayCollector(
+            session, "2026-11-30", Path("/tmp"), 0.0,
+            nk.ALL_MATERIALS)
+        self.assertEqual(
+            collector._analysis_api_payload(race_id, "jra"), root)
+        call = session.calls[0]
+        self.assertEqual(
+            call["url"], "https://race.sp.netkeiba.com/race_api/")
+        self.assertEqual(call["data"], {
+            "input": "UTF-8", "output": "json",
+            "class": "AplFreqSum", "method": "get",
+            "compress": "0", "race_id": race_id})
+        self.assertIn("XMLHttpRequest", call["headers"]["X-Requested-With"])
+
+    def test_collection_saves_api_rows_and_records_unscored_horse(self):
+        race_id = "202605050912"
+        root = {
+            "freq_horse": [
+                {"horse_id": "H1", "horse_name": "テストウマ",
+                 "race_count": "3", "total_eval": "B",
+                 "course_score": "5.2"},
+                {"horse_id": "H2", "horse_name": "評価欠損",
+                 "race_count": "8", "total_eval": ""},
+            ],
+        }
+        session = _AnalysisPostSession({
+            "status": "OK",
+            "data": {f"nkrace_freq_sum::{race_id}": root},
+        })
+        collector = nk.DayCollector(
+            session, "2026-11-30", Path("/tmp"), 0.0,
+            nk.ALL_MATERIALS)
+        collector.horse_ids[race_id] = {"1": "H1", "2": "H2"}
+        collector._collect_analysis(
+            race_id, "jra", "jra-2026-11-30-東京-12",
+            {"1": {"name": "テストウマ"},
+             "2": {"name": "評価欠損"}})
+
+        saved = collector.store["jra"]["analysis"][race_id]
+        self.assertEqual(saved["source"],
+                         "netkeiba race_api AplFreqSum")
+        self.assertEqual(saved["horses"]["1"]["総合評価"], "B")
+        self.assertEqual(saved["horses"]["1"]["コース"]["判定"], "○")
+        self.assertEqual(saved["horses"]["1"]["api"]["freq_horse"],
+                         root["freq_horse"][0])
+        self.assertEqual(len(collector.failures), 1)
+        self.assertIn("馬番: 2", collector.failures[0]["reason"])
+
+
 class Run3FixTests(unittest.TestCase):
     def test_parse_jsonp_bare_parens(self):
         payload = nk.parse_jsonp('({"status": "OK", "data": {}})')
