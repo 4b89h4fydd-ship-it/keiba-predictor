@@ -260,8 +260,13 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
     # carry netkeibaRaceId themselves, which is the fallback for
     # every race (and the only source on dates whose collection
     # has no course-analysis-targets file).
+    # the collection lane writes the targets file at the date level
+    # (nk_forward/<date>/), one above the per-circuit materials dir
     targets_path = os.path.join(materials_dir,
                                 'course-analysis-targets.json')
+    if not os.path.exists(targets_path):
+        targets_path = os.path.join(os.path.dirname(
+            os.path.normpath(materials_dir)), 'course-analysis-targets.json')
     rid2net = {}
     if os.path.exists(targets_path):
         targets = _load(targets_path)

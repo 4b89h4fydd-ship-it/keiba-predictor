@@ -235,8 +235,13 @@ def build_records(day, materials_dir, packs_dir):
     pro = _load(pro_path) if os.path.exists(pro_path) else {}
     ha_path = os.path.join(materials_dir, 'horse-analysis.json')
     ha = _load(ha_path)['races'] if os.path.exists(ha_path) else {}
+    # the collection lane writes the targets file at the date level
+    # (nk_forward/<date>/), one above the per-circuit materials dir
     targets_path = os.path.join(materials_dir,
                                 'course-analysis-targets.json')
+    if not os.path.exists(targets_path):
+        targets_path = os.path.join(os.path.dirname(
+            os.path.normpath(materials_dir)), 'course-analysis-targets.json')
     rid2net = {}
     if os.path.exists(targets_path):
         targets = _load(targets_path)
