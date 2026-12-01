@@ -3504,29 +3504,42 @@ class DayCollector:
             "note": "netkeiba_direct_collect"})
         log(f"{aq_id} ({race_id}): entries {len(roster)} horses")
 
-        if "speed" in self.materials:
-            self._collect_speed(race_id, circuit, aq_id)
-        if "newspaper" in self.materials:
-            self._collect_newspaper(race_id, circuit, aq_id, html,
-                                    roster)
-        if "pace" in self.materials:
-            self._collect_pace(race_id, circuit, aq_id, roster, html)
-        if "pro" in self.materials:
-            self._collect_pro(race_id, circuit, aq_id, roster)
-        if "course" in self.materials:
-            self._collect_course(race_id, circuit, aq_id, track, meta)
-        if "odds" in self.materials:
-            self._collect_odds(race_id, circuit, aq_id, html)
-        if circuit == "jra" and "judgements" in self.materials:
-            self._collect_judgements(race_id, aq_id)
-        if circuit == "jra" and "comments" in self.materials:
-            self._collect_comments(race_id, aq_id, roster)
-        if "analysis" in self.materials:
-            self._collect_analysis(race_id, circuit, aq_id, roster)
-        if "details" in self.materials or \
-                "profiles" in self.materials:
-            self._collect_horse_pages(race_id, circuit, aq_id,
-                                      roster, meta, html)
+        phases = [
+            ("speed", lambda: self._collect_speed(race_id, circuit, aq_id)),
+            ("newspaper", lambda: self._collect_newspaper(
+                race_id, circuit, aq_id, html, roster)),
+            ("pace", lambda: self._collect_pace(
+                race_id, circuit, aq_id, roster, html)),
+            ("pro", lambda: self._collect_pro(
+                race_id, circuit, aq_id, roster)),
+            ("course", lambda: self._collect_course(
+                race_id, circuit, aq_id, track, meta)),
+            ("odds", lambda: self._collect_odds(
+                race_id, circuit, aq_id, html)),
+            ("judgements", lambda: self._collect_judgements(
+                race_id, aq_id)),
+            ("comments", lambda: self._collect_comments(
+                race_id, aq_id, roster)),
+            ("analysis", lambda: self._collect_analysis(
+                race_id, circuit, aq_id, roster)),
+            ("horse-pages", lambda: self._collect_horse_pages(
+                race_id, circuit, aq_id, roster, meta, html)),
+        ]
+        enabled = set(self.materials)
+        for phase, action in phases:
+            if phase == "judgements" or phase == "comments":
+                if circuit != "jra" or phase not in enabled:
+                    continue
+            elif phase == "horse-pages":
+                if not ({"details", "profiles"} & enabled):
+                    continue
+            elif phase not in enabled:
+                continue
+            phase_started = time.monotonic()
+            log(f"PHASE START {aq_id}: {phase}")
+            action()
+            log(f"PHASE END {aq_id}: {phase} "
+                f"{time.monotonic() - phase_started:.1f}s")
         self.write_parts(circuit, track)
         self.write_finals(circuit)
 
@@ -5260,7 +5273,10 @@ def resolve_targets(session, args) -> list[tuple[str, str]]:
     circuits = [c.strip() for c in args.circuits.split(",")
                 if c.strip() in ("jra", "nar")]
     for circuit in circuits:
-        for rid in race_list_for_date(session, args.date, circuit):
+        log(f"TARGET SCAN START: {circuit} {date}")
+        found = race_list_for_date(session, args.date, circuit)
+        log(f"TARGET SCAN END: {circuit} races={len(found)}")
+        for rid in found:
             out.append((rid, circuit))
     return out
 
