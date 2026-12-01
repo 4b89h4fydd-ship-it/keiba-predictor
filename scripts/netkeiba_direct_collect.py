@@ -363,50 +363,19 @@ def login() -> requests.Session:
                 "markers": post_submit_markers,
             }, ensure_ascii=False))
 
-            page.goto(
-                "https://www.netkeiba.com/",
-                wait_until="domcontentloaded",
-                timeout=60000,
-            )
-            body = page.locator("body").inner_text(timeout=20000)
-            logout_link = page.locator(
-                'a[href*="logout"], a:has-text("ログアウト")'
-            ).count() > 0
-            logged_in = (
-                logout_link
-                or "ログアウト" in body
-                or "マイページ" in body
-            )
-            login_form_still_visible = page.locator(
-                'input[name="login_id"]'
-            ).count() > 0
-            if not logged_in or login_form_still_visible:
-                # 認証情報・Cookie・ページ本文は出さず、失敗原因の判別に
-                # 必要な画面状態だけを記録する。
-                title = page.title()[:120]
-                current_url = page.url.split("?", 1)[0]
-                body_lower = body.lower()
-                markers = {
-                    "login_text": ("ログイン" in body),
-                    "password_error": any(x in body for x in
-                        ("パスワードが正しく", "ログインできません", "認証に失敗")),
-                    "captcha": any(x in body_lower for x in
-                        ("captcha", "recaptcha", "robot")),
-                    "two_factor": any(x in body for x in
-                        ("認証コード", "確認コード", "二段階認証")),
-                    "logout_text": ("ログアウト" in body),
-                    "mypage_text": ("マイページ" in body),
-                }
-                log("login diagnostic: "
-                    + json.dumps({
-                        "url": current_url,
-                        "title": title,
-                        "login_form": login_form_still_visible,
-                        "markers": markers,
-                    }, ensure_ascii=False))
+            # netkeibaの公開トップページは未ログインでも「ログイン」
+            # のリンクを表示し、ログイン後も共通ヘッダーの文言が変わる
+            # ことがある。ログアウト/マイページ文字列だけで認証を
+            # 判定すると誤検知するため、送信直後の認証フォームと
+            # 明示的な認証エラーを確認し、最終的な有料データ取得可否は
+            # 下段の材料取得・充足率ゲートで判定する。
+            auth_error = any(post_submit_markers[key] for key in (
+                "password_error", "captcha", "two_factor"
+            ))
+            if post_submit_form or auth_error:
                 browser.close()
                 raise CollectError(
-                    "Chromiumログイン確認失敗（画面状態の診断ログを参照）"
+                    "Chromiumログイン画面が残存、または認証エラーを検出"
                 )
 
             # Cookie値は出力せず、同じCookie jarをrequestsへ安全に移送する。
@@ -435,14 +404,20 @@ def login() -> requests.Session:
             f"ログイン後セッション確認で通信エラー ({type(exc).__name__})"
         ) from exc
     check_html = check.text
-    if check.status_code != 200 or (
-        "logout" not in check_html
-        and "ログアウト" not in check_html
-        and "mypage" not in check_html
-        and "マイページ" not in check_html
-    ):
-        raise CollectError("ChromiumのログインCookieをHTTPセッションへ引き継げない")
-    log("login: OK (headless Chromium session established)")
+    check_soup = BeautifulSoup(check_html, "html.parser")
+    login_form_present = check_soup.select_one(
+        'input[name="login_id"], input[name="pswd"]'
+    ) is not None
+    if (check.status_code != 200
+            or "pid=login" in check.url
+            or login_form_present):
+        raise CollectError(
+            "ChromiumのCookie引き継ぎ後もHTTP側でログイン画面へ誘導された"
+        )
+    log(
+        "login: browser flow and HTTP cookie transfer passed; "
+        "Premium data access remains subject to collection coverage gate"
+    )
     return session
 
 
