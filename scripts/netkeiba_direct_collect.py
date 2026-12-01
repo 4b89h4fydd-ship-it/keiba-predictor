@@ -279,147 +279,89 @@ def to_float(value):
 # ------------------------------------------------------------------
 
 def login() -> requests.Session:
-    """Headless Chromium で netkeiba にログインし、Cookie を HTTP セッションへ渡す。
+    """Authenticate with netkeiba's form POST and retain the server-issued session cookies.
 
-    Safari や手動ログインは不要。GitHub Actions Secrets の認証情報を
-    Playwright の隔離ブラウザへ渡し、ログイン後のCookieだけをrequestsへ
-    移す。認証情報・Cookie・ページHTMLはログへ出さない。
+    The account endpoint is the supported login flow; do not infer success
+    from disappearance of a browser form or a public homepage response.
     """
-    login_id = os.environ.get("NETKEIBA_ID", "")
+    login_id = os.environ.get("NETKEIBA_ID", "").strip()
     password = os.environ.get("NETKEIBA_PASSWORD", "")
     if not login_id or not password:
         raise CollectError("NETKEIBA_ID / NETKEIBA_PASSWORD が未設定")
 
-    try:
-        from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
-        from playwright.sync_api import sync_playwright
-    except ImportError as exc:
-        raise CollectError(
-            "Playwright未導入。workflowのブラウザ依存関係を確認") from exc
-
     session = requests.Session()
-    session.headers.update({"User-Agent": UA})
-
+    session.headers.update({
+        "User-Agent": UA,
+        "Referer": "https://regist.netkeiba.com/?pid=login",
+        "Origin": "https://regist.netkeiba.com",
+        "Content-Type": "application/x-www-form-urlencoded",
+    })
+    endpoint = "https://regist.netkeiba.com/account/"
+    payload = {
+        "pid": "login",
+        "action": "auth",
+        "login_id": login_id,
+        "pswd": password,
+        "return_url2": "",
+        "mem_tp": "",
+    }
     try:
-        with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True, args=["--no-sandbox"])
-            context = browser.new_context(
-                locale="ja-JP",
-                user_agent=UA,
-                viewport={"width": 1280, "height": 900},
-            )
-            page = context.new_page()
-            page.goto(
-                "https://regist.netkeiba.com/?pid=login",
-                wait_until="domcontentloaded",
-                timeout=60000,
-            )
-            login_field = page.locator('input[name="login_id"]').first
-            password_field = page.locator('input[name="pswd"]').first
-            login_field.wait_for(state="visible", timeout=30000)
-            login_field.fill(login_id)
-            password_field.fill(password)
-
-            # netkeiba's current public login form uses an image submit
-            # control (input[type=image]), not a button or input[type=submit].
-            # Prefer clicking that actual control so the form's intended
-            # submit behavior is used; retain Enter only as a fallback.
-            submit = page.locator(
-                'form input[type="image"][alt*="ログイン"], '
-                'form button[type="submit"], form input[type="submit"]'
-            ).first
-            if submit.count():
-                with page.expect_navigation(
-                    wait_until="domcontentloaded", timeout=30000
-                ):
-                    submit.click(timeout=15000)
-            else:
-                with page.expect_navigation(
-                    wait_until="domcontentloaded", timeout=30000
-                ):
-                    password_field.press("Enter")
-
-            # First inspect the immediate post-submit page. Navigating away
-            # before checking it can hide login errors or a changed login flow.
-            post_submit_url = page.url.split("?", 1)[0]
-            post_submit_title = page.title()[:120]
-            post_submit_body = page.locator("body").inner_text(timeout=20000)
-            post_submit_form = page.locator(
-                'input[name="login_id"], input[name="pswd"]'
-            ).count() > 0
-            post_submit_markers = {
-                "login_text": ("ログイン" in post_submit_body),
-                "password_error": any(x in post_submit_body for x in
-                    ("パスワードが正しく", "ログインできません", "認証に失敗")),
-                "captcha": any(x in post_submit_body.lower() for x in
-                    ("captcha", "recaptcha", "robot")),
-                "two_factor": any(x in post_submit_body for
-                    x in ("認証コード", "確認コード", "二段階認証")),
-            }
-            log("post-submit diagnostic: " + json.dumps({
-                "url": post_submit_url,
-                "title": post_submit_title,
-                "login_form": post_submit_form,
-                "markers": post_submit_markers,
-            }, ensure_ascii=False))
-
-            # netkeibaの公開トップページは未ログインでも「ログイン」
-            # のリンクを表示し、ログイン後も共通ヘッダーの文言が変わる
-            # ことがある。ログアウト/マイページ文字列だけで認証を
-            # 判定すると誤検知するため、送信直後の認証フォームと
-            # 明示的な認証エラーを確認し、最終的な有料データ取得可否は
-            # 下段の材料取得・充足率ゲートで判定する。
-            auth_error = any(post_submit_markers[key] for key in (
-                "password_error", "captcha", "two_factor"
-            ))
-            if post_submit_form or auth_error:
-                browser.close()
-                raise CollectError(
-                    "Chromiumログイン画面が残存、または認証エラーを検出"
-                )
-
-            # Cookie値は出力せず、同じCookie jarをrequestsへ安全に移送する。
-            for item in context.cookies():
-                session.cookies.set(
-                    item["name"],
-                    item["value"],
-                    domain=item.get("domain"),
-                    path=item.get("path", "/"),
-                    secure=item.get("secure", False),
-                    expires=item.get("expires"),
-                )
-            browser.close()
-    except CollectError:
-        raise
-    except Exception as exc:
+        response = session.post(
+            endpoint, data=payload, allow_redirects=True, timeout=45
+        )
+    except requests.RequestException as exc:
         raise CollectError(
-            f"Chromiumログイン処理で失敗 ({type(exc).__name__})"
+            f"netkeiba認証POSTで通信エラー ({type(exc).__name__})"
         ) from exc
+    finally:
+        payload.clear()
+        password = ""
 
-    # HTTP側にも認証状態が渡ったことを確認する。本文・Cookieは出力しない。
+    # netkeiba's authenticated session is represented by nkauth.
+    # Never log cookie values or credentials.
+    auth_cookie = session.cookies.get("nkauth")
+    final_url = response.url.lower()
+    body = response.text
+    soup = BeautifulSoup(body, "html.parser")
+    login_form_present = soup.select_one(
+        'input[name="login_id"], input[name="pswd"]'
+    ) is not None
+    explicit_error = any(term in soup.get_text(" ", strip=True) for term in (
+        "ログインIDまたはパスワードが正しくありません",
+        "ログインできませんでした",
+        "認証に失敗しました",
+        "パスワードが正しくありません",
+    ))
+    if response.status_code >= 400 or not auth_cookie or explicit_error:
+        raise CollectError(
+            "netkeiba認証失敗: nkauth Cookie未発行、HTTPエラー、"
+            "または認証エラーを検出"
+        )
+
+    # Establish and verify the authenticated session on the main host.
     try:
         check = session.get("https://www.netkeiba.com/", timeout=30)
     except requests.RequestException as exc:
         raise CollectError(
-            f"ログイン後セッション確認で通信エラー ({type(exc).__name__})"
+            f"認証Cookie確認で通信エラー ({type(exc).__name__})"
         ) from exc
-    check_html = check.text
-    check_soup = BeautifulSoup(check_html, "html.parser")
-    login_form_present = check_soup.select_one(
-        'input[name="login_id"], input[name="pswd"]'
-    ) is not None
-    if (check.status_code != 200
-            or "pid=login" in check.url
-            or login_form_present):
+    if check.status_code != 200:
         raise CollectError(
-            "ChromiumのCookie引き継ぎ後もHTTP側でログイン画面へ誘導された"
+            f"認証Cookie確認失敗 (HTTP {check.status_code})"
         )
+    check_text = BeautifulSoup(check.text, "html.parser").get_text(" ", strip=True)
+    if any(term in check_text for term in (
+        "ログインIDまたはパスワードが正しくありません",
+        "ログインできませんでした",
+    )):
+        raise CollectError("netkeiba認証エラーをトップページで検出")
+
     log(
-        "login: browser flow and HTTP cookie transfer passed; "
-        "Premium data access remains subject to collection coverage gate"
+        "login: account POST accepted; nkauth cookie issued; "
+        "main-host session established. Premium endpoint access is checked "
+        "by the material collection gate."
     )
     return session
-
 
 def fetch(session: requests.Session, url: str, **kw) -> str:
     """GET して本文だけを返す（fetch_full の薄いラッパ）。"""
