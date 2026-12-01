@@ -106,6 +106,21 @@ jobs:
               continue
             fi
             jq --arg d "$d" '{date: $d, races: (.races // []), details: []}' "$DAY" > "persisted-facts-$d.json"
+            # Odds-free lane records (2026-12-01): nothing built them
+            # automatically, so a date with collected materials still
+            # published nothing. Build them here from the date's
+            # netkeiba materials and committed packs (pre-off, no
+            # results / odds), for this run's publish.
+            MAT="rewrite/data/nk_forward/$d"
+            for c in nar jra; do
+              if [ -d "$MAT/$c" ] && ls arvexq/ui/static/api-static/race/$c-$d-*.json >/dev/null 2>&1; then
+                python3 scripts/arvexq_oddsfree_${c}_build.py --date "$d" \
+                  --materials-dir "$MAT/$c" \
+                  --packs-dir arvexq/ui/static/api-static/race \
+                  --out "rewrite/data/oddsfree_$c/$d.json" 2>&1 | tee -a publish-run.log \
+                  || echo "WARN odds-free $c records for $d not built" | tee -a publish-run.log
+              fi
+            done
             python3 scripts/arvexq_rewrite_publish.py \
               --date "$d" --local-input \
               --local-day-file "persisted-facts-$d.json" \
