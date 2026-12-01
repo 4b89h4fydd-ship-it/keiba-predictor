@@ -4389,7 +4389,10 @@ class DayCollector:
         if dam_id:
             offspring = self._get_db("mare", dam_id, parse_db_mare)
             if offspring:
-                for off in offspring:
+                # 産駒全件を辿ると1頭あたり数十〜数百ページに
+                # 膨張するため、血統の補助情報は最大12頭に制限。
+                # 本馬の血統・全過去走は従来どおり全件取得する。
+                for off in offspring[:12]:
                     sid = off.get("id")
                     if not sid or sid == hid:
                         continue
@@ -4442,7 +4445,9 @@ class DayCollector:
                 for dam in dams:
                     offspring = self.db_cache.get(
                         ("mare", dam)) or []
-                    for off in offspring:
+                    # 兄弟情報の深掘りは最大12頭。全産駒を
+                    # 取得してActionsを長時間占有するのを防ぐ。
+                    for off in offspring[:12]:
                         sid = (off or {}).get("id")
                         if not sid:
                             continue
