@@ -231,6 +231,34 @@ class PersonsSireFallbackTests(TestCase):
         self.assertEqual(pedigree["sireCourse"], {
             "starts": 200, "wins": 30, "top3": 60, "winRate": 0.15})
 
+    def test_live_course_person_row_layout_joins_trainer(self):
+        course = {NK_ID: {"得意な調教師": {"行": [[
+            "1", "-- ◎ ◯ ▲ △ ☆", "調教師甲",
+            2, 3, 4, 5, 14, "14%", "36%", "64%", "100%",
+            "80%", "アアア"]]}}}
+        entries = {"races": {NK_ID: {"horses": {
+            "1": {"name": "アアア", "trainer": "別名調教師"}}}}}
+        payload = build_materials(
+            DATE, SPEED, course, TARGETS, race_entries=entries)
+        horse = payload["races"][RACE_ID]["horses"]["1"]
+        self.assertEqual(horse["coursePersons"]["trainer"], {
+            "name": "調教師甲", "starts": 14, "wins": 2, "top3": 9,
+            "winRate": round(2 / 14, 4)})
+        self.assertEqual(payload["fieldCoverage"]["courseTrainer"], 1)
+
+    def test_analysis_api_sire_counts_fill_missing_course_record(self):
+        horse_analysis = {"races": {NK_ID: {"horses": {
+            "1": {"api": {"freq_sire": {
+                "sire_name": "種牡馬API",
+                "win_val": "1-1-0-4"}}}}}}}
+        payload = _build(horse_analysis=horse_analysis)
+        pedigree = payload["races"][RACE_ID]["horses"]["1"]["pedigree"]
+        self.assertEqual(pedigree["sire"], "種牡馬API")
+        self.assertEqual(pedigree["sireCourse"], {
+            "starts": 6, "wins": 1, "top3": 2,
+            "winRate": round(1 / 6, 4)})
+        self.assertEqual(payload["fieldCoverage"]["sireCourse"], 1)
+
 
 class ZeroCoverageTests(TestCase):
     def test_zero_fields_are_named_and_nonzero_are_not(self):

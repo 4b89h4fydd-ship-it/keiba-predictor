@@ -541,21 +541,64 @@ def _person_table_index(course_entry, table_key) -> dict:
     if not isinstance(table, dict):
         return out
     for row in table.get("行") or []:
-        if not isinstance(row, (list, tuple)) or len(row) < 6:
+        if not isinstance(row, (list, tuple)):
             continue
-        name = row[0]
+        # Current race-page rows include rank and selection cells
+        # before the person name; older flattened rows start with
+        # the name itself.
+        live_layout = (len(row) >= 8
+                       and _int_cell(row[0]) is not None
+                       and _int_cell(row[3]) is not None)
+        name_idx, first_idx = ((2, 3) if live_layout else (0, 1))
+        second_idx, third_idx = first_idx + 1, first_idx + 2
+        starts_idx = first_idx + 4 if live_layout else 5
+        if len(row) <= starts_idx:
+            continue
+        name = row[name_idx]
         if not isinstance(name, str) or not name:
             continue
-        first = _int_cell(row[1])
-        second = _int_cell(row[2])
-        third = _int_cell(row[3])
-        starts = _int_cell(row[5])
+        first = _int_cell(row[first_idx])
+        second = _int_cell(row[second_idx])
+        third = _int_cell(row[third_idx])
+        starts = _int_cell(row[starts_idx])
         if first is None or starts is None or starts <= 0:
             continue
         out[name] = {"name": name, "starts": starts,
                      "wins": first,
                      "top3": first + (second or 0) + (third or 0),
                      "winRate": round(first / starts, 4)}
+    return out
+
+
+def _person_horse_table_index(course_entry, table_key) -> dict:
+    """{entered horse name: person course record} from live
+    course-analysis rows, whose final cell is the horse name."""
+    out: dict = {}
+    if not isinstance(course_entry, dict):
+        return out
+    table = course_entry.get(table_key)
+    if not isinstance(table, dict):
+        return out
+    for row in table.get("行") or []:
+        if not isinstance(row, (list, tuple)) or len(row) < 14:
+            continue
+        if _int_cell(row[0]) is None or _int_cell(row[3]) is None:
+            continue
+        name = row[2]
+        horse_name = row[-1]
+        if not isinstance(name, str) or not name \
+                or not isinstance(horse_name, str) or not horse_name:
+            continue
+        first = _int_cell(row[3])
+        second = _int_cell(row[4])
+        third = _int_cell(row[5])
+        starts = _int_cell(row[7])
+        if first is None or starts is None or starts <= 0:
+            continue
+        out[horse_name] = {
+            "name": name, "starts": starts, "wins": first,
+            "top3": first + (second or 0) + (third or 0),
+            "winRate": round(first / starts, 4)}
     return out
 
 
@@ -1025,6 +1068,43 @@ def _persons_sire_index(course_persons) -> dict:
     return out
 
 
+def _analysis_sire_index(analysis_races) -> dict:
+    """{(race id, horse number): sire and course counts} from the
+    AplFreqSum sire rows. win_val is the source's 1st-2nd-3rd-other
+    count tuple; malformed or empty tuples are not repaired."""
+    out: dict = {}
+    if not isinstance(analysis_races, dict):
+        return out
+    for race_id, entry in analysis_races.items():
+        horses = (entry.get("horses")
+                  if isinstance(entry, dict) else None)
+        if not isinstance(horses, dict):
+            continue
+        for number, horse in horses.items():
+            api = horse.get("api") if isinstance(horse, dict) else None
+            sire = api.get("freq_sire") \
+                if isinstance(api, dict) else None
+            if not isinstance(sire, dict):
+                continue
+            match = re.fullmatch(
+                r"\s*(\d+)\s*-\s*(\d+)\s*-\s*(\d+)\s*-\s*(\d+)\s*",
+                str(sire.get("win_val") or ""))
+            if match is None:
+                continue
+            first, second, third, other = (
+                int(value) for value in match.groups())
+            starts = first + second + third + other
+            if starts <= 0:
+                continue
+            out[(str(race_id), str(number))] = {
+                "sire": sire.get("sire_name"),
+                "sireCourse": {
+                    "starts": starts, "wins": first,
+                    "top3": first + second + third,
+                    "winRate": round(first / starts, 4)}}
+    return out
+
+
 # ------------------------------------------------------------------
 # Derived-speed coverage (v6)
 # ------------------------------------------------------------------
@@ -1103,6 +1183,13 @@ def _pro_index_races(payload) -> dict:
                 cell[key] = {str(n): _num(v)
                              for n, v in values.items()
                              if _num(v) is not None}
+        publication = entry.get("publication")
+        if isinstance(publication, dict):
+            cell["publication"] = {
+                key: value for key, value in publication.items()
+                if key in ("maria", "baba")
+                and value in ("published", "unpublished",
+                              "collection_failed")}
         if cell:
             out[str(race_id)] = cell
     return out
@@ -1112,7 +1199,8 @@ def _classify_zero_coverage(zero_fields, *, jra_present,
                             odds_snapshots, stable_unpublished_only,
                             pace_supplied=True,
                             geometry_supplied=True,
-                            pro_index_supplied=True):
+                            pro_index_supplied=True,
+                            pro_unpublished_fields=()):
     explained: dict = {}
     unexplained: list = []
     for field in zero_fields:
@@ -1133,6 +1221,14 @@ def _classify_zero_coverage(zero_fields, *, jra_present,
             reason = ("no pro-index file supplied to this build "
                       "(the Maria / track-aptitude indices ride "
                       "the pro-forecast opinion pages)")
+        elif field == "mariaIndex" \
+                and "maria" in pro_unpublished_fields:
+            reason = ("all target races explicitly recorded the "
+                      "Maria opinion as unpublished")
+        elif field == "babaIndex" \
+                and "baba" in pro_unpublished_fields:
+            reason = ("all target races explicitly recorded the "
+                      "track-aptitude opinion as unpublished")
         elif field == "firstCorner" and not geometry_supplied:
             # The first-corner distances ride the standing
             # course-geometry records; a build given no
@@ -1232,6 +1328,7 @@ def build(date: str, speed_index: dict, course_analysis: dict,
     analysis_races = (horse_analysis.get("races")
                       if isinstance(horse_analysis, dict)
                       else None) or {}
+    analysis_sires = _analysis_sire_index(analysis_races)
     persons_sires = _persons_sire_index(course_persons)
     persons_jockeys = _persons_kind_index(
         course_persons, course_analysis, "jockeys")
@@ -1327,6 +1424,9 @@ def build(date: str, speed_index: dict, course_analysis: dict,
                 if not isinstance(entry_e, dict):
                     continue
                 persons_by_number[str(key)] = {
+                    "name": (entry_e.get("name")
+                             if isinstance(entry_e.get("name"), str)
+                             else None),
                     "jockey": _person_name(entry_e.get("jockey")),
                     "trainer": _person_name(
                         entry_e.get("trainer"),
@@ -1508,6 +1608,28 @@ def build(date: str, speed_index: dict, course_analysis: dict,
                     "damSire": None,
                     "sireCourse": record["sireCourse"],
                     "siblings": None}
+        # AplFreqSum also carries the sire's condition-specific
+        # finish counts. Use these only when the full course table
+        # and course-persons rows did not supply a record.
+        for key, horse in horses.items():
+            record = analysis_sires.get((nk_id, key))
+            if record is None:
+                continue
+            pedigree = horse.get("pedigree")
+            if isinstance(pedigree, dict):
+                if pedigree.get("sireCourse") is not None:
+                    continue
+                pedigree = dict(pedigree)
+                pedigree["sireCourse"] = record["sireCourse"]
+                if not pedigree.get("sire") and record.get("sire"):
+                    pedigree["sire"] = record["sire"]
+                horse["pedigree"] = pedigree
+            else:
+                horse["pedigree"] = {
+                    "sire": record.get("sire"), "dam": None,
+                    "damSire": None,
+                    "sireCourse": record["sireCourse"],
+                    "siblings": None}
         # --- 2026-11-19: course persons — this race's jockey /
         # trainer and their records at today's course, carried
         # verbatim for the adapter's course-persons trial terms.
@@ -1527,6 +1649,10 @@ def build(date: str, speed_index: dict, course_analysis: dict,
         # at this course and the horse carries none.
         jockey_table = _person_table_index(course, "得意な騎手")
         trainer_table = _person_table_index(course, "得意な調教師")
+        jockey_horse_table = _person_horse_table_index(
+            course, "得意な騎手")
+        trainer_horse_table = _person_horse_table_index(
+            course, "得意な調教師")
         for key, horse in horses.items():
             block: dict = {}
             jockey = persons_jockeys.get((nk_id, key))
@@ -1541,9 +1667,19 @@ def build(date: str, speed_index: dict, course_analysis: dict,
                 record = jockey_table.get(entry_names["jockey"])
                 if record is not None:
                     block["jockey"] = record
+            if "jockey" not in block:
+                horse_name = names.get(key) or entry_names.get("name")
+                record = jockey_horse_table.get(horse_name)
+                if record is not None:
+                    block["jockey"] = record
             if "trainer" not in block \
                     and entry_names.get("trainer") is not None:
                 record = trainer_table.get(entry_names["trainer"])
+                if record is not None:
+                    block["trainer"] = record
+            if "trainer" not in block:
+                horse_name = names.get(key) or entry_names.get("name")
+                record = trainer_horse_table.get(horse_name)
                 if record is not None:
                     block["trainer"] = record
             if block:
@@ -1673,6 +1809,14 @@ def build(date: str, speed_index: dict, course_analysis: dict,
     # on-the-record "uncollected", never a silent zero.
     zero_coverage = [field for field, count in coverage.items()
                      if field != "horses" and count == 0]
+    pro_unpublished_fields = set()
+    if target_rows:
+        for key in ("maria", "baba"):
+            if all((pro_races.get(str(target.get(
+                    "netkeiba_race_id") or "")) or {})
+                   .get("publication", {}).get(key) == "unpublished"
+                   for target in target_rows):
+                pro_unpublished_fields.add(key)
     explained, unexplained = _classify_zero_coverage(
         zero_coverage,
         jra_present=any(str(rid).startswith("jra-") for rid in races)
@@ -1685,7 +1829,133 @@ def build(date: str, speed_index: dict, course_analysis: dict,
             for e in stable_races.values()),
         pace_supplied=bool(pace_races),
         geometry_supplied=course_geometry is not None,
-        pro_index_supplied=bool(pro_races))
+        pro_index_supplied=pro_index is not None,
+        pro_unpublished_fields=pro_unpublished_fields)
+
+    # Keep every zero in zeroCoverage; promote it to "explained"
+    # only when the collected files themselves establish the absence.
+    def explain_if(field, condition, reason):
+        if condition and field in unexplained:
+            explained[field] = reason
+            unexplained.remove(field)
+
+    def all_targets(predicate):
+        return bool(target_rows) and all(
+            predicate(str(target.get("netkeiba_race_id") or ""),
+                      target)
+            for target in target_rows)
+
+    explain_if(
+        "styleClass",
+        all_targets(lambda rid, _target: (
+            isinstance(pace_races.get(rid), dict)
+            and isinstance(pace_races[rid].get("horses_extra"), dict)
+            and bool(pace_races[rid]["horses_extra"])
+            and all(not (row or {}).get("style_class")
+                    for row in pace_races[rid]["horses_extra"].values()))),
+        "the collected pace pages returned no per-horse style labels; "
+        "nulls are preserved in pace-forecast.json")
+    explain_if(
+        "stretch",
+        all_targets(lambda rid, _target: (
+            isinstance(pace_races.get(rid), dict)
+            and isinstance(pace_races[rid].get("horses_extra"), dict)
+            and bool(pace_races[rid]["horses_extra"])
+            and all(_num((row or {}).get("stretch")) is None
+                    for row in pace_races[rid]["horses_extra"].values()))),
+        "the collected pace pages returned no per-horse stretch ratings; "
+        "nulls are preserved in pace-forecast.json")
+    explain_if(
+        "firstCorner",
+        bool(target_rows) and course_geometry is not None
+        and all(
+            (str(target.get("track") or ""),
+             str(target.get("surface") or ""),
+             _int_cell(target.get("distance")))
+            not in geometry_index
+            and target.get("track") and target.get("surface")
+            and _int_cell(target.get("distance")) is not None
+            for target in target_rows),
+        "no exact track/surface/distance match exists in the supplied "
+        "course-geometry records")
+    explain_if(
+        "oddsForecast",
+        all_targets(lambda rid, _target: (
+            isinstance(odds_races.get(rid), dict)
+            and any(_num(value) is not None
+                    for horse in odds_races[rid].values()
+                    if isinstance(horse, dict)
+                    for value in horse.values())
+            and not any(_num((horse or {}).get("forecastWin")) is not None
+                        for horse in odds_races[rid].values()))),
+        "collected odds snapshots contain actual odds but no forecastWin "
+        "values for these races")
+    explain_if(
+        "oddsWpGap",
+        all_targets(lambda rid, _target: (
+            isinstance(odds_races.get(rid), dict)
+            and bool(odds_races[rid])
+            and not any(
+                _num((horse or {}).get(cell)) is not None
+                for horse in odds_races[rid].values()
+                for cell in ("placeLow", "placeHigh")))),
+        "collected odds snapshots contain no place-odds cells")
+    no_collected_comments = all_targets(lambda rid, _target: (
+        not any(_press_comment(horse)
+                for horse in (press_races.get(rid) or {})
+                .get("horses", {}).values())
+        and (circuit == "nar"
+             or (stable_races.get(rid) or {}).get("published") is False)))
+    if circuit == "nar":
+        comment_reason = ("no newspaper short comments were present; "
+                          "NAR stable comments were not collected")
+    else:
+        comment_reason = ("no newspaper short comments or published "
+                          "stable comments were present in the records")
+    explain_if("commentText", no_collected_comments, comment_reason)
+    explain_if(
+        "stableComment",
+        circuit == "nar" and all_targets(
+            lambda rid, _target: rid not in stable_races),
+        "the stable-comments phase is currently JRA-only; no NAR "
+        "stable-comment records were collected")
+    explain_if(
+        "grade",
+        circuit == "nar" and all_targets(lambda rid, _target: (
+            isinstance(press_races.get(rid), dict)
+            and bool((press_races[rid].get("horses") or {}))
+            and all(_press_grade(horse) is None
+                    for horse in press_races[rid]["horses"].values()))),
+        "the collected NAR newspaper rows contain no training-grade "
+        "values")
+    explain_if(
+        "pressRating",
+        all_targets(lambda rid, _target: (
+            isinstance(press_races.get(rid), dict)
+            and bool((press_races[rid].get("horses") or {}))
+            and all(_press_rating(horse) is None
+                    for horse in press_races[rid]["horses"].values()))),
+        "the collected newspaper rows contain no numeric rating values")
+    explain_if(
+        "nkFormDev",
+        circuit == "nar" and all_targets(
+            lambda rid, _target: rid not in judgement_races),
+        "the nkFormDev collection source is currently JRA-only; no NAR "
+        "judgement record exists")
+    course_rows = (course_analysis.get("races")
+                   if isinstance(course_analysis, dict) else None)
+    if not isinstance(course_rows, dict):
+        course_rows = course_analysis \
+            if isinstance(course_analysis, dict) else {}
+    explain_if(
+        "courseJockey",
+        all_targets(lambda rid, _target: (
+            isinstance(course_rows.get(rid), dict)
+            and not _person_table_index(
+                course_rows[rid], "得意な騎手")
+            and not any(key[0] == rid for key in persons_jockeys))),
+        "no course-level jockey counts were returned; raw AplFreqSum "
+        "jockey records remain preserved in horse-analysis.json")
     return {
         "version": "nk-materials-v14",
         "date": date,

@@ -591,6 +591,10 @@ def _shutuba_meta(soup) -> dict:
     if race_title is not None:
         head_zone.append(clean_text(
             race_title.get_text(" ", strip=True)))
+    race_data = soup.find("div", class_="RaceData01")
+    if race_data is not None:
+        head_zone.append(clean_text(
+            race_data.get_text(" ", strip=True)))
     joined = " ".join(head_zone)
     for venue in ALL_VENUE_NAMES:
         if venue in joined:
@@ -3381,7 +3385,8 @@ def parse_horse_analysis_api(api_root: dict, roster: dict,
             "総合評価": grade,
             "api": {"freq_horse": row},
         }
-        for key in ("freq_sire", "freq_bms", "freq_trainer"):
+        for key in ("freq_sire", "freq_bms", "freq_jockey",
+                    "freq_trainer"):
             child = _analysis_api_subrow(api_root, key, horse_id)
             if child is not None:
                 entry["api"][key] = child
@@ -4065,6 +4070,7 @@ class DayCollector:
         inventory = _href_inventory(
             [html for _u, html in list_pages])
         collected: dict[str, dict] = {}
+        publication: dict[str, str] = {}
         for yosoka_id, key in ((19, "maria"), (20, "baba")):
             values = None
             last_facts = ""
@@ -4139,8 +4145,10 @@ class DayCollector:
                     break
             if values:
                 collected[key] = values
+                publication[key] = "published"
                 continue
             if str(yosoka_id) not in links_by_id and landed_list:
+                publication[key] = "unpublished"
                 # 一覧のどこにも詳細リンクが無く、直接URLも
                 # 一覧に落ちた＝その予想家の見解がまだ出て
                 # いない状態。パース失敗と区別して記録する。
@@ -4157,6 +4165,7 @@ class DayCollector:
                 detail += f" [links: {inventory}]"
             else:
                 detail = f"parse empty: pro {key} [{last_facts}]"
+                publication[key] = "collection_failed"
                 detail += f" [links: {inventory}]"
                 if last_final:
                     detail += f" final={last_final[:150]}"
@@ -4176,10 +4185,10 @@ class DayCollector:
                     pass
             self.fail(circuit, race_id, aq_id, f"pro-{key}",
                       detail[:700])
-        if collected:
-            self.store[circuit]["pro"][race_id] = {
-                "maria": collected.get("maria", {}),
-                "baba": collected.get("baba", {})}
+        self.store[circuit]["pro"][race_id] = {
+            "maria": collected.get("maria", {}),
+            "baba": collected.get("baba", {}),
+            "publication": publication}
 
     def _collect_course(self, race_id, circuit, aq_id, track, meta):
         surface = meta.get("surface")
@@ -4351,6 +4360,31 @@ class DayCollector:
                 f"AplFreqSum API has no race data for {race_id}")
         return root
 
+    @staticmethod
+    def _enrich_roster_persons(roster, horses):
+        """Fill absent shutuba jockey/trainer fields from AplFreqSum."""
+        for number, horse in horses.items():
+            runner = roster.get(str(number))
+            api = horse.get("api") if isinstance(horse, dict) else None
+            if not isinstance(runner, dict) or not isinstance(api, dict):
+                continue
+            for role, key, name_key, id_key in (
+                    ("jockey", "freq_jockey", "jockey_name",
+                     "jockey_id"),
+                    ("trainer", "freq_trainer", "trainer_name",
+                     "trainer_id")):
+                person = api.get(key)
+                if not isinstance(person, dict):
+                    continue
+                name = clean_text(str(person.get(name_key) or ""))
+                if name and not runner.get(role):
+                    runner[role] = name
+                    runner[f"{role}_source"] = (
+                        "netkeiba race_api AplFreqSum")
+                person_id = str(person.get(id_key) or "").strip()
+                if person_id:
+                    runner[f"{role}_id"] = person_id
+
     def _collect_analysis(self, race_id, circuit, aq_id, roster):
         try:
             root = self._analysis_api_payload(race_id, circuit)
@@ -4361,6 +4395,7 @@ class DayCollector:
             self.fail(circuit, race_id, aq_id, "analysis", str(exc))
             return
 
+        self._enrich_roster_persons(roster, horses)
         saved = {
             "source": "netkeiba race_api AplFreqSum",
             "horses": horses,
@@ -4784,6 +4819,9 @@ def _merge_race_entry(material: str, old, new):
             merged = dict(old.get(key) or {})
             merged.update(new.get(key) or {})
             out[key] = merged
+        out["publication"] = {
+            **(old.get("publication") or {}),
+            **(new.get("publication") or {})}
         return out
     if material == "course":
         # レース単位の集計表：今回セクションが取れていれば
@@ -4910,8 +4948,9 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
         _atomic_write(box / "race-entries.json", {
             "date": date,
             "material": "race entries (horse name / jockey / "
-                        "trainer per entered horse, from the "
-                        "shutuba pages)",
+                        "trainer per entered horse, from shutuba "
+                        "pages; missing person names are enriched "
+                        "from AplFreqSum)",
             "source": "netkeiba_direct_collect",
             "races": races})
     if "speed" in self.materials:
@@ -5158,6 +5197,10 @@ def _gate_values(material: str, entry) -> set | None:
                 out.update(str(n) for n in group)
         return out
     if material == "baba":
+        publication = entry.get("publication")
+        if isinstance(publication, dict) \
+                and publication.get("baba") == "unpublished":
+            return None
         return {str(n) for n, v in (entry.get("baba") or {}).items()
                 if _is_num(v)}
     if material == "judgements":

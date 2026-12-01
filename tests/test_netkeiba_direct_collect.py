@@ -182,6 +182,18 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(result["meta"]["surface"], "障害")
         self.assertEqual(result["meta"]["distance"], 2880)
 
+    def test_shutuba_reads_surface_and_distance_from_race_data(self):
+        html = (SHUTUBA_HTML
+                .replace("出馬表 東京 1R ダート1600m",
+                         "出馬表 東京 1R")
+                .replace('<div class="Race_Title">東京 ダ1600m</div>', "")
+                .replace("</body>",
+                         '<div class="RaceData01">12:40発走 / '
+                         'ダ1400m (右) / 馬場:良</div></body>'))
+        result = nk.parse_shutuba(html)
+        self.assertEqual(result["meta"]["surface"], "ダート")
+        self.assertEqual(result["meta"]["distance"], 1400)
+
     def test_banei_race_is_excluded_before_persistence(self):
         with tempfile.TemporaryDirectory() as tmp:
             collector = nk.DayCollector(
@@ -600,6 +612,26 @@ class GateTests(unittest.TestCase):
             self.assertEqual(baba[0]["race"],
                              "jra-2026-11-29-東京-01")
 
+    def test_gate_skips_baba_only_when_explicitly_unpublished(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            collector = make_collector(tmp)
+            collector.store["jra"]["pro"]["202605050801"] = {
+                "maria": {}, "baba": {},
+                "publication": {"maria": "unpublished",
+                                "baba": "unpublished"}}
+            collector.write_finals("jra")
+            failures = nk.run_gate(
+                "2026-11-29", tmp / "2026-11-29", self._targets(),
+                0.90, {"baba"})
+            self.assertFalse(any(
+                failure["material"] == "baba" for failure in failures))
+            saved = json.loads((tmp / "2026-11-29" / "jra"
+                                / "pro-index.json").read_text())
+            self.assertEqual(
+                saved["202605050801"]["publication"]["baba"],
+                "unpublished")
+
     def test_gate_flags_missing_roster(self):
         with tempfile.TemporaryDirectory() as td:
             tmp = Path(td)
@@ -955,6 +987,7 @@ class AnalysisApiTests(unittest.TestCase):
             ],
             "freq_sire": {"H1": {"sire_name": "種牡馬"}},
             "freq_bms": {"H1": {"bms_name": "母父"}},
+            "freq_jockey": {"H1": {"jockey_name": "騎手"}},
             "freq_trainer": {"H1": {"trainer_name": "調教師"}},
         }
         horses, absent, missing = nk.parse_horse_analysis_api(
@@ -976,6 +1009,8 @@ class AnalysisApiTests(unittest.TestCase):
         self.assertEqual(entry["api"]["freq_bms"]["bms_name"], "母父")
         self.assertEqual(entry["api"]["freq_trainer"]["trainer_name"],
                          "調教師")
+        self.assertEqual(entry["api"]["freq_jockey"]["jockey_name"],
+                         "騎手")
         self.assertEqual(entry["api"]["freq_horse"]["course_score"], "6.5")
         self.assertEqual(absent, {
             "3": "AplFreqSumに当該馬の評価行なし（初出走表示）"})
@@ -1012,6 +1047,12 @@ class AnalysisApiTests(unittest.TestCase):
                 {"horse_id": "H2", "horse_name": "評価欠損",
                  "race_count": "8", "total_eval": ""},
             ],
+            "freq_jockey": {
+                "H1": {"jockey_id": "J1", "jockey_name": "騎手名"},
+            },
+            "freq_trainer": {
+                "H1": {"trainer_id": "T1", "trainer_name": "調教師名"},
+            },
         }
         session = _AnalysisPostSession({
             "status": "OK",
@@ -1021,10 +1062,11 @@ class AnalysisApiTests(unittest.TestCase):
             session, "2026-11-30", Path("/tmp"), 0.0,
             nk.ALL_MATERIALS)
         collector.horse_ids[race_id] = {"1": "H1", "2": "H2"}
+        roster = {"1": {"name": "テストウマ"},
+                  "2": {"name": "評価欠損", "jockey": "既存騎手"}}
         collector._collect_analysis(
             race_id, "jra", "jra-2026-11-30-東京-12",
-            {"1": {"name": "テストウマ"},
-             "2": {"name": "評価欠損"}})
+            roster)
 
         saved = collector.store["jra"]["analysis"][race_id]
         self.assertEqual(saved["source"],
@@ -1033,6 +1075,13 @@ class AnalysisApiTests(unittest.TestCase):
         self.assertEqual(saved["horses"]["1"]["コース"]["判定"], "○")
         self.assertEqual(saved["horses"]["1"]["api"]["freq_horse"],
                          root["freq_horse"][0])
+        self.assertEqual(roster["1"]["jockey"], "騎手名")
+        self.assertEqual(roster["1"]["trainer"], "調教師名")
+        self.assertEqual(roster["1"]["jockey_id"], "J1")
+        self.assertEqual(roster["1"]["trainer_id"], "T1")
+        self.assertEqual(roster["1"]["trainer_source"],
+                         "netkeiba race_api AplFreqSum")
+        self.assertEqual(roster["2"]["jockey"], "既存騎手")
         self.assertEqual(len(collector.failures), 1)
         self.assertIn("馬番: 2", collector.failures[0]["reason"])
 
