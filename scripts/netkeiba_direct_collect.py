@@ -3462,6 +3462,12 @@ class DayCollector:
         meta = entries["meta"]
         track = meta.get("track") or track_from_code(race_id, circuit) \
             or f"会場{race_id[4:6]}"
+        # Obihiro banei is explicitly out of scope for ARVEXQ.
+        # Exclude it at the collector boundary, before any horse pages,
+        # materials, targets, or persisted records are created.
+        if str(track).strip().startswith("帯広"):
+            log(f"SKIP_BANEI {race_id}: {track}")
+            return
         aq_id = f"{circuit}-{self.date}-{track}-{race_no:02d}"
         self.venue_of_race[race_id] = (circuit, track)
         # 馬ID（血統・過去走・各馬評価の入口）。保存形式の
