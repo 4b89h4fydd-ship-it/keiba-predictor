@@ -178,11 +178,26 @@ jobs:
             echo "nothing to commit"
           else
             git commit -m "data: nk materials direct collect ${{ steps.target.outputs.date }}"
-            git push
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                echo "::error::collected materials could not be rebased onto main"
+                exit 1
+              fi
+              if git push origin HEAD:main; then
+                echo "collected materials pushed to main"
+                exit 0
+              fi
+              echo "::warning::main advanced during the data push (attempt $attempt/5)"
+              sleep $((attempt * 2))
+            done
+            echo "::error::could not push collected materials after five attempts"
+            exit 1
           fi
 
       - name: Gate verdict
-        if: steps.collect.outcome == 'failure' || steps.build.outcome == 'failure'
+        if: always() && (steps.collect.outcome == 'failure' || steps.build.outcome == 'failure')
         run: |
           echo "::error::netkeiba collect/build failed for ${{ steps.target.outputs.date }} — see the collect log, build output, and collection-failures.json"
           exit 1
