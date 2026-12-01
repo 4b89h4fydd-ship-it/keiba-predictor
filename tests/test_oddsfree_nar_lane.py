@@ -372,3 +372,23 @@ class OldRouteRemovalNarTest(unittest.TestCase):
         self.assertIsNone(new)
         self.assertIn('oddsfree-nar: not publishing', reason)
         self.assertIn('no other forecast route remains', reason)
+
+
+class ServingDropTest(unittest.TestCase):
+    def test_low_coverage_signal_is_dropped_for_the_date(self):
+        recs = {'r1': {'field': [1, 2, 3, 4],
+                       'signals': {str(n): {'press_all': 1.0, 'nk_avg5': 50,
+                                            'course_jockey': (0.2 if n == 1 else None)}
+                                   for n in (1, 2, 3, 4)}}}
+        drop = lane.serving_drop(recs)
+        self.assertIn('course_jockey', drop)  # 25% < 30%
+        self.assertNotIn('press_all', drop)
+        self.assertNotIn('nk_avg5', drop)
+        X, names = lane.build_features(
+            {'signals': recs['r1']['signals'], 'field': [1, 2, 3, 4], 'feat': {}},
+            drop)
+        self.assertNotIn('course_jockey_pct', names)
+        self.assertEqual(len(X[1]), len(names))
+
+    def test_no_day_records_drops_nothing(self):
+        self.assertEqual(lane.serving_drop(None), ())
