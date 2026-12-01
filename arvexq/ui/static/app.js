@@ -1,6 +1,7 @@
 /* ARVEXQ minimal UI.
-   Venue list (JRA / NAR) -> race list -> racecard table, with the
-   pack's おすすめ買い目 under it (added 2026-12-01).
+   Venue list (JRA / NAR) -> race list -> racecard table; a 買い目
+   tag on the racecard / WIN5 / triple lists opens a separate bets
+   page (added 2026-12-01).
    The racecard follows the netkeiba entry-table layout with the
    ARVEXQ mark in the position of netkeiba's check column:
    number (coloured by frame, netkeiba waku colours) / mark
@@ -378,6 +379,7 @@
         return;
       }
       jushoshikiShell('WIN5');
+      app.appendChild(betTag('#/win5/bets'));
       var list = el('ul', 'pick-list');
       races.forEach(function (race) {
         var li = el('li');
@@ -406,6 +408,7 @@
         return;
       }
       jushoshikiShell('トリプル馬単（' + String(body.venue) + '）');
+      app.appendChild(betTag('#/triple/bets'));
       var list = el('ul', 'pick-list');
       races.forEach(function (race) {
         var li = el('li');
@@ -592,6 +595,148 @@
     return box;
   }
 
+
+  /* 買い目タグ (2026-12-01, user spec): the racecard, the WIN5 list and
+     the triple-umantan list each carry one "買い目" tag that opens a
+     separate bets page (#/b/<raceId>, #/win5/bets, #/triple/bets). */
+  function betTag(href) {
+    var nav = el('nav', 'bet-tags');
+    var a = el('a', 'bet-chip', '買い目');
+    a.href = href;
+    nav.appendChild(a);
+    return nav;
+  }
+
+  function betShell(backHref, backText, title) {
+    app.textContent = '';
+    var back = el('a', 'back', backText);
+    back.href = backHref;
+    app.appendChild(back);
+    app.appendChild(el('h2', 'race-title', title));
+  }
+
+  function renderRaceBets(id) {
+    var done = function (detail) {
+      betShell('#/r/' + encodeURIComponent(String(id)), '← 出走表',
+        String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '') + '　買い目');
+      var box = renderBets(detail);
+      if (box) app.appendChild(box);
+      else app.appendChild(el('p', 'message', 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）'));
+    };
+    if (raceCache[id]) { done(raceCache[id]); return; }
+    fetchJson(staticRaceUrl(id)).then(function (body) {
+      var detail = (body && body.detail) || {};
+      raceCache[id] = detail;
+      done(detail);
+    }).catch(function () { renderMessage('レース情報がありません'); });
+  }
+
+  function pct1(x) { return (Math.round(x * 1000) / 10).toFixed(1) + '%'; }
+
+  /* WIN5: per leg the ◎ (honsen) first, then the reviewed picks, then
+     the next candidates by win probability. Horses are added one at a
+     time where they raise the model's hit chance most per extra point,
+     within WIN5_POINT_CAP points. The hit chance is the product of each
+     leg's summed win probabilities — an unverified model estimate. */
+  var WIN5_POINT_CAP = 48;
+  function win5Plan(races) {
+    var legs = races.map(function (race) {
+      var probOf = {};
+      (race.candidates || []).forEach(function (c) { probOf[Number(c.number)] = Number(c.winProbability) || 0; });
+      var pool = [], seen = {};
+      function push(n, name, mark) {
+        n = Number(n);
+        if (seen[n] || !(n > 0)) return;
+        seen[n] = 1;
+        pool.push({ number: n, name: String(name || ''), mark: mark || '', p: probOf[n] || 0 });
+      }
+      var h = win5Honsen(race);
+      if (h) push(h.number, h.name, h.mark);
+      (race.selected || []).slice().sort(function (a, b) { return (b.winProb || 0) - (a.winProb || 0); })
+        .forEach(function (x) { push(x.number, x.name, x.mark); });
+      (race.candidates || []).slice(0, 5).forEach(function (c) { push(c.number, c.name, ''); });
+      return { race: race, pool: pool, take: pool.length ? 1 : 0 };
+    });
+    var points = function () { return legs.reduce(function (n, l) { return n * Math.max(1, l.take); }, 1); };
+    var sumP = function (l, k) { return l.pool.slice(0, k).reduce(function (s, x) { return s + x.p; }, 0); };
+    for (;;) {
+      var best = null, bestRatio = 0;
+      legs.forEach(function (l) {
+        if (l.take >= l.pool.length) return;
+        if (points() / l.take * (l.take + 1) > WIN5_POINT_CAP) return;
+        var a = sumP(l, l.take), b = sumP(l, l.take + 1);
+        if (!(a > 0) || !(b > a)) return;
+        var ratio = Math.log(b / a) / Math.log((l.take + 1) / l.take);
+        if (ratio > bestRatio) { bestRatio = ratio; best = l; }
+      });
+      if (!best) break;
+      best.take += 1;
+    }
+    var hit = legs.reduce(function (h, l) { return h * sumP(l, l.take); }, 1);
+    return { legs: legs, points: points(), hit: hit };
+  }
+
+  function renderWin5Bets() {
+    fetchJson(staticWin5Url(todayJst())).then(function (body) {
+      var races = body && Array.isArray(body.races) ? body.races : [];
+      betShell('#/win5', '← WIN5', 'WIN5　買い目');
+      if (races.length !== 5) { app.appendChild(el('p', 'jushoshiki-none', 'WIN5：本日対象なし')); return; }
+      var plan = win5Plan(races);
+      var box = el('section', 'bets');
+      var list = el('ul', 'bets-list');
+      plan.legs.forEach(function (l, i) {
+        var li = el('li', 'bets-row');
+        li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目'));
+        var cells = el('span', 'bets-combos');
+        cells.appendChild(el('span', 'bets-leg', String(l.race.track || '') + String(l.race.raceNumber) + 'R'));
+        l.pool.slice(0, l.take).forEach(function (x) {
+          cells.appendChild(el('span', 'bets-combo', (x.mark || '') + x.number + ' ' + x.name));
+        });
+        li.appendChild(cells);
+        list.appendChild(li);
+      });
+      box.appendChild(list);
+      box.appendChild(el('p', 'bets-sum', '合計 ' + plan.points + '点（' + (plan.points * 100).toLocaleString('ja-JP') + '円）'));
+      box.appendChild(el('p', 'bets-note', '◎を軸に、的中の見込みが一番上がる馬から1頭ずつ足して' + WIN5_POINT_CAP + '点以内に収めています。予想上の的中目安 ' + pct1(plan.hit) + '（勝率は未検証の推定値です）'));
+      app.appendChild(box);
+    }).catch(function () {
+      betShell('#/win5', '← WIN5', 'WIN5　買い目');
+      app.appendChild(el('p', 'jushoshiki-none', 'WIN5：本日対象なし'));
+    });
+  }
+
+  function renderTripleBets() {
+    fetchJson(staticTripleUrl(todayJst())).then(function (body) {
+      var races = body && Array.isArray(body.races) ? body.races : [];
+      betShell('#/triple', '← トリプル馬単', 'トリプル馬単　買い目');
+      if (races.length !== 3) { app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし')); return; }
+      var points = 1, hit = 1;
+      var box = el('section', 'bets');
+      var list = el('ul', 'bets-list');
+      races.forEach(function (race, i) {
+        var sel = Array.isArray(race.selected) ? race.selected : [];
+        points *= Math.max(1, sel.length);
+        hit *= sel.reduce(function (s, x) { return s + (Number(x.prob) || 0); }, 0);
+        var li = el('li', 'bets-row');
+        li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目'));
+        var cells = el('span', 'bets-combos');
+        cells.appendChild(el('span', 'bets-leg', String(race.track || '') + String(race.raceNumber) + 'R'));
+        sel.forEach(function (x) {
+          cells.appendChild(el('span', 'bets-combo', String(x.firstNumber) + '→' + String(x.secondNumber)));
+        });
+        li.appendChild(cells);
+        list.appendChild(li);
+      });
+      box.appendChild(list);
+      box.appendChild(el('p', 'bets-sum', '合計 ' + points + '点（' + (points * 100).toLocaleString('ja-JP') + '円）'));
+      box.appendChild(el('p', 'bets-note', '各レースで選んだ馬単の組み合わせを全部つないだ買い方です。予想上の的中目安 ' + pct1(hit) + '（未検証の推定値です）'));
+      app.appendChild(box);
+    }).catch(function () {
+      betShell('#/triple', '← トリプル馬単', 'トリプル馬単　買い目');
+      app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし'));
+    });
+  }
+
   function renderRace(id) {
     var done = function (detail) {
       app.textContent = '';
@@ -605,6 +750,7 @@
       nav.appendChild(el('span', 'race-nav-slot race-nav-next'));
       app.appendChild(nav);
       fillRaceNav(nav, detail, id);
+      app.appendChild(betTag('#/b/' + encodeURIComponent(String(id))));
       var marks = marksByNumber(detail);
       var table = el('table', 'racecard');
       var colgroup = document.createElement('colgroup');
@@ -641,8 +787,6 @@
       });
       table.appendChild(tbody);
       app.appendChild(table);
-      var bets = renderBets(detail);
-      if (bets) app.appendChild(bets);
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     fetchJson(staticRaceUrl(id)).then(function (body) {
@@ -660,8 +804,11 @@
       try { return decodeURIComponent(s); } catch (e) { return s; }
     });
     if (seg[0] === 'v' && seg.length >= 3) renderRaceList(seg[1], seg[2]);
+    else if (seg[0] === 'win5' && seg[1] === 'bets') renderWin5Bets();
     else if (seg[0] === 'win5') renderWin5List();
+    else if (seg[0] === 'triple' && seg[1] === 'bets') renderTripleBets();
     else if (seg[0] === 'triple') renderTripleList();
+    else if (seg[0] === 'b' && seg.length >= 2) renderRaceBets(seg.slice(1).join('/'));
     else if (seg[0] === 'r' && seg.length >= 2) renderRace(seg.slice(1).join('/'));
     else renderVenues();
   }

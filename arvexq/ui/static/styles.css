@@ -90,3 +90,7 @@ li.bets-row:first-child{border-top:none}
 .bets-combo.hit{border-color:#d4380d;background:#fff2e8;color:#a8071a;font-weight:bold}
 p.bets-sum{margin:8px 0 0;font-size:13px;color:#444444}
 p.bets-note{margin:4px 0 0;font-size:12px;color:#888888}
+.bet-tags{display:flex;margin:0 0 10px}
+a.bet-chip{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 22px;border:2px solid #d4380d;border-radius:10px;background:#fff2e8;color:#a8071a;text-decoration:none;font-size:17px;font-weight:700}
+a.bet-chip:active{background:#ffe1cc}
+.bets-leg{display:inline-block;padding:2px 4px;font-size:13px;color:#666666}
