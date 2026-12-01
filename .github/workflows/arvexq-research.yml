@@ -36,7 +36,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python scripts/arvexq_research.py
           for attempt in 1 2 3 4 5; do
-            git add rewrite/data/research
+            git add rewrite/data/research arvexq/ui/static/api-static/blend.json
             git diff --cached --quiet && { echo "RESEARCH_UNCHANGED"; exit 0; }
             git commit -q -m "data: engine research leaderboard"
             git push -q origin HEAD:main && { echo "RESEARCH_PUBLISHED"; exit 0; }
