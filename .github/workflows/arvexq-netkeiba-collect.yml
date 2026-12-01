@@ -42,7 +42,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: arvexq-netkeiba-collect-v2
+  group: arvexq-netkeiba-collect-v3
   cancel-in-progress: false
 
 jobs:
