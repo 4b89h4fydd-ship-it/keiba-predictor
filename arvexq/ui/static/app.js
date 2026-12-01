@@ -618,13 +618,104 @@
     app.appendChild(el('h2', 'race-title', title));
   }
 
+
+  /* Odds-aware probabilities (2026-12-01, user decision "おすすめで"):
+     the marks and the racecard 勝率 / 3着内率 stay odds-free (one
+     consistent own view), while the bets page uses
+     q ∝ p_model^a · p_market^b (Benter's second stage) once live odds
+     exist. a, b come from api-static/blend.json, fitted on settled
+     races; a negative model weight is treated as 0. */
+  var blendCache = null;
+  function loadBlend() {
+    if (blendCache) return Promise.resolve(blendCache);
+    return fetchJson(arvexqBasePath() + 'api-static/blend.json').then(function (b) {
+      blendCache = b || {}; return blendCache;
+    }).catch(function () { blendCache = {}; return blendCache; });
+  }
+  function modelWinProbs(detail) {
+    var out = {};
+    raceRows(detail).forEach(function (row) {
+      var v = Number(row.winProb);
+      if (v > 0) out[Number(row.number)] = v;
+    });
+    return out;
+  }
+  function oddsAware(detail) {
+    var id = String(detail.id || '');
+    var seg = id.indexOf('nar-') === 0 ? 'nar' : 'jra';
+    return Promise.all([loadMarket(id), loadBlend()]).then(function (res) {
+      var mk = res[0], bl = ((res[1] || {}).segments || {})[seg];
+      var p = modelWinProbs(detail);
+      if (!mk || !bl || !Object.keys(p).length) return null;
+      var a = Math.max(0, Number(bl.a) || 0), b = Number(bl.b) || 1;
+      var z = {}, mx = -1e18;
+      Object.keys(p).forEach(function (n) {
+        if (!(mk[n] > 0)) return;
+        z[n] = a * Math.log(Math.max(p[n], 1e-6)) + b * Math.log(mk[n]);
+        if (z[n] > mx) mx = z[n];
+      });
+      var tot = 0, q = {};
+      Object.keys(z).forEach(function (n) { q[n] = Math.exp(z[n] - mx); tot += q[n]; });
+      if (!(tot > 0)) return null;
+      Object.keys(q).forEach(function (n) { q[n] /= tot; });
+      return q;
+    });
+  }
+  /* Bets from the odds-aware order: 複勝◎ + ワイド◎-○ / ◎-▲ (walk-forward
+     on payouts, 2026-11-22..30: NAR 84%, JRA 89%; not yet above 100%). */
+  /* P(top 3) of each horse from win probabilities (Harville). */
+  function harvilleTop3(q) {
+    var ns = Object.keys(q).map(Number), out = {};
+    ns.forEach(function (i) {
+      var t = q[i];
+      ns.forEach(function (j) {
+        if (j === i) return;
+        var pj = q[j];
+        if (pj >= 1) return;
+        t += pj * q[i] / (1 - pj);
+        ns.forEach(function (k) {
+          if (k === i || k === j) return;
+          var rest = 1 - pj - q[k];
+          if (rest <= 0) return;
+          t += pj * q[k] / (1 - pj) * q[i] / rest;
+        });
+      });
+      out[i] = Math.min(1, t);
+    });
+    return out;
+  }
+  function oddsAwareBets(q) {
+    var o = Object.keys(q).map(Number).sort(function (x, y) { return q[y] - q[x]; });
+    if (o.length < 3) return null;
+    var reason = 'オッズも加味した勝率の上位から：複勝1点＋ワイド2点（過去の払戻での検証は地方約84%・中央約89%。100%超えは未確認）';
+    return [
+      { kind: '複勝', combos: [[o[0]]], points: 1, reason: reason },
+      { kind: 'ワイド', combos: [[o[0], o[1]], [o[0], o[2]]], points: 2, reason: reason }
+    ];
+  }
+
   function renderRaceBets(id) {
     var done = function (detail) {
       betShell('#/r/' + encodeURIComponent(String(id)), '← 出走表',
         String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '') + '　買い目');
-      var box = renderBets(detail);
-      if (box) app.appendChild(box);
-      else app.appendChild(el('p', 'message', 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）'));
+      var slot = el('div');
+      app.appendChild(slot);
+      var show = function (d) {
+        slot.textContent = '';
+        var box = renderBets(d);
+        if (box) slot.appendChild(box);
+        else slot.appendChild(el('p', 'message', 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）'));
+      };
+      show(detail);
+      if (detail.predictionStatus === 'ready') {
+        oddsAware(detail).then(function (q) {
+          var bets = q && oddsAwareBets(q);
+          if (!bets) return;
+          var d2 = {}; Object.keys(detail).forEach(function (k) { d2[k] = detail[k]; });
+          d2.recommendedBets = bets;
+          show(d2);
+        });
+      }
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     fetchJson(staticRaceUrl(id)).then(function (body) {
