@@ -1,79 +1,101 @@
 {
  "date": "2026-11-30",
  "material": "odds forecast",
- "note": "予想オッズ（発売前）",
+ "note": "予想オッズ＋実オッズ（取得時点）",
  "races": {
   "202646113001": {
    "horses": {
     "1": {
-     "forecastWin": 42.2
+     "forecastWin": 42.2,
+     "finalWin": 231.2
     },
     "2": {
-     "forecastWin": 7.6
+     "forecastWin": 7.6,
+     "finalWin": 9.3
     },
     "3": {
-     "forecastWin": 40.7
+     "forecastWin": 40.7,
+     "finalWin": 32.0
     },
     "4": {
-     "forecastWin": 1.9
+     "forecastWin": 1.9,
+     "finalWin": 2.1
     },
     "5": {
-     "forecastWin": 9.9
+     "forecastWin": 9.9,
+     "finalWin": 124.0
     },
     "6": {
-     "forecastWin": 13.4
+     "forecastWin": 13.4,
+     "finalWin": 12.5
     },
     "7": {
-     "forecastWin": 48.6
+     "forecastWin": 48.6,
+     "finalWin": 156.8
     },
     "8": {
-     "forecastWin": 24.0
+     "forecastWin": 24.0,
+     "finalWin": 92.6
     },
     "9": {
-     "forecastWin": 48.3
+     "forecastWin": 48.3,
+     "finalWin": 142.6
     },
     "10": {
-     "forecastWin": 3.7
+     "forecastWin": 3.7,
+     "finalWin": 1.8
     }
    }
   },
   "202644113012": {
    "horses": {
     "1": {
-     "forecastWin": 8.6
+     "forecastWin": 8.6,
+     "finalWin": 4.3
     },
     "2": {
-     "forecastWin": 2.7
+     "forecastWin": 2.7,
+     "finalWin": 3.5
     },
     "3": {
-     "forecastWin": 6.1
+     "forecastWin": 6.1,
+     "finalWin": 11.5
     },
     "4": {
-     "forecastWin": 17.8
+     "forecastWin": 17.8,
+     "finalWin": 32.8
     },
     "5": {
-     "forecastWin": 6.6
+     "forecastWin": 6.6,
+     "finalWin": 6.8
     },
     "6": {
-     "forecastWin": 21.1
+     "forecastWin": 21.1,
+     "finalWin": 21.3
     },
     "7": {
-     "forecastWin": 18.5
+     "forecastWin": 18.5,
+     "finalWin": 13.7
     },
     "8": {
-     "forecastWin": 31.3
+     "forecastWin": 31.3,
+     "finalWin": 9.4
     },
     "9": {
-     "forecastWin": 55.1
+     "forecastWin": 55.1,
+     "finalWin": 31.4
     },
     "10": {
-     "forecastWin": 4.3
+     "forecastWin": 4.3,
+     "finalWin": 4.7
     },
     "11": {
-     "forecastWin": 723.1
+     "forecastWin": 723.1,
+     "finalWin": 454.5
     },
     "12": {
-     "forecastWin": 345.4
+     "forecastWin": 345.4,
+     "finalWin": 190.0
     }
    }
   }

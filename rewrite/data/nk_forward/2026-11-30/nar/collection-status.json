@@ -2,6 +2,14 @@
  "date": "2026-11-30",
  "circuit": "nar",
  "collector": "netkeiba_direct_collect",
+ "authentication": {
+  "loginCookiePresentAtCollectionEnd": true,
+  "premiumDataAccess": "confirmed",
+  "premiumDataRaceIds": [
+   "202644113012",
+   "202646113001"
+  ]
+ },
  "materials": {
   "race-entries": {
    "races": 2,
@@ -60,26 +68,8 @@
    "circuit": "nar",
    "raceId": "202646113001",
    "arvexqRaceId": "nar-2026-11-30-金沢-01",
-   "material": "pro-baba",
-   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='C115 馬場予想の予想 | 2026年11月30日 金沢1R レース情報(JRA) - netkeiba.com' bytes=74559 tables=2 markGlyphs=0 premiumSample=False guideLike=False] final=https://nar.sp.netkeiba.com/yoso/yoso_pro_opinion_detail.html?race_id=202646113001&yosoka_id=20 [links: anchors=360 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com/?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', 'https://nar.netkeiba.com/yoso/mark_list.html?race_id=202646113001', 'https://yoso.netkeiba.com/senmonshi/nar/yoso_list.html?race_id=202646113001', 'https://nar.netkeiba.com/yoso/mark_list.html?race_id=202646113001']]",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-11-30",
-   "circuit": "nar",
-   "raceId": "202646113001",
-   "arvexqRaceId": "nar-2026-11-30-金沢-01",
    "material": "analysis",
-   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10 [shell assets: src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/jquery-1.12.4.min.js src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/route.min.js src:https://cdnv2.netkeiba.com/img.bbs.sp//common/js/bbs.action.utf8.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.colorbox.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.cookie.js src:https://cdnv2.netkeiba.com/img.regist.sp//common/js/monthly_good]",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-11-30",
-   "circuit": "nar",
-   "raceId": "202644113012",
-   "arvexqRaceId": "nar-2026-11-30-大井-12",
-   "material": "pro-baba",
-   "reason": "未公開の見込み: pro baba（一覧に yosoka_id=20 の詳細リンクなし。一覧で見つかった詳細リンクの id: なし） [title='シリウス賞競走 馬場予想の予想 | 2026年11月30日 大井12R レース情報(JRA) - netkeiba.com' bytes=71922 tables=2 markGlyphs=0 premiumSample=False guideLike=False] final=https://nar.sp.netkeiba.com/yoso/yoso_pro_opinion_detail.html?race_id=202644113012&yosoka_id=20 [links: anchors=372 detail_links=0 yoso_hrefs=['https://yoso.netkeiba.com/?access=init&rf=navi', 'https://yoso.netkeiba.com/senmonshi/?rf=navi', 'https://nar.netkeiba.com/yoso/mark_list.html?race_id=202644113012', 'https://yoso.netkeiba.com/senmonshi/nar/yoso_list.html?race_id=202644113012', 'https://nar.netkeiba.com/yoso/mark_list.html?race_id=202644113012']]",
+   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10 [shell assets: src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/jquery-1.12.4.min.js src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/route.min.js src:https://cdnv2.netkeiba.com/img.bbs.sp//common/js/bbs.action.utf8.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.colorbox.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.cookie.js src:https://cdnv2.netkeiba.com/img.regist.sp//common/js/monthly_good] [probe: browser-headers status=200 bytes=10272 shell=True final=https://nar.sp.netkeiba.com/modal/horse.html?race_id=202646113001&horse_id=2022101205]",
    "source": "netkeiba_direct_collect"
   },
   {
@@ -88,7 +78,7 @@
    "raceId": "202644113012",
    "arvexqRaceId": "nar-2026-11-30-大井-12",
    "material": "analysis",
-   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10,11,12 [shell assets: src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/jquery-1.12.4.min.js src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/route.min.js src:https://cdnv2.netkeiba.com/img.bbs.sp//common/js/bbs.action.utf8.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.colorbox.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.cookie.js src:https://cdnv2.netkeiba.com/img.regist.sp//common/js/monthly_good]",
+   "reason": "モーダルから評価が読めなかった（シェル応答あり）: 馬番 1,2,3,4,5,6,7,8,9,10,11,12 [shell assets: src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/jquery-1.12.4.min.js src:https://cdnv2.netkeiba.com/img.nar.sp/common/js/route.min.js src:https://cdnv2.netkeiba.com/img.bbs.sp//common/js/bbs.action.utf8.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.colorbox.js src:https://cdnv2.netkeiba.com/img.nar.sp//common/js/jquery.cookie.js src:https://cdnv2.netkeiba.com/img.regist.sp//common/js/monthly_good] [probe: browser-headers status=200 bytes=10280 shell=True final=https://nar.sp.netkeiba.com/modal/horse.html?race_id=202644113012&horse_id=2022104982]",
    "source": "netkeiba_direct_collect"
   }
  ],

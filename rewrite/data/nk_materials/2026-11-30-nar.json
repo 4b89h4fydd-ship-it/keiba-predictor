@@ -2,25 +2,25 @@
  "version": "nk-materials-v14",
  "date": "2026-11-30",
  "source": "netkeiba-forward-collection",
- "generatedAt": "2026-11-30T07:25:37+09:00",
+ "generatedAt": "2026-12-01T18:53:38+09:00",
  "fieldCoverage": {
-  "horses": 22,
+  "horses": 40,
   "speed": 21,
-  "bestTime": 0,
-  "headToHead": 0,
-  "pedigree": 0,
+  "bestTime": 40,
+  "headToHead": 33,
+  "pedigree": 40,
   "press": 22,
   "sireCourse": 0,
-  "siblings": 0,
+  "siblings": 40,
   "pace": 22,
   "styleClass": 22,
   "stretch": 0,
   "mariaIndex": 22,
-  "babaIndex": 0,
+  "babaIndex": 22,
   "firstCorner": 0,
   "nkFormDev": 0,
   "nkAiScore": 0,
-  "oddsDrift": 0,
+  "oddsDrift": 22,
   "oddsWpGap": 0,
   "oddsForecast": 22,
   "horseAnalysis": 0,
@@ -39,17 +39,11 @@
   "speedBias": 19
  },
  "zeroCoverage": [
-  "bestTime",
-  "headToHead",
-  "pedigree",
   "sireCourse",
-  "siblings",
   "stretch",
-  "babaIndex",
   "firstCorner",
   "nkFormDev",
   "nkAiScore",
-  "oddsDrift",
   "oddsWpGap",
   "horseAnalysis",
   "grade",
@@ -60,29 +54,883 @@
   "courseTrainer"
  ],
  "zeroCoverageExplained": {
-  "nkAiScore": "master-course-only source, outside the current plan; never produced",
-  "pressRating": "no JRA races in this build: NAR newspapers carry no rating column"
+  "nkAiScore": "master-course-only source, outside the current plan; never produced"
  },
  "zeroCoverageUnexplained": [
-  "bestTime",
-  "headToHead",
-  "pedigree",
   "sireCourse",
-  "siblings",
   "stretch",
-  "babaIndex",
   "firstCorner",
   "nkFormDev",
-  "oddsDrift",
   "oddsWpGap",
   "horseAnalysis",
   "grade",
   "commentText",
   "stableComment",
+  "pressRating",
   "courseJockey",
   "courseTrainer"
  ],
  "races": {
+  "jra-2026-11-30-東京-12": {
+   "netkeibaRaceId": "202605050912",
+   "horses": {
+    "1": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 80.9,
+      "tier": 2,
+      "track": "東京",
+      "surface": "芝",
+      "distance": 1400,
+      "date": "2026-10-03",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 1,
+      "opponents": 2,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "エピファネイア",
+      "dam": "トロワゼトワル",
+      "damSire": "ロードカナロア",
+      "sireCourse": null,
+      "siblings": {
+       "count": 3,
+       "wins": 2
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "2": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 81.0,
+      "tier": 2,
+      "track": "東京",
+      "surface": "芝",
+      "distance": 1400,
+      "date": "2026-05-30",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 2,
+      "opponents": 2,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "イスラボニータ",
+      "dam": "ヤマニンアストレア",
+      "damSire": "キングカメハメハ",
+      "sireCourse": null,
+      "siblings": {
+       "count": 7,
+       "wins": 28
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "3": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 80.8,
+      "tier": 2,
+      "track": "東京",
+      "surface": "芝",
+      "distance": 1400,
+      "date": "2026-10-03",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 5,
+      "opponents": 4,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "St Mark's Basilica",
+      "dam": "ワディハッタ",
+      "damSire": "Cape Cross",
+      "sireCourse": null,
+      "siblings": {
+       "count": 6,
+       "wins": 4
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "4": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 94.1,
+      "tier": 2,
+      "track": "東京",
+      "surface": "芝",
+      "distance": 1600,
+      "date": "2026-02-14",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 1,
+      "opponents": 2,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "モーリス",
+      "dam": "フィールザレース",
+      "damSire": "Orpen",
+      "sireCourse": null,
+      "siblings": {
+       "count": 7,
+       "wins": 6
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "5": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 93.9,
+      "tier": 2,
+      "track": "東京",
+      "surface": "芝",
+      "distance": 1600,
+      "date": "2025-11-08",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": null,
+     "pedigree": {
+      "sire": "レッドベルジュール",
+      "dam": "リヴィアローズ",
+      "damSire": "Galileo",
+      "sireCourse": null,
+      "siblings": {
+       "count": 7,
+       "wins": 12
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "6": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 81.4,
+      "tier": 2,
+      "track": "東京",
+      "surface": "芝",
+      "distance": 1400,
+      "date": "2026-01-31",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": null,
+     "pedigree": {
+      "sire": "インディチャンプ",
+      "dam": "カトルラポール",
+      "damSire": "グラスワンダー",
+      "sireCourse": null,
+      "siblings": {
+       "count": 3,
+       "wins": 2
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "7": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 93.7,
+      "tier": 2,
+      "track": "東京",
+      "surface": "芝",
+      "distance": 1600,
+      "date": "2026-05-23",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 2,
+      "opponents": 2,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "オルフェーヴル",
+      "dam": "スマートアストリア",
+      "damSire": "ストラヴィンスキー",
+      "sireCourse": null,
+      "siblings": {
+       "count": 6,
+       "wins": 15
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "8": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 79.6,
+      "tier": 3,
+      "track": "中京",
+      "surface": "芝",
+      "distance": 1400,
+      "date": "2026-08-23",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 1,
+      "opponents": 1,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "モーリス",
+      "dam": "シュプリームギフト",
+      "damSire": "ディープインパクト",
+      "sireCourse": null,
+      "siblings": {
+       "count": 8,
+       "wins": 15
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "9": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 81.3,
+      "tier": 2,
+      "track": "東京",
+      "surface": "芝",
+      "distance": 1400,
+      "date": "2026-10-03",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 2,
+      "opponents": 2,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "モーリス",
+      "dam": "モアナアネラ",
+      "damSire": "キングカメハメハ",
+      "sireCourse": null,
+      "siblings": {
+       "count": 2,
+       "wins": 1
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "10": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 106.9,
+      "tier": 2,
+      "track": "東京",
+      "surface": "芝",
+      "distance": 1800,
+      "date": "2026-06-20",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": null,
+     "pedigree": {
+      "sire": "ヘンリーバローズ",
+      "dam": "ペプチドブラッサム",
+      "damSire": "キングカメハメハ",
+      "sireCourse": null,
+      "siblings": {
+       "count": 3,
+       "wins": 3
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "11": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 85.9,
+      "tier": 2,
+      "track": "東京",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2026-05-03",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": null,
+     "pedigree": {
+      "sire": "サンダースノー",
+      "dam": "ウォーターメアヌイ",
+      "damSire": "ダイワメジャー",
+      "sireCourse": null,
+      "siblings": {
+       "count": 5,
+       "wins": 4
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "12": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 81.1,
+      "tier": 2,
+      "track": "東京",
+      "surface": "芝",
+      "distance": 1400,
+      "date": "2026-05-09",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 2,
+      "opponents": 1,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "ハービンジャー",
+      "dam": "カズノスイセイ",
+      "damSire": "ハーツクライ",
+      "sireCourse": null,
+      "siblings": {
+       "count": 2,
+       "wins": 5
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "13": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 94.0,
+      "tier": 3,
+      "track": "中山",
+      "surface": "芝",
+      "distance": 1600,
+      "date": "2026-03-14",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 1,
+      "opponents": 1,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "モーリス",
+      "dam": "ホウオウヒミコ",
+      "damSire": "ロードカナロア",
+      "sireCourse": null,
+      "siblings": {
+       "count": 2,
+       "wins": 0
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "14": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 68.5,
+      "tier": 3,
+      "track": "函館",
+      "surface": "芝",
+      "distance": 1200,
+      "date": "2026-06-13",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 2,
+      "opponents": 2,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "Sottsass",
+      "dam": "アルマダニヤー",
+      "damSire": "Awtaad",
+      "sireCourse": null,
+      "siblings": {
+       "count": 2,
+       "wins": 1
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "15": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 81.1,
+      "tier": 2,
+      "track": "東京",
+      "surface": "芝",
+      "distance": 1400,
+      "date": "2023-05-14",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 5,
+      "opponents": 5,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "ロードカナロア",
+      "dam": "ウイングザムーン",
+      "damSire": "アドマイヤムーン",
+      "sireCourse": null,
+      "siblings": {
+       "count": 6,
+       "wins": 12
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "16": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 82.3,
+      "tier": 2,
+      "track": "東京",
+      "surface": "芝",
+      "distance": 1400,
+      "date": "2026-10-17",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 1,
+      "opponents": 1,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "アドマイヤマーズ",
+      "dam": "ラテラス",
+      "damSire": "Harlan's Holiday",
+      "sireCourse": null,
+      "siblings": {
+       "count": 3,
+       "wins": 2
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "17": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 69.1,
+      "tier": 3,
+      "track": "函館",
+      "surface": "芝",
+      "distance": 1200,
+      "date": "2025-07-13",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": null,
+     "pedigree": {
+      "sire": "スワーヴリチャード",
+      "dam": "ノッツダルジェント",
+      "damSire": "バゴ",
+      "sireCourse": null,
+      "siblings": {
+       "count": 4,
+       "wins": 10
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    },
+    "18": {
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": null,
+     "bestTime": {
+      "seconds": 78.2,
+      "tier": 2,
+      "track": "東京",
+      "surface": "ダート",
+      "distance": 1300,
+      "date": "2022-10-10",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 1,
+      "opponents": 1,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "ジョーカプチーノ",
+      "dam": "ベルグチケット",
+      "damSire": "ウイニングチケット",
+      "sireCourse": null,
+      "siblings": {
+       "count": 12,
+       "wins": 28
+      }
+     },
+     "press": null,
+     "pace": null,
+     "horseAnalysis": null,
+     "coursePersons": null,
+     "nkFormDev": null,
+     "nkAiScore": null,
+     "odds": null,
+     "grade": null,
+     "comment_text": null,
+     "stableComment": null,
+     "pressRating": null,
+     "styleClass": null,
+     "stretch": null,
+     "mariaIndex": null,
+     "babaIndex": null
+    }
+   },
+   "courseAnalysis": null,
+   "paceLabel": null,
+   "firstCornerMeters": null
+  },
   "nar-2026-11-30-大井-12": {
    "netkeibaRaceId": "202644113012",
    "horses": {
@@ -105,6 +953,42 @@
       59,
       55
      ],
+     "bestTime": {
+      "seconds": 101.7,
+      "tier": 2,
+      "track": "大井",
+      "surface": "ダート",
+      "distance": 1600,
+      "date": "2026-08-16",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 2,
+      "opponents": 1,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "キズナ",
+      "dam": "ファイネストシティ",
+      "damSire": "City Zip",
+      "sireCourse": null,
+      "siblings": {
+       "count": 5,
+       "wins": 20
+      }
+     },
+     "press": {
+      "name": "サンディエゴ",
+      "marks": {
+       "浅野": "◎",
+       "吉川": "▲"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 8,
@@ -121,25 +1005,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 46.16,
+     "babaIndex": 43.57,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 4.3,
+      "finalWin": 4.3,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 8.6
      },
-     "press": {
-      "name": "サンディエゴ",
-      "marks": {
-       "浅野": "◎",
-       "吉川": "▲"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -148,8 +1021,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "2": {
      "nk_best": 83,
@@ -170,6 +1042,44 @@
       54,
       72
      ],
+     "bestTime": {
+      "seconds": 87.5,
+      "tier": 2,
+      "track": "大井",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2025-11-12",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 7,
+      "opponents": 5,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "サンダースノー",
+      "dam": "ドゥーアール",
+      "damSire": "サウスヴィグラス",
+      "sireCourse": null,
+      "siblings": {
+       "count": 5,
+       "wins": 8
+      }
+     },
+     "press": {
+      "name": "ヴュルディヒ",
+      "marks": {
+       "浅野": "○",
+       "吉川": "○",
+       "マリア": "△",
+       "馬場予想": "▲"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 3,
@@ -186,26 +1096,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 53.46,
+     "babaIndex": 59.37,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 3.5,
+      "finalWin": 3.5,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 2.7
      },
-     "press": {
-      "name": "ヴュルディヒ",
-      "marks": {
-       "浅野": "○",
-       "吉川": "○",
-       "マリア": "△"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -214,8 +1112,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "3": {
      "nk_best": 90,
@@ -236,6 +1133,42 @@
       90,
       52
      ],
+     "bestTime": {
+      "seconds": 91.4,
+      "tier": 2,
+      "track": "大井",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2024-11-08",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 11,
+      "opponents": 5,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "スマートファルコン",
+      "dam": "ブルーフェアプレー",
+      "damSire": "アジュディケーティング",
+      "sireCourse": null,
+      "siblings": {
+       "count": 8,
+       "wins": 13
+      }
+     },
+     "press": {
+      "name": "スルガダイナゴン",
+      "marks": {
+       "浅野": "☆",
+       "マリア": "○"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 2,
@@ -252,25 +1185,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 65.68,
+     "babaIndex": 43.5,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 11.5,
+      "finalWin": 11.5,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 6.1
      },
-     "press": {
-      "name": "スルガダイナゴン",
-      "marks": {
-       "浅野": "☆",
-       "マリア": "○"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -279,8 +1201,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "4": {
      "nk_best": 86,
@@ -301,6 +1222,42 @@
       50,
       63
      ],
+     "bestTime": {
+      "seconds": 86.7,
+      "tier": 2,
+      "track": "大井",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2026-01-14",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 8,
+      "opponents": 6,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "ホッコータルマエ",
+      "dam": "リボルトレイダー",
+      "damSire": "ワイルドラッシュ",
+      "sireCourse": null,
+      "siblings": {
+       "count": 7,
+       "wins": 12
+      }
+     },
+     "press": {
+      "name": "サヨノトレイダー",
+      "marks": {
+       "浅野": "△",
+       "吉川": "☆"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 5,
@@ -317,25 +1274,14 @@
      },
      "styleClass": "追込",
      "mariaIndex": 48.85,
+     "babaIndex": 43.41,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 32.8,
+      "finalWin": 32.8,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 17.8
      },
-     "press": {
-      "name": "サヨノトレイダー",
-      "marks": {
-       "浅野": "△",
-       "吉川": "☆"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -344,8 +1290,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "5": {
      "nk_best": 77,
@@ -366,6 +1311,37 @@
       59,
       null
      ],
+     "bestTime": {
+      "seconds": 81.2,
+      "tier": 3,
+      "track": "高知",
+      "surface": "ダート",
+      "distance": 1300,
+      "date": "2026-05-03",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": null,
+     "pedigree": {
+      "sire": "ドゥラメンテ",
+      "dam": "フォンタネリーチェ",
+      "damSire": "Vale of York",
+      "sireCourse": null,
+      "siblings": {
+       "count": 7,
+       "wins": 9
+      }
+     },
+     "press": {
+      "name": "ミッキーストライク",
+      "marks": {
+       "CP予想": "◎",
+       "マリア": "▲",
+       "馬場予想": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 7,
@@ -382,25 +1358,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 57.35,
+     "babaIndex": 50.14,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 6.8,
+      "finalWin": 6.8,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 6.6
      },
-     "press": {
-      "name": "ミッキーストライク",
-      "marks": {
-       "CP予想": "◎",
-       "マリア": "▲"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -409,8 +1374,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "6": {
      "nk_best": 71,
@@ -431,6 +1395,42 @@
       58,
       49
      ],
+     "bestTime": {
+      "seconds": 90.0,
+      "tier": 2,
+      "track": "大井",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2025-07-01",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 3,
+      "opponents": 6,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "デクラレーションオブウォー",
+      "dam": "スプリングフェスタ",
+      "damSire": "ゼンノロブロイ",
+      "sireCourse": null,
+      "siblings": {
+       "count": 9,
+       "wins": 33
+      }
+     },
+     "press": {
+      "name": "ポッドフェスタ",
+      "marks": {
+       "マリア": "△",
+       "馬場予想": "◎"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 9,
@@ -447,24 +1447,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 50.98,
+     "babaIndex": 65.92,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 21.3,
+      "finalWin": 21.3,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 21.1
      },
-     "press": {
-      "name": "ポッドフェスタ",
-      "marks": {
-       "マリア": "△"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -473,8 +1463,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "7": {
      "nk_best": 75,
@@ -495,6 +1484,44 @@
       46,
       75
      ],
+     "bestTime": {
+      "seconds": 117.4,
+      "tier": 2,
+      "track": "大井",
+      "surface": "ダート",
+      "distance": 1800,
+      "date": "2025-12-05",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 1,
+      "opponents": 1,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "マインドユアビスケッツ",
+      "dam": "ヴェルジョワーズ",
+      "damSire": "ネオユニヴァース",
+      "sireCourse": null,
+      "siblings": {
+       "count": 6,
+       "wins": 4
+      }
+     },
+     "press": {
+      "name": "ウォークアップ",
+      "marks": {
+       "浅野": "▲",
+       "CP予想": "○",
+       "吉川": "△",
+       "馬場予想": "○"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 11,
@@ -511,26 +1538,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 46.84,
+     "babaIndex": 65.77,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 13.7,
+      "finalWin": 13.7,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 18.5
      },
-     "press": {
-      "name": "ウォークアップ",
-      "marks": {
-       "浅野": "▲",
-       "CP予想": "○",
-       "吉川": "△"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -539,8 +1554,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "8": {
      "nk_best": 73,
@@ -561,6 +1575,44 @@
       56,
       56
      ],
+     "bestTime": {
+      "seconds": 87.4,
+      "tier": 2,
+      "track": "大井",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2026-09-14",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 4,
+      "opponents": 4,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "レイデオロ",
+      "dam": "メイショウツレヅレ",
+      "damSire": "サウスヴィグラス",
+      "sireCourse": null,
+      "siblings": {
+       "count": 4,
+       "wins": 3
+      }
+     },
+     "press": {
+      "name": "メイショウタビズキ",
+      "marks": {
+       "浅野": "△",
+       "CP予想": "▲",
+       "吉川": "△",
+       "馬場予想": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 4,
@@ -577,26 +1629,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 50.47,
+     "babaIndex": 55.18,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 9.4,
+      "finalWin": 9.4,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 31.3
      },
-     "press": {
-      "name": "メイショウタビズキ",
-      "marks": {
-       "浅野": "△",
-       "CP予想": "▲",
-       "吉川": "△"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -605,8 +1645,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "9": {
      "nk_best": 70,
@@ -627,6 +1666,41 @@
       41,
       54
      ],
+     "bestTime": {
+      "seconds": 88.5,
+      "tier": 2,
+      "track": "大井",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2026-11-20",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 10,
+      "opponents": 4,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "ドレフォン",
+      "dam": "ハナライ",
+      "damSire": "Medaglia d'Oro",
+      "sireCourse": null,
+      "siblings": {
+       "count": 6,
+       "wins": 34
+      }
+     },
+     "press": {
+      "name": "アレンパ",
+      "marks": {
+       "吉川": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 12,
@@ -643,24 +1717,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 41.05,
+     "babaIndex": 44.09,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 31.4,
+      "finalWin": 31.4,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 55.1
      },
-     "press": {
-      "name": "アレンパ",
-      "marks": {
-       "吉川": "△"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -669,8 +1733,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "10": {
      "nk_best": null,
@@ -691,6 +1754,43 @@
       94,
       41
      ],
+     "bestTime": {
+      "seconds": 87.1,
+      "tier": 2,
+      "track": "大井",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2023-06-26",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 9,
+      "opponents": 3,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "ルーラーシップ",
+      "dam": "フィビュラ",
+      "damSire": "クロフネ",
+      "sireCourse": null,
+      "siblings": {
+       "count": 6,
+       "wins": 5
+      }
+     },
+     "press": {
+      "name": "キトン",
+      "marks": {
+       "CP予想": "△",
+       "吉川": "◎",
+       "マリア": "◎"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 1,
@@ -707,26 +1807,14 @@
      },
      "styleClass": "先行",
      "mariaIndex": 68.6,
+     "babaIndex": 30.77,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 4.7,
+      "finalWin": 4.7,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 4.3
      },
-     "press": {
-      "name": "キトン",
-      "marks": {
-       "CP予想": "△",
-       "吉川": "◎",
-       "マリア": "◎"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -735,8 +1823,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "11": {
      "nk_best": 64,
@@ -757,6 +1844,41 @@
       50,
       40
      ],
+     "bestTime": {
+      "seconds": 73.4,
+      "tier": 2,
+      "track": "大井",
+      "surface": "ダート",
+      "distance": 1200,
+      "date": "2026-09-02",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 13,
+      "opponents": 7,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "ホッコータルマエ",
+      "dam": "プラチナムーン",
+      "damSire": "アドマイヤムーン",
+      "sireCourse": null,
+      "siblings": {
+       "count": 7,
+       "wins": 14
+      }
+     },
+     "press": {
+      "name": "スミソニアン",
+      "marks": {
+       "馬場予想": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 6,
@@ -773,22 +1895,14 @@
      },
      "styleClass": "追込",
      "mariaIndex": 34.55,
+     "babaIndex": 54.13,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 454.5,
+      "finalWin": 454.5,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 723.1
      },
-     "press": {
-      "name": "スミソニアン",
-      "marks": {},
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -797,8 +1911,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "12": {
      "nk_best": 80,
@@ -819,6 +1932,39 @@
       44,
       40
      ],
+     "bestTime": {
+      "seconds": 74.0,
+      "tier": 2,
+      "track": "大井",
+      "surface": "ダート",
+      "distance": 1200,
+      "date": "2023-09-07",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 11,
+      "opponents": 6,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "インカンテーション",
+      "dam": "ノースプリンセス",
+      "damSire": "アジュディケーティング",
+      "sireCourse": null,
+      "siblings": {
+       "count": 11,
+       "wins": 27
+      }
+     },
+     "press": {
+      "name": "イチニチショチョウ",
+      "marks": {},
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 10,
@@ -835,22 +1981,14 @@
      },
      "styleClass": "追込",
      "mariaIndex": 36.0,
+     "babaIndex": 44.15,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 190.0,
+      "finalWin": 190.0,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 345.4
      },
-     "press": {
-      "name": "イチニチショチョウ",
-      "marks": {},
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -859,8 +1997,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     }
    },
    "courseAnalysis": {
@@ -1089,6 +2226,39 @@
       7,
       11
      ],
+     "bestTime": {
+      "seconds": 59.2,
+      "tier": 2,
+      "track": "金沢",
+      "surface": "ダート",
+      "distance": 900,
+      "date": "2026-05-31",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 6,
+      "opponents": 6,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "サンダースノー",
+      "dam": "ヴィクトワール",
+      "damSire": "アドマイヤベガ",
+      "sireCourse": null,
+      "siblings": {
+       "count": 6,
+       "wins": 13
+      }
+     },
+     "press": {
+      "name": "ワールドラブ",
+      "marks": {},
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 7,
@@ -1105,22 +2275,14 @@
      },
      "styleClass": "追込",
      "mariaIndex": 49.28,
+     "babaIndex": 48.79,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 231.2,
+      "finalWin": 231.2,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 42.2
      },
-     "press": {
-      "name": "ワールドラブ",
-      "marks": {},
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -1129,8 +2291,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "2": {
      "nk_best": 52,
@@ -1151,6 +2312,43 @@
       4,
       8
      ],
+     "bestTime": {
+      "seconds": 93.0,
+      "tier": 2,
+      "track": "金沢",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2026-09-13",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 10,
+      "opponents": 6,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "アメリカンペイトリオット",
+      "dam": "サイズミックレディ",
+      "damSire": "サクラバクシンオー",
+      "sireCourse": null,
+      "siblings": {
+       "count": 6,
+       "wins": 8
+      }
+     },
+     "press": {
+      "name": "ダイバーシティ",
+      "marks": {
+       "マリア": "▲",
+       "中山": "△",
+       "馬場予想": "▲"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 4,
@@ -1167,25 +2365,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 61.08,
+     "babaIndex": 51.57,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 9.3,
+      "finalWin": 9.3,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 7.6
      },
-     "press": {
-      "name": "ダイバーシティ",
-      "marks": {
-       "マリア": "▲",
-       "中山": "△"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -1194,8 +2381,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "3": {
      "nk_best": 29,
@@ -1216,6 +2402,44 @@
       8,
       24
      ],
+     "bestTime": {
+      "seconds": 95.9,
+      "tier": 2,
+      "track": "金沢",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2026-05-31",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 4,
+      "opponents": 6,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "オルフェーヴル",
+      "dam": "バイナリーコード",
+      "damSire": "ネオユニヴァース",
+      "sireCourse": null,
+      "siblings": {
+       "count": 1,
+       "wins": 0
+      }
+     },
+     "press": {
+      "name": "シャドウマッドネス",
+      "marks": {
+       "CP予想": "▲",
+       "マリア": "△",
+       "中山": "▲",
+       "馬場予想": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 10,
@@ -1232,26 +2456,14 @@
      },
      "styleClass": "追込",
      "mariaIndex": 51.03,
+     "babaIndex": 49.26,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 32.0,
+      "finalWin": 32.0,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 40.7
      },
-     "press": {
-      "name": "シャドウマッドネス",
-      "marks": {
-       "CP予想": "▲",
-       "マリア": "△",
-       "中山": "▲"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -1260,8 +2472,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "4": {
      "nk_best": 49,
@@ -1282,6 +2493,38 @@
       11,
       26
      ],
+     "bestTime": {
+      "seconds": 56.8,
+      "tier": 2,
+      "track": "金沢",
+      "surface": "ダート",
+      "distance": 900,
+      "date": "2026-10-18",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": null,
+     "pedigree": {
+      "sire": "クリソベリル",
+      "dam": "アンズチャン",
+      "damSire": "フレンチデピュティ",
+      "sireCourse": null,
+      "siblings": {
+       "count": 6,
+       "wins": 10
+      }
+     },
+     "press": {
+      "name": "グスタフ",
+      "marks": {
+       "CP予想": "○",
+       "マリア": "◎",
+       "中山": "○",
+       "馬場予想": "◎"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 2,
@@ -1298,26 +2541,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 62.98,
+     "babaIndex": 67.5,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 2.1,
+      "finalWin": 2.1,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 1.9
      },
-     "press": {
-      "name": "グスタフ",
-      "marks": {
-       "CP予想": "○",
-       "マリア": "◎",
-       "中山": "○"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -1326,8 +2557,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "5": {
      "nk_best": 8,
@@ -1348,6 +2578,41 @@
       4,
       5
      ],
+     "bestTime": {
+      "seconds": 91.2,
+      "tier": 2,
+      "track": "金沢",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2024-11-24",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 9,
+      "opponents": 5,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "リオンディーズ",
+      "dam": "ティアップレーヴ",
+      "damSire": "クロフネ",
+      "sireCourse": null,
+      "siblings": {
+       "count": 7,
+       "wins": 18
+      }
+     },
+     "press": {
+      "name": "ティアップファイト",
+      "marks": {
+       "馬場予想": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 9,
@@ -1364,22 +2629,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 42.86,
+     "babaIndex": 50.61,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 124.0,
+      "finalWin": 124.0,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 9.9
      },
-     "press": {
-      "name": "ティアップファイト",
-      "marks": {},
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -1388,8 +2645,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "6": {
      "nk_best": 42,
@@ -1410,6 +2666,43 @@
       3,
       12
      ],
+     "bestTime": {
+      "seconds": 92.2,
+      "tier": 2,
+      "track": "金沢",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2026-09-13",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 5,
+      "opponents": 6,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "シャンハイボビー",
+      "dam": "レディーファースト",
+      "damSire": "ダンスインザダーク",
+      "sireCourse": null,
+      "siblings": {
+       "count": 11,
+       "wins": 22
+      }
+     },
+     "press": {
+      "name": "リュウノアーチスト",
+      "marks": {
+       "古澤": "△",
+       "CP予想": "△",
+       "中山": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 3,
@@ -1426,26 +2719,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 47.62,
+     "babaIndex": 38.98,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 12.5,
+      "finalWin": 12.5,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 13.4
      },
-     "press": {
-      "name": "リュウノアーチスト",
-      "marks": {
-       "古澤": "△",
-       "CP予想": "△",
-       "中山": "△"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -1454,8 +2735,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "7": {
      "nk_best": 47,
@@ -1476,6 +2756,41 @@
       3,
       6
      ],
+     "bestTime": {
+      "seconds": 90.2,
+      "tier": 2,
+      "track": "金沢",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2025-12-27",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 10,
+      "opponents": 8,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "カレンブラックヒル",
+      "dam": "フェスティヴマロン",
+      "damSire": "クロフネ",
+      "sireCourse": null,
+      "siblings": {
+       "count": 8,
+       "wins": 10
+      }
+     },
+     "press": {
+      "name": "フェスティヴイリス",
+      "marks": {
+       "古澤": "○"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 5,
@@ -1492,24 +2807,14 @@
      },
      "styleClass": "追込",
      "mariaIndex": 35.17,
+     "babaIndex": 37.98,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 156.8,
+      "finalWin": 156.8,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 48.6
      },
-     "press": {
-      "name": "フェスティヴイリス",
-      "marks": {
-       "古澤": "○"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -1518,8 +2823,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "8": {
      "nk_best": 36,
@@ -1540,6 +2844,44 @@
       8,
       23
      ],
+     "bestTime": {
+      "seconds": 89.3,
+      "tier": 2,
+      "track": "金沢",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2023-12-19",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 6,
+      "opponents": 7,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "ルーラーシップ",
+      "dam": "ルージュクール",
+      "damSire": "Redoute's Choice",
+      "sireCourse": null,
+      "siblings": {
+       "count": 13,
+       "wins": 17
+      }
+     },
+     "press": {
+      "name": "アマソナ",
+      "marks": {
+       "古澤": "▲",
+       "マリア": "△",
+       "中山": "☆",
+       "馬場予想": "△"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 6,
@@ -1556,26 +2898,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 54.32,
+     "babaIndex": 49.69,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 92.6,
+      "finalWin": 92.6,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 24.0
      },
-     "press": {
-      "name": "アマソナ",
-      "marks": {
-       "古澤": "▲",
-       "マリア": "△",
-       "中山": "☆"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -1584,8 +2914,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "9": {
      "nk_best": 33,
@@ -1606,6 +2935,41 @@
       6,
       4
      ],
+     "bestTime": {
+      "seconds": 58.3,
+      "tier": 2,
+      "track": "金沢",
+      "surface": "ダート",
+      "distance": 900,
+      "date": "2026-05-03",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 8,
+      "opponents": 8,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "ロードカナロア",
+      "dam": "ペイドメルヴェイユ",
+      "damSire": "ローエングリン",
+      "sireCourse": null,
+      "siblings": {
+       "count": 4,
+       "wins": 0
+      }
+     },
+     "press": {
+      "name": "ソルセルリ",
+      "marks": {
+       "古澤": "◎"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 8,
@@ -1622,24 +2986,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 33.65,
+     "babaIndex": 38.55,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 142.6,
+      "finalWin": 142.6,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 48.3
      },
-     "press": {
-      "name": "ソルセルリ",
-      "marks": {
-       "古澤": "◎"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -1648,8 +3002,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     },
     "10": {
      "nk_best": 32,
@@ -1670,6 +3023,45 @@
       17,
       32
      ],
+     "bestTime": {
+      "seconds": 92.9,
+      "tier": 2,
+      "track": "金沢",
+      "surface": "ダート",
+      "distance": 1400,
+      "date": "2026-07-07",
+      "finish": null,
+      "condition": null
+     },
+     "headToHead": {
+      "meetings": 9,
+      "opponents": 8,
+      "duels": 0,
+      "ahead": 0,
+      "aheadRate": null
+     },
+     "pedigree": {
+      "sire": "バゴ",
+      "dam": "ビリオネア",
+      "damSire": "タニノギムレット",
+      "sireCourse": null,
+      "siblings": {
+       "count": 7,
+       "wins": 4
+      }
+     },
+     "press": {
+      "name": "ハンターワディー",
+      "marks": {
+       "古澤": "☆",
+       "CP予想": "◎",
+       "マリア": "○",
+       "中山": "◎",
+       "馬場予想": "○"
+      },
+      "chokyo": null,
+      "rating": null
+     },
      "pace": {
       "start": {
        "rank": 1,
@@ -1686,27 +3078,14 @@
      },
      "styleClass": "差し",
      "mariaIndex": 62.02,
+     "babaIndex": 67.08,
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 1.8,
+      "finalWin": 1.8,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 3.7
      },
-     "press": {
-      "name": "ハンターワディー",
-      "marks": {
-       "古澤": "☆",
-       "CP予想": "◎",
-       "マリア": "○",
-       "中山": "◎"
-      },
-      "chokyo": null,
-      "rating": null
-     },
-     "bestTime": null,
-     "headToHead": null,
-     "pedigree": null,
      "horseAnalysis": null,
      "coursePersons": null,
      "nkFormDev": null,
@@ -1715,8 +3094,7 @@
      "comment_text": null,
      "stableComment": null,
      "pressRating": null,
-     "stretch": null,
-     "babaIndex": null
+     "stretch": null
     }
    },
    "courseAnalysis": {
