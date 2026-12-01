@@ -320,18 +320,24 @@ def login() -> requests.Session:
             login_field.fill(login_id)
             password_field.fill(password)
 
+            # netkeiba's current public login form uses an image submit
+            # control (input[type=image]), not a button or input[type=submit].
+            # Prefer clicking that actual control so the form's intended
+            # submit behavior is used; retain Enter only as a fallback.
             submit = page.locator(
-                'button[type="submit"], input[type="submit"]'
+                'form input[type="image"][alt*="ログイン"], '
+                'form button[type="submit"], form input[type="submit"]'
             ).first
             if submit.count():
-                submit.click(timeout=15000)
+                with page.expect_navigation(
+                    wait_until="domcontentloaded", timeout=30000
+                ):
+                    submit.click(timeout=15000)
             else:
-                password_field.press("Enter")
-
-            try:
-                page.wait_for_load_state("domcontentloaded", timeout=30000)
-            except PlaywrightTimeoutError:
-                pass
+                with page.expect_navigation(
+                    wait_until="domcontentloaded", timeout=30000
+                ):
+                    password_field.press("Enter")
 
             # First inspect the immediate post-submit page. Navigating away
             # before checking it can hide login errors or a changed login flow.
