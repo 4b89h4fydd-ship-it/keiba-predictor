@@ -221,3 +221,28 @@ class ProIndexTermTests(TestCase):
         fp = materials_fingerprint(entry)
         self.assertEqual(fp["maria_index"], 2)
         self.assertEqual(fp["baba_index"], 2)
+
+
+class StableCommentZeroCoverageTests(TestCase):
+    """stableComment zeros are judged over the build's targets."""
+    TARGETS = ProIndexBuilderTests.TARGETS
+    SPEED = ProIndexBuilderTests.SPEED
+
+    def _build(self, stable):
+        return build_materials(DATE, self.SPEED, {}, self.TARGETS,
+                               stable_comments={"races": stable})
+
+    def test_unpublished_target_is_explained_despite_other_races(self):
+        payload = self._build({
+            NK_ID: {"horses": {}, "published": False},
+            "202648112701": {"horses": {"1": {"comment": "x"}},
+                             "published": True}})
+        self.assertIn("stableComment", payload["zeroCoverageExplained"])
+        self.assertNotIn("stableComment",
+                         payload["zeroCoverageUnexplained"])
+
+    def test_target_missing_from_file_stays_unexplained(self):
+        payload = self._build({
+            "202648112701": {"horses": {}, "published": False}})
+        self.assertIn("stableComment",
+                      payload["zeroCoverageUnexplained"])
