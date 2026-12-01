@@ -102,7 +102,22 @@ jobs:
             echo "nothing to commit"
           else
             git commit -m "data: nk results direct collect ${{ steps.target.outputs.date }}"
-            git push
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                echo "::error::collected results could not be rebased onto main"
+                exit 1
+              fi
+              if git push origin HEAD:main; then
+                echo "collected results pushed to main"
+                exit 0
+              fi
+              echo "::warning::main advanced during the results push (attempt $attempt/5)"
+              sleep $((attempt * 2))
+            done
+            echo "::error::could not push collected results after five attempts"
+            exit 1
           fi
 
       - name: Verdict
