@@ -26,9 +26,23 @@ on:
         required: false
         default: "jra,nar"
         type: string
-  # 対象日の前夜20:49 JSTに翌日分を収集。
+  # 対象日の前夜に翌日分を収集。GitHub の定期実行はこのリポジトリで
+  # 大きく間引かれる（2026-11-30・12-01 の 20:49 は2夜とも起動せず、
+  # 5分おきの同期も1日数回しか動かない）ため、時刻を複数置き、さらに
+  # 頻繁に完了する他ワークフローの完了でも起動する。どの起動でも
+  # gate ジョブが「夜の時間帯か」「その日付が収集済みか」を見て、
+  # 1日1回だけ本体を走らせる（手動実行は常に走る）。
   schedule:
     - cron: "49 11 * * *"
+    - cron: "19 12 * * *"
+    - cron: "49 12 * * *"
+    - cron: "19 13 * * *"
+    - cron: "49 13 * * *"
+    - cron: "19 15 * * *"
+    - cron: "19 17 * * *"
+  workflow_run:
+    workflows: ["arvexq-rewrite-publish", "ARVEXQ Result Ingest", "ARVEXQ Live Odds Static", "ARVEXQ Static API", "ARVEXQ Pages Deploy"]
+    types: [completed]
 
 permissions:
   contents: write
@@ -38,7 +52,34 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.g.outputs.run }}
+      date: ${{ steps.g.outputs.date }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: rewrite/data/nk_forward
+      - id: g
+        run: |
+          H=$(TZ=Asia/Tokyo date +%-H)
+          # 0-5時台は「今日」、それ以外は「明日」を対象にする
+          if [ "$H" -lt 6 ]; then D=$(TZ=Asia/Tokyo date +%F); else D=$(TZ=Asia/Tokyo date -d "+1 day" +%F); fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run=1" >> "$GITHUB_OUTPUT"; echo "date=${{ inputs.date }}" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          if [ "$H" -ge 6 ] && [ "$H" -lt 20 ]; then echo "outside the collection window ($H時)"; echo "run=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ -f "rewrite/data/nk_forward/$D/collection-failures.json" ]; then
+            echo "$D は収集済み"; echo "run=0" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          echo "$D を収集する"; echo "run=1" >> "$GITHUB_OUTPUT"
+
   collect:
+    needs: gate
+    if: needs.gate.outputs.run == '1'
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     steps:
@@ -55,8 +96,8 @@ jobs:
       - name: Resolve target date
         id: target
         run: |
-          if [ -n "${{ inputs.date }}" ]; then
-            D="${{ inputs.date }}"
+          if [ -n "${{ needs.gate.outputs.date }}" ]; then
+            D="${{ needs.gate.outputs.date }}"
           else
             D=$(TZ=Asia/Tokyo date -d "+1 day" +%F)
           fi
