@@ -26,10 +26,17 @@ on:
         required: false
         default: "jra,nar"
         type: string
-  # 定時実行の下書き（前夜収集 20:49 JST = 11:49 UTC）。
-  # 有効化はメインの判断でこのコメントを外す。
-  # schedule:
-  #   - cron: "49 11 * * *"
+  # 対象日の前夜20:49 JSTに翌日分を収集。
+  schedule:
+    - cron: "49 11 * * *"
+  # コレクター／ビルダー／このワークフロー自体の変更後は
+  # main で即時に翌日分を実走し、認証と取得を検証する。
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/arvexq-netkeiba-collect.yml
+      - scripts/netkeiba_direct_collect.py
+      - scripts/arvexq_nk_materials_build.py
 
 permissions:
   contents: write
