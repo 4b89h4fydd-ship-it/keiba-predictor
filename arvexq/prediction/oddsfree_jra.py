@@ -74,6 +74,7 @@ SIGNALS = ['nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
 #: siblings_wr and pace_c4_pct (oddsfree-model-v2 run_v2.JRA_DROP).
 JRA_DROP = ('nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
             'form_dev', 'grade', 'ha_overall', 'ha_sections', 'maria',
+            'baba',
             'best_time', 'siblings_wr', 'pace_c4_pct')
 #: Gate axes: the v2 completeness axes for JRA (run_v2.COMPLETE_CORE
 #: ['jra']). All three are model inputs, so the gate judges exactly

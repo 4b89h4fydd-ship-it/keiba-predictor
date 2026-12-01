@@ -109,7 +109,6 @@ jobs:
                 --targets "$DAY/course-analysis-targets.json" \
                 --newspaper "$BOX/newspaper.json" \
                 --pace-forecast "$BOX/pace-forecast.json" \
-                --pro-index "$BOX/pro-index.json" \
                 --nk-judgements "$BOX/nk-judgements.json" \
                 --stable-comments "$BOX/stable-comments.json" \
                 --odds "$BOX/odds.json" \
