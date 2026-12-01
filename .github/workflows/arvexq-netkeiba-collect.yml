@@ -47,10 +47,9 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: arvexq-netkeiba-collect
-  cancel-in-progress: false
-
+# Concurrency sits on the collect job only: the frequent gate-only runs
+# (workflow_run triggers) must not queue behind or displace a pending
+# collection.
 jobs:
   gate:
     runs-on: ubuntu-24.04
@@ -80,6 +79,9 @@ jobs:
   collect:
     needs: gate
     if: needs.gate.outputs.run == '1'
+    concurrency:
+      group: arvexq-netkeiba-collect
+      cancel-in-progress: false
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     steps:
