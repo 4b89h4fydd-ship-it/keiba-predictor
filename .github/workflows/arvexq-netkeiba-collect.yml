@@ -42,7 +42,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: arvexq-netkeiba-collect-v5
+  group: arvexq-netkeiba-collect
   cancel-in-progress: false
 
 jobs:
@@ -99,21 +99,33 @@ jobs:
           fi
 
       - name: Build nk materials (per circuit)
+        id: build
         if: always()
+        continue-on-error: true
         run: |
           D="${{ steps.target.outputs.date }}"
+          DAY="rewrite/data/nk_forward/$D"
+          BUILD_FAILURE=0
           for C in jra nar; do
-            BOX="rewrite/data/nk_forward/$D/$C"
+            BOX="$DAY/$C"
             if [ -f "$BOX/speed-index.json" ]; then
               python scripts/arvexq_nk_materials_build.py \
                 --date "$D" \
                 --speed-index "$BOX/speed-index.json" \
                 --course-analysis "$BOX/course-analysis.json" \
-                --targets "rewrite/data/nk_forward/$D/course-analysis-targets.json" \
+                --targets "$DAY/course-analysis-targets.json" \
                 --newspaper "$BOX/newspaper.json" \
                 --pace-forecast "$BOX/pace-forecast.json" \
+                --pro-index "$BOX/pro-index.json" \
+                --nk-judgements "$BOX/nk-judgements.json" \
+                --stable-comments "$BOX/stable-comments.json" \
+                --odds "$BOX/odds.json" \
+                --horse-analysis "$BOX/horse-analysis.json" \
+                --race-entries "$BOX/race-entries.json" \
+                --race-details-dir "$DAY/race-details" \
+                --horse-profiles "$DAY/horse-profiles.json" \
                 --out "rewrite/data/nk_materials/$D-$C.json" \
-                || echo "::warning::materials builder failed for $C (log above)"
+                || BUILD_FAILURE=1
             else
               echo "no collected box for $C; builder skipped"
             fi
@@ -149,6 +161,10 @@ jobs:
                              encoding="utf-8")
               print(f"wrote {out}: {len(races)} races")
           PY
+          if [ "$BUILD_FAILURE" -ne 0 ]; then
+            echo "::error::one or more circuit material builds are incomplete"
+            exit 1
+          fi
         env:
           TARGET_DATE: ${{ steps.target.outputs.date }}
 
@@ -166,7 +182,7 @@ jobs:
           fi
 
       - name: Gate verdict
-        if: steps.collect.outcome == 'failure'
+        if: steps.collect.outcome == 'failure' || steps.build.outcome == 'failure'
         run: |
-          echo "::error::coverage gate failed for ${{ steps.target.outputs.date }} — see the collect log and collection-failures.json"
+          echo "::error::netkeiba collect/build failed for ${{ steps.target.outputs.date }} — see the collect log, build output, and collection-failures.json"
           exit 1
