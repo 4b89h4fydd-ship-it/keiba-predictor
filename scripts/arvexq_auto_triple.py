@@ -52,15 +52,17 @@ def targets(date: str) -> tuple[str, list[str]] | None:
 
 
 def pairs(cands: list[dict]) -> list[tuple[float, dict, dict]]:
+    """1st→2nd probabilities, discounted Harville (2nd ∝ p^0.75)."""
     out = []
     for a in cands:
         pa = a.get("winProbability") or 0
+        s2 = sum((c.get("winProbability") or 0) ** 0.75 for c in cands if c is not a)
         for b in cands:
             if a is b:
                 continue
             pb = b.get("winProbability") or 0
-            if pa < 1 and pa > 0:
-                out.append((pa * pb / (1 - pa), a, b))
+            if pa > 0 and s2 > 0:
+                out.append((pa * pb ** 0.75 / s2, a, b))
     out.sort(key=lambda x: -x[0])
     return out
 

@@ -263,7 +263,11 @@ def _apply_selected(
                         "firstName": first["name"],
                         "secondNumber": second["number"],
                         "secondName": second["name"],
-                        "prob": round(first["winProbability"] * second["winProbability"] / denom, 6),
+                        # discounted Harville, 2nd ∝ p^0.75 (2026-12-02)
+                        "prob": round(first["winProbability"] * second["winProbability"] ** 0.75
+                                      / max(sum((c.get("winProbability") or 0) ** 0.75
+                                                for c in race.get("candidates") or []
+                                                if c.get("number") != first["number"]), 1e-12), 6),
                         "reason": reason,
                     }
                 )

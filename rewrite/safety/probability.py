@@ -7,7 +7,15 @@ from itertools import permutations
 from math import fsum, isfinite
 
 
-def distribution(strengths: dict[int, float]) -> dict[tuple[int, ...], float]:
+#: Discounted Harville (Lo & Bacon-Shone) for 2nd and 3rd place, fitted on
+#: 4,794 NAR races 2026-08-14..11-29 (first half fit, second half check:
+#: placing log-loss 3.603 -> 3.520). Plain Harville overrates favourites
+#: for 2nd/3rd and underrates the rest ("紐荒れ"), 2026-12-02.
+PLACE_DISCOUNT = (1.0, 0.75, 0.65)
+
+
+def distribution(strengths: dict[int, float],
+                 discount: tuple[float, float, float] | None = None) -> dict[tuple[int, ...], float]:
     if len(strengths) < 2 or any(type(n) is not int or n < 1 for n in strengths):
         raise ValueError('invalid runner identities')
     if any(not isfinite(s) or s <= 0 for s in strengths.values()):
@@ -16,12 +24,14 @@ def distribution(strengths: dict[int, float]) -> dict[tuple[int, ...], float]:
     weights = {n: s / scale for n, s in strengths.items()}
     if any(s == 0 for s in weights.values()):
         raise ValueError('strength range exceeds numeric precision')
+    lam = tuple(discount) if discount else (1.0, 1.0, 1.0)
     outcomes = {}
     for order in permutations(weights, min(3, len(weights))):
         probability = 1.0
         remaining = set(weights)
-        for n in order:
-            probability *= weights[n] / fsum(weights[k] for k in remaining)
+        for pos, n in enumerate(order):
+            e = lam[pos]
+            probability *= weights[n] ** e / fsum(weights[k] ** e for k in remaining)
             remaining.remove(n)
         outcomes[order] = probability
     if abs(fsum(outcomes.values()) - 1) > 1e-10:

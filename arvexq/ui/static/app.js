@@ -663,25 +663,31 @@
   }
   /* Bets from the odds-aware order: 複勝◎ + ワイド◎-○ / ◎-▲ (walk-forward
      on payouts, 2026-11-22..30: NAR 84%, JRA 89%; not yet above 100%). */
-  /* P(top 3) of each horse from win probabilities (Harville). */
+  /* P(top 3) of each horse from win probabilities, discounted Harville
+     (2nd ∝ p^0.75, 3rd ∝ p^0.65; plain Harville overrated favourites for
+     2nd/3rd on 4,794 NAR races, 2026-12-02). */
+  var L2 = 0.75, L3 = 0.65;
   function harvilleTop3(q) {
     var ns = Object.keys(q).map(Number), out = {};
-    ns.forEach(function (i) {
-      var t = q[i];
-      ns.forEach(function (j) {
-        if (j === i) return;
-        var pj = q[j];
-        if (pj >= 1) return;
-        t += pj * q[i] / (1 - pj);
-        ns.forEach(function (k) {
-          if (k === i || k === j) return;
-          var rest = 1 - pj - q[k];
-          if (rest <= 0) return;
-          t += pj * q[k] / (1 - pj) * q[i] / rest;
+    ns.forEach(function (i) { out[i] = q[i]; });
+    ns.forEach(function (a) {
+      var s2 = 0;
+      ns.forEach(function (k) { if (k !== a) s2 += Math.pow(q[k], L2); });
+      if (!(s2 > 0)) return;
+      ns.forEach(function (b) {
+        if (b === a) return;
+        var pab = q[a] * Math.pow(q[b], L2) / s2;
+        out[b] += pab;
+        var s3 = 0;
+        ns.forEach(function (k) { if (k !== a && k !== b) s3 += Math.pow(q[k], L3); });
+        if (!(s3 > 0)) return;
+        ns.forEach(function (c) {
+          if (c === a || c === b) return;
+          out[c] += pab * Math.pow(q[c], L3) / s3;
         });
       });
-      out[i] = Math.min(1, t);
     });
+    ns.forEach(function (i) { out[i] = Math.min(1, out[i]); });
     return out;
   }
   function oddsAwareBets(q) {
@@ -844,8 +850,9 @@
      exist, the model's top exactas whose market share (Harville from
      the win odds) is below the model's — up to 3 per leg. */
   function harvilleExacta(pr, a, b) {
-    var pa = pr[a] || 0, pb = pr[b] || 0;
-    return pa < 1 ? pa * pb / (1 - pa) : 0;
+    var pa = pr[a] || 0, pb = pr[b] || 0, s2 = 0;
+    Object.keys(pr).forEach(function (k) { if (Number(k) !== Number(a)) s2 += Math.pow(pr[k] || 0, L2); });
+    return s2 > 0 ? pa * Math.pow(pb, L2) / s2 : 0;
   }
   function renderTripleBets() {
     fetchJson(staticTripleUrl(todayJst())).then(function (body) {
