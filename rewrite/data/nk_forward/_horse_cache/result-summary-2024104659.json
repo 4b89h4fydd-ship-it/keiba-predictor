@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024104659",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "2歳2組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ゆうと競馬デビュー記(2歳)",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2026/10/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "富有柿特別(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/06",
+    "venue": "4中山2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/29",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "17",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/05",
+  "graded": [],
+  "win_races": []
+ }
+}

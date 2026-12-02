@@ -1,0 +1,47 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022101586",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2025/07/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "祝!向井陽くん20歳(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "開拓者と進む道標AZ(3歳)",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2025/06/07",
+    "venue": "3阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/30",
+    "venue": "2中京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/07/29",
+  "graded": [],
+  "win_races": []
+ }
+}

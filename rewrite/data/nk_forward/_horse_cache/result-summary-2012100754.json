@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012100754",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2015/07/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳9",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/06/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳10",
+    "finish": "4",
+    "prize": 13.2
+   },
+   {
+    "date": "2015/05/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳十",
+    "finish": "4",
+    "prize": 14.3
+   },
+   {
+    "date": "2015/05/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳11",
+    "finish": "3",
+    "prize": 19.8
+   },
+   {
+    "date": "2015/02/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "菜の花賞",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8 イ",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳9 ロ 未受賞(未出走)",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2014/12/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2015/07/02",
+  "graded": [],
+  "win_races": []
+ }
+}

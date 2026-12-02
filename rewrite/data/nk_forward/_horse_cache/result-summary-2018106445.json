@@ -1,0 +1,135 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018106445",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2021/12/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C25組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C26組",
+    "finish": "5",
+    "prize": 2.6
+   },
+   {
+    "date": "2021/11/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C26組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C29組",
+    "finish": "5",
+    "prize": 2.6
+   },
+   {
+    "date": "2021/11/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C26組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C25組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C24組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳11組",
+    "finish": "4",
+    "prize": 4.1
+   },
+   {
+    "date": "2021/09/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳10組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳12組",
+    "finish": "3",
+    "prize": 6.1
+   },
+   {
+    "date": "2021/08/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "3",
+    "prize": 6.1
+   },
+   {
+    "date": "2021/07/11",
+    "venue": "3小倉4",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/27",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/13",
+    "venue": "4中京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/31",
+    "venue": "1小倉6",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/12/20",
+  "graded": [],
+  "win_races": []
+ }
+}

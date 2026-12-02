@@ -1,0 +1,196 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022107328",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "オクトーバースプリン(B2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "屏風ヶ浦スプリント(B2)",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2026/07/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "夏紅特別(B3二)",
+    "finish": "1",
+    "prize": 240.0
+   },
+   {
+    "date": "2026/07/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "江戸切子特別(B3二)",
+    "finish": "3",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/06/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "末摘花特別(B3二)",
+    "finish": "5",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/05/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "早苗月特別(B3二)",
+    "finish": "2",
+    "prize": 96.0
+   },
+   {
+    "date": "2026/04/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ファイナルアンサー賞(B3)",
+    "finish": "3",
+    "prize": 52.5
+   },
+   {
+    "date": "2026/03/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "啓蟄特別(B3二)",
+    "finish": "4",
+    "prize": 36.0
+   },
+   {
+    "date": "2026/02/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "大寒特別(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "宝船特別(B3)",
+    "finish": "4",
+    "prize": 36.0
+   },
+   {
+    "date": "2025/12/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "雪模様特別(B3)",
+    "finish": "3",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/11/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "七竈賞(B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "カンチェンジュンガ賞(C1二)",
+    "finish": "2",
+    "prize": 72.0
+   },
+   {
+    "date": "2025/07/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "バカラ賞(C1二)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "末摘花特別(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "海風スプリント(3歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2025/05/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ブレッザ賞(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "レインボー賞(3歳)",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/03/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シュトゥルムヴィント(3歳)",
+    "finish": "3",
+    "prize": 62.5
+   },
+   {
+    "date": "2024/11/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "つばめ賞(2歳)",
+    "finish": "1",
+    "prize": 220.0
+   },
+   {
+    "date": "2024/10/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/10/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/07/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/11/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/10/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

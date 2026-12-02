@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100832",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2025/10/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "トルマリン特別(OP)(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サンライズカップ〔H(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "クラブコンサドーレ特(OP)(2歳)",
+    "finish": "3",
+    "prize": 21.0
+   },
+   {
+    "date": "2025/09/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "クンツァイト特別(OP)(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/05/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "2",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/10/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/06/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

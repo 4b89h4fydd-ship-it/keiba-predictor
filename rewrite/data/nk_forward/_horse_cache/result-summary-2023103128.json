@@ -1,0 +1,72 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103128",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "小春日和ダッシュ(C2C3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2025/11/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "3",
+    "prize": 12.6
+   },
+   {
+    "date": "2025/10/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道きたやさい賞(2歳)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2025/09/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 14.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/03/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

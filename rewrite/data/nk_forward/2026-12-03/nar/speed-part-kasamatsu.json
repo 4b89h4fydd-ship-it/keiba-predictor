@@ -1,0 +1,2354 @@
+{
+ "date": "2026-12-03",
+ "material": "speed index",
+ "venue": "笠松",
+ "races": {
+  "202647120301": {
+   "horses": {
+    "1": {
+     "name": "ジャムリスチール",
+     "nk_best": 12,
+     "nk_avg5": 5,
+     "nk_dist": null,
+     "nk_course": -19,
+     "nk_recent": [
+      12,
+      9,
+      -19
+     ],
+     "nk_recent5": [
+      10,
+      12,
+      12,
+      9,
+      19
+     ]
+    },
+    "2": {
+     "name": "ナガイアイダ",
+     "nk_best": 15,
+     "nk_avg5": -2,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": [
+      -14,
+      -2,
+      15
+     ],
+     "nk_recent5": [
+      12,
+      3,
+      14,
+      2,
+      15
+     ]
+    },
+    "3": {
+     "name": "テンリュウブラック",
+     "nk_best": 3,
+     "nk_avg5": -20,
+     "nk_dist": 3,
+     "nk_course": -59,
+     "nk_recent": [
+      -1,
+      3,
+      -59
+     ],
+     "nk_recent5": [
+      1,
+      42,
+      1,
+      3,
+      59
+     ]
+    },
+    "4": {
+     "name": "エムティグレース",
+     "nk_best": 10,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": -15,
+     "nk_recent": [
+      10,
+      -19,
+      -15
+     ],
+     "nk_recent5": [
+      10,
+      null,
+      10,
+      19,
+      15
+     ]
+    },
+    "5": {
+     "name": "エイシンキューティ",
+     "nk_best": 29,
+     "nk_avg5": null,
+     "nk_dist": 29,
+     "nk_course": 29,
+     "nk_recent": [
+      2,
+      29,
+      -12
+     ],
+     "nk_recent5": [
+      null,
+      5,
+      2,
+      29,
+      12
+     ]
+    },
+    "6": {
+     "name": "ノースバレリーナ",
+     "nk_best": -9,
+     "nk_avg5": -24,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": [
+      -33,
+      -30,
+      -14
+     ],
+     "nk_recent5": [
+      16,
+      26,
+      33,
+      30,
+      14
+     ]
+    },
+    "7": {
+     "name": "ブラックレイシ",
+     "nk_best": 17,
+     "nk_avg5": 0,
+     "nk_dist": null,
+     "nk_course": -4,
+     "nk_recent": [
+      1,
+      -1,
+      -4
+     ],
+     "nk_recent5": [
+      11,
+      17,
+      1,
+      1,
+      4
+     ]
+    },
+    "8": {
+     "name": "ハーフサイズ",
+     "nk_best": -15,
+     "nk_avg5": -38,
+     "nk_dist": -15,
+     "nk_course": -15,
+     "nk_recent": [
+      -38,
+      -33,
+      -42
+     ],
+     "nk_recent5": [
+      64,
+      15,
+      38,
+      33,
+      42
+     ]
+    }
+   }
+  },
+  "202647120302": {
+   "horses": {
+    "1": {
+     "name": "エースオブスペーズ",
+     "nk_best": 50,
+     "nk_avg5": 18,
+     "nk_dist": 62,
+     "nk_course": 62,
+     "nk_recent": [
+      20,
+      15,
+      -6
+     ],
+     "nk_recent5": [
+      28,
+      35,
+      20,
+      15,
+      6
+     ]
+    },
+    "2": {
+     "name": "サーバルマインド",
+     "nk_best": 70,
+     "nk_avg5": 49,
+     "nk_dist": 70,
+     "nk_course": 70,
+     "nk_recent": [
+      70,
+      47,
+      50
+     ],
+     "nk_recent5": [
+      31,
+      47,
+      70,
+      47,
+      50
+     ]
+    },
+    "3": {
+     "name": "シホノソルジェンテ",
+     "nk_best": 48,
+     "nk_avg5": 35,
+     "nk_dist": 42,
+     "nk_course": 48,
+     "nk_recent": [
+      41,
+      48,
+      6
+     ],
+     "nk_recent5": [
+      40,
+      42,
+      41,
+      48,
+      6
+     ]
+    },
+    "4": {
+     "name": "シバノテンテン",
+     "nk_best": 40,
+     "nk_avg5": 21,
+     "nk_dist": 40,
+     "nk_course": 40,
+     "nk_recent": [
+      19,
+      36,
+      25
+     ],
+     "nk_recent5": [
+      15,
+      40,
+      19,
+      36,
+      25
+     ]
+    },
+    "5": {
+     "name": "ラブリーボニータ",
+     "nk_best": 62,
+     "nk_avg5": 29,
+     "nk_dist": 62,
+     "nk_course": 62,
+     "nk_recent": [
+      19,
+      36,
+      46
+     ],
+     "nk_recent5": [
+      35,
+      7,
+      19,
+      36,
+      46
+     ]
+    },
+    "6": {
+     "name": "フィティテラ",
+     "nk_best": 45,
+     "nk_avg5": 10,
+     "nk_dist": 45,
+     "nk_course": 45,
+     "nk_recent": [
+      45,
+      32,
+      1
+     ],
+     "nk_recent5": [
+      42,
+      13,
+      45,
+      32,
+      1
+     ]
+    },
+    "7": {
+     "name": "マスティカーレ",
+     "nk_best": 64,
+     "nk_avg5": null,
+     "nk_dist": 64,
+     "nk_course": 64,
+     "nk_recent": [
+      64,
+      48,
+      34
+     ],
+     "nk_recent5": [
+      72,
+      8,
+      64,
+      48,
+      34
+     ]
+    },
+    "8": {
+     "name": "モーモーブラウン",
+     "nk_best": 41,
+     "nk_avg5": 28,
+     "nk_dist": 41,
+     "nk_course": 41,
+     "nk_recent": [
+      35,
+      31,
+      17
+     ],
+     "nk_recent5": [
+      16,
+      41,
+      35,
+      31,
+      17
+     ]
+    },
+    "9": {
+     "name": "キミニメロメロ",
+     "nk_best": 47,
+     "nk_avg5": null,
+     "nk_dist": 47,
+     "nk_course": 47,
+     "nk_recent": [
+      34,
+      27,
+      -3
+     ],
+     "nk_recent5": [
+      null,
+      47,
+      34,
+      27,
+      3
+     ]
+    },
+    "10": {
+     "name": "テルケンレングレー",
+     "nk_best": 39,
+     "nk_avg5": 24,
+     "nk_dist": 30,
+     "nk_course": 39,
+     "nk_recent": [
+      30,
+      25,
+      4
+     ],
+     "nk_recent5": [
+      21,
+      39,
+      30,
+      25,
+      4
+     ]
+    },
+    "11": {
+     "name": "メイショウナナカゼ",
+     "nk_best": 37,
+     "nk_avg5": 13,
+     "nk_dist": 37,
+     "nk_course": 37,
+     "nk_recent": [
+      34,
+      25,
+      9
+     ],
+     "nk_recent5": [
+      9,
+      10,
+      34,
+      25,
+      9
+     ]
+    }
+   }
+  },
+  "202647120303": {
+   "horses": {
+    "1": {
+     "name": "ブリッド",
+     "nk_best": -38,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": [
+      null,
+      null,
+      -38
+     ],
+     "nk_recent5": [
+      null,
+      null,
+      null,
+      null,
+      38
+     ]
+    },
+    "2": {
+     "name": "タリタ",
+     "nk_best": 38,
+     "nk_avg5": 8,
+     "nk_dist": -8,
+     "nk_course": -8,
+     "nk_recent": [
+      38,
+      25,
+      -8
+     ],
+     "nk_recent5": [
+      13,
+      30,
+      38,
+      25,
+      8
+     ]
+    },
+    "3": {
+     "name": "ヴィペチカ",
+     "nk_best": 37,
+     "nk_avg5": null,
+     "nk_dist": 37,
+     "nk_course": 37,
+     "nk_recent": [
+      9,
+      37,
+      18
+     ],
+     "nk_recent5": [
+      null,
+      null,
+      9,
+      37,
+      18
+     ]
+    },
+    "4": {
+     "name": "ラヴトリガー",
+     "nk_best": 35,
+     "nk_avg5": null,
+     "nk_dist": 35,
+     "nk_course": 29,
+     "nk_recent": [
+      44,
+      35,
+      29
+     ],
+     "nk_recent5": [
+      null,
+      null,
+      44,
+      35,
+      29
+     ]
+    },
+    "5": {
+     "name": "トサノリンドウ",
+     "nk_best": 13,
+     "nk_avg5": -11,
+     "nk_dist": 13,
+     "nk_course": 13,
+     "nk_recent": [
+      -5,
+      13,
+      -12
+     ],
+     "nk_recent5": [
+      33,
+      20,
+      5,
+      13,
+      12
+     ]
+    },
+    "6": {
+     "name": "イザベル",
+     "nk_best": 36,
+     "nk_avg5": null,
+     "nk_dist": 36,
+     "nk_course": null,
+     "nk_recent": [
+      62,
+      53,
+      36
+     ],
+     "nk_recent5": [
+      40,
+      56,
+      62,
+      53,
+      36
+     ]
+    },
+    "7": {
+     "name": "モチロンコクラ",
+     "nk_best": 7,
+     "nk_avg5": null,
+     "nk_dist": 7,
+     "nk_course": 7,
+     "nk_recent": [
+      5,
+      -14,
+      7
+     ],
+     "nk_recent5": [
+      28,
+      51,
+      5,
+      14,
+      7
+     ]
+    },
+    "8": {
+     "name": "オカノメモリー",
+     "nk_best": 32,
+     "nk_avg5": 19,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": [
+      22,
+      10,
+      18
+     ],
+     "nk_recent5": [
+      13,
+      32,
+      22,
+      10,
+      18
+     ]
+    }
+   }
+  },
+  "202647120304": {
+   "horses": {
+    "1": {
+     "name": "アースリーブラ",
+     "nk_best": 35,
+     "nk_avg5": 25,
+     "nk_dist": 35,
+     "nk_course": 35,
+     "nk_recent": [
+      31,
+      23,
+      23
+     ],
+     "nk_recent5": [
+      13,
+      35,
+      31,
+      23,
+      23
+     ]
+    },
+    "2": {
+     "name": "ヴェルメイユドール",
+     "nk_best": 49,
+     "nk_avg5": 30,
+     "nk_dist": 49,
+     "nk_course": 49,
+     "nk_recent": [
+      46,
+      23,
+      14
+     ],
+     "nk_recent5": [
+      47,
+      18,
+      46,
+      23,
+      14
+     ]
+    },
+    "3": {
+     "name": "ミラクルム",
+     "nk_best": 34,
+     "nk_avg5": 16,
+     "nk_dist": 34,
+     "nk_course": 34,
+     "nk_recent": [
+      26,
+      28,
+      15
+     ],
+     "nk_recent5": [
+      10,
+      0,
+      26,
+      28,
+      15
+     ]
+    },
+    "4": {
+     "name": "ケルティックハーツ",
+     "nk_best": 52,
+     "nk_avg5": null,
+     "nk_dist": 52,
+     "nk_course": 52,
+     "nk_recent": [
+      47,
+      41,
+      45
+     ],
+     "nk_recent5": [
+      29,
+      null,
+      47,
+      41,
+      45
+     ]
+    },
+    "5": {
+     "name": "ギンノアラナミ",
+     "nk_best": 40,
+     "nk_avg5": 19,
+     "nk_dist": 52,
+     "nk_course": 52,
+     "nk_recent": [
+      14,
+      -4,
+      26
+     ],
+     "nk_recent5": [
+      22,
+      35,
+      14,
+      4,
+      26
+     ]
+    },
+    "6": {
+     "name": "コパノエルバス",
+     "nk_best": 43,
+     "nk_avg5": 29,
+     "nk_dist": 30,
+     "nk_course": 43,
+     "nk_recent": [
+      29,
+      43,
+      17
+     ],
+     "nk_recent5": [
+      25,
+      30,
+      29,
+      43,
+      17
+     ]
+    },
+    "7": {
+     "name": "スイートポメロ",
+     "nk_best": 34,
+     "nk_avg5": null,
+     "nk_dist": 34,
+     "nk_course": 34,
+     "nk_recent": [
+      70,
+      29,
+      34
+     ],
+     "nk_recent5": [
+      58,
+      82,
+      70,
+      29,
+      34
+     ]
+    },
+    "8": {
+     "name": "トパーズテソーロ",
+     "nk_best": 66,
+     "nk_avg5": 45,
+     "nk_dist": 66,
+     "nk_course": 66,
+     "nk_recent": [
+      66,
+      51,
+      57
+     ],
+     "nk_recent5": [
+      34,
+      15,
+      66,
+      51,
+      57
+     ]
+    },
+    "9": {
+     "name": "マーレイン",
+     "nk_best": 47,
+     "nk_avg5": 22,
+     "nk_dist": 61,
+     "nk_course": 57,
+     "nk_recent": [
+      34,
+      27,
+      3
+     ],
+     "nk_recent5": [
+      24,
+      20,
+      34,
+      27,
+      3
+     ]
+    },
+    "10": {
+     "name": "アイオンザボール",
+     "nk_best": 44,
+     "nk_avg5": 33,
+     "nk_dist": 44,
+     "nk_course": 44,
+     "nk_recent": [
+      44,
+      35,
+      36
+     ],
+     "nk_recent5": [
+      7,
+      43,
+      44,
+      35,
+      36
+     ]
+    }
+   }
+  },
+  "202647120305": {
+   "horses": {
+    "1": {
+     "name": "チュウワアスコット",
+     "nk_best": 37,
+     "nk_avg5": 17,
+     "nk_dist": 50,
+     "nk_course": 50,
+     "nk_recent": [
+      29,
+      21,
+      -18
+     ],
+     "nk_recent5": [
+      37,
+      17,
+      29,
+      21,
+      18
+     ]
+    },
+    "2": {
+     "name": "オールマイタイム",
+     "nk_best": 47,
+     "nk_avg5": 19,
+     "nk_dist": 53,
+     "nk_course": 53,
+     "nk_recent": [
+      14,
+      20,
+      18
+     ],
+     "nk_recent5": [
+      20,
+      24,
+      14,
+      20,
+      18
+     ]
+    },
+    "3": {
+     "name": "ミユキアモーレミオ",
+     "nk_best": 55,
+     "nk_avg5": 19,
+     "nk_dist": 55,
+     "nk_course": 55,
+     "nk_recent": [
+      28,
+      44,
+      16
+     ],
+     "nk_recent5": [
+      19,
+      24,
+      28,
+      44,
+      16
+     ]
+    },
+    "4": {
+     "name": "オメガヒストリー",
+     "nk_best": 61,
+     "nk_avg5": 42,
+     "nk_dist": 61,
+     "nk_course": 61,
+     "nk_recent": [
+      61,
+      57,
+      27
+     ],
+     "nk_recent5": [
+      20,
+      46,
+      61,
+      57,
+      27
+     ]
+    },
+    "5": {
+     "name": "クリチャーシシー",
+     "nk_best": 43,
+     "nk_avg5": 19,
+     "nk_dist": 44,
+     "nk_course": 44,
+     "nk_recent": [
+      34,
+      41,
+      34
+     ],
+     "nk_recent5": [
+      17,
+      31,
+      34,
+      41,
+      34
+     ]
+    },
+    "6": {
+     "name": "マイクハージュ",
+     "nk_best": 44,
+     "nk_avg5": 20,
+     "nk_dist": 51,
+     "nk_course": 51,
+     "nk_recent": [
+      44,
+      18,
+      1
+     ],
+     "nk_recent5": [
+      24,
+      12,
+      44,
+      18,
+      1
+     ]
+    },
+    "7": {
+     "name": "ヒロノエクスカリバ",
+     "nk_best": 53,
+     "nk_avg5": 29,
+     "nk_dist": 53,
+     "nk_course": 53,
+     "nk_recent": [
+      36,
+      30,
+      20
+     ],
+     "nk_recent5": [
+      33,
+      25,
+      36,
+      30,
+      20
+     ]
+    },
+    "8": {
+     "name": "モーニングフジ",
+     "nk_best": 58,
+     "nk_avg5": 35,
+     "nk_dist": 60,
+     "nk_course": 60,
+     "nk_recent": [
+      43,
+      38,
+      14
+     ],
+     "nk_recent5": [
+      58,
+      20,
+      43,
+      38,
+      14
+     ]
+    },
+    "9": {
+     "name": "セブンスリーローズ",
+     "nk_best": 47,
+     "nk_avg5": null,
+     "nk_dist": 60,
+     "nk_course": 60,
+     "nk_recent": [
+      31,
+      44,
+      1
+     ],
+     "nk_recent5": [
+      4,
+      null,
+      31,
+      44,
+      1
+     ]
+    },
+    "10": {
+     "name": "サクラトップグッド",
+     "nk_best": 59,
+     "nk_avg5": null,
+     "nk_dist": 61,
+     "nk_course": 61,
+     "nk_recent": [
+      48,
+      null,
+      -5
+     ],
+     "nk_recent5": [
+      47,
+      42,
+      48,
+      null,
+      5
+     ]
+    },
+    "11": {
+     "name": "ビーストウォーズ",
+     "nk_best": 52,
+     "nk_avg5": 42,
+     "nk_dist": 33,
+     "nk_course": 52,
+     "nk_recent": [
+      46,
+      52,
+      33
+     ],
+     "nk_recent5": [
+      48,
+      33,
+      46,
+      52,
+      33
+     ]
+    },
+    "12": {
+     "name": "ココナッツコースト",
+     "nk_best": null,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": [
+      67,
+      81,
+      88
+     ],
+     "nk_recent5": [
+      null,
+      77,
+      67,
+      81,
+      88
+     ]
+    }
+   }
+  },
+  "202647120306": {
+   "horses": {
+    "1": {
+     "name": "スマートエトワール",
+     "nk_best": 58,
+     "nk_avg5": 39,
+     "nk_dist": 25,
+     "nk_course": 52,
+     "nk_recent": [
+      52,
+      42,
+      25
+     ],
+     "nk_recent5": [
+      54,
+      23,
+      52,
+      42,
+      25
+     ]
+    },
+    "2": {
+     "name": "ヴェントステラーレ",
+     "nk_best": 62,
+     "nk_avg5": null,
+     "nk_dist": 62,
+     "nk_course": 62,
+     "nk_recent": [
+      57,
+      62,
+      38
+     ],
+     "nk_recent5": [
+      35,
+      80,
+      57,
+      62,
+      38
+     ]
+    },
+    "3": {
+     "name": "ファインブライト",
+     "nk_best": 61,
+     "nk_avg5": null,
+     "nk_dist": null,
+     "nk_course": 44,
+     "nk_recent": [
+      71,
+      null,
+      44
+     ],
+     "nk_recent5": [
+      66,
+      61,
+      71,
+      null,
+      44
+     ]
+    },
+    "4": {
+     "name": "チャーミングドール",
+     "nk_best": 45,
+     "nk_avg5": 25,
+     "nk_dist": 22,
+     "nk_course": 58,
+     "nk_recent": [
+      33,
+      36,
+      -3
+     ],
+     "nk_recent5": [
+      36,
+      22,
+      33,
+      36,
+      3
+     ]
+    },
+    "5": {
+     "name": "グランシャン",
+     "nk_best": 83,
+     "nk_avg5": null,
+     "nk_dist": 50,
+     "nk_course": 50,
+     "nk_recent": [
+      44,
+      40,
+      25
+     ],
+     "nk_recent5": [
+      74,
+      50,
+      44,
+      40,
+      25
+     ]
+    },
+    "6": {
+     "name": "ミミコチャン",
+     "nk_best": 35,
+     "nk_avg5": 16,
+     "nk_dist": 34,
+     "nk_course": 52,
+     "nk_recent": [
+      3,
+      20,
+      25
+     ],
+     "nk_recent5": [
+      18,
+      13,
+      3,
+      20,
+      25
+     ]
+    },
+    "7": {
+     "name": "ミラクルボーン",
+     "nk_best": 28,
+     "nk_avg5": 17,
+     "nk_dist": 28,
+     "nk_course": 28,
+     "nk_recent": [
+      22,
+      17,
+      28
+     ],
+     "nk_recent5": [
+      9,
+      7,
+      22,
+      17,
+      28
+     ]
+    },
+    "8": {
+     "name": "フレンドキング",
+     "nk_best": 48,
+     "nk_avg5": 29,
+     "nk_dist": 48,
+     "nk_course": 48,
+     "nk_recent": [
+      19,
+      41,
+      25
+     ],
+     "nk_recent5": [
+      36,
+      26,
+      19,
+      41,
+      25
+     ]
+    },
+    "9": {
+     "name": "レッツゴーファイト",
+     "nk_best": 40,
+     "nk_avg5": 14,
+     "nk_dist": null,
+     "nk_course": 21,
+     "nk_recent": [
+      12,
+      20,
+      21
+     ],
+     "nk_recent5": [
+      10,
+      26,
+      12,
+      20,
+      21
+     ]
+    },
+    "10": {
+     "name": "スザンナ",
+     "nk_best": 36,
+     "nk_avg5": 30,
+     "nk_dist": 32,
+     "nk_course": 36,
+     "nk_recent": [
+      32,
+      32,
+      25
+     ],
+     "nk_recent5": [
+      25,
+      36,
+      32,
+      32,
+      25
+     ]
+    }
+   }
+  },
+  "202647120307": {
+   "horses": {
+    "1": {
+     "name": "フローズンキス",
+     "nk_best": 48,
+     "nk_avg5": 30,
+     "nk_dist": 46,
+     "nk_course": 46,
+     "nk_recent": [
+      46,
+      28,
+      27
+     ],
+     "nk_recent5": [
+      27,
+      21,
+      46,
+      28,
+      27
+     ]
+    },
+    "2": {
+     "name": "カレンアイバーソン",
+     "nk_best": 43,
+     "nk_avg5": 19,
+     "nk_dist": 32,
+     "nk_course": 45,
+     "nk_recent": [
+      42,
+      30,
+      0
+     ],
+     "nk_recent5": [
+      8,
+      29,
+      42,
+      30,
+      0
+     ]
+    },
+    "3": {
+     "name": "メモリーフィルム",
+     "nk_best": 51,
+     "nk_avg5": 22,
+     "nk_dist": -20,
+     "nk_course": 51,
+     "nk_recent": [
+      51,
+      41,
+      -23
+     ],
+     "nk_recent5": [
+      8,
+      32,
+      51,
+      41,
+      23
+     ]
+    },
+    "4": {
+     "name": "リックノワール",
+     "nk_best": 39,
+     "nk_avg5": 29,
+     "nk_dist": 35,
+     "nk_course": 45,
+     "nk_recent": [
+      38,
+      22,
+      28
+     ],
+     "nk_recent5": [
+      25,
+      30,
+      38,
+      22,
+      28
+     ]
+    },
+    "5": {
+     "name": "マルシェ",
+     "nk_best": 56,
+     "nk_avg5": 29,
+     "nk_dist": null,
+     "nk_course": 41,
+     "nk_recent": [
+      11,
+      41,
+      17
+     ],
+     "nk_recent5": [
+      26,
+      48,
+      11,
+      41,
+      17
+     ]
+    },
+    "6": {
+     "name": "ビロングトゥミー",
+     "nk_best": 44,
+     "nk_avg5": null,
+     "nk_dist": 44,
+     "nk_course": 44,
+     "nk_recent": [
+      52,
+      88,
+      44
+     ],
+     "nk_recent5": [
+      null,
+      86,
+      52,
+      88,
+      44
+     ]
+    },
+    "7": {
+     "name": "グレートジーンズ",
+     "nk_best": 36,
+     "nk_avg5": 33,
+     "nk_dist": 32,
+     "nk_course": 38,
+     "nk_recent": [
+      33,
+      36,
+      35
+     ],
+     "nk_recent5": [
+      32,
+      30,
+      33,
+      36,
+      35
+     ]
+    },
+    "8": {
+     "name": "テーオーウィルソン",
+     "nk_best": 41,
+     "nk_avg5": 18,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": [
+      22,
+      11,
+      9
+     ],
+     "nk_recent5": [
+      30,
+      17,
+      22,
+      11,
+      9
+     ]
+    },
+    "9": {
+     "name": "リアルカイザー",
+     "nk_best": 44,
+     "nk_avg5": 23,
+     "nk_dist": 32,
+     "nk_course": 44,
+     "nk_recent": [
+      35,
+      22,
+      32
+     ],
+     "nk_recent5": [
+      4,
+      30,
+      35,
+      22,
+      32
+     ]
+    },
+    "10": {
+     "name": "エスポワールドロワ",
+     "nk_best": 28,
+     "nk_avg5": 19,
+     "nk_dist": 26,
+     "nk_course": 55,
+     "nk_recent": [
+      12,
+      7,
+      23
+     ],
+     "nk_recent5": [
+      23,
+      28,
+      12,
+      7,
+      23
+     ]
+    }
+   }
+  },
+  "202647120308": {
+   "horses": {
+    "1": {
+     "name": "クロイゼルング",
+     "nk_best": 49,
+     "nk_avg5": 29,
+     "nk_dist": 57,
+     "nk_course": 49,
+     "nk_recent": [
+      2,
+      35,
+      49
+     ],
+     "nk_recent5": [
+      35,
+      22,
+      2,
+      35,
+      49
+     ]
+    },
+    "2": {
+     "name": "コスモフルール",
+     "nk_best": 43,
+     "nk_avg5": 25,
+     "nk_dist": 43,
+     "nk_course": 43,
+     "nk_recent": [
+      33,
+      43,
+      25
+     ],
+     "nk_recent5": [
+      7,
+      19,
+      33,
+      43,
+      25
+     ]
+    },
+    "3": {
+     "name": "チュウワジョーダン",
+     "nk_best": 53,
+     "nk_avg5": 32,
+     "nk_dist": 84,
+     "nk_course": 60,
+     "nk_recent": [
+      25,
+      28,
+      22
+     ],
+     "nk_recent5": [
+      31,
+      53,
+      25,
+      28,
+      22
+     ]
+    },
+    "4": {
+     "name": "カントゥータ",
+     "nk_best": 42,
+     "nk_avg5": 31,
+     "nk_dist": 52,
+     "nk_course": 52,
+     "nk_recent": [
+      22,
+      37,
+      19
+     ],
+     "nk_recent5": [
+      37,
+      42,
+      22,
+      37,
+      19
+     ]
+    },
+    "5": {
+     "name": "リケアペンネ",
+     "nk_best": 61,
+     "nk_avg5": 30,
+     "nk_dist": 59,
+     "nk_course": 32,
+     "nk_recent": [
+      41,
+      39,
+      21
+     ],
+     "nk_recent5": [
+      43,
+      8,
+      41,
+      39,
+      21
+     ]
+    },
+    "6": {
+     "name": "チュウワギフト",
+     "nk_best": 45,
+     "nk_avg5": 30,
+     "nk_dist": 50,
+     "nk_course": 50,
+     "nk_recent": [
+      23,
+      27,
+      27
+     ],
+     "nk_recent5": [
+      29,
+      45,
+      23,
+      27,
+      27
+     ]
+    },
+    "7": {
+     "name": "アメリータ",
+     "nk_best": 41,
+     "nk_avg5": 22,
+     "nk_dist": 49,
+     "nk_course": 49,
+     "nk_recent": [
+      39,
+      31,
+      30
+     ],
+     "nk_recent5": [
+      13,
+      25,
+      39,
+      31,
+      30
+     ]
+    },
+    "8": {
+     "name": "ナデシコザクラ",
+     "nk_best": 50,
+     "nk_avg5": null,
+     "nk_dist": 50,
+     "nk_course": 50,
+     "nk_recent": [
+      15,
+      50,
+      1
+     ],
+     "nk_recent5": [
+      82,
+      84,
+      15,
+      50,
+      1
+     ]
+    },
+    "9": {
+     "name": "メイショウイタマエ",
+     "nk_best": 51,
+     "nk_avg5": 28,
+     "nk_dist": 58,
+     "nk_course": 58,
+     "nk_recent": [
+      29,
+      44,
+      24
+     ],
+     "nk_recent5": [
+      15,
+      29,
+      29,
+      44,
+      24
+     ]
+    },
+    "10": {
+     "name": "サイモンカーチス",
+     "nk_best": 69,
+     "nk_avg5": 22,
+     "nk_dist": 78,
+     "nk_course": 43,
+     "nk_recent": [
+      38,
+      33,
+      32
+     ],
+     "nk_recent5": [
+      35,
+      43,
+      38,
+      33,
+      32
+     ]
+    }
+   }
+  },
+  "202647120309": {
+   "horses": {
+    "1": {
+     "name": "ダブルブラック",
+     "nk_best": 45,
+     "nk_avg5": 26,
+     "nk_dist": 53,
+     "nk_course": 53,
+     "nk_recent": [
+      28,
+      25,
+      37
+     ],
+     "nk_recent5": [
+      35,
+      7,
+      28,
+      25,
+      37
+     ]
+    },
+    "2": {
+     "name": "エイシンジャンブル",
+     "nk_best": 46,
+     "nk_avg5": 37,
+     "nk_dist": 79,
+     "nk_course": 79,
+     "nk_recent": [
+      44,
+      31,
+      44
+     ],
+     "nk_recent5": [
+      19,
+      46,
+      44,
+      31,
+      44
+     ]
+    },
+    "3": {
+     "name": "グッドロマンス",
+     "nk_best": 58,
+     "nk_avg5": 27,
+     "nk_dist": 68,
+     "nk_course": 58,
+     "nk_recent": [
+      22,
+      58,
+      34
+     ],
+     "nk_recent5": [
+      21,
+      0,
+      22,
+      58,
+      34
+     ]
+    },
+    "4": {
+     "name": "マウンテンピオニー",
+     "nk_best": 54,
+     "nk_avg5": 26,
+     "nk_dist": 58,
+     "nk_course": 58,
+     "nk_recent": [
+      36,
+      19,
+      35
+     ],
+     "nk_recent5": [
+      15,
+      27,
+      36,
+      19,
+      35
+     ]
+    },
+    "5": {
+     "name": "ハイエストランク",
+     "nk_best": 47,
+     "nk_avg5": 33,
+     "nk_dist": 51,
+     "nk_course": 51,
+     "nk_recent": [
+      40,
+      43,
+      40
+     ],
+     "nk_recent5": [
+      41,
+      1,
+      40,
+      43,
+      40
+     ]
+    },
+    "6": {
+     "name": "アルマヘクトール",
+     "nk_best": 55,
+     "nk_avg5": 24,
+     "nk_dist": 55,
+     "nk_course": 55,
+     "nk_recent": [
+      25,
+      20,
+      20
+     ],
+     "nk_recent5": [
+      17,
+      38,
+      25,
+      20,
+      20
+     ]
+    },
+    "7": {
+     "name": "マルカベント",
+     "nk_best": 61,
+     "nk_avg5": null,
+     "nk_dist": 56,
+     "nk_course": 56,
+     "nk_recent": [
+      46,
+      61,
+      27
+     ],
+     "nk_recent5": [
+      55,
+      25,
+      46,
+      61,
+      27
+     ]
+    },
+    "8": {
+     "name": "ツインレイ",
+     "nk_best": 44,
+     "nk_avg5": 27,
+     "nk_dist": 54,
+     "nk_course": 47,
+     "nk_recent": [
+      37,
+      44,
+      30
+     ],
+     "nk_recent5": [
+      27,
+      5,
+      37,
+      44,
+      30
+     ]
+    },
+    "9": {
+     "name": "カンナリリー",
+     "nk_best": 46,
+     "nk_avg5": 23,
+     "nk_dist": 43,
+     "nk_course": 46,
+     "nk_recent": [
+      31,
+      17,
+      12
+     ],
+     "nk_recent5": [
+      20,
+      36,
+      31,
+      17,
+      12
+     ]
+    },
+    "10": {
+     "name": "シャルメイビス",
+     "nk_best": 47,
+     "nk_avg5": 35,
+     "nk_dist": 40,
+     "nk_course": 28,
+     "nk_recent": [
+      39,
+      43,
+      14
+     ],
+     "nk_recent5": [
+      32,
+      47,
+      39,
+      43,
+      14
+     ]
+    },
+    "11": {
+     "name": "マーゴットメネス",
+     "nk_best": 55,
+     "nk_avg5": 31,
+     "nk_dist": 55,
+     "nk_course": 55,
+     "nk_recent": [
+      27,
+      34,
+      28
+     ],
+     "nk_recent5": [
+      21,
+      47,
+      27,
+      34,
+      28
+     ]
+    },
+    "12": {
+     "name": "カジカライズ",
+     "nk_best": 50,
+     "nk_avg5": null,
+     "nk_dist": 48,
+     "nk_course": 48,
+     "nk_recent": [
+      -4,
+      33,
+      16
+     ],
+     "nk_recent5": [
+      27,
+      null,
+      4,
+      33,
+      16
+     ]
+    }
+   }
+  },
+  "202647120310": {
+   "horses": {
+    "1": {
+     "name": "ナキムシヒカル",
+     "nk_best": 54,
+     "nk_avg5": 17,
+     "nk_dist": null,
+     "nk_course": null,
+     "nk_recent": [
+      2,
+      21,
+      15
+     ],
+     "nk_recent5": [
+      34,
+      15,
+      2,
+      21,
+      15
+     ]
+    },
+    "2": {
+     "name": "ネオアマゾネス",
+     "nk_best": 49,
+     "nk_avg5": 25,
+     "nk_dist": 39,
+     "nk_course": 75,
+     "nk_recent": [
+      49,
+      43,
+      11
+     ],
+     "nk_recent5": [
+      19,
+      3,
+      49,
+      43,
+      11
+     ]
+    },
+    "3": {
+     "name": "カツノサンキュウ",
+     "nk_best": 58,
+     "nk_avg5": 34,
+     "nk_dist": 40,
+     "nk_course": 67,
+     "nk_recent": [
+      -6,
+      40,
+      38
+     ],
+     "nk_recent5": [
+      58,
+      39,
+      6,
+      40,
+      38
+     ]
+    },
+    "4": {
+     "name": "ジョリーメモリー",
+     "nk_best": 49,
+     "nk_avg5": null,
+     "nk_dist": 42,
+     "nk_course": 57,
+     "nk_recent": [
+      33,
+      36,
+      15
+     ],
+     "nk_recent5": [
+      null,
+      38,
+      33,
+      36,
+      15
+     ]
+    },
+    "5": {
+     "name": "アンクロワヤブル",
+     "nk_best": 51,
+     "nk_avg5": 33,
+     "nk_dist": 39,
+     "nk_course": 51,
+     "nk_recent": [
+      35,
+      39,
+      20
+     ],
+     "nk_recent5": [
+      25,
+      45,
+      35,
+      39,
+      20
+     ]
+    },
+    "6": {
+     "name": "クレイジーリッチ",
+     "nk_best": 50,
+     "nk_avg5": 35,
+     "nk_dist": 50,
+     "nk_course": 50,
+     "nk_recent": [
+      50,
+      9,
+      31
+     ],
+     "nk_recent5": [
+      38,
+      49,
+      50,
+      9,
+      31
+     ]
+    },
+    "7": {
+     "name": "マイネルジュリアン",
+     "nk_best": 44,
+     "nk_avg5": 31,
+     "nk_dist": 30,
+     "nk_course": 44,
+     "nk_recent": [
+      44,
+      30,
+      14
+     ],
+     "nk_recent5": [
+      24,
+      41,
+      44,
+      30,
+      14
+     ]
+    },
+    "8": {
+     "name": "シュプリームアロー",
+     "nk_best": 58,
+     "nk_avg5": null,
+     "nk_dist": 55,
+     "nk_course": 57,
+     "nk_recent": [
+      28,
+      57,
+      3
+     ],
+     "nk_recent5": [
+      null,
+      20,
+      28,
+      57,
+      3
+     ]
+    },
+    "9": {
+     "name": "ニホンピロペリー",
+     "nk_best": 53,
+     "nk_avg5": 25,
+     "nk_dist": 42,
+     "nk_course": 72,
+     "nk_recent": [
+      32,
+      38,
+      43
+     ],
+     "nk_recent5": [
+      9,
+      2,
+      32,
+      38,
+      43
+     ]
+    },
+    "10": {
+     "name": "アバンチュリエ",
+     "nk_best": 63,
+     "nk_avg5": null,
+     "nk_dist": 35,
+     "nk_course": 63,
+     "nk_recent": [
+      20,
+      30,
+      34
+     ],
+     "nk_recent5": [
+      36,
+      null,
+      20,
+      30,
+      34
+     ]
+    }
+   }
+  },
+  "202647120311": {
+   "horses": {
+    "1": {
+     "name": "カンヒザクラ",
+     "nk_best": 28,
+     "nk_avg5": 11,
+     "nk_dist": 21,
+     "nk_course": 21,
+     "nk_recent": [
+      6,
+      2,
+      21
+     ],
+     "nk_recent5": [
+      28,
+      0,
+      6,
+      2,
+      21
+     ]
+    },
+    "2": {
+     "name": "ベアケイ",
+     "nk_best": 36,
+     "nk_avg5": 4,
+     "nk_dist": 36,
+     "nk_course": 36,
+     "nk_recent": [
+      -15,
+      36,
+      14
+     ],
+     "nk_recent5": [
+      15,
+      31,
+      15,
+      36,
+      14
+     ]
+    },
+    "3": {
+     "name": "ティルマン",
+     "nk_best": 22,
+     "nk_avg5": 19,
+     "nk_dist": 22,
+     "nk_course": 22,
+     "nk_recent": [
+      20,
+      16,
+      22
+     ],
+     "nk_recent5": [
+      13,
+      22,
+      20,
+      16,
+      22
+     ]
+    },
+    "4": {
+     "name": "ナインシンフォニー",
+     "nk_best": 34,
+     "nk_avg5": 17,
+     "nk_dist": 34,
+     "nk_course": 34,
+     "nk_recent": [
+      20,
+      23,
+      15
+     ],
+     "nk_recent5": [
+      6,
+      34,
+      20,
+      23,
+      15
+     ]
+    },
+    "5": {
+     "name": "テーオーベリー",
+     "nk_best": 45,
+     "nk_avg5": 11,
+     "nk_dist": 45,
+     "nk_course": 45,
+     "nk_recent": [
+      11,
+      31,
+      45
+     ],
+     "nk_recent5": [
+      5,
+      27,
+      11,
+      31,
+      45
+     ]
+    },
+    "6": {
+     "name": "オンベイト",
+     "nk_best": 52,
+     "nk_avg5": 30,
+     "nk_dist": 43,
+     "nk_course": 52,
+     "nk_recent": [
+      17,
+      43,
+      52
+     ],
+     "nk_recent5": [
+      29,
+      9,
+      17,
+      43,
+      52
+     ]
+    },
+    "7": {
+     "name": "エムティルージュ",
+     "nk_best": 32,
+     "nk_avg5": 23,
+     "nk_dist": 32,
+     "nk_course": 32,
+     "nk_recent": [
+      32,
+      27,
+      24
+     ],
+     "nk_recent5": [
+      21,
+      12,
+      32,
+      27,
+      24
+     ]
+    },
+    "8": {
+     "name": "キックアウト",
+     "nk_best": 23,
+     "nk_avg5": 11,
+     "nk_dist": 23,
+     "nk_course": 23,
+     "nk_recent": [
+      23,
+      14,
+      18
+     ],
+     "nk_recent5": [
+      6,
+      8,
+      23,
+      14,
+      18
+     ]
+    }
+   }
+  },
+  "202647120312": {
+   "horses": {
+    "1": {
+     "name": "テーオーライラ",
+     "nk_best": 46,
+     "nk_avg5": 20,
+     "nk_dist": 49,
+     "nk_course": 49,
+     "nk_recent": [
+      37,
+      23,
+      8
+     ],
+     "nk_recent5": [
+      20,
+      11,
+      37,
+      23,
+      8
+     ]
+    },
+    "2": {
+     "name": "ミスエベレスト",
+     "nk_best": 44,
+     "nk_avg5": 26,
+     "nk_dist": 44,
+     "nk_course": 35,
+     "nk_recent": [
+      31,
+      24,
+      25
+     ],
+     "nk_recent5": [
+      35,
+      17,
+      31,
+      24,
+      25
+     ]
+    },
+    "3": {
+     "name": "アーリドラータ",
+     "nk_best": 43,
+     "nk_avg5": 33,
+     "nk_dist": 73,
+     "nk_course": 43,
+     "nk_recent": [
+      36,
+      30,
+      43
+     ],
+     "nk_recent5": [
+      33,
+      24,
+      36,
+      30,
+      43
+     ]
+    },
+    "4": {
+     "name": "リノルアナ",
+     "nk_best": 54,
+     "nk_avg5": null,
+     "nk_dist": 53,
+     "nk_course": 53,
+     "nk_recent": [
+      31,
+      50,
+      53
+     ],
+     "nk_recent5": [
+      79,
+      22,
+      31,
+      50,
+      53
+     ]
+    },
+    "5": {
+     "name": "バジガクチャモ",
+     "nk_best": 47,
+     "nk_avg5": 36,
+     "nk_dist": 47,
+     "nk_course": 47,
+     "nk_recent": [
+      42,
+      47,
+      26
+     ],
+     "nk_recent5": [
+      40,
+      26,
+      42,
+      47,
+      26
+     ]
+    },
+    "6": {
+     "name": "リアルケンチャン",
+     "nk_best": 56,
+     "nk_avg5": 45,
+     "nk_dist": 39,
+     "nk_course": 56,
+     "nk_recent": [
+      50,
+      45,
+      56
+     ],
+     "nk_recent5": [
+      39,
+      34,
+      50,
+      45,
+      56
+     ]
+    },
+    "7": {
+     "name": "ヒャクレツケン",
+     "nk_best": 67,
+     "nk_avg5": 55,
+     "nk_dist": 67,
+     "nk_course": 67,
+     "nk_recent": [
+      53,
+      67,
+      43
+     ],
+     "nk_recent5": [
+      66,
+      45,
+      53,
+      67,
+      43
+     ]
+    },
+    "8": {
+     "name": "エルモサカスターノ",
+     "nk_best": 65,
+     "nk_avg5": 54,
+     "nk_dist": 65,
+     "nk_course": 63,
+     "nk_recent": [
+      63,
+      36,
+      53
+     ],
+     "nk_recent5": [
+      65,
+      52,
+      63,
+      36,
+      53
+     ]
+    },
+    "9": {
+     "name": "ミラヴェリタ",
+     "nk_best": 65,
+     "nk_avg5": 51,
+     "nk_dist": 44,
+     "nk_course": 47,
+     "nk_recent": [
+      44,
+      47,
+      36
+     ],
+     "nk_recent5": [
+      65,
+      62,
+      44,
+      47,
+      36
+     ]
+    },
+    "10": {
+     "name": "ガラード",
+     "nk_best": 69,
+     "nk_avg5": 26,
+     "nk_dist": 47,
+     "nk_course": 47,
+     "nk_recent": [
+      29,
+      44,
+      47
+     ],
+     "nk_recent5": [
+      54,
+      44,
+      29,
+      44,
+      47
+     ]
+    },
+    "11": {
+     "name": "アスタウイン",
+     "nk_best": 56,
+     "nk_avg5": 43,
+     "nk_dist": 56,
+     "nk_course": 56,
+     "nk_recent": [
+      30,
+      51,
+      56
+     ],
+     "nk_recent5": [
+      32,
+      45,
+      30,
+      51,
+      56
+     ]
+    },
+    "12": {
+     "name": "アンヘリート",
+     "nk_best": 48,
+     "nk_avg5": 35,
+     "nk_dist": 48,
+     "nk_course": 48,
+     "nk_recent": [
+      30,
+      29,
+      48
+     ],
+     "nk_recent5": [
+      32,
+      34,
+      30,
+      29,
+      48
+     ]
+    }
+   }
+  }
+ }
+}

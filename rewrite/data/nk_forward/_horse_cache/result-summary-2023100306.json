@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100306",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/02/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "2",
+    "prize": 112.0
+   },
+   {
+    "date": "2025/12/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "しながわ水族館賞(2歳三)",
+    "finish": "2",
+    "prize": 128.0
+   },
+   {
+    "date": "2025/11/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ひばり特別競走(2歳)",
+    "finish": "2",
+    "prize": 192.0
+   },
+   {
+    "date": "2025/10/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "あだワンCMグランプ(2歳)",
+    "finish": "3",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/10/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳四 五",
+    "finish": "3",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/09/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "2",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/02/20",
+  "graded": [],
+  "win_races": []
+ }
+}

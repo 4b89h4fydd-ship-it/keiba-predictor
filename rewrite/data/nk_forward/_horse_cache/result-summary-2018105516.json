@@ -1,0 +1,80 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018105516",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2021/08/08",
+    "venue": "3新潟6",
+    "circuit": "JRA",
+    "race_name": "信濃川特別(2勝クラス)",
+    "finish": "2",
+    "prize": 608.8
+   },
+   {
+    "date": "2021/05/29",
+    "venue": "2東京11",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 730.0
+   },
+   {
+    "date": "2021/05/01",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "テレビ東京杯青葉賞(GII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/28",
+    "venue": "2中京6",
+    "circuit": "JRA",
+    "race_name": "大寒桜賞(1勝クラス)",
+    "finish": "2",
+    "prize": 408.6
+   },
+   {
+    "date": "2021/02/20",
+    "venue": "1東京7",
+    "circuit": "JRA",
+    "race_name": "フリージア賞(1勝クラス)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/29",
+    "venue": "3新潟5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 510.0
+   },
+   {
+    "date": "2020/08/01",
+    "venue": "2新潟3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/08/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/05/29",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/08/29",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

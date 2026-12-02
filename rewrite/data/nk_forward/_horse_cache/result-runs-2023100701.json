@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100701",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-11-12",
+   "track": "園田",
+   "raceNumber": 5,
+   "raceId": "202650111205",
+   "title": "HUK企画☆軽量ハン(C3)",
+   "surface": "ダート",
+   "distance": 1230,
+   "timeSeconds": 81.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-15",
+   "track": "園田",
+   "raceNumber": 4,
+   "raceId": "202650101504",
+   "title": "オクトーバースプリン(C2)",
+   "surface": "ダート",
+   "distance": 1230,
+   "timeSeconds": 81.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-30",
+   "track": "園田",
+   "raceNumber": 12,
+   "raceId": "202650093012",
+   "title": "C2一",
+   "surface": "ダート",
+   "distance": 1230,
+   "timeSeconds": 82.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-09",
+   "track": "園田",
+   "raceNumber": 7,
+   "raceId": "202650090907",
+   "title": "C2一",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 94.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-22",
+   "track": "笠松",
+   "raceNumber": 9,
+   "raceId": "202647072209",
+   "title": "大井宿特別(3歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-28",
+   "track": "中京",
+   "raceNumber": 3,
+   "raceId": "202607010503",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 97.4,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024105621",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-10-01",
+   "track": "門別",
+   "raceNumber": 12,
+   "raceId": "202630100112",
+   "title": "ネクストスター門別〔(重賞)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-10",
+   "track": "門別",
+   "raceNumber": 8,
+   "raceId": "202630091008",
+   "title": "JRA認定競走ウィナ(2歳)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-16",
+   "track": "門別",
+   "raceNumber": 1,
+   "raceId": "202630071601",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1100,
+   "timeSeconds": 67.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-23",
+   "track": "門別",
+   "raceNumber": 1,
+   "raceId": "202630062301",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 63.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-27",
+   "track": "門別",
+   "raceNumber": 6,
+   "raceId": "202630052706",
+   "title": "JRA認定競走フレッ(2歳)",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 63.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

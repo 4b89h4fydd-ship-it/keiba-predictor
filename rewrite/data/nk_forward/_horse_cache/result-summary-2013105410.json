@@ -1,0 +1,156 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105410",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2017/07/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "第19回大日本プロレ(B1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/14",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "はりまや盃(B)",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2017/01/29",
+    "venue": "1中京6",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/04",
+    "venue": "4中京2",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/20",
+    "venue": "3福島6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "5",
+    "prize": 70.0
+   },
+   {
+    "date": "2016/10/15",
+    "venue": "3新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/21",
+    "venue": "2札幌2",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/13",
+    "venue": "1札幌5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/25",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/03/26",
+    "venue": "2阪神1",
+    "circuit": "JRA",
+    "race_name": "君子蘭賞(500万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/02/28",
+    "venue": "1小倉6",
+    "circuit": "JRA",
+    "race_name": "くすのき賞(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/19",
+    "venue": "5阪神5",
+    "circuit": "JRA",
+    "race_name": "樅の木賞(500万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/12",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "2歳500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/04",
+    "venue": "4中山9",
+    "circuit": "JRA",
+    "race_name": "サフラン賞(500万下)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/05",
+    "venue": "2札幌5",
+    "circuit": "JRA",
+    "race_name": "札幌2歳S(GIII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/26",
+    "venue": "2函館6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/07/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/07/26",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

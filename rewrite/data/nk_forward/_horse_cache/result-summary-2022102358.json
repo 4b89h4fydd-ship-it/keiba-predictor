@@ -1,0 +1,144 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102358",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "小町花特別(C)",
+    "finish": "3",
+    "prize": 15.0
+   },
+   {
+    "date": "2026/11/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "イロハモミジ特別(C)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "五平餅特別(C)",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2026/09/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "秋分特別(C)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/09/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ゆうた&なな結婚記念(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/02/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "「ハイキングのまち」(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/08",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2七 八九(C2八)",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2025/12/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "川越藩のお蔵米記念(C2)",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/04/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳十 1112(3歳11)",
+    "finish": "2",
+    "prize": 72.0
+   },
+   {
+    "date": "2025/04/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳十 1112(3歳11)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/03/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳九 十",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳八 九",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳八 九",
+    "finish": "4",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/12/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 選抜牝馬",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2024/12/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/09/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

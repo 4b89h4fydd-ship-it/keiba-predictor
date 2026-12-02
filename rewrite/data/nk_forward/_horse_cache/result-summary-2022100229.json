@@ -1,0 +1,208 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022100229",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/06/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "狭山湖特別(B1B2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ベルフラワースプリン(B1B2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "花見月特別(B1B2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マーチ賞競走(B1B2)",
+    "finish": "5",
+    "prize": 46.0
+   },
+   {
+    "date": "2026/02/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ウマ娘ポストカード配(B2B3)",
+    "finish": "5",
+    "prize": 35.0
+   },
+   {
+    "date": "2026/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "松戸スプリント(B2)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2025/12/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ノーベルダッシュ(B2B3)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/11/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "東毛酪農63℃賞特別(B2B3)",
+    "finish": "5",
+    "prize": 35.0
+   },
+   {
+    "date": "2025/10/31",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "紅葉特別(B2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "紅葉月特別(B2B3)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2025/08/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "盆休み特別(B2B3)",
+    "finish": "5",
+    "prize": 35.0
+   },
+   {
+    "date": "2025/06/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "関東オークス【指定交(JpnII)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "東京湾C(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鶯特別(3歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2025/04/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "チューリップ特別(3歳)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/03/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若草特別(3歳)",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2025/01/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "インテリパワー・メモ(3歳)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/01/09",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "URAWAなでしこオ(OP)(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若鷹特別(2歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2024/12/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "はくたか特別競走(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "3",
+    "prize": 65.0
+   },
+   {
+    "date": "2024/08/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "1",
+    "prize": 420.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/06/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/09/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/04/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/12/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

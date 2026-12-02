@@ -1,0 +1,156 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017104323",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2021/08/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "月見草賞(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/29",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "雷光賞(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/22",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "春雷賞(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鳴雷賞(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/29",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "雪雷賞(C2)",
+    "finish": "2",
+    "prize": 38.0
+   },
+   {
+    "date": "2021/01/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "二鷹賞(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "雷雪賞(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "エタンセル賞(3歳)",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2020/01/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ルミエール賞(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "羽根つき賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳4",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳4",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2019/10/24",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ビートル賞(2歳)",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2019/09/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳5",
+    "finish": "2",
+    "prize": 57.0
+   },
+   {
+    "date": "2019/08/22",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳4",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "4",
+    "prize": 40.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2021/08/30",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/03/06",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

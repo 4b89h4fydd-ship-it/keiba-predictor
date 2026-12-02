@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024101538",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-11-20",
+   "track": "園田",
+   "raceNumber": 7,
+   "raceId": "202650112007",
+   "title": "2歳特別",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 95.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-29",
+   "track": "園田",
+   "raceNumber": 11,
+   "raceId": "202650102911",
+   "title": "ネクストスター園田(重賞)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-02",
+   "track": "園田",
+   "raceNumber": 7,
+   "raceId": "202650100207",
+   "title": "JRA認定アッパート",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-11",
+   "track": "園田",
+   "raceNumber": 3,
+   "raceId": "202650091103",
+   "title": "2歳一",
+   "surface": "ダート",
+   "distance": 1230,
+   "timeSeconds": 81.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-21",
+   "track": "園田",
+   "raceNumber": 2,
+   "raceId": "202650082102",
+   "title": "2歳未勝利二",
+   "surface": "ダート",
+   "distance": 820,
+   "timeSeconds": 51.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-05",
+   "track": "園田",
+   "raceNumber": 2,
+   "raceId": "202650080502",
+   "title": "NewBeginni(初出)",
+   "surface": "ダート",
+   "distance": 820,
+   "timeSeconds": 52.4,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

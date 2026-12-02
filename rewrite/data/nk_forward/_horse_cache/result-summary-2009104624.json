@@ -1,0 +1,119 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009104624",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2012/09/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 選抜馬",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/08/19",
+    "venue": "2札幌2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/06/10",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/05/13",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2012/04/14",
+    "venue": "3中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2012/04/07",
+    "venue": "3中山5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/03/10",
+    "venue": "2中山5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/02/11",
+    "venue": "1東京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/11/12",
+    "venue": "5新潟9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/10/29",
+    "venue": "5新潟5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2011/10/10",
+    "venue": "4東京3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/09/18",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2011/08/28",
+    "venue": "4新潟6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2012/09/25",
+  "graded": [],
+  "win_races": []
+ }
+}

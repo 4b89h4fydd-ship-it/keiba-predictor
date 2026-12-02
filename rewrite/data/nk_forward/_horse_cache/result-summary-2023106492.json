@@ -1,0 +1,132 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106492",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "買って、食べて、楽し(B1B2)",
+    "finish": "3",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/10/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "オパール賞競走(A2)",
+    "finish": "4",
+    "prize": 93.0
+   },
+   {
+    "date": "2026/06/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "若竹賞競走(OP)(3歳)",
+    "finish": "1",
+    "prize": 600.0
+   },
+   {
+    "date": "2026/04/25",
+    "venue": "2東京1",
+    "circuit": "JRA",
+    "race_name": "テレビ東京杯青葉賞(GII)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/08",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "報知弥生ディープ記念(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/04",
+    "venue": "1中山1",
+    "circuit": "JRA",
+    "race_name": "ジュニアC(L)",
+    "finish": "5",
+    "prize": 210.0
+   },
+   {
+    "date": "2025/12/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "全日本2歳優駿【国際(JpnI)",
+    "finish": "5",
+    "prize": 210.0
+   },
+   {
+    "date": "2025/11/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "サンストーン特別(2歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2025/10/18",
+    "venue": "4東京6",
+    "circuit": "JRA",
+    "race_name": "アイビーS(L)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "若武者(重賞)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "オオムラサキ特別(2歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2025/07/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シャイニングスター賞(2歳)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2025/06/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "2",
+    "prize": 168.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/08/06",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019102032",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2022/11/12",
+    "venue": "3福島3",
+    "circuit": "JRA",
+    "race_name": "二本松特別(1勝クラス)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/10",
+    "venue": "4阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/21",
+    "venue": "4小倉4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/11/12",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104673",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C15組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/21",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "好きです笠松競馬(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/10/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "くすのき復活記念(C)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/09/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "アオラキ杯(3歳)",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/09/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "りょうとくん誕生日お(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "丙午魂!まさよし還暦(3歳)",
+    "finish": "2",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/08/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "隼人&結花☆結婚記念(3歳)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2026/07/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/07/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "瀬戸発☆TORAT2(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2026/05/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳6組",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

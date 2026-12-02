@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-03",
+ "collector": "netkeiba_direct_collect",
+ "failures": [
+  {
+   "date": "2026-12-03",
+   "circuit": "nar",
+   "raceId": "202644120303",
+   "arvexqRaceId": "nar-2026-12-03-大井-03",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-03",
+   "circuit": "nar",
+   "raceId": "202644120303",
+   "arvexqRaceId": "nar-2026-12-03-大井-03",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-03",
+   "circuit": "nar",
+   "raceId": "202644120303",
+   "arvexqRaceId": "nar-2026-12-03-大井-03",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 1番レッドシフト、2番サンダージャポン、3番アルモニー、4番プレストレオ、5番ザローズ、6番ジプソフィリア、7番シコツコブルー、8番タイセツブゴールド",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-03",
+   "circuit": "nar",
+   "raceId": "202644120304",
+   "arvexqRaceId": "nar-2026-12-03-大井-04",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-03",
+   "circuit": "nar",
+   "raceId": "202644120304",
+   "arvexqRaceId": "nar-2026-12-03-大井-04",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-03",
+   "circuit": "nar",
+   "raceId": "202644120304",
+   "arvexqRaceId": "nar-2026-12-03-大井-04",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 1番ジャスミンフルール、2番パッショングレース、3番カズノタカトラ、4番ブランシュガルド、5番デンショウバローズ",
+   "source": "netkeiba_direct_collect"
+  }
+ ]
+}

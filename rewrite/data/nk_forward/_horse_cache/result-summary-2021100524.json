@@ -1,0 +1,64 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021100524",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2025/07/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2二 三四(C2三)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フォーチュネイトひま(C13歳)",
+    "finish": "5",
+    "prize": 28.0
+   },
+   {
+    "date": "2024/02/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "内川賞(3歳)",
+    "finish": "4",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/01/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳四 五",
+    "finish": "1",
+    "prize": 260.0
+   },
+   {
+    "date": "2023/12/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "1",
+    "prize": 400.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2025/07/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/01/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/12/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

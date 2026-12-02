@@ -1,0 +1,228 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2006101977",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2012/02/11",
+    "venue": "2京都5",
+    "circuit": "JRA",
+    "race_name": "アルデバランS(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/02/20",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "東京ウインターP(1600万下)",
+    "finish": "1",
+    "prize": 1806.4
+   },
+   {
+    "date": "2011/01/08",
+    "venue": "1中山2",
+    "circuit": "JRA",
+    "race_name": "招福S(1600万下)",
+    "finish": "3",
+    "prize": 444.5
+   },
+   {
+    "date": "2010/12/18",
+    "venue": "5阪神5",
+    "circuit": "JRA",
+    "race_name": "サンタクロースS(1600万下)",
+    "finish": "2",
+    "prize": 720.2
+   },
+   {
+    "date": "2010/11/07",
+    "venue": "5東京2",
+    "circuit": "JRA",
+    "race_name": "錦秋S(1600万下)",
+    "finish": "2",
+    "prize": 719.6
+   },
+   {
+    "date": "2010/10/16",
+    "venue": "4東京3",
+    "circuit": "JRA",
+    "race_name": "秋嶺S(1600万下)",
+    "finish": "2",
+    "prize": 721.8
+   },
+   {
+    "date": "2010/05/23",
+    "venue": "4京都2",
+    "circuit": "JRA",
+    "race_name": "東海S(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/04/25",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "アンタレスS(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/03/21",
+    "venue": "2中山8",
+    "circuit": "JRA",
+    "race_name": "下総S(1600万下)",
+    "finish": "1",
+    "prize": 1816.4
+   },
+   {
+    "date": "2010/02/21",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "東京ウインターP(1600万下)",
+    "finish": "3",
+    "prize": 455.8
+   },
+   {
+    "date": "2010/01/23",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "アレキサンドライトS(1600万下)",
+    "finish": "3",
+    "prize": 454.9
+   },
+   {
+    "date": "2009/11/01",
+    "venue": "4東京8",
+    "circuit": "JRA",
+    "race_name": "錦秋S(1600万下)",
+    "finish": "2",
+    "prize": 722.6
+   },
+   {
+    "date": "2009/09/26",
+    "venue": "4中山5",
+    "circuit": "JRA",
+    "race_name": "ながつきS(1600万下)",
+    "finish": "2",
+    "prize": 721.0
+   },
+   {
+    "date": "2009/09/05",
+    "venue": "2札幌11",
+    "circuit": "JRA",
+    "race_name": "ハーベスト特別(1000万下)",
+    "finish": "1",
+    "prize": 1510.1
+   },
+   {
+    "date": "2009/08/23",
+    "venue": "2札幌8",
+    "circuit": "JRA",
+    "race_name": "オホーツクH(1000万下)",
+    "finish": "2",
+    "prize": 598.4
+   },
+   {
+    "date": "2009/08/01",
+    "venue": "2札幌1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 740.0
+   },
+   {
+    "date": "2009/05/16",
+    "venue": "2東京7",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "5",
+    "prize": 70.0
+   },
+   {
+    "date": "2009/04/18",
+    "venue": "3中山7",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2009/03/28",
+    "venue": "3中山1",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2008/11/15",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "京王杯2歳S(GII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/11/02",
+    "venue": "4東京8",
+    "circuit": "JRA",
+    "race_name": "くるみ賞(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/10/12",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2008/07/27",
+    "venue": "2函館4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2008/07/12",
+    "venue": "1函館7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2012/02/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2011/02/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2010/03/21",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2009/09/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2009/08/01",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2008/10/12",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

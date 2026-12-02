@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019104411",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2022/02/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインマッチ特別(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フリオーソ・メモリア(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若鷹特別(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ゴールドジュニア競走(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "1",
+    "prize": 190.0
+   },
+   {
+    "date": "2021/07/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "2",
+    "prize": 94.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/02/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/09/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100034",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "リゲル賞C2",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2026/11/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/10/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2026/07/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "4",
+    "prize": 19.5
+   },
+   {
+    "date": "2026/06/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "姫路さぎ草特別3歳A",
+    "finish": "3",
+    "prize": 32.5
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫チャンピオンシッ(JpnII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "3",
+    "prize": 32.5
+   },
+   {
+    "date": "2026/02/19",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "兵庫ユースC(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/22",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "JRA交流書写山特別",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2026/01/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳特別",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2025/12/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "鵤庄引付ダッ(2歳)",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2025/12/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳特別",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2025/11/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2025/11/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "亜咲花☆来場記念5t(2歳)",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2025/10/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利一",
+    "finish": "2",
+    "prize": 52.0
+   },
+   {
+    "date": "2025/09/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利一",
+    "finish": "2",
+    "prize": 42.3
+   },
+   {
+    "date": "2025/09/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利一",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ウエストランド☆来場(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "NewBeginni(初出)",
+    "finish": "2",
+    "prize": 140.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/01/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

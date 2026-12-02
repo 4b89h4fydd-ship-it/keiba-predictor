@@ -1,0 +1,167 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106483",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/28",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ペガスス賞C2三",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "青馬ひすみ☆配信記念(C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "夢洲7ハロンC2二",
+    "finish": "4",
+    "prize": 10.5
+   },
+   {
+    "date": "2026/07/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "星路大空特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "初夏特別(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "エメラルドフラワー賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ブルーバードC(JpnIII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/07",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若水特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "3",
+    "prize": 65.0
+   },
+   {
+    "date": "2025/11/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "2",
+    "prize": 104.0
+   },
+   {
+    "date": "2025/11/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳五",
+    "finish": "5",
+    "prize": 20.0
+   },
+   {
+    "date": "2025/10/30",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "2",
+    "prize": 96.0
+   },
+   {
+    "date": "2025/09/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "5",
+    "prize": 24.0
+   },
+   {
+    "date": "2025/08/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "5",
+    "prize": 42.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/20",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017101868",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2021/03/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2一 二三(C2二)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2二 三",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1 C2(C1C2)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2二 三四(C2三)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "サンタクロース特別競(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "コロナに負けるな賞(C2二)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2一 二三(C2二)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2020YJSトライ(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "住めば、北区東京。賞(C2三)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "若竹賞競走(OP)(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 800万",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 365万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 280万",
+    "finish": "4",
+    "prize": 33.0
+   },
+   {
+    "date": "2020/03/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アザミ特別競走(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 290万",
+    "finish": "5",
+    "prize": 17.0
+   },
+   {
+    "date": "2020/02/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "若獅子特別競走(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 240万",
+    "finish": "4",
+    "prize": 25.5
+   },
+   {
+    "date": "2019/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 116万",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ひばり特別競走(2歳)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2019/11/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 215万",
+    "finish": "3",
+    "prize": 52.5
+   },
+   {
+    "date": "2019/09/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 60万円",
+    "finish": "1",
+    "prize": 210.0
+   },
+   {
+    "date": "2019/08/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2021/03/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/09/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

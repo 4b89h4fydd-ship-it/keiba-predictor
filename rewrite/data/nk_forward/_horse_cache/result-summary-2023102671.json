@@ -1,0 +1,132 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102671",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳 未格付",
+    "finish": "5",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/08/10",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイム(3歳)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2026/07/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和競馬プロモーショ(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "さいたま市産ヨーロッ(3歳)",
+    "finish": "4",
+    "prize": 27.0
+   },
+   {
+    "date": "2025/11/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走ウィナ(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走ウィナ(OP)(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/09/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "2",
+    "prize": 16.8
+   },
+   {
+    "date": "2025/09/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2025/08/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "2",
+    "prize": 70.0
+   },
+   {
+    "date": "2025/07/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/09/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/09/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/09/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106484",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2024/09/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "レフェリーマック竹田(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "NewBeginni(初出)",
+    "finish": "4",
+    "prize": 37.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/09/27",
+  "graded": [],
+  "win_races": []
+ }
+}

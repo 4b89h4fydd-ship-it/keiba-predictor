@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104585",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "祝コラボ10回目☆焼(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/22",
+    "venue": "3新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/09",
+    "venue": "2新潟6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/09/25",
+  "graded": [],
+  "win_races": []
+ }
+}

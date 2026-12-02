@@ -1,0 +1,88 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023101551",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "爆雷賞(C2)",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2026/06/13",
+    "venue": "1函館1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/23",
+    "venue": "1新潟7",
+    "circuit": "JRA",
+    "race_name": "はやぶさ賞(1勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/15",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "エーデルワイス賞(JpnIII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/30",
+    "venue": "2札幌3",
+    "circuit": "JRA",
+    "race_name": "すずらん賞(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "クリスタル特別(OP)(2歳)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2025/07/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/07/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

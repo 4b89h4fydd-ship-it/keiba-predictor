@@ -1,0 +1,231 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018103614",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2021/12/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "斉藤泰知お誕生日記念(C2)",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2021/12/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "Vtuber天秤ひな(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ビバ飲み杯愛&武士結(C2特別)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2二走 1",
+    "finish": "3",
+    "prize": 4.8
+   },
+   {
+    "date": "2021/11/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C26",
+    "finish": "4",
+    "prize": 3.6
+   },
+   {
+    "date": "2021/10/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "クローバー賞(C2以下)",
+    "finish": "5",
+    "prize": 3.1
+   },
+   {
+    "date": "2021/10/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C27",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C26",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "片桐章生誕50年記念(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2特編(3歳2)",
+    "finish": "5",
+    "prize": 3.1
+   },
+   {
+    "date": "2021/08/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 7",
+    "finish": "5",
+    "prize": 3.3
+   },
+   {
+    "date": "2021/08/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 7",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "百日紅賞(3歳2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ヘラクレスオオカブト(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬杯ポイントざ(3歳)",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2021/06/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ルピナス特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "阿部清和★園城秀雄の(3歳)",
+    "finish": "2",
+    "prize": 9.6
+   },
+   {
+    "date": "2021/05/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "4",
+    "prize": 3.6
+   },
+   {
+    "date": "2021/05/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ヒスイ賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "2",
+    "prize": 9.6
+   },
+   {
+    "date": "2021/03/24",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/17",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "5",
+    "prize": 6.4
+   },
+   {
+    "date": "2021/02/02",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "5",
+    "prize": 6.4
+   },
+   {
+    "date": "2021/01/20",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/20",
+    "venue": "6阪神6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/05",
+    "venue": "3中京1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/15",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/12/22",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023103198",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-08-16",
+   "track": "大井",
+   "raceNumber": 7,
+   "raceId": "202644081607",
+   "title": "C1二 三四(C1三)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 88.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-03",
+   "track": "大井",
+   "raceNumber": 7,
+   "raceId": "202644070307",
+   "title": "夏椿特別競走(3歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 86.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-12",
+   "track": "大井",
+   "raceNumber": 3,
+   "raceId": "202644061203",
+   "title": "3歳一 二三(3歳二)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 72.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-30",
+   "track": "大井",
+   "raceNumber": 4,
+   "raceId": "202644013004",
+   "title": "鳶巣川賞(3歳二)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": null,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-12-26",
+   "track": "大井",
+   "raceNumber": 2,
+   "raceId": "202544122602",
+   "title": "2歳五 六",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-08-11",
+   "track": "大井",
+   "raceNumber": 4,
+   "raceId": "202544081104",
+   "title": "2歳 新馬",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 76.5,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

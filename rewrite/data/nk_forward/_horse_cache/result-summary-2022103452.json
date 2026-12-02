@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022103452",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "金剛賞(C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "秋風特別(C1)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "東京に半分食い込むま(C1C2)",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2026/08/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和×大井サマードリ(C1C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(C2)",
+    "finish": "5",
+    "prize": 11.0
+   },
+   {
+    "date": "2026/06/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1四",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2025/07/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和エイトチャレンジ(C1)",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2025/02/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインシャイン特別(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "寒椿スプリント(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "1",
+    "prize": 260.0
+   },
+   {
+    "date": "2024/10/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/12/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/10/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

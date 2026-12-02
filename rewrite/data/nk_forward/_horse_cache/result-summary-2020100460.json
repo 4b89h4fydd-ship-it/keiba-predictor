@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100460",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2023/09/23",
+    "venue": "4阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流猪名川特別",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/04",
+    "venue": "3阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "のぼり鮎特別(3歳)",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2023/03/19",
+    "venue": "1阪神12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/25",
+    "venue": "1阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 140.0
+   },
+   {
+    "date": "2022/10/15",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/09/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/05/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

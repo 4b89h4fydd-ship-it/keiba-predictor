@@ -1,0 +1,119 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103243",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C210",
+    "finish": "4",
+    "prize": 5.5
+   },
+   {
+    "date": "2026/11/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C28",
+    "finish": "3",
+    "prize": 7.7
+   },
+   {
+    "date": "2026/10/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C29",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C29",
+    "finish": "3",
+    "prize": 7.7
+   },
+   {
+    "date": "2026/09/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "菊池君結婚式おめでと(3歳2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 6",
+    "finish": "4",
+    "prize": 5.5
+   },
+   {
+    "date": "2026/08/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 6",
+    "finish": "2",
+    "prize": 14.6
+   },
+   {
+    "date": "2026/07/12",
+    "venue": "2小倉6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/27",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 58.0
+   },
+   {
+    "date": "2026/04/19",
+    "venue": "2阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/04",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/20",
+    "venue": "5阪神5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/07",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/26",
+  "graded": [],
+  "win_races": []
+ }
+}

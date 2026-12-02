@@ -1,0 +1,103 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024100530",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳疾風戦",
+    "finish": "4",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/10/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳疾風戦",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳疾風戦",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳疾風戦",
+    "finish": "5",
+    "prize": 7.5
+   },
+   {
+    "date": "2026/09/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳疾風戦",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳2組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北のハードワーカー菊(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/09",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020103233",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2024/01/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C10組",
+    "finish": "3",
+    "prize": 8.0
+   },
+   {
+    "date": "2024/01/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C9組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "オッズパーク杯(C)",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2023/12/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C18組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/09/02",
+    "venue": "3新潟7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/19",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2023/06/11",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/01/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/12/06",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

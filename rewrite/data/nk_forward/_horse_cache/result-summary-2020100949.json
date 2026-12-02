@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100949",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2024/02/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C216 17",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 240万",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2023/06/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 240万",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2023/04/02",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインホープ特別(3歳)",
+    "finish": "2",
+    "prize": 87.5
+   },
+   {
+    "date": "2023/01/09",
+    "venue": "1中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/28",
+    "venue": "5中山9",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/02/26",
+  "graded": [],
+  "win_races": []
+ }
+}

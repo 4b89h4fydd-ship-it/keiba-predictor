@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019100735",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2023/07/08",
+    "venue": "2福島3",
+    "circuit": "JRA",
+    "race_name": "阿武隈S(3勝クラス)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/29",
+    "venue": "1新潟1",
+    "circuit": "JRA",
+    "race_name": "三条S(3勝クラス)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/11",
+    "venue": "1阪神1",
+    "circuit": "JRA",
+    "race_name": "但馬S(3勝クラス)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/21",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "初富士S(3勝クラス)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/16",
+    "venue": "1函館11",
+    "circuit": "JRA",
+    "race_name": "かもめ島特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1540.1
+   },
+   {
+    "date": "2022/07/03",
+    "venue": "1函館8",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 770.0
+   },
+   {
+    "date": "2022/02/27",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "デイジー賞(1勝クラス)",
+    "finish": "3",
+    "prize": 262.7
+   },
+   {
+    "date": "2022/01/23",
+    "venue": "1中山8",
+    "circuit": "JRA",
+    "race_name": "若竹賞(1勝クラス)",
+    "finish": "4",
+    "prize": 150.0
+   },
+   {
+    "date": "2021/09/04",
+    "venue": "2札幌7",
+    "circuit": "JRA",
+    "race_name": "札幌2歳S(GIII)",
+    "finish": "4",
+    "prize": 470.0
+   },
+   {
+    "date": "2021/07/10",
+    "venue": "1福島3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/07/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/07/16",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/07/03",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/07/10",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

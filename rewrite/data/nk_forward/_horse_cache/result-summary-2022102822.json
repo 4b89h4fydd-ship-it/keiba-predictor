@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102822",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/03/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "越水町ダッシュC3一",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2四",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "匠の味!ほべつメロン(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/03",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "プリンセスC(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ネクストスター盛岡(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/08",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ビギナーズC(重賞)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2024/08/13",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "岩手デビュー限定競走(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/16",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2024/06/16",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/03/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/09/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/07/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/06/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

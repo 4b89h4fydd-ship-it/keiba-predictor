@@ -1,0 +1,47 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102265",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2025/11/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋・門別JBC20(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "5",
+    "prize": 23.0
+   },
+   {
+    "date": "2025/07/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "5",
+    "prize": 21.0
+   },
+   {
+    "date": "2025/07/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リアトリスデビュー(2歳)",
+    "finish": "4",
+    "prize": 61.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/11/03",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102086",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "みんなにかけ橋いたば(3歳)",
+    "finish": "3",
+    "prize": 35.0
+   },
+   {
+    "date": "2026/10/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳十 11",
+    "finish": "2",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/08/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳11 12",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳九 十11(3歳十)",
+    "finish": "3",
+    "prize": 37.5
+   },
+   {
+    "date": "2026/07/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳11 12",
+    "finish": "3",
+    "prize": 37.5
+   },
+   {
+    "date": "2026/01/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/18",
+  "graded": [],
+  "win_races": []
+ }
+}

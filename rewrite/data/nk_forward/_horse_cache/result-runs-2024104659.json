@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024104659",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-11-05",
+   "track": "笠松",
+   "raceNumber": 3,
+   "raceId": "202647110503",
+   "title": "2歳2組",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-23",
+   "track": "笠松",
+   "raceNumber": 3,
+   "raceId": "202647102303",
+   "title": "ゆうと競馬デビュー記(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 95.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-08",
+   "track": "笠松",
+   "raceNumber": 9,
+   "raceId": "202647100809",
+   "title": "富有柿特別(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 94.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-06",
+   "track": "中山",
+   "raceNumber": 2,
+   "raceId": "202606040202",
+   "title": "2歳未勝利",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 73.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-29",
+   "track": "新潟",
+   "raceNumber": 4,
+   "raceId": "202604030304",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 86.4,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

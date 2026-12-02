@@ -1,0 +1,168 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100435",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/08/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "晩夏特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松オーナーズC(OP)(3歳)",
+    "finish": "4",
+    "prize": 16.5
+   },
+   {
+    "date": "2026/07/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/07/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ガンバロウ笠松競馬(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "大衆居酒屋ようちゃん(3歳)",
+    "finish": "2",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/06/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "浩介&望美ウエディン(3歳)",
+    "finish": "2",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/05/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "第3回レディースリカ(3歳)",
+    "finish": "4",
+    "prize": 6.7
+   },
+   {
+    "date": "2026/05/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/05/01",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/04/17",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳6組",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2026/04/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/03/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "亮・玲良☆結婚おめで(3歳)",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/02/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "第3回毒牙メノお誕生(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2025/07/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "推しウマ探せ!おひさ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/08/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/07/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

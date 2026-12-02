@@ -1,0 +1,72 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024101162",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "プリンセスC(重賞)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2026/09/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フローラルカップ〔H(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フルールカップ〔H3(重賞)",
+    "finish": "2",
+    "prize": 112.0
+   },
+   {
+    "date": "2026/07/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "リリーカップ〔H3〕(重賞)",
+    "finish": "3",
+    "prize": 84.0
+   },
+   {
+    "date": "2026/05/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "4",
+    "prize": 42.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

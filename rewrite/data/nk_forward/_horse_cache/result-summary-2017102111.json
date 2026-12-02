@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017102111",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2020/12/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ゆがわら戦隊ゆたぽん(C2二)",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2020/11/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "花麒麟賞(C2二)",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2020/10/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鶫特別(3歳)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2020/09/06",
+    "venue": "3新潟8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/29",
+    "venue": "3新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2020/07/05",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/14",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/24",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 51.0
+   },
+   {
+    "date": "2020/05/02",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2020/12/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/10/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

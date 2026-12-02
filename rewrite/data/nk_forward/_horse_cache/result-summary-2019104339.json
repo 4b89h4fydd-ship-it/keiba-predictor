@@ -1,0 +1,44 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019104339",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2021/11/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JBC2歳優駿(JpnIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/16",
+    "venue": "4東京3",
+    "circuit": "JRA",
+    "race_name": "プラタナス賞(1勝クラス)",
+    "finish": "5",
+    "prize": 101.0
+   },
+   {
+    "date": "2021/09/12",
+    "venue": "4中山2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/11/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/09/12",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

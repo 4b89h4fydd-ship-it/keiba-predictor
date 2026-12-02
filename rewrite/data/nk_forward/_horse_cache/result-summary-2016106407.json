@@ -1,0 +1,200 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016106407",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2020/12/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "プリムラ賞(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "朔風賞(C1)",
+    "finish": "5",
+    "prize": 1.9
+   },
+   {
+    "date": "2020/11/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ほとめきナイター最終(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "時雨月賞(C1)",
+    "finish": "3",
+    "prize": 5.1
+   },
+   {
+    "date": "2020/10/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ロマンチックファンタ(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/12",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/29",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー5",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/15",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "こひなあすか生誕特別(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/25",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー6",
+    "finish": "4",
+    "prize": 7.5
+   },
+   {
+    "date": "2020/07/11",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー2",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2020/06/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ヒメユリ特別(C3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/14",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "アジサイ特別(C3)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2020/05/30",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "祝!!尚美誕生日特別(C3)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2020/05/16",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー13",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2020/04/12",
+    "venue": "3中山6",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/28",
+    "venue": "3中山1",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/06",
+    "venue": "1中山2",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/07",
+    "venue": "3中山6",
+    "circuit": "JRA",
+    "race_name": "デイジー賞(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/17",
+    "venue": "2中山8",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/27",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アメジストフラワー賞(3歳)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2019/01/05",
+    "venue": "1中山1",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2020/12/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/07/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/06/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/05/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/02/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

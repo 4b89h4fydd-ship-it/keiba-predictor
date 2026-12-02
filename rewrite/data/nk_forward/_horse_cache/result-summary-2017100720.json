@@ -1,0 +1,197 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017100720",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2022/11/27",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "ジャパンC(GI)",
+    "finish": "4",
+    "prize": 6000.0
+   },
+   {
+    "date": "2022/11/13",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "エリザベス女王杯(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/25",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "産経賞オールカマー(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/26",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "宝塚記念(GI)",
+    "finish": "3",
+    "prize": 5054.0
+   },
+   {
+    "date": "2022/05/15",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "ヴィクトリアマイル(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/25",
+    "venue": "シャティン",
+    "circuit": "OVS",
+    "race_name": "QE2世C(GI)",
+    "finish": "3",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/14",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "金鯱賞(GII)",
+    "finish": "2",
+    "prize": 2720.0
+   },
+   {
+    "date": "2020/11/29",
+    "venue": "5東京9",
+    "circuit": "JRA",
+    "race_name": "ジャパンC(GI)",
+    "finish": "3",
+    "prize": 7546.2
+   },
+   {
+    "date": "2020/10/18",
+    "venue": "4京都4",
+    "circuit": "JRA",
+    "race_name": "秋華賞(GI)",
+    "finish": "1",
+    "prize": 10382.2
+   },
+   {
+    "date": "2020/05/24",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "優駿牝馬(GI)",
+    "finish": "1",
+    "prize": 13651.6
+   },
+   {
+    "date": "2020/04/12",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "1",
+    "prize": 13009.5
+   },
+   {
+    "date": "2020/02/08",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "エルフィンS(L)",
+    "finish": "1",
+    "prize": 2028.0
+   },
+   {
+    "date": "2019/11/16",
+    "venue": "5京都5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/11/27",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "宝塚記念",
+    "grade": "G1",
+    "prize": 5054.0,
+    "date": "2022/06/26",
+    "race_name": "宝塚記念(GI)"
+   },
+   {
+    "finish": 3,
+    "name": "QE2世C",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2021/04/25",
+    "race_name": "QE2世C(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "金鯱賞",
+    "grade": "G2",
+    "prize": 2720.0,
+    "date": "2021/03/14",
+    "race_name": "金鯱賞(GII)"
+   },
+   {
+    "finish": 3,
+    "name": "ジャパンC",
+    "grade": "G1",
+    "prize": 7546.2,
+    "date": "2020/11/29",
+    "race_name": "ジャパンC(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "秋華賞",
+    "grade": "G1",
+    "prize": 10382.2,
+    "date": "2020/10/18",
+    "race_name": "秋華賞(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "優駿牝馬",
+    "grade": "G1",
+    "prize": 13651.6,
+    "date": "2020/05/24",
+    "race_name": "優駿牝馬(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "桜花賞",
+    "grade": "G1",
+    "prize": 13009.5,
+    "date": "2020/04/12",
+    "race_name": "桜花賞(GI)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2020/10/18",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/05/24",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/04/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/02/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/11/16",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

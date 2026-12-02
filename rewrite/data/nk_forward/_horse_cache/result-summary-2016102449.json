@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102449",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2019/05/12",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "田舎寿司特別(C3)",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2018/11/03",
+    "venue": "5京都1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2018/10/14",
+    "venue": "4京都5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2018/10/02",
+    "venue": "4阪神9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/21",
+    "venue": "3中京7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2018/06/09",
+    "venue": "3阪神3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2019/05/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/05/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

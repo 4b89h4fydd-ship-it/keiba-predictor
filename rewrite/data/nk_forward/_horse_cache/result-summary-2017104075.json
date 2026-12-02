@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017104075",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2021/09/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "都電とバラの街あらか(C1)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1一 二三(C1二)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "SPAT4でお得にポ(C1七)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2020/10/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "農のあるまちねりま賞(C1)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2020/05/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 270万",
+    "finish": "1",
+    "prize": 220.0
+   },
+   {
+    "date": "2020/04/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 210万",
+    "finish": "2",
+    "prize": 88.0
+   },
+   {
+    "date": "2020/03/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 30万円",
+    "finish": "1",
+    "prize": 170.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2021/09/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/11/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/05/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/03/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

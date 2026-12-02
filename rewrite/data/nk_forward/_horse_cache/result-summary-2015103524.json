@@ -1,0 +1,268 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015103524",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2020/08/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高生産連特別(A3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "十勝軽種馬農協特別(A3)",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2020/07/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヒナゲシ特別(A3)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2020/07/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ラベンダー特別(A3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "デルフィニウム特別(A4)",
+    "finish": "3",
+    "prize": 10.5
+   },
+   {
+    "date": "2020/06/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道の翼「AIRD(A4)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヒメシャクナゲ特別(A3)",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2020/05/03",
+    "venue": "2東京4",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/25",
+    "venue": "1福島5",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/22",
+    "venue": "1小倉11",
+    "circuit": "JRA",
+    "race_name": "八代特別(1勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/15",
+    "venue": "1小倉9",
+    "circuit": "JRA",
+    "race_name": "合馬特別(1勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/09",
+    "venue": "1小倉8",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/12",
+    "venue": "1中山4",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/09",
+    "venue": "3福島3",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/21",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/22",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/01",
+    "venue": "2新潟12",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/27",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/29",
+    "venue": "1新潟2",
+    "circuit": "JRA",
+    "race_name": "湯沢特別(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/09",
+    "venue": "1小倉1",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/18",
+    "venue": "3福島6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/02",
+    "venue": "2小倉12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2018/08/12",
+    "venue": "2小倉6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2018/07/22",
+    "venue": "3中京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2018/04/15",
+    "venue": "2阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/17",
+    "venue": "2中京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/25",
+    "venue": "1小倉6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2017/12/23",
+    "venue": "5阪神7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/30",
+    "venue": "4阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2017/09/09",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2017/08/20",
+    "venue": "2小倉8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/08/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/09/02",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

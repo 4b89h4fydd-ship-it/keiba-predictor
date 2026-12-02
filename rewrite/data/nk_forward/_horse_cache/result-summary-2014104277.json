@@ -1,0 +1,133 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014104277",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2017/04/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "クラウンC(重賞)",
+    "finish": "1",
+    "prize": 1200.0
+   },
+   {
+    "date": "2017/03/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "京浜盃競走(重賞)",
+    "finish": "4",
+    "prize": 200.0
+   },
+   {
+    "date": "2016/12/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "全日本2歳優駿【指定(JpnI)",
+    "finish": "3",
+    "prize": 700.0
+   },
+   {
+    "date": "2016/11/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫ジュニアグランプ(JpnII)",
+    "finish": "1",
+    "prize": 2200.0
+   },
+   {
+    "date": "2016/10/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サッポロクラシックカ(重賞)",
+    "finish": "2",
+    "prize": 60.0
+   },
+   {
+    "date": "2016/09/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(OP)(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2016/09/04",
+    "venue": "2札幌6",
+    "circuit": "JRA",
+    "race_name": "すずらん賞(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(OP)(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2016/06/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(OP)(2歳)",
+    "finish": "4",
+    "prize": 20.0
+   },
+   {
+    "date": "2016/05/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "1",
+    "prize": 150.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2017/04/05",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "全日本2歳優駿",
+    "grade": "G1",
+    "prize": 700.0,
+    "date": "2016/12/14",
+    "race_name": "全日本2歳優駿【指定(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "兵庫ジュニアグランプ",
+    "grade": "G2",
+    "prize": 2200.0,
+    "date": "2016/11/23",
+    "race_name": "兵庫ジュニアグランプ(JpnII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2017/04/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/11/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/09/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/07/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/05/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

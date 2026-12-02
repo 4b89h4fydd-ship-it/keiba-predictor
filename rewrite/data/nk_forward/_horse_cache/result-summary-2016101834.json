@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016101834",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2019/09/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "4",
+    "prize": 16.5
+   },
+   {
+    "date": "2019/08/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "そのたん来場記念(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "斉藤商事賞(3歳)",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2019/01/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "4",
+    "prize": 19.5
+   },
+   {
+    "date": "2018/12/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カトレアデビュー(2歳)",
+    "finish": "5",
+    "prize": 27.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/09/26",
+  "graded": [],
+  "win_races": []
+ }
+}

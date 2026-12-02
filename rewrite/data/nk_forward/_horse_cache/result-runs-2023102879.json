@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023102879",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-11-18",
+   "track": "大井",
+   "raceNumber": 2,
+   "raceId": "202644111802",
+   "title": "3歳一 二",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 105.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-28",
+   "track": "大井",
+   "raceNumber": 4,
+   "raceId": "202644102804",
+   "title": "みんなにかけ橋いたば(3歳)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 77.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-29",
+   "track": "大井",
+   "raceNumber": 1,
+   "raceId": "202644062901",
+   "title": "3歳11 12",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-18",
+   "track": "大井",
+   "raceNumber": 1,
+   "raceId": "202644051801",
+   "title": "3歳11 12",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 91.4,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

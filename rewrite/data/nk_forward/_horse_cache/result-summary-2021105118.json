@@ -1,0 +1,200 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021105118",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "HUK企画☆軽量ハン(C3)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/05/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/03/31",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/12",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/02/26",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "尾崎ダッシュC3二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/28",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "逸話に残る一戦賞C3",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ファンファーレと熱狂(C3)",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2025/07/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2025/07/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "皆田スプリントC3",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/30",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2025/05/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "月亭八方☆来場記念C(C3)",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2025/04/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "仁頂寺スプリントC3",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "☆前田玲奈☆来場記念(C3)",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2024/09/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3",
+    "finish": "1",
+    "prize": 56.0
+   },
+   {
+    "date": "2024/08/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "5",
+    "prize": 5.6
+   },
+   {
+    "date": "2024/07/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "スプリントチャレンジ(C1C2)",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2024/02/25",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/16",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/09/06",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "kind": "ped",
+ "horse_id": "2024101006",
+ "as_of": "2026-12-03",
+ "value": {
+  "sire": "アメリカンペイトリオット",
+  "sireSire": "War Front",
+  "sireSireSire": "Danzig",
+  "sireSireDam": "Starry Dreamer",
+  "sireDam": "Life Well Lived",
+  "sireDamSire": "Tiznow",
+  "sireDamDam": "Well Dressed",
+  "dam": "エコーズインザウインド",
+  "damSire": "Montjeu",
+  "damSireSire": "Sadler's Wells",
+  "damSireDam": "Floripedes",
+  "damDam": "Preseli",
+  "damDamSire": "Caerleon",
+  "damDamDam": "Hill of Snow",
+  "dam_id": "000a01280c",
+  "sire_id": "000a013bba"
+ }
+}

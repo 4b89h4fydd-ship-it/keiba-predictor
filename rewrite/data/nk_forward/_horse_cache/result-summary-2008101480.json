@@ -1,0 +1,119 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2008101480",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2011/10/22",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2八組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/10/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十五組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/10/08",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十組",
+    "finish": "4",
+    "prize": 0.7
+   },
+   {
+    "date": "2011/10/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十八組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/09/24",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2八組",
+    "finish": "5",
+    "prize": 0.3
+   },
+   {
+    "date": "2011/09/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十八組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/08/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳12組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/08/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳10組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/08/04",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "蒲郡政策形成研修成功",
+    "finish": "3",
+    "prize": 1.8
+   },
+   {
+    "date": "2011/07/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳12組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/07/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳14組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/05/29",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/02/05",
+    "venue": "1東京3",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2011/10/22",
+  "graded": [],
+  "win_races": []
+ }
+}

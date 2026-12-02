@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022109134",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C11組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/11/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C12組",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/10/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "宏典、人生第四コーナ(C)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/06/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "浪江祐次お誕生日記念(C)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/05/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ぐんさん誕生日おめで(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/04/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C17組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C20組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/03/31",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C級未勝利",
+    "finish": "1",
+    "prize": 40.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/19",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

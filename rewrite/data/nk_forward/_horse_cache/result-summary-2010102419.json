@@ -1,0 +1,47 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010102419",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2012/08/16",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/21",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "3",
+    "prize": 2.7
+   },
+   {
+    "date": "2012/07/08",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2",
+    "finish": "5",
+    "prize": 4.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2012/08/16",
+  "graded": [],
+  "win_races": []
+ }
+}

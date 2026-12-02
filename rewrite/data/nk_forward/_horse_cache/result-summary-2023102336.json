@@ -1,0 +1,104 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102336",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/08/29",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "石川優駿(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "北日本新聞杯【石川優(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 2",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/04/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ブルーカルセドニー特(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/03/07",
+    "venue": "2中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/15",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 89.0
+   },
+   {
+    "date": "2026/01/25",
+    "venue": "1小倉2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/20",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/14",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/08/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/04/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

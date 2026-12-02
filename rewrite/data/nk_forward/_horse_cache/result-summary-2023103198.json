@@ -1,0 +1,72 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103198",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/08/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1二 三四(C1三)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "夏椿特別競走(3歳)",
+    "finish": "1",
+    "prize": 220.0
+   },
+   {
+    "date": "2026/06/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "2",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/01/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "鳶巣川賞(3歳二)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳五 六",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2025/08/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "2",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/08/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/07/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011103525",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2015/01/25",
+    "venue": "1中京4",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/21",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/18",
+    "venue": "3福島1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "4",
+    "prize": 100.0
+   },
+   {
+    "date": "2014/09/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "リゲル特別",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2014/08/23",
+    "venue": "2新潟7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/26",
+    "venue": "2福島7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2015/01/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/09/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

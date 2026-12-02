@@ -1,0 +1,119 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016100906",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2018/12/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ノースポール賞(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 2.5
+   },
+   {
+    "date": "2018/10/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "安平町ときわ公園賞(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2018/12/25",
+  "graded": [],
+  "win_races": []
+ }
+}

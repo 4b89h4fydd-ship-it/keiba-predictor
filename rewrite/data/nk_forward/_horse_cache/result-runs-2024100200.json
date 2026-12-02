@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024100200",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-11-20",
+   "track": "笠松",
+   "raceNumber": 10,
+   "raceId": "202647112010",
+   "title": "チャレンジ(OP)(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-08",
+   "track": "笠松",
+   "raceNumber": 11,
+   "raceId": "202647100811",
+   "title": "ネクストスター笠松(重賞)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 91.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-22",
+   "track": "笠松",
+   "raceNumber": 11,
+   "raceId": "202647092211",
+   "title": "ジュニアクラウン(OP)(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 96.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-27",
+   "track": "笠松",
+   "raceNumber": 11,
+   "raceId": "202647082711",
+   "title": "秋風ジュニア(OP)(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 97.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-24",
+   "track": "笠松",
+   "raceNumber": 2,
+   "raceId": "202647072402",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 800,
+   "timeSeconds": 50.4,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

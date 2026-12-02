@@ -1,0 +1,168 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022110073",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "おくまさ祝33歳記念(BC)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2026/10/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "B4・C2組(BC)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/07",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B10組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/24",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B11組",
+    "finish": "3",
+    "prize": 14.0
+   },
+   {
+    "date": "2026/07/31",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "真夏の中京競馬!熱く(B)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "金シャチ最終戦777(C)",
+    "finish": "1",
+    "prize": 57.0
+   },
+   {
+    "date": "2026/07/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "恋路ヶ浜賞(C)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C4組",
+    "finish": "4",
+    "prize": 8.6
+   },
+   {
+    "date": "2026/06/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "金シャチ最終戦(C)",
+    "finish": "2",
+    "prize": 20.0
+   },
+   {
+    "date": "2026/05/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C10組",
+    "finish": "4",
+    "prize": 8.6
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C15組",
+    "finish": "2",
+    "prize": 20.0
+   },
+   {
+    "date": "2026/04/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C17組",
+    "finish": "3",
+    "prize": 11.4
+   },
+   {
+    "date": "2026/03/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "いるちゃんお誕生日お(C)",
+    "finish": "5",
+    "prize": 5.5
+   },
+   {
+    "date": "2026/03/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C25組",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2026/02/11",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/20",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/31",
+    "venue": "4中京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/11",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/07/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

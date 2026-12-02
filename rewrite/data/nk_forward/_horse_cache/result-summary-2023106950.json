@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106950",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C5組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "春駒特別(3歳)",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/07/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "夏色特別(3歳)",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/06/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳2組",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/06/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "浩介&望美ウエディン(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/04/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋CCチェリー賞(3歳)",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2025/07/26",
+    "venue": "1札幌1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/19",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/07/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

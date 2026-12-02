@@ -1,0 +1,103 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102041",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2019/09/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十二組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/07",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十六組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十六組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "いわて北緯40度キャ(3歳C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/29",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2三組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "メイセイオペラメモリ(3歳C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/01",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2四組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー5",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー5",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/30",
+    "venue": "3中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/12",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/09/14",
+  "graded": [],
+  "win_races": []
+ }
+}

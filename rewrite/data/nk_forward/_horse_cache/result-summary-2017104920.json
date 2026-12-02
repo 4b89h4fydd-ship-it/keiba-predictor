@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017104920",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2020/11/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "猪突猛進賞(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "サルビアC(OP)(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1一 二三(C1二)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2020/08/27",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1一 二三(C1二)",
+    "finish": "2",
+    "prize": 45.6
+   },
+   {
+    "date": "2020/07/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1一 二三(C1二)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アクアマリンフラワー(3歳)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2020/01/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ジャニュアリーフラワ(3歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2020/01/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2020幕開け特別(3歳)",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2019/12/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳5",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2019/11/22",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "2",
+    "prize": 102.6
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2020/11/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/09/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/03/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/12/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019100271",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2022/03/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2022/02/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "2",
+    "prize": 52.5
+   },
+   {
+    "date": "2022/01/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/14",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "寒菊賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/28",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "フューチャーステップ(2歳)",
+    "finish": "5",
+    "prize": 12.5
+   },
+   {
+    "date": "2021/11/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "プリンセスC(重賞)",
+    "finish": "5",
+    "prize": 12.5
+   },
+   {
+    "date": "2021/11/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳B1",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2021/10/18",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳B2一組",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2021/09/19",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2021/09/07",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2021/08/16",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "4",
+    "prize": 6.0
+   },
+   {
+    "date": "2021/08/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "2",
+    "prize": 52.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/03/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/11/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

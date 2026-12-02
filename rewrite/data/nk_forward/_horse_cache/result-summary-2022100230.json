@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022100230",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2025/04/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 234P",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クラーベセクレタ・メ(2歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳五",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳五",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳六",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハイビスカスデビュー(2歳)",
+    "finish": "5",
+    "prize": 41.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/04/04",
+  "graded": [],
+  "win_races": []
+ }
+}

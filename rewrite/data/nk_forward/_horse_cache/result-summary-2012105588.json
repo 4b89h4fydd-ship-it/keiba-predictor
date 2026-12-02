@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012105588",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2017/01/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "そのだは面白い!青芝(B1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ヤマトポーク特別B1",
+    "finish": "4",
+    "prize": 6.4
+   },
+   {
+    "date": "2016/11/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "川西きんたくん特別B(B1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/10",
+    "venue": "4京都3",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/21",
+    "venue": "2札幌2",
+    "circuit": "JRA",
+    "race_name": "小樽特別(500万下)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/17",
+    "venue": "3中京6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/03/12",
+    "venue": "2中京1",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/21",
+    "venue": "4阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/26",
+    "venue": "3中京8",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/05",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 460.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/01/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/07/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

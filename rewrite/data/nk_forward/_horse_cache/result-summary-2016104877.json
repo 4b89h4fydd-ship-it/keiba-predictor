@@ -1,0 +1,269 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104877",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2024/04/28",
+    "venue": "シャティン",
+    "circuit": "OVS",
+    "race_name": "QE2世C(GI)",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/25",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "中山記念(GII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/10",
+    "venue": "シャティン",
+    "circuit": "OVS",
+    "race_name": "香港C(GI)",
+    "finish": "3",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/29",
+    "venue": "4東京9",
+    "circuit": "JRA",
+    "race_name": "天皇賞(秋)(GI)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/20",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "札幌記念(GII)",
+    "finish": "5",
+    "prize": 700.0
+   },
+   {
+    "date": "2023/04/02",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "大阪杯(GI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/26",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "中山記念(GII)",
+    "finish": "1",
+    "prize": 6799.4
+   },
+   {
+    "date": "2022/06/26",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "宝塚記念(GI)",
+    "finish": "2",
+    "prize": 8108.0
+   },
+   {
+    "date": "2022/04/03",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "大阪杯(GI)",
+    "finish": "4",
+    "prize": 3000.0
+   },
+   {
+    "date": "2021/12/12",
+    "venue": "シャティン",
+    "circuit": "OVS",
+    "race_name": "香港C(GI)",
+    "finish": "2",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/31",
+    "venue": "4東京8",
+    "circuit": "JRA",
+    "race_name": "天皇賞(秋)(GI)",
+    "finish": "5",
+    "prize": 1500.0
+   },
+   {
+    "date": "2021/02/28",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "中山記念(GII)",
+    "finish": "1",
+    "prize": 6809.2
+   },
+   {
+    "date": "2021/01/05",
+    "venue": "1中山1",
+    "circuit": "JRA",
+    "race_name": "日刊スポ賞中山金杯(GIII)",
+    "finish": "1",
+    "prize": 4159.5
+   },
+   {
+    "date": "2020/11/29",
+    "venue": "5東京9",
+    "circuit": "JRA",
+    "race_name": "ウェルカムS(3勝クラス)",
+    "finish": "1",
+    "prize": 1853.6
+   },
+   {
+    "date": "2020/04/26",
+    "venue": "2東京2",
+    "circuit": "JRA",
+    "race_name": "石和特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1523.1
+   },
+   {
+    "date": "2020/02/29",
+    "venue": "2中山1",
+    "circuit": "JRA",
+    "race_name": "富里特別(2勝クラス)",
+    "finish": "2",
+    "prize": 608.0
+   },
+   {
+    "date": "2020/01/18",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "4歳以上2勝クラス",
+    "finish": "2",
+    "prize": 440.0
+   },
+   {
+    "date": "2019/06/30",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "ラジオNIKKEI賞(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/17",
+    "venue": "2中山8",
+    "circuit": "JRA",
+    "race_name": "フジTVスプリングS(GII)",
+    "finish": "5",
+    "prize": 540.0
+   },
+   {
+    "date": "2019/01/19",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "若竹賞(500万下)",
+    "finish": "1",
+    "prize": 1018.2
+   },
+   {
+    "date": "2018/12/15",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2018/11/25",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 7,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/04/28",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "香港C",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2023/12/10",
+    "race_name": "香港C(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "中山記念",
+    "grade": "G2",
+    "prize": 6799.4,
+    "date": "2023/02/26",
+    "race_name": "中山記念(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "宝塚記念",
+    "grade": "G1",
+    "prize": 8108.0,
+    "date": "2022/06/26",
+    "race_name": "宝塚記念(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "香港C",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2021/12/12",
+    "race_name": "香港C(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "中山記念",
+    "grade": "G2",
+    "prize": 6809.2,
+    "date": "2021/02/28",
+    "race_name": "中山記念(GII)"
+   },
+   {
+    "finish": 1,
+    "name": "日刊スポ賞中山金杯",
+    "grade": "G3",
+    "prize": 4159.5,
+    "date": "2021/01/05",
+    "race_name": "日刊スポ賞中山金杯(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2023/02/26",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/02/28",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/01/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/11/29",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/04/26",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/01/19",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/12/15",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

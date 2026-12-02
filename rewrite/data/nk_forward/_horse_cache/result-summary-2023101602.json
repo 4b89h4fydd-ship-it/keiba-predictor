@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023101602",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "マックル賞(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/10/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ペルセウス座特別(C)",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2026/10/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "りの!RINO!リノ(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/08/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流淀川特別",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/31",
+    "venue": "3京都12",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "美江寺宿特別(3歳)",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2025/11/22",
+    "venue": "4京都5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/10/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

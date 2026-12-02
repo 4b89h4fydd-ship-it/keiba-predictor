@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021106039",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2024/08/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳6",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳6",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2024/06/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2024/05/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "3",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/04/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳11",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2024/02/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川崎デビュー新馬(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/08/09",
+  "graded": [],
+  "win_races": []
+ }
+}

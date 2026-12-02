@@ -1,0 +1,228 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021101628",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー3組",
+    "finish": "2",
+    "prize": 15.8
+   },
+   {
+    "date": "2026/11/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー11組",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/10/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "秋雷賞(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2026川崎ジョッキ(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2三 四",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/07/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2一 二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B28 特別編成(B2特別)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2025/10/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "グリーンチャンネル開(B2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B14",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B14",
+    "finish": "4",
+    "prize": 6.6
+   },
+   {
+    "date": "2025/07/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "石崎奉燈祭賞(B1)",
+    "finish": "4",
+    "prize": 6.6
+   },
+   {
+    "date": "2025/07/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "しゃいに?石川☆彩夏(B2)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2025/06/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "英之&光則、山形から(B2)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2025/06/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢競馬B2プレミア",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登が示す、ふるさと(B2)",
+    "finish": "4",
+    "prize": 6.0
+   },
+   {
+    "date": "2025/05/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "祝結婚!龍生と舞香の(C1)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/04/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C24",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2025/03/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C13組",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2025/02/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "矢作古川特別(C)",
+    "finish": "3",
+    "prize": 13.0
+   },
+   {
+    "date": "2025/02/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C27組",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2024/12/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2024/12/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "3",
+    "prize": 14.0
+   },
+   {
+    "date": "2024/02/03",
+    "venue": "1東京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 7,
+  "ovs_wins": 0,
+  "last_date": "2026/11/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/05/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/04/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/03/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/02/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

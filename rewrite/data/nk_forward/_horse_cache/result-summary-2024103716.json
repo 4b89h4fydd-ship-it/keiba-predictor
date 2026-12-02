@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024103716",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走ウィナ(OP)(2歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "クリスタル特別(OP)(2歳)",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/06/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走ウィナ(OP)(2歳)",
+    "finish": "5",
+    "prize": 21.0
+   },
+   {
+    "date": "2026/05/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2026/05/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "5",
+    "prize": 21.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/05/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

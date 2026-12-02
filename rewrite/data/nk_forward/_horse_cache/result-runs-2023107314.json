@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023107314",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-11-18",
+   "track": "大井",
+   "raceNumber": 2,
+   "raceId": "202644111802",
+   "title": "3歳一 二",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 103.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-28",
+   "track": "大井",
+   "raceNumber": 3,
+   "raceId": "202644102803",
+   "title": "あだワンCMグランプ(3歳)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 105.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-02",
+   "track": "中京",
+   "raceNumber": 4,
+   "raceId": "202607020404",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 75.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-06",
+   "track": "阪神",
+   "raceNumber": 7,
+   "raceId": "202609030107",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 95.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-11",
+   "track": "阪神",
+   "raceNumber": 2,
+   "raceId": "202609020502",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 85.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-22",
+   "track": "阪神",
+   "raceNumber": 3,
+   "raceId": "202609010203",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 117.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-31",
+   "track": "京都",
+   "raceNumber": 4,
+   "raceId": "202608020104",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 115.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-01",
+   "track": "京都",
+   "raceNumber": 6,
+   "raceId": "202508031006",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 115.6,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

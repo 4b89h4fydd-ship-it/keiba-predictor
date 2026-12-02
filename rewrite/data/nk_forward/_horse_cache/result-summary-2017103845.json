@@ -1,0 +1,60 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017103845",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2020/03/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳B",
+    "finish": "3",
+    "prize": 12.6
+   },
+   {
+    "date": "2020/02/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳B一",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/21",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "3歳BC1",
+    "finish": "5",
+    "prize": 7.2
+   },
+   {
+    "date": "2020/01/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/31",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "初出走",
+    "finish": "1",
+    "prize": 150.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2020/03/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/07/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

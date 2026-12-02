@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019102619",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2023/04/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイムチャレン(C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "なまずの里よしかわ賞(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "国指定史跡吉見百穴賞(C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイムチャレン(C2九)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(3歳)",
+    "finish": "4",
+    "prize": 21.0
+   },
+   {
+    "date": "2022/07/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイムチャレン(3歳)",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2022/06/03",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイムチャレン(3歳)",
+    "finish": "4",
+    "prize": 19.5
+   },
+   {
+    "date": "2022/04/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳九 選抜馬イ",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2021/11/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/04/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/07/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010104810",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2013/09/15",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "アクエリアス賞C1七",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/02",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1七組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/29",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C1一組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C1一組",
+    "finish": "4",
+    "prize": 1.4
+   },
+   {
+    "date": "2013/07/01",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C1一組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/06/17",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C1一組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/05/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Aー3",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Aー3",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳3組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/01/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳3組",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ノースポール賞2ー2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳3",
+    "finish": "4",
+    "prize": 2.8
+   },
+   {
+    "date": "2012/11/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2ー3",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/11/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳6",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2012/10/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳6",
+    "finish": "4",
+    "prize": 2.8
+   },
+   {
+    "date": "2012/10/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/09/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金木犀賞",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/08/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2013/09/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2012/11/13",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

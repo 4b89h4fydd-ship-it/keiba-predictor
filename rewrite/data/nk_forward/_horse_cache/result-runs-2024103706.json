@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024103706",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-09-07",
+   "track": "川崎",
+   "raceNumber": 3,
+   "raceId": "202645090703",
+   "title": "のぞみ賞(2歳)",
+   "surface": "ダート",
+   "distance": 900,
+   "timeSeconds": 55.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-20",
+   "track": "川崎",
+   "raceNumber": 4,
+   "raceId": "202645082004",
+   "title": "オオクワガタ特別(2歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 99.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-27",
+   "track": "川崎",
+   "raceNumber": 6,
+   "raceId": "202645072706",
+   "title": "未勝利(2歳)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 108.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-09",
+   "track": "川崎",
+   "raceNumber": 5,
+   "raceId": "202645070905",
+   "title": "スパーキングデビュー(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020105391",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2022/11/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ケン★ケンイチ★ケン(2歳)",
+    "finish": "5",
+    "prize": 5.5
+   },
+   {
+    "date": "2022/10/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳4",
+    "finish": "2",
+    "prize": 17.6
+   },
+   {
+    "date": "2022/09/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳3",
+    "finish": "3",
+    "prize": 8.8
+   },
+   {
+    "date": "2022/09/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 16.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/11/13",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020105114",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "加古川靴下特別C1",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/30",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "HUKHAPPYFR(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "尼崎そのだライオンズ(C1)",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2026/09/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "秋の駒賞C1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "全農パールライス杯B(B2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "虎のレジェンド!掛布(B2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "文月特別B2",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "おゝ浜のポン酢特別B(B2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/04",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋CCミネルヴァ(A)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/27",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/22",
+    "venue": "3東京6",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C2ー2?C",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/10/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2024/10/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "十勝軽種馬農業協同組(C3)",
+    "finish": "2",
+    "prize": 15.4
+   },
+   {
+    "date": "2024/09/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヘメロカリス特別(C3)",
+    "finish": "4",
+    "prize": 7.7
+   },
+   {
+    "date": "2024/09/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3C4ー1",
+    "finish": "3",
+    "prize": 8.4
+   },
+   {
+    "date": "2024/07/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "奈井江町ずどーん賞(C3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "江差かもめ島まつり賞(C3)",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2024/06/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日勝園地賞(C4)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/12/25",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2023/12/10",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2八組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/09",
+    "venue": "2福島4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/11",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 83.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/11/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/06/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/12/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

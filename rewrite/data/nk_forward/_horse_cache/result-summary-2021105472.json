@@ -1,0 +1,73 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021105472",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2024/09/15",
+    "venue": "3中京4",
+    "circuit": "JRA",
+    "race_name": "関西TVローズS(GII)",
+    "finish": "2",
+    "prize": 2130.4
+   },
+   {
+    "date": "2024/07/20",
+    "venue": "3小倉7",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2024/06/01",
+    "venue": "4京都1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "2",
+    "prize": 320.0
+   },
+   {
+    "date": "2024/04/13",
+    "venue": "2阪神7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2023/07/16",
+    "venue": "2福島6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/09/15",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "関西TVローズS",
+    "grade": "G2",
+    "prize": 2130.4,
+    "date": "2024/09/15",
+    "race_name": "関西TVローズS(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2024/07/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/04/13",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

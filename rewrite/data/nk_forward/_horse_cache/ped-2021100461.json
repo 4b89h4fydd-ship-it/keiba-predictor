@@ -1,0 +1,23 @@
+{
+ "kind": "ped",
+ "horse_id": "2021100461",
+ "as_of": "2026-12-03",
+ "value": {
+  "sire": "デクラレーションオブウォー",
+  "sireSire": "War Front",
+  "sireSireSire": "Danzig",
+  "sireSireDam": "Starry Dreamer",
+  "sireDam": "Tempo West",
+  "sireDamSire": "Rahy",
+  "sireDamDam": "Tempo",
+  "dam": "マウンテンウーマン",
+  "damSire": "Montjeu",
+  "damSireSire": "Sadler's Wells",
+  "damSireDam": "Floripedes",
+  "damDam": "Preseli",
+  "damDamSire": "Caerleon",
+  "damDamDam": "Hill of Snow",
+  "dam_id": "000a0123d8",
+  "sire_id": "000a0136f6"
+ }
+}

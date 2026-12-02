@@ -1,0 +1,176 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104435",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2024/04/21",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ふくしまサクラモリ賞(B1)",
+    "finish": "2",
+    "prize": 26.3
+   },
+   {
+    "date": "2024/04/07",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "1",
+    "prize": 75.0
+   },
+   {
+    "date": "2024/03/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "4",
+    "prize": 9.8
+   },
+   {
+    "date": "2024/03/10",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "1",
+    "prize": 75.0
+   },
+   {
+    "date": "2023/11/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "埼玉県肉用牛経営者協(C1)",
+    "finish": "2",
+    "prize": 52.0
+   },
+   {
+    "date": "2023/10/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "寄居特産!風布・小林(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2023/09/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "東京トゥインクルファ(B3C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ほおずき特別(C1)",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2023/06/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(3歳)",
+    "finish": "4",
+    "prize": 21.0
+   },
+   {
+    "date": "2023/06/02",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(3歳)",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2023/01/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "シャスターデイジー賞(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ヤマノリアル・メモリ(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "あさま賞(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二 三",
+    "finish": "5",
+    "prize": 19.0
+   },
+   {
+    "date": "2022/10/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2022/06/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ライラックデビュー(2歳)",
+    "finish": "3",
+    "prize": 67.5
+   },
+   {
+    "date": "2022/05/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スズランデビュー(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2024/04/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/04/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/03/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/03/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/10/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

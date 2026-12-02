@@ -1,0 +1,56 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104097",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2024/01/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フウラン賞(C1四)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "平和賞(重賞)",
+    "finish": "4",
+    "prize": 130.0
+   },
+   {
+    "date": "2022/09/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二 三",
+    "finish": "1",
+    "prize": 220.0
+   },
+   {
+    "date": "2022/08/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハイビスカスデビュー(2歳)",
+    "finish": "1",
+    "prize": 270.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2024/01/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/09/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/08/23",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

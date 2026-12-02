@@ -1,0 +1,296 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018103349",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2025/01/09",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(C3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "日本最古の生産ゆず桂(C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(C2C3)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(C2)",
+    "finish": "5",
+    "prize": 11.0
+   },
+   {
+    "date": "2024/02/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "晩冬特別(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "群馬県畜産協会長賞特(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "城下町岩槻鷹狩り行列(C1五)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "朝露特別(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1四",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2023/08/11",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "甲武信ヶ岳特別(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1七",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2023/06/30",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "雲取山特別(C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "「うどんとこいのぼり(C1)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2023/04/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "のびのびシティさいた(C1)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2023/04/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2023/03/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "幸手桜まつり前日賞(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/13",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "東松山市農林公園賞(C1)",
+    "finish": "3",
+    "prize": 24.0
+   },
+   {
+    "date": "2023/01/11",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "いちごの町吉見町青年(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "晩冬特別(C1)",
+    "finish": "3",
+    "prize": 32.0
+   },
+   {
+    "date": "2022/11/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "埼玉県馬事畜産振興協(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "秋陽特別(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "秋晴特別(C1)",
+    "finish": "2",
+    "prize": 56.0
+   },
+   {
+    "date": "2022/09/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1六",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2022/08/08",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2三 四",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/07/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "涼月特別(C3)",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2022/06/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2五 六七(C2六)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2022/01/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2四 五六(C2五)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/05",
+    "venue": "6阪神1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 51.0
+   },
+   {
+    "date": "2020/08/30",
+    "venue": "2札幌6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2020/08/08",
+    "venue": "1札幌5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2025/01/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/07/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/09/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/08/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/07/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

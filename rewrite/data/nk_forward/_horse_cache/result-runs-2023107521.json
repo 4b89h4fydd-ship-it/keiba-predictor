@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023107521",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-11-19",
+   "track": "笠松",
+   "raceNumber": 7,
+   "raceId": "202647111907",
+   "title": "C7組",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 91.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-06",
+   "track": "笠松",
+   "raceNumber": 8,
+   "raceId": "202647110608",
+   "title": "C7組",
+   "surface": "ダート",
+   "distance": 1580,
+   "timeSeconds": 104.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-22",
+   "track": "笠松",
+   "raceNumber": 3,
+   "raceId": "202647102203",
+   "title": "竹とさときのぐぎぃ~(C)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-04",
+   "track": "京都",
+   "raceNumber": 1,
+   "raceId": "202608010101",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 73.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-12-21",
+   "track": "阪神",
+   "raceNumber": 2,
+   "raceId": "202509050602",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 73.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-15",
+   "track": "京都",
+   "raceNumber": 6,
+   "raceId": "202508040306",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.6,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

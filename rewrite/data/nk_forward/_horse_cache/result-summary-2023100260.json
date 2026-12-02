@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100260",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/05/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "りの様生誕記念ナイス(3歳)",
+    "finish": "3",
+    "prize": 7.7
+   },
+   {
+    "date": "2026/05/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ブルーカルセドニー特(3歳)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2026/04/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "しゅう&ゆうなのウェ(3歳)",
+    "finish": "2",
+    "prize": 14.6
+   },
+   {
+    "date": "2026/03/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 4",
+    "finish": "2",
+    "prize": 14.6
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/05/26",
+  "graded": [],
+  "win_races": []
+ }
+}

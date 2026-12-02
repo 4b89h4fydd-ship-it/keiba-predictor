@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2022103247",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-05-01",
+   "track": "大井",
+   "raceNumber": 7,
+   "raceId": "202644050107",
+   "title": "C2二 三四(C2三)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 87.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-14",
+   "track": "大井",
+   "raceNumber": 5,
+   "raceId": "202644041405",
+   "title": "C2十 1112(C211)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 87.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-23",
+   "track": "大井",
+   "raceNumber": 8,
+   "raceId": "202644032308",
+   "title": "バラライカ賞(C2)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 104.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-08-03",
+   "track": "新潟",
+   "raceNumber": 9,
+   "raceId": "202504020409",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 117.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-07-05",
+   "track": "福島",
+   "raceNumber": 2,
+   "raceId": "202503020302",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 108.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-06-07",
+   "track": "東京",
+   "raceNumber": 3,
+   "raceId": "202505030103",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 98.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

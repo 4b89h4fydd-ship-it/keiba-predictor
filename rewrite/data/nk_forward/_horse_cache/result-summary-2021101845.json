@@ -1,0 +1,252 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021101845",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2025/05/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋グランプリ(JpnII)",
+    "finish": "4",
+    "prize": 600.0
+   },
+   {
+    "date": "2025/04/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "東海桜花賞(重賞)",
+    "finish": "1",
+    "prize": 1200.0
+   },
+   {
+    "date": "2025/03/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "アメジストOP(A)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2025/02/13",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "白鷺賞(重賞)",
+    "finish": "2",
+    "prize": 350.0
+   },
+   {
+    "date": "2024/12/31",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "東海ゴールドC(重賞)",
+    "finish": "1",
+    "prize": 1000.0
+   },
+   {
+    "date": "2024/11/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ウインター争覇(重賞)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2024/11/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "楠賞(重賞)",
+    "finish": "5",
+    "prize": 200.0
+   },
+   {
+    "date": "2024/09/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "秋の鞍(重賞)",
+    "finish": "1",
+    "prize": 900.0
+   },
+   {
+    "date": "2024/08/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "岐阜金賞(重賞)",
+    "finish": "1",
+    "prize": 1000.0
+   },
+   {
+    "date": "2024/05/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "東海優駿(重賞)",
+    "finish": "1",
+    "prize": 1200.0
+   },
+   {
+    "date": "2024/05/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "駿蹄賞(重賞)",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2024/03/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ネクストスター中日本(重賞)",
+    "finish": "1",
+    "prize": 1200.0
+   },
+   {
+    "date": "2024/02/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "スプリングC(重賞)",
+    "finish": "3",
+    "prize": 140.0
+   },
+   {
+    "date": "2024/01/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "新春ペガサスC(重賞)",
+    "finish": "2",
+    "prize": 210.0
+   },
+   {
+    "date": "2023/12/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "扶桑特別(A)",
+    "finish": "1",
+    "prize": 85.0
+   },
+   {
+    "date": "2023/11/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ゴールドウィング賞(重賞)",
+    "finish": "1",
+    "prize": 600.0
+   },
+   {
+    "date": "2023/11/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳特別",
+    "finish": "4",
+    "prize": 12.8
+   },
+   {
+    "date": "2023/11/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "祝!!大蜘蛛さん定年(2歳)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/10/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "琴美ちゃん誕生記念(2歳)",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2023/09/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2023/08/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "高橋幸賞(2歳)",
+    "finish": "3",
+    "prize": 10.5
+   },
+   {
+    "date": "2023/08/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2023/07/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "4",
+    "prize": 35.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 13,
+  "ovs_wins": 0,
+  "last_date": "2025/05/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/04/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/03/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/12/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/11/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/09/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/05/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/05/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/03/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/12/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/11/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/11/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/09/13",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

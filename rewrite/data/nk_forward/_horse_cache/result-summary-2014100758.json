@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014100758",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2017/05/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 4",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "3",
+    "prize": 2.4
+   },
+   {
+    "date": "2017/04/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "5",
+    "prize": 1.2
+   },
+   {
+    "date": "2017/03/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "石久保博史頑張れ記念(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "寒椿賞(2歳)",
+    "finish": "2",
+    "prize": 8.0
+   },
+   {
+    "date": "2016/11/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳3",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "藤袴賞(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金木犀賞(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳新馬1",
+    "finish": "2",
+    "prize": 20.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/05/07",
+  "graded": [],
+  "win_races": []
+ }
+}

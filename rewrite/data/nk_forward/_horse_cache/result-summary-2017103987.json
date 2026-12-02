@@ -1,0 +1,196 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017103987",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2022/09/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町商工会特別(B4)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フジバカマ特別(B3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2十 11",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "麻原酒造素敵賞(C2七)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "初雷賞(C2)",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2022/01/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "豊楽賞(C2)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "HBA日高軽種馬農業(C1)",
+    "finish": "5",
+    "prize": 11.0
+   },
+   {
+    "date": "2021/09/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "蓮田の梨・新高賞(C1)",
+    "finish": "4",
+    "prize": 16.5
+   },
+   {
+    "date": "2021/08/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(C1)",
+    "finish": "3",
+    "prize": 22.0
+   },
+   {
+    "date": "2021/07/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "花のまち鴻巣ポピー賞(C2)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2021/07/02",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "カンナ特別(C2)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/06/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "風神賞(C2)",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2021/06/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(C2)",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2021/05/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "大宮の盆栽賞(C2)",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2021/01/07",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "深谷市『ふっかちゃん(C2三)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/20",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/06",
+    "venue": "3東京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/09",
+    "venue": "1東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/02",
+    "venue": "3福島1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2019/10/05",
+    "venue": "3新潟1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2019/08/24",
+    "venue": "2札幌3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2019/07/28",
+    "venue": "1札幌2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/09/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/07/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

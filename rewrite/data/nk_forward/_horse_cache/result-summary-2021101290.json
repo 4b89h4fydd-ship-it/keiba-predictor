@@ -1,0 +1,128 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021101290",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "一気呵成賞(B2)",
+    "finish": "2",
+    "prize": 96.0
+   },
+   {
+    "date": "2026/10/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "朝夷奈賞(B2)",
+    "finish": "2",
+    "prize": 96.0
+   },
+   {
+    "date": "2025/05/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "紫電一閃賞(B2B3)",
+    "finish": "2",
+    "prize": 96.0
+   },
+   {
+    "date": "2025/04/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "花吹雪特別(B2)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2025/04/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "勇気凛凛賞(B2B3)",
+    "finish": "1",
+    "prize": 240.0
+   },
+   {
+    "date": "2024/03/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ミストラル賞(3歳)",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2024/02/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "寒椿スプリント(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "羽根つき賞(3歳)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2023/10/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鎌倉記念【地方交流】(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ゴールドジュニア競走(重賞)",
+    "finish": "2",
+    "prize": 420.0
+   },
+   {
+    "date": "2023/08/31",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新生特別(2歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2023/07/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 420.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/04/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/04/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/01/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/07/28",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

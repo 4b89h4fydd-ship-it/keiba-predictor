@@ -1,0 +1,271 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014101452",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2018/06/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3五 六",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3七 八",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C312 1314(C313)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3七 八",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3七 八",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3五 六七(C3六)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3七 八",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2018/01/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3 4歳",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ポインセチア賞(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "メルセデスAMG賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 150万",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "目黒区特別競走(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "汐留でお仕事帰りに楽(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 145万",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 155万",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2017/08/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 130万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 145万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 130万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 150万",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 85万",
+    "finish": "2",
+    "prize": 56.0
+   },
+   {
+    "date": "2017/05/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 75万",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 95万",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 55万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 95万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 80万",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 90万",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 70万",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 60万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京五輪・サーフィン(2歳)",
+    "finish": "5",
+    "prize": 19.0
+   },
+   {
+    "date": "2016/11/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 75万",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "選抜牝馬(2歳)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "5",
+    "prize": 27.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2018/06/05",
+  "graded": [],
+  "win_races": []
+ }
+}

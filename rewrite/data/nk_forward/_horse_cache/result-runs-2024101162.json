@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024101162",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-11-01",
+   "track": "盛岡",
+   "raceNumber": 12,
+   "raceId": "202635110112",
+   "title": "プリンセスC(重賞)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 84.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-17",
+   "track": "門別",
+   "raceNumber": 12,
+   "raceId": "202630091712",
+   "title": "フローラルカップ〔H(重賞)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 106.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-19",
+   "track": "門別",
+   "raceNumber": 12,
+   "raceId": "202630081912",
+   "title": "フルールカップ〔H3(重賞)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-22",
+   "track": "門別",
+   "raceNumber": 12,
+   "raceId": "202630072212",
+   "title": "リリーカップ〔H3〕(重賞)",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 60.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-21",
+   "track": "門別",
+   "raceNumber": 4,
+   "raceId": "202630052104",
+   "title": "JRA認定競走アタッ(2歳)",
+   "surface": "ダート",
+   "distance": 1100,
+   "timeSeconds": 68.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-06",
+   "track": "門別",
+   "raceNumber": 5,
+   "raceId": "202630050605",
+   "title": "JRA認定競走フレッ(2歳)",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 62.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

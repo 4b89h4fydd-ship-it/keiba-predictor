@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017101264",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2020/04/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "マーガレット賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "5",
+    "prize": 1.0
+   },
+   {
+    "date": "2020/01/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳五",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "紅葉葵デビュー(2歳)",
+    "finish": "5",
+    "prize": 27.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/04/05",
+  "graded": [],
+  "win_races": []
+ }
+}

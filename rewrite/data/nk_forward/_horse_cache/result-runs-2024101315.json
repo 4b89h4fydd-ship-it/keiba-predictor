@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024101315",
+ "as_of": "2026-12-03",
+ "value": [
+  {
+   "date": "2026-11-20",
+   "track": "笠松",
+   "raceNumber": 9,
+   "raceId": "202647112009",
+   "title": "野山の錦特別(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-17",
+   "track": "東京",
+   "raceNumber": 1,
+   "raceId": "202605040601",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 89.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-01",
+   "track": "新潟",
+   "raceNumber": 3,
+   "raceId": "202604020303",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 84.3,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

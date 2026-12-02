@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015102373",
+ "as_of": "2026-12-03",
+ "value": {
+  "races": [
+   {
+    "date": "2019/06/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "「AIRDODP」賞(C3)",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2019/06/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2019/05/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2019/05/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "3",
+    "prize": 3.8
+   },
+   {
+    "date": "2019/04/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー5",
+    "finish": "3",
+    "prize": 3.8
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2019/06/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/06/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/06/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/05/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}
