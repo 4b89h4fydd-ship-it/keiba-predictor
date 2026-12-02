@@ -1687,21 +1687,35 @@ PLAN_REASON = {
 }
 
 
+#: Bet types (2026-12-02, user order "複勝、ワイド、たまには3連単"): both
+#: circuits get 複勝◎ + ワイド◎-○/◎-▲; a race whose ◎ stands clearly
+#: above the rest (win ≥ 35% and ≥ 15 points over ○) also gets a small
+#: 3連単 (◎1着固定 → ○▲△ の6点).
+TRIFECTA_MIN_WIN = 0.35
+TRIFECTA_MIN_GAP = 0.15
+TRIFECTA_REASON = "◎が抜けているレースだけ、たまに3連単（◎1着固定→○▲△の6点。配当の夢枠で、回収率は複勝・ワイドより低めです）"
+
+
 def _recommended_plan(race_id: str, win: dict) -> list:
     order = sorted(win, key=lambda n: (-win[n], n))
     if len(order) < 3:
         return []
     a, b, c = (int(n) for n in order[:3])
     seg = "nar" if race_id.startswith("nar-") else "jra"
-    reason = PLAN_REASON[seg]
-    def item(kind, combos):
+    reason = PLAN_REASON["nar"]
+    def item(kind, combos, why=None):
         return {"kind": kind, "combos": combos, "points": len(combos),
-                "reason": reason}
-    if seg == "nar":
-        return [item("複勝", [[a]]), item("ワイド", [[a, b], [a, c]])]
-    return [item("単勝", [[a]]), item("複勝", [[a]]),
-            item("ワイド", [[a, b], [a, c]]),
-            item("馬連", [[a, b], [a, c]])]
+                "reason": why or reason}
+    plan = [item("複勝", [[a]]), item("ワイド", [[a, b], [a, c]])]
+    if len(order) >= 6:
+        pa, pb = float(win[order[0]]), float(win[order[1]])
+        if pa >= TRIFECTA_MIN_WIN and pa - pb >= TRIFECTA_MIN_GAP:
+            d = int(order[3])
+            rest = (b, c, d)
+            plan.append(item("3連単", [[a, x, y] for x in rest for y in rest if x != y],
+                             TRIFECTA_REASON))
+    _ = seg
+    return plan
 
 
 def _ticket_r24_upgrade_info(old: dict, now: datetime) -> dict | None:

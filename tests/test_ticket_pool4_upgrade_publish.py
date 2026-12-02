@@ -379,11 +379,13 @@ class FreshPublicationFormationTests(TestCase):
         marks = _mark_order_of(new)
         self.assertEqual(len(marks), 5)
         a, b, c = marks[:3]
-        self.assertEqual([(x["kind"], x["combos"])
-                          for x in new["recommendedBets"]],
-                         [("単勝", [[a]]), ("複勝", [[a]]),
-                          ("ワイド", [[a, b], [a, c]]),
-                          ("馬連", [[a, b], [a, c]])])
+        # 2026-12-02: 複勝◎ + ワイド◎-○/◎-▲ for both circuits, and a
+        # 6-point 3連単 only when ◎ stands clearly above the rest
+        plan = [(x["kind"], x["combos"]) for x in new["recommendedBets"]]
+        self.assertEqual(plan[:2], [("複勝", [[a]]),
+                                    ("ワイド", [[a, b], [a, c]])])
+        self.assertTrue(all(k == "3連単" and len(c) == 6 and all(t[0] == a for t in c)
+                            for k, c in plan[2:]))
         self.assertNotIn("ticketFormation",
                          new["preparedMeta"]["rewritePublish"])
         self.assertIsNotNone(verified_unified(new))
