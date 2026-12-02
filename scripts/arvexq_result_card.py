@@ -196,7 +196,7 @@ def main() -> int:
     if not a.picks and not a.force:
         # the card goes out once with the night post: wait for the whole day
         import datetime as _dt
-        jst = (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).strftime("%H:%M")
+        jst = (_dt.datetime.now(_dt.timezone.utc) + _dt.timedelta(hours=9)).strftime("%H:%M")
         pending = []
         for path in glob.glob(os.path.join(API, "race", f"*-{a.date}-*.json")):
             try:
@@ -205,7 +205,7 @@ def main() -> int:
                 continue
             if d.get("predictionMarks") and "確定" not in str((d.get("result") or {}).get("status", "")):
                 pending.append(os.path.basename(path))
-        if pending and jst < "22:10":
+        if pending and jst < "21:35":
             print(json.dumps({"waiting": len(pending), "first": sorted(pending)[:3]}, ensure_ascii=False))
             return 0
     for circuit in ("nar", "jra"):
