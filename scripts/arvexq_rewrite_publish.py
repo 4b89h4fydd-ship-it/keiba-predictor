@@ -522,6 +522,15 @@ SCENARIO_HISTORY_PATH = (ROOT / "rewrite" / "data"
 PLACE_EV_UPGRADE_MIN_LEAD = timedelta(minutes=60)
 ODDSFREE_UPGRADE_MIN_LEAD = timedelta(minutes=15)
 
+#: Discounted Harville for 2nd/3rd place from this date on (2026-12-02,
+#: user order "いれてー"; see rewrite.safety.probability.PLACE_DISCOUNT).
+PLACE_DISCOUNT_FROM = "2026-12-03"
+
+
+def _place_discount(race_date: str):
+    from rewrite.safety.probability import PLACE_DISCOUNT
+    return PLACE_DISCOUNT if str(race_date or "") >= PLACE_DISCOUNT_FROM else None
+
 # Ticket-R24 upgrade (2026-11-08, user order: the production
 # trifecta recommendation switches from formation B to R24 —
 # win leg narrowed from mark ranks 1-3 to mark ranks 1-2, 36 ->
@@ -2595,7 +2604,8 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 distribution as _of_distribution,
                 marginals as _of_marginals)
             _pl = _of_marginals(_of_distribution(
-                dict(_of["probs"])))
+                dict(_of["probs"]),
+                discount=_place_discount(race_date)))
             _ranked = sorted(_pl, key=lambda n: (-_pl[n][0],
                                                  -_pl[n][2], n))
             _marks = _of_assign_marks(_ranked, _pl)
@@ -2695,7 +2705,8 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 distribution as _ofj_distribution,
                 marginals as _ofj_marginals)
             _plj = _ofj_marginals(_ofj_distribution(
-                dict(_ofj["probs"])))
+                dict(_ofj["probs"]),
+                discount=_place_discount(race_date)))
             _rankedj = sorted(_plj, key=lambda n: (-_plj[n][0],
                                                    -_plj[n][2], n))
             _marksj = _ofj_assign_marks(_rankedj, _plj)
