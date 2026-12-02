@@ -190,8 +190,24 @@ def main() -> int:
     ap.add_argument("--date", required=True)
     ap.add_argument("--out", default=OUT)
     ap.add_argument("--picks", action="store_true", help="morning card: marks only")
+    ap.add_argument("--force", action="store_true", help="render even with races still to settle")
     a = ap.parse_args()
     made = []
+    if not a.picks and not a.force:
+        # the card goes out once with the night post: wait for the whole day
+        import datetime as _dt
+        jst = (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).strftime("%H:%M")
+        pending = []
+        for path in glob.glob(os.path.join(API, "race", f"*-{a.date}-*.json")):
+            try:
+                d = json.load(open(path, encoding="utf-8"))["detail"]
+            except Exception:
+                continue
+            if d.get("predictionMarks") and "確定" not in str((d.get("result") or {}).get("status", "")):
+                pending.append(os.path.basename(path))
+        if pending and jst < "22:10":
+            print(json.dumps({"waiting": len(pending), "first": sorted(pending)[:3]}, ensure_ascii=False))
+            return 0
     for circuit in ("nar", "jra"):
         by_venue = picks_for(a.date, circuit) if a.picks else races_for(a.date, circuit)
         if not by_venue:
