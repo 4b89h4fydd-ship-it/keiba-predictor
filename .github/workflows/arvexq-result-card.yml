@@ -1,0 +1,67 @@
+name: arvexq-result-card
+
+# Night results card for X (2026-12-02, user order "過去の投稿と同じように").
+# Renders api-static/result-card/<date>-<nar|jra>.png from the day's
+# published marks and settled results, commits it, and redeploys Pages so
+# the private auto-publish repo can attach it to the night X post by URL.
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "YYYY-MM-DD (default: today JST)"
+        required: false
+  schedule:
+    # 21:38 / 22:08 JST, before the 22:43 night post.
+    - cron: "38 12 * * *"
+    - cron: "8 13 * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: arvexq-result-card
+  cancel-in-progress: false
+
+jobs:
+  card:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install font and Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
+          python -m pip install -q "Pillow>=10"
+      - name: Render, commit and redeploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_DATE: ${{ inputs.date }}
+        run: |
+          DATE="${INPUT_DATE:-$(TZ=Asia/Tokyo date +%F)}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git checkout -q -B result-card origin/main
+            python scripts/arvexq_result_card.py --date "$DATE"
+            git add arvexq/ui/static/api-static/result-card
+            if git diff --cached --quiet; then
+              echo "RESULT_CARD_UNCHANGED"
+              exit 0
+            fi
+            git commit -q -m "data: result card $DATE"
+            if git push -q origin HEAD:main; then
+              gh workflow run arvexq-pages.yml --ref main
+              echo "RESULT_CARD_PUBLISHED"
+              exit 0
+            fi
+            sleep $((attempt * 5))
+          done
+          echo "::error::result card could not be pushed"
+          exit 1

@@ -1,0 +1,173 @@
+"""Render the night results card (one PNG per circuit) for X posts.
+
+Layout follows the account's earlier result images: one green-headed table
+per venue with 発走 / R / ◎○▲△☆ (finish badge next to placed horses) /
+結果1-2-3着 / 本線 (的中 when any of that race's published recommended bets
+paid out).
+
+  python scripts/arvexq_result_card.py --date 2026-12-02
+writes arvexq/ui/static/api-static/result-card/<date>-<nar|jra>.png
+"""
+from __future__ import annotations
+
+import argparse
+import glob
+import json
+import os
+import sys
+
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+API = os.path.join(ROOT, "arvexq", "ui", "static", "api-static")
+OUT = os.path.join(API, "result-card")
+MARKS = ["◎", "○", "▲", "△", "☆"]
+S = 2  # supersampling
+
+GREEN = (46, 125, 50)
+HEAD_BG = (226, 230, 228)
+ROW_ALT = (243, 245, 244)
+INK = (40, 40, 40)
+MUTED = (150, 150, 150)
+MARK_INK = {"◎": (214, 51, 108), "○": (60, 60, 60), "▲": (60, 60, 60), "△": (60, 60, 60), "☆": (60, 60, 60)}
+BADGE = {1: (220, 38, 38), 2: (37, 99, 235), 3: (22, 163, 74)}
+HIT = (214, 51, 108)
+
+COLS = [("発走", 80), ("R", 60), ("◎", 105), ("○", 105), ("▲", 105), ("△", 105), ("☆", 105), ("結果1-2-3着", 150), ("本線", 85)]
+WIDTH = sum(w for _, w in COLS) + 20
+ROW_H, HEAD_H, TITLE_H, GAP = 34, 26, 44, 14
+
+FONT_CANDIDATES = [
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+    "/usr/share/fonts/noto-cjk/NotoSansCJK-Bold.ttc",
+    "/usr/share/fonts/truetype/noto/NotoSansCJK-Bold.ttc",
+]
+
+
+def font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont:
+    cands = FONT_CANDIDATES if bold else FONT_CANDIDATES[1:2] + FONT_CANDIDATES
+    for path in cands:
+        if os.path.exists(path):
+            # index 0 of the CJK collection is the JP face
+            return ImageFont.truetype(path, size * S, index=0)
+    raise SystemExit("Noto Sans CJK not found (apt-get install fonts-noto-cjk)")
+
+
+def _payout_hit(result: dict, bets: list) -> bool:
+    ordered = {"単勝", "馬単", "3連単"}
+    for b in bets or []:
+        kind = b.get("kind")
+        for combo in b.get("combos") or []:
+            want = [int(x) for x in combo]
+            if kind not in ordered:
+                want = sorted(want)
+            for p in result.get("payouts") or []:
+                if p.get("type") != kind:
+                    continue
+                got = [int(x) for x in "".join(c if c.isdigit() else " " for c in str(p.get("combination", ""))).split()]
+                if kind not in ordered:
+                    got = sorted(got)
+                if got == want and (p.get("amount") or 0) > 0:
+                    return True
+    return False
+
+
+def races_for(date: str, circuit: str) -> dict:
+    by_venue: dict = {}
+    for path in sorted(glob.glob(os.path.join(API, "race", f"{circuit}-{date}-*.json"))):
+        try:
+            d = json.load(open(path, encoding="utf-8"))["detail"]
+        except Exception:
+            continue
+        res = d.get("result") or {}
+        marks = {m["mark"]: int(m["horseNumber"]) for m in d.get("predictionMarks") or [] if m.get("mark") in MARKS}
+        if "◎" not in marks or "確定" not in str(res.get("status", "")) or not res.get("finishers"):
+            continue
+        fin = {int(f["horseNumber"]): f.get("finish") for f in res["finishers"] if f.get("horseNumber") is not None}
+        top = [str(f["horseNumber"]) for f in sorted(res["finishers"], key=lambda f: f.get("finish") or 99)[:3]]
+        by_venue.setdefault(d.get("track"), []).append({
+            "no": int(d.get("raceNumber") or 0), "start": d.get("startTime") or "",
+            "marks": marks, "fin": fin, "top": "-".join(top),
+            "bets": bool(d.get("recommendedBets")), "hit": _payout_hit(res, d.get("recommendedBets")),
+        })
+    for v in by_venue.values():
+        v.sort(key=lambda r: r["no"])
+    return by_venue
+
+
+def render(date: str, by_venue: dict, path: str) -> None:
+    n_rows = sum(len(v) for v in by_venue.values())
+    height = len(by_venue) * (TITLE_H + HEAD_H + GAP) + n_rows * ROW_H + 10
+    img = Image.new("RGB", (WIDTH * S, height * S), "white")
+    dr = ImageDraw.Draw(img)
+    f_title, f_head, f_cell, f_badge = font(19, True), font(11), font(15), font(10, True)
+    x0, y = 10, 0
+    for venue, rows in by_venue.items():
+        dr.rounded_rectangle([x0 * S, y * S, (WIDTH - 10) * S, (y + TITLE_H + 6) * S], radius=12 * S, fill=GREEN)
+        dr.text(((x0 + 16) * S, (y + TITLE_H / 2) * S), f"ARVEXQ {date} {venue} 結果", font=f_title, fill="white", anchor="lm")
+        y += TITLE_H
+        dr.rectangle([x0 * S, y * S, (WIDTH - 10) * S, (y + HEAD_H) * S], fill=HEAD_BG)
+        x = x0
+        for name, w in COLS:
+            dr.text(((x + 14) * S, (y + HEAD_H / 2) * S), name, font=f_head, fill=MUTED, anchor="lm")
+            x += w
+        y += HEAD_H
+        for i, r in enumerate(rows):
+            if i % 2:
+                dr.rectangle([x0 * S, y * S, (WIDTH - 10) * S, (y + ROW_H) * S], fill=ROW_ALT)
+            cy = (y + ROW_H / 2) * S
+            x = x0
+            for name, w in COLS:
+                tx = (x + 14) * S
+                if name == "発走":
+                    dr.text((tx, cy), r["start"], font=f_cell, fill=INK, anchor="lm")
+                elif name == "R":
+                    dr.text((tx, cy), f"{r['no']}R", font=f_cell, fill=INK, anchor="lm")
+                elif name in MARKS:
+                    num = r["marks"].get(name)
+                    if num is not None:
+                        label = f"{name}{num}"
+                        dr.text((tx, cy), label, font=f_cell, fill=MARK_INK[name], anchor="lm")
+                        place = r["fin"].get(num)
+                        if place in BADGE:
+                            bx = tx + dr.textlength(label, font=f_cell) + 4 * S
+                            rad = 8 * S
+                            dr.ellipse([bx, cy - rad, bx + 2 * rad, cy + rad], fill=BADGE[place])
+                            dr.text((bx + rad, cy), str(place), font=f_badge, fill="white", anchor="mm")
+                elif name == "結果1-2-3着":
+                    dr.text((tx, cy), r["top"], font=f_cell, fill=HIT, anchor="lm")
+                elif name == "本線":
+                    if not r["bets"]:
+                        dr.text((tx, cy), "—", font=f_cell, fill=MUTED, anchor="lm")
+                    elif r["hit"]:
+                        dr.text((tx, cy), "的中", font=f_cell, fill=HIT, anchor="lm")
+                    else:
+                        dr.text((tx + 8 * S, cy), "×", font=f_cell, fill=MUTED, anchor="lm")
+                x += w
+            y += ROW_H
+        y += GAP
+    img = img.resize((WIDTH * 3 // 2, height * 3 // 2), Image.LANCZOS)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    img.save(path, optimize=True)
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date", required=True)
+    ap.add_argument("--out", default=OUT)
+    a = ap.parse_args()
+    made = []
+    for circuit in ("nar", "jra"):
+        by_venue = races_for(a.date, circuit)
+        if not by_venue:
+            continue
+        path = os.path.join(a.out, f"{a.date}-{circuit}.png")
+        render(a.date, by_venue, path)
+        made.append({"circuit": circuit, "venues": list(by_venue), "races": sum(len(v) for v in by_venue.values()), "path": path})
+    print(json.dumps(made, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
