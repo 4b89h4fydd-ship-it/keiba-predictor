@@ -12,97 +12,97 @@
    "startTime": "19:30",
    "candidates": [
     {
-     "number": 3,
-     "name": "コブラツイスト",
-     "winProbability": 0.1556
-    },
-    {
      "number": 14,
      "name": "ブライトイメル",
-     "winProbability": 0.1556
-    },
-    {
-     "number": 2,
-     "name": "アストラルゲート",
-     "winProbability": 0.1179
-    },
-    {
-     "number": 7,
-     "name": "エスプリワールド",
-     "winProbability": 0.1131
-    },
-    {
-     "number": 12,
-     "name": "スマイルケイ",
-     "winProbability": 0.0925
-    },
-    {
-     "number": 13,
-     "name": "ブライトドリーム",
-     "winProbability": 0.0725
-    },
-    {
-     "number": 11,
-     "name": "ザキノフレンズ",
-     "winProbability": 0.0724
-    },
-    {
-     "number": 4,
-     "name": "ファインブレード",
-     "winProbability": 0.0627
+     "winProbability": 0.1865
     },
     {
      "number": 6,
      "name": "アシセバイラ",
-     "winProbability": 0.0625
+     "winProbability": 0.1717
     },
     {
-     "number": 1,
-     "name": "ナンセイコウタロー",
-     "winProbability": 0.0357
-    },
-    {
-     "number": 5,
-     "name": "デルマネコダマシ",
-     "winProbability": 0.0173
-    },
-    {
-     "number": 9,
-     "name": "サフィールシェール",
-     "winProbability": 0.0169
+     "number": 3,
+     "name": "コブラツイスト",
+     "winProbability": 0.1311
     },
     {
      "number": 10,
      "name": "ペコリ",
-     "winProbability": 0.0124
+     "winProbability": 0.1091
     },
     {
-     "number": 8,
-     "name": "ヴォラーレ",
-     "winProbability": 0.008
+     "number": 2,
+     "name": "アストラルゲート",
+     "winProbability": 0.1083
+    },
+    {
+     "number": 12,
+     "name": "スマイルケイ",
+     "winProbability": 0.0787
+    },
+    {
+     "number": 4,
+     "name": "ファインブレード",
+     "winProbability": 0.0568
+    },
+    {
+     "number": 11,
+     "name": "ザキノフレンズ",
+     "winProbability": 0.0393
+    },
+    {
+     "number": 1,
+     "name": "ナンセイコウタロー",
+     "winProbability": 0.0383
+    },
+    {
+     "number": 13,
+     "name": "ブライトドリーム",
+     "winProbability": 0.0294
+    },
+    {
+     "number": 7,
+     "name": "エスプリワールド",
+     "winProbability": 0.0219
+    },
+    {
+     "number": 9,
+     "name": "サフィールシェール",
+     "winProbability": 0.0144
+    },
+    {
+     "number": 5,
+     "name": "デルマネコダマシ",
+     "winProbability": 0.0065
     },
     {
      "number": 15,
      "name": "サイレントブラック",
-     "winProbability": 0.0049
+     "winProbability": 0.0047
+    },
+    {
+     "number": 8,
+     "name": "ヴォラーレ",
+     "winProbability": 0.0033
     }
    ],
    "selected": [
     {
-     "firstNumber": 3,
-     "firstName": "コブラツイスト",
-     "secondNumber": 14,
-     "secondName": "ブライトイメル",
-     "prob": 0.028673,
-     "reason": "本線。勝率推定15.6%の3コブラツイストが勝ち、15.6%の14ブライトイメルが2着に来る組み合わせ（1着→2着の推定2.9%）。"
-    },
-    {
      "firstNumber": 14,
      "firstName": "ブライトイメル",
-     "secondNumber": 3,
-     "secondName": "コブラツイスト",
-     "prob": 0.028673,
-     "reason": "押さえ。勝率推定15.6%の14ブライトイメルが勝ち、15.6%の3コブラツイストが2着に来る組み合わせ（1着→2着の推定2.9%）。"
+     "secondNumber": 6,
+     "secondName": "アシセバイラ",
+     "prob": 0.039363,
+     "reason": "本線。勝率推定18.6%の14ブライトイメルが勝ち、17.2%の6アシセバイラが2着に来る組み合わせ（1着→2着の推定3.9%）。"
+    },
+    {
+     "firstNumber": 6,
+     "firstName": "アシセバイラ",
+     "secondNumber": 14,
+     "secondName": "ブライトイメル",
+     "prob": 0.03866,
+     "reason": "押さえ。勝率推定17.2%の6アシセバイラが勝ち、18.6%の14ブライトイメルが2着に来る組み合わせ（1着→2着の推定3.9%）。"
     }
    ]
   },
@@ -114,102 +114,102 @@
    "startTime": "20:10",
    "candidates": [
     {
-     "number": 2,
-     "name": "アッシュルバニパル",
-     "winProbability": 0.4836
-    },
-    {
-     "number": 3,
-     "name": "ナンセイホワイト",
-     "winProbability": 0.1048
-    },
-    {
-     "number": 12,
-     "name": "パラレルヴィジョン",
-     "winProbability": 0.0989
-    },
-    {
      "number": 7,
      "name": "サントノーレ",
-     "winProbability": 0.0924
+     "winProbability": 0.3013
     },
     {
-     "number": 15,
-     "name": "ジューンアヲニヨシ",
-     "winProbability": 0.0915
-    },
-    {
-     "number": 9,
-     "name": "ディープリボーン",
-     "winProbability": 0.0393
-    },
-    {
-     "number": 5,
-     "name": "リベイクフルシティ",
-     "winProbability": 0.0197
+     "number": 2,
+     "name": "アッシュルバニパル",
+     "winProbability": 0.2463
     },
     {
      "number": 13,
      "name": "スマートサニー",
-     "winProbability": 0.018
+     "winProbability": 0.083
+    },
+    {
+     "number": 3,
+     "name": "ナンセイホワイト",
+     "winProbability": 0.0746
     },
     {
      "number": 1,
      "name": "ダテノショウグン",
-     "winProbability": 0.0147
+     "winProbability": 0.0607
     },
     {
-     "number": 8,
-     "name": "ハデスキーパー",
-     "winProbability": 0.0084
+     "number": 15,
+     "name": "ジューンアヲニヨシ",
+     "winProbability": 0.0575
+    },
+    {
+     "number": 9,
+     "name": "ディープリボーン",
+     "winProbability": 0.0536
+    },
+    {
+     "number": 5,
+     "name": "リベイクフルシティ",
+     "winProbability": 0.049
     },
     {
      "number": 6,
      "name": "ハビレ",
-     "winProbability": 0.0074
+     "winProbability": 0.0228
     },
     {
-     "number": 16,
-     "name": "ランリョウオー",
-     "winProbability": 0.0058
+     "number": 12,
+     "name": "パラレルヴィジョン",
+     "winProbability": 0.0148
     },
     {
      "number": 11,
      "name": "シーソーゲーム",
-     "winProbability": 0.0054
+     "winProbability": 0.0085
     },
     {
      "number": 14,
      "name": "ウィリアムバローズ",
-     "winProbability": 0.0045
+     "winProbability": 0.0079
     },
     {
-     "number": 10,
-     "name": "ムットクルフェ",
-     "winProbability": 0.0034
+     "number": 8,
+     "name": "ハデスキーパー",
+     "winProbability": 0.0061
     },
     {
      "number": 4,
      "name": "バハルダール",
-     "winProbability": 0.0022
+     "winProbability": 0.005
+    },
+    {
+     "number": 16,
+     "name": "ランリョウオー",
+     "winProbability": 0.0046
+    },
+    {
+     "number": 10,
+     "name": "ムットクルフェ",
+     "winProbability": 0.0045
     }
    ],
    "selected": [
     {
-     "firstNumber": 2,
-     "firstName": "アッシュルバニパル",
-     "secondNumber": 3,
-     "secondName": "ナンセイホワイト",
-     "prob": 0.098143,
-     "reason": "本線。勝率推定48.4%の2アッシュルバニパルが勝ち、10.5%の3ナンセイホワイトが2着に来る組み合わせ（1着→2着の推定9.8%）。"
+     "firstNumber": 7,
+     "firstName": "サントノーレ",
+     "secondNumber": 2,
+     "secondName": "アッシュルバニパル",
+     "prob": 0.106212,
+     "reason": "本線。勝率推定30.1%の7サントノーレが勝ち、24.6%の2アッシュルバニパルが2着に来る組み合わせ（1着→2着の推定10.6%）。"
     },
     {
      "firstNumber": 2,
      "firstName": "アッシュルバニパル",
-     "secondNumber": 12,
-     "secondName": "パラレルヴィジョン",
-     "prob": 0.092618,
-     "reason": "押さえ。勝率推定48.4%の2アッシュルバニパルが勝ち、9.9%の12パラレルヴィジョンが2着に来る組み合わせ（1着→2着の推定9.3%）。"
+     "secondNumber": 7,
+     "secondName": "サントノーレ",
+     "prob": 0.098461,
+     "reason": "押さえ。勝率推定24.6%の2アッシュルバニパルが勝ち、30.1%の7サントノーレが2着に来る組み合わせ（1着→2着の推定9.8%）。"
     }
    ]
   },
@@ -221,87 +221,87 @@
    "startTime": "20:50",
    "candidates": [
     {
-     "number": 1,
-     "name": "オーケーダイナ",
-     "winProbability": 0.2508
+     "number": 10,
+     "name": "ライペニング",
+     "winProbability": 0.3991
     },
     {
      "number": 4,
      "name": "メイショウアキカゼ",
-     "winProbability": 0.2238
-    },
-    {
-     "number": 10,
-     "name": "ライペニング",
-     "winProbability": 0.1858
+     "winProbability": 0.2289
     },
     {
      "number": 13,
      "name": "リュウワンカノア",
-     "winProbability": 0.1124
+     "winProbability": 0.1394
     },
     {
      "number": 2,
      "name": "ハッピーゲート",
-     "winProbability": 0.096
+     "winProbability": 0.1099
     },
     {
      "number": 5,
      "name": "チリンドリベント",
-     "winProbability": 0.042
+     "winProbability": 0.0379
     },
     {
      "number": 12,
      "name": "フェレザ",
-     "winProbability": 0.0238
-    },
-    {
-     "number": 8,
-     "name": "ゴールドカグヤヒメ",
-     "winProbability": 0.0154
-    },
-    {
-     "number": 9,
-     "name": "アイアンピッチ",
-     "winProbability": 0.013
-    },
-    {
-     "number": 6,
-     "name": "キャップ",
-     "winProbability": 0.0125
+     "winProbability": 0.0213
     },
     {
      "number": 11,
      "name": "ティーズアペックス",
-     "winProbability": 0.0104
+     "winProbability": 0.018
+    },
+    {
+     "number": 8,
+     "name": "ゴールドカグヤヒメ",
+     "winProbability": 0.0117
+    },
+    {
+     "number": 6,
+     "name": "キャップ",
+     "winProbability": 0.0088
+    },
+    {
+     "number": 9,
+     "name": "アイアンピッチ",
+     "winProbability": 0.0077
     },
     {
      "number": 7,
      "name": "ウィンターサン",
-     "winProbability": 0.0086
+     "winProbability": 0.0063
+    },
+    {
+     "number": 1,
+     "name": "オーケーダイナ",
+     "winProbability": 0.0061
     },
     {
      "number": 3,
      "name": "サムデイ",
-     "winProbability": 0.0054
+     "winProbability": 0.0049
     }
    ],
    "selected": [
     {
-     "firstNumber": 1,
-     "firstName": "オーケーダイナ",
+     "firstNumber": 10,
+     "firstName": "ライペニング",
      "secondNumber": 4,
      "secondName": "メイショウアキカゼ",
-     "prob": 0.074919,
-     "reason": "本線。勝率推定25.1%の1オーケーダイナが勝ち、22.4%の4メイショウアキカゼが2着に来る組み合わせ（1着→2着の推定7.5%）。"
+     "prob": 0.152029,
+     "reason": "本線。勝率推定39.9%の10ライペニングが勝ち、22.9%の4メイショウアキカゼが2着に来る組み合わせ（1着→2着の推定15.2%）。"
     },
     {
      "firstNumber": 4,
      "firstName": "メイショウアキカゼ",
-     "secondNumber": 1,
-     "secondName": "オーケーダイナ",
-     "prob": 0.072313,
-     "reason": "押さえ。勝率推定22.4%の4メイショウアキカゼが勝ち、25.1%の1オーケーダイナが2着に来る組み合わせ（1着→2着の推定7.2%）。"
+     "secondNumber": 10,
+     "secondName": "ライペニング",
+     "prob": 0.118472,
+     "reason": "押さえ。勝率推定22.9%の4メイショウアキカゼが勝ち、39.9%の10ライペニングが2着に来る組み合わせ（1着→2着の推定11.8%）。"
     }
    ]
   }
