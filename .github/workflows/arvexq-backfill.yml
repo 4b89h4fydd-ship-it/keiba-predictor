@@ -21,13 +21,25 @@ on:
         required: false
         default: "true"
         type: string
+      lane:
+        description: "Parallel lane name (each lane chains on its own)"
+        required: false
+        default: "a"
+        type: string
+      floor:
+        description: "Stop below this date (blank = FLOOR)"
+        required: false
+        type: string
 
 permissions:
   contents: write
   actions: write
 
+# One run per lane at a time (2026-12-02: two lanes, user order
+# "昨日あつめたんじゃないん？" — lane a walks down from November, lane b
+# from mid-September, so the corpus reaches FLOOR in about half the time).
 concurrency:
-  group: arvexq-backfill
+  group: arvexq-backfill-${{ inputs.lane || 'a' }}
   cancel-in-progress: false
 
 env:
@@ -55,7 +67,9 @@ jobs:
           fi
           echo "date=$D" >> "$GITHUB_OUTPUT"
           echo "backfill date: $D"
-          if [[ "$D" < "$FLOOR" ]]; then echo "stop=1" >> "$GITHUB_OUTPUT"; fi
+          LANE_FLOOR="${{ inputs.floor }}"; LANE_FLOOR="${LANE_FLOOR:-$FLOOR}"
+          if [[ "$D" < "$LANE_FLOOR" ]]; then echo "stop=1" >> "$GITHUB_OUTPUT"; fi
+          if [ -f "rewrite/data/research/backfill/nar/$D.json" ] && [ -n "${{ inputs.date }}" ]; then echo "stop=1" >> "$GITHUB_OUTPUT"; echo "already backfilled by another lane: stopping this chain"; fi
       - name: Restore the horse cache
         if: steps.d.outputs.stop != '1'
         uses: actions/cache@v4
@@ -119,4 +133,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           PREV=$(date -d "${{ steps.d.outputs.date }} -1 day" +%F)
-          gh workflow run arvexq-backfill.yml --ref main -f date="$PREV" -f chain=true
+          gh workflow run arvexq-backfill.yml --ref main -f date="$PREV" -f chain=true -f lane="${{ inputs.lane || 'a' }}" -f floor="${{ inputs.floor }}"
