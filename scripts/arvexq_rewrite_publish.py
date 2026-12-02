@@ -520,6 +520,7 @@ SCENARIO_HISTORY_PATH = (ROOT / "rewrite" / "data"
 # forecast, after the odds-free upgrade in the same pass. A race
 # already carrying placeExpectedValues is final.
 PLACE_EV_UPGRADE_MIN_LEAD = timedelta(minutes=60)
+ODDSFREE_UPGRADE_MIN_LEAD = timedelta(minutes=15)
 
 # Ticket-R24 upgrade (2026-11-08, user order: the production
 # trifecta recommendation switches from formation B to R24 —
@@ -1353,6 +1354,14 @@ def _oddsfree_upgrade_info(old: dict, now: datetime) -> dict | None:
             load_day_records as _of_load)
     else:
         return None
+    # Never re-issue a race that is about to start, running or run
+    # (2026-12-02): its published marks are the record of what was
+    # said before the off.
+    post = _post_at(old)
+    if post is not None and post - now < ODDSFREE_UPGRADE_MIN_LEAD:
+        return None
+    if (old.get("result") or {}).get("finishers"):
+        return None
     try:
         records = _of_load(race_date)
     except Exception:
@@ -1384,6 +1393,16 @@ def _oddsfree_upgrade_info(old: dict, now: datetime) -> dict | None:
         # ground: fail-closed.
         train_changed = (current_train_fp is not None
                          and stamped_train_fp != current_train_fp)
+        # Research backfill joining the NAR training set (2026-12-02,
+        # user order "残りのレースからや"): a race published on the
+        # dataset-only model re-qualifies exactly once; the re-issue
+        # stamps trainSource, and later backfill growth does not
+        # move the fingerprint (dataset.json only), so it stays put.
+        if circuit == "nar":
+            from arvexq.prediction.oddsfree_nar import BACKFILL_FROM
+            if race_date >= BACKFILL_FROM \
+                    and stamp.get("trainSource") != "dataset+backfill":
+                train_changed = True
         if stamped_hash is not None \
                 and stamped_hash == current_hash \
                 and not train_changed:
@@ -3094,6 +3113,8 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 "train_races")
             _of_stamp["trainDates"] = oddsfree_info.get(
                 "train_dates")
+            if oddsfree_info.get("train_source"):
+                _of_stamp["trainSource"] = oddsfree_info["train_source"]
             if oddsfree_info.get("record_hash"):
                 # The hash of the day record this application
                 # scored (see _oddsfree_record_hash): a later

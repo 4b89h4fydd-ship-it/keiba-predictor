@@ -327,7 +327,7 @@ _MODEL_CACHE: dict = {}
 #: records (built by this lane's own builder) for earlier dates. Walk-forward
 #: 2026-11-23..29 (210 races): logloss 1.875 -> 1.771, ◎ win 34.3 -> 38.1%,
 #: mean ◎ probability 0.367 -> 0.387 (calibrated against 0.381).
-BACKFILL_FROM = '2026-12-03'
+BACKFILL_FROM = '2026-12-02'
 BACKFILL_DIR = os.path.join(_REPO_ROOT, 'rewrite', 'data', 'research',
                             'backfill', 'nar')
 
@@ -338,7 +338,8 @@ def training_records(date, base=None):
     base = base or data_dir()
     by_id = {}
     # only alongside the production dataset (tests use their own base)
-    # from 2026-12-03 on: the 12/02 marks were already posted that morning
+    # from 2026-12-02 on (user order "残りのレースからや": the day's races
+    # not yet run are re-issued once on the larger model)
     if (date >= BACKFILL_FROM
             and os.path.abspath(base) == os.path.abspath(DEFAULT_DATA_DIR)
             and os.environ.get('ARVEXQ_ODDSFREE_NAR_BACKFILL', '1') != '0'):
@@ -456,5 +457,7 @@ def predict_race(date, race_id, field_names, base=None):
             'temperature': model.temperature,
             'temperature_source': model.temperature_source,
             'train_races': model.train_races,
+            'train_source': ('dataset+backfill' if date >= BACKFILL_FROM
+                             else 'dataset'),
             'train_dates': model.train_dates,
             'serving_drop': list(model.extra_drop)}
