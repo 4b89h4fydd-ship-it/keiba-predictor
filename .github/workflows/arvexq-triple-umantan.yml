@@ -1,0 +1,62 @@
+name: arvexq-triple-umantan
+
+# Daily トリプル馬単 file (2026-12-02, user order "アプリのトリプル馬単でてないやん"):
+# the 南関東 venue's last three races, 本線/押さえ from the published
+# win probabilities. Commits it and redeploys Pages.
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "YYYY-MM-DD (default: today JST)"
+        required: false
+  schedule:
+    # 09:41 / 11:41 / 13:41 JST, after the morning publishes.
+    - cron: "41 0 * * *"
+    - cron: "41 2 * * *"
+    - cron: "41 4 * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: arvexq-triple-umantan
+  cancel-in-progress: false
+
+jobs:
+  card:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Render, commit and redeploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_DATE: ${{ inputs.date }}
+        run: |
+          DATE="${INPUT_DATE:-$(TZ=Asia/Tokyo date +%F)}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git checkout -q -B triple-umantan origin/main
+            python scripts/arvexq_auto_triple.py --date "$DATE"
+            git add arvexq/ui/static/api-static/triple-umantan
+            if git diff --cached --quiet; then
+              echo "TRIPLE_UNCHANGED"
+              exit 0
+            fi
+            git commit -q -m "data: result card $DATE"
+            if git push -q origin HEAD:main; then
+              gh workflow run arvexq-pages.yml --ref main
+              echo "TRIPLE_PUBLISHED"
+              exit 0
+            fi
+            sleep $((attempt * 5))
+          done
+          echo "::error::triple file could not be pushed"
+          exit 1
