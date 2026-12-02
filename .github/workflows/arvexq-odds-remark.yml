@@ -1,0 +1,60 @@
+name: arvexq-odds-remark
+
+# Odds-aware app marks for the day's NAR races still to run (2026-12-02,
+# user order "オッズ込みで出し直す"; app only, results stay on the posted
+# marks). One job keeps the marks applied until the last race: every 5
+# minutes it refreshes the live odds file set, re-applies the blend to
+# races at least 15 minutes from the off (a pack rebuild elsewhere would
+# otherwise put the odds-free marks back), commits and redeploys Pages.
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "YYYY-MM-DD (default: today JST)"
+        required: false
+      until:
+        description: "Stop at HH:MM JST"
+        required: false
+        default: "21:00"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: arvexq-odds-remark
+  cancel-in-progress: true
+
+jobs:
+  remark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Keep odds-aware marks applied
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_DATE: ${{ inputs.date }}
+          UNTIL: ${{ inputs.until }}
+        run: |
+          DATE="${INPUT_DATE:-$(TZ=Asia/Tokyo date +%F)}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          while [ "$(TZ=Asia/Tokyo date +%H:%M)" \< "${UNTIL:-21:00}" ]; do
+            gh workflow run arvexq-live-odds-static.yml --ref main || true
+            sleep 150
+            for attempt in 1 2 3; do
+              git fetch -q origin main && git checkout -q -B remark origin/main
+              python scripts/arvexq_odds_remark.py --date "$DATE"
+              git add arvexq/ui/static/api-static/race
+              if git diff --cached --quiet; then break; fi
+              git commit -q -m "data: odds-aware app marks $DATE"
+              if git push -q origin HEAD:main; then gh workflow run arvexq-pages.yml --ref main || true; break; fi
+              sleep 5
+            done
+            sleep 150
+          done
