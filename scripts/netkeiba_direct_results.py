@@ -761,11 +761,55 @@ def parse_result_html(html: str) -> dict[str, Any] | None:
 #                 （未発走・結果未掲載。失敗ではない）
 #   failed      … 通信エラー（再試行後）／結果表があるのに
 #                 パースできない（名前つきで記録する）
+_PERSONS: dict[int, dict] = {}
+
+
+def parse_persons(html: str) -> dict[str, dict]:
+    """Jockey and trainer per horse number from the result table, kept
+    beside the result block (2026-12-02, jockey-habit research)."""
+    out: dict[str, dict] = {}
+    clean = _clean
+    try:
+        soup = BeautifulSoup(html, "html.parser")
+    except Exception:
+        return out
+    for tb in soup.find_all("table"):
+        head = None
+        for tr in tb.find_all("tr"):
+            cells = [re.sub(r"\s+", "", clean(c.get_text(" ", strip=True))) for c in tr.find_all(["th", "td"])]
+            if head is None:
+                if any("馬番" in c for c in cells) and any("騎手" in c for c in cells):
+                    head = cells
+                continue
+            tds = tr.find_all("td")
+            if not tds:
+                continue
+            vals = [clean(td.get_text(" ", strip=True)) for td in tds]
+            def at(key):
+                for i, h in enumerate(head):
+                    if key in h and i < len(vals):
+                        return vals[i]
+                return ""
+            m = re.search(r"\d+", at("馬番"))
+            if not m:
+                continue
+            jk = re.sub(r"^[▲△☆◇★]+\s*", "", at("騎手")).strip()
+            tn = re.sub(r"^\[[^\]]*\]\s*", "", at("調教師") or at("厩舎")).strip()
+            rec = {k: v for k, v in (("jockey", jk), ("trainer", tn)) if v}
+            if rec:
+                out[m.group()] = rec
+        if out:
+            break
+    return out
+
+
 def classify_page(html: str) -> tuple[str, dict | None, str | None]:
     """取得済み HTML の状態判定（純関数・テスト対象）。"""
     if not has_result_table(html):
         return "pending", None, "result-not-published"
     result = parse_result_html(html)
+    if result is not None:
+        _PERSONS[id(result)] = parse_persons(html)
     if result is None:
         return "failed", None, "parse-empty: result table present " \
                                "but fewer than 3 finishers parsed"
@@ -873,6 +917,9 @@ def main() -> int:
             continue
         state, result, error, source_url = collect_race(
             session, rid, circuit)
+        # jockey/trainer go beside the result (the result block keeps the
+        # pack shape): {horseNumber: {"jockey", "trainer"}}
+        persons = _PERSONS.pop(id(result), {}) if result is not None else {}
         entry: dict[str, Any] = {
             "netkeibaRaceId": rid,
             "circuit": circuit,
@@ -884,6 +931,8 @@ def main() -> int:
             "sourceUrl": source_url,
             "fetchedAt": datetime.now(JST).isoformat(timespec="seconds"),
         }
+        if persons:
+            entry["persons"] = persons
         if venue is None:
             entry["venueUnresolved"] = True
         races[pack_id] = entry
