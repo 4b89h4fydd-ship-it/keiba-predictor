@@ -925,6 +925,40 @@
     return box;
   }
 
+  /* 展開予想 (2026-12-02): the engine's pace view plus the expected
+     running order from each runner's usual first-corner position over its
+     last five races (the engine's own front-runner list wins), and the
+     day's going and weather. Odds-free, like the racecard. */
+  function tenkaiBlock(detail) {
+    var pace = ((detail.unifiedForecast || {}).pace) || {};
+    var fw = (pace.likelyForwardNumbers || []).map(Number);
+    var st = {};
+    (detail.horses || []).forEach(function (h) {
+      if (!h || h.scratched) return;
+      var runs = (h.recentRaces || []).filter(function (x) { return (x.cornerPositions || []).length && x.fieldSize > 1; }).slice(0, 5);
+      if (!runs.length) return;
+      var v = runs.reduce(function (a, x) { return a + (x.cornerPositions[0] - 1) / (x.fieldSize - 1); }, 0) / runs.length;
+      var n = Number(h.horseNumber);
+      if (fw.indexOf(n) >= 0) v = Math.min(v, 0.19);
+      st[n] = v;
+    });
+    if (!pace.text && Object.keys(st).length < 4) return null;
+    var box = el('section', 'tenkai');
+    box.appendChild(el('h3', 'tenkai-title', '展開予想'));
+    if (pace.text) box.appendChild(el('p', 'tenkai-text', String(pace.text)));
+    var groups = [['先行', 0, 0.2], ['好位', 0.2, 0.45], ['中団', 0.45, 0.7], ['後方', 0.7, 1.01]];
+    var line = groups.map(function (g) {
+      var ns = Object.keys(st).map(Number).filter(function (n) { return st[n] >= g[1] && st[n] < g[2]; })
+        .sort(function (a, b) { return st[a] - st[b]; });
+      return ns.length ? g[0] + ' ' + ns.join('・') : '';
+    }).filter(function (x) { return x; }).join('｜');
+    if (line) box.appendChild(el('p', 'tenkai-text', '隊列イメージ：' + line));
+    var cond = detail.condition && detail.condition !== '不明' ? detail.condition : '';
+    var wea = detail.weather && detail.weather !== '不明' ? detail.weather : '';
+    if (cond || wea) box.appendChild(el('p', 'tenkai-text', '馬場' + (cond ? '：' + cond : '') + (wea ? '　天気：' + wea : '')));
+    return box;
+  }
+
   function renderRace(id) {
     var done = function (detail) {
       app.textContent = '';
@@ -975,6 +1009,8 @@
       });
       table.appendChild(tbody);
       app.appendChild(table);
+      var tk = tenkaiBlock(detail);
+      if (tk) app.appendChild(tk);
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     fetchJson(staticRaceUrl(id)).then(function (body) {
