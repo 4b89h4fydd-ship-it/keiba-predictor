@@ -12,8 +12,9 @@ on:
         description: "YYYY-MM-DD (default: today JST)"
         required: false
   schedule:
-    # 21:38 / 22:08 JST, before the 22:43 night post.
-    - cron: "38 12 * * *"
+    # 21:23 / 21:48 / 22:08 JST, around the 21:43 night post.
+    - cron: "23 12 * * *"
+    - cron: "48 12 * * *"
     - cron: "8 13 * * *"
 
 permissions:
