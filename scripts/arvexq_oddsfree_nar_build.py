@@ -181,6 +181,49 @@ def _dparse(s):
     return _date(int(y), int(m), int(d))
 
 
+STYLE_ORD = {'逃げ': 4, '先行': 3, '差し': 2, '追込': 1}
+
+
+def _rate(cell, min_starts):
+    if not isinstance(cell, dict):
+        return None
+    starts = _num(cell.get('starts'))
+    rate = _num(cell.get('winRate'))
+    if starts is None or rate is None or starts < min_starts:
+        return None
+    return rate
+
+
+def _nk_extra(h):
+    """Signals from the date's nk materials (2026-12-02, user order
+    "ネット競馬のデータは予想に使えるものは全て"). The four that the
+    lane always declared but this builder left empty (best_time,
+    siblings_wr, course_jockey, course_trainer) are filled, and new
+    candidates are added (sire_course_wr, style_ord); the nightly
+    research decides which ones the model keeps."""
+    out = {'best_time': None, 'siblings_wr': None, 'course_jockey': None,
+           'course_trainer': None, 'sire_course_wr': None,
+           'style_ord': None}
+    if not isinstance(h, dict):
+        return out
+    bt = h.get('bestTime') or {}
+    sec, dist = _num(bt.get('seconds')), _num(bt.get('distance'))
+    if sec and dist:
+        # faster pace over the horse's best-time distance ranks higher
+        out['best_time'] = -sec / dist * 1000.0
+    ped = h.get('pedigree') or {}
+    sib = ped.get('siblings') or {}
+    cnt, wins = _num(sib.get('count')), _num(sib.get('wins'))
+    if cnt and wins is not None:
+        out['siblings_wr'] = wins / cnt
+    out['sire_course_wr'] = _rate(ped.get('sireCourse'), 20)
+    cp = h.get('coursePersons') or {}
+    out['course_jockey'] = _rate(cp.get('jockey'), 10)
+    out['course_trainer'] = _rate(cp.get('trainer'), 10)
+    out['style_ord'] = STYLE_ORD.get(h.get('styleClass'))
+    return out
+
+
 def _horse_feat(pack_horse, rdate, venue):
     runs = []
     seen = set()
@@ -218,7 +261,7 @@ def _load(path):
         return json.load(f)
 
 
-def build_records(day, materials_dir, packs_dir):
+def build_records(day, materials_dir, packs_dir, nk_materials=None):
     speed = _load(os.path.join(materials_dir, 'speed-index.json'))['races']
     news = _load(os.path.join(materials_dir, 'newspaper.json'))['races']
     pace = _load(os.path.join(materials_dir, 'pace-forecast.json'))['races']
@@ -247,6 +290,12 @@ def build_records(day, materials_dir, packs_dir):
         targets = _load(targets_path)
         rid2net = {t['arvexq_race_id']: t['netkeiba_race_id']
                    for t in targets.get('targets') or []}
+    nkm = {}
+    nk_path = nk_materials or os.path.join(
+        os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+        'rewrite', 'data', 'nk_materials', f'{day}-nar.json')
+    if os.path.exists(nk_path):
+        nkm = (_load(nk_path) or {}).get('races') or {}
     records = []
     stats = {'packs': 0, 'kept': 0, 'press_filled': 0,
              'ha_horses': 0, 'grade_horses': 0}
@@ -314,9 +363,8 @@ def build_records(day, materials_dir, packs_dir):
                 stats['ha_horses'] += 1
             if s['grade'] is not None:
                 stats['grade_horses'] += 1
-            for k in ('best_time', 'siblings_wr', 'course_jockey',
-                      'course_trainer'):
-                s[k] = None
+            s.update(_nk_extra(
+                ((nkm.get(rid) or {}).get('horses') or {}).get(str(n))))
             signals[str(n)] = s
             feats[str(n)] = _horse_feat(horses.get(n) or {}, rdate, venue)
         records.append({'race_id': rid, 'date': day, 'segment': 'nar',
@@ -332,12 +380,15 @@ def main():
     ap.add_argument('--materials-dir', required=True)
     ap.add_argument('--packs-dir', required=True)
     ap.add_argument('--out')
+    ap.add_argument('--nk-materials',
+                    help='nk materials JSON (default: the date\'s committed file)')
     args = ap.parse_args()
     out = args.out or os.path.join(
         os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
         'rewrite', 'data', 'oddsfree_nar', args.date + '.json')
     records, stats = build_records(args.date, args.materials_dir,
-                                   args.packs_dir)
+                                   args.packs_dir,
+                                   nk_materials=args.nk_materials)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump(records, open(out, 'w'), ensure_ascii=False)
     print(f"oddsfree-nar build {args.date}: {stats} -> {out}")
