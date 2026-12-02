@@ -73,14 +73,27 @@ def _payout_hit(result: dict, bets: list) -> bool:
     return False
 
 
+def posted_marks(date: str) -> dict:
+    """Marks as posted on X/note that morning, where the app re-issued a
+    race later (api-static/posted-marks/<date>.json): results are scored on
+    what was said publicly."""
+    try:
+        return json.load(open(os.path.join(API, "posted-marks", f"{date}.json"), encoding="utf-8")).get("races") or {}
+    except (OSError, ValueError):
+        return {}
+
+
 def races_for(date: str, circuit: str) -> dict:
     by_venue: dict = {}
+    posted = posted_marks(date)
     for path in sorted(glob.glob(os.path.join(API, "race", f"{circuit}-{date}-*.json"))):
         try:
             d = json.load(open(path, encoding="utf-8"))["detail"]
         except Exception:
             continue
         res = d.get("result") or {}
+        if d.get("id") in posted:
+            d = {**d, **{k: v for k, v in posted[d["id"]].items() if k in ("predictionMarks", "recommendedBets")}}
         marks = {m["mark"]: int(m["horseNumber"]) for m in d.get("predictionMarks") or [] if m.get("mark") in MARKS}
         if "◎" not in marks or "確定" not in str(res.get("status", "")) or not res.get("finishers"):
             continue
@@ -102,11 +115,14 @@ PICK_COLS = [("発走", 80), ("R", 60), ("◎", 105), ("○", 105), ("▲", 105)
 def picks_for(date: str, circuit: str) -> dict:
     """Pre-race marks (no results) for the morning card."""
     by_venue: dict = {}
+    posted = posted_marks(date)
     for path in sorted(glob.glob(os.path.join(API, "race", f"{circuit}-{date}-*.json"))):
         try:
             d = json.load(open(path, encoding="utf-8"))["detail"]
         except Exception:
             continue
+        if d.get("id") in posted:
+            d = {**d, "predictionMarks": posted[d["id"]]["predictionMarks"]}
         marks = {m["mark"]: int(m["horseNumber"]) for m in d.get("predictionMarks") or [] if m.get("mark") in MARKS}
         if "◎" not in marks:
             continue
