@@ -41,8 +41,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           D="${{ inputs.from }}"
           while [[ ! "$D" < "${{ inputs.to }}" ]]; do
-            # (re)fetch when missing or kept before jockeys were recorded
-            if [ ! -f "rewrite/data/research/results/$D.json" ] || ! grep -q '"jockey"' "rewrite/data/research/results/$D.json"; then
+            # (re)fetch when missing or kept before jockeys / race meta were recorded
+            if [ ! -f "rewrite/data/research/results/$D.json" ] || ! grep -q '"condition"' "rewrite/data/research/results/$D.json"; then
               python scripts/netkeiba_direct_results.py --date "$D" --out-root rewrite/data/nk_results --circuits jra,nar --delay-sec 0.5 || echo "results exited $?"
               python scripts/arvexq_results_archive.py --date "$D" || true
               for attempt in 1 2 3 4 5; do
