@@ -1008,6 +1008,24 @@
     else renderVenues();
   }
 
+  /* 更新ボタン (2026-12-02, user order "更新マークって押したら更新されるやつね"):
+     drops every cached pack and redraws the current page from fresh data. */
+  function addRefreshButton() {
+    var btn = el('button', 'refresh-btn', '⟳ 更新');
+    btn.type = 'button';
+    btn.addEventListener('click', function () {
+      dayCache = null;
+      raceCache = {};
+      blendCache = null;
+      btn.textContent = '更新中…';
+      btn.disabled = true;
+      render();
+      setTimeout(function () { btn.textContent = '⟳ 更新'; btn.disabled = false; }, 1200);
+    });
+    document.body.appendChild(btn);
+  }
+
   window.addEventListener('hashchange', render);
+  addRefreshButton();
   render();
 })();

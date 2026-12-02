@@ -99,3 +99,9 @@ a.bet-chip:active{background:#ffe1cc}
 /* 更新マーク */
 .update-badge { display: flex; align-items: center; gap: 8px; margin: 6px 0 10px; font-size: 12px; color: #555; }
 .update-chip { background: #d6336c; color: #fff; font-weight: 700; border-radius: 10px; padding: 2px 8px; font-size: 11px; }
+
+/* 更新ボタン */
+.refresh-btn { position: fixed; right: 14px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 50;
+  background: #2e7d32; color: #fff; border: 0; border-radius: 20px; padding: 10px 16px; font-size: 14px; font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0,0,0,.25); }
+.refresh-btn:disabled { opacity: .7; }
