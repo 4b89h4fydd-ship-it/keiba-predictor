@@ -1,0 +1,930 @@
+{
+ "date": "2026-12-02",
+ "source": "netkeiba-direct",
+ "fetchedAt": "2026-12-02T10:59:19+09:00",
+ "races": {
+  "nar-2026-12-02-大井-01": {
+   "netkeibaRaceId": "202644120201",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 1,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120201",
+   "fetchedAt": "2026-12-02T10:58:37+09:00"
+  },
+  "nar-2026-12-02-大井-02": {
+   "netkeibaRaceId": "202644120202",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 2,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120202",
+   "fetchedAt": "2026-12-02T10:58:38+09:00"
+  },
+  "nar-2026-12-02-大井-03": {
+   "netkeibaRaceId": "202644120203",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 3,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120203",
+   "fetchedAt": "2026-12-02T10:58:39+09:00"
+  },
+  "nar-2026-12-02-大井-04": {
+   "netkeibaRaceId": "202644120204",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 4,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120204",
+   "fetchedAt": "2026-12-02T10:58:40+09:00"
+  },
+  "nar-2026-12-02-大井-05": {
+   "netkeibaRaceId": "202644120205",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 5,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120205",
+   "fetchedAt": "2026-12-02T10:58:41+09:00"
+  },
+  "nar-2026-12-02-大井-06": {
+   "netkeibaRaceId": "202644120206",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 6,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120206",
+   "fetchedAt": "2026-12-02T10:58:43+09:00"
+  },
+  "nar-2026-12-02-大井-07": {
+   "netkeibaRaceId": "202644120207",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 7,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120207",
+   "fetchedAt": "2026-12-02T10:58:44+09:00"
+  },
+  "nar-2026-12-02-大井-08": {
+   "netkeibaRaceId": "202644120208",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 8,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120208",
+   "fetchedAt": "2026-12-02T10:58:45+09:00"
+  },
+  "nar-2026-12-02-大井-09": {
+   "netkeibaRaceId": "202644120209",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 9,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120209",
+   "fetchedAt": "2026-12-02T10:58:46+09:00"
+  },
+  "nar-2026-12-02-大井-10": {
+   "netkeibaRaceId": "202644120210",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 10,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120210",
+   "fetchedAt": "2026-12-02T10:58:47+09:00"
+  },
+  "nar-2026-12-02-大井-11": {
+   "netkeibaRaceId": "202644120211",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 11,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120211",
+   "fetchedAt": "2026-12-02T10:58:49+09:00"
+  },
+  "nar-2026-12-02-大井-12": {
+   "netkeibaRaceId": "202644120212",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 12,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120212",
+   "fetchedAt": "2026-12-02T10:58:50+09:00"
+  },
+  "nar-2026-12-02-笠松-01": {
+   "netkeibaRaceId": "202647120201",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 1,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 8,
+      "frameNumber": 8,
+      "name": "レガーレダイヤ",
+      "timeSeconds": 94.0,
+      "marginText": "",
+      "cornerPositions": [
+       3,
+       1,
+       1
+      ],
+      "winOdds": 2.0,
+      "popularity": 1,
+      "bodyWeight": 417,
+      "bodyWeightChange": 0
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "デュアメル",
+      "timeSeconds": 95.3,
+      "marginText": "6",
+      "cornerPositions": [
+       4,
+       1,
+       2
+      ],
+      "winOdds": 5.6,
+      "popularity": 4,
+      "bodyWeight": 427,
+      "bodyWeightChange": 3
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "ウサギイモウト",
+      "timeSeconds": 95.8,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       4,
+       5,
+       3
+      ],
+      "winOdds": 3.9,
+      "popularity": 2,
+      "bodyWeight": 463,
+      "bodyWeightChange": -8
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "アイファービャッコ",
+      "timeSeconds": 97.9,
+      "marginText": "大",
+      "cornerPositions": [
+       2,
+       3,
+       4
+      ],
+      "winOdds": 56.7,
+      "popularity": 7,
+      "bodyWeight": 450,
+      "bodyWeightChange": 5
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "トーセンアマルフィ",
+      "timeSeconds": 98.2,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       6,
+       6,
+       6
+      ],
+      "winOdds": 4.0,
+      "popularity": 3,
+      "bodyWeight": 456,
+      "bodyWeightChange": 0
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "アップエンペラー",
+      "timeSeconds": 98.4,
+      "marginText": "1",
+      "cornerPositions": [
+       6,
+       7,
+       7
+      ],
+      "winOdds": 46.2,
+      "popularity": 6,
+      "bodyWeight": 482,
+      "bodyWeightChange": 3
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "メイプルパッション",
+      "timeSeconds": 105.7,
+      "marginText": "大",
+      "cornerPositions": [
+       1,
+       3,
+       5
+      ],
+      "winOdds": 21.2,
+      "popularity": 5,
+      "bodyWeight": 446,
+      "bodyWeightChange": 2
+     },
+     {
+      "finish": 0,
+      "finishLabel": "取消",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "キャシー",
+      "timeSeconds": 0.0,
+      "marginText": "",
+      "cornerPositions": [],
+      "winOdds": null,
+      "popularity": null,
+      "bodyWeight": null,
+      "bodyWeightChange": null
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "8",
+      "amount": 200
+     },
+     {
+      "type": "複勝",
+      "combination": "8",
+      "amount": 160
+     },
+     {
+      "type": "複勝",
+      "combination": "4",
+      "amount": 280
+     },
+     {
+      "type": "馬連",
+      "combination": "4-8",
+      "amount": 700
+     },
+     {
+      "type": "ワイド",
+      "combination": "4-8",
+      "amount": 260
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-8",
+      "amount": 160
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-4",
+      "amount": 230
+     },
+     {
+      "type": "馬単",
+      "combination": "8-4",
+      "amount": 1360
+     },
+     {
+      "type": "3連複",
+      "combination": "1-4-8",
+      "amount": 470
+     },
+     {
+      "type": "3連単",
+      "combination": "8-4-1",
+      "amount": 3100
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120201",
+   "fetchedAt": "2026-12-02T10:58:51+09:00"
+  },
+  "nar-2026-12-02-笠松-02": {
+   "netkeibaRaceId": "202647120202",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 2,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120202",
+   "fetchedAt": "2026-12-02T10:58:52+09:00"
+  },
+  "nar-2026-12-02-笠松-03": {
+   "netkeibaRaceId": "202647120203",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 3,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120203",
+   "fetchedAt": "2026-12-02T10:58:54+09:00"
+  },
+  "nar-2026-12-02-笠松-04": {
+   "netkeibaRaceId": "202647120204",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 4,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120204",
+   "fetchedAt": "2026-12-02T10:58:55+09:00"
+  },
+  "nar-2026-12-02-笠松-05": {
+   "netkeibaRaceId": "202647120205",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 5,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120205",
+   "fetchedAt": "2026-12-02T10:58:56+09:00"
+  },
+  "nar-2026-12-02-笠松-06": {
+   "netkeibaRaceId": "202647120206",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 6,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120206",
+   "fetchedAt": "2026-12-02T10:58:57+09:00"
+  },
+  "nar-2026-12-02-笠松-07": {
+   "netkeibaRaceId": "202647120207",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 7,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120207",
+   "fetchedAt": "2026-12-02T10:58:58+09:00"
+  },
+  "nar-2026-12-02-笠松-08": {
+   "netkeibaRaceId": "202647120208",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 8,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120208",
+   "fetchedAt": "2026-12-02T10:59:00+09:00"
+  },
+  "nar-2026-12-02-笠松-09": {
+   "netkeibaRaceId": "202647120209",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 9,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120209",
+   "fetchedAt": "2026-12-02T10:59:01+09:00"
+  },
+  "nar-2026-12-02-笠松-10": {
+   "netkeibaRaceId": "202647120210",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 10,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120210",
+   "fetchedAt": "2026-12-02T10:59:02+09:00"
+  },
+  "nar-2026-12-02-笠松-11": {
+   "netkeibaRaceId": "202647120211",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 11,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120211",
+   "fetchedAt": "2026-12-02T10:59:03+09:00"
+  },
+  "nar-2026-12-02-笠松-12": {
+   "netkeibaRaceId": "202647120212",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 12,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120212",
+   "fetchedAt": "2026-12-02T10:59:04+09:00"
+  },
+  "nar-2026-12-02-園田-01": {
+   "netkeibaRaceId": "202650120201",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 1,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "リビングラヴ",
+      "timeSeconds": 92.5,
+      "marginText": "",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 25.9,
+      "popularity": 6,
+      "bodyWeight": 503,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 40.2,
+      "last3FSeconds": 40.2
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 8,
+      "frameNumber": 7,
+      "name": "ラブユーサクラ",
+      "timeSeconds": 92.8,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       3,
+       3,
+       2,
+       2
+      ],
+      "winOdds": 1.9,
+      "popularity": 1,
+      "bodyWeight": 467,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 40.0,
+      "last3FSeconds": 40.0
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "ヴァイスリヒト",
+      "timeSeconds": 93.6,
+      "marginText": "5",
+      "cornerPositions": [
+       7,
+       6,
+       5,
+       4
+      ],
+      "winOdds": 4.4,
+      "popularity": 3,
+      "bodyWeight": 484,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 40.1,
+      "last3FSeconds": 40.1
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "アストリット",
+      "timeSeconds": 93.8,
+      "marginText": "1.1/4",
+      "cornerPositions": [
+       2,
+       2,
+       2,
+       3
+      ],
+      "winOdds": 19.9,
+      "popularity": 5,
+      "bodyWeight": 446,
+      "bodyWeightChange": -4,
+      "last3fSeconds": 41.1,
+      "last3FSeconds": 41.1
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "ランボシ",
+      "timeSeconds": 94.3,
+      "marginText": "3",
+      "cornerPositions": [
+       7,
+       8,
+       7,
+       6
+      ],
+      "winOdds": 16.7,
+      "popularity": 4,
+      "bodyWeight": 494,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 40.4,
+      "last3FSeconds": 40.4
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "ドリームチェイサー",
+      "timeSeconds": 94.5,
+      "marginText": "1",
+      "cornerPositions": [
+       9,
+       9,
+       10,
+       9
+      ],
+      "winOdds": 83.2,
+      "popularity": 9,
+      "bodyWeight": 459,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 40.3,
+      "last3FSeconds": 40.3
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "フィフスドア",
+      "timeSeconds": 94.5,
+      "marginText": "ハナ",
+      "cornerPositions": [
+       3,
+       3,
+       4,
+       5
+      ],
+      "winOdds": 3.2,
+      "popularity": 2,
+      "bodyWeight": 484,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 41.4,
+      "last3FSeconds": 41.4
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "ジーティーパール",
+      "timeSeconds": 94.6,
+      "marginText": "1/2",
+      "cornerPositions": [
+       9,
+       9,
+       7,
+       9
+      ],
+      "winOdds": 55.9,
+      "popularity": 8,
+      "bodyWeight": 444,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 40.7,
+      "last3FSeconds": 40.7
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 10,
+      "frameNumber": 8,
+      "name": "ニシノフォーリーフ",
+      "timeSeconds": 94.9,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       5,
+       5,
+       6,
+       7
+      ],
+      "winOdds": 42.4,
+      "popularity": 7,
+      "bodyWeight": 400,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 41.5,
+      "last3FSeconds": 41.5
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "アスクサヴァイバル",
+      "timeSeconds": 94.9,
+      "marginText": "アタマ",
+      "cornerPositions": [
+       6,
+       6,
+       7,
+       7
+      ],
+      "winOdds": 389.1,
+      "popularity": 10,
+      "bodyWeight": 437,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 41.1,
+      "last3FSeconds": 41.1
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "5",
+      "amount": 2590
+     },
+     {
+      "type": "複勝",
+      "combination": "5",
+      "amount": 670
+     },
+     {
+      "type": "複勝",
+      "combination": "8",
+      "amount": 110
+     },
+     {
+      "type": "複勝",
+      "combination": "4",
+      "amount": 150
+     },
+     {
+      "type": "枠連",
+      "combination": "5-7",
+      "amount": 2040
+     },
+     {
+      "type": "馬連",
+      "combination": "5-8",
+      "amount": 4630
+     },
+     {
+      "type": "ワイド",
+      "combination": "5-8",
+      "amount": 1460
+     },
+     {
+      "type": "ワイド",
+      "combination": "4-5",
+      "amount": 2510
+     },
+     {
+      "type": "ワイド",
+      "combination": "4-8",
+      "amount": 210
+     },
+     {
+      "type": "馬単",
+      "combination": "5-8",
+      "amount": 7380
+     },
+     {
+      "type": "3連複",
+      "combination": "4-5-8",
+      "amount": 4610
+     },
+     {
+      "type": "3連単",
+      "combination": "5-8-4",
+      "amount": 27450
+     }
+    ],
+    "raceLapTimes": [
+     13.8,
+     12.4,
+     13.5,
+     12.6,
+     12.8,
+     13.3,
+     14.1
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120201",
+   "fetchedAt": "2026-12-02T10:59:05+09:00"
+  },
+  "nar-2026-12-02-園田-02": {
+   "netkeibaRaceId": "202650120202",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 2,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120202",
+   "fetchedAt": "2026-12-02T10:59:07+09:00"
+  },
+  "nar-2026-12-02-園田-03": {
+   "netkeibaRaceId": "202650120203",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 3,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120203",
+   "fetchedAt": "2026-12-02T10:59:08+09:00"
+  },
+  "nar-2026-12-02-園田-04": {
+   "netkeibaRaceId": "202650120204",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 4,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120204",
+   "fetchedAt": "2026-12-02T10:59:09+09:00"
+  },
+  "nar-2026-12-02-園田-05": {
+   "netkeibaRaceId": "202650120205",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 5,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120205",
+   "fetchedAt": "2026-12-02T10:59:10+09:00"
+  },
+  "nar-2026-12-02-園田-06": {
+   "netkeibaRaceId": "202650120206",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 6,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120206",
+   "fetchedAt": "2026-12-02T10:59:11+09:00"
+  },
+  "nar-2026-12-02-園田-07": {
+   "netkeibaRaceId": "202650120207",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 7,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120207",
+   "fetchedAt": "2026-12-02T10:59:13+09:00"
+  },
+  "nar-2026-12-02-園田-08": {
+   "netkeibaRaceId": "202650120208",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 8,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120208",
+   "fetchedAt": "2026-12-02T10:59:14+09:00"
+  },
+  "nar-2026-12-02-園田-09": {
+   "netkeibaRaceId": "202650120209",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 9,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120209",
+   "fetchedAt": "2026-12-02T10:59:15+09:00"
+  },
+  "nar-2026-12-02-園田-10": {
+   "netkeibaRaceId": "202650120210",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 10,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120210",
+   "fetchedAt": "2026-12-02T10:59:16+09:00"
+  },
+  "nar-2026-12-02-園田-11": {
+   "netkeibaRaceId": "202650120211",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 11,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120211",
+   "fetchedAt": "2026-12-02T10:59:18+09:00"
+  },
+  "nar-2026-12-02-園田-12": {
+   "netkeibaRaceId": "202650120212",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 12,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120212",
+   "fetchedAt": "2026-12-02T10:59:19+09:00"
+  }
+ },
+ "summary": {
+  "settled": [
+   "nar-2026-12-02-園田-01",
+   "nar-2026-12-02-笠松-01"
+  ],
+  "provisional": [],
+  "pending": [],
+  "failed": [
+   "nar-2026-12-02-園田-02",
+   "nar-2026-12-02-園田-03",
+   "nar-2026-12-02-園田-04",
+   "nar-2026-12-02-園田-05",
+   "nar-2026-12-02-園田-06",
+   "nar-2026-12-02-園田-07",
+   "nar-2026-12-02-園田-08",
+   "nar-2026-12-02-園田-09",
+   "nar-2026-12-02-園田-10",
+   "nar-2026-12-02-園田-11",
+   "nar-2026-12-02-園田-12",
+   "nar-2026-12-02-大井-01",
+   "nar-2026-12-02-大井-02",
+   "nar-2026-12-02-大井-03",
+   "nar-2026-12-02-大井-04",
+   "nar-2026-12-02-大井-05",
+   "nar-2026-12-02-大井-06",
+   "nar-2026-12-02-大井-07",
+   "nar-2026-12-02-大井-08",
+   "nar-2026-12-02-大井-09",
+   "nar-2026-12-02-大井-10",
+   "nar-2026-12-02-大井-11",
+   "nar-2026-12-02-大井-12",
+   "nar-2026-12-02-笠松-02",
+   "nar-2026-12-02-笠松-03",
+   "nar-2026-12-02-笠松-04",
+   "nar-2026-12-02-笠松-05",
+   "nar-2026-12-02-笠松-06",
+   "nar-2026-12-02-笠松-07",
+   "nar-2026-12-02-笠松-08",
+   "nar-2026-12-02-笠松-09",
+   "nar-2026-12-02-笠松-10",
+   "nar-2026-12-02-笠松-11",
+   "nar-2026-12-02-笠松-12"
+  ]
+ }
+}
