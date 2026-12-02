@@ -694,10 +694,18 @@
     var o = Object.keys(q).map(Number).sort(function (x, y) { return q[y] - q[x]; });
     if (o.length < 3) return null;
     var reason = 'オッズも加味した勝率の上位から：複勝1点＋ワイド2点（過去の払戻での検証は地方約84%・中央約89%。100%超えは未確認）';
-    return [
+    var plan = [
       { kind: '複勝', combos: [[o[0]]], points: 1, reason: reason },
       { kind: 'ワイド', combos: [[o[0], o[1]], [o[0], o[2]]], points: 2, reason: reason }
     ];
+    // たまに3連単: ◎ clearly above the rest (2026-12-02 user order)
+    if (o.length >= 6 && q[o[0]] >= 0.35 && q[o[0]] - q[o[1]] >= 0.15) {
+      var rest = [o[1], o[2], o[3]], combos = [];
+      rest.forEach(function (x) { rest.forEach(function (y) { if (x !== y) combos.push([o[0], x, y]); }); });
+      plan.push({ kind: '3連単', combos: combos, points: combos.length,
+        reason: '◎が抜けているレースだけ、たまに3連単（◎1着固定→○▲△の6点。配当の夢枠で、回収率は複勝・ワイドより低めです）' });
+    }
+    return plan;
   }
 
   function renderRaceBets(id) {
