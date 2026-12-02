@@ -95,3 +95,7 @@ a.bet-chip{display:inline-flex;align-items:center;justify-content:center;min-hei
 a.bet-chip:active{background:#ffe1cc}
 .bets-leg{display:inline-block;padding:2px 4px;font-size:13px;color:#666666}
 .bets-combo.value{border-color:#00803c;background:#e8f5ec;color:#00592a;font-weight:bold}
+
+/* 更新マーク */
+.update-badge { display: flex; align-items: center; gap: 8px; margin: 6px 0 10px; font-size: 12px; color: #555; }
+.update-chip { background: #d6336c; color: #fff; font-weight: 700; border-radius: 10px; padding: 2px 8px; font-size: 11px; }
