@@ -201,8 +201,21 @@ from rewrite.output.api_shape import (  # noqa: E402
     MODEL_VERSION, PROBABILITIES_CALIBRATED, race_payload)
 
 JST = ZoneInfo("Asia/Tokyo")
-COMBO_KINDS = {"wide": "ワイド", "quinella": "馬連", "exacta": "馬単",
-               "trio": "3連複", "trifecta": "3連単"}
+# Ticket kinds the grouped issuance may emit (2026-12-02,
+# user-ordered engine repair): 3連複 and 3連単 are excluded.
+# Measured on the issued plans of 2026-11-26..30 (229 races
+# with payouts), the grouped plan returned 61.7% overall,
+# with the trifecta at 45.2% (3,300 points) and the trio at
+# 65.7% (1,792 points) dragging it down; excluding both
+# triple kinds lifts the same plan to 74.7%. The only
+# trifecta the issued plan may still carry is the small
+# conditional one in _recommended_plan below (user order
+# 2026-12-02, "たまには3連単"), whose selection the NAR
+# market cap in clean_forecast repairs: simulated on the
+# 306 marked races with payouts of 2026-11-21..12-02, it
+# returned 67.8% on uncapped probabilities but 94.0% on
+# capped ones, lifting the plan 82.1% -> 87.7%.
+COMBO_KINDS = {"wide": "ワイド", "quinella": "馬連", "exacta": "馬単"}
 SCRATCH_STATUSES = {"出走取消", "競走除外", "欠場"}
 
 # v8 cutover (adopted 2026-11-01 after the first forward verdict:
@@ -1691,6 +1704,15 @@ PLAN_REASON = {
 #: circuits get 複勝◎ + ワイド◎-○/◎-▲; a race whose ◎ stands clearly
 #: above the rest (win ≥ 35% and ≥ 15 points over ○) also gets a small
 #: 3連単 (◎1着固定 → ○▲△ の6点).
+#: Repair note (2026-12-02): this conditional trifecta's gate
+#: reads the issued win probabilities, so it inherits their
+#: calibration. On the uncapped vectors of 2026-11-21..12-02
+#: it simulated at 67.8% (142 firings); on the NAR
+#: market-capped vectors (clean_forecast NAR_MARKET_CAP_RATIO)
+#: it simulated at 94.0% and raised the whole plan's return.
+#: The wide grouped trifecta/trio issuance is a different,
+#: measured-negative construction and is closed in
+#: COMBO_KINDS above; this small conditional one stays.
 TRIFECTA_MIN_WIN = 0.35
 TRIFECTA_MIN_GAP = 0.15
 TRIFECTA_REASON = "◎が抜けているレースだけ、たまに3連単（◎1着固定→○▲△の6点。配当の夢枠で、回収率は複勝・ワイドより低めです）"

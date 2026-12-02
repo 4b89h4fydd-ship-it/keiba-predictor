@@ -313,6 +313,24 @@ NK_TEMPERATURE_JRA_SMALL_FIELD = 1.0
 NK_TEMPERATURE_JRA_LARGE_FIELD = 1.25
 JRA_FIELD_SIZE_BOUNDARY = 13
 MARKET_BLEND_WEIGHT = 0.45
+# NAR market cap (2026-12-02, user-ordered engine repair):
+# on the NAR circuit the issued win probability of a runner
+# may not exceed NAR_MARKET_CAP_RATIO times that runner's
+# market-implied win probability (proportional devig of the
+# win odds — the market construction shadow_v9.market_probs
+# uses for the v9b blend). Measured on the issued vectors
+# of 2026-11-21..2026-12-02 (270 NAR races with marks and
+# results): 13.7% of NAR runners carried an issued
+# probability above 3x their market probability (61.9% of
+# NAR races had at least one), and capping at 3.0 moved
+# the NAR log loss 1.780 -> 1.741, the honmei win rate
+# 39.3% -> 40.7%, the honmei top-3 rate 68.5% -> 69.6%
+# and the honmei win return 67.0% -> 72.0%. The cap runs
+# only with full market coverage (every runner in the
+# vector carries a real win odd); partial coverage leaves
+# the vector untouched — no imputation. JRA is unchanged:
+# the divergence was measured on the NAR circuit only.
+NAR_MARKET_CAP_RATIO = 3.0
 LEAN_MIN_COVERAGE = 0.60
 
 # Popularity-band calibration (stage 4, v3). Bands by the
@@ -547,6 +565,38 @@ def apply_band_calibration(vec: dict, bands: dict,
     out = {n: vec[n] * exp(biases[bands[n]]) for n in vec}
     total = fsum(out.values())
     return {n: v / total for n, v in out.items()}
+
+
+def proportional_market(odds: dict, numbers) -> dict | None:
+    """Market-implied win probabilities by proportional
+    devig (inverse odds, normalised) — the construction
+    shadow_v9.market_probs uses for the v9b blend. None
+    unless every number carries a usable odd (> 1.0)."""
+    raw = {}
+    for n in numbers:
+        value = _num(odds.get(n))
+        if value is None or value <= 1.0:
+            return None
+        raw[n] = 1.0 / value
+    total = fsum(raw.values())
+    return {n: v / total for n, v in raw.items()}
+
+
+def apply_market_cap(vec: dict, market: dict,
+                     ratio: float):
+    """Cap every runner at ratio x its market probability
+    and renormalise. Returns (vector, capped_count)."""
+    out = {}
+    capped = 0
+    for n, v in vec.items():
+        ceiling = ratio * market[n]
+        if v > ceiling:
+            capped += 1
+            out[n] = ceiling
+        else:
+            out[n] = v
+    total = fsum(out.values())
+    return {n: v / total for n, v in out.items()}, capped
 
 
 def _temperature(vec: dict, tau: float) -> dict:
@@ -1079,6 +1129,9 @@ def nk_foundation_vector(numbers, entry: dict | None,
                                  "pi": None},
             "blendApplied": False,
             "blendWeight": MARKET_BLEND_WEIGHT,
+            "marketCap": {"applied": False,
+                          "ratio": NAR_MARKET_CAP_RATIO,
+                          "capped": 0},
             "calibration": {"applied": False,
                             "bands": list(POPULARITY_BANDS),
                             "biases": [float(b)
@@ -1152,6 +1205,23 @@ def nk_foundation_vector(numbers, entry: dict | None,
                                              band_biases)
             info["calibration"]["applied"] = True
     info["stages"]["calibrated"] = dict(current)
+    if nar:
+        # Final NAR stage: the market cap (see the
+        # NAR_MARKET_CAP_RATIO note at the constants).
+        # Runs after the band calibration so the issued
+        # vector itself honours the ceiling; needs the
+        # full market, exactly like the blend above.
+        cap_market = proportional_market(win_odds or {},
+                                         numbers)
+        if cap_market is not None:
+            current, capped = apply_market_cap(
+                current, cap_market, NAR_MARKET_CAP_RATIO)
+            info["marketCap"] = {
+                "applied": True,
+                "ratio": NAR_MARKET_CAP_RATIO,
+                "capped": capped,
+            }
+            info["stages"]["capped"] = dict(current)
     info["stages"]["final"] = dict(current)
     return current, info
 
@@ -1175,7 +1245,9 @@ def apply_nk_foundation(forecast: RaceForecast,
     else the race id prefix), info['scenarioMix'] the NAR
     count-based pace scenario mixture's facts,
     info['labelScenarioMix'] the JRA pace-label scenario
-    mixture's facts (the label included), info['leans'] /
+    mixture's facts (the label included), info['marketCap']
+    the NAR market cap's application and capped count,
+    info['leans'] /
     info['coverage'] every correction's weight, firing and
     coverage — the NAR history leans (rotation_bucket /
     venue_avgfin) included, so the stamp shows whether
@@ -1205,6 +1277,9 @@ def apply_nk_foundation(forecast: RaceForecast,
                                  "w": LABEL_SCENARIO_W,
                                  "label": None, "coverage": 0,
                                  "pi": None},
+            "marketCap": {"applied": False,
+                          "ratio": NAR_MARKET_CAP_RATIO,
+                          "capped": 0},
             "calibration": {"applied": False,
                             "bands": list(POPULARITY_BANDS),
                             "biases": [float(b) for b in
@@ -1225,6 +1300,7 @@ def apply_nk_foundation(forecast: RaceForecast,
                   "leans", "coverage", "scenarioMix",
                   "labelScenarioMix",
                   "blendApplied", "blendWeight",
+                  "marketCap",
                   "calibration", "stages")})
     if vector is None:
         return forecast, info
