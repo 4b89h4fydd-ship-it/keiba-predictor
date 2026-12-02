@@ -1,0 +1,71 @@
+name: arvexq-odds-history
+
+# Odds path collector (2026-12-02): every 3 minutes from 09:50 to 21:15 JST
+# it fetches the live win odds, appends a snapshot of each race within 70
+# minutes of the off to rewrite/data/research/odds_history/<date>.jsonl,
+# refreshes the app's live-odds files, and every ~15 minutes commits and
+# redeploys. One job runs ~5h40m and hands over to the next by dispatch
+# (the 5-minute live-odds schedule was being dropped by GitHub).
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "50 0 * * *"
+    - cron: "35 6 * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: arvexq-odds-history
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: python scripts/arvexq_build_live_relay_assets.py
+      - name: Collect until 21:15 JST (hand over before the job limit)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "ARVEXQ Live Odds Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          START=$(date +%s); i=0
+          while [ "$(TZ=Asia/Tokyo date +%H%M)" -lt 2115 ]; do
+            DATE=$(TZ=Asia/Tokyo date +%F)
+            node scripts/arvexq_live_odds_static.mjs --manifest-dir dist-live-relay \
+              --out-dir arvexq/ui/static/api-static/live-odds --date "$DATE" >/dev/null 2>&1 || true
+            python scripts/arvexq_odds_history.py --date "$DATE" --live-dir arvexq/ui/static/api-static/live-odds || true
+            i=$((i+1))
+            if [ $((i % 5)) -eq 0 ]; then
+              git add arvexq/ui/static/api-static/live-odds rewrite/data/research/odds_history
+              if ! git diff --cached --quiet; then
+                git commit -q -m "data: live odds + odds history $DATE"
+                for t in 1 2 3 4 5; do
+                  git -c rebase.autoStash=true pull -q --rebase origin main && git push -q origin HEAD:main && break
+                  sleep $((t*3))
+                done
+                gh workflow run arvexq-pages.yml --ref main || true
+              fi
+            fi
+            if [ $(( $(date +%s) - START )) -gt 19800 ]; then
+              gh workflow run arvexq-odds-history.yml --ref main || true
+              break
+            fi
+            sleep 180
+          done
+          git add arvexq/ui/static/api-static/live-odds rewrite/data/research/odds_history
+          if ! git diff --cached --quiet; then
+            git commit -q -m "data: live odds + odds history (final)"
+            for t in 1 2 3 4 5; do git -c rebase.autoStash=true pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((t*3)); done
+          fi
