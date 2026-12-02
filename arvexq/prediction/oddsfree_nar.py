@@ -40,6 +40,7 @@ race's issuance instead of publishing a partial field.
 """
 from __future__ import annotations
 
+import glob
 import json
 import math
 import os
@@ -320,6 +321,41 @@ def serving_drop(day_records):
 
 _MODEL_CACHE: dict = {}
 
+#: Research backfill as training data (2026-12-02, user order "両方やなー"):
+#: the lane trained on dataset.json alone (246 races, 11/19-11/29) and
+#: served ◎ at 70-87% on thin fields. The research backfill holds the same
+#: records (built by this lane's own builder) for earlier dates. Walk-forward
+#: 2026-11-23..29 (210 races): logloss 1.875 -> 1.771, ◎ win 34.3 -> 38.1%,
+#: mean ◎ probability 0.367 -> 0.387 (calibrated against 0.381).
+BACKFILL_FROM = '2026-12-03'
+BACKFILL_DIR = os.path.join(_REPO_ROOT, 'rewrite', 'data', 'research',
+                            'backfill', 'nar')
+
+
+def training_records(date, base=None):
+    """Settled NAR records dated before `date`: dataset.json plus the
+    research backfill (dataset.json wins on a duplicate race_id)."""
+    base = base or data_dir()
+    by_id = {}
+    # only alongside the production dataset (tests use their own base)
+    # from 2026-12-03 on: the 12/02 marks were already posted that morning
+    if (date >= BACKFILL_FROM
+            and os.path.abspath(base) == os.path.abspath(DEFAULT_DATA_DIR)
+            and os.environ.get('ARVEXQ_ODDSFREE_NAR_BACKFILL', '1') != '0'):
+        for path in sorted(glob.glob(os.path.join(BACKFILL_DIR, '*.json'))):
+            try:
+                for r in json.load(open(path)):
+                    by_id[r['race_id']] = r
+            except (OSError, ValueError):
+                continue
+    path = os.path.join(base, 'dataset.json')
+    if os.path.exists(path):
+        for r in json.load(open(path)):
+            by_id[r['race_id']] = r
+    return [r for r in by_id.values()
+            if r.get('segment', 'nar') == 'nar' and r.get('date', '9') < date
+            and r.get('winner') is not None]
+
 
 def day_model(date, base=None):
     """Cached DayModel for `date`, or None when the accumulation is
@@ -331,10 +367,7 @@ def day_model(date, base=None):
     path = os.path.join(base, 'dataset.json')
     model = None
     if os.path.exists(path):
-        records = json.load(open(path))
-        train = [r for r in records
-                 if r.get('segment') == 'nar' and r['date'] < date
-                 and r.get('winner') is not None]
+        train = training_records(date, base)
         if len(train) >= MIN_TRAIN_RACES:
             model = DayModel(date, train,
                              serving_drop(load_day_records(date, base)))
