@@ -1,0 +1,56 @@
+name: arvexq-results-archive
+
+# Research results archive for dates the backfill already passed
+# (2026-12-02): fetches each date's netkeiba results only (no materials)
+# and keeps the compact copy under rewrite/data/research/results/.
+
+on:
+  workflow_dispatch:
+    inputs:
+      from:
+        description: "Newest date YYYY-MM-DD"
+        required: true
+      to:
+        description: "Oldest date YYYY-MM-DD"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-results-archive-${{ inputs.from }}
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q -r requirements.txt || python -m pip install -q requests beautifulsoup4 lxml
+      - name: Fetch and archive, newest first
+        env:
+          NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
+          NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          D="${{ inputs.from }}"
+          while [[ ! "$D" < "${{ inputs.to }}" ]]; do
+            if [ ! -f "rewrite/data/research/results/$D.json" ]; then
+              python scripts/netkeiba_direct_results.py --date "$D" --out-root rewrite/data/nk_results --circuits jra,nar --delay-sec 0.5 || echo "results exited $?"
+              python scripts/arvexq_results_archive.py --date "$D" || true
+              for attempt in 1 2 3 4 5; do
+                git add rewrite/data/research/results
+                git diff --cached --quiet && break
+                git commit -q -m "data: research results archive $D"
+                git pull -q --rebase origin main && git push -q origin HEAD:main && break
+                sleep $((attempt * 5))
+              done
+            fi
+            D=$(date -d "$D -1 day" +%F)
+          done
