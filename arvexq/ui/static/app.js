@@ -491,6 +491,18 @@
         var li = el('li');
         li.appendChild(a);
         list.appendChild(li);
+        // 更新マーク on the list row once the race's pack says so
+        var id = String(r.id || '');
+        var mark = function (detail) {
+          var rp = ((detail.preparedMeta || {}).rewritePublish) || {};
+          if (rp.oddsRemark && rp.oddsRemark.at) a.appendChild(el('span', 'update-chip', '更新'));
+        };
+        if (raceCache[id]) mark(raceCache[id]);
+        else fetchJson(staticRaceUrl(id)).then(function (body) {
+          var detail = (body && body.detail) || {};
+          raceCache[id] = detail;
+          mark(detail);
+        }).catch(function () {});
       });
       app.appendChild(list);
       if (!races.length) renderMessage('レース情報がありません');
@@ -904,6 +916,20 @@
     });
   }
 
+  /* 更新マーク (2026-12-02, user order "アプリに更新マークつけてよ"):
+     a race whose marks were re-issued after the morning publication
+     says so, with the time and how, above the racecard. */
+  function updateBadge(detail) {
+    var rp = ((detail.preparedMeta || {}).rewritePublish) || {};
+    var r = rp.oddsRemark;
+    if (!r || !r.at) return null;
+    var t = String(r.at).slice(11, 16);
+    var box = el('div', 'update-badge');
+    box.appendChild(el('span', 'update-chip', '更新'));
+    box.appendChild(el('span', 'update-text', t + ' 印をオッズ込みで更新（勝率・3着内率はオッズなしの予想）'));
+    return box;
+  }
+
   function renderRace(id) {
     var done = function (detail) {
       app.textContent = '';
@@ -918,6 +944,8 @@
       app.appendChild(nav);
       fillRaceNav(nav, detail, id);
       app.appendChild(betTag('#/b/' + encodeURIComponent(String(id))));
+      var upd = updateBadge(detail);
+      if (upd) app.appendChild(upd);
       var marks = marksByNumber(detail);
       var table = el('table', 'racecard');
       var colgroup = document.createElement('colgroup');
