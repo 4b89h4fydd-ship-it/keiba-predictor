@@ -111,13 +111,14 @@ jobs:
         run: |
           D="${{ steps.d.outputs.date }}"
           python scripts/arvexq_backfill_build.py --date "$D"
+          python scripts/arvexq_results_archive.py --date "$D" || true
           # an empty day (no races) still marks the date as done
           mkdir -p rewrite/data/research/backfill/nar
           [ -f "rewrite/data/research/backfill/nar/$D.json" ] || echo "[]" > "rewrite/data/research/backfill/nar/$D.json"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3 4 5; do
-            git add rewrite/data/research/backfill rewrite/data/research/market_rows.jsonl
+            git add rewrite/data/research/backfill rewrite/data/research/market_rows.jsonl rewrite/data/research/results
             git diff --cached --quiet && break
             git commit -q -m "data: research backfill $D"
             git push -q origin HEAD:main && break
