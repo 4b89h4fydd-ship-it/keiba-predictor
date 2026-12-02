@@ -57,11 +57,15 @@ SIGNALS = ['nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
            'maria', 'baba', 'press_all', 'press_cp', 'pace_start_pct',
            'pace_c3_pct', 'pace_c4_pct', 'stretch', 'form_dev',
            'best_time', 'siblings_wr', 'course_jockey', 'course_trainer',
-           'ha_overall', 'ha_sections', 'grade']
+           'ha_overall', 'ha_sections', 'grade',
+           # candidates from the nk materials (2026-12-02); kept out of
+           # the model (NAR_CANDIDATES) until the nightly research adopts them
+           'sire_course_wr', 'style_ord']
 #: Signals the v2 NAR model drops (measured no-contribution; baba
 #: removed 2026-12-01 by user order with its collection — the pro
 #: track-aptitude opinion is not collectable on the account).
-NAR_DROP = ('maria', 'baba', 'best_time', 'siblings_wr')
+NAR_CANDIDATES = ('sire_course_wr', 'style_ord')
+NAR_DROP = ('maria', 'baba', 'best_time', 'siblings_wr') + NAR_CANDIDATES
 #: NAR-only raw features appended after the signal percentiles
 #: (oddsfree-model run_model.NAR_FEATS).
 NAR_FEATS = ['rot_cat', 'venue_top3s', 'venue_avgfinpct', 'jock_top3r',

@@ -76,19 +76,22 @@ jobs:
             --delay-sec 0.3 --no-gate || echo "collect exited $? (kept what was collected)"
           python scripts/netkeiba_direct_results.py --date "$D" \
             --out-root rewrite/data/nk_results --circuits jra,nar || echo "results exited $?"
-          # the JRA record builder reads course persons from the date's nk materials
+          # the record builders read the extra signals (best time, pedigree,
+          # style, course persons) from the date's nk materials
           DAY="rewrite/data/nk_forward/$D"
-          if [ -d "$DAY/jra" ]; then
-            BOX="$DAY/jra"
-            python scripts/arvexq_nk_materials_build.py --date "$D" --circuit jra \
+          for C in jra nar; do
+          if [ -d "$DAY/$C" ]; then
+            BOX="$DAY/$C"
+            python scripts/arvexq_nk_materials_build.py --date "$D" --circuit "$C" \
               --speed-index "$BOX/speed-index.json" --course-analysis "$BOX/course-analysis.json" \
               --targets "$DAY/course-analysis-targets.json" --newspaper "$BOX/newspaper.json" \
               --pace-forecast "$BOX/pace-forecast.json" --nk-judgements "$BOX/nk-judgements.json" \
               --stable-comments "$BOX/stable-comments.json" --odds "$BOX/odds.json" \
               --horse-analysis "$BOX/horse-analysis.json" --race-entries "$BOX/race-entries.json" \
               --race-details-dir "$DAY/race-details" --horse-profiles "$DAY/horse-profiles.json" \
-              --out "rewrite/data/nk_materials/$D-jra.json" || true
+              --out "rewrite/data/nk_materials/$D-$C.json" || true
           fi
+          done
       - name: Convert and commit the research rows
         if: steps.d.outputs.stop != '1'
         run: |

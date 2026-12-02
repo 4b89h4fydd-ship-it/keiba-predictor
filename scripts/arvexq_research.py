@@ -144,6 +144,20 @@ def fit_T(scored):
 # --------------------------------------------------------- walk-forward
 
 def walk_forward(seg, recs, variant, min_train=20):
+    # "add": signals the lane keeps out today (dropped or candidates)
+    # are put back in for this variant only
+    lane = LANES[seg]
+    name = DROPS[seg]
+    orig = getattr(lane, name)
+    if variant.get("add"):
+        setattr(lane, name, tuple(k for k in orig if k not in variant["add"]))
+    try:
+        return _walk_forward(seg, recs, variant, min_train)
+    finally:
+        setattr(lane, name, orig)
+
+
+def _walk_forward(seg, recs, variant, min_train=20):
     dates = sorted({r["date"] for r in recs})
     preds = []
     for D in dates:
@@ -276,6 +290,11 @@ def variants(seg):
     ]
     for k in kept:
         vs.append({"name": f"-{k}", "serving_drop": True, "drop": [k]})
+    held = [k for k in getattr(lane, DROPS[seg]) if k not in ("maria", "baba")]
+    for k in held:
+        vs.append({"name": f"+{k}", "serving_drop": True, "add": [k]})
+    if held:
+        vs.append({"name": "+全部（使える材料を全部）", "serving_drop": True, "add": held})
     return vs
 
 
