@@ -38,6 +38,7 @@ def main() -> int:
             continue
         out[rid] = {
             "track": race.get("track"), "raceNumber": race.get("raceNumber"),
+            **(race.get("raceMeta") or {}),
             "finishers": [{**{k: f[k] for k in KEEP if f.get(k) is not None},
                            **((race.get("persons") or {}).get(str(f.get("horseNumber"))) or {})} for f in fins],
             "payouts": res.get("payouts") or [],

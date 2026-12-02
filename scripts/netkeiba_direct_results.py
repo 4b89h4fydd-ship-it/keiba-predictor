@@ -803,6 +803,37 @@ def parse_persons(html: str) -> dict[str, dict]:
     return out
 
 
+_META: dict[int, dict] = {}
+
+
+def parse_race_meta(html: str) -> dict:
+    """Distance, surface, weather and going from the result page header
+    (RaceData01), kept beside the result block (2026-12-02, 展開予想 study)."""
+    out: dict = {}
+    try:
+        soup = BeautifulSoup(html, "html.parser")
+    except Exception:
+        return out
+    rd = soup.find("div", class_="RaceData01") or soup.find("div", class_="RaceData")
+    text = _clean(rd.get_text(" ", strip=True)) if rd else ""
+    if not text:
+        body = _clean(soup.get_text(" ", strip=True))
+        m = re.search(r"(?:芝|ダ)[^\n]{0,60}(?:天候|馬場)[^\n]{0,40}", body)
+        text = m.group() if m else ""
+    m = re.search(r"(芝|ダート|ダ|障)\s*(?:[右左直外内]\S*\s*)?(\d{3,4})\s*m", text) or re.search(r"(芝|ダート|ダ|障)(\d{3,4})", text)
+    if m:
+        out["surface"] = {"芝": "芝", "ダート": "ダート", "ダ": "ダート", "障": "障害"}[m.group(1)]
+        out["distance"] = int(m.group(2))
+    mw = re.search(r"天候\s*[:：]\s*(\S+)", text)
+    mc = re.search(r"馬場\s*[:：]\s*(\S+)", text)
+    if mw:
+        out["weather"] = mw.group(1)
+    if mc:
+        c = mc.group(1)
+        out["condition"] = {"稍": "稍重", "不": "不良"}.get(c, c)
+    return out
+
+
 def classify_page(html: str) -> tuple[str, dict | None, str | None]:
     """取得済み HTML の状態判定（純関数・テスト対象）。"""
     if not has_result_table(html):
@@ -810,6 +841,7 @@ def classify_page(html: str) -> tuple[str, dict | None, str | None]:
     result = parse_result_html(html)
     if result is not None:
         _PERSONS[id(result)] = parse_persons(html)
+        _META[id(result)] = parse_race_meta(html)
     if result is None:
         return "failed", None, "parse-empty: result table present " \
                                "but fewer than 3 finishers parsed"
@@ -920,6 +952,7 @@ def main() -> int:
         # jockey/trainer go beside the result (the result block keeps the
         # pack shape): {horseNumber: {"jockey", "trainer"}}
         persons = _PERSONS.pop(id(result), {}) if result is not None else {}
+        race_meta = _META.pop(id(result), {}) if result is not None else {}
         entry: dict[str, Any] = {
             "netkeibaRaceId": rid,
             "circuit": circuit,
@@ -933,6 +966,8 @@ def main() -> int:
         }
         if persons:
             entry["persons"] = persons
+        if race_meta:
+            entry["raceMeta"] = race_meta
         if venue is None:
             entry["venueUnresolved"] = True
         races[pack_id] = entry
