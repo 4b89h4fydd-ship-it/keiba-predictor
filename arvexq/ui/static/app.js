@@ -491,18 +491,6 @@
         var li = el('li');
         li.appendChild(a);
         list.appendChild(li);
-        // 更新マーク on the list row once the race's pack says so
-        var id = String(r.id || '');
-        var mark = function (detail) {
-          var rp = ((detail.preparedMeta || {}).rewritePublish) || {};
-          if (rp.oddsRemark && rp.oddsRemark.at) a.appendChild(el('span', 'update-chip', '更新'));
-        };
-        if (raceCache[id]) mark(raceCache[id]);
-        else fetchJson(staticRaceUrl(id)).then(function (body) {
-          var detail = (body && body.detail) || {};
-          raceCache[id] = detail;
-          mark(detail);
-        }).catch(function () {});
       });
       app.appendChild(list);
       if (!races.length) renderMessage('レース情報がありません');
@@ -944,8 +932,6 @@
       app.appendChild(nav);
       fillRaceNav(nav, detail, id);
       app.appendChild(betTag('#/b/' + encodeURIComponent(String(id))));
-      var upd = updateBadge(detail);
-      if (upd) app.appendChild(upd);
       var marks = marksByNumber(detail);
       var table = el('table', 'racecard');
       var colgroup = document.createElement('colgroup');
