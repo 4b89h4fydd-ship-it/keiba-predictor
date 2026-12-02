@@ -972,7 +972,11 @@
       nav.appendChild(el('span', 'race-nav-slot race-nav-next'));
       app.appendChild(nav);
       fillRaceNav(nav, detail, id);
-      app.appendChild(betTag('#/b/' + encodeURIComponent(String(id))));
+      var tags = betTag('#/b/' + encodeURIComponent(String(id)));
+      var tkChip = el('a', 'bet-chip', '展開');
+      tkChip.href = '#/t/' + encodeURIComponent(String(id));
+      tags.appendChild(tkChip);
+      app.appendChild(tags);
       var marks = marksByNumber(detail);
       var table = el('table', 'racecard');
       var colgroup = document.createElement('colgroup');
@@ -1009,8 +1013,6 @@
       });
       table.appendChild(tbody);
       app.appendChild(table);
-      var tk = tenkaiBlock(detail);
-      if (tk) app.appendChild(tk);
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     fetchJson(staticRaceUrl(id)).then(function (body) {
@@ -1020,6 +1022,23 @@
     }).catch(function () {
       renderMessage('レース情報がありません');
     });
+  }
+
+  /* 展開 page (#/t/<id>), opened from the 展開 tag beside 買い目. */
+  function renderTenkai(id) {
+    var done = function (detail) {
+      betShell('#/r/' + encodeURIComponent(String(id)), '← 出走表',
+        String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '') + '　展開');
+      var tk = tenkaiBlock(detail);
+      if (tk) app.appendChild(tk);
+      else app.appendChild(el('p', 'jushoshiki-none', '展開予想はまだありません'));
+    };
+    if (raceCache[id]) { done(raceCache[id]); return; }
+    fetchJson(staticRaceUrl(id)).then(function (body) {
+      var detail = (body && body.detail) || {};
+      raceCache[id] = detail;
+      done(detail);
+    }).catch(function () { renderMessage('レース情報がありません'); });
   }
 
   function render() {
@@ -1033,6 +1052,7 @@
     else if (seg[0] === 'triple' && seg[1] === 'bets') renderTripleBets();
     else if (seg[0] === 'triple') renderTripleList();
     else if (seg[0] === 'b' && seg.length >= 2) renderRaceBets(seg.slice(1).join('/'));
+    else if (seg[0] === 't' && seg.length >= 2) renderTenkai(seg.slice(1).join('/'));
     else if (seg[0] === 'r' && seg.length >= 2) renderRace(seg.slice(1).join('/'));
     else renderVenues();
   }
