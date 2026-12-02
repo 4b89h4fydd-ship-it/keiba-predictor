@@ -1,6 +1,6 @@
 name: arvexq-triple-umantan
 
-# Daily トリプル馬単 and WIN5 files (WIN5 targets read from netkeiba).
+# Daily トリプル馬単 and WIN5 files, and the morning marks card for X (WIN5 targets read from netkeiba).
 # Daily トリプル馬単 file (2026-12-02, user order "アプリのトリプル馬単でてないやん"):
 # the 南関東 venue's last three races, 本線/押さえ from the published
 # win probabilities. Commits it and redeploys Pages.
@@ -35,7 +35,11 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: python -m pip install -q requests
+      - name: Install font, Pillow and requests
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
+          python -m pip install -q requests "Pillow>=10"
       - name: Render, commit and redeploy
         env:
           GH_TOKEN: ${{ github.token }}
@@ -49,7 +53,8 @@ jobs:
             git checkout -q -B triple-umantan origin/main
             python scripts/arvexq_auto_triple.py --date "$DATE"
             python scripts/arvexq_auto_win5.py || echo "::warning::WIN5 not built"
-            git add arvexq/ui/static/api-static/triple-umantan arvexq/ui/static/api-static/win5
+            python scripts/arvexq_result_card.py --date "$DATE" --picks || echo "::warning::picks card not built"
+            git add arvexq/ui/static/api-static/triple-umantan arvexq/ui/static/api-static/win5 arvexq/ui/static/api-static/result-card
             if git diff --cached --quiet; then
               echo "TRIPLE_UNCHANGED"
               exit 0

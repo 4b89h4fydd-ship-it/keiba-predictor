@@ -96,20 +96,51 @@ def races_for(date: str, circuit: str) -> dict:
     return by_venue
 
 
-def render(date: str, by_venue: dict, path: str) -> None:
+PICK_COLS = [("発走", 80), ("R", 60), ("◎", 105), ("○", 105), ("▲", 105), ("△", 105), ("☆", 105), ("レース", 235)]
+
+
+def picks_for(date: str, circuit: str) -> dict:
+    """Pre-race marks (no results) for the morning card."""
+    by_venue: dict = {}
+    for path in sorted(glob.glob(os.path.join(API, "race", f"{circuit}-{date}-*.json"))):
+        try:
+            d = json.load(open(path, encoding="utf-8"))["detail"]
+        except Exception:
+            continue
+        marks = {m["mark"]: int(m["horseNumber"]) for m in d.get("predictionMarks") or [] if m.get("mark") in MARKS}
+        if "◎" not in marks:
+            continue
+        title = str(d.get("title") or "")
+        import re
+        base = re.sub(r"第[0-9０-９]+回", "", title)
+        base = re.sub(r"[（(].*?[)）]", "", base).strip()
+        short = re.split(r"[ＡＢＣA-C][０-９0-9]|[ＡＢＣA-C]級|[0-9０-９]歳|[０-９0-9]上|未勝利|新馬|オープン|重賞|選抜|[ＪJ]－?[ＰP][ＬL]", base)[0].strip(" 　・")
+        if "重賞" in title:
+            short = (short + "（重賞）") if short else "重賞"
+        by_venue.setdefault(d.get("track"), []).append({
+            "no": int(d.get("raceNumber") or 0), "start": d.get("startTime") or "",
+            "marks": marks, "fin": {}, "name": short[:12],
+        })
+    for v in by_venue.values():
+        v.sort(key=lambda r: r["no"])
+    return by_venue
+
+
+def render(date: str, by_venue: dict, path: str, picks: bool = False) -> None:
     n_rows = sum(len(v) for v in by_venue.values())
     height = len(by_venue) * (TITLE_H + HEAD_H + GAP) + n_rows * ROW_H + 10
     img = Image.new("RGB", (WIDTH * S, height * S), "white")
     dr = ImageDraw.Draw(img)
     f_title, f_head, f_cell, f_badge = font(19, True), font(11), font(15), font(10, True)
     x0, y = 10, 0
+    cols = PICK_COLS if picks else COLS
     for venue, rows in by_venue.items():
         dr.rounded_rectangle([x0 * S, y * S, (WIDTH - 10) * S, (y + TITLE_H + 6) * S], radius=12 * S, fill=GREEN)
-        dr.text(((x0 + 16) * S, (y + TITLE_H / 2) * S), f"ARVEXQ {date} {venue} 結果", font=f_title, fill="white", anchor="lm")
+        dr.text(((x0 + 16) * S, (y + TITLE_H / 2) * S), f"ARVEXQ {date} {venue} {'予想' if picks else '結果'}", font=f_title, fill="white", anchor="lm")
         y += TITLE_H
         dr.rectangle([x0 * S, y * S, (WIDTH - 10) * S, (y + HEAD_H) * S], fill=HEAD_BG)
         x = x0
-        for name, w in COLS:
+        for name, w in cols:
             dr.text(((x + 14) * S, (y + HEAD_H / 2) * S), name, font=f_head, fill=MUTED, anchor="lm")
             x += w
         y += HEAD_H
@@ -118,7 +149,7 @@ def render(date: str, by_venue: dict, path: str) -> None:
                 dr.rectangle([x0 * S, y * S, (WIDTH - 10) * S, (y + ROW_H) * S], fill=ROW_ALT)
             cy = (y + ROW_H / 2) * S
             x = x0
-            for name, w in COLS:
+            for name, w in cols:
                 tx = (x + 14) * S
                 if name == "発走":
                     dr.text((tx, cy), r["start"], font=f_cell, fill=INK, anchor="lm")
@@ -135,6 +166,8 @@ def render(date: str, by_venue: dict, path: str) -> None:
                             rad = 8 * S
                             dr.ellipse([bx, cy - rad, bx + 2 * rad, cy + rad], fill=BADGE[place])
                             dr.text((bx + rad, cy), str(place), font=f_badge, fill="white", anchor="mm")
+                elif name == "レース":
+                    dr.text((tx, cy), r.get("name", ""), font=f_cell, fill=INK, anchor="lm")
                 elif name == "結果1-2-3着":
                     dr.text((tx, cy), r["top"], font=f_cell, fill=HIT, anchor="lm")
                 elif name == "本線":
@@ -156,14 +189,15 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True)
     ap.add_argument("--out", default=OUT)
+    ap.add_argument("--picks", action="store_true", help="morning card: marks only")
     a = ap.parse_args()
     made = []
     for circuit in ("nar", "jra"):
-        by_venue = races_for(a.date, circuit)
+        by_venue = picks_for(a.date, circuit) if a.picks else races_for(a.date, circuit)
         if not by_venue:
             continue
-        path = os.path.join(a.out, f"{a.date}-{circuit}.png")
-        render(a.date, by_venue, path)
+        path = os.path.join(a.out, f"{a.date}-{circuit}{'-picks' if a.picks else ''}.png")
+        render(a.date, by_venue, path, picks=a.picks)
         made.append({"circuit": circuit, "venues": list(by_venue), "races": sum(len(v) for v in by_venue.values()), "path": path})
     print(json.dumps(made, ensure_ascii=False))
     return 0
