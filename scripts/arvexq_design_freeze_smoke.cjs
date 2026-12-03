@@ -94,7 +94,13 @@ const layoutBaseline={
   // instead of "11番 <name> → 3番 <name>"; the reason under it keeps
   // number + name). User order: "12-6とかの表示にして馬名いらん
   // わー、今のわかりにくい".
-  "renderTripleList": "d7e8561eccd6ce61",
+  // Re-pinned 2026-12-03 (layout): user-directed triple list
+  // restructure — the list screen drops its "買い目" tag (separate
+  // bets page) and carries the bets and reasons itself, grouped by
+  // axis horse ("11-3.5.13" then its reasons, then "3-11" then its
+  // reasons). User order: "ここに買い目まとめてその下に説明な"
+  // and "買い目タグいらない".
+  "renderTripleList": "80c7ba15a1f87d9a",
   "renderVenues": "eab5773146f73749",
   "renderRaceList": "52e4a9c5a1ba3905",
   "renderRace": "fa95d452706c6cd4"
