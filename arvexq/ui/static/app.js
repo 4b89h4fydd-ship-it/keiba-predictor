@@ -565,21 +565,89 @@
      triple-umantan grouping), one group per row with the kind's
      reason — the publisher's own text, the verified return, not a
      promise — under each group. Single-horse kinds show the mark
-     and name. Once the result carries payouts, a group line that
-     paid is flagged with its payout. */
-  function payoutFor(detail, kind, combo) {
-    var res = detail.result || {};
-    var pays = Array.isArray(res.payouts) ? res.payouts : [];
-    var unordered = kind !== '単勝' && kind !== '馬単' && kind !== '3連単';
-    var want = combo.map(Number);
-    if (unordered) want = want.slice().sort(function (a, b) { return a - b; });
-    for (var i = 0; i < pays.length; i++) {
-      if (pays[i].type !== kind) continue;
-      var got = String(pays[i].combination || '').split(/[^0-9]+/).filter(Boolean).map(Number);
-      if (unordered) got.sort(function (a, b) { return a - b; });
-      if (got.join('-') === want.join('-')) return Number(pays[i].amount) || 0;
+     and name. Results stay off this page (2026-12-03, user order):
+     no hit flags and no payout amounts, only the plan itself and
+     what it costs. */
+  /* The buying structure of one ordered kind's combination set
+     (2026-12-03, user spec): when the set is exactly one structure
+     it is written as a single line — one dotted segment per
+     finishing position joined by hyphens for a formation
+     ("4-1.2.7-1.2.7.3"), the fixed horse and its partners for a
+     first-place lock and for a multi ("4-1.2.7"), the two told
+     apart only by the label after the kind name. A segment that
+     covers the whole field reads 全. Returns { label, text }, or
+     null when the set matches no structure exactly; the caller
+     then uses the axis-group layout and shows no label. */
+  function betStructure(kind, combos, field) {
+    if (kind !== '馬単' && kind !== '3連単') return null;
+    var parsed = combos.map(function (c) { return c.map(Number); });
+    if (parsed.length < 2) return null;
+    var len = parsed[0].length;
+    if (len < 2 || len > 3) return null;
+    if (parsed.some(function (c) { return c.length !== len; })) return null;
+    var key = function (c) { return c.join(','); };
+    var have = {};
+    parsed.forEach(function (c) { have[key(c)] = true; });
+    function matches(gen) {
+      if (gen.length !== parsed.length) return false;
+      for (var i = 0; i < gen.length; i++) if (!have[key(gen[i])]) return false;
+      return true;
     }
-    return 0;
+    function build(allowed) {
+      var out = [];
+      (function rec(pos, cur, used) {
+        if (pos === len) { out.push(cur.slice()); return; }
+        allowed(pos).forEach(function (n) {
+          if (used[n]) return;
+          used[n] = true; cur.push(n);
+          rec(pos + 1, cur, used);
+          cur.pop(); used[n] = false;
+        });
+      })(0, [], {});
+      return out;
+    }
+    var sets = [], all = [], allMark = {};
+    for (var i = 0; i < len; i++) {
+      var seen = [], mark = {};
+      parsed.forEach(function (c) { if (!mark[c[i]]) { mark[c[i]] = true; seen.push(c[i]); } });
+      sets.push(seen);
+    }
+    parsed.forEach(function (c) {
+      c.forEach(function (n) { if (!allMark[n]) { allMark[n] = true; all.push(n); } });
+    });
+    function seg(set) {
+      if (field && set.length >= field) return '全';
+      return set.slice().sort(function (x, y) { return x - y; }).join('.');
+    }
+    // multi: one axis horse that shows up in more than one
+    // position, the partners filling the rest in every order
+    for (var a = 0; a < all.length; a++) {
+      var axis = all[a];
+      var partners = all.filter(function (n) { return n !== axis; });
+      if (!parsed.every(function (c) { return c.indexOf(axis) >= 0; })) continue;
+      var posSeen = {};
+      parsed.forEach(function (c) { posSeen[c.indexOf(axis)] = true; });
+      if (Object.keys(posSeen).length < 2) continue;
+      var genMulti = build(function () {
+        var cand = [axis];
+        partners.forEach(function (n) { cand.push(n); });
+        return cand;
+      }).filter(function (c) { return c.indexOf(axis) >= 0; });
+      if (matches(genMulti)) return { label: 'マルチ', text: axis + '-' + seg(partners) };
+    }
+    // first-place lock: one horse fixed in front, the partners
+    // behind it in every order
+    if (sets[0].length === 1) {
+      var head = sets[0][0];
+      var rest = all.filter(function (n) { return n !== head; });
+      var genLock = build(function (pos) { return pos === 0 ? [head] : rest; });
+      if (matches(genLock)) return { label: '1着固定', text: head + '-' + seg(rest) };
+    }
+    // formation: the full product of the per-position candidate
+    // sets, a horse never twice in one combination
+    var genForm = build(function (pos) { return sets[pos]; });
+    if (matches(genForm)) return { label: 'フォーメーション', text: sets.map(seg).join('-') };
+    return null;
   }
 
   /* Group one kind's combinations by their axis horse (2026-12-03,
@@ -588,7 +656,7 @@
      "3-11").  Unordered kinds group by the horse the combinations
      share most — the plan's axis — with every combination shown
      axis-first.  Three-horse kinds group by the first horse, one
-     line per second horse ("4→1-2.7").  Single-horse combinations
+     line per second horse ("4-1-2.7").  Single-horse combinations
      keep their mark + number + name line and always form a group
      of their own.  Returns [{ lines: [{ text, combos }] }]; the
      combinations themselves — and so the points and the money —
@@ -598,7 +666,7 @@
     var parsed = combos.map(function (c) { return c.map(Number); });
     if (parsed.some(function (nums) { return nums.length > 3; })) {
       return parsed.map(function (nums) {
-        return { lines: [{ text: nums.join(ordered ? '→' : '-'), combos: [nums] }] };
+        return { lines: [{ text: nums.join('-'), combos: [nums] }] };
       });
     }
     var axis = null;
@@ -645,8 +713,7 @@
       if (g.partners.length) lines.push({ text: g.head + '-' + g.partners.join('.'), combos: g.pairCombos });
       g.subs.forEach(function (sub) {
         lines.push({
-          text: ordered ? g.head + '→' + sub.second + '-' + sub.thirds.join('.')
-                        : g.head + '-' + sub.second + '-' + sub.thirds.join('.'),
+          text: g.head + '-' + sub.second + '-' + sub.thirds.join('.'),
           combos: sub.combos
         });
       });
@@ -660,39 +727,45 @@
     var marks = marksByNumber(detail);
     var names = {};
     (detail.horses || []).forEach(function (h) { if (h) names[Number(h.horseNumber)] = String(h.name || ''); });
-    var settled = !!((detail.result || {}).payouts || []).length;
     var box = el('section', 'bets');
     box.appendChild(el('h3', 'bets-title', 'おすすめ買い目'));
     var list = el('ul', 'bets-list');
-    var total = 0, back = 0;
+    var total = 0;
+    function noteRow(b) {
+      if (!b.reason) return;
+      var note = el('li', 'bets-group-note');
+      note.appendChild(el('p', 'bets-note', b.reason));
+      list.appendChild(note);
+    }
     bets.forEach(function (b) {
       var combos = Array.isArray(b.combos) ? b.combos : [];
       if (!combos.length) return;
+      total += combos.length * 100;
+      var st = betStructure(b.kind, combos, (detail.horses || []).length);
+      if (st) {
+        var sli = el('li', 'bets-row');
+        sli.appendChild(el('span', 'bets-kind', b.kind + '（' + st.label + '）'));
+        var scells = el('span', 'bets-combos');
+        scells.appendChild(el('span', 'bets-combo', st.text));
+        sli.appendChild(scells);
+        list.appendChild(sli);
+        noteRow(b);
+        return;
+      }
       betGroups(b.kind, combos, marks, names).forEach(function (g, gi) {
         var li = el('li', 'bets-row');
         li.appendChild(el('span', 'bets-kind', gi === 0 ? b.kind : ''));
         var cells = el('span', 'bets-combos');
         g.lines.forEach(function (ln) {
-          var pay = 0;
-          ln.combos.forEach(function (nums) {
-            var p = settled ? payoutFor(detail, b.kind, nums) : 0;
-            total += 100; back += p; pay += p;
-          });
-          cells.appendChild(el('span', 'bets-combo' + (pay ? ' hit' : ''),
-            ln.text + (pay ? ' 的中 ' + pay + '円' : '')));
+          cells.appendChild(el('span', 'bets-combo', ln.text));
         });
         li.appendChild(cells);
         list.appendChild(li);
-        if (b.reason) {
-          var note = el('li', 'bets-group-note');
-          note.appendChild(el('p', 'bets-note', b.reason));
-          list.appendChild(note);
-        }
+        noteRow(b);
       });
     });
     box.appendChild(list);
     var sum = '合計 ' + (total / 100) + '点（100円ずつで' + total.toLocaleString('ja-JP') + '円）';
-    if (settled) sum += '　払戻 ' + back.toLocaleString('ja-JP') + '円';
     box.appendChild(el('p', 'bets-sum', sum));
     return box;
   }
