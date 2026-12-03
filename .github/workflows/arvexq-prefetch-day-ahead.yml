@@ -44,11 +44,16 @@ name: ARVEXQ Day-Ahead Prefetch Dispatch
     workflows: ["ARVEXQ Realtime Sync"]
     types: [completed]
   schedule:
-    # JST 12:00-23:59 every 20 minutes. GitHub's scheduler drops
-    # individual slots; at this density even a poor fire rate lands
-    # several attempts per afternoon, and each attempt is a cheap
-    # listing check once tomorrow is collected.
-    - cron: "*/20 3-14 * * *"
+    # JST 19:00, 20:00, 21:00 and 22:00 (UTC 10:00, 11:00, 12:00
+    # and 13:00), plus 06:30 JST the next morning as insurance
+    # (UTC 21:30 the previous day). GitHub's scheduler drops
+    # individual slots, so the evening is covered by four hourly
+    # attempts and the next-morning run catches anything still missing.
+    - cron: "0 10 * * *"
+    - cron: "0 11 * * *"
+    - cron: "0 12 * * *"
+    - cron: "0 13 * * *"
+    - cron: "30 21 * * *"
 
 permissions:
   actions: write
@@ -68,6 +73,7 @@ jobs:
       GH_REPO: ${{ github.repository }}
 
     steps:
+      - uses: actions/checkout@v4
       - name: Dispatch tomorrow's prefetch until its listing exists
         env:
           GH_TOKEN: ${{ github.token }}
