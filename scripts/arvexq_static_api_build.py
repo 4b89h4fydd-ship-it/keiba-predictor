@@ -826,6 +826,81 @@ def carry_over_results(model: DayModel, out_dir: Path) -> list[str]:
     return healed
 
 
+def _finish_order(result: Any) -> list:
+    """Horse numbers in finish order, for result-identity comparison.
+
+    Finishers without a recorded position sort last, in stored order,
+    so two blocks describing the same race outcome compare equal only
+    when every placed horse agrees."""
+    if not isinstance(result, dict):
+        return []
+    placed = []
+    for idx, f in enumerate(result.get("finishers") or []):
+        if not isinstance(f, dict) or f.get("horseNumber") is None:
+            continue
+        fin = f.get("finish")
+        placed.append(((0, fin, idx) if isinstance(fin, int)
+                       else (1, 0, idx), f["horseNumber"]))
+    placed.sort(key=lambda t: t[0])
+    return [num for _, num in placed]
+
+
+def carry_over_payouts(model: DayModel, out_dir: Path) -> list[str]:
+    """Graft a published payout table onto an incoming final result
+    that carries the finish order but no payouts.
+
+    carry_over_results only heals a detail whose incoming result is
+    completely empty, by design: any incoming result content wins.
+    But the facts lanes settle a race from their own stored state —
+    status 確定 and the finishers, with no payout table and no
+    source — while the result lane publishes the same final result
+    WITH the payouts.  Whichever lane builds last then decides
+    whether the published pack shows payouts at all (2026-12-02:
+    the 21:43 result-ingest build carried 大井11R's 13 payout rows;
+    the 21:48 lane-direct full build overwrote the race with the
+    same finishers and zero payouts, and the pack stayed payout-less
+    until the 00:39 result-ingest build restored them).  A payout
+    table is an observed fact about a settled race, not something an
+    incoming payout-less block can correct, so when both blocks are
+    final for the same race and their finish orders agree exactly,
+    the published payouts (and the source that vouches for them,
+    when the incoming block names none) carry over.  Any disagreement
+    — a corrected finish order, a non-final incoming block, payouts
+    already present — leaves the incoming block untouched.  Returns
+    the healed race ids.
+    """
+    if not DATE_RE.match(model.date or ""):
+        return []
+    existing = model_from_existing_packs(out_dir, model.date)
+    healed: list[str] = []
+    for rid, detail in model.details.items():
+        if not isinstance(detail, dict):
+            continue
+        result = detail.get("result")
+        if not _result_is_final(result):
+            continue
+        if result.get("payouts"):
+            continue
+        prior = existing.details.get(rid)
+        if not isinstance(prior, dict):
+            continue
+        prior_result = prior.get("result")
+        if not _result_is_final(prior_result):
+            continue
+        if not prior_result.get("payouts"):
+            continue
+        if _finish_order(result) != _finish_order(prior_result):
+            continue
+        result["payouts"] = copy.deepcopy(prior_result["payouts"])
+        if not result.get("source") and prior_result.get("source"):
+            result["source"] = prior_result["source"]
+        healed.append(rid)
+    if healed:
+        print("STATIC_API_PAYOUT_CARRYOVER", model.date,
+              len(healed), sorted(healed))
+    return healed
+
+
 def reconcile_phantom_rosters(model: DayModel, out_dir: Path) -> list[str]:
     """Drop phantom duplicate roster rows from incoming details,
     and clear scratch markings the official result disproves.
@@ -1350,6 +1425,13 @@ def main() -> int:
         # back to their pre-race state (result wiped, phantom
         # roster restored — 2026-11-28 Kyoto 9R).
         carry_over_results(model, Path(args.out_dir))
+        # Same rule one level down: a facts lane can carry the final
+        # finish order without the payout table the result lane
+        # published, and its block then counts as "result content"
+        # above and wins wholesale — payouts included in the loss.
+        # Graft the published payouts back when the finish order is
+        # identical (2026-12-02 大井 payout wipe).
+        carry_over_payouts(model, Path(args.out_dir))
         # And for the roster itself: phantom duplicate rows (the
         # same horse under two numbers) are dropped by name, with
         # the official result as the identity authority, before any
