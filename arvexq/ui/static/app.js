@@ -933,34 +933,323 @@
     return box;
   }
 
-  /* 展開予想 (2026-12-02): the engine's pace view plus the expected
-     running order from each runner's usual first-corner position over its
-     last five races (the engine's own front-runner list wins), and the
-     day's going and weather. Odds-free, like the racecard. */
+  /* 展開予想 (2026-12-03 rebuild, user order): the engine's four-stage
+     expected running order (unifiedForecast.paceStages: start /
+     3-corner / 4-corner / run-home) as a per-horse table instead of
+     the old one-line list of numbers. Each stage cell shows the
+     expected position; the arrow beside it is the move from the
+     previous stage (▲ green = gaining ground, bolder for bigger
+     moves; ▼ red = losing ground; → grey = unchanged), in the
+     spirit of the netkeiba pace chart. The run-home column switches
+     between the pace scenarios (スロー / ミドル / ハイ): the early
+     stages come from each horse's own running style and are shared,
+     but who fades and who closes depends on how the pace sets up.
+     Scenario probabilities are the measured frequencies for the
+     same track / surface / distance; the most likely one carries
+     the 本線 badge and is shown first. Each horse also carries a
+     running-style label (逃げ / 先行 / 差し / 追い込み) read off the
+     expected formation itself (the stage order is the engine's,
+     computed from each horse's recorded corner positions), plus a
+     short pattern note for the selected scenario (逃げ切り /
+     差し届く / 届かない ...).
+     Payloads published before the scenario orders existed keep the
+     single fixed run-home column. Odds-free, like the racecard. */
   function tenkaiBlock(detail) {
-    var pace = ((detail.unifiedForecast || {}).pace) || {};
+    var uf = detail.unifiedForecast || {};
+    var pace = uf.pace || {};
     var fw = (pace.likelyForwardNumbers || []).map(Number);
-    var st = {};
+    var names = {};
+    (detail.horses || []).forEach(function (h) {
+      if (h && h.horseNumber != null) names[Number(h.horseNumber)] = String(h.name || '');
+    });
+    var marks = marksByNumber(detail);
+
+    /* First-corner evidence from the payload's own recent runs,
+       used only for the legacy grouping below and for the
+       start-risk note: how often a front candidate actually
+       reached the front group at the first corner in its last
+       five runs. (The style labels in the new table come from the
+       engine's stage formation itself, so a label can never
+       contradict the order printed beside it.) */
+    function startProfile(h) {
+      var runs = (h.recentRaces || []).filter(function (x) {
+        var cp = x.cornerPositions || [];
+        return cp.length && cp[0] != null && isFinite(Number(cp[0])) &&
+          Number(x.fieldSize) > 1;
+      }).slice(0, 5);
+      if (!runs.length) return null;
+      var sr = 0, frontHits = 0;
+      runs.forEach(function (x) {
+        var first = Number(x.cornerPositions[0]) / Number(x.fieldSize);
+        sr += first;
+        if (first <= 0.35) frontHits++;
+      });
+      return { start: sr / runs.length, runs: runs.length, frontShare: frontHits / runs.length };
+    }
+    var profiles = {};
     (detail.horses || []).forEach(function (h) {
       if (!h || h.scratched) return;
-      var runs = (h.recentRaces || []).filter(function (x) { return (x.cornerPositions || []).length && x.fieldSize > 1; }).slice(0, 5);
-      if (!runs.length) return;
-      var v = runs.reduce(function (a, x) { return a + (x.cornerPositions[0] - 1) / (x.fieldSize - 1); }, 0) / runs.length;
-      var n = Number(h.horseNumber);
-      if (fw.indexOf(n) >= 0) v = Math.min(v, 0.19);
-      st[n] = v;
+      var p = startProfile(h);
+      if (p) profiles[Number(h.horseNumber)] = p;
     });
-    if (!pace.text && Object.keys(st).length < 4) return null;
+
+    /* Stage positions from the engine's published packs. */
+    var stageKeys = ['start', 'turn3', 'turn4', 'straight'];
+    var stageNames = { start: 'スタート', turn3: '3角', turn4: '4角', straight: 'ラスト' };
+    var pos = {};
+    (Array.isArray(uf.paceStages) ? uf.paceStages : []).forEach(function (s) {
+      if (!s || !Array.isArray(s.pack)) return;
+      var m = {};
+      s.pack.forEach(function (c, i) { if (c && c.no != null) m[Number(c.no)] = i + 1; });
+      if (Object.keys(m).length) pos[s.key] = m;
+    });
+    var haveStages = stageKeys.every(function (k) {
+      return pos[k] && Object.keys(pos[k]).length >= 4;
+    });
+
+    if (!haveStages) {
+      /* Legacy fallback for payloads without the stage packs: the
+         pre-2026-12-03 one-line grouping by first-corner position. */
+      var st = {};
+      Object.keys(profiles).forEach(function (k) {
+        var n = Number(k);
+        var v = profiles[n].start;
+        if (fw.indexOf(n) >= 0) v = Math.min(v, 0.19);
+        st[n] = v;
+      });
+      if (!pace.text && Object.keys(st).length < 4) return null;
+      var lbox = el('section', 'tenkai');
+      lbox.appendChild(el('h3', 'tenkai-title', '展開予想'));
+      if (pace.text) lbox.appendChild(el('p', 'tenkai-text', String(pace.text)));
+      var groups = [['先行', 0, 0.2], ['好位', 0.2, 0.45], ['中団', 0.45, 0.7], ['後方', 0.7, 1.01]];
+      var line = groups.map(function (g) {
+        var ns = Object.keys(st).map(Number).filter(function (n) { return st[n] >= g[1] && st[n] < g[2]; })
+          .sort(function (a, b) { return st[a] - st[b]; });
+        return ns.length ? g[0] + ' ' + ns.join('・') : '';
+      }).filter(function (x) { return x; }).join('｜');
+      if (line) lbox.appendChild(el('p', 'tenkai-text', '隊列イメージ：' + line));
+      var lcond = detail.condition && detail.condition !== '不明' ? detail.condition : '';
+      var lwea = detail.weather && detail.weather !== '不明' ? detail.weather : '';
+      if (lcond || lwea) lbox.appendChild(el('p', 'tenkai-text', '馬場' + (lcond ? '：' + lcond : '') + (lwea ? '　天気：' + lwea : '')));
+      return lbox;
+    }
+
+    var field = Object.keys(pos.straight).length;
+    /* Style label for this race's expected formation, read off the
+       engine's own stage order (itself computed from each horse's
+       recorded corner positions): where the horse is expected to
+       settle at the start, with the run-home move separating
+       追い込み from 差し at the back of the field. */
+    var labels = {};
+    Object.keys(pos.start).forEach(function (k) {
+      var no = Number(k);
+      var r = pos.start[no] / field;
+      var gain = (pos.turn4[no] != null && pos.straight[no] != null)
+        ? pos.turn4[no] - pos.straight[no] : 0;
+      if (r <= 0.16) labels[no] = '逃げ';
+      else if (r <= 0.35) labels[no] = '先行';
+      else if (r >= 0.68 || (r >= 0.58 && gain >= 2)) labels[no] = '追い込み';
+      else labels[no] = '差し';
+    });
+    var scenNames = { slow: 'スロー', normal: 'ミドル', fast: 'ハイ' };
+    var scenProb = (pace.scenarioProbabilities && typeof pace.scenarioProbabilities === 'object')
+      ? pace.scenarioProbabilities : null;
+    var scenOrders = (pace.scenarioStraightOrders && typeof pace.scenarioStraightOrders === 'object')
+      ? pace.scenarioStraightOrders : {};
+    function scenOrderPos(key) {
+      var arr = scenOrders[key];
+      if (!Array.isArray(arr) || arr.length < 4) return null;
+      var m = {};
+      arr.forEach(function (no, i) { m[Number(no)] = i + 1; });
+      return m;
+    }
+    var canSwitch = ['slow', 'normal', 'fast'].every(function (k) { return !!scenOrderPos(k); });
+    var honsen = 'normal';
+    if (scenProb) {
+      var best = -1;
+      ['slow', 'normal', 'fast'].forEach(function (k) {
+        var v = Number(scenProb[k]);
+        if (isFinite(v) && v > best) { best = v; honsen = k; }
+      });
+    }
+    var state = { scen: canSwitch ? honsen : 'normal' };
+
+    function straightPos() {
+      if (state.scen !== 'normal') {
+        var m = scenOrderPos(state.scen);
+        if (m) return m;
+      }
+      return pos.straight;
+    }
+
+    function patternNote(no, sp) {
+      var label = labels[no];
+      var t4 = pos.turn4[no];
+      if (!label || sp == null) return '';
+      var top = Math.max(3, Math.round(field / 4));
+      if (label === '逃げ') return sp === 1 ? '逃げ切り' : (sp <= top ? '粘り込み' : '失速');
+      if (label === '先行') return sp <= top ? '押し切り圏内' : ((t4 != null && sp - t4 >= 4) ? '失速' : '粘る');
+      if (label === '差し') return sp <= top ? '差し届く' : ((t4 != null && t4 - sp >= 3) ? '浮上' : '差し届かず');
+      if (label === '追い込み') return sp <= top ? '追い込み届く' : ((t4 != null && t4 - sp >= 4) ? '大浮上' : '追い込み届かず');
+      return '';
+    }
+
+    function moveCell(td, cur, prev) {
+      if (cur == null) { td.appendChild(el('span', 'tk-none', '―')); return; }
+      td.appendChild(el('span', 'tk-num', String(cur)));
+      if (prev == null) return;
+      var d = prev - cur;
+      var cls = 'tk-mv flat', txt = '→';
+      if (d >= 3) { cls = 'tk-mv up2'; txt = '▲' + d; }
+      else if (d >= 1) { cls = 'tk-mv up'; txt = '▲' + d; }
+      else if (d <= -3) { cls = 'tk-mv down2'; txt = '▼' + (-d); }
+      else if (d <= -1) { cls = 'tk-mv down'; txt = '▼' + (-d); }
+      td.appendChild(el('span', cls, txt));
+    }
+
+    function buildTable(sp) {
+      var table = el('table', 'tenkai-table');
+      var thead = el('thead');
+      var htr = el('tr');
+      htr.appendChild(el('th', 'tk-horse', '馬'));
+      stageKeys.forEach(function (k) { htr.appendChild(el('th', 'tk-stage', stageNames[k])); });
+      thead.appendChild(htr);
+      table.appendChild(thead);
+      var tbody = el('tbody');
+      var order = Object.keys(pos.start).map(Number).sort(function (a, b) {
+        return pos.start[a] - pos.start[b];
+      });
+      Object.keys(names).map(Number).forEach(function (n) {
+        if (order.indexOf(n) < 0 && pos.straight[n] != null) order.push(n);
+      });
+      order.forEach(function (no) {
+        var tr = el('tr');
+        var td = el('td', 'tk-horse');
+        var head = el('div', 'tk-hname');
+        head.appendChild(el('span', 'tk-no', String(no)));
+        head.appendChild(el('span', 'tk-name', names[no] || ''));
+        if (marks[no]) head.appendChild(el('span', 'tk-mark', marks[no]));
+        td.appendChild(head);
+        var sub = el('div', 'tk-hsub');
+        if (labels[no]) sub.appendChild(el('span', 'tk-style st-' + ({ '逃げ': 'nige', '先行': 'senko', '差し': 'sashi', '追い込み': 'oikomi' }[labels[no]] || 'other'), labels[no]));
+        var note = patternNote(no, sp[no]);
+        if (note) sub.appendChild(el('span', 'tk-note', note));
+        td.appendChild(sub);
+        tr.appendChild(td);
+        var seq = [pos.start[no], pos.turn3[no], pos.turn4[no], sp[no]];
+        seq.forEach(function (cur, i) {
+          var cell = el('td', 'tk-pos');
+          moveCell(cell, cur != null ? cur : null, i ? seq[i - 1] : null);
+          tr.appendChild(cell);
+        });
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody);
+      return table;
+    }
+
+    function buildSummary(sp) {
+      var box = el('div', 'tenkai-summary');
+      var bullets = [];
+      if (canSwitch) {
+        if (state.scen === 'fast') bullets.push('ハイペース想定：先行勢は競り合って苦しく、差し・追い込みに流れが向く');
+        else if (state.scen === 'slow') bullets.push('スローペース想定：前が残りやすく、先行馬が有利');
+        else bullets.push('ミドル想定：隊列は落ち着いて、極端な有利不利は出にくい');
+      }
+      var front = Object.keys(pos.start).map(Number)
+        .filter(function (n) { return pos.start[n] <= 2 && labels[n]; })
+        .sort(function (a, b) { return pos.start[a] - pos.start[b]; });
+      front.forEach(function (n) {
+        var note = patternNote(n, sp[n]);
+        bullets.push(n + '番' + (names[n] ? ' ' + names[n] : '') +
+          '（' + labels[n] + '）：ラスト' + (sp[n] != null ? sp[n] + '番手' : '―') +
+          (note ? '（' + note + '）' : ''));
+      });
+      var gainers = Object.keys(pos.turn4).map(Number)
+        .filter(function (n) { return sp[n] != null && pos.turn4[n] - sp[n] >= 3; })
+        .sort(function (a, b) { return (pos.turn4[b] - sp[b]) - (pos.turn4[a] - sp[a]); })
+        .slice(0, 2);
+      gainers.forEach(function (n) {
+        bullets.push('浮上 ' + n + '番' + (names[n] ? ' ' + names[n] : '') +
+          '：4角' + pos.turn4[n] + '番手 → ラスト' + sp[n] + '番手');
+      });
+      bullets.slice(0, 4).forEach(function (b) {
+        box.appendChild(el('p', 'tenkai-text', '・' + b));
+      });
+      return box;
+    }
+
     var box = el('section', 'tenkai');
     box.appendChild(el('h3', 'tenkai-title', '展開予想'));
-    if (pace.text) box.appendChild(el('p', 'tenkai-text', String(pace.text)));
-    var groups = [['先行', 0, 0.2], ['好位', 0.2, 0.45], ['中団', 0.45, 0.7], ['後方', 0.7, 1.01]];
-    var line = groups.map(function (g) {
-      var ns = Object.keys(st).map(Number).filter(function (n) { return st[n] >= g[1] && st[n] < g[2]; })
-        .sort(function (a, b) { return st[a] - st[b]; });
-      return ns.length ? g[0] + ' ' + ns.join('・') : '';
-    }).filter(function (x) { return x; }).join('｜');
-    if (line) box.appendChild(el('p', 'tenkai-text', '隊列イメージ：' + line));
+    if (pace.paceLabel) box.appendChild(el('p', 'tenkai-text tenkai-pacelabel', String(pace.paceLabel)));
+
+    /* How the front is contested decides which scenario is live:
+       a lone front-runner points to slow, three or more to a
+       contested high pace. Grounded in the engine's own list. */
+    var covered = pace.observedPositionCoverage, active = pace.activeRunners;
+    if (fw.length >= 3) {
+      box.appendChild(el('p', 'tenkai-text', '先行候補は' + fw.length + '頭（' + fw.join('・') + '）：競り合えばハイペース寄り'));
+    } else if (fw.length === 2) {
+      box.appendChild(el('p', 'tenkai-text', '先行候補は2頭（' + fw.join('・') + '）：並び次第でペースが決まる'));
+    } else if (fw.length === 1) {
+      box.appendChild(el('p', 'tenkai-text', '先行候補は' + fw[0] + '番のみ：楽に先手が取れればスロー寄り'));
+    } else if (covered != null && active != null && Number(covered) >= Number(active)) {
+      box.appendChild(el('p', 'tenkai-text', '先行型は不在：スローペース濃厚'));
+    }
+    /* Start risk: a front candidate that reached the front group in
+       fewer than half of its last five runs may not get the lead. */
+    var risk = fw.filter(function (n) {
+      var p = profiles[n];
+      return p && p.runs >= 3 && p.frontShare < 0.5;
+    }).slice(0, 2);
+    risk.forEach(function (n) {
+      box.appendChild(el('p', 'tenkai-text', '注意：' + n + '番は近走で先手を取り切れない走りも目立つ（スタート不安定）'));
+    });
+
+    var dyn = el('div', 'tenkai-dyn');
+    var chipRow = null;
+    if (canSwitch) {
+      chipRow = el('div', 'tenkai-scn');
+      ['slow', 'normal', 'fast'].forEach(function (k) {
+        var label = scenNames[k];
+        if (scenProb && isFinite(Number(scenProb[k]))) {
+          label += ' ' + Math.round(Number(scenProb[k]) * 100) + '%';
+        }
+        var btn = el('button', 'scn-chip' + (k === state.scen ? ' active' : ''), label);
+        btn.type = 'button';
+        if (k === honsen) btn.appendChild(el('span', 'scn-honsen', '本線'));
+        btn.addEventListener('click', function () {
+          if (state.scen === k) return;
+          state.scen = k;
+          chipRow.querySelectorAll('.scn-chip').forEach(function (c) { c.classList.remove('active'); });
+          btn.classList.add('active');
+          refresh();
+        });
+        chipRow.appendChild(btn);
+      });
+      box.appendChild(chipRow);
+      var cap = 'スタート〜4角は各馬の脚質からの共通想定。ラストはペースシナリオで切り替わります';
+      if (pace.scenarioFrequencySample) {
+        cap += '（確率は同条件' + pace.scenarioFrequencySample + 'レースの実績）';
+      }
+      box.appendChild(el('p', 'tenkai-cap', cap));
+    } else if (scenProb) {
+      var probLine = ['slow', 'normal', 'fast'].map(function (k) {
+        return scenNames[k] + (isFinite(Number(scenProb[k])) ? ' ' + Math.round(Number(scenProb[k]) * 100) + '%' : '');
+      }).join('・');
+      box.appendChild(el('p', 'tenkai-text', 'ペース実績（同条件）：' + probLine +
+        (honsen ? '　本線は' + scenNames[honsen] : '')));
+    }
+    box.appendChild(dyn);
+    function refresh() {
+      var sp = straightPos();
+      dyn.textContent = '';
+      dyn.appendChild(buildTable(sp));
+      dyn.appendChild(buildSummary(sp));
+    }
+    refresh();
+
+    if (pace.text) box.appendChild(el('p', 'tenkai-text tenkai-engine', String(pace.text)));
     var cond = detail.condition && detail.condition !== '不明' ? detail.condition : '';
     var wea = detail.weather && detail.weather !== '不明' ? detail.weather : '';
     if (cond || wea) box.appendChild(el('p', 'tenkai-text', '馬場' + (cond ? '：' + cond : '') + (wea ? '　天気：' + wea : '')));

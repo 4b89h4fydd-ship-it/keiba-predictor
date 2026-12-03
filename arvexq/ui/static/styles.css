@@ -110,3 +110,34 @@ a.bet-chip:active{background:#ffe1cc}
 .tenkai { margin: 14px 0 70px; padding: 10px 12px; border-radius: 10px; background: rgba(46,125,50,.08); }
 .tenkai-title { margin: 0 0 6px; font-size: 15px; color: #2e7d32; }
 .tenkai-text { margin: 4px 0; font-size: 13px; line-height: 1.6; }
+.tenkai-pacelabel { font-weight: 700; }
+.tenkai-cap { margin: 2px 0 6px; font-size: 11px; color: #666; line-height: 1.5; }
+.tenkai-engine { font-size: 12px; color: #444; }
+.tenkai-scn { display: flex; gap: 6px; margin: 8px 0 4px; flex-wrap: wrap; }
+.scn-chip { flex: 1 1 0; min-width: 96px; padding: 7px 4px; border: 1px solid #2e7d32; border-radius: 999px; background: #fff; color: #2e7d32; font-size: 13px; font-weight: 700; }
+.scn-chip.active { background: #2e7d32; color: #fff; }
+.scn-honsen { margin-left: 5px; padding: 1px 5px; border-radius: 999px; background: #ffb300; color: #3e2723; font-size: 10px; font-weight: 700; }
+.tenkai-table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 13px; background: rgba(255,255,255,.65); }
+.tenkai-table th, .tenkai-table td { padding: 5px 3px; border-bottom: 1px solid rgba(46,125,50,.18); text-align: center; vertical-align: middle; }
+.tenkai-table th { font-size: 11px; color: #2e7d32; }
+.tenkai-table .tk-horse { text-align: left; }
+.tk-hname { display: flex; align-items: baseline; gap: 4px; white-space: nowrap; }
+.tk-no { font-weight: 700; }
+.tk-name { overflow: hidden; text-overflow: ellipsis; max-width: 9em; }
+.tk-mark { color: #c62828; font-weight: 700; }
+.tk-hsub { margin-top: 2px; display: flex; gap: 5px; align-items: center; }
+.tk-style { padding: 0 5px; border-radius: 4px; font-size: 10px; font-weight: 700; color: #fff; background: #78909c; white-space: nowrap; }
+.tk-style.st-nige { background: #c62828; }
+.tk-style.st-senko { background: #ef6c00; }
+.tk-style.st-sashi { background: #1565c0; }
+.tk-style.st-oikomi { background: #6a1b9a; }
+.tk-note { font-size: 11px; color: #555; white-space: nowrap; }
+.tk-num { font-weight: 700; font-size: 14px; }
+.tk-mv { margin-left: 3px; font-size: 10px; font-weight: 700; white-space: nowrap; }
+.tk-mv.up { color: #43a047; }
+.tk-mv.up2 { color: #1b5e20; font-size: 12px; }
+.tk-mv.down { color: #e57373; }
+.tk-mv.down2 { color: #c62828; font-size: 12px; }
+.tk-mv.flat { color: #9e9e9e; font-weight: 400; }
+.tk-none { color: #bbb; }
+.tenkai-summary { margin-top: 4px; }
