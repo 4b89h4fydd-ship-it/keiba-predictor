@@ -172,6 +172,19 @@ class RacePayloadTests(unittest.TestCase):
                 self.assertGreaterEqual(cell["lane"], -2)
                 self.assertLessEqual(cell["lane"], 2)
 
+    def test_scenario_straight_orders(self):
+        orders = self.unified["pace"]["scenarioStraightOrders"]
+        self.assertEqual(sorted(orders), ["fast", "normal", "slow"])
+        roster = {h["horseNumber"] for h in self.detail["horses"]}
+        straight = [c["no"] for c in self.unified["paceStages"][3]["pack"]]
+        # The normal scenario's run-home order is the published
+        # paceStages straight pack, so the two views cannot disagree.
+        self.assertEqual(orders["normal"], straight)
+        for order in orders.values():
+            self.assertTrue(order)
+            for number in order:
+                self.assertIn(number, roster)
+
     def test_recommended_bets_match_tickets(self):
         race = self.race
         forecast = forecast_race(race, beta=BETA)

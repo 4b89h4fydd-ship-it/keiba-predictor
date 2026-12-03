@@ -334,6 +334,20 @@ def _pace_block(race: RaceRecord, pace: PaceForecast,
     if scenario_frequency:
         text += _scenario_text(race, pace, scenario_frequency,
                                honmei_number)
+    # Per-scenario run-home (straight) orders from the pace engine:
+    # the early stages are style-based and shared, but who fades and
+    # who closes depends on the pace scenario, so the UI can switch
+    # the final stage between the slow / normal / fast runnings of
+    # the race instead of showing one fixed outcome. The normal
+    # scenario's order is the same one published in paceStages, so
+    # the two views cannot disagree.
+    scenario_orders = {}
+    for name in ("slow", "normal", "fast"):
+        scenario = pace.scenarios.get(name) or {}
+        stage_order = scenario.get("straight_order")
+        scenario_orders[name] = [
+            number for number, _ratio in stage_order.order
+        ] if stage_order is not None else []
     return {
         "status": "past-corner-evidence-uncalibrated",
         "likelyForwardNumbers": front,
@@ -347,6 +361,7 @@ def _pace_block(race: RaceRecord, pace: PaceForecast,
             {name: scenario_frequency[name]
              for name in ("slow", "normal", "fast")}
             if scenario_frequency else None),
+        "scenarioStraightOrders": scenario_orders,
         "scenarioFrequencyMeasured": bool(scenario_frequency),
         "scenarioFrequencySample": (
             scenario_frequency.get("sample") if scenario_frequency
