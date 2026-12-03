@@ -1039,7 +1039,7 @@
     };
     return {
       start: mean(starts), c3: mean(c3s), c4: mean(c4s), fin: mean(fins),
-      closing: mean(clos), leadRate: starts.length ? lead / starts.length : null,
+      closing: mean(clos), ledStartRate: starts.length ? lead / starts.length : null,
       basis: starts.length
     };
   }
@@ -1050,7 +1050,7 @@
      last third; anything else with evidence is 差し. */
   function tkStyle(p) {
     if (!p || p.start == null) return '不明';
-    if (p.leadRate != null && p.leadRate >= 0.5 && p.basis >= 2) return '逃げ';
+    if (p.ledStartRate != null && p.ledStartRate >= 0.5 && p.basis >= 2) return '逃げ';
     if (p.start <= TK_FRONT_RATIO) return '先行';
     if (p.start >= 0.65) return '追い込み';
     return '差し';
