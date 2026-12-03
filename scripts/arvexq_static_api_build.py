@@ -1228,13 +1228,39 @@ def build(model: DayModel, out_dir: Path, generated_at: str,
     complete = bool(races) and not missing
     changed = 0
 
+    # Day-listing shrink guard (2026-12-03 incident): official entries
+    # for a date stand up progressively, so an early full build can see
+    # only a fraction of the day (e.g. 2 of 36 races).  Replacing the
+    # published day listing with that partial build made downstream
+    # consumers (the morning compose) treat the partial day as the
+    # whole day.  The listing therefore never shrinks: when an existing
+    # day pack lists more races than the incoming build, the existing
+    # listing (and its index entry) is kept verbatim and the block is
+    # reported loudly.  Detail packs for the races the incoming build
+    # does carry are still refreshed below, and the existing races'
+    # detail packs stay on disk untouched.
+    day_path = out_dir / "day" / f"{model.date}.json"
+    existing_race_count = 0
+    if day_path.is_file():
+        try:
+            existing_day = json.loads(day_path.read_text(encoding="utf-8"))
+            existing_race_count = len(existing_day.get("races") or [])
+        except Exception:
+            existing_race_count = 0
+    shrink_blocked = existing_race_count > len(races)
+    if shrink_blocked:
+        print(f"STATIC_API_DAY_SHRINK_BLOCKED date={model.date} "
+              f"existing={existing_race_count} incoming={len(races)} "
+              f"— keeping the larger existing day listing")
+
     day_body = {
         "version": VERSION, "source": "static-json", "generatedAt": generated_at,
         "ok": True, "date": model.date, "races": races, "details": [],
         "raceCount": len(races), "detailCount": 0, "analysisCount": 0,
+        "venues": sorted({str(r.get("track")) for r in races if r.get("track")}),
         "missing": [], "complete": bool(races), "displayComplete": bool(races),
     }
-    if _write_if_changed(out_dir / "day" / f"{model.date}.json", day_body):
+    if not shrink_blocked and _write_if_changed(day_path, day_body):
         changed += 1
 
     details_sorted = [model.details[rid] for rid in detail_ids]
@@ -1283,10 +1309,14 @@ def build(model: DayModel, out_dir: Path, generated_at: str,
             pass
     index["version"] = VERSION
     index["generatedAt"] = generated_at
-    index["dates"][model.date] = {
-        "raceCount": len(races), "detailCount": len(details_sorted),
-        "generatedAt": generated_at, "raceIds": detail_ids,
-    }
+    # Under a blocked shrink the index entry must keep pointing at the
+    # larger existing listing, not at this build's smaller race set.
+    if not (shrink_blocked
+            and (index["dates"].get(model.date) or {}).get("raceCount", 0) > len(races)):
+        index["dates"][model.date] = {
+            "raceCount": len(races), "detailCount": len(details_sorted),
+            "generatedAt": generated_at, "raceIds": detail_ids,
+        }
     pruned = 0
     if prune_days is not None:
         from datetime import date as _date, timedelta
@@ -1314,6 +1344,7 @@ def build(model: DayModel, out_dir: Path, generated_at: str,
 
     return {"date": model.date, "races": len(races), "details": len(details_sorted),
             "missing": missing, "skippedBanei": model.skipped_banei,
+            "shrinkBlocked": shrink_blocked,
             "changedFiles": changed, "prunedFiles": pruned}
 
 
@@ -1388,6 +1419,7 @@ def main() -> int:
     print("STATIC_API_SAVED", result["date"], "races", result["races"],
           "details", result["details"], "missing", len(result["missing"]),
           "skipped_banei", result["skippedBanei"],
+          "shrink_blocked", result["shrinkBlocked"],
           "changed_files", result["changedFiles"],
           "pruned_files", result["prunedFiles"])
     return 0
