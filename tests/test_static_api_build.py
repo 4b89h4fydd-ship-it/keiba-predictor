@@ -141,5 +141,78 @@ class StaticApiBuildTests(unittest.TestCase):
             b.detect_model({"hello": "world"})
 
 
+PAYOUTS = [{"type": "単勝", "combination": "1", "amount": 250},
+           {"type": "複勝", "combination": "1", "amount": 110}]
+
+
+def final_result(order=(1, 2), payouts=None, source="NAR公式競走成績"):
+    return {"status": "確定",
+            "finishers": [{"horseNumber": n, "finish": i + 1}
+                          for i, n in enumerate(order)],
+            "payouts": list(payouts) if payouts else [],
+            "source": source}
+
+
+def detail_with_result(rid, result):
+    d = detail(rid)
+    d["result"] = result
+    return d
+
+
+def payload_with_result(rid, result):
+    return {"summaries": [summary(rid)],
+            "details": [detail_with_result(rid, result)],
+            "meta": {"sync_date": DATE}}
+
+
+class PayoutCarryOverTests(unittest.TestCase):
+    def test_payouts_carried_over_onto_payoutless_final_result(self):
+        with tempfile.TemporaryDirectory() as td:
+            build_to(payload_with_result(RID1, final_result(payouts=PAYOUTS)), td)
+            # A later facts-lane build carries the same final result
+            # (same finishers) but no payout table and no source.
+            incoming = final_result(payouts=[], source=None)
+            model = b.detect_model(payload_with_result(RID1, incoming))
+            healed = b.carry_over_payouts(model, Path(td))
+            self.assertEqual(healed, [RID1])
+            result = model.details[RID1]["result"]
+            self.assertEqual(result["payouts"], PAYOUTS)
+            self.assertEqual(result["source"], "NAR公式競走成績")
+            # And the graft survives the write: the rebuilt pack still
+            # shows the payouts.
+            b.build(model, Path(td), "2026-11-23T02:00:00+09:00")
+            body = json.loads((Path(td) / "race" / f"{RID1}.json").read_text())
+            self.assertEqual(body["detail"]["result"]["payouts"], PAYOUTS)
+
+    def test_payouts_not_grafted_when_finish_order_differs(self):
+        with tempfile.TemporaryDirectory() as td:
+            build_to(payload_with_result(RID1, final_result(payouts=PAYOUTS)), td)
+            # A corrected result (different winner) must not inherit
+            # the stale payout table.
+            model = b.detect_model(payload_with_result(
+                RID1, final_result(order=(2, 1), payouts=[], source=None)))
+            self.assertEqual(b.carry_over_payouts(model, Path(td)), [])
+            self.assertEqual(model.details[RID1]["result"]["payouts"], [])
+
+    def test_incoming_payouts_always_win(self):
+        with tempfile.TemporaryDirectory() as td:
+            build_to(payload_with_result(RID1, final_result(payouts=PAYOUTS)), td)
+            own = [{"type": "単勝", "combination": "1", "amount": 260}]
+            model = b.detect_model(payload_with_result(
+                RID1, final_result(payouts=own)))
+            self.assertEqual(b.carry_over_payouts(model, Path(td)), [])
+            self.assertEqual(model.details[RID1]["result"]["payouts"], own)
+
+    def test_no_graft_when_prior_result_not_final(self):
+        with tempfile.TemporaryDirectory() as td:
+            provisional = final_result(payouts=PAYOUTS)
+            provisional["status"] = "速報"
+            build_to(payload_with_result(RID1, provisional), td)
+            model = b.detect_model(payload_with_result(
+                RID1, final_result(payouts=[], source=None)))
+            self.assertEqual(b.carry_over_payouts(model, Path(td)), [])
+            self.assertEqual(model.details[RID1]["result"]["payouts"], [])
+
+
 if __name__ == "__main__":
     unittest.main()
