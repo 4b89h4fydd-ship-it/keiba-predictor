@@ -861,65 +861,46 @@
     });
   }
 
-  /* Triple-umantan: per leg the reviewed exactas plus, when live odds
-     exist, the model's top exactas whose market share (Harville from
-     the win odds) is below the model's — up to 3 per leg. */
-  function harvilleExacta(pr, a, b) {
-    var pa = pr[a] || 0, pb = pr[b] || 0, s2 = 0;
-    Object.keys(pr).forEach(function (k) { if (Number(k) !== Number(a)) s2 += Math.pow(pr[k] || 0, L2); });
-    return s2 > 0 ? pa * Math.pow(pb, L2) / s2 : 0;
-  }
+  /* Triple-umantan bets: the published plan itself — the
+     triple-umantan file's "selected" pairs, exactly what the X post
+     carries.  The app builds no plan of its own here (2026-12-03,
+     user order: the screen showed a self-built 12-point plan beside
+     the published 48-point one).  Pairs are grouped by their axis
+     (first) horse as "axis-second.second.second" (2026-12-03, user
+     order: one pair per line was hard to read); a reversed pair
+     forms its own group, and group / opponent order keeps the
+     plan's priority order.  The screen is the bets only: no
+     explanatory note, no value tags (same user order). */
   function renderTripleBets() {
     fetchJson(staticTripleUrl(todayJst())).then(function (body) {
       var races = body && Array.isArray(body.races) ? body.races : [];
       betShell('#/triple', '← トリプル馬単', 'トリプル馬単　買い目');
       if (races.length !== 3) { app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし')); return; }
-      Promise.all(races.map(function (r) { return loadMarket(r.raceId); })).then(function (markets) {
-        var points = 1, hit = 1;
-        var box = el('section', 'bets');
-        var list = el('ul', 'bets-list');
-        races.forEach(function (race, i) {
-          var mk = markets[i];
-          var pm = {};
-          (race.candidates || []).forEach(function (c) { pm[Number(c.number)] = Number(c.winProbability) || 0; });
-          var picks = [], seen = {};
-          function add(a, b, reviewed) {
-            var key = a + '-' + b;
-            if (seen[key] || a === b) return;
-            seen[key] = 1;
-            var p = harvilleExacta(pm, a, b), q = mk ? harvilleExacta(mk, a, b) : 0;
-            picks.push({ a: a, b: b, p: p, r: q > 0 ? p / q : null, reviewed: reviewed });
-          }
-          (race.selected || []).forEach(function (x) { add(Number(x.firstNumber), Number(x.secondNumber), true); });
-          if (mk) {
-            var tops = Object.keys(pm).map(Number).sort(function (x, y) { return pm[y] - pm[x]; }).slice(0, 5);
-            var extra = [];
-            tops.forEach(function (a) { tops.forEach(function (b) {
-              if (a === b) return;
-              var p = harvilleExacta(pm, a, b), q = harvilleExacta(mk, a, b);
-              if (p >= 0.03 && q > 0 && p / q >= 2) extra.push({ a: a, b: b, p: p });
-            }); });
-            extra.sort(function (x, y) { return y.p - x.p; });
-            extra.forEach(function (x) { if (picks.length < 3) add(x.a, x.b, false); });
-          }
-          points *= Math.max(1, picks.length);
-          hit *= picks.reduce(function (s, x) { return s + x.p; }, 0);
-          var li = el('li', 'bets-row');
-          li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目'));
-          var cells = el('span', 'bets-combos');
-          cells.appendChild(el('span', 'bets-leg', String(race.track || '') + String(race.raceNumber) + 'R'));
-          picks.forEach(function (x) {
-            var tag = x.r != null && x.r >= 2 ? ' 妙味' : '';
-            cells.appendChild(el('span', 'bets-combo' + (tag ? ' value' : ''), x.a + '-' + x.b + tag));
-          });
-          li.appendChild(cells);
-          list.appendChild(li);
+      var points = 1;
+      var box = el('section', 'bets');
+      var list = el('ul', 'bets-list');
+      races.forEach(function (race, i) {
+        var picks = Array.isArray(race.selected) ? race.selected : [];
+        points *= Math.max(1, picks.length);
+        var li = el('li', 'bets-row');
+        li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目'));
+        var cells = el('span', 'bets-combos');
+        cells.appendChild(el('span', 'bets-leg', String(race.track || '') + String(race.raceNumber) + 'R'));
+        var groups = [], byAxis = {};
+        picks.forEach(function (x) {
+          var a = Number(x.firstNumber);
+          if (!byAxis[a]) { byAxis[a] = { axis: a, seconds: [] }; groups.push(byAxis[a]); }
+          byAxis[a].seconds.push(Number(x.secondNumber));
         });
-        box.appendChild(list);
-        box.appendChild(el('p', 'bets-sum', '合計 ' + points + '点（' + (points * 100).toLocaleString('ja-JP') + '円）'));
-        box.appendChild(el('p', 'bets-note', '各レースで選んだ馬単に、発売後なら「勝つ見込みのわりに売れていない組み合わせ」を足しています。予想上の的中目安 ' + pct1(hit) + '（未検証の推定値です）'));
-        app.appendChild(box);
+        groups.forEach(function (g) {
+          cells.appendChild(el('span', 'bets-combo', g.axis + '-' + g.seconds.join('.')));
+        });
+        li.appendChild(cells);
+        list.appendChild(li);
       });
+      box.appendChild(list);
+      box.appendChild(el('p', 'bets-sum', '合計 ' + points + '点（' + (points * 100).toLocaleString('ja-JP') + '円）'));
+      app.appendChild(box);
     }).catch(function () {
       betShell('#/triple', '← トリプル馬単', 'トリプル馬単　買い目');
       app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし'));
