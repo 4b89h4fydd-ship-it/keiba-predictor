@@ -26,7 +26,14 @@ from arvexq.ingest.full_career import date_key, merge_career
 SOURCE = "netkeiba_verified_career"
 BASE = "https://db.netkeiba.com"
 _ID = re.compile(r"db\.netkeiba\.com/+horse/(\d{10})/")
-_NOT_STARTED = ("取", "除")          # 出走取消・競走除外: not a start
+_NOT_STARTED = ("取", "除", "不")    # 出走取消・競走除外・競走不成立: not a start
+# 「不」 is a voided race (the race itself never took place; its result
+# page carries no result table). netkeiba's own 通算成績 does not count
+# it either — verified live 2026-12-03 on two careers blocked by a
+# single such row (ノビシロ: 47 listed rows, 46 counted starts;
+# アンダーレ: 73 listed rows minus 3 取消 and 1 不 = 69 counted starts).
+# Classifying it "unknown" instead poisoned the whole listing, so no
+# start-count evidence was ever emitted for those horses.
 _NON_FINISH = ("中", "失")           # 競走中止・失格: a start without a placing
 
 
