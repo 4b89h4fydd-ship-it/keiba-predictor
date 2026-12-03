@@ -3258,15 +3258,59 @@ def track_from_code(race_id: str, circuit: str):
     return NAR_VENUES_KNOWN.get(code)
 
 
-class RateLimiter:
-    """スレッド間で共有する素朴な間隔制限（礼儀正しい範囲の
-    並列化用）。acquire のたびに次回開始時刻を interval ずつ
-    先へ送る。"""
+def _is_restriction_error(exc: BaseException) -> bool:
+    """netkeiba 側の制限・認証系の失敗かどうか。
 
-    def __init__(self, interval: float):
+    ペーシングの減速判断にだけ使う。fetch_full の理由文のうち
+    403/429・会員ゲート・セッション切れを制限シグナルとし、
+    404 や通常の通信失敗は含めない。"""
+    text = str(exc)
+    return ("HTTP 403" in text or "HTTP 429" in text
+            or "PREMIUM_ACCESS_DENIED" in text
+            or "SESSION_EXPIRED" in text)
+
+
+class RateLimiter:
+    """スレッド間で共有する間隔制限（礼儀正しい範囲の並列化用）。
+
+    acquire のたびに次回開始時刻を interval ずつ先へ送る。
+    interval は固定ではなく、取得結果に応じて適応させる
+    （AIMD 方式）：
+    - 成功が success_window 回連続したら interval を少し
+      縮める（min_interval が下限）。開始直後は従来どおり
+      0.35 秒で、速くなるのは実績が積み上がってから。
+    - 制限シグナル（403/429・会員ゲート・セッション切れ）を
+      受けたら interval を倍にして即座に減速する。通常の
+      失敗でも少し広げる。
+    - 制限シグナルが restriction_lock_threshold 回に達したら
+      その実行の間は減速を固定する（interval を
+      restriction_lock_floor 未満にしない）。制限を受け続ける
+      状態で加速側に倒れないための安全弁。
+    間隔の変更はすべてログに残す。"""
+
+    def __init__(self, interval: float, *,
+                 min_interval: float = 0.15,
+                 max_interval: float = 1.4,
+                 success_window: int = 40,
+                 decrease_factor: float = 0.9,
+                 failure_factor: float = 1.25,
+                 restriction_factor: float = 2.0,
+                 restriction_lock_threshold: int = 6,
+                 restriction_lock_floor: float = 1.0):
         self.interval = interval
+        self.min_interval = min_interval
+        self.max_interval = max_interval
+        self.success_window = success_window
+        self.decrease_factor = decrease_factor
+        self.failure_factor = failure_factor
+        self.restriction_factor = restriction_factor
+        self.restriction_lock_threshold = restriction_lock_threshold
+        self.restriction_lock_floor = restriction_lock_floor
         self._lock = threading.Lock()
         self._next = 0.0
+        self._streak = 0
+        self._restrictions = 0
+        self._locked = False
 
     def acquire(self) -> None:
         if self.interval <= 0:
@@ -3277,6 +3321,53 @@ class RateLimiter:
             self._next = max(now, self._next) + self.interval
         if wait:
             time.sleep(wait)
+
+    def _set_interval(self, new_interval: float, reason: str) -> None:
+        """interval の変更（呼び出し側でロック取得済み）。
+        実際に変わったときだけログに残す。"""
+        new_interval = max(self.min_interval,
+                           min(self.max_interval, new_interval))
+        if self._locked:
+            new_interval = max(new_interval,
+                               self.restriction_lock_floor)
+        if abs(new_interval - self.interval) > 1e-9:
+            log(f"rate limiter: interval "
+                f"{self.interval:.2f}s -> {new_interval:.2f}s "
+                f"({reason})")
+            self.interval = new_interval
+
+    def report_success(self) -> None:
+        """取得成功の報告。成功が続く間だけ少しずつ加速する。"""
+        with self._lock:
+            self._streak += 1
+            if self._streak >= self.success_window:
+                self._streak = 0
+                if not self._locked:
+                    self._set_interval(
+                        self.interval * self.decrease_factor,
+                        f"success streak {self.success_window}")
+
+    def report_failure(self, *, restriction: bool = False) -> None:
+        """取得失敗の報告。制限シグナルでは強く減速する。"""
+        with self._lock:
+            self._streak = 0
+            if restriction:
+                self._restrictions += 1
+                self._set_interval(
+                    self.interval * self.restriction_factor,
+                    f"restriction signal x{self._restrictions}")
+                if (not self._locked
+                        and self._restrictions
+                        >= self.restriction_lock_threshold):
+                    self._locked = True
+                    self._set_interval(
+                        max(self.interval,
+                            self.restriction_lock_floor),
+                        "restriction lock for this run")
+            else:
+                self._set_interval(
+                    self.interval * self.failure_factor,
+                    "fetch failure")
 
 
 # ディスクキャッシュのうち、結果由来のものは「いつの対象日
@@ -4141,17 +4232,29 @@ class DayCollector:
             session = local.session
             url = DB_URLS[kind].format(id=hid)
             result = None
+            fetched = False
+            last_error: CollectError | None = None
             for _attempt in range(2):
                 self.rate_limiter.acquire()
                 try:
                     html = fetch(session, url, min_bytes=100)
-                except CollectError:
+                except CollectError as exc:
+                    last_error = exc
                     continue
+                fetched = True
                 try:
                     result = parser(html)
                 except Exception:  # noqa: BLE001 - 失敗として合流
                     result = None
                 break
+            # ペーシングの適応はジョブ単位の最終結果で判断する
+            # （リトライ中の失敗では減速しない）。パース失敗は
+            # 取得自体は成功しているので減速理由にしない。
+            if fetched:
+                self.rate_limiter.report_success()
+            elif last_error is not None:
+                self.rate_limiter.report_failure(
+                    restriction=_is_restriction_error(last_error))
             return job, result
 
         done = 0
@@ -4163,7 +4266,8 @@ class DayCollector:
                 if result is not None:
                     done += 1
         log(f"prefetch: {len(pending)} db pages "
-            f"({done} ok, workers={self.workers})")
+            f"({done} ok, workers={self.workers}, "
+            f"interval={self.rate_limiter.interval:.2f}s)")
 
     def _horse_runs(self, hid: str):
         """馬の全過去走（対象日より前、当日分は除く）。
@@ -5101,8 +5205,10 @@ def main() -> int:
     parser.add_argument("--threshold", type=float, default=0.90)
     parser.add_argument("--no-gate", action="store_true",
                         help="充足率ゲートで exit 1 にしない")
-    parser.add_argument("--workers", type=int, default=3,
-                        help="馬ページ並列取得の同時数（既定3）")
+    parser.add_argument("--workers", type=int, default=6,
+                        help="馬ページ並列取得の同時数（既定6）。"
+                             "実際の要求間隔は適応型レート制限が"
+                             "上限を管理する")
     parser.add_argument("--horse-cache-dir",
                         help="馬ページの永続キャッシュ置き場"
                              "（既定 <out-root>/_horse_cache）")
