@@ -98,10 +98,20 @@ def races_for(date: str, circuit: str) -> dict:
         if "◎" not in marks or "確定" not in str(res.get("status", "")) or not res.get("finishers"):
             continue
         fin = {int(f["horseNumber"]): f.get("finish") for f in res["finishers"] if f.get("horseNumber") is not None}
+        # Horses the result accounts for as non-finishers （取消・
+        # 除外・中止）: a marked horse with no placing gets its
+        # reason printed next to the mark instead of a finish badge,
+        # so the cell never reads as a plain miss.
+        nonfin = {}
+        for nf in res.get("nonFinishers") or []:
+            if isinstance(nf, dict) and nf.get("horseNumber") is not None:
+                label = str(nf.get("finishLabel") or nf.get("status") or "")
+                if label:
+                    nonfin[int(nf["horseNumber"])] = label
         top = [str(f["horseNumber"]) for f in sorted(res["finishers"], key=lambda f: f.get("finish") or 99)[:3]]
         by_venue.setdefault(d.get("track"), []).append({
             "no": int(d.get("raceNumber") or 0), "start": d.get("startTime") or "",
-            "marks": marks, "fin": fin, "top": "-".join(top),
+            "marks": marks, "fin": fin, "nonfin": nonfin, "top": "-".join(top),
             "bets": bool(d.get("recommendedBets")), "hit": _payout_hit(res, d.get("recommendedBets")),
         })
     for v in by_venue.values():
@@ -182,6 +192,11 @@ def render(date: str, by_venue: dict, path: str, picks: bool = False) -> None:
                             rad = 8 * S
                             dr.ellipse([bx, cy - rad, bx + 2 * rad, cy + rad], fill=BADGE[place])
                             dr.text((bx + rad, cy), str(place), font=f_badge, fill="white", anchor="mm")
+                        else:
+                            note = (r.get("nonfin") or {}).get(num)
+                            if note:
+                                bx = tx + dr.textlength(label, font=f_cell) + 4 * S
+                                dr.text((bx, cy), note, font=f_badge, fill=MUTED, anchor="lm")
                 elif name == "レース":
                     dr.text((tx, cy), r.get("name", ""), font=f_cell, fill=INK, anchor="lm")
                 elif name == "結果1-2-3着":
