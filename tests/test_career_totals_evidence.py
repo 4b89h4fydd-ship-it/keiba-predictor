@@ -72,6 +72,27 @@ class ParserTests(unittest.TestCase):
     def test_missing_table_is_not_evidence(self):
         self.assertIsNone(nk.parse_listing("<p>no table</p>"))
 
+    def test_voided_race_row_is_not_a_start(self):
+        # 「不」 is a voided race (競走不成立 — the race never took
+        # place and its result page has no result table). netkeiba's
+        # own 通算成績 excludes it, so the listing reconciles only
+        # when the row is classified not-a-start. Live-verified
+        # 2026-12-03 on the two careers this blocked: ノビシロ
+        # (47 listed rows / 46 counted starts) and アンダーレ
+        # (73 rows minus three 取消 and one 不 / 69 counted starts).
+        rows = [("2026/09/01", "3"), ("2026/08/01", "不"),
+                ("2026/07/01", "5")]
+        listing = nk.parse_listing(listing_html(rows))
+        self.assertEqual([r["kind"] for r in listing],
+                         ["finished", "not-started", "finished"])
+        stats = nk.build_stats(listing, 2, "2026-10-10", "2022100001")
+        self.assertIsNotNone(stats)
+        self.assertEqual(stats["starts"], 2)
+        self.assertEqual(stats["startDates"], ["2026-07-01", "2026-09-01"])
+        # Counting the voided row as a start must NOT reconcile.
+        self.assertIsNone(nk.build_stats(listing, 3, "2026-10-10",
+                                         "2022100001"))
+
 
 def fake_site(candidates, pages):
     def get(url):
@@ -109,6 +130,21 @@ class FetchTests(unittest.TestCase):
     def test_known_run_absent_from_source_is_not_evidence(self):
         get = fake_site(horse_page("2022100001"), {"2022100001": (listing_html(ROWS), top_html(4))})
         self.assertEqual(nk.fetch_verified_career(get, {"name": "テスト", "recentRaces": [run(5, 5)]}, RACE), {})
+
+    def test_voided_race_in_listing_still_yields_evidence(self):
+        # A career containing one voided race (「不」) must still
+        # produce evidence: before the fix the row classified as
+        # "unknown" and voided the whole listing (the ノビシロ /
+        # アンダーレ pattern behind 'reported-starts-unknown').
+        rows = [("2026/09/01", "3"), ("2026/08/01", "不"),
+                ("2026/07/01", "5")]
+        get = fake_site(horse_page("2022100001"),
+                        {"2022100001": (listing_html(rows), top_html(2))})
+        out = nk.fetch_verified_career(
+            get, {"name": "テスト", "recentRaces": [run(9, 1)]}, RACE)
+        self.assertEqual(out["careerStartEvidence"]["starts"], 2)
+        self.assertEqual(out["careerStartEvidence"]["startDates"],
+                         ["2026-07-01", "2026-09-01"])
 
 
 def registry_with(runs, stats=None, *, evidence_error=False, second_stats=None):
