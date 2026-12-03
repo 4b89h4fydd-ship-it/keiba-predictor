@@ -1,0 +1,62 @@
+name: arvexq-ensemble-shadow
+
+# Ensemble shadow ledger (2026-12-04, user order). Every night, after
+# the day's results are in, scripts/arvexq_ensemble_shadow.py scores
+# the settled NAR dates not yet in the ledger: production
+# oddsfree-nar-v2 (recomputed walk-forward on the production training
+# set, exactly as in the 2026-12-03 method comparison) versus the
+# all-method ensemble and the top-4 ensemble, on identical records.
+# Appends rewrite/data/ensemble_shadow/rows.jsonl and rebuilds
+# summary.json. Shadow only: production marks, probabilities, packs
+# and every other lane are never touched, and a failure here fails
+# only this workflow.
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 00:32 JST, after result ingest and the bet shadow (23:47 JST).
+    - cron: "32 15 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-ensemble-shadow
+  cancel-in-progress: false
+
+jobs:
+  shadow:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install -q "numpy>=1.26" "scipy>=1.11" "scikit-learn>=1.7,<2" "lightgbm>=4.3,<5"
+          python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Update ensemble shadow ledger and commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git checkout -q -B ensemble-shadow origin/main
+            python scripts/arvexq_ensemble_shadow.py --max-dates 7
+            git add rewrite/data/ensemble_shadow
+            if git diff --cached --quiet; then
+              echo "ENSEMBLE_SHADOW_UNCHANGED"
+              exit 0
+            fi
+            git commit -q -m "data: ensemble shadow ledger"
+            if git push -q origin HEAD:main; then
+              echo "ENSEMBLE_SHADOW_PUBLISHED"
+              exit 0
+            fi
+            echo "::warning::push race (attempt $attempt); retrying on latest main"
+            sleep $((attempt * 5))
+          done
+          echo "::error::ensemble shadow ledger could not be pushed"
+          exit 1
