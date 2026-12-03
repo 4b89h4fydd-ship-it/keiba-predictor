@@ -951,9 +951,12 @@
 
   /* 展開予想 (2026-12-03 rework, user order): four-stage formation
      (スタート -> 3コーナー -> 4コーナー -> ラスト) for each pace
-     pattern, behind the flow the user asked for: 展開 tag ->
-     「各展開確率表示」 button -> pattern probabilities -> the chosen
-     pattern's formation. The formation model is the engine's own
+     pattern. The 展開 tag shows the pattern probabilities and the
+     most likely pattern's formation straight away: the user asked
+     for exactly the expanded view without pressing a button first
+     (2026-12-03 follow-up), so the 「各展開確率表示」 toggle is
+     gone and the panel is rendered open. The formation model is
+     the engine's own
      pace model (rewrite/analysis/pace.py) re-derived here from each
      runner's recorded corner positions in allPastRuns -- the same
      evidence and the same formulas; it was verified to reproduce
@@ -1168,11 +1171,7 @@
     if (pcts) {
       current = ['slow', 'normal', 'fast'].slice().sort(function (a, b) { return pcts[b] - pcts[a]; })[0];
     }
-    var btn = el('button', 'tk-prob-btn', '各展開確率表示');
-    btn.type = 'button';
     var panel = el('div', 'tk-panel');
-    panel.style.display = 'none';
-    box.appendChild(btn);
     box.appendChild(panel);
 
     function drawPanel() {
@@ -1212,12 +1211,7 @@
           '過去走にコーナー通過順の記録がない馬（' + model.unknown.join('・') + '番）は位置づけなし'));
       }
     }
-    btn.addEventListener('click', function () {
-      var open = panel.style.display !== 'none';
-      panel.style.display = open ? 'none' : '';
-      btn.textContent = open ? '各展開確率表示' : '各展開確率を閉じる';
-      if (!open && !panel.hasChildNodes()) drawPanel();
-    });
+    drawPanel();
     return box;
   }
 
