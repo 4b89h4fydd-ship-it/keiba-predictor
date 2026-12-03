@@ -28,8 +28,9 @@ name: ARVEXQ Full Prefetch
   schedule:
     # Early discovery plus periodic refreshes while JRA/NAR cards/results change.
     # JST: 05:30 discovery / 06:30 first morning freeze / 07:30 / 08:30 / 11:30 / 12:30 / 14:30 / 16:30 / 18:30 / 20:30
+    - cron: "30 19 * * *"
     - cron: "30 20 * * *"
-    - cron: "30 21 * * *"
+    - cron: "0 21 * * *"
     - cron: "30 22 * * *"
     - cron: "30 23 * * *"
     - cron: "30 2 * * *"
