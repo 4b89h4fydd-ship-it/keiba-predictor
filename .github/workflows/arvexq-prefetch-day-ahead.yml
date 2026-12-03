@@ -88,9 +88,10 @@ jobs:
           TOMORROW=$(TZ=Asia/Tokyo date -d tomorrow +%F)
           PACK="arvexq/ui/static/api-static/day/$TOMORROW.json"
           COUNT=$(jq '.races // [] | length' "$PACK" 2>/dev/null || echo 0)
-          echo "DAY_AHEAD_DISPATCH_CHECK date=$TOMORROW existing=$COUNT"
-          if [ "${COUNT:-0}" -gt 0 ]; then
-            echo "Tomorrow's listing is already collected; nothing to dispatch."
+          COMPLETE=$(jq -r '(.venues // []) as $venues | (.races // []) as $races | if ($venues | length) == 0 then false else all($venues[]; . as $v | ([$races[] | select(.track == $v) | .raceNumber] | sort) as $nums | (($nums | length) >= 8 and $nums == [range(1; ($nums | length) + 1)])) end' "$PACK" 2>/dev/null || echo false)
+          echo "DAY_AHEAD_DISPATCH_CHECK date=$TOMORROW existing=$COUNT complete=$COMPLETE"
+          if [ "$COMPLETE" = "true" ]; then
+            echo "Tomorrow's listing is complete (every venue has 8+ races numbered from 1 with no gaps); nothing to dispatch."
             exit 0
           fi
           # Throttle: at most one dispatched prefetch per 25 minutes,
