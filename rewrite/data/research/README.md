@@ -1,0 +1,86 @@
+# research データ
+
+検証・研究専用の蓄積データ。**予想エンジン（oddsfree）はこの配下を一切使わない。**
+目的は「数か月後に、オッズへ1つずつ足して効くかを同じ方法で検証できる」形で、
+後から遡って集められない情報を今日から残すこと。
+
+## odds_bands/ — 発走前オッズ・スナップショット（2026-12-04開始）
+
+`odds_bands/<YYYY-MM-DD>.jsonl`、1行 = 1レース × 1バンドのスナップショット。
+収集は `.github/workflows/arvexq-research-capture.yml` の odds-bands ジョブ
+（開催時間帯に約2分間隔でポーリングし、バンド窓に入ったレースを1回だけ記録）。
+
+バンド窓（発走までの残り分 m）:
+
+| band | 窓 |
+|---|---|
+| 30 | 20 < m ≦ 35 |
+| 10 | 7 < m ≦ 13 |
+| 5 | 3.5 < m ≦ 7 |
+| 2 | 0 < m ≦ 3.5 |
+
+フィールド:
+
+- `race`: レースID（例 `nar-2026-12-04-園田-01`）、`date` / `circuit`（中央/地方）/ `track` / `raceNumber`
+- `netkeibaRaceId`: netkeiba の race_id（判明している場合）
+- `band` / `targetMins`: バンド（30/10/5/2）
+- `minsToOff`: 取得時点の実際の残り分（バンドとのズレはここで分かる）
+- `postTime`: 発走時刻（HH:MM）、`capturedAt`: 取得時刻（JST, ISO 8601）
+- `source`: オッズの出所（`NAR公式` = keiba.go.jp / `netkeiba実オッズ`）
+- `sourcePublishedAt`: 出所側の発表時刻（取れた場合）
+- `win`: {馬番: 単勝オッズ}、`popularity`: {馬番: 人気順位}
+- `place`: {馬番: [下限, 上限]} 複勝オッズ（取れた場合のみ、それ以外は null）
+- `scratched`: 出走取消・除外の馬番
+
+取得元は本番ライブオッズと同じ検証済みフェッチャ（`workers/live_odds.mjs`）。
+GitHub Actions のスケジュール間引き・ジョブ上限の都合で、バンドを取りこぼす
+レースがありうる（特に発走が密集する時間帯と 2 分バンド）。欠けは
+「その (race, band) の行が無い」ことで判別できる。
+
+なお `odds_history/`（2026-12-02 に作られた発走70分以内の連続スナップショット
+形式）は稼働実績がなく空。連続パスの研究が必要になったら odds_bands の
+バンド間差分で代替する想定。
+
+## training/ — 調教評価（2026-12-04開始）
+
+`training/<YYYY-MM-DD>.jsonl`、1行 = 1頭。
+日次収集済みの新聞材料（`rewrite/data/nk_forward/<日>/newspaper.json`）から抽出。
+
+- `race`: netkeiba race_id、`circuit`: `jra` / `nar`
+- `horseNo` / `name`
+- `chokyo`: 短評＋評価の連結文字列（例 `好調子B`）。地方は新聞に調教表が
+  無いため構造的に null（カバー率自体も研究対象なので全頭分を記録する）
+- `evaluation`: 末尾の評価文字（A〜E）のみを切り出したもの
+
+## training_oikiri/ — 追い切り表の生データ（2026-12-04開始）
+
+`training_oikiri/<YYYY-MM-DD>.jsonl`、1行 = 1頭（中央のみ）。
+収集済み材料では短評＋評価しか残らず、追い切りの時計は捨てられていたため、
+新聞ページの調教表（OikiriTable）をそのまま保存する。
+
+- `race` / `horseNo`
+- `header`: 表の見出しセルの配列（列の意味はここから復元する）
+- `rows`: その馬の全行のセル文字列の配列（直前・中間の追い切りが複数行）
+
+地方の新聞ページには調教表が無いので、地方開催のみの日は空ファイルになる。
+
+## equipment/ — 馬具（2026-12-04開始）
+
+`equipment/<YYYY-MM-DD>.jsonl`、1行 = 1頭。出馬表（netkeiba）から取得。
+同日に `<YYYY-MM-DD>.diag.json`（見出し・検出パターンの発火数などの診断）も保存。
+
+- `race`: netkeiba race_id、`circuit`、`horseNo` / `name`
+- `blinker`: ブリンカー着用の検出有無（true = 検出、false = 出馬表は読めたが検出なし）
+- `menko`: メンコの検出有無
+- `markers`: 発火した検出パターンの一覧（`blinker-column` / `class-blink` /
+  `title-blinker` / `b-icon` / `text-blinker` など）
+
+初ブリンカーの判定は、この蓄積と過去走の馬具を突き合わせて後から行う
+（取得時点では断定しない）。
+
+## その他の既存データ
+
+- `results/`: レース結果のアーカイブ（2025-01-01〜）
+- `backfill/nar/`: 地方の学習用に整えた日次データ（現行エンジンの学習材料）
+- `market_rows.jsonl`: 過去オッズ（市場行）
+- `leaderboard.json` / `leaderboard.md`: 方式比較の記録
