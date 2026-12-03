@@ -26,7 +26,9 @@ Covered:
     popularity-band calibration run in order, every stage
     vector is recorded, and the calibration is the only
     post-blend stage (the retired guard is not in the
-    path);
+    path) — except on the NAR circuit, where the market
+    cap (2026-12-02 engine repair) runs after the
+    calibration as the final recorded "capped" stage;
   * the calibration runs in the measured direction — it
     raises the market favourite's probability and lowers
     a 6th-favourite-or-lower runner's, relative to the
@@ -467,6 +469,13 @@ def test_nar_circuit_runs_the_winning_configuration():
     # zero coverage and do not fire — and strengthens the
     # mixture to w=2.0. The full entry's start percentiles
     # are 0.1..0.8, so L = 2 runners are at <= 0.25.
+    # The 2026-12-02 engine repair adds the market cap as
+    # the final NAR stage after the calibration: it is
+    # recorded as the "capped" stage and the issued final
+    # vector is the post-cap vector (with this fixture's
+    # odds no runner exceeds 3.0x its market probability,
+    # so the cap binds on zero runners and the capped
+    # vector equals the calibrated one).
     final, info = apply_nk_foundation(
         _forecast("nar-2026-11-28-高知-12"), _full_entry(),
         ODDS)
@@ -490,8 +499,12 @@ def test_nar_circuit_runs_the_winning_configuration():
     assert info["scenarioMix"]["leaders"] == 2
     assert set(info["stages"]) == {"nkBase", "corrected",
                                    "scenario", "blended",
-                                   "calibrated", "final"}
-    assert info["stages"]["final"] == info["stages"]["calibrated"]
+                                   "calibrated", "capped",
+                                   "final"}
+    assert info["marketCap"]["applied"] is True
+    assert info["marketCap"]["ratio"] == 3.0
+    assert info["marketCap"]["capped"] == 0
+    assert info["stages"]["final"] == info["stages"]["capped"]
     assert info["calibration"]["biases"] == \
         list(POPULARITY_BAND_BIASES_NAR)
     # The constants themselves are the measurement's
