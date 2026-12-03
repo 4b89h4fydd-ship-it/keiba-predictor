@@ -156,6 +156,86 @@ class CareerTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(audit["unobservedMinimum"],10)
         self.assertEqual(audit["status"],"incomplete")
         self.assertFalse(audit["complete"])
+    async def test_scratched_entry_is_not_a_start_in_audit(self):
+        # Regression (2026-12-03 Sonoda 7R): a NAR-CSV row for an entry
+        # that never started (marginText 出走取消, finish 0) sat next to
+        # the horse's five real starts; the audit counted it as a sixth
+        # observed run, reported count-mismatch, and the race shipped
+        # without a forecast.
+        starts=[run(9,x) for x in (1,7,12,18,24)]
+        scratch=run(8,15,finish=0)
+        scratch.update({"marginText":"出走取消","source":"NAR公式CSV",
+                        "timeSeconds":None,"cornerPositions":[None,None]})
+        horse={"allPastRuns":starts+[scratch],
+               "careerStartEvidence":{"starts":5,"asOfRaceDate":"2026-10-10",
+                   "startDates":[r["date"] for r in starts],
+                   "sourceTotalStarts":5,"listedStarts":5}}
+        audit=audit_career(horse,"2026-10-10",1000,["test"])
+        self.assertTrue(audit["complete"])
+        self.assertEqual(audit["status"],"reported-starts-covered")
+        self.assertEqual(audit["observedRuns"],5)
+        self.assertEqual(audit["unexpectedDates"],[])
+        self.assertEqual(audit["nonStartDates"],["2026-08-15"])
+
+    async def test_unexplained_extra_start_still_mismatch(self):
+        # Only explicitly marked scratches are excused: an extra real
+        # start the count source does not report must still fail.
+        starts=[run(9,x) for x in (1,7,12,18,24)]
+        extra=run(8,15,finish=3)
+        horse={"allPastRuns":starts+[extra],
+               "careerStartEvidence":{"starts":5,"asOfRaceDate":"2026-10-10",
+                   "startDates":[r["date"] for r in starts],
+                   "sourceTotalStarts":5,"listedStarts":5}}
+        audit=audit_career(horse,"2026-10-10",1000,["test"])
+        self.assertFalse(audit["complete"])
+        self.assertEqual(audit["status"],"count-mismatch")
+        self.assertEqual(audit["unexpectedDates"],["2026-08-15"])
+        self.assertEqual(audit["nonStartDates"],[])
+
+    async def test_called_off_race_entry_is_not_a_start_in_audit(self):
+        # A race called off before it ran （競走取止め） is not a start
+        # either (2026-12-01 Mizusawa/Kanazawa disabled races).
+        starts=[run(9,x) for x in (1,7,12,18,24)]
+        called_off=run(8,15,finish=0)
+        called_off.update({"marginText":"競走取止め","source":"NAR公式CSV",
+                           "timeSeconds":None,"cornerPositions":[]})
+        horse={"allPastRuns":starts+[called_off],
+               "careerStartEvidence":{"starts":5,"asOfRaceDate":"2026-10-10",
+                   "startDates":[r["date"] for r in starts],
+                   "sourceTotalStarts":5,"listedStarts":5}}
+        audit=audit_career(horse,"2026-10-10",1000,["test"])
+        self.assertTrue(audit["complete"])
+        self.assertEqual(audit["observedRuns"],5)
+        self.assertEqual(audit["nonStartDates"],["2026-08-15"])
+
+    async def test_scratch_row_does_not_block_race_readiness(self):
+        from arvexq.prediction.career_readiness import assess_career_readiness
+        def verified_horse(no, start_dates, extra_rows=()):
+            rows=[{"date":d,"track":"大井","raceNumber":2,"title":"race",
+                   "distance":1200,"surface":"ダート","condition":"良",
+                   "finish":3,"fieldSize":12,"cornerPositions":[2,2,2],
+                   "jockey":"騎手A","carriedWeight":56,"class":"C1"}
+                  for d in start_dates]+list(extra_rows)
+            h={"horseNumber":no,"name":f"馬{no}","allPastRuns":rows,
+               "careerStartEvidence":{"starts":len(start_dates),
+                   "asOfRaceDate":"2026-10-10","startDates":list(start_dates),
+                   "sourceTotalStarts":len(start_dates),
+                   "listedStarts":len(start_dates)}}
+            h["_careerHistoryAudit"]=audit_career(h,"2026-10-10",1000,["test"])
+            return h
+        scratch={"date":"2026-08-15","track":"門別","raceNumber":5,
+                 "title":"race","distance":1200,"surface":"ダート",
+                 "condition":"良","finish":0,"fieldSize":9,
+                 "cornerPositions":[None,None],"marginText":"出走取消",
+                 "source":"NAR公式CSV","timeSeconds":None}
+        dates=["2026-09-01","2026-09-07","2026-09-12","2026-09-18","2026-09-24"]
+        detail={"date":"2026-10-10","circuit":"地方","horses":[
+            verified_horse(1,dates,[scratch]),
+            verified_horse(2,["2026-09-03"])]}
+        result=assess_career_readiness(detail)
+        self.assertTrue(result["ready"],result)
+        self.assertEqual(result["blockedHorses"],[])
+
     async def test_older_success_changes_career_not_recent(self):
         recent=[run(9,25,8),run(9,20,7),run(9,15,9),run(9,10,8),run(9,5,8)]
         old=[run(6,day,1) for day in (1,5,10,15,20)]
