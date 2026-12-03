@@ -781,101 +781,47 @@
     }).catch(function () { return null; });
   }
 
-  /* WIN5 (redesigned 2026-12-01 from the published WIN5 record: the
-     1st favourite wins only 25-33% of legs, and a ticket the
-     favourites carry pays little). Each horse's "value" is the model
-     win probability over the market's (from live odds). A leg starts
-     from its best-value horse among those the model gives >= 8%; more
-     horses are added one at a time where the model hit chance rises
-     most per extra point, among horses with value >= 1 (not
-     over-bet) and model >= 5%, within WIN5_POINT_CAP points. No return
-     estimate is shown: the model is overconfident on its top picks, so
-     model/market ratios overstate value. Without live odds the plan
-     falls back to model probability only. The cap is 50 points =
-     5,000 yen at 100 yen a point (raised from 48 on 2026-12-03, user
-     order "もうちょい買い目ふやしていいよ。5000円以内"). */
-  var WIN5_POINT_CAP = 50;
-  function win5Plan(races, markets) {
-    var legs = races.map(function (race, i) {
-      var mk = markets[i];
-      var pool = [], seen = {};
-      var marks = {};
-      var h = win5Honsen(race);
-      if (h) marks[Number(h.number)] = h.mark || '◎';
-      (race.selected || []).forEach(function (x) { if (x.mark) marks[Number(x.number)] = x.mark; });
-      (race.candidates || []).forEach(function (c) {
-        var n = Number(c.number);
-        if (seen[n]) return; seen[n] = 1;
-        var p = Number(c.winProbability) || 0;
-        var q = mk ? (mk[n] || 0) : 0;
-        pool.push({ number: n, name: String(c.name || ''), mark: marks[n] || '', p: p, q: q, r: q > 0 ? p / q : null });
-      });
-      var start;
-      if (mk) {
-        var cands = pool.filter(function (x) { return x.p >= 0.08 && x.r != null; });
-        cands.sort(function (a, b) { return b.r - a.r; });
-        start = cands[0];
-      }
-      if (!start) start = pool.slice().sort(function (a, b) { return b.p - a.p; })[0];
-      var rest = pool.filter(function (x) {
-        return x !== start && x.p >= 0.05 && (!mk || (x.r != null && x.r >= 1));
-      }).sort(function (a, b) { return b.p - a.p; });
-      return { race: race, chosen: start ? [start] : [], rest: rest };
-    });
-    var points = function () { return legs.reduce(function (n, l) { return n * Math.max(1, l.chosen.length); }, 1); };
-    var sumP = function (arr) { return arr.reduce(function (s, x) { return s + x.p; }, 0); };
-    for (;;) {
-      var best = null, bestRatio = 0;
-      legs.forEach(function (l) {
-        if (!l.rest.length) return;
-        var k = l.chosen.length;
-        if (points() / k * (k + 1) > WIN5_POINT_CAP) return;
-        var a = sumP(l.chosen), b = a + l.rest[0].p;
-        if (!(a > 0)) return;
-        var ratio = Math.log(b / a) / Math.log((k + 1) / k);
-        if (ratio > bestRatio) { bestRatio = ratio; best = l; }
-      });
-      if (!best) break;
-      best.chosen.push(best.rest.shift());
-    }
-    var hit = legs.reduce(function (h, l) { return h * sumP(l.chosen); }, 1);
-    var withOdds = markets.every(function (m) { return !!m; });
-    return { legs: legs, points: points(), hit: hit, withOdds: withOdds };
-  }
-
+  /* WIN5 bets: the published plan itself — the win5 file's
+     "plan", built by scripts/arvexq_build_jushoshiki.py from the
+     candidate pools (model win probabilities only), exactly what
+     the X post carries.  The app builds no plan of its own here
+     (2026-12-03, user order: the screen used to rebuild the plan
+     with live market figures folded in, so it could disagree with
+     the X post).  The screen is the bets only, in the form the
+     user specified the same day: per leg a WIN number and the race
+     name, the picked numbers dotted on one line, then each number
+     with the reason it was picked (the reasons are written into
+     the plan by the builder, from the published figures only). */
   function renderWin5Bets() {
     fetchJson(staticWin5Url(todayJst())).then(function (body) {
       var races = body && Array.isArray(body.races) ? body.races : [];
+      var plan = body && body.plan && Array.isArray(body.plan.legs) ? body.plan : null;
       betShell('#/win5', '← WIN5', 'WIN5　買い目');
-      if (races.length !== 5) { app.appendChild(el('p', 'jushoshiki-none', 'WIN5：本日対象なし')); return; }
-      Promise.all(races.map(function (r) { return loadMarket(r.raceId); })).then(function (markets) {
-        var plan = win5Plan(races, markets);
-        var box = el('section', 'bets');
-        var list = el('ul', 'bets-list');
-        plan.legs.forEach(function (l, i) {
-          var li = el('li', 'bets-row');
-          li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目'));
-          var cells = el('span', 'bets-combos');
-          cells.appendChild(el('span', 'bets-leg', String(l.race.track || '') + String(l.race.raceNumber) + 'R'));
-          l.chosen.forEach(function (x) {
-            var fav = l.chosen.concat(l.rest).every(function (y) { return !(y.q > x.q); });
-            var tag = x.r != null && x.r >= 1.5 && !fav ? ' 妙味' : '';
-            /* Bets are horse numbers only (2026-12-03, user order
-               "12-6とかの表示にして馬名いらんわー"); names live on
-               the WIN5 list page and in the reasons. */
-            cells.appendChild(el('span', 'bets-combo' + (tag ? ' value' : ''), String(x.number) + tag));
-          });
-          li.appendChild(cells);
-          list.appendChild(li);
+      if (races.length !== 5 || !plan || plan.legs.length !== 5) {
+        app.appendChild(el('p', 'jushoshiki-none', 'WIN5：本日対象なし'));
+        return;
+      }
+      var byId = {};
+      races.forEach(function (r) { byId[String(r.raceId)] = r; });
+      var box = el('section', 'bets');
+      plan.legs.forEach(function (leg, i) {
+        var race = byId[String(leg.raceId)] || {};
+        var picks = Array.isArray(leg.picks) ? leg.picks : [];
+        var sub = String(race.track || '') + String(race.raceNumber) + 'R';
+        var head = 'WIN' + (i + 1) + '　' + (race.title ? String(race.title) + '（' + sub + '）' : sub);
+        box.appendChild(el('h3', 'bets-title', head));
+        var nums = el('p', null);
+        nums.appendChild(el('span', 'bets-combo',
+          picks.map(function (p) { return String(p.number); }).join('.')));
+        box.appendChild(nums);
+        picks.forEach(function (p) {
+          box.appendChild(el('div', 'pick-main', String(p.number)));
+          if (p.reason) box.appendChild(el('div', 'jushoshiki-reason', String(p.reason)));
         });
-        box.appendChild(list);
-        box.appendChild(el('p', 'bets-sum', '合計 ' + plan.points + '点（' + (plan.points * 100).toLocaleString('ja-JP') + '円）'));
-        var note = plan.withOdds
-          ? '勝つ見込みのわりに売れていない馬を軸に、売れすぎてる馬は外して' + WIN5_POINT_CAP + '点以内で組んでいます。「妙味」は予想の勝率が倍率から読める勝率の1.5倍以上ある、一番売れている馬以外の馬です。予想上の的中目安 ' + pct1(plan.hit) + '（未検証の推定値です）'
-          : '倍率がまだ出ていないため、勝つ見込みの高い順で暫定的に組んでいます（予想上の的中目安 ' + pct1(plan.hit) + '、未検証）。発売が始まると、売れ方との差を見て組み直します。';
-        box.appendChild(el('p', 'bets-note', note));
-        app.appendChild(box);
       });
+      box.appendChild(el('p', 'bets-sum',
+        '合計 ' + plan.points + '点（' + (plan.points * 100).toLocaleString('ja-JP') + '円）'));
+      app.appendChild(box);
     }).catch(function () {
       betShell('#/win5', '← WIN5', 'WIN5　買い目');
       app.appendChild(el('p', 'jushoshiki-none', 'WIN5：本日対象なし'));
