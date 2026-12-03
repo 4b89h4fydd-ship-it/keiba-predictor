@@ -1117,7 +1117,14 @@
      (pace.scenarioProbabilities -- historical results under the
      same course conditions), shown with their sample size and
      scope. When the engine has no measured frequency, the panel
-     says so instead of inventing numbers. */
+     says so instead of inventing numbers.
+     Follow-up (2026-12-03, user report: horses keep dropping out
+     of the table): runners without corner evidence now get their
+     own table row marked 「位置づけなし」 (number and name, no
+     invented style or verdict) instead of only a footnote, and
+     null corner entries are dropped before indexing exactly as
+     the engine's normalize does, so a past run from an aborted
+     race no longer places its horse at the front. */
   var TK_FRONT_RATIO = 0.35;
   var TK_STAGES = ['start', 'turn3', 'turn4', 'straight'];
   var TK_SCENARIOS = [
@@ -1131,7 +1138,13 @@
     var starts = [], c3s = [], c4s = [], fins = [], clos = [], lead = 0;
     runs.forEach(function (x) {
       if (!x) return;
-      var f = x.fieldSize, fin = x.finish, cp = x.cornerPositions || [];
+      var f = x.fieldSize, fin = x.finish;
+      /* Corner entries can be null (an aborted race records
+         [null, null, null]); the engine's normalize drops
+         non-integer entries before indexing, so mirror that here.
+         Reading a null as position 0 would place a horse with no
+         evidence at the front (2026-11-30 Oi 2R, horse 9). */
+      var cp = (x.cornerPositions || []).filter(function (v) { return typeof v === 'number'; });
       if (!(f > 1)) return;
       if (cp.length) {
         starts.push(cp[0] / f);
@@ -1190,9 +1203,11 @@
 
   function tkModel(detail) {
     var profs = {};
+    var names = {};
     (detail.horses || []).forEach(function (h) {
       if (!h || h.scratched) return;
       profs[Number(h.horseNumber)] = tkProfile(h);
+      names[Number(h.horseNumber)] = h.name || '';
     });
     var known = Object.keys(profs).map(Number).filter(function (n) { return profs[n].start != null; });
     var front = known.filter(function (n) { return profs[n].start <= TK_FRONT_RATIO; });
@@ -1209,7 +1224,7 @@
     var styles = {};
     Object.keys(profs).forEach(function (n) { styles[n] = tkStyle(profs[n]); });
     return {
-      profs: profs, front: front, pressure: pressure, orders: orders, styles: styles,
+      profs: profs, names: names, front: front, pressure: pressure, orders: orders, styles: styles,
       unknown: Object.keys(profs).map(Number).filter(function (n) { return profs[n].start == null; })
     };
   }
@@ -1302,6 +1317,21 @@
       tr.appendChild(el('td', 'tk-verdict', tkVerdict(model.styles[n], pos.straight[n])));
       tbody.appendChild(tr);
     });
+    /* Runners without corner evidence are not placed, but they
+       still belong to the field: one row each, number and name,
+       marked 「位置づけなし」 with no style and no verdict
+       (2026-12-03 user report: horses missing from the table). */
+    (model.unknown || []).forEach(function (n) {
+      var tr = el('tr');
+      tr.appendChild(el('td', 'tk-no',
+        String(n) + (model.names && model.names[n] ? ' ' + model.names[n] : '')));
+      tr.appendChild(el('td', 'tk-style', '位置づけなし'));
+      TK_STAGES.forEach(function () {
+        tr.appendChild(el('td', 'tk-pos', '－'));
+      });
+      tr.appendChild(el('td', 'tk-verdict', ''));
+      tbody.appendChild(tr);
+    });
     table.appendChild(tbody);
     return table;
   }
@@ -1357,10 +1387,6 @@
       panel.appendChild(tkStageTable(model, current));
       panel.appendChild(el('p', 'tk-note',
         '数字は各時点の想定順位。矢印は前の時点からの動き（⇈大きく前進／↑前進／→変わらず／↓後退／⇊大きく後退）'));
-      if (model.unknown.length) {
-        panel.appendChild(el('p', 'tk-note',
-          '過去走にコーナー通過順の記録がない馬（' + model.unknown.join('・') + '番）は位置づけなし'));
-      }
     }
     drawPanel();
     return box;
