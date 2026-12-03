@@ -113,6 +113,17 @@ is written on every build, with an explicit zero count on clean
 days.  The build itself never fails on a residual: issuance
 continues, but the abnormality is immediately visible.
 
+Career readiness refresh: the history carry-over restores a horse's
+full runs and audit, but the ``careerReadiness`` summary on the
+incoming detail was computed from the thin view the lane had at the
+time.  ``refresh_career_readiness`` therefore re-runs the analyze
+stage's own ``attach_career_readiness`` on every assembled detail
+at the same final point, so the summary always describes the
+histories actually in the pack (2026-12-01 Oi 8R / Kanazawa 6R:
+7 horses whose audit was complete while readiness stayed blocked).
+The recompute reads only the stored evidence and invents nothing;
+a horse whose evidence is genuinely incomplete stays blocked.
+
 With ``--merge-existing`` the input model is overlaid on the packs
 already in ``--out-dir`` for the same date instead of replacing them.
 Delta payloads (the realtime sync lane's ``live-payload.json`` carries
@@ -662,9 +673,10 @@ def carry_over_career_history(model: DayModel, out_dir: Path) -> list[str]:
     past-run key the longer list wins, and the audit that observed
     more runs wins; an incoming value that is already at least as
     rich is never replaced.  The derived ``careerReadiness`` summary
-    is deliberately left to the next analyze/publish cycle, which
-    recomputes it from the restored histories.  Returns the healed
-    race ids.
+    is re-derived from the restored histories by
+    ``refresh_career_readiness`` at the end of the assembly (it is
+    not recomputed here: this guard only restores facts).  Returns
+    the healed race ids.
     """
     if not DATE_RE.match(model.date or ""):
         return []
@@ -714,6 +726,65 @@ def carry_over_career_history(model: DayModel, out_dir: Path) -> list[str]:
         print("STATIC_API_CAREER_CARRYOVER", model.date,
               len(healed), sorted(healed))
     return healed
+
+
+def refresh_career_readiness(model: DayModel) -> list[str]:
+    """Re-derive the ``careerReadiness`` summary from the assembled detail.
+
+    主因C (2026-12-01 大井8R・金沢6R): ``carry_over_career_history``
+    restores a horse's full past-run lists and its
+    ``_careerHistoryAudit`` from the race's own existing pack, but the
+    derived ``careerReadiness`` summary on the incoming detail was
+    computed from the thin five-run view the lane had at the time —
+    and was left to "the next analyze/publish cycle", which never
+    recomputes it before the pack is published.  The published pack
+    therefore carried a complete audit next to a stale blocked
+    summary: the 7 horses of 2026-12-01 (大井8R #1/#7/#8, 金沢6R
+    #3/#4/#9/#10) had audits complete with reported == observed,
+    while readiness still blocked them at observed=5.
+
+    This runs at the same final point as the evidence heal, after
+    every carry-over and after the margin completion inside the
+    heal (which can itself change the stored runs): it re-runs the
+    prefetch analyze stage's own ``attach_career_readiness`` on
+    every assembled detail, so the summary always describes the
+    histories actually in the pack.  The recompute reads only the
+    stored evidence (runs + audit) — it invents nothing, and a horse
+    whose evidence is genuinely incomplete (true no-history, audit
+    mismatch, unverified acquisition) stays blocked exactly as
+    before.  Never raises: an unimportable readiness module or a
+    per-race failure is logged and the detail keeps its incoming
+    summary.  Returns the race ids whose summary changed.
+    """
+    try:
+        root = Path(__file__).resolve().parent.parent
+        if str(root) not in sys.path:
+            sys.path.insert(0, str(root))
+        from arvexq.prediction.career_readiness import (
+            attach_career_readiness,
+        )
+    except Exception as exc:
+        print("STATIC_API_CAREER_READINESS_REFRESH_UNAVAILABLE", repr(exc))
+        return []
+    refreshed: list[str] = []
+    for rid, detail in model.details.items():
+        if not isinstance(detail, dict):
+            continue
+        before = json.dumps(detail.get("careerReadiness"), sort_keys=True,
+                            ensure_ascii=False, default=str)
+        try:
+            attach_career_readiness(detail)
+        except Exception as exc:
+            print("STATIC_API_CAREER_READINESS_REFRESH_WARN", rid, repr(exc))
+            continue
+        after = json.dumps(detail.get("careerReadiness"), sort_keys=True,
+                           ensure_ascii=False, default=str)
+        if after != before:
+            refreshed.append(rid)
+    if refreshed:
+        print("STATIC_API_CAREER_READINESS_REFRESHED", model.date,
+              len(refreshed), sorted(refreshed))
+    return refreshed
 
 
 def carry_over_day_statuses(model: DayModel, out_dir: Path) -> list[str]:
@@ -1488,6 +1559,14 @@ def main() -> int:
         # any horse that still ends up evidence-empty instead of
         # letting the day publish silently unevaluated.
         heal_missing_research_evidence(model, Path(args.out_dir))
+        # Same point, same reason, for the career summary: the history
+        # carry-over above restores full histories (and their audits)
+        # into details whose readiness summary was computed from the
+        # thin five-run view, so re-derive the summary from the
+        # assembled detail before the packs are written (主因C,
+        # 2026-12-01 大井8R・金沢6R: 7 horses whose audit was
+        # complete while readiness stayed blocked at observed=5).
+        refresh_career_readiness(model)
     except Exception as e:  # fail soft: keep the last good packs deployed
         print(f"STATIC_API_INPUT_FAILED {e!r}")
         return 2
