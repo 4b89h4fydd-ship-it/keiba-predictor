@@ -140,6 +140,9 @@ def _parse_page(html: str, diag: dict, host_kind: str):
         while row_tag is not None and getattr(row_tag, "name", None) != "tr":
             row_tag = row_tag.parent
         out[int(number)] = _detect(row_tag, header_blinker_idx, texts)
+        samples = diag.setdefault("sampleRows", [])
+        if len(samples) < 3 and row_tag is not None:
+            samples.append(str(row_tag)[:1500])
     return out
 
 
