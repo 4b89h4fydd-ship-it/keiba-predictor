@@ -559,12 +559,14 @@
   }
 
 
-  /* おすすめ買い目 (2026-12-01): the pack's recommendedBets under the
-     racecard. Each kind on one row with its combinations (single-horse
-     kinds show the mark and name). Once the result carries payouts, a
-     combination that paid is flagged with its payout. The reason text
-     the publisher stamps (the verified return, not a promise) is shown
-     once under the list. */
+  /* おすすめ買い目 (2026-12-01): the pack's recommendedBets on the
+     race's bets page. Each kind's combinations are grouped by their
+     axis horse (2026-12-03, user order: the regular bets get the
+     triple-umantan grouping), one group per row with the kind's
+     reason — the publisher's own text, the verified return, not a
+     promise — under each group. Single-horse kinds show the mark
+     and name. Once the result carries payouts, a group line that
+     paid is flagged with its payout. */
   function payoutFor(detail, kind, combo) {
     var res = detail.result || {};
     var pays = Array.isArray(res.payouts) ? res.payouts : [];
@@ -578,6 +580,78 @@
       if (got.join('-') === want.join('-')) return Number(pays[i].amount) || 0;
     }
     return 0;
+  }
+
+  /* Group one kind's combinations by their axis horse (2026-12-03,
+     user order).  Ordered kinds group by the first horse, and a
+     reversed combination forms its own group ("11-3.5.13", then
+     "3-11").  Unordered kinds group by the horse the combinations
+     share most — the plan's axis — with every combination shown
+     axis-first.  Three-horse kinds group by the first horse, one
+     line per second horse ("4→1-2.7").  Single-horse combinations
+     keep their mark + number + name line and always form a group
+     of their own.  Returns [{ lines: [{ text, combos }] }]; the
+     combinations themselves — and so the points and the money —
+     are untouched, only the layout changes. */
+  function betGroups(kind, combos, marks, names) {
+    var ordered = kind === '馬単' || kind === '3連単';
+    var parsed = combos.map(function (c) { return c.map(Number); });
+    if (parsed.some(function (nums) { return nums.length > 3; })) {
+      return parsed.map(function (nums) {
+        return { lines: [{ text: nums.join(ordered ? '→' : '-'), combos: [nums] }] };
+      });
+    }
+    var axis = null;
+    if (!ordered && parsed.length && parsed[0].length > 1) {
+      var freq = {};
+      parsed.forEach(function (nums) { nums.forEach(function (n) { freq[n] = (freq[n] || 0) + 1; }); });
+      axis = parsed[0][0];
+      Object.keys(freq).forEach(function (n) { if (freq[n] > freq[axis]) axis = Number(n); });
+    }
+    var groups = [], byKey = {};
+    function slot(key, head) {
+      if (!byKey[key]) {
+        byKey[key] = { head: head, partners: [], pairCombos: [], subs: [], subByKey: {}, singles: [] };
+        groups.push(byKey[key]);
+      }
+      return byKey[key];
+    }
+    parsed.forEach(function (nums) {
+      if (nums.length === 1) {
+        slot('s' + nums[0], nums[0]).singles.push({
+          text: (marks[nums[0]] || '') + nums[0] + ' ' + (names[nums[0]] || ''), combos: [nums]
+        });
+        return;
+      }
+      if (!ordered && axis != null && nums[0] !== axis && nums.indexOf(axis) >= 0)
+        nums = [axis].concat(nums.filter(function (n) { return n !== axis; }));
+      var group = slot('h' + nums[0], nums[0]);
+      if (nums.length === 2) {
+        if (group.partners.indexOf(nums[1]) < 0) group.partners.push(nums[1]);
+        group.pairCombos.push(nums);
+      } else {
+        var key = String(nums[1]);
+        if (!group.subByKey[key]) {
+          group.subByKey[key] = { second: nums[1], thirds: [], combos: [] };
+          group.subs.push(group.subByKey[key]);
+        }
+        var sub = group.subByKey[key];
+        if (sub.thirds.indexOf(nums[2]) < 0) sub.thirds.push(nums[2]);
+        sub.combos.push(nums);
+      }
+    });
+    return groups.map(function (g) {
+      var lines = g.singles.slice();
+      if (g.partners.length) lines.push({ text: g.head + '-' + g.partners.join('.'), combos: g.pairCombos });
+      g.subs.forEach(function (sub) {
+        lines.push({
+          text: ordered ? g.head + '→' + sub.second + '-' + sub.thirds.join('.')
+                        : g.head + '-' + sub.second + '-' + sub.thirds.join('.'),
+          combos: sub.combos
+        });
+      });
+      return { lines: lines };
+    });
   }
 
   function renderBets(detail) {
@@ -594,28 +668,32 @@
     bets.forEach(function (b) {
       var combos = Array.isArray(b.combos) ? b.combos : [];
       if (!combos.length) return;
-      var li = el('li', 'bets-row');
-      li.appendChild(el('span', 'bets-kind', b.kind));
-      var cells = el('span', 'bets-combos');
-      combos.forEach(function (c) {
-        var nums = c.map(Number);
-        var text = nums.length === 1
-          ? (marks[nums[0]] || '') + nums[0] + ' ' + (names[nums[0]] || '')
-          : nums.join(b.kind === '馬単' || b.kind === '3連単' ? '→' : '-');
-        var pay = settled ? payoutFor(detail, b.kind, nums) : 0;
-        total += 100; back += pay;
-        var chip = el('span', 'bets-combo' + (pay ? ' hit' : ''), text + (pay ? ' 的中 ' + pay + '円' : ''));
-        cells.appendChild(chip);
+      betGroups(b.kind, combos, marks, names).forEach(function (g, gi) {
+        var li = el('li', 'bets-row');
+        li.appendChild(el('span', 'bets-kind', gi === 0 ? b.kind : ''));
+        var cells = el('span', 'bets-combos');
+        g.lines.forEach(function (ln) {
+          var pay = 0;
+          ln.combos.forEach(function (nums) {
+            var p = settled ? payoutFor(detail, b.kind, nums) : 0;
+            total += 100; back += p; pay += p;
+          });
+          cells.appendChild(el('span', 'bets-combo' + (pay ? ' hit' : ''),
+            ln.text + (pay ? ' 的中 ' + pay + '円' : '')));
+        });
+        li.appendChild(cells);
+        list.appendChild(li);
+        if (b.reason) {
+          var note = el('li', 'bets-group-note');
+          note.appendChild(el('p', 'bets-note', b.reason));
+          list.appendChild(note);
+        }
       });
-      li.appendChild(cells);
-      list.appendChild(li);
     });
     box.appendChild(list);
     var sum = '合計 ' + (total / 100) + '点（100円ずつで' + total.toLocaleString('ja-JP') + '円）';
     if (settled) sum += '　払戻 ' + back.toLocaleString('ja-JP') + '円';
     box.appendChild(el('p', 'bets-sum', sum));
-    var reason = bets[0] && bets[0].reason;
-    if (reason && bets.every(function (b) { return b.reason === reason; })) box.appendChild(el('p', 'bets-note', reason));
     return box;
   }
 
