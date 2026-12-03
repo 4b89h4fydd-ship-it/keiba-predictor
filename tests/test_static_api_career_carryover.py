@@ -141,3 +141,172 @@ class CareerCarryoverTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+AUDIT_VERSION = "arvexq-career-coverage-v1"
+READINESS_VERSION = "arvexq-career-readiness-v1"
+
+
+def some_dates(n):
+    from datetime import date as _date, timedelta
+    start = _date(2026, 1, 5)
+    return [(start + timedelta(days=25 * i)).isoformat() for i in range(n)]
+
+
+def full_runs(dates):
+    return [{"date": d, "finish": 2, "fieldSize": 10} for d in dates]
+
+
+def full_audit(dates):
+    return {"version": AUDIT_VERSION, "requestedAtRaceDate": DATE,
+            "reportedStarts": len(dates), "observedRuns": len(dates),
+            "complete": True, "failedProviders": []}
+
+
+def full_evidence(dates):
+    return {"asOfRaceDate": DATE, "startDates": sorted(dates)}
+
+
+def full_horse(no, name, dates):
+    return {"horseNumber": no, "name": name,
+            "allPastRuns": full_runs(dates),
+            "recentRaces": full_runs(dates[:5]),
+            "_careerHistoryAudit": full_audit(dates),
+            "careerStartEvidence": full_evidence(dates)}
+
+
+def rich_detail_with_evidence(rid, dates_by_horse):
+    horses = [full_horse(no, name, dates)
+              for no, (name, dates) in enumerate(dates_by_horse, start=1)]
+    return {"id": rid, "date": DATE, "track": "名古屋", "raceNumber": 3,
+            "horses": horses, "preparedMeta": {"diagnosisReady": True}}
+
+
+def stale_blocked_readiness(blocked, complete=0):
+    return {"version": READINESS_VERSION, "ready": False,
+            "status": "fetching", "activeHorses": 2,
+            "completeHorses": complete, "debutClassNoStarts": 0,
+            "blockedHorses": blocked}
+
+
+def thin_detail_with_stale_readiness(rid, dates_by_horse):
+    """A daytime refresh payload detail: five recent runs per horse
+    plus the readiness summary computed from that thin view."""
+    horses = []
+    blocked = []
+    for no, (name, dates) in enumerate(dates_by_horse, start=1):
+        thin = dates[:5]
+        horses.append({"horseNumber": no, "name": name,
+                       "allPastRuns": full_runs(thin),
+                       "recentRaces": full_runs(thin),
+                       "_careerHistoryAudit": {"observedRuns": len(thin),
+                                               "reportedStarts": len(dates)}})
+        blocked.append({"horseNumber": no, "name": name,
+                        "state": "partially-acquired",
+                        "reason": "fewer-runs-than-reported-starts",
+                        "reportedStarts": len(dates),
+                        "observedRuns": len(thin)})
+    return {"id": rid, "date": DATE, "track": "名古屋", "raceNumber": 3,
+            "horses": horses, "preparedMeta": {"diagnosisReady": True},
+            "careerReadiness": stale_blocked_readiness(blocked)}
+
+
+class CareerReadinessRefreshTest(unittest.TestCase):
+    """主因C: restored history must re-derive the readiness summary.
+
+    Regression for 2026-12-01 大井8R・金沢6R: the packs carried a
+    complete audit (reported == observed) next to a stale blocked
+    ``careerReadiness`` computed from the thin five-run view
+    (observed=5).  ``carry_over_career_history`` alone restores the
+    facts; ``refresh_career_readiness`` must re-derive the summary
+    from the assembled detail before the pack is written.
+    """
+
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.out = Path(self._tmp.name) / "packs"
+
+    def tearDown(self):
+        self._tmp.cleanup()
+
+    def _seed_existing(self, details):
+        model = b.model_from_sync_payload(sync_payload(details))
+        b.build(model, self.out, "2026-11-27T07:00:00+09:00")
+
+    def test_stale_blocked_readiness_is_rederived_after_carryover(self):
+        dates1, dates2 = some_dates(12), some_dates(7)
+        pairs = [("甲", dates1), ("乙", dates2)]
+        self._seed_existing([rich_detail_with_evidence(RID1, pairs)])
+        incoming = b.model_from_sync_payload(
+            sync_payload([thin_detail_with_stale_readiness(RID1, pairs)]))
+        healed = b.carry_over_career_history(incoming, self.out)
+        self.assertEqual(healed, [RID1])
+        refreshed = b.refresh_career_readiness(incoming)
+        self.assertEqual(refreshed, [RID1])
+        detail = incoming.details[RID1]
+        readiness = detail["careerReadiness"]
+        self.assertTrue(readiness["ready"])
+        self.assertEqual(readiness["completeHorses"], 2)
+        self.assertEqual(readiness["blockedHorses"], [])
+        self.assertTrue(detail["preparedMeta"]["careerReady"])
+        b.build(incoming, self.out, "2026-11-27T12:00:00+09:00")
+        published = read_pack(self.out, RID1)
+        self.assertTrue(published["careerReadiness"]["ready"])
+        self.assertEqual(published["careerReadiness"]["completeHorses"], 2)
+
+    def test_genuinely_unverified_horse_stays_blocked(self):
+        # 主因B guard: a horse with no runs and an audit that cannot
+        # report its starts must stay blocked after the refresh,
+        # while its fully-evidenced stablemate is unblocked.
+        dates = some_dates(6)
+        no_history_audit = {"version": AUDIT_VERSION,
+                            "requestedAtRaceDate": DATE,
+                            "reportedStarts": None, "observedRuns": 0,
+                            "complete": False, "failedProviders": []}
+        detail = {"id": RID1, "date": DATE, "track": "名古屋",
+                  "raceNumber": 3, "title": "3歳以上 C2",
+                  "horses": [full_horse(1, "甲", dates),
+                             {"horseNumber": 2, "name": "乙",
+                              "_careerHistoryAudit": no_history_audit}],
+                  "preparedMeta": {"diagnosisReady": True},
+                  "careerReadiness": stale_blocked_readiness([
+                      {"horseNumber": 1, "name": "甲",
+                       "state": "partially-acquired",
+                       "reason": "fewer-runs-than-reported-starts",
+                       "reportedStarts": 6, "observedRuns": 5},
+                      {"horseNumber": 2, "name": "乙",
+                       "state": "acquisition-unverified",
+                       "reason": "reported-starts-unknown",
+                       "reportedStarts": None, "observedRuns": 0}])}
+        model = b.model_from_sync_payload(sync_payload([detail]))
+        refreshed = b.refresh_career_readiness(model)
+        self.assertEqual(refreshed, [RID1])
+        readiness = model.details[RID1]["careerReadiness"]
+        self.assertFalse(readiness["ready"])
+        self.assertEqual(readiness["completeHorses"], 1)
+        self.assertEqual([h["horseNumber"]
+                          for h in readiness["blockedHorses"]], [2])
+        self.assertEqual(readiness["blockedHorses"][0]["reason"],
+                         "reported-starts-unknown")
+
+    def test_refresh_is_idempotent_on_correct_summary(self):
+        pairs = [("甲", some_dates(6)), ("乙", some_dates(4))]
+        model = b.model_from_sync_payload(
+            sync_payload([rich_detail_with_evidence(RID1, pairs)]))
+        first = b.refresh_career_readiness(model)
+        self.assertEqual(first, [RID1])
+        snapshot = json.dumps(model.details[RID1]["careerReadiness"],
+                              sort_keys=True)
+        second = b.refresh_career_readiness(model)
+        self.assertEqual(second, [])
+        self.assertEqual(json.dumps(model.details[RID1]["careerReadiness"],
+                                    sort_keys=True), snapshot)
+        self.assertTrue(model.details[RID1]["careerReadiness"]["ready"])
+
+    def test_refresh_tolerates_empty_roster(self):
+        model = b.model_from_sync_payload(sync_payload([
+            {"id": RID1, "date": DATE, "track": "名古屋", "raceNumber": 3,
+             "horses": [], "preparedMeta": {}}]))
+        refreshed = b.refresh_career_readiness(model)
+        self.assertEqual(refreshed, [RID1])
+        self.assertFalse(model.details[RID1]["careerReadiness"]["ready"])
