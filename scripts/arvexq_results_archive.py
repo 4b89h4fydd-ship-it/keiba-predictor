@@ -7,6 +7,12 @@ backfill fetched but did not keep).
   python scripts/arvexq_results_archive.py --date 2026-10-01
 reads  rewrite/data/nk_results/<date>.json  (netkeiba_direct_results.py)
 writes rewrite/data/research/results/<date>.json
+
+Since 2026-12-03 the copy also keeps the race title (spread from the
+collector's raceMeta) and each finisher's carried weight (斤量, merged
+from the collector's persons side channel, or kept directly when a
+finisher already carries it) — both are inputs the next re-fit needs
+and the result pages publish but earlier collectors dropped.
 """
 from __future__ import annotations
 
@@ -17,7 +23,8 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEEP = ("finish", "horseNumber", "frameNumber", "name", "timeSeconds", "cornerPositions",
-        "winOdds", "popularity", "bodyWeight", "bodyWeightChange", "marginText", "last3FSeconds")
+        "winOdds", "popularity", "bodyWeight", "bodyWeightChange", "marginText", "last3FSeconds",
+        "carriedWeight")
 
 
 def main() -> int:
