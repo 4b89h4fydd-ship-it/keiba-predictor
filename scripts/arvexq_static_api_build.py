@@ -749,7 +749,9 @@ def refresh_career_readiness(model: DayModel) -> list[str]:
     prefetch analyze stage's own ``attach_career_readiness`` on
     every assembled detail, so the summary always describes the
     histories actually in the pack.  The recompute reads only the
-    stored evidence (runs + audit) — it invents nothing, and a horse
+    stored evidence (runs + audit, plus the date's saved AplFreqSum
+    absence from the forward collection for the 主因B debut proof)
+    — it invents nothing, and a horse
     whose evidence is genuinely incomplete (true no-history, audit
     mismatch, unverified acquisition) stays blocked exactly as
     before.  Never raises: an unimportable readiness module or a
@@ -766,12 +768,36 @@ def refresh_career_readiness(model: DayModel) -> list[str]:
     except Exception as exc:
         print("STATIC_API_CAREER_READINESS_REFRESH_UNAVAILABLE", repr(exc))
         return []
+    try:
+        from arvexq.prediction.debut_proof import (
+            load_absent_map,
+            stamp_debut_proofs,
+        )
+        nk_forward_root = root / "rewrite" / "data" / "nk_forward"
+    except Exception as exc:
+        print("STATIC_API_DEBUT_PROOF_UNAVAILABLE", repr(exc))
+        load_absent_map = None
+        stamp_debut_proofs = None
+        nk_forward_root = None
     refreshed: list[str] = []
     for rid, detail in model.details.items():
         if not isinstance(detail, dict):
             continue
         before = json.dumps(detail.get("careerReadiness"), sort_keys=True,
                             ensure_ascii=False, default=str)
+        # 主因B: the same debut-proof stamp the prefetch analyze
+        # stage applies, re-applied at final assembly from the
+        # date's saved collection, so a pack assembled before
+        # the collection landed still picks the proof up here.
+        # The stamp is evidence only; attach re-validates it.
+        if load_absent_map is not None:
+            try:
+                absent = load_absent_map(
+                    nk_forward_root, model.date, rid)
+                if absent:
+                    stamp_debut_proofs(detail, absent)
+            except Exception as exc:
+                print("STATIC_API_DEBUT_PROOF_WARN", rid, repr(exc))
         try:
             attach_career_readiness(detail)
         except Exception as exc:
