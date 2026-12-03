@@ -933,37 +933,275 @@
     return box;
   }
 
-  /* 展開予想 (2026-12-02): the engine's pace view plus the expected
-     running order from each runner's usual first-corner position over its
-     last five races (the engine's own front-runner list wins), and the
-     day's going and weather. Odds-free, like the racecard. */
-  function tenkaiBlock(detail) {
-    var pace = ((detail.unifiedForecast || {}).pace) || {};
-    var fw = (pace.likelyForwardNumbers || []).map(Number);
-    var st = {};
+  /* 展開予想 (2026-12-03 rework, user order): four-stage formation
+     (スタート -> 3コーナー -> 4コーナー -> ラスト) for each pace
+     pattern, behind the flow the user asked for: 展開 tag ->
+     「各展開確率表示」 button -> pattern probabilities -> the chosen
+     pattern's formation. The formation model is the engine's own
+     pace model (rewrite/analysis/pace.py) re-derived here from each
+     runner's recorded corner positions in allPastRuns -- the same
+     evidence and the same formulas; it was verified to reproduce
+     unifiedForecast.paceStages exactly on live packs (NAR and JRA).
+     Pattern probabilities are NOT computed here: they are the
+     engine's measured scenario frequencies
+     (pace.scenarioProbabilities -- historical results under the
+     same course conditions), shown with their sample size and
+     scope. When the engine has no measured frequency, the panel
+     says so instead of inventing numbers. */
+  var TK_FRONT_RATIO = 0.35;
+  var TK_STAGES = ['start', 'turn3', 'turn4', 'straight'];
+  var TK_SCENARIOS = [
+    { key: 'slow', label: 'スロー', sub: '前が残る' },
+    { key: 'normal', label: 'ミドル', sub: '標準的な流れ' },
+    { key: 'fast', label: 'ハイ', sub: '先行勢が競り合う' }
+  ];
+
+  function tkProfile(horse) {
+    var runs = (horse.allPastRuns && horse.allPastRuns.length ? horse.allPastRuns : horse.recentRaces) || [];
+    var starts = [], c3s = [], c4s = [], fins = [], clos = [], lead = 0;
+    runs.forEach(function (x) {
+      if (!x) return;
+      var f = x.fieldSize, fin = x.finish, cp = x.cornerPositions || [];
+      if (!(f > 1)) return;
+      if (cp.length) {
+        starts.push(cp[0] / f);
+        if (cp[0] === 1) lead++;
+        if (cp.length >= 3) c3s.push(cp[2] / f);
+        else if (cp.length === 2) c3s.push(cp[1] / f);
+        c4s.push(cp[cp.length - 1] / f);
+        if (typeof fin === 'number') clos.push(cp[cp.length - 1] / f - fin / f);
+      }
+      if (typeof fin === 'number') fins.push(fin / f);
+    });
+    var mean = function (a) {
+      return a.length ? a.reduce(function (s, v) { return s + v; }, 0) / a.length : null;
+    };
+    return {
+      start: mean(starts), c3: mean(c3s), c4: mean(c4s), fin: mean(fins),
+      closing: mean(clos), leadRate: starts.length ? lead / starts.length : null,
+      basis: starts.length
+    };
+  }
+
+  /* Running style from the profile: 逃げ = led at the first corner
+     in at least half of the observed runs; 先行 = the engine's own
+     front threshold (start ratio <= 0.35); 追い込み = starts in the
+     last third; anything else with evidence is 差し. */
+  function tkStyle(p) {
+    if (!p || p.start == null) return '不明';
+    if (p.leadRate != null && p.leadRate >= 0.5 && p.basis >= 2) return '逃げ';
+    if (p.start <= TK_FRONT_RATIO) return '先行';
+    if (p.start >= 0.65) return '追い込み';
+    return '差し';
+  }
+
+  function tkOrder(profs, keyFn) {
+    return Object.keys(profs).map(Number).filter(function (n) { return keyFn(profs[n]) != null; })
+      .sort(function (a, b) { var d = keyFn(profs[a]) - keyFn(profs[b]); return d || a - b; });
+  }
+
+  /* The engine's per-scenario final-straight ratio (pace.py
+     straight_ratio): the early stages do not move between
+     scenarios in the engine model, only the straight does. */
+  function tkStraightRatio(p, scenario, frontCount, pressure) {
+    if (p.c4 == null || p.fin == null) return null;
+    var base = 0.6 * p.c4 + 0.4 * p.fin;
+    var isFront = p.start != null && p.start <= TK_FRONT_RATIO;
+    var closing = p.closing || 0;
+    if (scenario === 'fast') {
+      if (isFront) base += 0.10 * pressure * 2;
+      if (closing > 0.05) base -= 0.08;
+    } else if (scenario === 'slow') {
+      if (isFront && frontCount <= 1) base -= 0.06;
+      if (closing > 0.05) base += 0.05;
+    }
+    return base;
+  }
+
+  function tkModel(detail) {
+    var profs = {};
     (detail.horses || []).forEach(function (h) {
       if (!h || h.scratched) return;
-      var runs = (h.recentRaces || []).filter(function (x) { return (x.cornerPositions || []).length && x.fieldSize > 1; }).slice(0, 5);
-      if (!runs.length) return;
-      var v = runs.reduce(function (a, x) { return a + (x.cornerPositions[0] - 1) / (x.fieldSize - 1); }, 0) / runs.length;
-      var n = Number(h.horseNumber);
-      if (fw.indexOf(n) >= 0) v = Math.min(v, 0.19);
-      st[n] = v;
+      profs[Number(h.horseNumber)] = tkProfile(h);
     });
-    if (!pace.text && Object.keys(st).length < 4) return null;
+    var known = Object.keys(profs).map(Number).filter(function (n) { return profs[n].start != null; });
+    var front = known.filter(function (n) { return profs[n].start <= TK_FRONT_RATIO; });
+    var pressure = known.length ? front.length / known.length : 0;
+    var orders = {};
+    ['normal', 'fast', 'slow'].forEach(function (sc) {
+      orders[sc] = {
+        start: tkOrder(profs, function (p) { return p.start; }),
+        turn3: tkOrder(profs, function (p) { return p.c3; }),
+        turn4: tkOrder(profs, function (p) { return p.c4; }),
+        straight: tkOrder(profs, function (p) { return tkStraightRatio(p, sc, front.length, pressure); })
+      };
+    });
+    var styles = {};
+    Object.keys(profs).forEach(function (n) { styles[n] = tkStyle(profs[n]); });
+    return {
+      profs: profs, front: front, pressure: pressure, orders: orders, styles: styles,
+      unknown: Object.keys(profs).map(Number).filter(function (n) { return profs[n].start == null; })
+    };
+  }
+
+  /* Whole-percent pattern probabilities summing to exactly 100
+     (largest-remainder rounding, the generator's own rule). */
+  function tkScenarioPercents(pace) {
+    var sp = pace && pace.scenarioProbabilities;
+    if (!sp || !pace.scenarioFrequencyMeasured) return null;
+    var raw = {}, whole = {}, sum = 0;
+    ['fast', 'normal', 'slow'].forEach(function (k) {
+      raw[k] = (Number(sp[k]) || 0) * 100;
+      whole[k] = Math.floor(raw[k]);
+      sum += whole[k];
+    });
+    var rest = 100 - sum;
+    ['fast', 'normal', 'slow'].slice().sort(function (a, b) {
+      var d = (raw[b] - whole[b]) - (raw[a] - whole[a]);
+      return d || (a < b ? -1 : 1);
+    }).slice(0, rest).forEach(function (k) { whole[k]++; });
+    return whole;
+  }
+
+  function tkScopeText(detail, pace) {
+    var scope = pace.scenarioFrequencyScope;
+    if (scope === 'track-surface-distance')
+      return String(detail.track || '') + String(detail.surface || '') + String(detail.distance || '') + 'm';
+    if (scope === 'track-surface')
+      return String(detail.track || '') + String(detail.surface || '');
+    return String(detail.surface || '') + '全体';
+  }
+
+  function tkVerdict(style, rank) {
+    if (rank == null) return '';
+    if (style === '逃げ') return rank === 1 ? '逃げ切り濃厚' : rank <= 3 ? '粘って上位' : '捕まって苦しい';
+    if (style === '先行') return rank === 1 ? '押し切り濃厚' : rank <= 3 ? '上位に残る' : '伸びず苦しい';
+    if (style === '差し') return rank === 1 ? '差し切り濃厚' : rank <= 3 ? '届いて上位' : '届かず';
+    if (style === '追い込み') return rank === 1 ? '追い込み決まる' : rank <= 3 ? '届いて上位' : '届かず';
+    return rank <= 3 ? '上位に来る想定' : '';
+  }
+
+  /* Movement arrow between two stages, netkeiba-style strength:
+     big gain / gain / flat / drop / big drop. */
+  function tkMove(delta) {
+    if (delta >= 3) return ['⇈', 'tk-up2'];
+    if (delta >= 1) return ['↑', 'tk-up'];
+    if (delta === 0) return ['→', 'tk-flat'];
+    if (delta >= -2) return ['↓', 'tk-down'];
+    return ['⇊', 'tk-down2'];
+  }
+
+  function tkStageTable(model, scenario) {
+    var ord = model.orders[scenario];
+    var pos = {};
+    TK_STAGES.forEach(function (st) {
+      pos[st] = {};
+      ord[st].forEach(function (n, i) { pos[st][n] = i + 1; });
+    });
+    var table = el('table', 'tk-table');
+    var thead = el('thead');
+    var htr = el('tr');
+    ['馬', '脚質', 'スタート', '3角', '4角', 'ラスト', '見立て'].forEach(function (t) {
+      htr.appendChild(el('th', '', t));
+    });
+    thead.appendChild(htr);
+    table.appendChild(thead);
+    var tbody = el('tbody');
+    ord.start.forEach(function (n) {
+      var tr = el('tr');
+      tr.appendChild(el('td', 'tk-no', String(n)));
+      tr.appendChild(el('td', 'tk-style', model.styles[n]));
+      TK_STAGES.forEach(function (st, i) {
+        var td = el('td', 'tk-pos');
+        var p = pos[st][n];
+        if (p == null) {
+          td.textContent = '－';
+        } else {
+          if (i > 0) {
+            var prev = pos[TK_STAGES[i - 1]][n];
+            if (prev != null) {
+              var mv = tkMove(prev - p);
+              var ar = el('span', 'tk-arrow ' + mv[1], mv[0]);
+              td.appendChild(ar);
+            }
+          }
+          td.appendChild(el('span', 'tk-rank', String(p)));
+        }
+        tr.appendChild(td);
+      });
+      tr.appendChild(el('td', 'tk-verdict', tkVerdict(model.styles[n], pos.straight[n])));
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+    return table;
+  }
+
+  function tenkaiBlock(detail) {
+    var pace = ((detail.unifiedForecast || {}).pace) || {};
+    var model = tkModel(detail);
+    if (!pace.text && model.orders.normal.start.length < 4) return null;
     var box = el('section', 'tenkai');
     box.appendChild(el('h3', 'tenkai-title', '展開予想'));
     if (pace.text) box.appendChild(el('p', 'tenkai-text', String(pace.text)));
-    var groups = [['先行', 0, 0.2], ['好位', 0.2, 0.45], ['中団', 0.45, 0.7], ['後方', 0.7, 1.01]];
-    var line = groups.map(function (g) {
-      var ns = Object.keys(st).map(Number).filter(function (n) { return st[n] >= g[1] && st[n] < g[2]; })
-        .sort(function (a, b) { return st[a] - st[b]; });
-      return ns.length ? g[0] + ' ' + ns.join('・') : '';
-    }).filter(function (x) { return x; }).join('｜');
-    if (line) box.appendChild(el('p', 'tenkai-text', '隊列イメージ：' + line));
     var cond = detail.condition && detail.condition !== '不明' ? detail.condition : '';
     var wea = detail.weather && detail.weather !== '不明' ? detail.weather : '';
     if (cond || wea) box.appendChild(el('p', 'tenkai-text', '馬場' + (cond ? '：' + cond : '') + (wea ? '　天気：' + wea : '')));
+
+    var pcts = tkScenarioPercents(pace);
+    var current = 'normal';
+    if (pcts) {
+      current = ['slow', 'normal', 'fast'].slice().sort(function (a, b) { return pcts[b] - pcts[a]; })[0];
+    }
+    var btn = el('button', 'tk-prob-btn', '各展開確率表示');
+    btn.type = 'button';
+    var panel = el('div', 'tk-panel');
+    panel.style.display = 'none';
+    box.appendChild(btn);
+    box.appendChild(panel);
+
+    function drawPanel() {
+      panel.textContent = '';
+      if (pcts) {
+        panel.appendChild(el('p', 'tk-note',
+          '確率は同条件（' + tkScopeText(detail, pace) + '）の過去' +
+          String(pace.scenarioFrequencySample || '') + 'レースの実績から算出'));
+        TK_SCENARIOS.forEach(function (sc) {
+          var row = el('div', 'tk-prob-row');
+          row.appendChild(el('span', 'tk-prob-label', sc.label + ' ' + pcts[sc.key] + '%'));
+          var wrap = el('span', 'tk-bar');
+          var fill = el('span', 'tk-bar-fill');
+          fill.style.width = pcts[sc.key] + '%';
+          wrap.appendChild(fill);
+          row.appendChild(wrap);
+          row.appendChild(el('span', 'tk-prob-sub', sc.sub));
+          panel.appendChild(row);
+        });
+      } else {
+        panel.appendChild(el('p', 'tk-note', '同条件の実績データが少なく、確率は表示できません'));
+      }
+      var tabs = el('div', 'tk-tabs');
+      TK_SCENARIOS.forEach(function (sc) {
+        var b = el('button', 'tk-tab' + (sc.key === current ? ' on' : ''),
+          sc.label + (pcts ? ' ' + pcts[sc.key] + '%' : ''));
+        b.type = 'button';
+        b.addEventListener('click', function () { current = sc.key; drawPanel(); });
+        tabs.appendChild(b);
+      });
+      panel.appendChild(tabs);
+      panel.appendChild(tkStageTable(model, current));
+      panel.appendChild(el('p', 'tk-note',
+        '数字は各時点の想定順位。矢印は前の時点からの動き（⇈大きく前進／↑前進／→変わらず／↓後退／⇊大きく後退）'));
+      if (model.unknown.length) {
+        panel.appendChild(el('p', 'tk-note',
+          '過去走にコーナー通過順の記録がない馬（' + model.unknown.join('・') + '番）は位置づけなし'));
+      }
+    }
+    btn.addEventListener('click', function () {
+      var open = panel.style.display !== 'none';
+      panel.style.display = open ? 'none' : '';
+      btn.textContent = open ? '各展開確率表示' : '各展開確率を閉じる';
+      if (!open && !panel.hasChildNodes()) drawPanel();
+    });
     return box;
   }
 
