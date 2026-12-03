@@ -1,7 +1,9 @@
 /* ARVEXQ minimal UI.
    Venue list (JRA / NAR) -> race list -> racecard table; a 買い目
-   tag on the racecard / WIN5 / triple lists opens a separate bets
-   page (added 2026-12-01).
+   tag on the racecard / WIN5 list opens a separate bets page
+   (added 2026-12-01).  The triple list carries no tag: its bets
+   and reasons sit on the list itself, grouped by axis horse
+   (2026-12-03, user order).
    The racecard follows the netkeiba entry-table layout with the
    ARVEXQ mark in the position of netkeiba's check column:
    number (coloured by frame, netkeiba waku colours) / mark
@@ -411,17 +413,34 @@
         return;
       }
       jushoshikiShell('トリプル馬単（' + String(body.venue) + '）');
-      app.appendChild(betTag('#/triple/bets'));
       var list = el('ul', 'pick-list');
       races.forEach(function (race) {
         var li = el('li');
         li.appendChild(jushoshikiRaceLink(race));
+        /* The bets and their reasons live on this list screen,
+           grouped by axis horse (2026-12-03, user order: no
+           separate bets-page tag, and one pair per line was hard
+           to read).  The grouping is the published plan's own,
+           the same grouping the X post and the bets screen use:
+           pairs sharing a first horse become one line,
+           "axis-second.second.second" (11-3.5.13), a reversed
+           pair forms its own group, and group / opponent order
+           keeps the plan's priority order.  A group's reason is
+           its pairs' reasons joined, so every figure and ground
+           stays in the plan's own words; the bet lines themselves
+           are horse numbers only, and the reasons keep number +
+           name. */
+        var groups = [], byAxis = {};
         (Array.isArray(race.selected) ? race.selected : []).forEach(function (s) {
-          /* The bet itself is horse numbers only, "11-3" form
-             (2026-12-03, user order); the reason under it keeps
-             number + name. */
+          var a = Number(s.firstNumber);
+          if (!byAxis[a]) { byAxis[a] = { axis: a, seconds: [], reasons: [] }; groups.push(byAxis[a]); }
+          byAxis[a].seconds.push(Number(s.secondNumber));
+          if (s.reason) byAxis[a].reasons.push(String(s.reason));
+        });
+        groups.forEach(function (g) {
           li.appendChild(jushoshikiSelected(
-            String(s.firstNumber) + '-' + String(s.secondNumber), s.reason));
+            g.axis + '-' + g.seconds.join('.'),
+            g.reasons.length ? g.reasons.join('') : null));
         });
         list.appendChild(li);
       });
@@ -601,9 +620,11 @@
   }
 
 
-  /* 買い目タグ (2026-12-01, user spec): the racecard, the WIN5 list and
-     the triple-umantan list each carry one "買い目" tag that opens a
-     separate bets page (#/b/<raceId>, #/win5/bets, #/triple/bets). */
+  /* 買い目タグ (2026-12-01, user spec): the racecard and the WIN5
+     list each carry one "買い目" tag that opens a separate bets
+     page (#/b/<raceId>, #/win5/bets).  The triple-umantan list
+     dropped its tag on 2026-12-03 (user order): its bets and
+     reasons are on the list screen itself, grouped by axis. */
   function betTag(href) {
     var nav = el('nav', 'bet-tags');
     var a = el('a', 'bet-chip', '買い目');
