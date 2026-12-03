@@ -110,3 +110,31 @@ a.bet-chip:active{background:#ffe1cc}
 .tenkai { margin: 14px 0 70px; padding: 10px 12px; border-radius: 10px; background: rgba(46,125,50,.08); }
 .tenkai-title { margin: 0 0 6px; font-size: 15px; color: #2e7d32; }
 .tenkai-text { margin: 4px 0; font-size: 13px; line-height: 1.6; }
+
+/* 展開予想 v2 (2026-12-03): pattern probabilities + four-stage table */
+.tk-prob-btn { display: block; width: 100%; margin: 10px 0 4px; padding: 12px; border: 0; border-radius: 8px;
+  background: #2e7d32; color: #fff; font-size: 15px; font-weight: 700; }
+.tk-prob-btn:active { background: #256528; }
+.tk-panel { margin-top: 8px; }
+.tk-note { margin: 6px 0; font-size: 12px; line-height: 1.6; color: #555; }
+.tk-prob-row { display: flex; align-items: center; gap: 8px; margin: 6px 0; }
+.tk-prob-label { flex: 0 0 86px; font-size: 14px; font-weight: 700; }
+.tk-bar { flex: 1; height: 12px; border-radius: 6px; background: rgba(46,125,50,.15); overflow: hidden; }
+.tk-bar-fill { display: block; height: 100%; background: #2e7d32; }
+.tk-prob-sub { flex: 0 0 96px; font-size: 12px; color: #555; }
+.tk-tabs { display: flex; gap: 6px; margin: 10px 0 6px; }
+.tk-tab { flex: 1; padding: 9px 4px; border: 1px solid #2e7d32; border-radius: 8px; background: #fff;
+  color: #2e7d32; font-size: 14px; font-weight: 700; }
+.tk-tab.on { background: #2e7d32; color: #fff; }
+.tk-table { width: 100%; border-collapse: collapse; font-size: 13px; background: #fff; border-radius: 8px; overflow: hidden; }
+.tk-table th { padding: 6px 2px; font-size: 11px; color: #555; border-bottom: 2px solid #2e7d32; white-space: nowrap; }
+.tk-table td { padding: 6px 2px; text-align: center; border-bottom: 1px solid #e3e3e3; white-space: nowrap; }
+.tk-table td.tk-no { font-weight: 700; }
+.tk-table td.tk-style { font-size: 12px; font-weight: 700; color: #2e7d32; }
+.tk-table td.tk-verdict { font-size: 11px; text-align: left; white-space: normal; }
+.tk-arrow { margin-right: 2px; font-weight: 700; }
+.tk-up2 { color: #1b8a2a; }
+.tk-up { color: #43a047; }
+.tk-flat { color: #999; }
+.tk-down { color: #e07b39; }
+.tk-down2 { color: #d32f2f; }
