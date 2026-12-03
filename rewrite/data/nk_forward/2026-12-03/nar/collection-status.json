@@ -6,40 +6,7 @@
   "loginCookiePresentAtCollectionEnd": true,
   "premiumDataAccess": "confirmed",
   "premiumDataRaceIds": [
-   "202644120301",
-   "202644120302",
-   "202644120305",
-   "202644120306",
-   "202644120307",
-   "202644120308",
-   "202644120309",
-   "202644120310",
-   "202644120311",
-   "202644120312",
-   "202647120301",
-   "202647120302",
-   "202647120303",
-   "202647120304",
-   "202647120305",
-   "202647120306",
-   "202647120307",
-   "202647120308",
-   "202647120309",
-   "202647120310",
-   "202647120311",
-   "202647120312",
-   "202650120301",
-   "202650120302",
-   "202650120303",
-   "202650120304",
-   "202650120305",
-   "202650120306",
-   "202650120307",
-   "202650120308",
-   "202650120309",
-   "202650120310",
-   "202650120311",
-   "202650120312"
+   "202650120301"
   ]
  },
  "materials": {
@@ -80,214 +47,19 @@
    "horses": 376
   },
   "details": {
-   "races": 36,
-   "horses": 389,
-   "horsesWithRuns": 376,
+   "races": 1,
+   "horses": 10,
+   "horsesWithRuns": 10,
    "debutHorses": 0
   },
   "profiles": {
-   "horses": 389,
-   "horsesWithSireDam": 389
+   "horses": 10,
+   "horsesWithSireDam": 10
   }
  },
- "failures": [
-  {
-   "date": "2026-12-03",
-   "circuit": "nar",
-   "raceId": "202644120303",
-   "arvexqRaceId": "nar-2026-12-03-大井-03",
-   "material": "speed",
-   "reason": "speed parse empty",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-12-03",
-   "circuit": "nar",
-   "raceId": "202644120303",
-   "arvexqRaceId": "nar-2026-12-03-大井-03",
-   "material": "analysis",
-   "reason": "AplFreqSum に freq_horse 配列がない",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-12-03",
-   "circuit": "nar",
-   "raceId": "202644120303",
-   "arvexqRaceId": "nar-2026-12-03-大井-03",
-   "material": "details",
-   "reason": "過去走ページが取得できなかった: 1番レッドシフト、2番サンダージャポン、3番アルモニー、4番プレストレオ、5番ザローズ、6番ジプソフィリア、7番シコツコブルー、8番タイセツブゴールド",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-12-03",
-   "circuit": "nar",
-   "raceId": "202644120304",
-   "arvexqRaceId": "nar-2026-12-03-大井-04",
-   "material": "speed",
-   "reason": "speed parse empty",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-12-03",
-   "circuit": "nar",
-   "raceId": "202644120304",
-   "arvexqRaceId": "nar-2026-12-03-大井-04",
-   "material": "analysis",
-   "reason": "AplFreqSum に freq_horse 配列がない",
-   "source": "netkeiba_direct_collect"
-  },
-  {
-   "date": "2026-12-03",
-   "circuit": "nar",
-   "raceId": "202644120304",
-   "arvexqRaceId": "nar-2026-12-03-大井-04",
-   "material": "details",
-   "reason": "過去走ページが取得できなかった: 1番ジャスミンフルール、2番パッショングレース、3番カズノタカトラ、4番ブランシュガルド、5番デンショウバローズ",
-   "source": "netkeiba_direct_collect"
-  }
- ],
+ "failures": [],
  "newspaperCp": {
-  "202644120301": {
-   "listed": true,
-   "marks": 4
-  },
-  "202644120302": {
-   "listed": true,
-   "marks": 4
-  },
-  "202644120303": {
-   "listed": true,
-   "marks": 4
-  },
-  "202644120304": {
-   "listed": true,
-   "marks": 4
-  },
-  "202644120305": {
-   "listed": true,
-   "marks": 4
-  },
-  "202644120306": {
-   "listed": true,
-   "marks": 4
-  },
-  "202644120307": {
-   "listed": true,
-   "marks": 4
-  },
-  "202644120308": {
-   "listed": true,
-   "marks": 4
-  },
-  "202644120309": {
-   "listed": true,
-   "marks": 4
-  },
-  "202644120310": {
-   "listed": true,
-   "marks": 4
-  },
-  "202644120311": {
-   "listed": true,
-   "marks": 4
-  },
-  "202644120312": {
-   "listed": true,
-   "marks": 4
-  },
-  "202647120301": {
-   "listed": true,
-   "marks": 4
-  },
-  "202647120302": {
-   "listed": true,
-   "marks": 4
-  },
-  "202647120303": {
-   "listed": true,
-   "marks": 4
-  },
-  "202647120304": {
-   "listed": true,
-   "marks": 4
-  },
-  "202647120305": {
-   "listed": true,
-   "marks": 4
-  },
-  "202647120306": {
-   "listed": true,
-   "marks": 4
-  },
-  "202647120307": {
-   "listed": true,
-   "marks": 4
-  },
-  "202647120308": {
-   "listed": true,
-   "marks": 4
-  },
-  "202647120309": {
-   "listed": true,
-   "marks": 4
-  },
-  "202647120310": {
-   "listed": true,
-   "marks": 4
-  },
-  "202647120311": {
-   "listed": true,
-   "marks": 4
-  },
-  "202647120312": {
-   "listed": true,
-   "marks": 4
-  },
   "202650120301": {
-   "listed": true,
-   "marks": 4
-  },
-  "202650120302": {
-   "listed": true,
-   "marks": 4
-  },
-  "202650120303": {
-   "listed": true,
-   "marks": 4
-  },
-  "202650120304": {
-   "listed": true,
-   "marks": 4
-  },
-  "202650120305": {
-   "listed": true,
-   "marks": 4
-  },
-  "202650120306": {
-   "listed": true,
-   "marks": 4
-  },
-  "202650120307": {
-   "listed": true,
-   "marks": 4
-  },
-  "202650120308": {
-   "listed": true,
-   "marks": 4
-  },
-  "202650120309": {
-   "listed": true,
-   "marks": 4
-  },
-  "202650120310": {
-   "listed": true,
-   "marks": 4
-  },
-  "202650120311": {
-   "listed": true,
-   "marks": 4
-  },
-  "202650120312": {
    "listed": true,
    "marks": 4
   }

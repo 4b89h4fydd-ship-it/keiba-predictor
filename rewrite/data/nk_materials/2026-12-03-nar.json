@@ -2,7 +2,7 @@
  "version": "nk-materials-v14",
  "date": "2026-12-03",
  "source": "netkeiba-forward-collection",
- "generatedAt": "2026-12-02T21:00:35+09:00",
+ "generatedAt": "2026-12-03T16:10:50+09:00",
  "fieldCoverage": {
   "horses": 389,
   "speed": 287,
@@ -20,7 +20,7 @@
   "firstCorner": 297,
   "nkFormDev": 0,
   "nkAiScore": 0,
-  "oddsDrift": 13,
+  "oddsDrift": 23,
   "oddsWpGap": 0,
   "oddsForecast": 374,
   "horseAnalysis": 376,
@@ -124,7 +124,8 @@
       "name": "クライオブジアース",
       "marks": {
        "古澤": "○",
-       "マリア": "○"
+       "マリア": "○",
+       "馬場予想": "○"
       },
       "chokyo": null,
       "rating": null
@@ -145,14 +146,14 @@
      },
      "styleClass": "差し",
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 7.5,
+      "finalWin": 7.5,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 12.9
      },
      "horseAnalysis": {
-      "overall": "C",
+      "overall": "B",
       "sections": {
        "コース": "△",
        "距離": "△",
@@ -236,7 +237,8 @@
       "name": "ウォニー",
       "marks": {
        "古澤": "▲",
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "馬場予想": "△"
       },
       "chokyo": null,
       "rating": null
@@ -257,8 +259,8 @@
      },
      "styleClass": "差し",
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 34.0,
+      "finalWin": 34.0,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 17.3
@@ -346,7 +348,9 @@
      },
      "press": {
       "name": "シームレス",
-      "marks": {},
+      "marks": {
+       "馬場予想": "▲"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -366,8 +370,8 @@
      },
      "styleClass": "逃げ",
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 158.1,
+      "finalWin": 158.1,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 31.1
@@ -449,7 +453,8 @@
       "marks": {
        "古澤": "◎",
        "CP予想": "○",
-       "マリア": "◎"
+       "マリア": "◎",
+       "馬場予想": "△"
       },
       "chokyo": null,
       "rating": null
@@ -470,8 +475,8 @@
      },
      "styleClass": "差し",
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 1.1,
+      "finalWin": 1.1,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 1.3
@@ -579,8 +584,8 @@
      },
      "styleClass": "追込",
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 152.1,
+      "finalWin": 152.1,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 55.0
@@ -688,8 +693,8 @@
      },
      "styleClass": "先行",
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 19.9,
+      "finalWin": 19.9,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 22.7
@@ -780,7 +785,8 @@
       "marks": {
        "古澤": "☆",
        "CP予想": "◎",
-       "マリア": "▲"
+       "マリア": "▲",
+       "馬場予想": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -801,8 +807,8 @@
      },
      "styleClass": "差し",
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 23.6,
+      "finalWin": 23.6,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 11.8
@@ -909,8 +915,8 @@
      },
      "styleClass": "差し",
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 51.0,
+      "finalWin": 51.0,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 25.8
@@ -998,7 +1004,9 @@
      },
      "press": {
       "name": "メイショウヨウホウ",
-      "marks": {},
+      "marks": {
+       "馬場予想": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -1018,8 +1026,8 @@
      },
      "styleClass": "追込",
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 69.5,
+      "finalWin": 69.5,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 25.7
@@ -1127,14 +1135,14 @@
      },
      "styleClass": "追込",
      "odds": {
-      "publishWin": null,
-      "finalWin": null,
+      "publishWin": 12.5,
+      "finalWin": 12.5,
       "placeLow": null,
       "placeHigh": null,
       "forecastWin": 14.3
      },
      "horseAnalysis": {
-      "overall": "B",
+      "overall": "C",
       "sections": {
        "コース": "△",
        "距離": "△",

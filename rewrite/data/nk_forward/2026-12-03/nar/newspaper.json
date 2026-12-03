@@ -2,7 +2,7 @@
  "coverage": {
   "horses": 389,
   "horses_with_chokyo": 0,
-  "horses_with_marks": 272,
+  "horses_with_marks": 274,
   "races": 36
  },
  "date": "2026-12-03",
@@ -2346,14 +2346,16 @@
    "columns": [
     "古澤",
     "CP予想",
-    "マリア"
+    "マリア",
+    "馬場予想"
    ],
    "horses": {
     "1": {
      "name": "クライオブジアース",
      "marks": {
       "古澤": "○",
-      "マリア": "○"
+      "マリア": "○",
+      "馬場予想": "○"
      },
      "chokyo": null,
      "rating": null
@@ -2362,14 +2364,17 @@
      "name": "ウォニー",
      "marks": {
       "古澤": "▲",
-      "CP予想": "▲"
+      "CP予想": "▲",
+      "馬場予想": "△"
      },
      "chokyo": null,
      "rating": null
     },
     "3": {
      "name": "シームレス",
-     "marks": {},
+     "marks": {
+      "馬場予想": "▲"
+     },
      "chokyo": null,
      "rating": null
     },
@@ -2378,7 +2383,8 @@
      "marks": {
       "古澤": "◎",
       "CP予想": "○",
-      "マリア": "◎"
+      "マリア": "◎",
+      "馬場予想": "△"
      },
      "chokyo": null,
      "rating": null
@@ -2403,7 +2409,8 @@
      "marks": {
       "古澤": "☆",
       "CP予想": "◎",
-      "マリア": "▲"
+      "マリア": "▲",
+      "馬場予想": "◎"
      },
      "chokyo": null,
      "rating": null
@@ -2416,7 +2423,9 @@
     },
     "9": {
      "name": "メイショウヨウホウ",
-     "marks": {},
+     "marks": {
+      "馬場予想": "△"
+     },
      "chokyo": null,
      "rating": null
     },
