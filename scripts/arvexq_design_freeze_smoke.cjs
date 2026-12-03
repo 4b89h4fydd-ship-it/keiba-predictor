@@ -89,7 +89,12 @@ function functionBody(name,text=src){
 const layoutBaseline={
   "renderJushoshikiTags": "6f44c0ca97865038",
   "renderWin5List": "74636900576b53fa",
-  "renderTripleList": "a27d7e4514db8594",
+  // Re-pinned 2026-12-03: user-directed triple-umantan bet display
+  // (the selected exacta line is horse numbers only, "11-3" form,
+  // instead of "11番 <name> → 3番 <name>"; the reason under it keeps
+  // number + name). User order: "12-6とかの表示にして馬名いらん
+  // わー、今のわかりにくい".
+  "renderTripleList": "d7e8561eccd6ce61",
   "renderVenues": "eab5773146f73749",
   "renderRaceList": "52e4a9c5a1ba3905",
   "renderRace": "fa95d452706c6cd4"
