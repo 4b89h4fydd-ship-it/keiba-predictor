@@ -37,6 +37,14 @@ This is the pre-off half of oddsfree-model/work/build_dataset.py's
 is byte-for-byte the same mapping, so a date built by both paths
 carries identical signals.
 
+Proven-debutant jockey form (2026-12-03): for a runner the date's
+horse-analysis lists as AplFreqSum-absent AND whose pack shows no
+past runs — the proven-debutant pair — the record also carries
+jock_wr, the jockey's win rate over the system's own results
+archive strictly before the race date
+(arvexq/prediction/jockey_form.py). A missing archive leaves the
+signal None, exactly like any other uncollected material.
+
 Usage:
   python3 scripts/arvexq_oddsfree_nar_build.py --date 2026-11-30 \
       --materials-dir <netkeiba-forward/2026-11-30> \
@@ -50,6 +58,7 @@ import glob
 import json
 import os
 import re
+import sys
 from datetime import date as _date
 
 MARK_POINTS = {'◎': 5, '○': 4, '▲': 3, '△': 2, '☆': 1}
@@ -224,7 +233,8 @@ def _nk_extra(h):
     return out
 
 
-def _horse_feat(pack_horse, rdate, venue):
+def _past_runs(pack_horse, rdate):
+    """The runner's observed pre-race starts, deduplicated by day."""
     runs = []
     seen = set()
     for src in ('allPastRuns', 'recentRaces'):
@@ -238,6 +248,11 @@ def _horse_feat(pack_horse, rdate, venue):
                 if _dparse(run['date']) < rdate:
                     runs.append(run)
     runs.sort(key=lambda x: x['date'])
+    return runs
+
+
+def _horse_feat(pack_horse, rdate, venue):
+    runs = _past_runs(pack_horse, rdate)
     feat = {}
     if runs:
         feat['rot_days'] = (rdate - _dparse(runs[-1]['date'])).days
@@ -255,6 +270,22 @@ def _horse_feat(pack_horse, rdate, venue):
     # model was trained with that missingness pattern present).
     return feat
 
+
+def _jockey_form():
+    """The shared archive jockey form, or None when unavailable.
+
+    Imported lazily with the repo root on sys.path (this script is
+    also invoked by path from other lanes); any failure leaves the
+    debutant signal unstamped rather than failing the build."""
+    try:
+        root = os.path.dirname(
+            os.path.dirname(os.path.abspath(__file__)))
+        if root not in sys.path:
+            sys.path.insert(0, root)
+        from arvexq.prediction.jockey_form import load
+        return load()
+    except Exception:
+        return None
 
 def _load(path):
     with open(path) as f:
@@ -298,7 +329,8 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
         nkm = (_load(nk_path) or {}).get('races') or {}
     records = []
     stats = {'packs': 0, 'kept': 0, 'press_filled': 0,
-             'ha_horses': 0, 'grade_horses': 0}
+             'ha_horses': 0, 'grade_horses': 0, 'jockwr_horses': 0}
+    jockey_form = _jockey_form()
     pattern = os.path.join(packs_dir, f'nar-{day}-*.json')
     for path in sorted(glob.glob(pattern)):
         rid = os.path.basename(path)[:-5]
@@ -321,6 +353,7 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
         jdg = (judg.get(netid) or {}).get('horses') or {}
         prx = pro.get(netid) or {}
         ana = (ha.get(netid) or {}).get('horses') or {}
+        absent = (ha.get(netid) or {}).get('analysis_absent') or {}
         venue = rid.split('-')[4]
         rdate = _dparse(day)
         signals, feats = {}, {}
@@ -365,6 +398,14 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
                 stats['grade_horses'] += 1
             s.update(_nk_extra(
                 ((nkm.get(rid) or {}).get('horses') or {}).get(str(n))))
+            s['jock_wr'] = None
+            if jockey_form is not None and str(n) in absent \
+                    and not _past_runs(horses.get(n) or {}, rdate):
+                rate = jockey_form.win_rate(
+                    (horses.get(n) or {}).get('jockey'), day)
+                if rate is not None:
+                    s['jock_wr'] = rate
+                    stats['jockwr_horses'] += 1
             signals[str(n)] = s
             feats[str(n)] = _horse_feat(horses.get(n) or {}, rdate, venue)
         records.append({'race_id': rid, 'date': day, 'segment': 'nar',

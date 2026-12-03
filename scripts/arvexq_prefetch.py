@@ -496,8 +496,31 @@ def _enrich_cards_concurrently(cards: dict[str, dict[str, Any]], workers: int = 
     return results
 
 
+def _stamp_debut_proofs(detail: dict[str, Any]) -> None:
+    """主因B: stamp date-bound debut proofs from the saved collection.
+
+    The forward collection's horse-analysis.json records which
+    runners netkeiba's AplFreqSum has no evaluation row for; joined
+    with the detail's own zero eligible runs, that is the proven-
+    debutant evidence career_readiness consumes. Fail-soft: a date
+    whose collection has not landed stamps nothing, and readiness
+    keeps blocking exactly as before."""
+    try:
+        from arvexq.prediction.debut_proof import (
+            load_absent_map, stamp_debut_proofs)
+        absent = load_absent_map(
+            ROOT / "rewrite" / "data" / "nk_forward",
+            detail.get("date"), detail.get("id"))
+        if absent:
+            stamp_debut_proofs(detail, absent)
+    except Exception as exc:
+        print("PREFETCH_DEBUT_PROOF_WARN", detail.get("id"),
+              type(exc).__name__, exc, flush=True)
+
+
 def _decorate(detail: dict[str, Any], *, include_evidence: bool = True) -> dict[str, Any]:
     out = copy.deepcopy(detail)
+    _stamp_debut_proofs(out)
     attach_career_readiness(out)
     pm = dict(out.get("preparedMeta") or {})
     active = active_horses(out)
