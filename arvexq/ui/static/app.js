@@ -933,6 +933,67 @@
     return box;
   }
 
+  /* コースの回り方向 (2026-12-03, user order "右回り・左回りとかも
+     分かりやすくして"). Master table grounded in the official
+     course guides (JRA course pages; NAR keiba.go.jp course list):
+       左回り: 東京・新潟・中京 (JRA), 盛岡・船橋・浦和・川崎 (NAR)
+       右回り: 札幌・函館・福島・中山・京都・阪神・小倉 (JRA),
+               門別・水沢・金沢・笠松・名古屋・園田・姫路・高知・佐賀 (NAR)
+       大井 is the only both-ways course: the 1650m only has been
+       left-handed since 2021, every other distance is right-handed.
+       帯広 (ban'ei) is a straight course with no turns.
+     Tracks outside the table resolve to null and show nothing --
+     no guessed direction. Per-horse records split the horse's own
+     recorded past runs (allPastRuns: track + distance + finish)
+     by the direction of the course each run was on. */
+  var TRACK_LEFT = { '東京': 1, '新潟': 1, '中京': 1, '盛岡': 1, '船橋': 1, '浦和': 1, '川崎': 1 };
+  var TRACK_RIGHT = { '札幌': 1, '函館': 1, '福島': 1, '中山': 1, '京都': 1, '阪神': 1, '小倉': 1,
+    '門別': 1, '水沢': 1, '金沢': 1, '笠松': 1, '名古屋': 1, '園田': 1, '姫路': 1, '高知': 1, '佐賀': 1 };
+
+  function courseDirection(track, distance) {
+    track = String(track || '');
+    if (track === '帯広') return '直線';
+    if (track === '大井') return Number(distance) === 1650 ? '左' : '右';
+    if (TRACK_LEFT[track]) return '左';
+    if (TRACK_RIGHT[track]) return '右';
+    return null;
+  }
+
+  /* [starts, 1st, 2nd, 3rd] per direction from the horse's own runs. */
+  function directionRecord(horse) {
+    var rec = { '右': [0, 0, 0, 0], '左': [0, 0, 0, 0], '直線': [0, 0, 0, 0] };
+    ((horse && horse.allPastRuns) || []).forEach(function (x) {
+      if (!x) return;
+      var dir = courseDirection(x.track, x.distance);
+      if (!dir || typeof x.finish !== 'number' || !(x.fieldSize > 1)) return;
+      var r = rec[dir];
+      r[0]++;
+      if (x.finish === 1) r[1]++;
+      else if (x.finish === 2) r[2]++;
+      else if (x.finish === 3) r[3]++;
+    });
+    return rec;
+  }
+
+  /* One compact line for the racecard sub-line, e.g.
+     "▶右回り 12戦 2-1-3｜左回り 3戦 0-0-1" (today's direction is
+     marked). A direction with no runs says 出走なし; a horse with
+     no recorded runs at all gets no line. */
+  function directionLine(horse, todayDir) {
+    if (!todayDir) return null;
+    var rec = directionRecord(horse);
+    var dirs = ['右', '左'];
+    if (todayDir === '直線' || rec['直線'][0] > 0) dirs.push('直線');
+    var any = dirs.some(function (d) { return rec[d][0] > 0; });
+    if (!any) return null;
+    return dirs.map(function (d) {
+      var r = rec[d];
+      var label = d === '直線' ? '直線' : d + '回り';
+      var t = r[0] ? label + ' ' + r[0] + '戦 ' + r[1] + '-' + r[2] + '-' + r[3] : label + ' 出走なし';
+      return d === todayDir ? '▶' + t : t;
+    }).join('｜');
+  }
+
   /* 展開予想 (2026-12-03 rework, user order): four-stage formation
      (スタート -> 3コーナー -> 4コーナー -> ラスト) for each pace
      pattern, behind the flow the user asked for: 展開 tag ->
@@ -1213,6 +1274,17 @@
       app.appendChild(back);
       app.appendChild(el('h2', 'race-title',
         String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '')));
+      var dirToday = courseDirection(detail.track, detail.distance);
+      if (dirToday) {
+        var courseLine = el('p', 'course-line',
+          String(detail.surface || '') + String(detail.distance || '') + 'm');
+        courseLine.appendChild(el('span',
+          'dir-chip dir-' + (dirToday === '左' ? 'left' : dirToday === '右' ? 'right' : 'straight'),
+          dirToday === '直線' ? '直線コース' : dirToday === '左' ? '↺ 左回り' : '↻ 右回り'));
+        app.appendChild(courseLine);
+      }
+      var horseByNo = {};
+      (detail.horses || []).forEach(function (h) { if (h) horseByNo[Number(h.horseNumber)] = h; });
       var nav = el('nav', 'race-nav');
       nav.appendChild(el('span', 'race-nav-slot'));
       nav.appendChild(el('span', 'race-nav-slot race-nav-next'));
@@ -1252,6 +1324,8 @@
         nameTd.appendChild(el('div', 'hname', row.name));
         var sub = [row.sexAge, row.jockey, row.carriedWeight].filter(function (s) { return s; }).join(' ');
         nameTd.appendChild(el('div', 'hsub', sub));
+        var dirText = directionLine(horseByNo[row.number], dirToday);
+        if (dirText) nameTd.appendChild(el('div', 'hdir', dirText));
         tr.appendChild(nameTd);
         tr.appendChild(el('td', 'winprob', formatProb(row.winProb)));
         tr.appendChild(el('td', 'top3prob', formatProb(row.top3Prob)));
