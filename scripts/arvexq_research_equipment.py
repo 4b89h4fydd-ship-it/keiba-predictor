@@ -143,6 +143,12 @@ def _parse_page(html: str, diag: dict, host_kind: str):
         samples = diag.setdefault("sampleRows", [])
         if len(samples) < 3 and row_tag is not None:
             samples.append(str(row_tag)[:1500])
+        if row_tag is not None:
+            icons = diag.setdefault("iconClasses", {})
+            for el in row_tag.find_all(True):
+                for cls in el.get("class") or []:
+                    if "con_" in cls or cls.startswith("Icon"):
+                        icons[cls] = icons.get(cls, 0) + 1
     return out
 
 
