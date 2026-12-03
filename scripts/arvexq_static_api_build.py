@@ -998,6 +998,95 @@ def carry_over_payouts(model: DayModel, out_dir: Path) -> list[str]:
     return healed
 
 
+def _empty_value(value: Any) -> bool:
+    return value in (None, "", [], {})
+
+
+def carry_over_result_enrichment(model: DayModel, out_dir: Path) -> list[str]:
+    """Fill the gaps of an incoming final result from the published one.
+
+    One level below carry_over_payouts: a facts lane that settles a
+    race from its own stored state republishes the result in a slim
+    shape — finishers reduced to number / placing / time, no
+    nonFinishers block, no raceLapTimes / weather / condition /
+    sourceUrl — and because that block is final "result content",
+    carry_over_results lets it win wholesale over the richer block
+    the result lane published minutes earlier (2026-12-03: the 19:57
+    result-ingest build carried Sonoda 9R's excluded horse in
+    nonFinishers; the 20:02 lane-direct full build overwrote the
+    race with the slim block and the horse vanished from the pack
+    entirely — six races that day lost a scratched / excluded /
+    pulled-up horse the same way, two of them carrying marks).
+    The slim block and the published block describe the same
+    observed outcome when both are final and their finish orders
+    agree exactly, so every field the incoming block leaves empty
+    is filled from the published one: result-level blocks
+    (nonFinishers, raceLapTimes, weather, condition, sourceUrl)
+    wholesale, and finisher fields per horse number.  A value the
+    incoming block actually carries is never overwritten, finisher
+    rows are never added, removed or reordered, and any
+    disagreement — a corrected finish order, a non-final block on
+    either side — leaves the incoming block untouched.  The prior
+    block's dualSource meta is not copied: it records the merge
+    that produced the prior block, not this one.  Returns the
+    healed race ids.
+    """
+    if not DATE_RE.match(model.date or ""):
+        return []
+    existing = model_from_existing_packs(out_dir, model.date)
+    healed: list[str] = []
+    for rid, detail in model.details.items():
+        if not isinstance(detail, dict):
+            continue
+        result = detail.get("result")
+        if not _result_is_final(result):
+            continue
+        prior = existing.details.get(rid)
+        if not isinstance(prior, dict):
+            continue
+        prior_result = prior.get("result")
+        if not _result_is_final(prior_result):
+            continue
+        if _finish_order(result) != _finish_order(prior_result):
+            continue
+        changed = False
+        # Result-level gaps: whole observed blocks the slim shape
+        # drops (nonFinishers above all).  finishers and payouts are
+        # never copied wholesale here — payouts are healed by
+        # carry_over_payouts and finisher rows are filled per horse
+        # below.
+        for key, value in prior_result.items():
+            if key in ("finishers", "payouts", "dualSource"):
+                continue
+            if _empty_value(result.get(key)) and not _empty_value(value):
+                result[key] = copy.deepcopy(value)
+                changed = True
+        # Finisher-level gaps: fill each horse's missing fields
+        # (finishLabel, marginText, bodyWeight, winOdds,
+        # last3FSeconds, ...) from the published row for the same
+        # horse number.
+        prior_by_no = {}
+        for f in prior_result.get("finishers") or []:
+            if isinstance(f, dict) and f.get("horseNumber") is not None:
+                prior_by_no[f["horseNumber"]] = f
+        for f in result.get("finishers") or []:
+            if not isinstance(f, dict):
+                continue
+            pf = prior_by_no.get(f.get("horseNumber"))
+            if not pf:
+                continue
+            for key, value in pf.items():
+                if _empty_value(f.get(key)) and not _empty_value(value):
+                    f[key] = copy.deepcopy(value)
+                    changed = True
+        if changed:
+            healed.append(rid)
+    if healed:
+        print("STATIC_API_RESULT_ENRICHMENT_CARRYOVER", model.date,
+              len(healed), sorted(healed))
+    return healed
+
+
 def reconcile_phantom_rosters(model: DayModel, out_dir: Path) -> list[str]:
     """Drop phantom duplicate roster rows from incoming details,
     and clear scratch markings the official result disproves.
@@ -1560,6 +1649,11 @@ def main() -> int:
         # Graft the published payouts back when the finish order is
         # identical (2026-12-02 大井 payout wipe).
         carry_over_payouts(model, Path(args.out_dir))
+        # Same rule for the rest of the result block: the slim shape
+        # also drops nonFinishers and the finisher detail fields, so
+        # fill every gap from the published block when the finish
+        # order is identical (2026-12-03 nonFinishers wipe).
+        carry_over_result_enrichment(model, Path(args.out_dir))
         # And for the roster itself: phantom duplicate rows (the
         # same horse under two numbers) are dropped by name, with
         # the official result as the identity authority, before any
