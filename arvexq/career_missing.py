@@ -12,7 +12,7 @@ Two independent questions are answered here and must never be conflated:
 """
 from arvexq.career_analysis import analyze_career
 from arvexq.history import normalize_run
-from arvexq.ingest.full_career import merge_career, date_key
+from arvexq.ingest.full_career import merge_career, date_key, is_never_started
 from arvexq.prediction.past_performance import observed_runs, _date, _number
 from arvexq.ingest.career_transport import recover_horse
 
@@ -113,6 +113,14 @@ def build_career_analysis(horse, race):
     # strictly before the race date.  Undated/same-day/future rows are excluded,
     # which is not the same thing as an acquisition gap.
     eligible = merge_career([], candidates, cutoff.isoformat()) if cutoff else []
+    # Entries that never started （出走取消 / 競走除外） are not starts:
+    # they must neither inflate the eligible count the reported total
+    # is verified against nor be counted as unusable records below
+    # (2026-12-03 Sonoda 7R: one NAR-CSV scratch row blocked the
+    # whole race's forecast via 'more-runs-than-reported-starts').
+    non_starts = sum(1 for r in eligible if is_never_started(r))
+    if non_starts:
+        eligible = [r for r in eligible if not is_never_started(r)]
     missing = set()
     invalid = 0
     for original in eligible:
@@ -136,6 +144,7 @@ def build_career_analysis(horse, race):
     result['unusable_dated_records'] = invalid
     result['unusable_count_scope'] = 'deduplicated-pre-race-dated-starts'
     result['eligible_dated_runs'] = len(eligible)
+    result['excluded_non_start_records'] = non_starts
     result['excluded_not_pre_race_records'] = excluded
     result['acquisition_status'] = acquisition
     result['acquisition_evidence'] = evidence

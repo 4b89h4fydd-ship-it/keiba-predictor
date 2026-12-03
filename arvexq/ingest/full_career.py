@@ -66,10 +66,52 @@ def merge_career(existing: Any, incoming: Any, cutoff: str) -> list[dict[str, An
                 saved[name] = copy.deepcopy(value)
     return sorted(found.values(), key=lambda x: x["date"], reverse=True)
 
+_SCRATCH_MARKERS = ("出走取消", "競走取消", "競走除外", "欠場", "取消", "除外",
+                    "競走取止め", "競走取り止め", "取止め", "取り止め")
+
+
+def is_never_started(run: Any) -> bool:
+    """True when a dated career row records an entry that never started
+    （出走取消 / 競走除外 / 欠場 / 競走取止め）, as opposed to a start.
+
+    A scratched entry is not a start, and neither is an entry in a
+    race that was called off before it ran （競走取止め）: the official
+    start counts this module verifies against exclude both, so
+    counting such a row as an observed run makes a fully acquired
+    career look mismatched (2026-12-03 Sonoda 7R: a NAR-CSV row for
+    2026-07-08 whose marginText reads 出走取消 sat next to the
+    horse's five real starts, the audit read 6 observed vs 5
+    reported, and the whole race shipped without a forecast; the
+    2026-12-01 水沢/金沢 disabled races were the same story with
+    競走取止め rows).  Only explicit markers count: a bare finish of
+    0 with no marker stays an observed (if unusable) row, so
+    genuinely unexplained extras still fail verification.  A
+    mid-race 競走中止 is a start and is deliberately NOT a marker.
+    """
+    if not isinstance(run, dict):
+        return False
+    if run.get("scratched") or run.get("withdrawn"):
+        return True
+    for key in ("marginText", "status", "resultStatus",
+                "finishLabel", "finishText"):
+        text = str(run.get(key) or "").strip()
+        if text and any(marker in text for marker in _SCRATCH_MARKERS):
+            return True
+    fin = run.get("finish")
+    if isinstance(fin, str) and fin.strip().startswith(("取", "除")):
+        return True
+    return False
+
+
 def audit_career(horse: dict[str, Any], cutoff: str, requested: int,
                  providers: list[str]) -> dict[str, Any]:
     end = date_key(cutoff)
-    runs = merge_career(horse.get("allPastRuns"), horse.get("recentRaces"), cutoff)
+    merged = merge_career(horse.get("allPastRuns"), horse.get("recentRaces"), cutoff)
+    # Entries that never started are not starts: they are recorded
+    # for transparency but excluded from the observed-starts account
+    # the reported total is verified against.
+    non_starts = [r for r in merged if is_never_started(r)]
+    runs = [r for r in merged if not is_never_started(r)]
     stats = next((horse[k] for k in ("careerStartEvidence", "careerStats")
                   if isinstance(horse.get(k), dict) and horse[k].get("asOfRaceDate") == end), {})
     # A start count is evidence only for the race date it was computed for.
@@ -92,8 +134,11 @@ def audit_career(horse: dict[str, Any], cutoff: str, requested: int,
         "reportedStartsSource": stats.get("source") if declared is not None else None,
         "reportedStartsConflict": bool(stats.get("conflict")) and stats.get("asOfRaceDate") == end,
         "unobservedDates": unobserved, "unexpectedDates": unexpected,
-        # Exact equality only: more observed rows than reported starts means the
-        # count source or the deduplication cannot be trusted as proof.
+        "nonStartDates": sorted({r["date"] for r in non_starts}),
+        # Exact equality only (over starts; never-started entries are
+        # excluded above): more observed starts than reported starts
+        # means the count source or the deduplication cannot be
+        # trusted as proof.
         "complete": complete,
         "status": ("missing" if not runs and declared != 0 else
                    "unverified" if declared is None else
