@@ -1,0 +1,289 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "triple-umantan",
+ "date": "2026-12-03",
+ "venue": "大井",
+ "races": [
+  {
+   "raceId": "nar-2026-12-03-大井-10",
+   "track": "大井",
+   "raceNumber": 10,
+   "title": "シトリン特別Ｃ１選抜牝馬",
+   "startTime": "19:30",
+   "candidates": [
+    {
+     "number": 11,
+     "name": "カツノトキメキ",
+     "winProbability": 0.365
+    },
+    {
+     "number": 3,
+     "name": "カナホゲラ",
+     "winProbability": 0.2177
+    },
+    {
+     "number": 5,
+     "name": "シュガーバイン",
+     "winProbability": 0.1194
+    },
+    {
+     "number": 13,
+     "name": "ジュネスヒマリ",
+     "winProbability": 0.1112
+    },
+    {
+     "number": 8,
+     "name": "リオンプライム",
+     "winProbability": 0.0751
+    },
+    {
+     "number": 12,
+     "name": "ベルオーシャン",
+     "winProbability": 0.0329
+    },
+    {
+     "number": 10,
+     "name": "バイアホーン",
+     "winProbability": 0.025
+    },
+    {
+     "number": 4,
+     "name": "ピオニー",
+     "winProbability": 0.0159
+    },
+    {
+     "number": 2,
+     "name": "ハボタン",
+     "winProbability": 0.0131
+    },
+    {
+     "number": 7,
+     "name": "フェスティヴハート",
+     "winProbability": 0.0092
+    },
+    {
+     "number": 1,
+     "name": "エリザベートバディ",
+     "winProbability": 0.0075
+    },
+    {
+     "number": 9,
+     "name": "ジャストリアン",
+     "winProbability": 0.0044
+    },
+    {
+     "number": 6,
+     "name": "トップエアデール",
+     "winProbability": 0.0035
+    }
+   ],
+   "selected": [
+    {
+     "firstNumber": 11,
+     "firstName": "カツノトキメキ",
+     "secondNumber": 3,
+     "secondName": "カナホゲラ",
+     "prob": 0.099585,
+     "reason": "本線。勝率推定36.5%の11カツノトキメキが勝ち、21.8%の3カナホゲラが2着に来る組み合わせ（1着→2着の推定10.0%）。"
+    },
+    {
+     "firstNumber": 3,
+     "firstName": "カナホゲラ",
+     "secondNumber": 11,
+     "secondName": "カツノトキメキ",
+     "prob": 0.077504,
+     "reason": "押さえ。勝率推定21.8%の3カナホゲラが勝ち、36.5%の11カツノトキメキが2着に来る組み合わせ（1着→2着の推定7.8%）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-03-大井-11",
+   "track": "大井",
+   "raceNumber": 11,
+   "title": "第３回 ジェムストーン賞２歳オープン重賞",
+   "startTime": "20:10",
+   "candidates": [
+    {
+     "number": 7,
+     "name": "キングビー",
+     "winProbability": 0.1836
+    },
+    {
+     "number": 11,
+     "name": "マッドシークレット",
+     "winProbability": 0.1575
+    },
+    {
+     "number": 9,
+     "name": "アクチュエル",
+     "winProbability": 0.155
+    },
+    {
+     "number": 6,
+     "name": "サザングルーヴ",
+     "winProbability": 0.1513
+    },
+    {
+     "number": 8,
+     "name": "コパノシチリア",
+     "winProbability": 0.1172
+    },
+    {
+     "number": 5,
+     "name": "オーシンソラ",
+     "winProbability": 0.1101
+    },
+    {
+     "number": 1,
+     "name": "キョウエイアカギ",
+     "winProbability": 0.0338
+    },
+    {
+     "number": 10,
+     "name": "プレストジュピター",
+     "winProbability": 0.0195
+    },
+    {
+     "number": 4,
+     "name": "ゴールドシュミット",
+     "winProbability": 0.0176
+    },
+    {
+     "number": 13,
+     "name": "ラッキーカラー",
+     "winProbability": 0.0157
+    },
+    {
+     "number": 12,
+     "name": "トウヤレイク",
+     "winProbability": 0.0152
+    },
+    {
+     "number": 3,
+     "name": "ブエンディア",
+     "winProbability": 0.0121
+    },
+    {
+     "number": 2,
+     "name": "シガ",
+     "winProbability": 0.0114
+    }
+   ],
+   "selected": [
+    {
+     "firstNumber": 7,
+     "firstName": "キングビー",
+     "secondNumber": 11,
+     "secondName": "マッドシークレット",
+     "prob": 0.031238,
+     "reason": "本線。勝率推定18.4%の7キングビーが勝ち、15.8%の11マッドシークレットが2着に来る組み合わせ（1着→2着の推定3.1%）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "キングビー",
+     "secondNumber": 9,
+     "secondName": "アクチュエル",
+     "prob": 0.030866,
+     "reason": "押さえ。勝率推定18.4%の7キングビーが勝ち、15.5%の9アクチュエルが2着に来る組み合わせ（1着→2着の推定3.1%）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-03-大井-12",
+   "track": "大井",
+   "raceNumber": 12,
+   "title": "ゼームス坂賞Ｂ３二選抜特別",
+   "startTime": "20:50",
+   "candidates": [
+    {
+     "number": 7,
+     "name": "レゲエビーチ",
+     "winProbability": 0.392
+    },
+    {
+     "number": 12,
+     "name": "トクシーティグレ",
+     "winProbability": 0.1497
+    },
+    {
+     "number": 4,
+     "name": "ラモラック",
+     "winProbability": 0.141
+    },
+    {
+     "number": 11,
+     "name": "グレッチャー",
+     "winProbability": 0.1321
+    },
+    {
+     "number": 3,
+     "name": "キセログラフィカ",
+     "winProbability": 0.0382
+    },
+    {
+     "number": 9,
+     "name": "サトノエンパイア",
+     "winProbability": 0.0333
+    },
+    {
+     "number": 1,
+     "name": "マムティプリンス",
+     "winProbability": 0.033
+    },
+    {
+     "number": 5,
+     "name": "メビウスロマンス",
+     "winProbability": 0.0241
+    },
+    {
+     "number": 13,
+     "name": "グロワールスカイ",
+     "winProbability": 0.0212
+    },
+    {
+     "number": 6,
+     "name": "ヴィラスターリ",
+     "winProbability": 0.0093
+    },
+    {
+     "number": 2,
+     "name": "ディルムッド",
+     "winProbability": 0.0078
+    },
+    {
+     "number": 14,
+     "name": "アウトビアンキ",
+     "winProbability": 0.007
+    },
+    {
+     "number": 10,
+     "name": "リケアミネオラ",
+     "winProbability": 0.0056
+    },
+    {
+     "number": 8,
+     "name": "アレグランサ",
+     "winProbability": 0.0055
+    }
+   ],
+   "selected": [
+    {
+     "firstNumber": 7,
+     "firstName": "レゲエビーチ",
+     "secondNumber": 12,
+     "secondName": "トクシーティグレ",
+     "prob": 0.080671,
+     "reason": "本線。勝率推定39.2%の7レゲエビーチが勝ち、15.0%の12トクシーティグレが2着に来る組み合わせ（1着→2着の推定8.1%）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "レゲエビーチ",
+     "secondNumber": 4,
+     "secondName": "ラモラック",
+     "prob": 0.077129,
+     "reason": "押さえ。勝率推定39.2%の7レゲエビーチが勝ち、14.1%の4ラモラックが2着に来る組み合わせ（1着→2着の推定7.7%）。"
+    }
+   ]
+  }
+ ]
+}
