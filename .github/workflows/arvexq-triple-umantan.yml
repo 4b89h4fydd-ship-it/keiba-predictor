@@ -13,8 +13,8 @@ on:
         required: false
   schedule:
     # 08:41 JST (before the 09:13 morning posts) / 09:41 / 11:41 / 13:41.
-    - cron: "41 23 * * *"
-    - cron: "41 0 * * *"
+    - cron: "41 21 * * *"
+    - cron: "11 22 * * *"
     - cron: "41 2 * * *"
     - cron: "41 4 * * *"
 

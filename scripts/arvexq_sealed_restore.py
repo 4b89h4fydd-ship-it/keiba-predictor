@@ -93,8 +93,12 @@ METHODOLOGY_STATUS_UNCALIBRATED = "rewrite-engine-probability-uncalibrated"
 CALIBRATION_METHOD_UNCALIBRATED = "none-probabilities-uncalibrated"
 BET_REASON = ("同一モデルの結合確率上位。期待値は券種別実オッズ不足と"
               "確率校正未検証のため表示しない")
-COMBO_KINDS = {"wide": "ワイド", "quinella": "馬連", "exacta": "馬単",
-               "trio": "3連複", "trifecta": "3連単"}
+# Mirrors the publish lane's COMBO_KINDS (pinned against
+# scripts.arvexq_rewrite_publish by ConstantPinTest): the
+# grouped issuance excludes 3連複 / 3連単 since the
+# 2026-12-02 user-ordered engine repair, so a restore must
+# not re-emit them either.
+COMBO_KINDS = {"wide": "ワイド", "quinella": "馬連", "exacta": "馬単"}
 # The publish lane's ability lanes (marker ``abilityLane``) and the
 # prediction-block shape build_publish_detail stamps for each.  Any
 # other lane value fails closed: its block shape is not guessed.
