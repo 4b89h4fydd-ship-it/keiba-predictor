@@ -693,7 +693,7 @@
   function oddsAwareBets(q) {
     var o = Object.keys(q).map(Number).sort(function (x, y) { return q[y] - q[x]; });
     if (o.length < 3) return null;
-    var reason = 'オッズも加味した勝率の上位から：複勝1点＋ワイド2点（過去の払戻での検証は地方約84%・中央約89%。100%超えは未確認）';
+    var reason = '倍率も加味した勝率の上位から：複勝1点＋ワイド2点（過去の払戻での検証は地方約84%・中央約89%。100%超えは未確認）';
     var plan = [
       { kind: '複勝', combos: [[o[0]]], points: 1, reason: reason },
       { kind: 'ワイド', combos: [[o[0], o[1]], [o[0], o[2]]], points: 2, reason: reason }
@@ -843,8 +843,8 @@
         box.appendChild(list);
         box.appendChild(el('p', 'bets-sum', '合計 ' + plan.points + '点（' + (plan.points * 100).toLocaleString('ja-JP') + '円）'));
         var note = plan.withOdds
-          ? '人気のわりに勝つ見込みが高い馬を軸に、売れすぎてる馬は外して' + WIN5_POINT_CAP + '点以内で組んでいます。「妙味」は予想の勝率がオッズの1.5倍以上ある1番人気以外の馬です。予想上の的中目安 ' + pct1(plan.hit) + '（未検証の推定値です）'
-          : 'オッズがまだ出ていないため、勝つ見込みの高い順で暫定的に組んでいます（予想上の的中目安 ' + pct1(plan.hit) + '、未検証）。発売が始まると、人気との差を見て組み直します。';
+          ? '勝つ見込みのわりに売れていない馬を軸に、売れすぎてる馬は外して' + WIN5_POINT_CAP + '点以内で組んでいます。「妙味」は予想の勝率が倍率から読める勝率の1.5倍以上ある、一番売れている馬以外の馬です。予想上の的中目安 ' + pct1(plan.hit) + '（未検証の推定値です）'
+          : '倍率がまだ出ていないため、勝つ見込みの高い順で暫定的に組んでいます（予想上の的中目安 ' + pct1(plan.hit) + '、未検証）。発売が始まると、売れ方との差を見て組み直します。';
         box.appendChild(el('p', 'bets-note', note));
         app.appendChild(box);
       });
@@ -910,7 +910,7 @@
         });
         box.appendChild(list);
         box.appendChild(el('p', 'bets-sum', '合計 ' + points + '点（' + (points * 100).toLocaleString('ja-JP') + '円）'));
-        box.appendChild(el('p', 'bets-note', '各レースで選んだ馬単に、オッズが出ていれば「人気のわりに来る見込みが高い組み合わせ」を足して最大3点ずつ。予想上の的中目安 ' + pct1(hit) + '（未検証の推定値です）'));
+        box.appendChild(el('p', 'bets-note', '各レースで選んだ馬単に、発売後なら「勝つ見込みのわりに売れていない組み合わせ」を足して最大3点ずつ。予想上の的中目安 ' + pct1(hit) + '（未検証の推定値です）'));
         app.appendChild(box);
       });
     }).catch(function () {
@@ -929,7 +929,7 @@
     var t = String(r.at).slice(11, 16);
     var box = el('div', 'update-badge');
     box.appendChild(el('span', 'update-chip', '更新'));
-    box.appendChild(el('span', 'update-text', t + ' 印をオッズ込みで更新（勝率・3着内率はオッズなしの予想）'));
+    box.appendChild(el('span', 'update-text', t + ' 印を倍率込みで更新（勝率・3着内率は倍率なしの予想）'));
     return box;
   }
 
