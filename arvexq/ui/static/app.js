@@ -417,9 +417,11 @@
         var li = el('li');
         li.appendChild(jushoshikiRaceLink(race));
         (Array.isArray(race.selected) ? race.selected : []).forEach(function (s) {
+          /* The bet itself is horse numbers only, "11-3" form
+             (2026-12-03, user order); the reason under it keeps
+             number + name. */
           li.appendChild(jushoshikiSelected(
-            String(s.firstNumber) + '番 ' + String(s.firstName || '') + ' → ' +
-            String(s.secondNumber) + '番 ' + String(s.secondName || ''), s.reason));
+            String(s.firstNumber) + '-' + String(s.secondNumber), s.reason));
         });
         list.appendChild(li);
       });
@@ -768,8 +770,10 @@
      over-bet) and model >= 5%, within WIN5_POINT_CAP points. No return
      estimate is shown: the model is overconfident on its top picks, so
      model/market ratios overstate value. Without live odds the plan
-     falls back to model probability only. */
-  var WIN5_POINT_CAP = 48;
+     falls back to model probability only. The cap is 50 points =
+     5,000 yen at 100 yen a point (raised from 48 on 2026-12-03, user
+     order "もうちょい買い目ふやしていいよ。5000円以内"). */
+  var WIN5_POINT_CAP = 50;
   function win5Plan(races, markets) {
     var legs = races.map(function (race, i) {
       var mk = markets[i];
@@ -835,7 +839,10 @@
           l.chosen.forEach(function (x) {
             var fav = l.chosen.concat(l.rest).every(function (y) { return !(y.q > x.q); });
             var tag = x.r != null && x.r >= 1.5 && !fav ? ' 妙味' : '';
-            cells.appendChild(el('span', 'bets-combo' + (tag ? ' value' : ''), (x.mark || '') + x.number + ' ' + x.name + tag));
+            /* Bets are horse numbers only (2026-12-03, user order
+               "12-6とかの表示にして馬名いらんわー"); names live on
+               the WIN5 list page and in the reasons. */
+            cells.appendChild(el('span', 'bets-combo' + (tag ? ' value' : ''), String(x.number) + tag));
           });
           li.appendChild(cells);
           list.appendChild(li);
@@ -903,14 +910,14 @@
           cells.appendChild(el('span', 'bets-leg', String(race.track || '') + String(race.raceNumber) + 'R'));
           picks.forEach(function (x) {
             var tag = x.r != null && x.r >= 2 ? ' 妙味' : '';
-            cells.appendChild(el('span', 'bets-combo' + (tag ? ' value' : ''), x.a + '→' + x.b + tag));
+            cells.appendChild(el('span', 'bets-combo' + (tag ? ' value' : ''), x.a + '-' + x.b + tag));
           });
           li.appendChild(cells);
           list.appendChild(li);
         });
         box.appendChild(list);
         box.appendChild(el('p', 'bets-sum', '合計 ' + points + '点（' + (points * 100).toLocaleString('ja-JP') + '円）'));
-        box.appendChild(el('p', 'bets-note', '各レースで選んだ馬単に、発売後なら「勝つ見込みのわりに売れていない組み合わせ」を足して最大3点ずつ。予想上の的中目安 ' + pct1(hit) + '（未検証の推定値です）'));
+        box.appendChild(el('p', 'bets-note', '各レースで選んだ馬単に、発売後なら「勝つ見込みのわりに売れていない組み合わせ」を足しています。予想上の的中目安 ' + pct1(hit) + '（未検証の推定値です）'));
         app.appendChild(box);
       });
     }).catch(function () {
