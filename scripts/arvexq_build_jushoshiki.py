@@ -64,16 +64,31 @@ jockey's record at the course or in big races, and what a rider
 change means (a substitute for the regular jockey, or a booking
 the stable made to win).
 
+The WIN5 file also carries a "plan": the bet plan itself, computed
+here from the candidate pools (model win probabilities only, no
+market figures) -- each leg starts from its most likely winner,
+then horses are added where the model hit chance rises most per
+extra point, within WIN5_POINT_CAP points.  The app and the X post
+both render this plan as published; neither rebuilds its own (the
+app used to rebuild it from live odds, so the screen and the post
+could disagree -- 2026-12-03, user order).  Each pick carries the
+reason it was picked: the review step's reason when the runner is
+one of the race's "selected" entries, otherwise a plain statement
+of its published win probability and its rank in the pool.  No
+figure is invented here either.
+
 Either product may be omitted; only the requested files are written.
 """
 from __future__ import annotations
 
 import argparse
 import json
+import math
 import sys
 from pathlib import Path
 
 VERSION = "arvexq-jushoshiki-v1"
+WIN5_POINT_CAP = 50
 TRIPLE_VENUES = ("大井", "川崎", "船橋", "浦和", "門別")
 MARK_SYMBOLS = ("◎", "○", "▲", "△", "☆")
 
@@ -275,6 +290,97 @@ def _apply_selected(
     return consumed
 
 
+def _pct(x: float) -> str:
+    return f"{x * 100:.1f}%"
+
+
+def _win5_plan(races: list[dict], marks_by_id: dict) -> dict:
+    """The published WIN5 bet plan, from the candidate pools only.
+
+    Each leg starts from its most likely winner; horses are then
+    added one at a time where the model hit chance rises most per
+    extra point, among runners with win probability >= 5%, while
+    the combination total stays within WIN5_POINT_CAP points
+    (50 points = 5,000 yen at 100 yen a point).  This is the one
+    plan: the app and the X post render it as written here.
+    """
+    legs = []
+    for race in races:
+        pool = [
+            {"number": int(c["number"]), "name": str(c.get("name") or ""),
+             "p": float(c.get("winProbability") or 0)}
+            for c in race.get("candidates") or []
+        ]
+        pool = [x for x in pool if x["p"] > 0]
+        pool.sort(key=lambda x: (-x["p"], x["number"]))
+        start = pool[0] if pool else None
+        rest = [x for x in pool if x is not start and x["p"] >= 0.05]
+        legs.append({"race": race, "pool": pool,
+                     "chosen": [start] if start else [], "rest": rest})
+
+    def points() -> int:
+        n = 1
+        for leg in legs:
+            n *= max(1, len(leg["chosen"]))
+        return n
+
+    def sump(arr: list[dict]) -> float:
+        return sum(x["p"] for x in arr)
+
+    while True:
+        best = None
+        best_ratio = 0.0
+        for leg in legs:
+            if not leg["rest"]:
+                continue
+            k = len(leg["chosen"])
+            if points() / k * (k + 1) > WIN5_POINT_CAP:
+                continue
+            a = sump(leg["chosen"])
+            b = a + leg["rest"][0]["p"]
+            if not a > 0:
+                continue
+            ratio = math.log(b / a) / math.log((k + 1) / k)
+            if ratio > best_ratio:
+                best_ratio, best = ratio, leg
+        if best is None:
+            break
+        best["chosen"].append(best["rest"].pop(0))
+
+    out_legs = []
+    for leg in legs:
+        race = leg["race"]
+        rank = {x["number"]: i + 1 for i, x in enumerate(leg["pool"])}
+        selected_reasons = {
+            int(s["number"]): str(s["reason"])
+            for s in race.get("selected") or []
+            if isinstance(s, dict) and s.get("number") is not None and s.get("reason")
+        }
+        marks_by_name = marks_by_id.get(race["raceId"], {})
+        picks = []
+        for x in leg["chosen"]:
+            r = rank[x["number"]]
+            reason = selected_reasons.get(x["number"])
+            if not reason:
+                if r == 1:
+                    reason = f"勝率推定{_pct(x['p'])}で、このレースの1番手。"
+                else:
+                    reason = f"勝率推定{_pct(x['p'])}で、このレースの{r}番手の評価。"
+            pick = {
+                "number": x["number"],
+                "name": x["name"],
+                "winProbability": x["p"],
+                "rank": r,
+            }
+            mark = marks_by_name.get(x["name"])
+            if mark:
+                pick["mark"] = mark
+            pick["reason"] = reason
+            picks.append(pick)
+        out_legs.append({"raceId": race["raceId"], "picks": picks})
+    return {"points": points(), "legs": out_legs}
+
+
 def _build(
     date: str, race_ids: list[str], packs_dir: Path, kind: str
 ) -> tuple[list[dict], dict]:
@@ -331,6 +437,7 @@ def main(argv: list[str] | None = None) -> int:
             "kind": "win5",
             "date": date,
             "races": races,
+            "plan": _win5_plan(races, marks_by_id),
         }
         target = args.out_dir / "win5" / f"{date}.json"
         target.parent.mkdir(parents=True, exist_ok=True)
