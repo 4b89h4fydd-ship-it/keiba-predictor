@@ -5,7 +5,12 @@ Target races: 南関東 (大井・川崎・船橋・浦和) sells トリプル�
 last three races, so the venue's last three published races are used.
 Selections per race (from the published win probabilities, Harville exacta):
   本線 — the most likely 1st→2nd pair
-  押さえ — the next most likely pair
+  押さえ — the following pairs, in probability order
+Every race starts from 本線+押さえ (2 pairs); the legs are then widened
+one pair at a time, thinnest leg first (ties: the leg whose next pair is
+most likely), while the combination total stays within MAX_POINTS
+points — 50 points = 5,000 yen at 100 yen a point (2026-12-03, user
+order "もうちょい買い目ふやしていいよ。5000円以内").
 Reasons state only the published figures; no odds are used.
 
   python scripts/arvexq_auto_triple.py --date 2026-12-02
@@ -22,6 +27,7 @@ import tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = os.path.join(ROOT, "arvexq", "ui", "static", "api-static")
 NANKAN = ("大井", "川崎", "船橋", "浦和")
+MAX_POINTS = 50
 
 
 def _pct(x: float) -> str:
@@ -67,6 +73,39 @@ def pairs(cands: list[dict]) -> list[tuple[float, dict, dict]]:
     return out
 
 
+def plan_counts(all_pairs: list[list], cap: int = MAX_POINTS) -> list[int]:
+    """Per-race pick counts.  Every race starts from 2 pairs (本線 +
+    押さえ, or fewer when the race has fewer pairs); then the thinnest
+    leg is widened one pair at a time — ties go to the leg whose next
+    pair is most likely — while the product of the counts (the ticket
+    total) stays within cap points."""
+    counts = [min(2, len(ps)) for ps in all_pairs]
+
+    def total(cs: list[int]) -> int:
+        t = 1
+        for c in cs:
+            t *= max(1, c)
+        return t
+
+    while True:
+        best = None
+        best_key = None
+        for i, ps in enumerate(all_pairs):
+            if counts[i] >= len(ps):
+                continue
+            trial = counts[:]
+            trial[i] += 1
+            if total(trial) > cap:
+                continue
+            key = (counts[i], -ps[counts[i]][0], i)
+            if best_key is None or key < best_key:
+                best_key = key
+                best = i
+        if best is None:
+            return counts
+        counts[best] += 1
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True)
@@ -81,18 +120,19 @@ def main() -> int:
     subprocess.run(build, check=True)
     out_path = os.path.join(API, "triple-umantan", f"{a.date}.json")
     data = json.load(open(out_path, encoding="utf-8"))
+    all_pairs = [pairs(race.get("candidates") or []) for race in data["races"]]
+    counts = plan_counts(all_pairs)
     selected = {}
-    for race in data["races"]:
-        ps = pairs(race.get("candidates") or [])
+    for race, ps, n_picks in zip(data["races"], all_pairs, counts):
         if not ps:
             continue
         picks = []
-        for i, (p, x, y) in enumerate(ps[:2]):
+        for i, (p, x, y) in enumerate(ps[:n_picks]):
             label = "本線" if i == 0 else "押さえ"
             picks.append({
                 "first": x["number"], "second": y["number"],
-                "reason": (f"{label}。勝率推定{_pct(x['winProbability'])}の{x['number']}{x['name']}が勝ち、"
-                           f"{_pct(y['winProbability'])}の{y['number']}{y['name']}が2着に来る組み合わせ"
+                "reason": (f"{label}。勝率推定{_pct(x['winProbability'])}の{x['number']}番{x['name']}が勝ち、"
+                           f"{_pct(y['winProbability'])}の{y['number']}番{y['name']}が2着に来る組み合わせ"
                            f"（1着→2着の推定{_pct(p)}）。"),
             })
         selected[race["raceId"]] = picks
