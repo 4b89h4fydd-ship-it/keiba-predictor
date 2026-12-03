@@ -296,5 +296,56 @@ class TestRaceIdentity(unittest.TestCase):
         self.assertTrue(nar_urls[1].startswith("https://nar.sp.netkeiba.com/"))
 
 
+# レース見出し + RaceData01（タイトル抽出用）
+META_HTML = """
+<html><head><title>テスト賞 結果・払戻 | 2026年11月29日 東京1R
+レース情報(JRA) - netkeiba</title></head><body>
+<div class="RaceList_NameBox"><h1 class="Race_Name">テスト賞</h1></div>
+<div class="RaceData01">15:40発走 / ダ1600m (右) / 天候:曇 / 馬場:稍重</div>
+</body></html>
+"""
+
+# 見出し要素が無く、タイトルは document title のみ（地方の実形式）
+META_TITLE_ONLY_HTML = """
+<html><head><title>C2 結果・払戻 | 2026年11月16日 水沢1R
+地方競馬レース情報 - netkeiba</title></head><body>
+<div class="RaceData01">ダ1300m / 天候:晴 / 馬場:良</div>
+</body></html>
+"""
+
+
+class TestPersonsAndMeta(unittest.TestCase):
+    """persons（騎手・調教師・斤量）と raceMeta（タイトル含む）の
+    サイドチャネル。research/results への学習データ基盤として、
+    結果表にしか出ない斤量とレースタイトルを落とさないこと。"""
+
+    def test_persons_carry_jockey_and_weight(self):
+        persons = nk.parse_persons(DESKTOP_HTML)
+        self.assertEqual(persons["12"]["jockey"], "富田")
+        self.assertEqual(persons["12"]["carriedWeight"], 56.0)
+        self.assertEqual(persons["8"]["jockey"], "川田")
+        self.assertEqual(persons["8"]["carriedWeight"], 56.0)
+        self.assertEqual(persons["2"]["carriedWeight"], 56.0)
+
+    def test_meta_title_from_name_box(self):
+        meta = nk.parse_race_meta(META_HTML)
+        self.assertEqual(meta["title"], "テスト賞")
+        self.assertEqual(meta["surface"], "ダート")
+        self.assertEqual(meta["distance"], 1600)
+        self.assertEqual(meta["weather"], "曇")
+        self.assertEqual(meta["condition"], "稍重")
+
+    def test_meta_title_from_document_title(self):
+        meta = nk.parse_race_meta(META_TITLE_ONLY_HTML)
+        self.assertEqual(meta["title"], "C2")
+        self.assertEqual(meta["distance"], 1300)
+
+    def test_meta_generic_title_is_not_a_race_title(self):
+        # 「レース結果」のような汎用タイトルをレース名として
+        # 拾わない（DESKTOP_HTML の <title> はその形式）。
+        meta = nk.parse_race_meta(DESKTOP_HTML)
+        self.assertNotIn("title", meta)
+
+
 if __name__ == "__main__":
     unittest.main()
