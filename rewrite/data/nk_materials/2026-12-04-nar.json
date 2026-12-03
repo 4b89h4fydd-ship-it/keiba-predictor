@@ -2,7 +2,7 @@
  "version": "nk-materials-v14",
  "date": "2026-12-04",
  "source": "netkeiba-forward-collection",
- "generatedAt": "2026-12-03T16:36:18+09:00",
+ "generatedAt": "2026-12-03T20:09:54+09:00",
  "fieldCoverage": {
   "horses": 378,
   "speed": 292,
@@ -331,7 +331,8 @@
       "name": "サンライズアトム",
       "marks": {
        "古澤": "○",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -441,7 +442,8 @@
       "name": "テイケイヴィーノ",
       "marks": {
        "古澤": "◎",
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -551,7 +553,9 @@
      },
      "press": {
       "name": "ワキノフラッシュ",
-      "marks": {},
+      "marks": {
+       "マリア": "▲"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -773,7 +777,8 @@
      "press": {
       "name": "ラロワイヤル",
       "marks": {
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -994,7 +999,9 @@
      },
      "press": {
       "name": "フロストシティ",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -1356,7 +1363,8 @@
       "name": "ヤシロキャンディ",
       "marks": {
        "古澤": "◎",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -1425,7 +1433,8 @@
       "name": "ダイヤクシン",
       "marks": {
        "古澤": "△",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -1494,7 +1503,8 @@
       "name": "ゴールドイコロアイ",
       "marks": {
        "古澤": "○",
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -1563,7 +1573,8 @@
       "name": "フライトリーダー",
       "marks": {
        "古澤": "☆",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -1641,7 +1652,8 @@
      "press": {
       "name": "アクベンス",
       "marks": {
-       "古澤": "▲"
+       "古澤": "▲",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -1861,7 +1873,7 @@
       "finalWin": null,
       "placeLow": null,
       "placeHigh": null,
-      "forecastWin": 114.6
+      "forecastWin": 104.6
      },
      "horseAnalysis": {
       "overall": "C",
@@ -1939,7 +1951,8 @@
      "press": {
       "name": "クラインアベニュー",
       "marks": {
-       "古澤": "☆"
+       "古澤": "☆",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -1964,7 +1977,7 @@
       "finalWin": null,
       "placeLow": null,
       "placeHigh": null,
-      "forecastWin": 45.9
+      "forecastWin": 41.7
      },
      "horseAnalysis": {
       "overall": "B",
@@ -2163,7 +2176,7 @@
       "finalWin": null,
       "placeLow": null,
       "placeHigh": null,
-      "forecastWin": 50.1
+      "forecastWin": 45.1
      },
      "horseAnalysis": {
       "overall": "A",
@@ -2266,7 +2279,7 @@
       "finalWin": null,
       "placeLow": null,
       "placeHigh": null,
-      "forecastWin": 98.3
+      "forecastWin": 83.6
      },
      "horseAnalysis": {
       "overall": "C",
@@ -2366,7 +2379,7 @@
       "finalWin": null,
       "placeLow": null,
       "placeHigh": null,
-      "forecastWin": 140.0
+      "forecastWin": 125.3
      },
      "horseAnalysis": {
       "overall": "B",
@@ -2469,7 +2482,7 @@
       "finalWin": null,
       "placeLow": null,
       "placeHigh": null,
-      "forecastWin": 13.5
+      "forecastWin": 11.8
      },
      "horseAnalysis": {
       "overall": "C",
@@ -2547,7 +2560,8 @@
       "name": "サマサマ",
       "marks": {
        "古澤": "○",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -2572,7 +2586,7 @@
       "finalWin": null,
       "placeLow": null,
       "placeHigh": null,
-      "forecastWin": 14.8
+      "forecastWin": 12.7
      },
      "horseAnalysis": {
       "overall": "C",
@@ -2672,7 +2686,7 @@
       "finalWin": null,
       "placeLow": null,
       "placeHigh": null,
-      "forecastWin": 197.1
+      "forecastWin": 177.3
      },
      "horseAnalysis": {
       "overall": "B",
@@ -2751,7 +2765,8 @@
       "name": "ワンライトマン",
       "marks": {
        "古澤": "△",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -2776,7 +2791,7 @@
       "finalWin": null,
       "placeLow": null,
       "placeHigh": null,
-      "forecastWin": 2.1
+      "forecastWin": 2.0
      },
      "horseAnalysis": {
       "overall": "A",
@@ -2847,7 +2862,9 @@
      },
      "press": {
       "name": "デーモンバローズ",
-      "marks": {},
+      "marks": {
+       "マリア": "◎"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -2871,7 +2888,7 @@
       "finalWin": null,
       "placeLow": null,
       "placeHigh": null,
-      "forecastWin": 2.1
+      "forecastWin": 2.0
      },
      "horseAnalysis": {
       "overall": "A",
@@ -3338,7 +3355,8 @@
       "name": "シバノストムキット",
       "marks": {
        "古澤": "☆",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -3442,7 +3460,8 @@
       "name": "アウトサイドベット",
       "marks": {
        "古澤": "▲",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -3539,7 +3558,8 @@
      "press": {
       "name": "アビル",
       "marks": {
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -3846,7 +3866,9 @@
      },
      "press": {
       "name": "アカキチノイレブン",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -4047,7 +4069,8 @@
      "press": {
       "name": "メイショウウナバラ",
       "marks": {
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -4327,7 +4350,8 @@
       "name": "アコーダンス",
       "marks": {
        "古澤": "◎",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -4873,7 +4897,8 @@
       "name": "プリュスエクラ",
       "marks": {
        "古澤": "△",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -5096,7 +5121,8 @@
       "name": "エイシンジコクテン",
       "marks": {
        "古澤": "▲",
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -5207,7 +5233,8 @@
      "press": {
       "name": "ナムラデュラン",
       "marks": {
-       "古澤": "☆"
+       "古澤": "☆",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -5317,7 +5344,9 @@
      },
      "press": {
       "name": "サンライズプライド",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -5945,7 +5974,8 @@
      "press": {
       "name": "ホワイトフレイムス",
       "marks": {
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -6452,7 +6482,9 @@
      },
      "press": {
       "name": "ルナフィオーレ",
-      "marks": {},
+      "marks": {
+       "マリア": "○"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -6752,7 +6784,8 @@
      "press": {
       "name": "グッデイ",
       "marks": {
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -6854,7 +6887,9 @@
      },
      "press": {
       "name": "エコロデュラン",
-      "marks": {},
+      "marks": {
+       "マリア": "▲"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -6957,7 +6992,8 @@
       "name": "アセンディア",
       "marks": {
        "古澤": "▲",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -7157,7 +7193,9 @@
      },
      "press": {
       "name": "マキシマムレーヴ",
-      "marks": {},
+      "marks": {
+       "マリア": "◎"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -7259,7 +7297,8 @@
      "press": {
       "name": "シナモンショコラ",
       "marks": {
-       "古澤": "☆"
+       "古澤": "☆",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -7357,7 +7396,8 @@
       "name": "テンクウワールド",
       "marks": {
        "古澤": "◎",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -7461,7 +7501,8 @@
       "name": "クールブレーブ",
       "marks": {
        "古澤": "○",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -7653,7 +7694,8 @@
       "name": "ニネンエフグミ",
       "marks": {
        "古澤": "▲",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -8226,7 +8268,8 @@
       "name": "エイシンミスリル",
       "marks": {
        "古澤": "☆",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -8514,7 +8557,8 @@
       "name": "ブライトキングダム",
       "marks": {
        "古澤": "○",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -8722,7 +8766,8 @@
      "press": {
       "name": "アドフランマム",
       "marks": {
-       "古澤": "▲"
+       "古澤": "▲",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -8826,7 +8871,8 @@
       "name": "ベスポジ",
       "marks": {
        "古澤": "◎",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -9024,7 +9070,8 @@
      "press": {
       "name": "キヨタリート",
       "marks": {
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -9502,7 +9549,8 @@
       "name": "カフジミモレット",
       "marks": {
        "古澤": "◎",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -9717,7 +9765,8 @@
       "name": "ワンダーブレス",
       "marks": {
        "古澤": "▲",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -9814,7 +9863,8 @@
      "press": {
       "name": "マカホウ",
       "marks": {
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -10121,7 +10171,8 @@
      "press": {
       "name": "シンショク",
       "marks": {
-       "古澤": "△"
+       "古澤": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -10218,7 +10269,8 @@
      "press": {
       "name": "エイシンキーンラン",
       "marks": {
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -10613,7 +10665,9 @@
      },
      "press": {
       "name": "ヤマタケボニータ",
-      "marks": {},
+      "marks": {
+       "マリア": "○"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -10835,7 +10889,8 @@
      "press": {
       "name": "シタベッド",
       "marks": {
-       "古澤": "△"
+       "古澤": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -10941,7 +10996,8 @@
       "name": "アティラン",
       "marks": {
        "古澤": "○",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -11048,7 +11104,8 @@
       "name": "トゥレネヴェリテ",
       "marks": {
        "古澤": "☆",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -11270,7 +11327,8 @@
      "press": {
       "name": "ボンヌーヴェル",
       "marks": {
-       "古澤": "◎"
+       "古澤": "◎",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -11883,7 +11941,8 @@
      "press": {
       "name": "アンノドミニ",
       "marks": {
-       "古澤": "○"
+       "古澤": "○",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -11986,7 +12045,8 @@
      "press": {
       "name": "ミルトプライム",
       "marks": {
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -12403,7 +12463,8 @@
       "name": "オーケン",
       "marks": {
        "古澤": "▲",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -12716,7 +12777,9 @@
      },
      "press": {
       "name": "シアージスト",
-      "marks": {},
+      "marks": {
+       "マリア": "○"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -12819,7 +12882,8 @@
       "name": "エイシンリガーズ",
       "marks": {
        "古澤": "◎",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -13337,7 +13401,8 @@
       "name": "パズー",
       "marks": {
        "古澤": "○",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -13659,7 +13724,8 @@
       "name": "アースインハマー",
       "marks": {
        "古澤": "△",
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -13964,7 +14030,8 @@
      "press": {
       "name": "シャオシンユン",
       "marks": {
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -14066,7 +14133,9 @@
      },
      "press": {
       "name": "ドンデンガエシ",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -14167,7 +14236,9 @@
      },
      "press": {
       "name": "ゼウスシルエット",
-      "marks": {},
+      "marks": {
+       "マリア": "▲"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -14640,7 +14711,8 @@
      "press": {
       "name": "エクラシェール",
       "marks": {
-       "浅野": "△"
+       "浅野": "△",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -14749,7 +14821,9 @@
      },
      "press": {
       "name": "シュヴァルニブロン",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -14966,7 +15040,8 @@
      "press": {
       "name": "ブライトテラ",
       "marks": {
-       "浅野": "☆"
+       "浅野": "☆",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -15289,7 +15364,8 @@
       "name": "オアシスアラン",
       "marks": {
        "浅野": "◎",
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -15826,7 +15902,8 @@
      "press": {
       "name": "エムオーナイナー",
       "marks": {
-       "浅野": "△"
+       "浅野": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -16145,7 +16222,8 @@
      "press": {
       "name": "エレレラナキラ",
       "marks": {
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -16257,7 +16335,8 @@
       "name": "ブラヴォケラトプス",
       "marks": {
        "浅野": "▲",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -16479,7 +16558,8 @@
      "press": {
       "name": "クルーミーズクライ",
       "marks": {
-       "浅野": "☆"
+       "浅野": "☆",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -16696,7 +16776,8 @@
       "name": "スクラッチクラッチ",
       "marks": {
        "浅野": "◎",
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -16917,7 +16998,8 @@
       "name": "エキゾチックガール",
       "marks": {
        "浅野": "○",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -17277,7 +17359,8 @@
       "name": "セルペンテ",
       "marks": {
        "浅野": "☆",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -17358,7 +17441,8 @@
      "press": {
       "name": "ジートップ",
       "marks": {
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -17599,7 +17683,8 @@
      "press": {
       "name": "スペシャルビート",
       "marks": {
-       "浅野": "▲"
+       "浅野": "▲",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -17681,7 +17766,8 @@
       "name": "シファン",
       "marks": {
        "浅野": "○",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -17762,7 +17848,8 @@
      "press": {
       "name": "クロスレールウェイ",
       "marks": {
-       "浅野": "◎"
+       "浅野": "◎",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -17972,7 +18059,8 @@
       "name": "カンカンガクガク",
       "marks": {
        "浅野": "▲",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -18054,7 +18142,8 @@
       "name": "ルビーカナロア",
       "marks": {
        "浅野": "☆",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -18217,7 +18306,8 @@
       "name": "テンプノサイ",
       "marks": {
        "浅野": "△",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -18378,7 +18468,9 @@
      },
      "press": {
       "name": "アロストーン",
-      "marks": {},
+      "marks": {
+       "マリア": "▲"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -18458,7 +18550,8 @@
      "press": {
       "name": "ツキノワルツ",
       "marks": {
-       "浅野": "◎"
+       "浅野": "◎",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -18681,7 +18774,8 @@
      "press": {
       "name": "グラスハーティー",
       "marks": {
-       "浅野": "△"
+       "浅野": "△",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -19504,7 +19598,9 @@
      },
      "press": {
       "name": "タビニュ",
-      "marks": {},
+      "marks": {
+       "マリア": "◎"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -19605,7 +19701,9 @@
      },
      "press": {
       "name": "ベイステート",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -19706,7 +19804,8 @@
      "press": {
       "name": "アエノジャッジ",
       "marks": {
-       "浅野": "○"
+       "浅野": "○",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -19809,7 +19908,8 @@
      "press": {
       "name": "ドレッドノート",
       "marks": {
-       "浅野": "△"
+       "浅野": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -20243,7 +20343,8 @@
      "press": {
       "name": "ボビー",
       "marks": {
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -20345,7 +20446,8 @@
      "press": {
       "name": "ブルーリベリュール",
       "marks": {
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -20864,7 +20966,8 @@
      "press": {
       "name": "キャッチアファイア",
       "marks": {
-       "浅野": "◎"
+       "浅野": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -20967,7 +21070,8 @@
      "press": {
       "name": "ワイルドノブクン",
       "marks": {
-       "浅野": "△"
+       "浅野": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -21068,7 +21172,9 @@
      },
      "press": {
       "name": "トモノホマレ",
-      "marks": {},
+      "marks": {
+       "マリア": "○"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -21601,7 +21707,8 @@
      "press": {
       "name": "アイビーフレイア",
       "marks": {
-       "浅野": "△"
+       "浅野": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -21707,7 +21814,8 @@
       "name": "ワイドヴァリエンテ",
       "marks": {
        "浅野": "◎",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -21812,7 +21920,8 @@
      "press": {
       "name": "オレンジルシファー",
       "marks": {
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -21919,7 +22028,8 @@
       "name": "イノセントワールド",
       "marks": {
        "浅野": "○",
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -22136,7 +22246,8 @@
       "name": "モンタナマジック",
       "marks": {
        "浅野": "▲",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -22461,7 +22572,8 @@
       "name": "アズライトアスール",
       "marks": {
        "浅野": "◎",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -22658,7 +22770,8 @@
      "press": {
       "name": "シンエンドーツダ",
       "marks": {
-       "浅野": "☆"
+       "浅野": "☆",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -22762,7 +22875,8 @@
       "name": "スカイイズユアーズ",
       "marks": {
        "浅野": "○",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -23169,7 +23283,8 @@
       "name": "フクオトコ",
       "marks": {
        "浅野": "△",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -23280,7 +23395,8 @@
      "press": {
       "name": "アフロライデル",
       "marks": {
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -23552,7 +23668,8 @@
       "name": "ノベンバーステップ",
       "marks": {
        "浅野": "☆",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -23756,7 +23873,8 @@
      "press": {
       "name": "サマニデンカ",
       "marks": {
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -23854,7 +23972,8 @@
       "name": "ガーベラフレイバー",
       "marks": {
        "浅野": "◎",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -24274,7 +24393,8 @@
      "press": {
       "name": "ディアシンバ",
       "marks": {
-       "浅野": "△"
+       "浅野": "△",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -24579,7 +24699,8 @@
      "press": {
       "name": "ファーストフォルテ",
       "marks": {
-       "浅野": "○"
+       "浅野": "○",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -25003,7 +25124,8 @@
      "press": {
       "name": "ボナーテソーロ",
       "marks": {
-       "吉川": "☆"
+       "吉川": "☆",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -25621,7 +25743,8 @@
       "name": "ビーンスモークモカ",
       "marks": {
        "CP予想": "▲",
-       "吉川": "▲"
+       "吉川": "▲",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -25726,7 +25849,8 @@
       "marks": {
        "浅野": "○",
        "CP予想": "○",
-       "吉川": "◎"
+       "吉川": "◎",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -25831,7 +25955,8 @@
       "marks": {
        "浅野": "◎",
        "CP予想": "◎",
-       "吉川": "○"
+       "吉川": "○",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -26231,7 +26356,9 @@
      },
      "press": {
       "name": "アートフォーム",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -26568,7 +26695,8 @@
       "marks": {
        "浅野": "☆",
        "CP予想": "▲",
-       "吉川": "▲"
+       "吉川": "▲",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -26672,7 +26800,8 @@
       "name": "ヘイシリン",
       "marks": {
        "浅野": "△",
-       "吉川": "☆"
+       "吉川": "☆",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -27601,7 +27730,8 @@
       "marks": {
        "浅野": "△",
        "CP予想": "△",
-       "吉川": "△"
+       "吉川": "△",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -27706,7 +27836,8 @@
       "marks": {
        "浅野": "○",
        "CP予想": "○",
-       "吉川": "△"
+       "吉川": "△",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -27810,7 +27941,8 @@
       "name": "カセノタイガー",
       "marks": {
        "浅野": "▲",
-       "吉川": "◎"
+       "吉川": "◎",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -28362,7 +28494,8 @@
       "name": "ジーティートレイン",
       "marks": {
        "浅野": "△",
-       "吉川": "△"
+       "吉川": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -29175,7 +29308,8 @@
       "marks": {
        "浅野": "☆",
        "CP予想": "△",
-       "吉川": "○"
+       "吉川": "○",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -29278,7 +29412,8 @@
      "press": {
       "name": "レジェンドウェイ",
       "marks": {
-       "吉川": "☆"
+       "吉川": "☆",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -29385,7 +29520,8 @@
       "marks": {
        "浅野": "▲",
        "CP予想": "▲",
-       "吉川": "▲"
+       "吉川": "▲",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -29599,7 +29735,8 @@
       "marks": {
        "浅野": "◎",
        "CP予想": "◎",
-       "吉川": "◎"
+       "吉川": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -29830,7 +29967,8 @@
      "press": {
       "name": "エイシンニケ",
       "marks": {
-       "古澤": "○"
+       "古澤": "○",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -30040,7 +30178,9 @@
      },
      "press": {
       "name": "ミラージュノワール",
-      "marks": {},
+      "marks": {
+       "マリア": "◎"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -30253,7 +30393,9 @@
      },
      "press": {
       "name": "ケンブリッジサクラ",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -30363,7 +30505,8 @@
      "press": {
       "name": "ランランリンリン",
       "marks": {
-       "古澤": "◎"
+       "古澤": "◎",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -30475,7 +30618,8 @@
       "name": "マルキスト",
       "marks": {
        "古澤": "▲",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -31305,7 +31449,8 @@
       "name": "ドロンパ",
       "marks": {
        "古澤": "☆",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -31632,7 +31777,8 @@
       "name": "キングジェネシス",
       "marks": {
        "古澤": "▲",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -31743,7 +31889,8 @@
      "press": {
       "name": "レジオンポレール",
       "marks": {
-       "古澤": "◎"
+       "古澤": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -31958,7 +32105,8 @@
       "name": "フォーエバーラブ",
       "marks": {
        "古澤": "○",
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -32068,7 +32216,9 @@
      },
      "press": {
       "name": "シャトーホークビル",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -32456,7 +32606,8 @@
       "name": "タイセイネクサス",
       "marks": {
        "古澤": "△",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -32667,7 +32818,9 @@
      },
      "press": {
       "name": "キャンティ",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -32890,7 +33043,8 @@
       "name": "センリョウヤクシャ",
       "marks": {
        "古澤": "○",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -33104,7 +33258,8 @@
      "press": {
       "name": "アドバンスモダン",
       "marks": {
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -33311,7 +33466,9 @@
      },
      "press": {
       "name": "クールチェンジ",
-      "marks": {},
+      "marks": {
+       "マリア": "◎"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -33590,7 +33747,8 @@
       "name": "ウインアベリア",
       "marks": {
        "古澤": "◎",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -33809,7 +33967,8 @@
      "press": {
       "name": "オパールグリーン",
       "marks": {
-       "古澤": "☆"
+       "古澤": "☆",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -33912,7 +34071,8 @@
      "press": {
       "name": "パーパスポイント",
       "marks": {
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -34023,7 +34183,8 @@
      "press": {
       "name": "ジョイフルサンデー",
       "marks": {
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -34432,7 +34593,8 @@
      "press": {
       "name": "ダイナマイトガンモ",
       "marks": {
-       "古澤": "○"
+       "古澤": "○",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -35035,7 +35197,8 @@
      "press": {
       "name": "ムーンウォーリア",
       "marks": {
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -35257,7 +35420,8 @@
      "press": {
       "name": "グランゲレーロ",
       "marks": {
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -35469,7 +35633,8 @@
      "press": {
       "name": "フィールマイウェイ",
       "marks": {
-       "古澤": "○"
+       "古澤": "○",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -35801,7 +35966,8 @@
      "press": {
       "name": "ビナホイアン",
       "marks": {
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -35912,7 +36078,8 @@
      "press": {
       "name": "スカイオージ",
       "marks": {
-       "古澤": "☆"
+       "古澤": "☆",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -36299,7 +36466,8 @@
       "name": "タイセイバウンス",
       "marks": {
        "古澤": "○",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -36499,7 +36667,9 @@
      },
      "press": {
       "name": "ツマミグイ",
-      "marks": {},
+      "marks": {
+       "マリア": "▲"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -36811,7 +36981,8 @@
       "name": "オパールテソーロ",
       "marks": {
        "古澤": "△",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -36915,7 +37086,8 @@
       "name": "ヴァルク",
       "marks": {
        "古澤": "◎",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -37025,7 +37197,9 @@
      },
      "press": {
       "name": "ヤマミウルフ",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -37521,7 +37695,9 @@
      },
      "press": {
       "name": "ホウライショウ",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -37624,7 +37800,8 @@
       "name": "トリクシー",
       "marks": {
        "古澤": "◎",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -37735,7 +37912,8 @@
      "press": {
       "name": "スッサンファースト",
       "marks": {
-       "古澤": "○"
+       "古澤": "○",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -38149,7 +38327,8 @@
       "name": "プロペラシャフト",
       "marks": {
        "古澤": "☆",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -38252,7 +38431,8 @@
      "press": {
       "name": "モカプウイング",
       "marks": {
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -39070,7 +39250,8 @@
       "name": "ドールズ",
       "marks": {
        "古澤": "☆",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -39284,7 +39465,8 @@
      "press": {
       "name": "トーセンシーギリヤ",
       "marks": {
-       "古澤": "○"
+       "古澤": "○",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -39386,7 +39568,9 @@
      },
      "press": {
       "name": "ビートルジュース",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -39489,7 +39673,8 @@
      "press": {
       "name": "ポルタシャーンス",
       "marks": {
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -39700,7 +39885,8 @@
      "press": {
       "name": "ハッピーノリクン",
       "marks": {
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -41187,7 +41373,8 @@
      "press": {
       "name": "カナオールウェイズ",
       "marks": {
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -41298,7 +41485,8 @@
      "press": {
       "name": "クロッチ",
       "marks": {
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -41396,7 +41584,8 @@
      "press": {
       "name": "エイシンピストン",
       "marks": {
-       "古澤": "△"
+       "古澤": "△",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -41927,7 +42116,8 @@
       "name": "リュクスレオン",
       "marks": {
        "古澤": "▲",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -42030,7 +42220,8 @@
      "press": {
       "name": "オニマル",
       "marks": {
-       "古澤": "☆"
+       "古澤": "☆",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -42528,7 +42719,9 @@
      },
      "press": {
       "name": "スターサンドビーチ",
-      "marks": {},
+      "marks": {
+       "マリア": "○"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -42638,7 +42831,8 @@
      "press": {
       "name": "ハビビ",
       "marks": {
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -43060,7 +43254,8 @@
       "name": "ザイツィンガー",
       "marks": {
        "古澤": "○",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null
@@ -43384,7 +43579,8 @@
       "name": "アップショウグン",
       "marks": {
        "古澤": "◎",
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -43490,7 +43686,8 @@
       "name": "タロ",
       "marks": {
        "古澤": "△",
-       "CP予想": "▲"
+       "CP予想": "▲",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -43810,7 +44007,8 @@
       "name": "キセキタイム",
       "marks": {
        "古澤": "☆",
-       "CP予想": "△"
+       "CP予想": "△",
+       "マリア": "△"
       },
       "chokyo": null,
       "rating": null
@@ -43913,7 +44111,8 @@
      "press": {
       "name": "スマートアシェル",
       "marks": {
-       "古澤": "▲"
+       "古澤": "▲",
+       "マリア": "○"
       },
       "chokyo": null,
       "rating": null
@@ -44014,7 +44213,8 @@
      "press": {
       "name": "カーボナード",
       "marks": {
-       "CP予想": "◎"
+       "CP予想": "◎",
+       "マリア": "◎"
       },
       "chokyo": null,
       "rating": null
@@ -44221,7 +44421,9 @@
      },
      "press": {
       "name": "マジョリー",
-      "marks": {},
+      "marks": {
+       "マリア": "△"
+      },
       "chokyo": null,
       "rating": null
      },
@@ -44433,7 +44635,8 @@
       "name": "ベルシエル",
       "marks": {
        "古澤": "○",
-       "CP予想": "○"
+       "CP予想": "○",
+       "マリア": "▲"
       },
       "chokyo": null,
       "rating": null

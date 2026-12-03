@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-04",
+ "collector": "netkeiba_direct_collect",
+ "failures": [
+  {
+   "date": "2026-12-04",
+   "circuit": "nar",
+   "raceId": "202644120403",
+   "arvexqRaceId": "nar-2026-12-04-大井-03",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-04",
+   "circuit": "nar",
+   "raceId": "202644120403",
+   "arvexqRaceId": "nar-2026-12-04-大井-03",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 1番セルペンテ、2番ジートップ、4番ヴェールブラン、5番スペシャルビート、6番シファン、7番クロスレールウェイ",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-04",
+   "circuit": "nar",
+   "raceId": "202644120404",
+   "arvexqRaceId": "nar-2026-12-04-大井-04",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-04",
+   "circuit": "nar",
+   "raceId": "202644120404",
+   "arvexqRaceId": "nar-2026-12-04-大井-04",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 1番カンカンガクガク、2番ルビーカナロア、3番テッパンヤンキー、4番テンプノサイ、5番パラダイスジョイ、6番アロストーン",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-04",
+   "circuit": "nar",
+   "raceId": "202647120411",
+   "arvexqRaceId": "nar-2026-12-04-笠松-11",
+   "material": "analysis",
+   "reason": "AplFreqSum API has no race data for 202647120411",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-04",
+   "circuit": "nar",
+   "raceId": "202650120402",
+   "arvexqRaceId": "nar-2026-12-04-園田-02",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-04",
+   "circuit": "nar",
+   "raceId": "202650120402",
+   "arvexqRaceId": "nar-2026-12-04-園田-02",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 1番ヤシロキャンディ、2番ダイヤクシン、3番ゴールドイコロアイ、4番フライトリーダー、5番アクベンス",
+   "source": "netkeiba_direct_collect"
+  }
+ ]
+}
