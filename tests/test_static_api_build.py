@@ -214,5 +214,106 @@ class PayoutCarryOverTests(unittest.TestCase):
             self.assertEqual(model.details[RID1]["result"]["payouts"], [])
 
 
+NONFINISHERS = [{"horseNumber": 3, "name": "丙", "finish": 0,
+                 "finishLabel": "除外", "status": "除外", "marginText": "",
+                 "bodyWeight": 462, "bodyWeightChange": -3}]
+
+
+def rich_result(order=(1, 2)):
+    """The result-lane shape: full finisher fields, nonFinishers,
+    weather / condition / laps alongside the finish order."""
+    return {"status": "確定",
+            "finishers": [
+                {"horseNumber": n, "finish": i + 1,
+                 "finishLabel": f"{i + 1}着", "frameNumber": n,
+                 "name": "甲" if n == 1 else "乙",
+                 "timeSeconds": 90.0 + i, "marginText": "",
+                 "cornerPositions": [1, 1], "winOdds": 2.5,
+                 "popularity": 1, "bodyWeight": 500,
+                 "bodyWeightChange": 0, "last3FSeconds": 36.0}
+                for i, n in enumerate(order)],
+            "payouts": list(PAYOUTS), "source": "NAR公式競走成績",
+            "nonFinishers": [dict(x) for x in NONFINISHERS],
+            "raceLapTimes": [12.5, 11.9], "weather": "晴",
+            "condition": "良", "sourceUrl": "https://example.invalid/r"}
+
+
+def slim_result(order=(1, 2)):
+    """The facts-lane slim shape: same finish order, finishers
+    reduced to number / placing / time, no nonFinishers, no
+    weather / laps (2026-12-03 lane-direct full build)."""
+    return {"status": "確定",
+            "finishers": [
+                {"horseNumber": n, "finish": i + 1, "frameNumber": n,
+                 "name": "甲" if n == 1 else "乙",
+                 "timeSeconds": 90.0 + i, "cornerPositions": [1, 1]}
+                for i, n in enumerate(order)],
+            "payouts": list(PAYOUTS), "source": "NAR公式競走成績"}
+
+
+class ResultEnrichmentCarryOverTests(unittest.TestCase):
+    def test_slim_final_result_regains_nonfinishers_and_fields(self):
+        with tempfile.TemporaryDirectory() as td:
+            build_to(payload_with_result(RID1, rich_result()), td)
+            model = b.detect_model(payload_with_result(RID1, slim_result()))
+            healed = b.carry_over_result_enrichment(model, Path(td))
+            self.assertEqual(healed, [RID1])
+            result = model.details[RID1]["result"]
+            self.assertEqual(result["nonFinishers"], NONFINISHERS)
+            self.assertEqual(result["raceLapTimes"], [12.5, 11.9])
+            self.assertEqual(result["weather"], "晴")
+            self.assertEqual(result["condition"], "良")
+            fin = result["finishers"][0]
+            self.assertEqual(fin["finishLabel"], "1着")
+            self.assertEqual(fin["winOdds"], 2.5)
+            self.assertEqual(fin["bodyWeight"], 500)
+            self.assertEqual(fin["last3FSeconds"], 36.0)
+            # The graft survives the write.
+            b.build(model, Path(td), "2026-11-23T02:00:00+09:00")
+            body = json.loads((Path(td) / "race" / f"{RID1}.json").read_text())
+            self.assertEqual(body["detail"]["result"]["nonFinishers"],
+                             NONFINISHERS)
+
+    def test_no_fill_when_finish_order_differs(self):
+        with tempfile.TemporaryDirectory() as td:
+            build_to(payload_with_result(RID1, rich_result()), td)
+            model = b.detect_model(payload_with_result(
+                RID1, slim_result(order=(2, 1))))
+            self.assertEqual(b.carry_over_result_enrichment(model, Path(td)), [])
+            self.assertNotIn("nonFinishers", model.details[RID1]["result"])
+
+    def test_incoming_values_never_overwritten(self):
+        with tempfile.TemporaryDirectory() as td:
+            build_to(payload_with_result(RID1, rich_result()), td)
+            incoming = slim_result()
+            own = [{"horseNumber": 3, "name": "丙", "finish": 0,
+                    "finishLabel": "取消", "status": "取消"}]
+            incoming["nonFinishers"] = own
+            incoming["finishers"][0]["marginText"] = "大差"
+            model = b.detect_model(payload_with_result(RID1, incoming))
+            b.carry_over_result_enrichment(model, Path(td))
+            result = model.details[RID1]["result"]
+            self.assertEqual(result["nonFinishers"], own)
+            self.assertEqual(result["finishers"][0]["marginText"], "大差")
+
+    def test_no_fill_when_prior_result_not_final(self):
+        with tempfile.TemporaryDirectory() as td:
+            provisional = rich_result()
+            provisional["status"] = "速報"
+            build_to(payload_with_result(RID1, provisional), td)
+            model = b.detect_model(payload_with_result(RID1, slim_result()))
+            self.assertEqual(b.carry_over_result_enrichment(model, Path(td)), [])
+            self.assertNotIn("nonFinishers", model.details[RID1]["result"])
+
+    def test_no_fill_when_incoming_result_not_final(self):
+        with tempfile.TemporaryDirectory() as td:
+            build_to(payload_with_result(RID1, rich_result()), td)
+            incoming = slim_result()
+            incoming["status"] = "速報"
+            model = b.detect_model(payload_with_result(RID1, incoming))
+            self.assertEqual(b.carry_over_result_enrichment(model, Path(td)), [])
+            self.assertNotIn("nonFinishers", model.details[RID1]["result"])
+
+
 if __name__ == "__main__":
     unittest.main()
