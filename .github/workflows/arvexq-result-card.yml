@@ -14,8 +14,8 @@ on:
   schedule:
     # 21:05 / 21:20 / 21:35 JST, ahead of the 21:13-21:43 night post.
     - cron: "5 12 * * *"
-    - cron: "20 12 * * *"
-    - cron: "35 12 * * *"
+    - cron: "30 12 * * *"
+    - cron: "55 12 * * *"
 
 permissions:
   contents: write
