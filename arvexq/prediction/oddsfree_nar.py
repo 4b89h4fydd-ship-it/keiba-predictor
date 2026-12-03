@@ -37,6 +37,16 @@ runner in the published field that the materials record does not
 cover at all gets NO probability from this lane: the lane reports it
 as blocked, by number and name, and the publish lane stops that
 race's issuance instead of publishing a partial field.
+
+Proven debutants (主因B, 2026-12-03, user decision "騎手の勝率で
+進める"): a runner with no past runs has almost no material of its
+own, so the lane also reads the rider — jock_wr, the jockey's win
+rate over the system's own results archive strictly before the
+race date. The signal is stamped only for proven debutants (the
+record builder, pack-side proof) and injected only for proven
+debutants into the accumulated training records (archive-side
+proof), so its missingness pattern is identical in training and
+at serving, and every other runner's features are untouched.
 """
 from __future__ import annotations
 
@@ -58,7 +68,7 @@ SIGNALS = ['nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
            'maria', 'baba', 'press_all', 'press_cp', 'pace_start_pct',
            'pace_c3_pct', 'pace_c4_pct', 'stretch', 'form_dev',
            'best_time', 'siblings_wr', 'course_jockey', 'course_trainer',
-           'ha_overall', 'ha_sections', 'grade',
+           'ha_overall', 'ha_sections', 'grade', 'jock_wr',
            # candidates from the nk materials (2026-12-02); kept out of
            # the model (NAR_CANDIDATES) until the nightly research adopts them
            'sire_course_wr', 'style_ord']
@@ -67,6 +77,11 @@ SIGNALS = ['nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
 #: track-aptitude opinion is not collectable on the account).
 NAR_CANDIDATES = ('sire_course_wr', 'style_ord')
 NAR_DROP = ('maria', 'baba', 'best_time', 'siblings_wr') + NAR_CANDIDATES
+#: Signals exempt from the serving-coverage drop: jock_wr is
+#: present only for proven debutants by design (a few percent of
+#: runners), in training exactly as at serving, so its sparsity is
+#: the design — not the collection gap the drop exists to catch.
+SERVING_DROP_EXEMPT = ('jock_wr',)
 #: NAR-only raw features appended after the signal percentiles
 #: (oddsfree-model run_model.NAR_FEATS).
 NAR_FEATS = ['rot_cat', 'venue_top3s', 'venue_avgfinpct', 'jock_top3r',
@@ -305,7 +320,8 @@ def serving_drop(day_records):
     for fewer than SERVING_MIN_COVERAGE of runners."""
     if not day_records:
         return ()
-    kept = [k for k in SIGNALS if k not in NAR_DROP]
+    kept = [k for k in SIGNALS if k not in NAR_DROP
+            and k not in SERVING_DROP_EXEMPT]
     tot = 0
     have = {k: 0 for k in kept}
     for rec in day_records.values():
@@ -332,6 +348,50 @@ BACKFILL_DIR = os.path.join(_REPO_ROOT, 'rewrite', 'data', 'research',
                             'backfill', 'nar')
 
 
+def _inject_jock_wr(records, base=None):
+    """Stamp jock_wr into accumulated records for proven debutants.
+
+    Archive-side proof: the runner's first appearance in the
+    results archive is this record's race (the pack-side proof the
+    builder uses was verified to agree with this on NAR/JRA).
+    Production accumulation only — test fixtures on a throwaway
+    base are left alone, mirroring the backfill guard above.
+    Fail-soft: no archive, no injection, the signal stays missing
+    everywhere and the model is unchanged."""
+    if os.environ.get('ARVEXQ_ODDSFREE_NAR_JOCKWR', '1') == '0':
+        return
+    base = base or data_dir()
+    if os.path.abspath(base) != os.path.abspath(DEFAULT_DATA_DIR):
+        return
+    try:
+        from arvexq.prediction.jockey_form import load as _load_form
+        form = _load_form()
+    except Exception:
+        return
+    if form is None:
+        return
+    for r in records:
+        runners = form.race_runners(r.get('race_id'))
+        if not runners:
+            continue
+        for n, sig in (r.get('signals') or {}).items():
+            if not isinstance(sig, dict) \
+                    or sig.get('jock_wr') is not None:
+                continue
+            try:
+                info = runners.get(int(n))
+            except (TypeError, ValueError):
+                continue
+            if info is None:
+                continue
+            name, jockey = info
+            if form.debut_race_id(name) != r.get('race_id'):
+                continue
+            rate = form.win_rate(jockey, r.get('date'))
+            if rate is not None:
+                sig['jock_wr'] = rate
+
+
 def training_records(date, base=None):
     """Settled NAR records dated before `date`: dataset.json plus the
     research backfill (dataset.json wins on a duplicate race_id)."""
@@ -353,9 +413,12 @@ def training_records(date, base=None):
     if os.path.exists(path):
         for r in json.load(open(path)):
             by_id[r['race_id']] = r
-    return [r for r in by_id.values()
-            if r.get('segment', 'nar') == 'nar' and r.get('date', '9') < date
-            and r.get('winner') is not None]
+    records = [r for r in by_id.values()
+               if r.get('segment', 'nar') == 'nar'
+               and r.get('date', '9') < date
+               and r.get('winner') is not None]
+    _inject_jock_wr(records, base)
+    return records
 
 
 def day_model(date, base=None):
