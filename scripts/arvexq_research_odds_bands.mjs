@@ -220,6 +220,21 @@ export async function poll({manifestDir, outDir, date, dayFile, fetcher = fetch}
     done.add(`${source.id}|${band}`);
     captured += 1;
     console.log(`ODDS_BANDS_CAPTURED race=${source.id} band=${band} minsToOff=${record.minsToOff}`);
+    // Extension: combination odds （馬連・三連単） at the same band.
+    // Fully isolated — a combo failure never affects the band capture.
+    try {
+      const {comboRow} = await import('./arvexq_research_combo_odds.mjs');
+      const crow = await comboRow(source, post.get(source.id), 'band', band, fetcher);
+      if (crow) {
+        const comboDir = path.join(path.dirname(outDir), 'combo_odds');
+        await mkdir(comboDir, {recursive: true});
+        await appendFile(path.join(comboDir, `${date}.jsonl`),
+          JSON.stringify(crow) + '\n', 'utf8');
+        console.log(`COMBO_BAND_CAPTURED race=${source.id} band=${band}`);
+      }
+    } catch (error) {
+      console.log(`COMBO_BAND_FAILED race=${source.id} band=${band} ${error.message}`);
+    }
   }
   console.log(`ODDS_BANDS date=${date} due=${due} captured=${captured}`);
   return {captured, due};
