@@ -1,0 +1,8340 @@
+{
+ "date": "2026-12-03",
+ "source": "netkeiba-direct",
+ "fetchedAt": "2026-12-03T15:55:50+09:00",
+ "races": {
+  "nar-2026-12-03-大井-01": {
+   "netkeibaRaceId": "202644120301",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 1,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 11,
+      "frameNumber": 7,
+      "name": "ラヴィアンコール",
+      "timeSeconds": 102.2,
+      "marginText": "",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 7.8,
+      "popularity": 4,
+      "bodyWeight": 505,
+      "bodyWeightChange": 15,
+      "last3fSeconds": 38.9,
+      "last3FSeconds": 38.9
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "マーゴットリック",
+      "timeSeconds": 103.4,
+      "marginText": "6",
+      "cornerPositions": [
+       1,
+       1,
+       2,
+       2
+      ],
+      "winOdds": 11.6,
+      "popularity": 5,
+      "bodyWeight": 502,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 40.1,
+      "last3FSeconds": 40.1
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 13,
+      "frameNumber": 8,
+      "name": "ホウショウリュウ",
+      "timeSeconds": 103.6,
+      "marginText": "1",
+      "cornerPositions": [
+       4,
+       3,
+       3,
+       2
+      ],
+      "winOdds": 6.9,
+      "popularity": 3,
+      "bodyWeight": 481,
+      "bodyWeightChange": 8,
+      "last3fSeconds": 39.9,
+      "last3FSeconds": 39.9
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 6,
+      "frameNumber": 5,
+      "name": "ラヴィレット",
+      "timeSeconds": 103.8,
+      "marginText": "1.1/4",
+      "cornerPositions": [
+       7,
+       7,
+       6,
+       5
+      ],
+      "winOdds": 1.7,
+      "popularity": 1,
+      "bodyWeight": 584,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 39.9,
+      "last3FSeconds": 39.9
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 9,
+      "frameNumber": 6,
+      "name": "リアライズアリス",
+      "timeSeconds": 104.5,
+      "marginText": "3.1/2",
+      "cornerPositions": [
+       3,
+       3,
+       3,
+       4
+      ],
+      "winOdds": 4.1,
+      "popularity": 2,
+      "bodyWeight": 451,
+      "bodyWeightChange": 7,
+      "last3fSeconds": 40.8,
+      "last3FSeconds": 40.8
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 7,
+      "frameNumber": 5,
+      "name": "コンプレックス",
+      "timeSeconds": 105.4,
+      "marginText": "4",
+      "cornerPositions": [
+       8,
+       8,
+       7,
+       7
+      ],
+      "winOdds": 386.1,
+      "popularity": 12,
+      "bodyWeight": 466,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 40.9,
+      "last3FSeconds": 40.9
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 12,
+      "frameNumber": 8,
+      "name": "エトワールブルー",
+      "timeSeconds": 106.6,
+      "marginText": "6",
+      "cornerPositions": [
+       9,
+       9,
+       9,
+       9
+      ],
+      "winOdds": 147.4,
+      "popularity": 9,
+      "bodyWeight": 536,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 41.7,
+      "last3FSeconds": 41.7
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 8,
+      "frameNumber": 6,
+      "name": "サラン",
+      "timeSeconds": 107.2,
+      "marginText": "3",
+      "cornerPositions": [
+       12,
+       12,
+       11,
+       11
+      ],
+      "winOdds": 271.7,
+      "popularity": 11,
+      "bodyWeight": 452,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 41.9,
+      "last3FSeconds": 41.9
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 5,
+      "frameNumber": 4,
+      "name": "ラジャブルック",
+      "timeSeconds": 107.2,
+      "marginText": "アタマ",
+      "cornerPositions": [
+       6,
+       5,
+       5,
+       5
+      ],
+      "winOdds": 22.1,
+      "popularity": 6,
+      "bodyWeight": 475,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 43.7,
+      "last3FSeconds": 43.7
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 10,
+      "frameNumber": 7,
+      "name": "ニシノナスタチウム",
+      "timeSeconds": 107.3,
+      "marginText": "1/2",
+      "cornerPositions": [
+       9,
+       9,
+       11,
+       11
+      ],
+      "winOdds": 246.6,
+      "popularity": 10,
+      "bodyWeight": 464,
+      "bodyWeightChange": 5,
+      "last3fSeconds": 42.0,
+      "last3FSeconds": 42.0
+     },
+     {
+      "finish": 11,
+      "finishLabel": "11着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "ホーリーモミジ",
+      "timeSeconds": 107.5,
+      "marginText": "1.1/4",
+      "cornerPositions": [
+       5,
+       5,
+       7,
+       7
+      ],
+      "winOdds": 116.2,
+      "popularity": 8,
+      "bodyWeight": 520,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 43.0,
+      "last3FSeconds": 43.0
+     },
+     {
+      "finish": 12,
+      "finishLabel": "12着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "リッジライン",
+      "timeSeconds": 108.4,
+      "marginText": "4",
+      "cornerPositions": [
+       9,
+       11,
+       10,
+       9
+      ],
+      "winOdds": 102.4,
+      "popularity": 7,
+      "bodyWeight": 508,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 43.3,
+      "last3FSeconds": 43.3
+     },
+     {
+      "finish": 0,
+      "finishLabel": "取消",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "レッドスカイ",
+      "timeSeconds": 0.0,
+      "marginText": "",
+      "cornerPositions": [],
+      "winOdds": null,
+      "popularity": null,
+      "bodyWeight": null,
+      "bodyWeightChange": null
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "11",
+      "amount": 780
+     },
+     {
+      "type": "複勝",
+      "combination": "11",
+      "amount": 180
+     },
+     {
+      "type": "複勝",
+      "combination": "4",
+      "amount": 220
+     },
+     {
+      "type": "複勝",
+      "combination": "13",
+      "amount": 200
+     },
+     {
+      "type": "枠連",
+      "combination": "4-7",
+      "amount": 1490
+     },
+     {
+      "type": "馬連",
+      "combination": "4-11",
+      "amount": 4270
+     },
+     {
+      "type": "ワイド",
+      "combination": "4-11",
+      "amount": 1170
+     },
+     {
+      "type": "ワイド",
+      "combination": "11-13",
+      "amount": 610
+     },
+     {
+      "type": "ワイド",
+      "combination": "4-13",
+      "amount": 870
+     },
+     {
+      "type": "枠連単",
+      "combination": "7-4",
+      "amount": 3820
+     },
+     {
+      "type": "馬単",
+      "combination": "11-4",
+      "amount": 7370
+     },
+     {
+      "type": "3連複",
+      "combination": "4-11-13",
+      "amount": 6450
+     },
+     {
+      "type": "3連単",
+      "combination": "11-4-13",
+      "amount": 41780
+     }
+    ],
+    "raceLapTimes": [
+     12.6,
+     11.9,
+     13.4,
+     12.9,
+     12.5,
+     13.5,
+     12.8,
+     12.6
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120301",
+   "fetchedAt": "2026-12-03T15:55:01+09:00",
+   "persons": {
+    "11": {
+     "jockey": "笹川翼",
+     "trainer": "大井 福田真広",
+     "carriedWeight": 56.0
+    },
+    "4": {
+     "jockey": "中村尚平",
+     "trainer": "大井 渡辺和雄",
+     "carriedWeight": 56.0
+    },
+    "13": {
+     "jockey": "西優哉",
+     "trainer": "大井 大宮和也",
+     "carriedWeight": 53.0
+    },
+    "6": {
+     "jockey": "石川倭",
+     "trainer": "大井 市村誠",
+     "carriedWeight": 56.0
+    },
+    "9": {
+     "jockey": "矢野貴之",
+     "trainer": "大井 藤田輝信",
+     "carriedWeight": 54.0
+    },
+    "7": {
+     "jockey": "高野誠毅",
+     "trainer": "大井 岡野尚光",
+     "carriedWeight": 54.0
+    },
+    "12": {
+     "jockey": "石川駿介",
+     "trainer": "大井 松浦裕之",
+     "carriedWeight": 56.0
+    },
+    "8": {
+     "jockey": "東原悠善",
+     "trainer": "大井 佐々木洋",
+     "carriedWeight": 54.0
+    },
+    "5": {
+     "jockey": "安藤洋一",
+     "trainer": "大井 田中正人",
+     "carriedWeight": 56.0
+    },
+    "10": {
+     "jockey": "遠藤健太",
+     "trainer": "大井 佐々木忠",
+     "carriedWeight": 54.0
+    },
+    "1": {
+     "jockey": "達城龍次",
+     "trainer": "大井 堀千亜樹",
+     "carriedWeight": 56.0
+    },
+    "3": {
+     "jockey": "野畑凌",
+     "trainer": "大井 栗田泰昌",
+     "carriedWeight": 56.0
+    },
+    "2": {
+     "jockey": "杉山海波",
+     "trainer": "大井 渡部則夫",
+     "carriedWeight": 54.0
+    }
+   },
+   "raceMeta": {
+    "title": "3歳一二",
+    "surface": "ダート",
+    "distance": 1600,
+    "weather": "晴",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-大井-02": {
+   "netkeibaRaceId": "202644120302",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 2,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 8,
+      "frameNumber": 6,
+      "name": "リュニック",
+      "timeSeconds": 74.4,
+      "marginText": "",
+      "cornerPositions": [
+       1,
+       1
+      ],
+      "winOdds": 3.1,
+      "popularity": 2,
+      "bodyWeight": 562,
+      "bodyWeightChange": 5,
+      "last3fSeconds": 37.5,
+      "last3FSeconds": 37.5
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 13,
+      "frameNumber": 8,
+      "name": "グラマラス",
+      "timeSeconds": 74.5,
+      "marginText": "3/4",
+      "cornerPositions": [
+       1,
+       3
+      ],
+      "winOdds": 3.9,
+      "popularity": 3,
+      "bodyWeight": 479,
+      "bodyWeightChange": 5,
+      "last3fSeconds": 37.5,
+      "last3FSeconds": 37.5
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 9,
+      "frameNumber": 6,
+      "name": "アルガルヴェ",
+      "timeSeconds": 75.1,
+      "marginText": "3",
+      "cornerPositions": [
+       7,
+       8
+      ],
+      "winOdds": 1.6,
+      "popularity": 1,
+      "bodyWeight": 503,
+      "bodyWeightChange": -6,
+      "last3fSeconds": 37.5,
+      "last3FSeconds": 37.5
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "トレンドマーチ",
+      "timeSeconds": 76.1,
+      "marginText": "5",
+      "cornerPositions": [
+       10,
+       8
+      ],
+      "winOdds": 111.1,
+      "popularity": 6,
+      "bodyWeight": 584,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 38.1,
+      "last3FSeconds": 38.1
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 5,
+      "frameNumber": 4,
+      "name": "ベルベットオニキス",
+      "timeSeconds": 76.3,
+      "marginText": "3/4",
+      "cornerPositions": [
+       13,
+       13
+      ],
+      "winOdds": 173.0,
+      "popularity": 8,
+      "bodyWeight": 532,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 37.8,
+      "last3FSeconds": 37.8
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 7,
+      "frameNumber": 5,
+      "name": "マオノアデル",
+      "timeSeconds": 76.4,
+      "marginText": "3/4",
+      "cornerPositions": [
+       1,
+       1
+      ],
+      "winOdds": 232.6,
+      "popularity": 10,
+      "bodyWeight": 468,
+      "bodyWeightChange": 15,
+      "last3fSeconds": 39.5,
+      "last3FSeconds": 39.5
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 6,
+      "frameNumber": 5,
+      "name": "ダノンケリー",
+      "timeSeconds": 76.4,
+      "marginText": "ハナ",
+      "cornerPositions": [
+       10,
+       10
+      ],
+      "winOdds": 104.5,
+      "popularity": 5,
+      "bodyWeight": 415,
+      "bodyWeightChange": -7,
+      "last3fSeconds": 38.4,
+      "last3FSeconds": 38.4
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "ルビースターク",
+      "timeSeconds": 76.6,
+      "marginText": "1",
+      "cornerPositions": [
+       7,
+       6
+      ],
+      "winOdds": 184.7,
+      "popularity": 9,
+      "bodyWeight": 459,
+      "bodyWeightChange": 7,
+      "last3fSeconds": 39.0,
+      "last3FSeconds": 39.0
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "プティシラー",
+      "timeSeconds": 76.7,
+      "marginText": "1/2",
+      "cornerPositions": [
+       4,
+       4
+      ],
+      "winOdds": 43.4,
+      "popularity": 4,
+      "bodyWeight": 457,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 39.4,
+      "last3FSeconds": 39.4
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 11,
+      "frameNumber": 7,
+      "name": "ムーンリットビーチ",
+      "timeSeconds": 77.0,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       12,
+       12
+      ],
+      "winOdds": 392.6,
+      "popularity": 11,
+      "bodyWeight": 444,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 38.7,
+      "last3FSeconds": 38.7
+     },
+     {
+      "finish": 11,
+      "finishLabel": "11着",
+      "horseNumber": 12,
+      "frameNumber": 8,
+      "name": "アンジェロピッコロ",
+      "timeSeconds": 77.3,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       4,
+       6
+      ],
+      "winOdds": 592.6,
+      "popularity": 13,
+      "bodyWeight": 435,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 39.9,
+      "last3FSeconds": 39.9
+     },
+     {
+      "finish": 12,
+      "finishLabel": "12着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "ヨロシクユウキ",
+      "timeSeconds": 77.5,
+      "marginText": "1",
+      "cornerPositions": [
+       4,
+       4
+      ],
+      "winOdds": 163.5,
+      "popularity": 7,
+      "bodyWeight": 529,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 40.2,
+      "last3FSeconds": 40.2
+     },
+     {
+      "finish": 13,
+      "finishLabel": "13着",
+      "horseNumber": 10,
+      "frameNumber": 7,
+      "name": "マーベラスパワー",
+      "timeSeconds": 77.6,
+      "marginText": "1/2",
+      "cornerPositions": [
+       9,
+       10
+      ],
+      "winOdds": 519.1,
+      "popularity": 12,
+      "bodyWeight": 454,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "8",
+      "amount": 310
+     },
+     {
+      "type": "複勝",
+      "combination": "8",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "13",
+      "amount": 110
+     },
+     {
+      "type": "複勝",
+      "combination": "9",
+      "amount": 100
+     },
+     {
+      "type": "枠連",
+      "combination": "6-8",
+      "amount": 210
+     },
+     {
+      "type": "馬連",
+      "combination": "8-13",
+      "amount": 460
+     },
+     {
+      "type": "ワイド",
+      "combination": "8-13",
+      "amount": 140
+     },
+     {
+      "type": "ワイド",
+      "combination": "8-9",
+      "amount": 100
+     },
+     {
+      "type": "ワイド",
+      "combination": "9-13",
+      "amount": 120
+     },
+     {
+      "type": "枠連単",
+      "combination": "6-8",
+      "amount": 350
+     },
+     {
+      "type": "馬単",
+      "combination": "8-13",
+      "amount": 1030
+     },
+     {
+      "type": "3連複",
+      "combination": "8-9-13",
+      "amount": 180
+     },
+     {
+      "type": "3連単",
+      "combination": "8-13-9",
+      "amount": 1410
+     }
+    ],
+    "raceLapTimes": [
+     12.9,
+     11.7,
+     12.3,
+     13.0,
+     12.0,
+     12.5
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120302",
+   "fetchedAt": "2026-12-03T15:55:02+09:00",
+   "persons": {
+    "8": {
+     "jockey": "笹川翼",
+     "trainer": "大井 高野毅",
+     "carriedWeight": 56.0
+    },
+    "13": {
+     "jockey": "阿部龍",
+     "trainer": "大井 坂井英光",
+     "carriedWeight": 54.0
+    },
+    "9": {
+     "jockey": "矢野貴之",
+     "trainer": "大井 渡辺和雄",
+     "carriedWeight": 54.0
+    },
+    "3": {
+     "jockey": "石川倭",
+     "trainer": "大井 田中正人",
+     "carriedWeight": 56.0
+    },
+    "5": {
+     "jockey": "谷内貫太",
+     "trainer": "大井 嶋田幸晴",
+     "carriedWeight": 55.0
+    },
+    "7": {
+     "jockey": "藤田凌",
+     "trainer": "大井 橋本和馬",
+     "carriedWeight": 54.0
+    },
+    "6": {
+     "jockey": "高橋優",
+     "trainer": "大井 村上頼章",
+     "carriedWeight": 51.0
+    },
+    "4": {
+     "jockey": "達城龍次",
+     "trainer": "大井 立花伸",
+     "carriedWeight": 56.0
+    },
+    "2": {
+     "jockey": "小野楓馬",
+     "trainer": "大井 小野寺晋",
+     "carriedWeight": 54.0
+    },
+    "11": {
+     "jockey": "高野誠毅",
+     "trainer": "大井 鷹見浩",
+     "carriedWeight": 54.0
+    },
+    "12": {
+     "jockey": "西優哉",
+     "trainer": "大井 久保杉隆",
+     "carriedWeight": 51.0
+    },
+    "1": {
+     "jockey": "高橋昭平",
+     "trainer": "大井 吉井竜一",
+     "carriedWeight": 56.0
+    },
+    "10": {
+     "jockey": "杉山海波",
+     "trainer": "大井 佐々木洋",
+     "carriedWeight": 52.0
+    }
+   },
+   "raceMeta": {
+    "title": "3歳一二",
+    "surface": "ダート",
+    "distance": 1200,
+    "weather": "晴",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-大井-03": {
+   "netkeibaRaceId": "202644120303",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 3,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "ザローズ",
+      "timeSeconds": 89.7,
+      "marginText": "",
+      "cornerPositions": [
+       6,
+       4,
+       3
+      ],
+      "winOdds": 2.5,
+      "popularity": 1,
+      "bodyWeight": 421,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 38.7,
+      "last3FSeconds": 38.7
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "レッドシフト",
+      "timeSeconds": 89.7,
+      "marginText": "アタマ",
+      "cornerPositions": [
+       1,
+       1,
+       1
+      ],
+      "winOdds": 3.0,
+      "popularity": 2,
+      "bodyWeight": 486,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 39.0,
+      "last3FSeconds": 39.0
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "アルモニー",
+      "timeSeconds": 90.3,
+      "marginText": "3",
+      "cornerPositions": [
+       1,
+       1,
+       1
+      ],
+      "winOdds": 15.4,
+      "popularity": 5,
+      "bodyWeight": 472,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 39.6,
+      "last3FSeconds": 39.6
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 8,
+      "frameNumber": 8,
+      "name": "タイセツブゴールド",
+      "timeSeconds": 91.4,
+      "marginText": "5",
+      "cornerPositions": [
+       1,
+       4,
+       5
+      ],
+      "winOdds": 7.4,
+      "popularity": 4,
+      "bodyWeight": 523,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 40.4,
+      "last3FSeconds": 40.4
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "シコツコブルー",
+      "timeSeconds": 91.7,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       6,
+       7,
+       7
+      ],
+      "winOdds": 35.9,
+      "popularity": 7,
+      "bodyWeight": 428,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 39.9,
+      "last3FSeconds": 39.9
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "ジプソフィリア",
+      "timeSeconds": 92.6,
+      "marginText": "4",
+      "cornerPositions": [
+       5,
+       4,
+       6
+      ],
+      "winOdds": 4.3,
+      "popularity": 3,
+      "bodyWeight": 512,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 41.6,
+      "last3FSeconds": 41.6
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "サンダージャポン",
+      "timeSeconds": 94.3,
+      "marginText": "8",
+      "cornerPositions": [
+       1,
+       1,
+       3
+      ],
+      "winOdds": 17.8,
+      "popularity": 6,
+      "bodyWeight": 460,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 43.6,
+      "last3FSeconds": 43.6
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "プレストレオ",
+      "timeSeconds": 94.4,
+      "marginText": "1/2",
+      "cornerPositions": [
+       8,
+       8,
+       8
+      ],
+      "winOdds": 111.8,
+      "popularity": 8,
+      "bodyWeight": 508,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 42.0,
+      "last3FSeconds": 42.0
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "5",
+      "amount": 250
+     },
+     {
+      "type": "複勝",
+      "combination": "5",
+      "amount": 120
+     },
+     {
+      "type": "複勝",
+      "combination": "1",
+      "amount": 140
+     },
+     {
+      "type": "複勝",
+      "combination": "3",
+      "amount": 250
+     },
+     {
+      "type": "馬連",
+      "combination": "1-5",
+      "amount": 390
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-5",
+      "amount": 190
+     },
+     {
+      "type": "ワイド",
+      "combination": "3-5",
+      "amount": 350
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-3",
+      "amount": 470
+     },
+     {
+      "type": "馬単",
+      "combination": "5-1",
+      "amount": 630
+     },
+     {
+      "type": "3連複",
+      "combination": "1-3-5",
+      "amount": 840
+     },
+     {
+      "type": "3連単",
+      "combination": "5-1-3",
+      "amount": 2860
+     }
+    ],
+    "raceLapTimes": [
+     13.3,
+     12.0,
+     12.5,
+     12.9,
+     13.3,
+     12.4,
+     13.3
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120303",
+   "fetchedAt": "2026-12-03T15:55:04+09:00",
+   "persons": {
+    "5": {
+     "jockey": "西優哉",
+     "trainer": "大井 森下淳平",
+     "carriedWeight": 52.0
+    },
+    "1": {
+     "jockey": "笹川翼",
+     "trainer": "大井 福田真広",
+     "carriedWeight": 55.0
+    },
+    "3": {
+     "jockey": "谷内貫太",
+     "trainer": "大井 的場直之",
+     "carriedWeight": 53.0
+    },
+    "8": {
+     "jockey": "石川倭",
+     "trainer": "大井 真島大輔",
+     "carriedWeight": 55.0
+    },
+    "7": {
+     "jockey": "野畑凌",
+     "trainer": "大井 荒井朋弘",
+     "carriedWeight": 55.0
+    },
+    "6": {
+     "jockey": "達城龍次",
+     "trainer": "大井 大宮和也",
+     "carriedWeight": 54.0
+    },
+    "2": {
+     "jockey": "御神本訓",
+     "trainer": "大井 佐宗応和",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "吉井章",
+     "trainer": "大井 的場直之",
+     "carriedWeight": 55.0
+    }
+   },
+   "raceMeta": {
+    "title": "2歳新馬",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "曇",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-大井-04": {
+   "netkeibaRaceId": "202644120304",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 4,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120304",
+   "fetchedAt": "2026-12-03T15:55:05+09:00"
+  },
+  "nar-2026-12-03-大井-05": {
+   "netkeibaRaceId": "202644120305",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 5,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120305",
+   "fetchedAt": "2026-12-03T15:55:06+09:00"
+  },
+  "nar-2026-12-03-大井-06": {
+   "netkeibaRaceId": "202644120306",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 6,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120306",
+   "fetchedAt": "2026-12-03T15:55:07+09:00"
+  },
+  "nar-2026-12-03-大井-07": {
+   "netkeibaRaceId": "202644120307",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 7,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120307",
+   "fetchedAt": "2026-12-03T15:55:09+09:00"
+  },
+  "nar-2026-12-03-大井-08": {
+   "netkeibaRaceId": "202644120308",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 8,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120308",
+   "fetchedAt": "2026-12-03T15:55:10+09:00"
+  },
+  "nar-2026-12-03-大井-09": {
+   "netkeibaRaceId": "202644120309",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 9,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120309",
+   "fetchedAt": "2026-12-03T15:55:11+09:00"
+  },
+  "nar-2026-12-03-大井-10": {
+   "netkeibaRaceId": "202644120310",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 10,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120310",
+   "fetchedAt": "2026-12-03T15:55:12+09:00"
+  },
+  "nar-2026-12-03-大井-11": {
+   "netkeibaRaceId": "202644120311",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 11,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120311",
+   "fetchedAt": "2026-12-03T15:55:14+09:00"
+  },
+  "nar-2026-12-03-大井-12": {
+   "netkeibaRaceId": "202644120312",
+   "circuit": "nar",
+   "track": "大井",
+   "raceNumber": 12,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202644120312",
+   "fetchedAt": "2026-12-03T15:55:15+09:00"
+  },
+  "nar-2026-12-03-笠松-01": {
+   "netkeibaRaceId": "202647120301",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 1,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "エイシンキューティ",
+      "timeSeconds": 92.2,
+      "marginText": "",
+      "cornerPositions": [
+       3,
+       1,
+       1
+      ],
+      "winOdds": 2.3,
+      "popularity": 2,
+      "bodyWeight": 478,
+      "bodyWeightChange": -4,
+      "last3fSeconds": 40.1,
+      "last3FSeconds": 40.1
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "ジャムリスチール",
+      "timeSeconds": 93.8,
+      "marginText": "8",
+      "cornerPositions": [
+       4,
+       4,
+       4
+      ],
+      "winOdds": 17.3,
+      "popularity": 4,
+      "bodyWeight": 406,
+      "bodyWeightChange": -4,
+      "last3fSeconds": 40.4,
+      "last3FSeconds": 40.4
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "エムティグレース",
+      "timeSeconds": 94.2,
+      "marginText": "2",
+      "cornerPositions": [
+       2,
+       3,
+       3
+      ],
+      "winOdds": 8.1,
+      "popularity": 3,
+      "bodyWeight": 417,
+      "bodyWeightChange": -4,
+      "last3fSeconds": 41.6,
+      "last3FSeconds": 41.6
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "ブラックレイシ",
+      "timeSeconds": 94.3,
+      "marginText": "クビ",
+      "cornerPositions": [
+       1,
+       1,
+       2
+      ],
+      "winOdds": 1.6,
+      "popularity": 1,
+      "bodyWeight": 440,
+      "bodyWeightChange": -8,
+      "last3fSeconds": 42.5,
+      "last3FSeconds": 42.5
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 8,
+      "frameNumber": 8,
+      "name": "ハーフサイズ",
+      "timeSeconds": 94.9,
+      "marginText": "3",
+      "cornerPositions": [
+       5,
+       5,
+       5
+      ],
+      "winOdds": 257.2,
+      "popularity": 6,
+      "bodyWeight": 382,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 40.5,
+      "last3FSeconds": 40.5
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "テンリュウブラック",
+      "timeSeconds": 97.5,
+      "marginText": "大",
+      "cornerPositions": [
+       6,
+       5,
+       6
+      ],
+      "winOdds": 264.5,
+      "popularity": 7,
+      "bodyWeight": 386,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 42.7,
+      "last3FSeconds": 42.7
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "ノースバレリーナ",
+      "timeSeconds": 98.6,
+      "marginText": "5",
+      "cornerPositions": [
+       7,
+       7,
+       7
+      ],
+      "winOdds": 63.5,
+      "popularity": 5,
+      "bodyWeight": 460,
+      "bodyWeightChange": 9,
+      "last3fSeconds": 43.8,
+      "last3FSeconds": 43.8
+     },
+     {
+      "finish": 0,
+      "finishLabel": "取消",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "ナガイアイダ",
+      "timeSeconds": 0.0,
+      "marginText": "",
+      "cornerPositions": [],
+      "winOdds": null,
+      "popularity": null,
+      "bodyWeight": null,
+      "bodyWeightChange": null
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "5",
+      "amount": 230
+     },
+     {
+      "type": "複勝",
+      "combination": "5",
+      "amount": 130
+     },
+     {
+      "type": "複勝",
+      "combination": "1",
+      "amount": 240
+     },
+     {
+      "type": "馬連",
+      "combination": "1-5",
+      "amount": 1220
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-5",
+      "amount": 260
+     },
+     {
+      "type": "ワイド",
+      "combination": "4-5",
+      "amount": 180
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-4",
+      "amount": 410
+     },
+     {
+      "type": "馬単",
+      "combination": "5-1",
+      "amount": 2070
+     },
+     {
+      "type": "3連複",
+      "combination": "1-4-5",
+      "amount": 1280
+     },
+     {
+      "type": "3連単",
+      "combination": "5-1-4",
+      "amount": 5060
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120301",
+   "fetchedAt": "2026-12-03T15:55:17+09:00",
+   "persons": {
+    "5": {
+     "jockey": "横川怜央",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 55.0
+    },
+    "1": {
+     "jockey": "東川慎",
+     "trainer": "笠松 後藤正義",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "藤原幹生",
+     "trainer": "笠松 川嶋弘吉",
+     "carriedWeight": 55.0
+    },
+    "7": {
+     "jockey": "塚本征吾",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 55.0
+    },
+    "8": {
+     "jockey": "松本一心",
+     "trainer": "笠松 伊藤勝好",
+     "carriedWeight": 55.0
+    },
+    "3": {
+     "jockey": "森島貴之",
+     "trainer": "笠松 水野善太",
+     "carriedWeight": 55.0
+    },
+    "6": {
+     "jockey": "深澤杏花",
+     "trainer": "笠松 伊藤勝好",
+     "carriedWeight": 53.0
+    },
+    "2": {
+     "jockey": "筒井勇介",
+     "trainer": "笠松 伊藤勝好",
+     "carriedWeight": 56.0
+    }
+   },
+   "raceMeta": {
+    "title": "2歳3組",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "曇",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-笠松-02": {
+   "netkeibaRaceId": "202647120302",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 2,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "サーバルマインド",
+      "timeSeconds": 89.9,
+      "marginText": "",
+      "cornerPositions": [
+       1,
+       1,
+       1
+      ],
+      "winOdds": 1.6,
+      "popularity": 1,
+      "bodyWeight": 508,
+      "bodyWeightChange": 14,
+      "last3fSeconds": 39.2,
+      "last3FSeconds": 39.2
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "ラブリーボニータ",
+      "timeSeconds": 90.0,
+      "marginText": "1/2",
+      "cornerPositions": [
+       6,
+       4,
+       4
+      ],
+      "winOdds": 6.8,
+      "popularity": 3,
+      "bodyWeight": 452,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 38.4,
+      "last3FSeconds": 38.4
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "シホノソルジェンテ",
+      "timeSeconds": 90.0,
+      "marginText": "クビ",
+      "cornerPositions": [
+       3,
+       3,
+       2
+      ],
+      "winOdds": 23.5,
+      "popularity": 4,
+      "bodyWeight": 489,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 38.9,
+      "last3FSeconds": 38.9
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 7,
+      "frameNumber": 6,
+      "name": "マスティカーレ",
+      "timeSeconds": 90.7,
+      "marginText": "3",
+      "cornerPositions": [
+       2,
+       1,
+       2
+      ],
+      "winOdds": 2.4,
+      "popularity": 2,
+      "bodyWeight": 452,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 39.9,
+      "last3FSeconds": 39.9
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 10,
+      "frameNumber": 8,
+      "name": "テルケンレングレー",
+      "timeSeconds": 91.8,
+      "marginText": "5",
+      "cornerPositions": [
+       8,
+       7,
+       6
+      ],
+      "winOdds": 351.7,
+      "popularity": 11,
+      "bodyWeight": 434,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 39.4,
+      "last3FSeconds": 39.4
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 9,
+      "frameNumber": 7,
+      "name": "キミニメロメロ",
+      "timeSeconds": 92.3,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       3,
+       5,
+       5
+      ],
+      "winOdds": 124.9,
+      "popularity": 6,
+      "bodyWeight": 467,
+      "bodyWeightChange": 5,
+      "last3fSeconds": 40.8,
+      "last3FSeconds": 40.8
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 11,
+      "frameNumber": 8,
+      "name": "メイショウナナカゼ",
+      "timeSeconds": 92.7,
+      "marginText": "2",
+      "cornerPositions": [
+       10,
+       10,
+       10
+      ],
+      "winOdds": 137.8,
+      "popularity": 7,
+      "bodyWeight": 409,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 39.6,
+      "last3FSeconds": 39.6
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "シバノテンテン",
+      "timeSeconds": 93.3,
+      "marginText": "3",
+      "cornerPositions": [
+       8,
+       10,
+       10
+      ],
+      "winOdds": 280.7,
+      "popularity": 10,
+      "bodyWeight": 451,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 40.3,
+      "last3FSeconds": 40.3
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "フィティテラ",
+      "timeSeconds": 93.4,
+      "marginText": "クビ",
+      "cornerPositions": [
+       5,
+       6,
+       7
+      ],
+      "winOdds": 94.1,
+      "popularity": 5,
+      "bodyWeight": 422,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 41.7,
+      "last3FSeconds": 41.7
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 8,
+      "frameNumber": 7,
+      "name": "モーモーブラウン",
+      "timeSeconds": 93.5,
+      "marginText": "3/4",
+      "cornerPositions": [
+       10,
+       8,
+       8
+      ],
+      "winOdds": 186.6,
+      "popularity": 9,
+      "bodyWeight": 431,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 41.1,
+      "last3FSeconds": 41.1
+     },
+     {
+      "finish": 11,
+      "finishLabel": "11着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "エースオブスペーズ",
+      "timeSeconds": 93.8,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       7,
+       8,
+       8
+      ],
+      "winOdds": 161.9,
+      "popularity": 8,
+      "bodyWeight": 477,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 41.4,
+      "last3FSeconds": 41.4
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "2",
+      "amount": 160
+     },
+     {
+      "type": "複勝",
+      "combination": "2",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "5",
+      "amount": 160
+     },
+     {
+      "type": "複勝",
+      "combination": "3",
+      "amount": 290
+     },
+     {
+      "type": "枠連",
+      "combination": "2-5",
+      "amount": 680
+     },
+     {
+      "type": "馬連",
+      "combination": "2-5",
+      "amount": 710
+     },
+     {
+      "type": "ワイド",
+      "combination": "2-5",
+      "amount": 190
+     },
+     {
+      "type": "ワイド",
+      "combination": "2-3",
+      "amount": 420
+     },
+     {
+      "type": "ワイド",
+      "combination": "3-5",
+      "amount": 720
+     },
+     {
+      "type": "馬単",
+      "combination": "2-5",
+      "amount": 800
+     },
+     {
+      "type": "3連複",
+      "combination": "2-3-5",
+      "amount": 2150
+     },
+     {
+      "type": "3連単",
+      "combination": "2-5-3",
+      "amount": 4260
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120302",
+   "fetchedAt": "2026-12-03T15:55:18+09:00",
+   "persons": {
+    "2": {
+     "jockey": "渡辺竜也",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 57.0
+    },
+    "5": {
+     "jockey": "東川慎",
+     "trainer": "笠松 柴田高志",
+     "carriedWeight": 55.0
+    },
+    "3": {
+     "jockey": "明星晴大",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 57.0
+    },
+    "7": {
+     "jockey": "望月洵輝",
+     "trainer": "笠松 後藤佑耶",
+     "carriedWeight": 55.0
+    },
+    "10": {
+     "jockey": "筒井勇介",
+     "trainer": "笠松 加藤幸保",
+     "carriedWeight": 57.0
+    },
+    "9": {
+     "jockey": "井口裕貴",
+     "trainer": "笠松 水野善太",
+     "carriedWeight": 53.0
+    },
+    "11": {
+     "jockey": "細川智史",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "深澤杏花",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 53.0
+    },
+    "6": {
+     "jockey": "塚本征吾",
+     "trainer": "笠松 後藤正義",
+     "carriedWeight": 55.0
+    },
+    "8": {
+     "jockey": "藤原幹生",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 57.0
+    },
+    "1": {
+     "jockey": "横川怜央",
+     "trainer": "笠松 栗本陽一",
+     "carriedWeight": 57.0
+    }
+   },
+   "raceMeta": {
+    "title": "浜口和重記念",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "曇",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-笠松-03": {
+   "netkeibaRaceId": "202647120303",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 3,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "ヴィペチカ",
+      "timeSeconds": 91.0,
+      "marginText": "",
+      "cornerPositions": [
+       1,
+       2,
+       2
+      ],
+      "winOdds": 3.9,
+      "popularity": 3,
+      "bodyWeight": 420,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 8,
+      "frameNumber": 8,
+      "name": "オカノメモリー",
+      "timeSeconds": 91.1,
+      "marginText": "1/2",
+      "cornerPositions": [
+       4,
+       2,
+       2
+      ],
+      "winOdds": 2.3,
+      "popularity": 1,
+      "bodyWeight": 420,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 39.7,
+      "last3FSeconds": 39.7
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "イザベル",
+      "timeSeconds": 91.7,
+      "marginText": "3",
+      "cornerPositions": [
+       1,
+       1,
+       1
+      ],
+      "winOdds": 8.0,
+      "popularity": 4,
+      "bodyWeight": 437,
+      "bodyWeightChange": 11,
+      "last3fSeconds": 41.3,
+      "last3FSeconds": 41.3
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "ラヴトリガー",
+      "timeSeconds": 92.6,
+      "marginText": "4",
+      "cornerPositions": [
+       3,
+       2,
+       5
+      ],
+      "winOdds": 2.6,
+      "popularity": 2,
+      "bodyWeight": 443,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 41.2,
+      "last3FSeconds": 41.2
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "ブリッド",
+      "timeSeconds": 92.8,
+      "marginText": "3/4",
+      "cornerPositions": [
+       8,
+       8,
+       6
+      ],
+      "winOdds": 39.4,
+      "popularity": 6,
+      "bodyWeight": 515,
+      "bodyWeightChange": 23,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "モチロンコクラ",
+      "timeSeconds": 93.0,
+      "marginText": "1",
+      "cornerPositions": [
+       7,
+       7,
+       6
+      ],
+      "winOdds": 472.4,
+      "popularity": 8,
+      "bodyWeight": 424,
+      "bodyWeightChange": 11,
+      "last3fSeconds": 40.6,
+      "last3FSeconds": 40.6
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "タリタ",
+      "timeSeconds": 93.3,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       5,
+       5,
+       4
+      ],
+      "winOdds": 32.5,
+      "popularity": 5,
+      "bodyWeight": 472,
+      "bodyWeightChange": -6,
+      "last3fSeconds": 41.6,
+      "last3FSeconds": 41.6
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "トサノリンドウ",
+      "timeSeconds": 95.3,
+      "marginText": "大",
+      "cornerPositions": [
+       6,
+       6,
+       6
+      ],
+      "winOdds": 85.5,
+      "popularity": 7,
+      "bodyWeight": 474,
+      "bodyWeightChange": 5,
+      "last3fSeconds": 43.7,
+      "last3FSeconds": 43.7
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "3",
+      "amount": 390
+     },
+     {
+      "type": "複勝",
+      "combination": "3",
+      "amount": 130
+     },
+     {
+      "type": "複勝",
+      "combination": "8",
+      "amount": 130
+     },
+     {
+      "type": "複勝",
+      "combination": "6",
+      "amount": 170
+     },
+     {
+      "type": "馬連",
+      "combination": "3-8",
+      "amount": 560
+     },
+     {
+      "type": "ワイド",
+      "combination": "3-8",
+      "amount": 200
+     },
+     {
+      "type": "ワイド",
+      "combination": "3-6",
+      "amount": 360
+     },
+     {
+      "type": "ワイド",
+      "combination": "6-8",
+      "amount": 280
+     },
+     {
+      "type": "馬単",
+      "combination": "3-8",
+      "amount": 1150
+     },
+     {
+      "type": "3連複",
+      "combination": "3-6-8",
+      "amount": 820
+     },
+     {
+      "type": "3連単",
+      "combination": "3-8-6",
+      "amount": 5820
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120303",
+   "fetchedAt": "2026-12-03T15:55:19+09:00",
+   "persons": {
+    "3": {
+     "jockey": "細川智史",
+     "trainer": "笠松 後藤佑耶",
+     "carriedWeight": 55.0
+    },
+    "8": {
+     "jockey": "明星晴大",
+     "trainer": "笠松 伊藤強一",
+     "carriedWeight": 55.0
+    },
+    "6": {
+     "jockey": "馬渕繁治",
+     "trainer": "笠松 森山英雄",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "塚本征吾",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 55.0
+    },
+    "1": {
+     "jockey": "黒澤愛斗",
+     "trainer": "笠松 森山広大",
+     "carriedWeight": 56.0
+    },
+    "7": {
+     "jockey": "藤原幹生",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 55.0
+    },
+    "2": {
+     "jockey": "筒井勇介",
+     "trainer": "笠松 田口輝彦",
+     "carriedWeight": 55.0
+    },
+    "5": {
+     "jockey": "望月洵輝",
+     "trainer": "笠松 加藤幸保",
+     "carriedWeight": 55.0
+    }
+   },
+   "raceMeta": {
+    "title": "30代ラスト全力で楽",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "曇",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-笠松-04": {
+   "netkeibaRaceId": "202647120304",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 4,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 8,
+      "frameNumber": 7,
+      "name": "トパーズテソーロ",
+      "timeSeconds": 90.7,
+      "marginText": "",
+      "cornerPositions": [
+       2,
+       1,
+       1
+      ],
+      "winOdds": 1.2,
+      "popularity": 1,
+      "bodyWeight": 471,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 38.7,
+      "last3FSeconds": 38.7
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 10,
+      "frameNumber": 8,
+      "name": "アイオンザボール",
+      "timeSeconds": 90.9,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       3,
+       3,
+       2
+      ],
+      "winOdds": 5.2,
+      "popularity": 2,
+      "bodyWeight": 470,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 38.7,
+      "last3FSeconds": 38.7
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "ヴェルメイユドール",
+      "timeSeconds": 91.7,
+      "marginText": "4",
+      "cornerPositions": [
+       7,
+       6,
+       4
+      ],
+      "winOdds": 36.9,
+      "popularity": 6,
+      "bodyWeight": 446,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 38.8,
+      "last3FSeconds": 38.8
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "コパノエルバス",
+      "timeSeconds": 92.0,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       6,
+       4,
+       4
+      ],
+      "winOdds": 33.9,
+      "popularity": 5,
+      "bodyWeight": 507,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 39.4,
+      "last3FSeconds": 39.4
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "スイートポメロ",
+      "timeSeconds": 92.0,
+      "marginText": "アタマ",
+      "cornerPositions": [
+       1,
+       1,
+       2
+      ],
+      "winOdds": 11.3,
+      "popularity": 4,
+      "bodyWeight": 402,
+      "bodyWeightChange": 6,
+      "last3fSeconds": 40.1,
+      "last3FSeconds": 40.1
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "ケルティックハーツ",
+      "timeSeconds": 92.3,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       4,
+       4,
+       4
+      ],
+      "winOdds": 8.1,
+      "popularity": 3,
+      "bodyWeight": 490,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 39.7,
+      "last3FSeconds": 39.7
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "マーレイン",
+      "timeSeconds": 92.7,
+      "marginText": "2",
+      "cornerPositions": [
+       7,
+       7,
+       7
+      ],
+      "winOdds": 451.1,
+      "popularity": 10,
+      "bodyWeight": 489,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "ギンノアラナミ",
+      "timeSeconds": 93.1,
+      "marginText": "2",
+      "cornerPositions": [
+       10,
+       8,
+       8
+      ],
+      "winOdds": 261.4,
+      "popularity": 7,
+      "bodyWeight": 497,
+      "bodyWeightChange": -4,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "ミラクルム",
+      "timeSeconds": 93.4,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       9,
+       8,
+       9
+      ],
+      "winOdds": 418.3,
+      "popularity": 9,
+      "bodyWeight": 481,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 40.1,
+      "last3FSeconds": 40.1
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "アースリーブラ",
+      "timeSeconds": 94.4,
+      "marginText": "5",
+      "cornerPositions": [
+       4,
+       8,
+       10
+      ],
+      "winOdds": 389.9,
+      "popularity": 8,
+      "bodyWeight": 377,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 41.5,
+      "last3FSeconds": 41.5
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "8",
+      "amount": 120
+     },
+     {
+      "type": "複勝",
+      "combination": "8",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "10",
+      "amount": 170
+     },
+     {
+      "type": "複勝",
+      "combination": "2",
+      "amount": 480
+     },
+     {
+      "type": "枠連",
+      "combination": "7-8",
+      "amount": 220
+     },
+     {
+      "type": "馬連",
+      "combination": "8-10",
+      "amount": 240
+     },
+     {
+      "type": "ワイド",
+      "combination": "8-10",
+      "amount": 230
+     },
+     {
+      "type": "ワイド",
+      "combination": "2-8",
+      "amount": 790
+     },
+     {
+      "type": "ワイド",
+      "combination": "2-10",
+      "amount": 1260
+     },
+     {
+      "type": "馬単",
+      "combination": "8-10",
+      "amount": 340
+     },
+     {
+      "type": "3連複",
+      "combination": "2-8-10",
+      "amount": 1430
+     },
+     {
+      "type": "3連単",
+      "combination": "8-10-2",
+      "amount": 3200
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120304",
+   "fetchedAt": "2026-12-03T15:55:21+09:00",
+   "persons": {
+    "8": {
+     "jockey": "筒井勇介",
+     "trainer": "笠松 田口輝彦",
+     "carriedWeight": 55.0
+    },
+    "10": {
+     "jockey": "横川怜央",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 55.0
+    },
+    "2": {
+     "jockey": "藤原幹生",
+     "trainer": "笠松 後藤正義",
+     "carriedWeight": 55.0
+    },
+    "6": {
+     "jockey": "東川慎",
+     "trainer": "笠松 後藤正義",
+     "carriedWeight": 57.0
+    },
+    "7": {
+     "jockey": "渡辺竜也",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "塚本征吾",
+     "trainer": "笠松 伊藤強一",
+     "carriedWeight": 57.0
+    },
+    "9": {
+     "jockey": "馬渕繁治",
+     "trainer": "笠松 森山英雄",
+     "carriedWeight": 55.0
+    },
+    "5": {
+     "jockey": "松本一心",
+     "trainer": "笠松 加藤幸保",
+     "carriedWeight": 57.0
+    },
+    "3": {
+     "jockey": "高木健",
+     "trainer": "笠松 栗本陽一",
+     "carriedWeight": 55.0
+    },
+    "1": {
+     "jockey": "丸野勝虎",
+     "trainer": "笠松 加藤幸保",
+     "carriedWeight": 55.0
+    }
+   },
+   "raceMeta": {
+    "title": "森田しのぶ記念",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "曇",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-笠松-05": {
+   "netkeibaRaceId": "202647120305",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 5,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 11,
+      "frameNumber": 8,
+      "name": "ビーストウォーズ",
+      "timeSeconds": 90.4,
+      "marginText": "",
+      "cornerPositions": [
+       6,
+       5,
+       2
+      ],
+      "winOdds": 2.3,
+      "popularity": 2,
+      "bodyWeight": 458,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 38.4,
+      "last3FSeconds": 38.4
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "オメガヒストリー",
+      "timeSeconds": 90.8,
+      "marginText": "2",
+      "cornerPositions": [
+       1,
+       1,
+       1
+      ],
+      "winOdds": 4.9,
+      "popularity": 3,
+      "bodyWeight": 499,
+      "bodyWeightChange": -4,
+      "last3fSeconds": 39.4,
+      "last3FSeconds": 39.4
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "ミユキアモーレミオ",
+      "timeSeconds": 91.5,
+      "marginText": "3",
+      "cornerPositions": [
+       9,
+       8,
+       6
+      ],
+      "winOdds": 322.0,
+      "popularity": 9,
+      "bodyWeight": 493,
+      "bodyWeightChange": 5,
+      "last3fSeconds": 39.2,
+      "last3FSeconds": 39.2
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 7,
+      "frameNumber": 6,
+      "name": "ヒロノエクスカリバ",
+      "timeSeconds": 91.7,
+      "marginText": "1",
+      "cornerPositions": [
+       12,
+       10,
+       8
+      ],
+      "winOdds": 261.3,
+      "popularity": 8,
+      "bodyWeight": 443,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 38.8,
+      "last3FSeconds": 38.8
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 10,
+      "frameNumber": 7,
+      "name": "サクラトップグッド",
+      "timeSeconds": 91.9,
+      "marginText": "1",
+      "cornerPositions": [
+       10,
+       9,
+       8
+      ],
+      "winOdds": 131.7,
+      "popularity": 7,
+      "bodyWeight": 466,
+      "bodyWeightChange": -4,
+      "last3fSeconds": 39.4,
+      "last3FSeconds": 39.4
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 8,
+      "frameNumber": 6,
+      "name": "モーニングフジ",
+      "timeSeconds": 91.9,
+      "marginText": "クビ",
+      "cornerPositions": [
+       6,
+       5,
+       6
+      ],
+      "winOdds": 116.0,
+      "popularity": 5,
+      "bodyWeight": 457,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 40.0,
+      "last3FSeconds": 40.0
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 12,
+      "frameNumber": 8,
+      "name": "ココナッツコースト",
+      "timeSeconds": 92.0,
+      "marginText": "1/2",
+      "cornerPositions": [
+       4,
+       3,
+       4
+      ],
+      "winOdds": 1.7,
+      "popularity": 1,
+      "bodyWeight": 432,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 40.3,
+      "last3FSeconds": 40.3
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 9,
+      "frameNumber": 7,
+      "name": "セブンスリーローズ",
+      "timeSeconds": 92.3,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       3,
+       1,
+       2
+      ],
+      "winOdds": 116.3,
+      "popularity": 6,
+      "bodyWeight": 463,
+      "bodyWeightChange": 8,
+      "last3fSeconds": 40.7,
+      "last3FSeconds": 40.7
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "クリチャーシシー",
+      "timeSeconds": 93.5,
+      "marginText": "6",
+      "cornerPositions": [
+       1,
+       4,
+       4
+      ],
+      "winOdds": 66.2,
+      "popularity": 4,
+      "bodyWeight": 452,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 42.0,
+      "last3FSeconds": 42.0
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 6,
+      "frameNumber": 5,
+      "name": "マイクハージュ",
+      "timeSeconds": 94.0,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       4,
+       5,
+       8
+      ],
+      "winOdds": 639.9,
+      "popularity": 10,
+      "bodyWeight": 458,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 42.3,
+      "last3FSeconds": 42.3
+     },
+     {
+      "finish": 11,
+      "finishLabel": "11着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "オールマイタイム",
+      "timeSeconds": 94.2,
+      "marginText": "1",
+      "cornerPositions": [
+       10,
+       12,
+       11
+      ],
+      "winOdds": 999.9,
+      "popularity": 12,
+      "bodyWeight": 395,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 41.0,
+      "last3FSeconds": 41.0
+     },
+     {
+      "finish": 12,
+      "finishLabel": "12着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "チュウワアスコット",
+      "timeSeconds": 94.5,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       8,
+       11,
+       12
+      ],
+      "winOdds": 792.3,
+      "popularity": 11,
+      "bodyWeight": 408,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 41.5,
+      "last3FSeconds": 41.5
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "11",
+      "amount": 230
+     },
+     {
+      "type": "複勝",
+      "combination": "11",
+      "amount": 130
+     },
+     {
+      "type": "複勝",
+      "combination": "4",
+      "amount": 120
+     },
+     {
+      "type": "複勝",
+      "combination": "3",
+      "amount": 710
+     },
+     {
+      "type": "枠連",
+      "combination": "4-8",
+      "amount": 210
+     },
+     {
+      "type": "馬連",
+      "combination": "4-11",
+      "amount": 290
+     },
+     {
+      "type": "ワイド",
+      "combination": "4-11",
+      "amount": 210
+     },
+     {
+      "type": "ワイド",
+      "combination": "3-11",
+      "amount": 2130
+     },
+     {
+      "type": "ワイド",
+      "combination": "3-4",
+      "amount": 2210
+     },
+     {
+      "type": "馬単",
+      "combination": "11-4",
+      "amount": 540
+     },
+     {
+      "type": "3連複",
+      "combination": "3-4-11",
+      "amount": 3900
+     },
+     {
+      "type": "3連単",
+      "combination": "11-4-3",
+      "amount": 7780
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120305",
+   "fetchedAt": "2026-12-03T15:55:22+09:00",
+   "persons": {
+    "11": {
+     "jockey": "明星晴大",
+     "trainer": "笠松 後藤佑耶",
+     "carriedWeight": 57.0
+    },
+    "4": {
+     "jockey": "塚本征吾",
+     "trainer": "笠松 伊藤強一",
+     "carriedWeight": 57.0
+    },
+    "3": {
+     "jockey": "藤原幹生",
+     "trainer": "笠松 水野善太",
+     "carriedWeight": 57.0
+    },
+    "7": {
+     "jockey": "細川智史",
+     "trainer": "笠松 伊藤強一",
+     "carriedWeight": 57.0
+    },
+    "10": {
+     "jockey": "丸山真一",
+     "trainer": "笠松 伊藤勝好",
+     "carriedWeight": 57.0
+    },
+    "8": {
+     "jockey": "東川慎",
+     "trainer": "笠松 水野善太",
+     "carriedWeight": 56.0
+    },
+    "12": {
+     "jockey": "渡辺竜也",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 55.0
+    },
+    "9": {
+     "jockey": "丸野勝虎",
+     "trainer": "笠松 加藤幸保",
+     "carriedWeight": 55.0
+    },
+    "5": {
+     "jockey": "望月洵輝",
+     "trainer": "笠松 大橋敬永",
+     "carriedWeight": 57.0
+    },
+    "6": {
+     "jockey": "高木健",
+     "trainer": "笠松 伊藤強一",
+     "carriedWeight": 57.0
+    },
+    "2": {
+     "jockey": "松本一心",
+     "trainer": "笠松 加藤幸保",
+     "carriedWeight": 55.0
+    },
+    "1": {
+     "jockey": "深澤杏花",
+     "trainer": "笠松 加藤幸保",
+     "carriedWeight": 53.0
+    }
+   },
+   "raceMeta": {
+    "title": "レペゼン貞和☆本厄爆",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "曇",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-笠松-06": {
+   "netkeibaRaceId": "202647120306",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 6,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "スマートエトワール",
+      "timeSeconds": 104.6,
+      "marginText": "",
+      "cornerPositions": [
+       1,
+       1,
+       1
+      ],
+      "winOdds": 11.4,
+      "popularity": 4,
+      "bodyWeight": 474,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 38.6,
+      "last3FSeconds": 38.6
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "ヴェントステラーレ",
+      "timeSeconds": 105.0,
+      "marginText": "2",
+      "cornerPositions": [
+       2,
+       2,
+       1
+      ],
+      "winOdds": 1.8,
+      "popularity": 1,
+      "bodyWeight": 485,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 38.8,
+      "last3FSeconds": 38.8
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "グランシャン",
+      "timeSeconds": 105.3,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       5,
+       3,
+       3
+      ],
+      "winOdds": 8.7,
+      "popularity": 3,
+      "bodyWeight": 542,
+      "bodyWeightChange": -18,
+      "last3fSeconds": 38.6,
+      "last3FSeconds": 38.6
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "ファインブライト",
+      "timeSeconds": 106.3,
+      "marginText": "5",
+      "cornerPositions": [
+       8,
+       8,
+       4
+      ],
+      "winOdds": 2.1,
+      "popularity": 2,
+      "bodyWeight": 483,
+      "bodyWeightChange": 5,
+      "last3fSeconds": 38.6,
+      "last3FSeconds": 38.6
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "ミラクルボーン",
+      "timeSeconds": 106.6,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       8,
+       5,
+       6
+      ],
+      "winOdds": 41.7,
+      "popularity": 5,
+      "bodyWeight": 549,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 10,
+      "frameNumber": 8,
+      "name": "スザンナ",
+      "timeSeconds": 106.9,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       5,
+       6,
+       6
+      ],
+      "winOdds": 468.6,
+      "popularity": 10,
+      "bodyWeight": 368,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 40.0,
+      "last3FSeconds": 40.0
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "チャーミングドール",
+      "timeSeconds": 107.2,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       3,
+       3,
+       4
+      ],
+      "winOdds": 379.4,
+      "popularity": 9,
+      "bodyWeight": 445,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 40.6,
+      "last3FSeconds": 40.6
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "レッツゴーファイト",
+      "timeSeconds": 107.3,
+      "marginText": "1/2",
+      "cornerPositions": [
+       10,
+       10,
+       9
+      ],
+      "winOdds": 57.7,
+      "popularity": 6,
+      "bodyWeight": 460,
+      "bodyWeightChange": 6,
+      "last3fSeconds": 39.4,
+      "last3FSeconds": 39.4
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 8,
+      "frameNumber": 7,
+      "name": "フレンドキング",
+      "timeSeconds": 107.3,
+      "marginText": "アタマ",
+      "cornerPositions": [
+       7,
+       8,
+       8
+      ],
+      "winOdds": 257.0,
+      "popularity": 8,
+      "bodyWeight": 463,
+      "bodyWeightChange": 7,
+      "last3fSeconds": 40.0,
+      "last3FSeconds": 40.0
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "ミミコチャン",
+      "timeSeconds": 109.6,
+      "marginText": "大",
+      "cornerPositions": [
+       3,
+       7,
+       10
+      ],
+      "winOdds": 240.2,
+      "popularity": 7,
+      "bodyWeight": 493,
+      "bodyWeightChange": -12,
+      "last3fSeconds": 42.7,
+      "last3FSeconds": 42.7
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "1",
+      "amount": 1140
+     },
+     {
+      "type": "複勝",
+      "combination": "1",
+      "amount": 140
+     },
+     {
+      "type": "複勝",
+      "combination": "2",
+      "amount": 110
+     },
+     {
+      "type": "複勝",
+      "combination": "5",
+      "amount": 120
+     },
+     {
+      "type": "枠連",
+      "combination": "1-2",
+      "amount": 710
+     },
+     {
+      "type": "馬連",
+      "combination": "1-2",
+      "amount": 660
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-2",
+      "amount": 240
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-5",
+      "amount": 400
+     },
+     {
+      "type": "ワイド",
+      "combination": "2-5",
+      "amount": 180
+     },
+     {
+      "type": "馬単",
+      "combination": "1-2",
+      "amount": 2450
+     },
+     {
+      "type": "3連複",
+      "combination": "1-2-5",
+      "amount": 880
+     },
+     {
+      "type": "3連単",
+      "combination": "1-2-5",
+      "amount": 6920
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120306",
+   "fetchedAt": "2026-12-03T15:55:23+09:00",
+   "persons": {
+    "1": {
+     "jockey": "横川怜央",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 55.0
+    },
+    "2": {
+     "jockey": "松本一心",
+     "trainer": "笠松 川嶋弘吉",
+     "carriedWeight": 55.0
+    },
+    "5": {
+     "jockey": "塚本征吾",
+     "trainer": "笠松 後藤佑耶",
+     "carriedWeight": 57.0
+    },
+    "3": {
+     "jockey": "明星晴大",
+     "trainer": "笠松 後藤佑耶",
+     "carriedWeight": 57.0
+    },
+    "7": {
+     "jockey": "高木健",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 57.0
+    },
+    "10": {
+     "jockey": "東川慎",
+     "trainer": "笠松 栗本陽一",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "馬渕繁治",
+     "trainer": "笠松 森山英雄",
+     "carriedWeight": 55.0
+    },
+    "9": {
+     "jockey": "筒井勇介",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 57.0
+    },
+    "8": {
+     "jockey": "井口裕貴",
+     "trainer": "笠松 加藤幸保",
+     "carriedWeight": 55.0
+    },
+    "6": {
+     "jockey": "森島貴之",
+     "trainer": "笠松 伊藤強一",
+     "carriedWeight": 55.0
+    }
+   },
+   "raceMeta": {
+    "title": "飛騨高山温泉特別",
+    "surface": "ダート",
+    "distance": 1580,
+    "weather": "雨",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-笠松-07": {
+   "netkeibaRaceId": "202647120307",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 7,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "ビロングトゥミー",
+      "timeSeconds": 105.7,
+      "marginText": "",
+      "cornerPositions": [
+       5,
+       3,
+       1
+      ],
+      "winOdds": 1.0,
+      "popularity": 1,
+      "bodyWeight": 450,
+      "bodyWeightChange": -6,
+      "last3fSeconds": 37.8,
+      "last3FSeconds": 37.8
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 8,
+      "frameNumber": 7,
+      "name": "テーオーウィルソン",
+      "timeSeconds": 105.8,
+      "marginText": "1/2",
+      "cornerPositions": [
+       2,
+       2,
+       2
+      ],
+      "winOdds": 25.1,
+      "popularity": 4,
+      "bodyWeight": 516,
+      "bodyWeightChange": 12,
+      "last3fSeconds": 38.2,
+      "last3FSeconds": 38.2
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "リアルカイザー",
+      "timeSeconds": 107.3,
+      "marginText": "7",
+      "cornerPositions": [
+       3,
+       3,
+       4
+      ],
+      "winOdds": 28.4,
+      "popularity": 6,
+      "bodyWeight": 506,
+      "bodyWeightChange": 8,
+      "last3fSeconds": 39.6,
+      "last3FSeconds": 39.6
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "グレートジーンズ",
+      "timeSeconds": 107.4,
+      "marginText": "1/2",
+      "cornerPositions": [
+       10,
+       9,
+       8
+      ],
+      "winOdds": 12.8,
+      "popularity": 2,
+      "bodyWeight": 505,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 38.2,
+      "last3FSeconds": 38.2
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "フローズンキス",
+      "timeSeconds": 107.7,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       8,
+       7,
+       6
+      ],
+      "winOdds": 39.9,
+      "popularity": 7,
+      "bodyWeight": 422,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 38.9,
+      "last3FSeconds": 38.9
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 10,
+      "frameNumber": 8,
+      "name": "エスポワールドロワ",
+      "timeSeconds": 107.8,
+      "marginText": "1/2",
+      "cornerPositions": [
+       1,
+       1,
+       3
+      ],
+      "winOdds": 13.0,
+      "popularity": 3,
+      "bodyWeight": 473,
+      "bodyWeightChange": -7,
+      "last3fSeconds": 40.4,
+      "last3FSeconds": 40.4
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "マルシェ",
+      "timeSeconds": 108.3,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       5,
+       5,
+       5
+      ],
+      "winOdds": 26.1,
+      "popularity": 5,
+      "bodyWeight": 485,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 40.3,
+      "last3FSeconds": 40.3
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "リックノワール",
+      "timeSeconds": 108.4,
+      "marginText": "1/2",
+      "cornerPositions": [
+       7,
+       7,
+       7
+      ],
+      "winOdds": 52.0,
+      "popularity": 8,
+      "bodyWeight": 415,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 39.6,
+      "last3FSeconds": 39.6
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "カレンアイバーソン",
+      "timeSeconds": 109.0,
+      "marginText": "3",
+      "cornerPositions": [
+       3,
+       6,
+       8
+      ],
+      "winOdds": 130.8,
+      "popularity": 10,
+      "bodyWeight": 485,
+      "bodyWeightChange": 6,
+      "last3fSeconds": 40.8,
+      "last3FSeconds": 40.8
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "メモリーフィルム",
+      "timeSeconds": 112.1,
+      "marginText": "大",
+      "cornerPositions": [
+       8,
+       10,
+       10
+      ],
+      "winOdds": 56.7,
+      "popularity": 9,
+      "bodyWeight": 427,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 42.6,
+      "last3FSeconds": 42.6
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "6",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "6",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "8",
+      "amount": 150
+     },
+     {
+      "type": "複勝",
+      "combination": "9",
+      "amount": 220
+     },
+     {
+      "type": "枠連",
+      "combination": "6-7",
+      "amount": 190
+     },
+     {
+      "type": "馬連",
+      "combination": "6-8",
+      "amount": 250
+     },
+     {
+      "type": "ワイド",
+      "combination": "6-8",
+      "amount": 220
+     },
+     {
+      "type": "ワイド",
+      "combination": "6-9",
+      "amount": 290
+     },
+     {
+      "type": "ワイド",
+      "combination": "8-9",
+      "amount": 1970
+     },
+     {
+      "type": "馬単",
+      "combination": "6-8",
+      "amount": 320
+     },
+     {
+      "type": "3連複",
+      "combination": "6-8-9",
+      "amount": 1880
+     },
+     {
+      "type": "3連単",
+      "combination": "6-8-9",
+      "amount": 2720
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120307",
+   "fetchedAt": "2026-12-03T15:55:25+09:00",
+   "persons": {
+    "6": {
+     "jockey": "渡辺竜也",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 55.0
+    },
+    "8": {
+     "jockey": "望月洵輝",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 57.0
+    },
+    "9": {
+     "jockey": "筒井勇介",
+     "trainer": "笠松 後藤佑耶",
+     "carriedWeight": 57.0
+    },
+    "7": {
+     "jockey": "細川智史",
+     "trainer": "笠松 伊藤強一",
+     "carriedWeight": 57.0
+    },
+    "1": {
+     "jockey": "森島貴之",
+     "trainer": "笠松 水野善太",
+     "carriedWeight": 55.0
+    },
+    "10": {
+     "jockey": "井口裕貴",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 53.0
+    },
+    "5": {
+     "jockey": "松本一心",
+     "trainer": "笠松 栗本陽一",
+     "carriedWeight": 57.0
+    },
+    "4": {
+     "jockey": "馬渕繁治",
+     "trainer": "笠松 森山英雄",
+     "carriedWeight": 55.0
+    },
+    "2": {
+     "jockey": "加藤誓二",
+     "trainer": "笠松 荒木道哉",
+     "carriedWeight": 57.0
+    },
+    "3": {
+     "jockey": "黒澤愛斗",
+     "trainer": "笠松 荒木道哉",
+     "carriedWeight": 55.0
+    }
+   },
+   "raceMeta": {
+    "title": "B7組",
+    "surface": "ダート",
+    "distance": 1580,
+    "weather": "雨",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-笠松-08": {
+   "netkeibaRaceId": "202647120308",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 8,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 10,
+      "frameNumber": 8,
+      "name": "サイモンカーチス",
+      "timeSeconds": 91.2,
+      "marginText": "",
+      "cornerPositions": [
+       5,
+       4,
+       4
+      ],
+      "winOdds": 3.3,
+      "popularity": 2,
+      "bodyWeight": 511,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 40.1,
+      "last3FSeconds": 40.1
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "アメリータ",
+      "timeSeconds": 91.4,
+      "marginText": "1",
+      "cornerPositions": [
+       7,
+       6,
+       6
+      ],
+      "winOdds": 24.1,
+      "popularity": 5,
+      "bodyWeight": 451,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 39.7,
+      "last3FSeconds": 39.7
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "チュウワギフト",
+      "timeSeconds": 91.4,
+      "marginText": "ハナ",
+      "cornerPositions": [
+       10,
+       10,
+       7
+      ],
+      "winOdds": 62.7,
+      "popularity": 10,
+      "bodyWeight": 416,
+      "bodyWeightChange": -4,
+      "last3fSeconds": 38.7,
+      "last3FSeconds": 38.7
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "コスモフルール",
+      "timeSeconds": 91.7,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       8,
+       7,
+       7
+      ],
+      "winOdds": 37.0,
+      "popularity": 8,
+      "bodyWeight": 463,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "カントゥータ",
+      "timeSeconds": 91.8,
+      "marginText": "クビ",
+      "cornerPositions": [
+       2,
+       2,
+       1
+      ],
+      "winOdds": 51.9,
+      "popularity": 9,
+      "bodyWeight": 479,
+      "bodyWeightChange": 5,
+      "last3fSeconds": 41.2,
+      "last3FSeconds": 41.2
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "メイショウイタマエ",
+      "timeSeconds": 91.8,
+      "marginText": "アタマ",
+      "cornerPositions": [
+       9,
+       8,
+       9
+      ],
+      "winOdds": 3.9,
+      "popularity": 3,
+      "bodyWeight": 494,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 39.7,
+      "last3FSeconds": 39.7
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 8,
+      "frameNumber": 7,
+      "name": "ナデシコザクラ",
+      "timeSeconds": 92.2,
+      "marginText": "2",
+      "cornerPositions": [
+       2,
+       2,
+       1
+      ],
+      "winOdds": 5.6,
+      "popularity": 4,
+      "bodyWeight": 417,
+      "bodyWeightChange": -10,
+      "last3fSeconds": 41.5,
+      "last3FSeconds": 41.5
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "クロイゼルング",
+      "timeSeconds": 92.7,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       1,
+       1,
+       3
+      ],
+      "winOdds": 2.7,
+      "popularity": 1,
+      "bodyWeight": 475,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 42.2,
+      "last3FSeconds": 42.2
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "チュウワジョーダン",
+      "timeSeconds": 92.7,
+      "marginText": "ハナ",
+      "cornerPositions": [
+       4,
+       4,
+       4
+      ],
+      "winOdds": 35.1,
+      "popularity": 7,
+      "bodyWeight": 470,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 41.7,
+      "last3FSeconds": 41.7
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "リケアペンネ",
+      "timeSeconds": 93.6,
+      "marginText": "4",
+      "cornerPositions": [
+       6,
+       8,
+       10
+      ],
+      "winOdds": 27.4,
+      "popularity": 6,
+      "bodyWeight": 445,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 41.9,
+      "last3FSeconds": 41.9
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "10",
+      "amount": 330
+     },
+     {
+      "type": "複勝",
+      "combination": "10",
+      "amount": 160
+     },
+     {
+      "type": "複勝",
+      "combination": "7",
+      "amount": 480
+     },
+     {
+      "type": "複勝",
+      "combination": "6",
+      "amount": 760
+     },
+     {
+      "type": "枠連",
+      "combination": "7-8",
+      "amount": 400
+     },
+     {
+      "type": "馬連",
+      "combination": "7-10",
+      "amount": 2770
+     },
+     {
+      "type": "ワイド",
+      "combination": "7-10",
+      "amount": 710
+     },
+     {
+      "type": "ワイド",
+      "combination": "6-10",
+      "amount": 1440
+     },
+     {
+      "type": "ワイド",
+      "combination": "6-7",
+      "amount": 6080
+     },
+     {
+      "type": "馬単",
+      "combination": "10-7",
+      "amount": 4620
+     },
+     {
+      "type": "3連複",
+      "combination": "6-7-10",
+      "amount": 20490
+     },
+     {
+      "type": "3連単",
+      "combination": "10-7-6",
+      "amount": 64310
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120308",
+   "fetchedAt": "2026-12-03T15:55:27+09:00",
+   "persons": {
+    "10": {
+     "jockey": "塚本征吾",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 57.0
+    },
+    "7": {
+     "jockey": "深澤杏花",
+     "trainer": "笠松 森山英雄",
+     "carriedWeight": 53.0
+    },
+    "6": {
+     "jockey": "松本一心",
+     "trainer": "笠松 加藤幸保",
+     "carriedWeight": 55.0
+    },
+    "2": {
+     "jockey": "細川智史",
+     "trainer": "笠松 栗本陽一",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "黒澤愛斗",
+     "trainer": "笠松 森山英雄",
+     "carriedWeight": 55.0
+    },
+    "9": {
+     "jockey": "向山牧",
+     "trainer": "笠松 水野善太",
+     "carriedWeight": 57.0
+    },
+    "8": {
+     "jockey": "横川怜央",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 55.0
+    },
+    "1": {
+     "jockey": "渡辺竜也",
+     "trainer": "笠松 森山広大",
+     "carriedWeight": 57.0
+    },
+    "3": {
+     "jockey": "望月洵輝",
+     "trainer": "笠松 加藤幸保",
+     "carriedWeight": 57.0
+    },
+    "5": {
+     "jockey": "東川慎",
+     "trainer": "笠松 栗本陽一",
+     "carriedWeight": 55.0
+    }
+   },
+   "raceMeta": {
+    "title": "B6組",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "雨",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-笠松-09": {
+   "netkeibaRaceId": "202647120309",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 9,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 7,
+      "frameNumber": 6,
+      "name": "マルカベント",
+      "timeSeconds": 89.9,
+      "marginText": "",
+      "cornerPositions": [
+       2,
+       1,
+       1
+      ],
+      "winOdds": 1.1,
+      "popularity": 1,
+      "bodyWeight": 480,
+      "bodyWeightChange": 12,
+      "last3fSeconds": 39.6,
+      "last3FSeconds": 39.6
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "ハイエストランク",
+      "timeSeconds": 91.3,
+      "marginText": "7",
+      "cornerPositions": [
+       11,
+       9,
+       6
+      ],
+      "winOdds": 15.7,
+      "popularity": 4,
+      "bodyWeight": 475,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 38.8,
+      "last3FSeconds": 38.8
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "グッドロマンス",
+      "timeSeconds": 91.6,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       4,
+       3,
+       3
+      ],
+      "winOdds": 9.4,
+      "popularity": 2,
+      "bodyWeight": 467,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 41.0,
+      "last3FSeconds": 41.0
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 6,
+      "frameNumber": 5,
+      "name": "アルマヘクトール",
+      "timeSeconds": 91.7,
+      "marginText": "クビ",
+      "cornerPositions": [
+       7,
+       6,
+       6
+      ],
+      "winOdds": 116.4,
+      "popularity": 11,
+      "bodyWeight": 473,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 39.7,
+      "last3FSeconds": 39.7
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 11,
+      "frameNumber": 8,
+      "name": "マーゴットメネス",
+      "timeSeconds": 91.9,
+      "marginText": "1",
+      "cornerPositions": [
+       3,
+       3,
+       4
+      ],
+      "winOdds": 46.4,
+      "popularity": 7,
+      "bodyWeight": 496,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 41.2,
+      "last3FSeconds": 41.2
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "エイシンジャンブル",
+      "timeSeconds": 91.9,
+      "marginText": "ハナ",
+      "cornerPositions": [
+       8,
+       10,
+       10
+      ],
+      "winOdds": 11.1,
+      "popularity": 3,
+      "bodyWeight": 495,
+      "bodyWeightChange": -5,
+      "last3fSeconds": 39.6,
+      "last3FSeconds": 39.6
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "ダブルブラック",
+      "timeSeconds": 92.3,
+      "marginText": "2",
+      "cornerPositions": [
+       8,
+       11,
+       11
+      ],
+      "winOdds": 68.7,
+      "popularity": 10,
+      "bodyWeight": 444,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 8,
+      "frameNumber": 6,
+      "name": "ツインレイ",
+      "timeSeconds": 92.3,
+      "marginText": "クビ",
+      "cornerPositions": [
+       8,
+       12,
+       12
+      ],
+      "winOdds": 52.5,
+      "popularity": 9,
+      "bodyWeight": 474,
+      "bodyWeightChange": -9,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "マウンテンピオニー",
+      "timeSeconds": 92.5,
+      "marginText": "3/4",
+      "cornerPositions": [
+       12,
+       5,
+       5
+      ],
+      "winOdds": 51.4,
+      "popularity": 8,
+      "bodyWeight": 484,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 40.2,
+      "last3FSeconds": 40.2
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 10,
+      "frameNumber": 7,
+      "name": "シャルメイビス",
+      "timeSeconds": 92.9,
+      "marginText": "2",
+      "cornerPositions": [
+       6,
+       6,
+       8
+      ],
+      "winOdds": 34.3,
+      "popularity": 6,
+      "bodyWeight": 436,
+      "bodyWeightChange": -9,
+      "last3fSeconds": 40.9,
+      "last3FSeconds": 40.9
+     },
+     {
+      "finish": 11,
+      "finishLabel": "11着",
+      "horseNumber": 9,
+      "frameNumber": 7,
+      "name": "カンナリリー",
+      "timeSeconds": 93.4,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       5,
+       6,
+       8
+      ],
+      "winOdds": 304.6,
+      "popularity": 12,
+      "bodyWeight": 429,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 41.9,
+      "last3FSeconds": 41.9
+     },
+     {
+      "finish": 12,
+      "finishLabel": "12着",
+      "horseNumber": 12,
+      "frameNumber": 8,
+      "name": "カジカライズ",
+      "timeSeconds": 93.6,
+      "marginText": "1",
+      "cornerPositions": [
+       1,
+       1,
+       2
+      ],
+      "winOdds": 25.4,
+      "popularity": 5,
+      "bodyWeight": 436,
+      "bodyWeightChange": 6,
+      "last3fSeconds": 43.5,
+      "last3FSeconds": 43.5
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "7",
+      "amount": 110
+     },
+     {
+      "type": "複勝",
+      "combination": "7",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "5",
+      "amount": 130
+     },
+     {
+      "type": "複勝",
+      "combination": "3",
+      "amount": 160
+     },
+     {
+      "type": "枠連",
+      "combination": "5-6",
+      "amount": 370
+     },
+     {
+      "type": "馬連",
+      "combination": "5-7",
+      "amount": 340
+     },
+     {
+      "type": "ワイド",
+      "combination": "5-7",
+      "amount": 160
+     },
+     {
+      "type": "ワイド",
+      "combination": "3-7",
+      "amount": 250
+     },
+     {
+      "type": "ワイド",
+      "combination": "3-5",
+      "amount": 710
+     },
+     {
+      "type": "馬単",
+      "combination": "7-5",
+      "amount": 410
+     },
+     {
+      "type": "3連複",
+      "combination": "3-5-7",
+      "amount": 1170
+     },
+     {
+      "type": "3連単",
+      "combination": "7-5-3",
+      "amount": 2590
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120309",
+   "fetchedAt": "2026-12-03T15:55:28+09:00",
+   "persons": {
+    "7": {
+     "jockey": "渡辺竜也",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 57.0
+    },
+    "5": {
+     "jockey": "丸野勝虎",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 55.0
+    },
+    "3": {
+     "jockey": "東川慎",
+     "trainer": "笠松 後藤正義",
+     "carriedWeight": 55.0
+    },
+    "6": {
+     "jockey": "馬渕繁治",
+     "trainer": "笠松 森山英雄",
+     "carriedWeight": 57.0
+    },
+    "11": {
+     "jockey": "高木健",
+     "trainer": "笠松 伊藤強一",
+     "carriedWeight": 57.0
+    },
+    "2": {
+     "jockey": "森島貴之",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 57.0
+    },
+    "1": {
+     "jockey": "明星晴大",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 57.0
+    },
+    "8": {
+     "jockey": "黒澤愛斗",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "筒井勇介",
+     "trainer": "笠松 森山広大",
+     "carriedWeight": 55.0
+    },
+    "10": {
+     "jockey": "藤原幹生",
+     "trainer": "笠松 伊藤勝好",
+     "carriedWeight": 55.0
+    },
+    "9": {
+     "jockey": "丸山真一",
+     "trainer": "笠松 伊藤勝好",
+     "carriedWeight": 55.0
+    },
+    "12": {
+     "jockey": "望月洵輝",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 57.0
+    }
+   },
+   "raceMeta": {
+    "title": "B5組",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "雨",
+    "condition": "稍重"
+   }
+  },
+  "nar-2026-12-03-笠松-10": {
+   "netkeibaRaceId": "202647120310",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 10,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "ニホンピロペリー",
+      "timeSeconds": 105.3,
+      "marginText": "",
+      "cornerPositions": [
+       8,
+       6,
+       4
+      ],
+      "winOdds": 2.7,
+      "popularity": 1,
+      "bodyWeight": 528,
+      "bodyWeightChange": 2
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 8,
+      "frameNumber": 7,
+      "name": "シュプリームアロー",
+      "timeSeconds": 105.3,
+      "marginText": "ハナ",
+      "cornerPositions": [
+       4,
+       3,
+       2
+      ],
+      "winOdds": 4.7,
+      "popularity": 3,
+      "bodyWeight": 467,
+      "bodyWeightChange": 5
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "アンクロワヤブル",
+      "timeSeconds": 105.7,
+      "marginText": "2",
+      "cornerPositions": [
+       4,
+       3,
+       2
+      ],
+      "winOdds": 6.0,
+      "popularity": 4,
+      "bodyWeight": 447,
+      "bodyWeightChange": -2
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "クレイジーリッチ",
+      "timeSeconds": 105.7,
+      "marginText": "クビ",
+      "cornerPositions": [
+       4,
+       6,
+       4
+      ],
+      "winOdds": 9.6,
+      "popularity": 5,
+      "bodyWeight": 513,
+      "bodyWeightChange": 2
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "カツノサンキュウ",
+      "timeSeconds": 106.1,
+      "marginText": "2",
+      "cornerPositions": [
+       3,
+       1,
+       1
+      ],
+      "winOdds": 3.5,
+      "popularity": 2,
+      "bodyWeight": 468,
+      "bodyWeightChange": 3
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 10,
+      "frameNumber": 8,
+      "name": "アバンチュリエ",
+      "timeSeconds": 106.8,
+      "marginText": "3",
+      "cornerPositions": [
+       8,
+       8,
+       7
+      ],
+      "winOdds": 40.3,
+      "popularity": 9,
+      "bodyWeight": 480,
+      "bodyWeightChange": 3
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "ネオアマゾネス",
+      "timeSeconds": 107.1,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       1,
+       3,
+       7
+      ],
+      "winOdds": 30.7,
+      "popularity": 6,
+      "bodyWeight": 508,
+      "bodyWeightChange": 8
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "ジョリーメモリー",
+      "timeSeconds": 107.1,
+      "marginText": "ハナ",
+      "cornerPositions": [
+       10,
+       9,
+       9
+      ],
+      "winOdds": 37.6,
+      "popularity": 8,
+      "bodyWeight": 461,
+      "bodyWeightChange": -2
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "ナキムシヒカル",
+      "timeSeconds": 109.0,
+      "marginText": "9",
+      "cornerPositions": [
+       1,
+       1,
+       6
+      ],
+      "winOdds": 32.3,
+      "popularity": 7,
+      "bodyWeight": 515,
+      "bodyWeightChange": 1
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "マイネルジュリアン",
+      "timeSeconds": 109.5,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       7,
+       9,
+       9
+      ],
+      "winOdds": 114.1,
+      "popularity": 10,
+      "bodyWeight": 473,
+      "bodyWeightChange": 1
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "9",
+      "amount": 270
+     },
+     {
+      "type": "複勝",
+      "combination": "9",
+      "amount": 140
+     },
+     {
+      "type": "複勝",
+      "combination": "8",
+      "amount": 130
+     },
+     {
+      "type": "複勝",
+      "combination": "5",
+      "amount": 160
+     },
+     {
+      "type": "枠連",
+      "combination": "7-8",
+      "amount": 610
+     },
+     {
+      "type": "馬連",
+      "combination": "8-9",
+      "amount": 910
+     },
+     {
+      "type": "ワイド",
+      "combination": "8-9",
+      "amount": 370
+     },
+     {
+      "type": "ワイド",
+      "combination": "5-9",
+      "amount": 260
+     },
+     {
+      "type": "ワイド",
+      "combination": "5-8",
+      "amount": 430
+     },
+     {
+      "type": "馬単",
+      "combination": "9-8",
+      "amount": 1620
+     },
+     {
+      "type": "3連複",
+      "combination": "5-8-9",
+      "amount": 1210
+     },
+     {
+      "type": "3連単",
+      "combination": "9-8-5",
+      "amount": 6900
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120310",
+   "fetchedAt": "2026-12-03T15:55:29+09:00",
+   "persons": {
+    "9": {
+     "jockey": "松本一心",
+     "trainer": "笠松 川嶋弘吉",
+     "carriedWeight": 57.0
+    },
+    "8": {
+     "jockey": "望月洵輝",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 57.0
+    },
+    "5": {
+     "jockey": "渡辺竜也",
+     "trainer": "笠松 伊藤強一",
+     "carriedWeight": 57.0
+    },
+    "6": {
+     "jockey": "明星晴大",
+     "trainer": "笠松 森山英雄",
+     "carriedWeight": 57.0
+    },
+    "3": {
+     "jockey": "塚本征吾",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 57.0
+    },
+    "10": {
+     "jockey": "馬渕繁治",
+     "trainer": "笠松 森山英雄",
+     "carriedWeight": 57.0
+    },
+    "2": {
+     "jockey": "高木健",
+     "trainer": "笠松 伊藤強一",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "黒澤愛斗",
+     "trainer": "笠松 森山英雄",
+     "carriedWeight": 57.0
+    },
+    "1": {
+     "jockey": "横川怜央",
+     "trainer": "笠松 大橋敬永",
+     "carriedWeight": 55.0
+    },
+    "7": {
+     "jockey": "藤原幹生",
+     "trainer": "笠松 加藤幸保",
+     "carriedWeight": 57.0
+    }
+   },
+   "raceMeta": {
+    "title": "B4組",
+    "surface": "ダート",
+    "distance": 1580,
+    "weather": "雨",
+    "condition": "稍重"
+   }
+  },
+  "nar-2026-12-03-笠松-11": {
+   "netkeibaRaceId": "202647120311",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 11,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "テーオーベリー",
+      "timeSeconds": 0.0,
+      "marginText": "",
+      "cornerPositions": [],
+      "winOdds": 2.0,
+      "popularity": 2,
+      "bodyWeight": 458,
+      "bodyWeightChange": 5
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "ベアケイ",
+      "timeSeconds": 0.0,
+      "marginText": "",
+      "cornerPositions": [],
+      "winOdds": 27.1,
+      "popularity": 5,
+      "bodyWeight": 445,
+      "bodyWeightChange": 1
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "オンベイト",
+      "timeSeconds": 0.0,
+      "marginText": "",
+      "cornerPositions": [],
+      "winOdds": 1.9,
+      "popularity": 1,
+      "bodyWeight": 447,
+      "bodyWeightChange": 9
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "5",
+      "amount": 200
+     },
+     {
+      "type": "複勝",
+      "combination": "5",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "2",
+      "amount": 190
+     },
+     {
+      "type": "複勝",
+      "combination": "6",
+      "amount": 150
+     },
+     {
+      "type": "馬連",
+      "combination": "2-5",
+      "amount": 1610
+     },
+     {
+      "type": "ワイド",
+      "combination": "2-5",
+      "amount": 310
+     },
+     {
+      "type": "ワイド",
+      "combination": "5-6",
+      "amount": 110
+     },
+     {
+      "type": "ワイド",
+      "combination": "2-6",
+      "amount": 340
+     },
+     {
+      "type": "馬単",
+      "combination": "5-2",
+      "amount": 2410
+     },
+     {
+      "type": "3連複",
+      "combination": "2-5-6",
+      "amount": 680
+     },
+     {
+      "type": "3連単",
+      "combination": "5-2-6",
+      "amount": 3910
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120311",
+   "fetchedAt": "2026-12-03T15:55:31+09:00",
+   "persons": {
+    "5": {
+     "jockey": "塚本征吾",
+     "trainer": "笠松 藤田正治",
+     "carriedWeight": 55.0
+    },
+    "2": {
+     "jockey": "渡辺竜也",
+     "trainer": "笠松 笹野博司",
+     "carriedWeight": 55.0
+    },
+    "6": {
+     "jockey": "東川慎",
+     "trainer": "笠松 後藤正義",
+     "carriedWeight": 55.0
+    }
+   },
+   "raceMeta": {
+    "title": "養老温泉特別",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "雨",
+    "condition": "稍重"
+   }
+  },
+  "nar-2026-12-03-笠松-12": {
+   "netkeibaRaceId": "202647120312",
+   "circuit": "nar",
+   "track": "笠松",
+   "raceNumber": 12,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202647120312",
+   "fetchedAt": "2026-12-03T15:55:32+09:00"
+  },
+  "nar-2026-12-03-園田-01": {
+   "netkeibaRaceId": "202650120301",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 1,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "メイデンヘッド",
+      "timeSeconds": 93.3,
+      "marginText": "",
+      "cornerPositions": [
+       2,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 1.1,
+      "popularity": 1,
+      "bodyWeight": 450,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 40.2,
+      "last3FSeconds": 40.2
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "クライオブジアース",
+      "timeSeconds": 94.2,
+      "marginText": "5",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       2
+      ],
+      "winOdds": 7.5,
+      "popularity": 2,
+      "bodyWeight": 488,
+      "bodyWeightChange": -8,
+      "last3fSeconds": 41.2,
+      "last3FSeconds": 41.2
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 8,
+      "frameNumber": 7,
+      "name": "ウルティマン",
+      "timeSeconds": 94.3,
+      "marginText": "クビ",
+      "cornerPositions": [
+       6,
+       6,
+       4,
+       3
+      ],
+      "winOdds": 51.0,
+      "popularity": 7,
+      "bodyWeight": 522,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 40.7,
+      "last3FSeconds": 40.7
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "エコロアモーレ",
+      "timeSeconds": 94.9,
+      "marginText": "3.1/2",
+      "cornerPositions": [
+       7,
+       7,
+       6,
+       5
+      ],
+      "winOdds": 152.1,
+      "popularity": 9,
+      "bodyWeight": 456,
+      "bodyWeightChange": 7,
+      "last3fSeconds": 41.0,
+      "last3FSeconds": 41.0
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 10,
+      "frameNumber": 8,
+      "name": "サインポール",
+      "timeSeconds": 94.9,
+      "marginText": "クビ",
+      "cornerPositions": [
+       2,
+       3,
+       3,
+       3
+      ],
+      "winOdds": 12.5,
+      "popularity": 3,
+      "bodyWeight": 489,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 41.6,
+      "last3FSeconds": 41.6
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "キョウワグロリア",
+      "timeSeconds": 95.2,
+      "marginText": "1.3/4",
+      "cornerPositions": [
+       4,
+       4,
+       5,
+       5
+      ],
+      "winOdds": 19.9,
+      "popularity": 4,
+      "bodyWeight": 500,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 41.7,
+      "last3FSeconds": 41.7
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "メイショウヨウホウ",
+      "timeSeconds": 95.5,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       10,
+       10,
+       10,
+       10
+      ],
+      "winOdds": 69.5,
+      "popularity": 8,
+      "bodyWeight": 457,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 41.1,
+      "last3FSeconds": 41.1
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "サクセスカノン",
+      "timeSeconds": 95.6,
+      "marginText": "3/4",
+      "cornerPositions": [
+       9,
+       9,
+       6,
+       7
+      ],
+      "winOdds": 23.6,
+      "popularity": 5,
+      "bodyWeight": 454,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 41.7,
+      "last3FSeconds": 41.7
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "ウォニー",
+      "timeSeconds": 95.6,
+      "marginText": "クビ",
+      "cornerPositions": [
+       7,
+       7,
+       9,
+       8
+      ],
+      "winOdds": 34.0,
+      "popularity": 6,
+      "bodyWeight": 511,
+      "bodyWeightChange": -4,
+      "last3fSeconds": 41.6,
+      "last3FSeconds": 41.6
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "シームレス",
+      "timeSeconds": 96.4,
+      "marginText": "5",
+      "cornerPositions": [
+       4,
+       4,
+       8,
+       8
+      ],
+      "winOdds": 158.1,
+      "popularity": 10,
+      "bodyWeight": 444,
+      "bodyWeightChange": 7,
+      "last3fSeconds": 42.8,
+      "last3FSeconds": 42.8
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "4",
+      "amount": 110
+     },
+     {
+      "type": "複勝",
+      "combination": "4",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "1",
+      "amount": 140
+     },
+     {
+      "type": "複勝",
+      "combination": "8",
+      "amount": 300
+     },
+     {
+      "type": "枠連",
+      "combination": "1-4",
+      "amount": 280
+     },
+     {
+      "type": "馬連",
+      "combination": "1-4",
+      "amount": 280
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-4",
+      "amount": 130
+     },
+     {
+      "type": "ワイド",
+      "combination": "4-8",
+      "amount": 500
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-8",
+      "amount": 1410
+     },
+     {
+      "type": "馬単",
+      "combination": "4-1",
+      "amount": 330
+     },
+     {
+      "type": "3連複",
+      "combination": "1-4-8",
+      "amount": 1690
+     },
+     {
+      "type": "3連単",
+      "combination": "4-1-8",
+      "amount": 3240
+     }
+    ],
+    "raceLapTimes": [
+     14.1,
+     12.4,
+     13.6,
+     12.9,
+     13.1,
+     13.5,
+     13.7
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120301",
+   "fetchedAt": "2026-12-03T15:55:34+09:00",
+   "persons": {
+    "4": {
+     "jockey": "笹田知宏",
+     "trainer": "兵庫 石橋満",
+     "carriedWeight": 55.0
+    },
+    "1": {
+     "jockey": "土方颯太",
+     "trainer": "兵庫 藤川純",
+     "carriedWeight": 57.0
+    },
+    "8": {
+     "jockey": "塩津璃菜",
+     "trainer": "兵庫 稻田彰宏",
+     "carriedWeight": 54.0
+    },
+    "5": {
+     "jockey": "高畑皓一",
+     "trainer": "兵庫 三宅直之",
+     "carriedWeight": 55.0
+    },
+    "10": {
+     "jockey": "佐々木世",
+     "trainer": "兵庫 三宅直之",
+     "carriedWeight": 55.0
+    },
+    "6": {
+     "jockey": "杉浦健太",
+     "trainer": "兵庫 小村正也",
+     "carriedWeight": 57.0
+    },
+    "9": {
+     "jockey": "長尾翼玖",
+     "trainer": "兵庫 山元博徳",
+     "carriedWeight": 57.0
+    },
+    "7": {
+     "jockey": "川原正一",
+     "trainer": "兵庫 森澤友貴",
+     "carriedWeight": 55.0
+    },
+    "2": {
+     "jockey": "小谷哲平",
+     "trainer": "兵庫 稻田彰宏",
+     "carriedWeight": 56.0
+    },
+    "3": {
+     "jockey": "南部楓馬",
+     "trainer": "兵庫 岡田利一",
+     "carriedWeight": 52.0
+    }
+   },
+   "raceMeta": {
+    "title": "C3二",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "曇",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-園田-02": {
+   "netkeibaRaceId": "202650120302",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 2,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 10,
+      "frameNumber": 8,
+      "name": "ブザービーター",
+      "timeSeconds": 91.9,
+      "marginText": "",
+      "cornerPositions": [
+       4,
+       3,
+       3,
+       3
+      ],
+      "winOdds": 2.9,
+      "popularity": 2,
+      "bodyWeight": 465,
+      "bodyWeightChange": -13,
+      "last3fSeconds": 40.5,
+      "last3FSeconds": 40.5
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "ダイゴリュウジン",
+      "timeSeconds": 91.9,
+      "marginText": "アタマ",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 1.6,
+      "popularity": 1,
+      "bodyWeight": 492,
+      "bodyWeightChange": 8,
+      "last3fSeconds": 40.7,
+      "last3FSeconds": 40.7
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "パリパリ",
+      "timeSeconds": 92.2,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       7,
+       7,
+       5,
+       4
+      ],
+      "winOdds": 18.9,
+      "popularity": 5,
+      "bodyWeight": 456,
+      "bodyWeightChange": -7,
+      "last3fSeconds": 40.1,
+      "last3FSeconds": 40.1
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "ユイノオトコヤマ",
+      "timeSeconds": 92.7,
+      "marginText": "3",
+      "cornerPositions": [
+       8,
+       8,
+       8,
+       6
+      ],
+      "winOdds": 15.7,
+      "popularity": 4,
+      "bodyWeight": 481,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 40.2,
+      "last3FSeconds": 40.2
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "バイオサファイア",
+      "timeSeconds": 92.9,
+      "marginText": "3/4",
+      "cornerPositions": [
+       8,
+       8,
+       8,
+       5
+      ],
+      "winOdds": 361.6,
+      "popularity": 10,
+      "bodyWeight": 407,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 40.4,
+      "last3FSeconds": 40.4
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "ホワイトジェイド",
+      "timeSeconds": 93.4,
+      "marginText": "3",
+      "cornerPositions": [
+       10,
+       10,
+       10,
+       9
+      ],
+      "winOdds": 258.2,
+      "popularity": 8,
+      "bodyWeight": 463,
+      "bodyWeightChange": -7,
+      "last3fSeconds": 40.3,
+      "last3FSeconds": 40.3
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "ニンカリ",
+      "timeSeconds": 93.5,
+      "marginText": "1/2",
+      "cornerPositions": [
+       5,
+       5,
+       6,
+       8
+      ],
+      "winOdds": 199.7,
+      "popularity": 7,
+      "bodyWeight": 444,
+      "bodyWeightChange": 5,
+      "last3fSeconds": 41.5,
+      "last3FSeconds": 41.5
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "エールデスポワール",
+      "timeSeconds": 93.8,
+      "marginText": "1.3/4",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       2
+      ],
+      "winOdds": 7.5,
+      "popularity": 3,
+      "bodyWeight": 482,
+      "bodyWeightChange": -20,
+      "last3fSeconds": 42.7,
+      "last3FSeconds": 42.7
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 8,
+      "frameNumber": 7,
+      "name": "ピエスダルジャン",
+      "timeSeconds": 94.4,
+      "marginText": "3.1/2",
+      "cornerPositions": [
+       5,
+       5,
+       6,
+       10
+      ],
+      "winOdds": 306.7,
+      "popularity": 9,
+      "bodyWeight": 456,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 42.4,
+      "last3FSeconds": 42.4
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "スーパーチャイルド",
+      "timeSeconds": 94.5,
+      "marginText": "1/2",
+      "cornerPositions": [
+       3,
+       3,
+       4,
+       6
+      ],
+      "winOdds": 21.6,
+      "popularity": 6,
+      "bodyWeight": 488,
+      "bodyWeightChange": -5,
+      "last3fSeconds": 43.0,
+      "last3FSeconds": 43.0
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "10",
+      "amount": 290
+     },
+     {
+      "type": "複勝",
+      "combination": "10",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "1",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "4",
+      "amount": 160
+     },
+     {
+      "type": "枠連",
+      "combination": "1-8",
+      "amount": 190
+     },
+     {
+      "type": "馬連",
+      "combination": "1-10",
+      "amount": 280
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-10",
+      "amount": 130
+     },
+     {
+      "type": "ワイド",
+      "combination": "4-10",
+      "amount": 400
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-4",
+      "amount": 280
+     },
+     {
+      "type": "馬単",
+      "combination": "10-1",
+      "amount": 670
+     },
+     {
+      "type": "3連複",
+      "combination": "1-4-10",
+      "amount": 510
+     },
+     {
+      "type": "3連単",
+      "combination": "10-1-4",
+      "amount": 2740
+     }
+    ],
+    "raceLapTimes": [
+     13.7,
+     11.5,
+     13.1,
+     12.8,
+     13.3,
+     13.8,
+     13.7
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120302",
+   "fetchedAt": "2026-12-03T15:55:35+09:00",
+   "persons": {
+    "10": {
+     "jockey": "吉村智洋",
+     "trainer": "兵庫 森澤友貴",
+     "carriedWeight": 57.0
+    },
+    "1": {
+     "jockey": "高橋洸佑",
+     "trainer": "兵庫 保利良平",
+     "carriedWeight": 54.0
+    },
+    "4": {
+     "jockey": "杉浦健太",
+     "trainer": "兵庫 碇清次郎",
+     "carriedWeight": 55.0
+    },
+    "5": {
+     "jockey": "田野豊三",
+     "trainer": "兵庫 土屋洋之",
+     "carriedWeight": 57.0
+    },
+    "2": {
+     "jockey": "下原理",
+     "trainer": "兵庫 大塚信次",
+     "carriedWeight": 55.0
+    },
+    "7": {
+     "jockey": "笹田知宏",
+     "trainer": "兵庫 田中道夫",
+     "carriedWeight": 57.0
+    },
+    "6": {
+     "jockey": "南部楓馬",
+     "trainer": "兵庫 徳本慶一",
+     "carriedWeight": 52.0
+    },
+    "3": {
+     "jockey": "廣瀬航",
+     "trainer": "兵庫 高馬元紘",
+     "carriedWeight": 55.0
+    },
+    "8": {
+     "jockey": "佐々木世",
+     "trainer": "兵庫 有馬澄男",
+     "carriedWeight": 55.0
+    },
+    "9": {
+     "jockey": "山本咲希",
+     "trainer": "兵庫 橋本忠明",
+     "carriedWeight": 57.0
+    }
+   },
+   "raceMeta": {
+    "title": "C3一",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "曇",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-園田-03": {
+   "netkeibaRaceId": "202650120303",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 3,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "エディットフォース",
+      "timeSeconds": 92.0,
+      "marginText": "",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 1.4,
+      "popularity": 1,
+      "bodyWeight": 526,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 39.2,
+      "last3FSeconds": 39.2
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "エムザックドリーム",
+      "timeSeconds": 92.5,
+      "marginText": "3",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 17.9,
+      "popularity": 4,
+      "bodyWeight": 450,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "ハッピーコールズ",
+      "timeSeconds": 92.7,
+      "marginText": "1.1/4",
+      "cornerPositions": [
+       3,
+       3,
+       4,
+       3
+      ],
+      "winOdds": 2.6,
+      "popularity": 2,
+      "bodyWeight": 458,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 39.7,
+      "last3FSeconds": 39.7
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "ビカムキング",
+      "timeSeconds": 93.0,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       3,
+       3,
+       4,
+       3
+      ],
+      "winOdds": 11.5,
+      "popularity": 3,
+      "bodyWeight": 514,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 40.0,
+      "last3FSeconds": 40.0
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 8,
+      "frameNumber": 8,
+      "name": "ウィスピースノー",
+      "timeSeconds": 93.3,
+      "marginText": "1.3/4",
+      "cornerPositions": [
+       8,
+       8,
+       6,
+       6
+      ],
+      "winOdds": 84.0,
+      "popularity": 7,
+      "bodyWeight": 463,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "メイショウピスカリ",
+      "timeSeconds": 93.5,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       9,
+       9,
+       6,
+       9
+      ],
+      "winOdds": 374.0,
+      "popularity": 9,
+      "bodyWeight": 472,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "ドナルドポーカー",
+      "timeSeconds": 93.6,
+      "marginText": "クビ",
+      "cornerPositions": [
+       6,
+       6,
+       6,
+       6
+      ],
+      "winOdds": 374.0,
+      "popularity": 8,
+      "bodyWeight": 492,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 40.3,
+      "last3FSeconds": 40.3
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "ワキノアリエス",
+      "timeSeconds": 93.7,
+      "marginText": "クビ",
+      "cornerPositions": [
+       3,
+       3,
+       3,
+       3
+      ],
+      "winOdds": 66.3,
+      "popularity": 6,
+      "bodyWeight": 453,
+      "bodyWeightChange": -4,
+      "last3fSeconds": 40.7,
+      "last3FSeconds": 40.7
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "スマートイザナミ",
+      "timeSeconds": 93.7,
+      "marginText": "ハナ",
+      "cornerPositions": [
+       6,
+       6,
+       6,
+       8
+      ],
+      "winOdds": 28.4,
+      "popularity": 5,
+      "bodyWeight": 458,
+      "bodyWeightChange": 5,
+      "last3fSeconds": 40.4,
+      "last3FSeconds": 40.4
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "6",
+      "amount": 140
+     },
+     {
+      "type": "複勝",
+      "combination": "6",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "5",
+      "amount": 150
+     },
+     {
+      "type": "複勝",
+      "combination": "2",
+      "amount": 100
+     },
+     {
+      "type": "枠連",
+      "combination": "5-6",
+      "amount": 810
+     },
+     {
+      "type": "馬連",
+      "combination": "5-6",
+      "amount": 1000
+     },
+     {
+      "type": "ワイド",
+      "combination": "5-6",
+      "amount": 240
+     },
+     {
+      "type": "ワイド",
+      "combination": "2-6",
+      "amount": 110
+     },
+     {
+      "type": "ワイド",
+      "combination": "2-5",
+      "amount": 310
+     },
+     {
+      "type": "馬単",
+      "combination": "6-5",
+      "amount": 1060
+     },
+     {
+      "type": "3連複",
+      "combination": "2-5-6",
+      "amount": 450
+     },
+     {
+      "type": "3連単",
+      "combination": "6-5-2",
+      "amount": 1800
+     }
+    ],
+    "raceLapTimes": [
+     13.7,
+     12.3,
+     13.5,
+     13.2,
+     13.2,
+     13.0,
+     13.1
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120303",
+   "fetchedAt": "2026-12-03T15:55:37+09:00",
+   "persons": {
+    "6": {
+     "jockey": "廣瀬航",
+     "trainer": "兵庫 柏原誠路",
+     "carriedWeight": 57.0
+    },
+    "5": {
+     "jockey": "佐々木世",
+     "trainer": "兵庫 長南和宏",
+     "carriedWeight": 53.0
+    },
+    "2": {
+     "jockey": "田野豊三",
+     "trainer": "兵庫 柏原誠路",
+     "carriedWeight": 55.0
+    },
+    "1": {
+     "jockey": "笹田知宏",
+     "trainer": "兵庫 新子雅司",
+     "carriedWeight": 57.0
+    },
+    "8": {
+     "jockey": "小谷周平",
+     "trainer": "兵庫 茂崎正善",
+     "carriedWeight": 55.0
+    },
+    "9": {
+     "jockey": "板野央",
+     "trainer": "兵庫 黒田隆男",
+     "carriedWeight": 57.0
+    },
+    "3": {
+     "jockey": "大山真吾",
+     "trainer": "兵庫 寺地誠一",
+     "carriedWeight": 57.0
+    },
+    "7": {
+     "jockey": "小牧太",
+     "trainer": "兵庫 玉垣光章",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "杉浦健太",
+     "trainer": "兵庫 有馬澄男",
+     "carriedWeight": 55.0
+    }
+   },
+   "raceMeta": {
+    "title": "C2二",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "曇",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-園田-04": {
+   "netkeibaRaceId": "202650120304",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 4,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "レジェルテ",
+      "timeSeconds": 90.9,
+      "marginText": "",
+      "cornerPositions": [
+       8,
+       7,
+       7,
+       4
+      ],
+      "winOdds": 4.0,
+      "popularity": 2,
+      "bodyWeight": 458,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 39.0,
+      "last3FSeconds": 39.0
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "タガノハスビナー",
+      "timeSeconds": 91.5,
+      "marginText": "3.1/2",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 7.6,
+      "popularity": 4,
+      "bodyWeight": 448,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 40.1,
+      "last3FSeconds": 40.1
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 10,
+      "frameNumber": 8,
+      "name": "ノリウッドテール",
+      "timeSeconds": 91.7,
+      "marginText": "1",
+      "cornerPositions": [
+       4,
+       4,
+       4,
+       4
+      ],
+      "winOdds": 27.4,
+      "popularity": 6,
+      "bodyWeight": 448,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 40.1,
+      "last3FSeconds": 40.1
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "メイショウハチマキ",
+      "timeSeconds": 92.1,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       4,
+       4,
+       4,
+       4
+      ],
+      "winOdds": 19.2,
+      "popularity": 5,
+      "bodyWeight": 487,
+      "bodyWeightChange": 6,
+      "last3fSeconds": 40.5,
+      "last3FSeconds": 40.5
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 8,
+      "frameNumber": 7,
+      "name": "ミリオングローリー",
+      "timeSeconds": 92.4,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 53.7,
+      "popularity": 7,
+      "bodyWeight": 469,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 41.0,
+      "last3FSeconds": 41.0
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "ナッシングベター",
+      "timeSeconds": 92.4,
+      "marginText": "ハナ",
+      "cornerPositions": [
+       4,
+       4,
+       4,
+       7
+      ],
+      "winOdds": 577.4,
+      "popularity": 10,
+      "bodyWeight": 463,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 40.8,
+      "last3FSeconds": 40.8
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "ゴールデンドラゴン",
+      "timeSeconds": 92.4,
+      "marginText": "アタマ",
+      "cornerPositions": [
+       8,
+       9,
+       8,
+       8
+      ],
+      "winOdds": 2.0,
+      "popularity": 1,
+      "bodyWeight": 468,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 40.4,
+      "last3FSeconds": 40.4
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "ランウェイミューズ",
+      "timeSeconds": 92.5,
+      "marginText": "1/2",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 4.0,
+      "popularity": 3,
+      "bodyWeight": 418,
+      "bodyWeightChange": 30,
+      "last3fSeconds": 41.2,
+      "last3FSeconds": 41.2
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "ファツアップ",
+      "timeSeconds": 93.6,
+      "marginText": "7",
+      "cornerPositions": [
+       8,
+       9,
+       10,
+       9
+      ],
+      "winOdds": 78.6,
+      "popularity": 8,
+      "bodyWeight": 499,
+      "bodyWeightChange": 7,
+      "last3fSeconds": 41.5,
+      "last3FSeconds": 41.5
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "ザムーン",
+      "timeSeconds": 94.1,
+      "marginText": "3",
+      "cornerPositions": [
+       4,
+       7,
+       9,
+       9
+      ],
+      "winOdds": 381.6,
+      "popularity": 9,
+      "bodyWeight": 463,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 42.3,
+      "last3FSeconds": 42.3
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "1",
+      "amount": 400
+     },
+     {
+      "type": "複勝",
+      "combination": "1",
+      "amount": 180
+     },
+     {
+      "type": "複勝",
+      "combination": "9",
+      "amount": 220
+     },
+     {
+      "type": "複勝",
+      "combination": "10",
+      "amount": 410
+     },
+     {
+      "type": "枠連",
+      "combination": "1-8",
+      "amount": 1480
+     },
+     {
+      "type": "馬連",
+      "combination": "1-9",
+      "amount": 2070
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-9",
+      "amount": 520
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-10",
+      "amount": 1470
+     },
+     {
+      "type": "ワイド",
+      "combination": "9-10",
+      "amount": 930
+     },
+     {
+      "type": "馬単",
+      "combination": "1-9",
+      "amount": 3490
+     },
+     {
+      "type": "3連複",
+      "combination": "1-9-10",
+      "amount": 7900
+     },
+     {
+      "type": "3連単",
+      "combination": "1-9-10",
+      "amount": 35930
+     }
+    ],
+    "raceLapTimes": [
+     13.9,
+     11.5,
+     13.1,
+     12.8,
+     13.2,
+     13.5,
+     12.9
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120304",
+   "fetchedAt": "2026-12-03T15:55:38+09:00",
+   "persons": {
+    "1": {
+     "jockey": "小牧太",
+     "trainer": "兵庫 田中一巧",
+     "carriedWeight": 57.0
+    },
+    "9": {
+     "jockey": "大山真吾",
+     "trainer": "兵庫 碇清次郎",
+     "carriedWeight": 55.0
+    },
+    "10": {
+     "jockey": "小谷哲平",
+     "trainer": "兵庫 長南和宏",
+     "carriedWeight": 54.0
+    },
+    "4": {
+     "jockey": "下原理",
+     "trainer": "兵庫 橋本忠明",
+     "carriedWeight": 57.0
+    },
+    "8": {
+     "jockey": "永井孝典",
+     "trainer": "兵庫 盛本信春",
+     "carriedWeight": 57.0
+    },
+    "2": {
+     "jockey": "土方颯太",
+     "trainer": "兵庫 栗林徹治",
+     "carriedWeight": 55.0
+    },
+    "6": {
+     "jockey": "廣瀬航",
+     "trainer": "兵庫 高本友芳",
+     "carriedWeight": 58.0
+    },
+    "5": {
+     "jockey": "吉村智洋",
+     "trainer": "兵庫 森澤友貴",
+     "carriedWeight": 55.0
+    },
+    "3": {
+     "jockey": "南部楓馬",
+     "trainer": "兵庫 田村彰啓",
+     "carriedWeight": 54.0
+    },
+    "7": {
+     "jockey": "田野豊三",
+     "trainer": "兵庫 渡瀬寛彰",
+     "carriedWeight": 55.0
+    }
+   },
+   "raceMeta": {
+    "title": "ミルファク賞C2一",
+    "surface": "ダート",
+    "distance": 1400,
+    "weather": "曇",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-園田-05": {
+   "netkeibaRaceId": "202650120305",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 5,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 6,
+      "frameNumber": 5,
+      "name": "ゴッドホーネット",
+      "timeSeconds": 81.4,
+      "marginText": "",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 4.0,
+      "popularity": 2,
+      "bodyWeight": 418,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 40.4,
+      "last3FSeconds": 40.4
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 9,
+      "frameNumber": 7,
+      "name": "エイシンサイネリア",
+      "timeSeconds": 82.1,
+      "marginText": "4",
+      "cornerPositions": [
+       1,
+       2,
+       1,
+       2
+      ],
+      "winOdds": 16.9,
+      "popularity": 5,
+      "bodyWeight": 492,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 41.0,
+      "last3FSeconds": 41.0
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 7,
+      "frameNumber": 6,
+      "name": "コパノジャンピング",
+      "timeSeconds": 82.1,
+      "marginText": "クビ",
+      "cornerPositions": [
+       7,
+       7,
+       7,
+       6
+      ],
+      "winOdds": 81.2,
+      "popularity": 9,
+      "bodyWeight": 561,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 40.6,
+      "last3FSeconds": 40.6
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "ボヌールバイオ",
+      "timeSeconds": 82.2,
+      "marginText": "クビ",
+      "cornerPositions": [
+       9,
+       8,
+       8,
+       6
+      ],
+      "winOdds": 4.5,
+      "popularity": 3,
+      "bodyWeight": 450,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 40.6,
+      "last3FSeconds": 40.6
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 8,
+      "frameNumber": 6,
+      "name": "コイビトミサキ",
+      "timeSeconds": 82.3,
+      "marginText": "3/4",
+      "cornerPositions": [
+       10,
+       10,
+       9,
+       8
+      ],
+      "winOdds": 26.1,
+      "popularity": 7,
+      "bodyWeight": 411,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 40.2,
+      "last3FSeconds": 40.2
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 11,
+      "frameNumber": 8,
+      "name": "エコロアテナ",
+      "timeSeconds": 82.7,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       3,
+       2,
+       3,
+       4
+      ],
+      "winOdds": 18.0,
+      "popularity": 6,
+      "bodyWeight": 433,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 41.5,
+      "last3FSeconds": 41.5
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "ベベル",
+      "timeSeconds": 82.7,
+      "marginText": "アタマ",
+      "cornerPositions": [
+       5,
+       4,
+       4,
+       3
+      ],
+      "winOdds": 306.2,
+      "popularity": 11,
+      "bodyWeight": 435,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 41.5,
+      "last3FSeconds": 41.5
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "テイケイウェリナ",
+      "timeSeconds": 83.4,
+      "marginText": "4",
+      "cornerPositions": [
+       5,
+       4,
+       4,
+       4
+      ],
+      "winOdds": 4.5,
+      "popularity": 4,
+      "bodyWeight": 423,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 42.1,
+      "last3FSeconds": 42.1
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 10,
+      "frameNumber": 7,
+      "name": "ミライチケット",
+      "timeSeconds": 83.4,
+      "marginText": "クビ",
+      "cornerPositions": [
+       7,
+       8,
+       10,
+       10
+      ],
+      "winOdds": 39.0,
+      "popularity": 8,
+      "bodyWeight": 449,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 41.5,
+      "last3FSeconds": 41.5
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "ミッドナイトフライ",
+      "timeSeconds": 83.6,
+      "marginText": "1.1/4",
+      "cornerPositions": [
+       11,
+       12,
+       12,
+       12
+      ],
+      "winOdds": 324.2,
+      "popularity": 12,
+      "bodyWeight": 446,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 40.8,
+      "last3FSeconds": 40.8
+     },
+     {
+      "finish": 11,
+      "finishLabel": "11着",
+      "horseNumber": 12,
+      "frameNumber": 8,
+      "name": "クツワノセキトリ",
+      "timeSeconds": 83.7,
+      "marginText": "1/2",
+      "cornerPositions": [
+       3,
+       4,
+       4,
+       8
+      ],
+      "winOdds": 2.7,
+      "popularity": 1,
+      "bodyWeight": 446,
+      "bodyWeightChange": -8,
+      "last3fSeconds": 42.4,
+      "last3FSeconds": 42.4
+     },
+     {
+      "finish": 12,
+      "finishLabel": "12着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "ヘルミオーネ",
+      "timeSeconds": 84.0,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       11,
+       11,
+       10,
+       10
+      ],
+      "winOdds": 183.7,
+      "popularity": 10,
+      "bodyWeight": 475,
+      "bodyWeightChange": -4,
+      "last3fSeconds": 41.8,
+      "last3FSeconds": 41.8
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "6",
+      "amount": 400
+     },
+     {
+      "type": "複勝",
+      "combination": "6",
+      "amount": 160
+     },
+     {
+      "type": "複勝",
+      "combination": "9",
+      "amount": 370
+     },
+     {
+      "type": "複勝",
+      "combination": "7",
+      "amount": 1280
+     },
+     {
+      "type": "枠連",
+      "combination": "5-7",
+      "amount": 760
+     },
+     {
+      "type": "馬連",
+      "combination": "6-9",
+      "amount": 3410
+     },
+     {
+      "type": "ワイド",
+      "combination": "6-9",
+      "amount": 940
+     },
+     {
+      "type": "ワイド",
+      "combination": "6-7",
+      "amount": 3870
+     },
+     {
+      "type": "ワイド",
+      "combination": "7-9",
+      "amount": 18350
+     },
+     {
+      "type": "馬単",
+      "combination": "6-9",
+      "amount": 5090
+     },
+     {
+      "type": "3連複",
+      "combination": "6-7-9",
+      "amount": 59030
+     },
+     {
+      "type": "3連単",
+      "combination": "6-9-7",
+      "amount": 193940
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120305",
+   "fetchedAt": "2026-12-03T15:55:40+09:00",
+   "persons": {
+    "6": {
+     "jockey": "土方颯太",
+     "trainer": "兵庫 永島太郎",
+     "carriedWeight": 57.0
+    },
+    "9": {
+     "jockey": "永井孝典",
+     "trainer": "兵庫 平松徳彦",
+     "carriedWeight": 54.0
+    },
+    "7": {
+     "jockey": "井上幹太",
+     "trainer": "兵庫 大山寿文",
+     "carriedWeight": 57.0
+    },
+    "2": {
+     "jockey": "大山真吾",
+     "trainer": "兵庫 田中学",
+     "carriedWeight": 56.0
+    },
+    "8": {
+     "jockey": "小谷哲平",
+     "trainer": "兵庫 諏訪貴正",
+     "carriedWeight": 56.0
+    },
+    "11": {
+     "jockey": "山本咲希",
+     "trainer": "兵庫 尾原強",
+     "carriedWeight": 56.0
+    },
+    "1": {
+     "jockey": "渡瀬和幸",
+     "trainer": "兵庫 西川進也",
+     "carriedWeight": 56.0
+    },
+    "5": {
+     "jockey": "下原理",
+     "trainer": "兵庫 山口浩幸",
+     "carriedWeight": 55.0
+    },
+    "10": {
+     "jockey": "廣瀬航",
+     "trainer": "兵庫 松平幸秀",
+     "carriedWeight": 55.0
+    },
+    "3": {
+     "jockey": "山本屋太",
+     "trainer": "兵庫 大山寿文",
+     "carriedWeight": 54.0
+    },
+    "12": {
+     "jockey": "吉村智洋",
+     "trainer": "兵庫 石橋満",
+     "carriedWeight": 56.0
+    },
+    "4": {
+     "jockey": "杉浦健太",
+     "trainer": "兵庫 新井隆太",
+     "carriedWeight": 54.0
+    }
+   },
+   "raceMeta": {
+    "title": "HUK企画☆不撓不屈",
+    "surface": "ダート",
+    "distance": 1230,
+    "weather": "雨",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-園田-06": {
+   "netkeibaRaceId": "202650120306",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 6,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 12,
+      "frameNumber": 8,
+      "name": "プライムテーラー",
+      "timeSeconds": 51.3,
+      "marginText": "",
+      "cornerPositions": [
+       1,
+       1
+      ],
+      "winOdds": 1.5,
+      "popularity": 1,
+      "bodyWeight": 443,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 36.8,
+      "last3FSeconds": 36.8
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "イチバンボシ",
+      "timeSeconds": 51.3,
+      "marginText": "ハナ",
+      "cornerPositions": [
+       4,
+       3
+      ],
+      "winOdds": 6.5,
+      "popularity": 3,
+      "bodyWeight": 459,
+      "bodyWeightChange": 5,
+      "last3fSeconds": 36.7,
+      "last3FSeconds": 36.7
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 10,
+      "frameNumber": 7,
+      "name": "ヤングブラッド",
+      "timeSeconds": 51.6,
+      "marginText": "1.3/4",
+      "cornerPositions": [
+       1,
+       1
+      ],
+      "winOdds": 6.1,
+      "popularity": 2,
+      "bodyWeight": 497,
+      "bodyWeightChange": 9,
+      "last3fSeconds": 37.1,
+      "last3FSeconds": 37.1
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 9,
+      "frameNumber": 7,
+      "name": "ニシノガランテ",
+      "timeSeconds": 51.8,
+      "marginText": "1",
+      "cornerPositions": [
+       3,
+       3
+      ],
+      "winOdds": 12.8,
+      "popularity": 5,
+      "bodyWeight": 414,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 37.3,
+      "last3FSeconds": 37.3
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 11,
+      "frameNumber": 8,
+      "name": "テクノハッピー",
+      "timeSeconds": 52.0,
+      "marginText": "1.1/4",
+      "cornerPositions": [
+       5,
+       5
+      ],
+      "winOdds": 30.7,
+      "popularity": 6,
+      "bodyWeight": 501,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 37.2,
+      "last3FSeconds": 37.2
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "ベラジオマサキ",
+      "timeSeconds": 52.1,
+      "marginText": "3/4",
+      "cornerPositions": [
+       8,
+       8
+      ],
+      "winOdds": 8.1,
+      "popularity": 4,
+      "bodyWeight": 470,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 37.1,
+      "last3FSeconds": 37.1
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 7,
+      "frameNumber": 6,
+      "name": "ニシノミニョンヌ",
+      "timeSeconds": 52.3,
+      "marginText": "1",
+      "cornerPositions": [
+       6,
+       7
+      ],
+      "winOdds": 193.1,
+      "popularity": 9,
+      "bodyWeight": 426,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 37.4,
+      "last3FSeconds": 37.4
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "ティアラアスール",
+      "timeSeconds": 52.5,
+      "marginText": "1.1/4",
+      "cornerPositions": [
+       10,
+       10
+      ],
+      "winOdds": 277.2,
+      "popularity": 11,
+      "bodyWeight": 457,
+      "bodyWeightChange": -4,
+      "last3fSeconds": 37.6,
+      "last3FSeconds": 37.6
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "マイティスカイ",
+      "timeSeconds": 52.5,
+      "marginText": "クビ",
+      "cornerPositions": [
+       6,
+       5
+      ],
+      "winOdds": 67.2,
+      "popularity": 8,
+      "bodyWeight": 438,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 37.7,
+      "last3FSeconds": 37.7
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 8,
+      "frameNumber": 6,
+      "name": "ミアエッテ",
+      "timeSeconds": 53.0,
+      "marginText": "3",
+      "cornerPositions": [
+       10,
+       10
+      ],
+      "winOdds": 42.0,
+      "popularity": 7,
+      "bodyWeight": 481,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 37.8,
+      "last3FSeconds": 37.8
+     },
+     {
+      "finish": 11,
+      "finishLabel": "11着",
+      "horseNumber": 6,
+      "frameNumber": 5,
+      "name": "ワンダーレイザー",
+      "timeSeconds": 53.5,
+      "marginText": "3",
+      "cornerPositions": [
+       12,
+       12
+      ],
+      "winOdds": 266.3,
+      "popularity": 10,
+      "bodyWeight": 517,
+      "bodyWeightChange": 13,
+      "last3fSeconds": 38.0,
+      "last3FSeconds": 38.0
+     },
+     {
+      "finish": 12,
+      "finishLabel": "12着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "マイネルスピカ",
+      "timeSeconds": 53.7,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       8,
+       8
+      ],
+      "winOdds": 281.0,
+      "popularity": 12,
+      "bodyWeight": 463,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 38.8,
+      "last3FSeconds": 38.8
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "12",
+      "amount": 150
+     },
+     {
+      "type": "複勝",
+      "combination": "12",
+      "amount": 110
+     },
+     {
+      "type": "複勝",
+      "combination": "4",
+      "amount": 150
+     },
+     {
+      "type": "複勝",
+      "combination": "10",
+      "amount": 140
+     },
+     {
+      "type": "枠連",
+      "combination": "4-8",
+      "amount": 680
+     },
+     {
+      "type": "馬連",
+      "combination": "4-12",
+      "amount": 690
+     },
+     {
+      "type": "ワイド",
+      "combination": "4-12",
+      "amount": 230
+     },
+     {
+      "type": "ワイド",
+      "combination": "10-12",
+      "amount": 200
+     },
+     {
+      "type": "ワイド",
+      "combination": "4-10",
+      "amount": 520
+     },
+     {
+      "type": "馬単",
+      "combination": "12-4",
+      "amount": 1050
+     },
+     {
+      "type": "3連複",
+      "combination": "4-10-12",
+      "amount": 850
+     },
+     {
+      "type": "3連単",
+      "combination": "12-4-10",
+      "amount": 2800
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120306",
+   "fetchedAt": "2026-12-03T15:55:41+09:00",
+   "persons": {
+    "12": {
+     "jockey": "土方颯太",
+     "trainer": "兵庫 岡田利一",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "山本咲希",
+     "trainer": "兵庫 山口浩幸",
+     "carriedWeight": 57.0
+    },
+    "10": {
+     "jockey": "竹村達也",
+     "trainer": "兵庫 寺地誠一",
+     "carriedWeight": 55.0
+    },
+    "9": {
+     "jockey": "渡瀬和幸",
+     "trainer": "兵庫 山口浩幸",
+     "carriedWeight": 55.0
+    },
+    "11": {
+     "jockey": "廣瀬航",
+     "trainer": "兵庫 高本友芳",
+     "carriedWeight": 57.0
+    },
+    "2": {
+     "jockey": "小谷哲平",
+     "trainer": "兵庫 坂本和也",
+     "carriedWeight": 56.0
+    },
+    "7": {
+     "jockey": "永井孝典",
+     "trainer": "兵庫 山口浩幸",
+     "carriedWeight": 55.0
+    },
+    "3": {
+     "jockey": "田野豊三",
+     "trainer": "兵庫 寺地誠一",
+     "carriedWeight": 55.0
+    },
+    "5": {
+     "jockey": "南部楓馬",
+     "trainer": "兵庫 寺地誠一",
+     "carriedWeight": 52.0
+    },
+    "8": {
+     "jockey": "吉村智洋",
+     "trainer": "兵庫 織田誠",
+     "carriedWeight": 57.0
+    },
+    "6": {
+     "jockey": "井上幹太",
+     "trainer": "兵庫 茂崎正善",
+     "carriedWeight": 57.0
+    },
+    "1": {
+     "jockey": "高畑皓一",
+     "trainer": "兵庫 黒田隆男",
+     "carriedWeight": 57.0
+    }
+   },
+   "raceMeta": {
+    "title": "C3",
+    "surface": "ダート",
+    "distance": 820,
+    "weather": "雨",
+    "condition": "良"
+   }
+  },
+  "nar-2026-12-03-園田-07": {
+   "netkeibaRaceId": "202650120307",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 7,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "レディーダイヤ",
+      "timeSeconds": 80.2,
+      "marginText": "",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 2.0,
+      "popularity": 1,
+      "bodyWeight": 429,
+      "bodyWeightChange": -5,
+      "last3fSeconds": 39.0,
+      "last3FSeconds": 39.0
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "ヒマラヤノエティ",
+      "timeSeconds": 80.7,
+      "marginText": "3",
+      "cornerPositions": [
+       4,
+       4,
+       5,
+       3
+      ],
+      "winOdds": 3.5,
+      "popularity": 3,
+      "bodyWeight": 448,
+      "bodyWeightChange": -8,
+      "last3fSeconds": 39.0,
+      "last3FSeconds": 39.0
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "アンジュメルシー",
+      "timeSeconds": 81.1,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       2
+      ],
+      "winOdds": 3.3,
+      "popularity": 2,
+      "bodyWeight": 459,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 39.9,
+      "last3FSeconds": 39.9
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "ガミラスブイン",
+      "timeSeconds": 81.5,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       7,
+       7,
+       6,
+       6
+      ],
+      "winOdds": 104.5,
+      "popularity": 7,
+      "bodyWeight": 444,
+      "bodyWeightChange": -6,
+      "last3fSeconds": 39.5,
+      "last3FSeconds": 39.5
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "ニッポンセーラ",
+      "timeSeconds": 81.6,
+      "marginText": "1/2",
+      "cornerPositions": [
+       4,
+       4,
+       3,
+       3
+      ],
+      "winOdds": 6.7,
+      "popularity": 4,
+      "bodyWeight": 460,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 40.1,
+      "last3FSeconds": 40.1
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "ベラジオエイチャン",
+      "timeSeconds": 82.7,
+      "marginText": "7",
+      "cornerPositions": [
+       3,
+       3,
+       4,
+       5
+      ],
+      "winOdds": 98.0,
+      "popularity": 6,
+      "bodyWeight": 479,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 41.3,
+      "last3FSeconds": 41.3
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 8,
+      "frameNumber": 8,
+      "name": "スターロードナイト",
+      "timeSeconds": 83.5,
+      "marginText": "5",
+      "cornerPositions": [
+       4,
+       6,
+       6,
+       7
+      ],
+      "winOdds": 94.5,
+      "popularity": 5,
+      "bodyWeight": 419,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 41.5,
+      "last3FSeconds": 41.5
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "ピノプーカ",
+      "timeSeconds": 83.6,
+      "marginText": "1/2",
+      "cornerPositions": [
+       7,
+       7,
+       8,
+       8
+      ],
+      "winOdds": 351.5,
+      "popularity": 8,
+      "bodyWeight": 430,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 41.0,
+      "last3FSeconds": 41.0
+     },
+     {
+      "finish": 0,
+      "finishLabel": "取消",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "ヒロシゲワンダー",
+      "timeSeconds": 0.0,
+      "marginText": "",
+      "cornerPositions": [],
+      "winOdds": null,
+      "popularity": null,
+      "bodyWeight": null,
+      "bodyWeightChange": null
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "5",
+      "amount": 200
+     },
+     {
+      "type": "複勝",
+      "combination": "5",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "1",
+      "amount": 130
+     },
+     {
+      "type": "複勝",
+      "combination": "7",
+      "amount": 110
+     },
+     {
+      "type": "枠連",
+      "combination": "1-5",
+      "amount": 350
+     },
+     {
+      "type": "馬連",
+      "combination": "1-5",
+      "amount": 340
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-5",
+      "amount": 180
+     },
+     {
+      "type": "ワイド",
+      "combination": "5-7",
+      "amount": 150
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-7",
+      "amount": 280
+     },
+     {
+      "type": "馬単",
+      "combination": "5-1",
+      "amount": 570
+     },
+     {
+      "type": "3連複",
+      "combination": "1-5-7",
+      "amount": 360
+     },
+     {
+      "type": "3連単",
+      "combination": "5-1-7",
+      "amount": 1860
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120307",
+   "fetchedAt": "2026-12-03T15:55:43+09:00",
+   "persons": {
+    "5": {
+     "jockey": "井上幹太",
+     "trainer": "兵庫 雑賀伸一",
+     "carriedWeight": 55.0
+    },
+    "1": {
+     "jockey": "廣瀬航",
+     "trainer": "兵庫 尾林幸二",
+     "carriedWeight": 55.0
+    },
+    "7": {
+     "jockey": "吉村智洋",
+     "trainer": "兵庫 石橋満",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "大山真吾",
+     "trainer": "兵庫 大塚信次",
+     "carriedWeight": 56.0
+    },
+    "6": {
+     "jockey": "永井孝典",
+     "trainer": "兵庫 徳本慶一",
+     "carriedWeight": 56.0
+    },
+    "2": {
+     "jockey": "笹田知宏",
+     "trainer": "兵庫 田中学",
+     "carriedWeight": 55.0
+    },
+    "8": {
+     "jockey": "下原理",
+     "trainer": "兵庫 小牧毅",
+     "carriedWeight": 55.0
+    },
+    "9": {
+     "jockey": "土方颯太",
+     "trainer": "兵庫 大山寿文",
+     "carriedWeight": 55.0
+    },
+    "3": {
+     "jockey": "小牧太",
+     "trainer": "兵庫 森澤友貴",
+     "carriedWeight": 56.0
+    }
+   },
+   "raceMeta": {
+    "title": "2歳特別二",
+    "surface": "ダート",
+    "distance": 1230,
+    "weather": "雨",
+    "condition": "稍重"
+   }
+  },
+  "nar-2026-12-03-園田-08": {
+   "netkeibaRaceId": "202650120308",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 8,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "ブルーダイヤシチー",
+      "timeSeconds": 49.8,
+      "marginText": "",
+      "cornerPositions": [
+       3,
+       3
+      ],
+      "winOdds": 5.6,
+      "popularity": 3,
+      "bodyWeight": 525,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 35.7,
+      "last3FSeconds": 35.7
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "ベラジオアブロード",
+      "timeSeconds": 50.0,
+      "marginText": "1.1/4",
+      "cornerPositions": [
+       1,
+       1
+      ],
+      "winOdds": 7.0,
+      "popularity": 4,
+      "bodyWeight": 464,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 36.1,
+      "last3FSeconds": 36.1
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "プエルトガレラ",
+      "timeSeconds": 50.7,
+      "marginText": "4",
+      "cornerPositions": [
+       8,
+       7
+      ],
+      "winOdds": 48.8,
+      "popularity": 7,
+      "bodyWeight": 454,
+      "bodyWeightChange": -9,
+      "last3fSeconds": 35.8,
+      "last3FSeconds": 35.8
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "アングラー",
+      "timeSeconds": 50.8,
+      "marginText": "3/4",
+      "cornerPositions": [
+       3,
+       3
+      ],
+      "winOdds": 2.7,
+      "popularity": 2,
+      "bodyWeight": 463,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 36.8,
+      "last3FSeconds": 36.8
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "タマモキャロル",
+      "timeSeconds": 50.8,
+      "marginText": "アタマ",
+      "cornerPositions": [
+       3,
+       5
+      ],
+      "winOdds": 11.9,
+      "popularity": 5,
+      "bodyWeight": 475,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 36.8,
+      "last3FSeconds": 36.8
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "ムキズ",
+      "timeSeconds": 50.8,
+      "marginText": "ハナ",
+      "cornerPositions": [
+       9,
+       9
+      ],
+      "winOdds": 51.8,
+      "popularity": 8,
+      "bodyWeight": 473,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 35.8,
+      "last3FSeconds": 35.8
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "アサカラヴラヴ",
+      "timeSeconds": 50.9,
+      "marginText": "クビ",
+      "cornerPositions": [
+       1,
+       1
+      ],
+      "winOdds": 2.6,
+      "popularity": 1,
+      "bodyWeight": 483,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 37.1,
+      "last3FSeconds": 37.1
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "ミストルティン",
+      "timeSeconds": 50.9,
+      "marginText": "クビ",
+      "cornerPositions": [
+       7,
+       7
+      ],
+      "winOdds": 302.9,
+      "popularity": 9,
+      "bodyWeight": 474,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 36.5,
+      "last3FSeconds": 36.5
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 8,
+      "frameNumber": 8,
+      "name": "ピンクマーベル",
+      "timeSeconds": 51.3,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       6,
+       5
+      ],
+      "winOdds": 16.4,
+      "popularity": 6,
+      "bodyWeight": 408,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 37.0,
+      "last3FSeconds": 37.0
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "2",
+      "amount": 560
+     },
+     {
+      "type": "複勝",
+      "combination": "2",
+      "amount": 260
+     },
+     {
+      "type": "複勝",
+      "combination": "5",
+      "amount": 200
+     },
+     {
+      "type": "複勝",
+      "combination": "3",
+      "amount": 730
+     },
+     {
+      "type": "枠連",
+      "combination": "2-5",
+      "amount": 1150
+     },
+     {
+      "type": "馬連",
+      "combination": "2-5",
+      "amount": 1500
+     },
+     {
+      "type": "ワイド",
+      "combination": "2-5",
+      "amount": 490
+     },
+     {
+      "type": "ワイド",
+      "combination": "2-3",
+      "amount": 2270
+     },
+     {
+      "type": "ワイド",
+      "combination": "3-5",
+      "amount": 2790
+     },
+     {
+      "type": "馬単",
+      "combination": "2-5",
+      "amount": 2820
+     },
+     {
+      "type": "3連複",
+      "combination": "2-3-5",
+      "amount": 10790
+     },
+     {
+      "type": "3連単",
+      "combination": "2-5-3",
+      "amount": 37890
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120308",
+   "fetchedAt": "2026-12-03T15:55:44+09:00",
+   "persons": {
+    "2": {
+     "jockey": "笹田知宏",
+     "trainer": "兵庫 飯田良弘",
+     "carriedWeight": 57.0
+    },
+    "5": {
+     "jockey": "山本咲希",
+     "trainer": "兵庫 西川進也",
+     "carriedWeight": 57.0
+    },
+    "3": {
+     "jockey": "田野豊三",
+     "trainer": "兵庫 松平幸秀",
+     "carriedWeight": 57.0
+    },
+    "9": {
+     "jockey": "下原理",
+     "trainer": "兵庫 尾林幸二",
+     "carriedWeight": 57.0
+    },
+    "6": {
+     "jockey": "竹村達也",
+     "trainer": "兵庫 渡瀬寛彰",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "杉浦健太",
+     "trainer": "兵庫 有馬澄男",
+     "carriedWeight": 57.0
+    },
+    "1": {
+     "jockey": "佐々木世",
+     "trainer": "兵庫 橋本忠明",
+     "carriedWeight": 53.0
+    },
+    "7": {
+     "jockey": "南部楓馬",
+     "trainer": "兵庫 岡田利一",
+     "carriedWeight": 54.0
+    },
+    "8": {
+     "jockey": "井上幹太",
+     "trainer": "兵庫 西村守幸",
+     "carriedWeight": 55.0
+    }
+   },
+   "raceMeta": {
+    "title": "C1",
+    "surface": "ダート",
+    "distance": 820,
+    "weather": "雨",
+    "condition": "稍重"
+   }
+  },
+  "nar-2026-12-03-園田-09": {
+   "netkeibaRaceId": "202650120309",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 9,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "コパノジャマイカ",
+      "timeSeconds": 79.9,
+      "marginText": "",
+      "cornerPositions": [
+       2,
+       2,
+       1,
+       1
+      ],
+      "winOdds": 1.4,
+      "popularity": 1,
+      "bodyWeight": 472,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 39.3,
+      "last3FSeconds": 39.3
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "モーモーインパクト",
+      "timeSeconds": 80.5,
+      "marginText": "3.1/2",
+      "cornerPositions": [
+       3,
+       2,
+       3,
+       3
+      ],
+      "winOdds": 6.3,
+      "popularity": 3,
+      "bodyWeight": 477,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 39.9,
+      "last3FSeconds": 39.9
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 10,
+      "frameNumber": 8,
+      "name": "シェナグレース",
+      "timeSeconds": 80.8,
+      "marginText": "2",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 26.7,
+      "popularity": 6,
+      "bodyWeight": 432,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 40.4,
+      "last3FSeconds": 40.4
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "モーモーシャイン",
+      "timeSeconds": 80.9,
+      "marginText": "1/2",
+      "cornerPositions": [
+       8,
+       7,
+       7,
+       5
+      ],
+      "winOdds": 19.7,
+      "popularity": 5,
+      "bodyWeight": 440,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 8,
+      "frameNumber": 7,
+      "name": "ヒナデコルテ",
+      "timeSeconds": 81.2,
+      "marginText": "1.1/2",
+      "cornerPositions": [
+       3,
+       4,
+       3,
+       3
+      ],
+      "winOdds": 48.5,
+      "popularity": 7,
+      "bodyWeight": 443,
+      "bodyWeightChange": 0,
+      "last3fSeconds": 40.4,
+      "last3FSeconds": 40.4
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 9,
+      "frameNumber": 8,
+      "name": "ラゲルサ",
+      "timeSeconds": 81.5,
+      "marginText": "1.3/4",
+      "cornerPositions": [
+       8,
+       9,
+       8,
+       8
+      ],
+      "winOdds": 113.7,
+      "popularity": 9,
+      "bodyWeight": 430,
+      "bodyWeightChange": -3,
+      "last3fSeconds": 40.0,
+      "last3FSeconds": 40.0
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "スマートウェイン",
+      "timeSeconds": 81.9,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       5,
+       5,
+       5,
+       5
+      ],
+      "winOdds": 5.3,
+      "popularity": 2,
+      "bodyWeight": 463,
+      "bodyWeightChange": -1,
+      "last3fSeconds": 41.0,
+      "last3FSeconds": 41.0
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "ハルディナ",
+      "timeSeconds": 82.0,
+      "marginText": "クビ",
+      "cornerPositions": [
+       5,
+       5,
+       5,
+       7
+      ],
+      "winOdds": 12.2,
+      "popularity": 4,
+      "bodyWeight": 470,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 41.0,
+      "last3FSeconds": 41.0
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 7,
+      "frameNumber": 7,
+      "name": "エイシンズームイン",
+      "timeSeconds": 84.3,
+      "marginText": "大",
+      "cornerPositions": [
+       5,
+       7,
+       8,
+       9
+      ],
+      "winOdds": 110.8,
+      "popularity": 8,
+      "bodyWeight": 482,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 42.8,
+      "last3FSeconds": 42.8
+     },
+     {
+      "finish": 0,
+      "finishLabel": "除外",
+      "horseNumber": 6,
+      "frameNumber": 6,
+      "name": "スマイルトークン",
+      "timeSeconds": 0.0,
+      "marginText": "",
+      "cornerPositions": [],
+      "winOdds": null,
+      "popularity": null,
+      "bodyWeight": 462,
+      "bodyWeightChange": -3
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "5",
+      "amount": 140
+     },
+     {
+      "type": "複勝",
+      "combination": "5",
+      "amount": 100
+     },
+     {
+      "type": "複勝",
+      "combination": "1",
+      "amount": 140
+     },
+     {
+      "type": "複勝",
+      "combination": "10",
+      "amount": 370
+     },
+     {
+      "type": "枠連",
+      "combination": "1-5",
+      "amount": 180
+     },
+     {
+      "type": "馬連",
+      "combination": "1-5",
+      "amount": 310
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-5",
+      "amount": 190
+     },
+     {
+      "type": "ワイド",
+      "combination": "5-10",
+      "amount": 410
+     },
+     {
+      "type": "ワイド",
+      "combination": "1-10",
+      "amount": 1150
+     },
+     {
+      "type": "馬単",
+      "combination": "5-1",
+      "amount": 360
+     },
+     {
+      "type": "3連複",
+      "combination": "1-5-10",
+      "amount": 1420
+     },
+     {
+      "type": "3連単",
+      "combination": "5-1-10",
+      "amount": 3250
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120309",
+   "fetchedAt": "2026-12-03T15:55:46+09:00",
+   "persons": {
+    "5": {
+     "jockey": "吉村智洋",
+     "trainer": "兵庫 飯田良弘",
+     "carriedWeight": 56.0
+    },
+    "1": {
+     "jockey": "下原理",
+     "trainer": "兵庫 南弘樹",
+     "carriedWeight": 56.0
+    },
+    "10": {
+     "jockey": "佐々木世",
+     "trainer": "兵庫 山口浩幸",
+     "carriedWeight": 53.0
+    },
+    "3": {
+     "jockey": "竹村達也",
+     "trainer": "兵庫 南弘樹",
+     "carriedWeight": 55.0
+    },
+    "8": {
+     "jockey": "南部楓馬",
+     "trainer": "兵庫 坂本和也",
+     "carriedWeight": 52.0
+    },
+    "9": {
+     "jockey": "大山真吾",
+     "trainer": "兵庫 藤川純",
+     "carriedWeight": 55.0
+    },
+    "2": {
+     "jockey": "笹田知宏",
+     "trainer": "兵庫 永島太郎",
+     "carriedWeight": 56.0
+    },
+    "4": {
+     "jockey": "田野豊三",
+     "trainer": "兵庫 盛本信春",
+     "carriedWeight": 55.0
+    },
+    "7": {
+     "jockey": "山本咲希",
+     "trainer": "兵庫 橋本忠明",
+     "carriedWeight": 56.0
+    },
+    "6": {
+     "jockey": "小牧太",
+     "trainer": "兵庫 渡瀬寛彰",
+     "carriedWeight": 55.0
+    }
+   },
+   "raceMeta": {
+    "title": "2歳特別一",
+    "surface": "ダート",
+    "distance": 1230,
+    "weather": "雨",
+    "condition": "稍重"
+   }
+  },
+  "nar-2026-12-03-園田-10": {
+   "netkeibaRaceId": "202650120310",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 10,
+   "state": "settled",
+   "result": {
+    "status": "確定",
+    "finishers": [
+     {
+      "finish": 1,
+      "finishLabel": "1着",
+      "horseNumber": 3,
+      "frameNumber": 3,
+      "name": "シャークリュウセイ",
+      "timeSeconds": 80.5,
+      "marginText": "",
+      "cornerPositions": [
+       3,
+       3,
+       3,
+       1
+      ],
+      "winOdds": 5.9,
+      "popularity": 4,
+      "bodyWeight": 487,
+      "bodyWeightChange": 7,
+      "last3fSeconds": 39.3,
+      "last3FSeconds": 39.3
+     },
+     {
+      "finish": 2,
+      "finishLabel": "2着",
+      "horseNumber": 8,
+      "frameNumber": 6,
+      "name": "リネアベルタ",
+      "timeSeconds": 80.9,
+      "marginText": "2.1/2",
+      "cornerPositions": [
+       2,
+       2,
+       1,
+       1
+      ],
+      "winOdds": 4.4,
+      "popularity": 2,
+      "bodyWeight": 424,
+      "bodyWeightChange": 3,
+      "last3fSeconds": 39.9,
+      "last3FSeconds": 39.9
+     },
+     {
+      "finish": 3,
+      "finishLabel": "3着",
+      "horseNumber": 4,
+      "frameNumber": 4,
+      "name": "シーシェル",
+      "timeSeconds": 81.0,
+      "marginText": "1/2",
+      "cornerPositions": [
+       11,
+       11,
+       12,
+       12
+      ],
+      "winOdds": 5.6,
+      "popularity": 3,
+      "bodyWeight": 411,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 38.8,
+      "last3FSeconds": 38.8
+     },
+     {
+      "finish": 4,
+      "finishLabel": "4着",
+      "horseNumber": 1,
+      "frameNumber": 1,
+      "name": "スマルト",
+      "timeSeconds": 81.1,
+      "marginText": "1/2",
+      "cornerPositions": [
+       9,
+       9,
+       7,
+       4
+      ],
+      "winOdds": 4.0,
+      "popularity": 1,
+      "bodyWeight": 472,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 39.3,
+      "last3FSeconds": 39.3
+     },
+     {
+      "finish": 5,
+      "finishLabel": "5着",
+      "horseNumber": 7,
+      "frameNumber": 6,
+      "name": "リザレクティア",
+      "timeSeconds": 81.1,
+      "marginText": "アタマ",
+      "cornerPositions": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "winOdds": 12.0,
+      "popularity": 7,
+      "bodyWeight": 454,
+      "bodyWeightChange": -2,
+      "last3fSeconds": 40.2,
+      "last3FSeconds": 40.2
+     },
+     {
+      "finish": 6,
+      "finishLabel": "6着",
+      "horseNumber": 12,
+      "frameNumber": 8,
+      "name": "スーパーアスラーダ",
+      "timeSeconds": 81.2,
+      "marginText": "クビ",
+      "cornerPositions": [
+       6,
+       6,
+       4,
+       4
+      ],
+      "winOdds": 19.3,
+      "popularity": 8,
+      "bodyWeight": 509,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 39.8,
+      "last3FSeconds": 39.8
+     },
+     {
+      "finish": 7,
+      "finishLabel": "7着",
+      "horseNumber": 6,
+      "frameNumber": 5,
+      "name": "マインドユアリズム",
+      "timeSeconds": 81.4,
+      "marginText": "3/4",
+      "cornerPositions": [
+       12,
+       11,
+       10,
+       10
+      ],
+      "winOdds": 25.1,
+      "popularity": 9,
+      "bodyWeight": 475,
+      "bodyWeightChange": 1,
+      "last3fSeconds": 39.4,
+      "last3FSeconds": 39.4
+     },
+     {
+      "finish": 8,
+      "finishLabel": "8着",
+      "horseNumber": 11,
+      "frameNumber": 8,
+      "name": "ヨシノアヴァンセ",
+      "timeSeconds": 81.4,
+      "marginText": "クビ",
+      "cornerPositions": [
+       9,
+       9,
+       7,
+       7
+      ],
+      "winOdds": 150.0,
+      "popularity": 12,
+      "bodyWeight": 396,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 39.7,
+      "last3FSeconds": 39.7
+     },
+     {
+      "finish": 9,
+      "finishLabel": "9着",
+      "horseNumber": 9,
+      "frameNumber": 7,
+      "name": "オーバーランダー",
+      "timeSeconds": 81.5,
+      "marginText": "クビ",
+      "cornerPositions": [
+       4,
+       5,
+       4,
+       4
+      ],
+      "winOdds": 8.2,
+      "popularity": 5,
+      "bodyWeight": 488,
+      "bodyWeightChange": 2,
+      "last3fSeconds": 40.3,
+      "last3FSeconds": 40.3
+     },
+     {
+      "finish": 10,
+      "finishLabel": "10着",
+      "horseNumber": 2,
+      "frameNumber": 2,
+      "name": "イレブンアップ",
+      "timeSeconds": 81.7,
+      "marginText": "1",
+      "cornerPositions": [
+       6,
+       6,
+       7,
+       7
+      ],
+      "winOdds": 86.7,
+      "popularity": 11,
+      "bodyWeight": 424,
+      "bodyWeightChange": 6,
+      "last3fSeconds": 40.1,
+      "last3FSeconds": 40.1
+     },
+     {
+      "finish": 11,
+      "finishLabel": "11着",
+      "horseNumber": 10,
+      "frameNumber": 7,
+      "name": "タプチャン",
+      "timeSeconds": 82.0,
+      "marginText": "2",
+      "cornerPositions": [
+       4,
+       3,
+       4,
+       7
+      ],
+      "winOdds": 9.5,
+      "popularity": 6,
+      "bodyWeight": 486,
+      "bodyWeightChange": -9,
+      "last3fSeconds": 40.8,
+      "last3FSeconds": 40.8
+     },
+     {
+      "finish": 12,
+      "finishLabel": "12着",
+      "horseNumber": 5,
+      "frameNumber": 5,
+      "name": "アレナトーレ",
+      "timeSeconds": 82.2,
+      "marginText": "1.1/4",
+      "cornerPositions": [
+       6,
+       6,
+       10,
+       10
+      ],
+      "winOdds": 65.3,
+      "popularity": 10,
+      "bodyWeight": 432,
+      "bodyWeightChange": 4,
+      "last3fSeconds": 40.4,
+      "last3FSeconds": 40.4
+     }
+    ],
+    "source": "netkeiba結果",
+    "payouts": [
+     {
+      "type": "単勝",
+      "combination": "3",
+      "amount": 590
+     },
+     {
+      "type": "複勝",
+      "combination": "3",
+      "amount": 240
+     },
+     {
+      "type": "複勝",
+      "combination": "8",
+      "amount": 160
+     },
+     {
+      "type": "複勝",
+      "combination": "4",
+      "amount": 210
+     },
+     {
+      "type": "枠連",
+      "combination": "3-6",
+      "amount": 1180
+     },
+     {
+      "type": "馬連",
+      "combination": "3-8",
+      "amount": 1790
+     },
+     {
+      "type": "ワイド",
+      "combination": "3-8",
+      "amount": 740
+     },
+     {
+      "type": "ワイド",
+      "combination": "3-4",
+      "amount": 730
+     },
+     {
+      "type": "ワイド",
+      "combination": "4-8",
+      "amount": 520
+     },
+     {
+      "type": "馬単",
+      "combination": "3-8",
+      "amount": 3930
+     },
+     {
+      "type": "3連複",
+      "combination": "3-4-8",
+      "amount": 4330
+     },
+     {
+      "type": "3連単",
+      "combination": "3-8-4",
+      "amount": 23460
+     }
+    ]
+   },
+   "error": null,
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120310",
+   "fetchedAt": "2026-12-03T15:55:47+09:00",
+   "persons": {
+    "3": {
+     "jockey": "永井孝典",
+     "trainer": "兵庫 田村彰啓",
+     "carriedWeight": 57.0
+    },
+    "8": {
+     "jockey": "下原理",
+     "trainer": "兵庫 柏原誠路",
+     "carriedWeight": 55.0
+    },
+    "4": {
+     "jockey": "小牧太",
+     "trainer": "兵庫 盛本信春",
+     "carriedWeight": 55.0
+    },
+    "1": {
+     "jockey": "田野豊三",
+     "trainer": "兵庫 柏原誠路",
+     "carriedWeight": 57.0
+    },
+    "7": {
+     "jockey": "吉村智洋",
+     "trainer": "兵庫 石橋満",
+     "carriedWeight": 55.0
+    },
+    "12": {
+     "jockey": "笹田知宏",
+     "trainer": "兵庫 野田忍",
+     "carriedWeight": 57.0
+    },
+    "6": {
+     "jockey": "小谷哲平",
+     "trainer": "兵庫 田中範雄",
+     "carriedWeight": 54.0
+    },
+    "11": {
+     "jockey": "佐々木世",
+     "trainer": "兵庫 三宅直之",
+     "carriedWeight": 53.0
+    },
+    "9": {
+     "jockey": "長尾翼玖",
+     "trainer": "兵庫 盛本信春",
+     "carriedWeight": 57.0
+    },
+    "2": {
+     "jockey": "杉浦健太",
+     "trainer": "兵庫 尾林幸二",
+     "carriedWeight": 57.0
+    },
+    "10": {
+     "jockey": "山本咲希",
+     "trainer": "兵庫 木村健",
+     "carriedWeight": 57.0
+    },
+    "5": {
+     "jockey": "山本屋太",
+     "trainer": "兵庫 栗林徹治",
+     "carriedWeight": 55.0
+    }
+   },
+   "raceMeta": {
+    "title": "ポインセチア賞C2",
+    "surface": "ダート",
+    "distance": 1230,
+    "weather": "雨",
+    "condition": "重"
+   }
+  },
+  "nar-2026-12-03-園田-11": {
+   "netkeibaRaceId": "202650120311",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 11,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120311",
+   "fetchedAt": "2026-12-03T15:55:49+09:00"
+  },
+  "nar-2026-12-03-園田-12": {
+   "netkeibaRaceId": "202650120312",
+   "circuit": "nar",
+   "track": "園田",
+   "raceNumber": 12,
+   "state": "failed",
+   "result": null,
+   "error": "parse-empty: result table present but fewer than 3 finishers parsed",
+   "sourceUrl": "https://nar.netkeiba.com/race/result.html?race_id=202650120312",
+   "fetchedAt": "2026-12-03T15:55:50+09:00"
+  }
+ },
+ "summary": {
+  "settled": [
+   "nar-2026-12-03-園田-01",
+   "nar-2026-12-03-園田-02",
+   "nar-2026-12-03-園田-03",
+   "nar-2026-12-03-園田-04",
+   "nar-2026-12-03-園田-05",
+   "nar-2026-12-03-園田-06",
+   "nar-2026-12-03-園田-07",
+   "nar-2026-12-03-園田-08",
+   "nar-2026-12-03-園田-09",
+   "nar-2026-12-03-園田-10",
+   "nar-2026-12-03-大井-01",
+   "nar-2026-12-03-大井-02",
+   "nar-2026-12-03-大井-03",
+   "nar-2026-12-03-笠松-01",
+   "nar-2026-12-03-笠松-02",
+   "nar-2026-12-03-笠松-03",
+   "nar-2026-12-03-笠松-04",
+   "nar-2026-12-03-笠松-05",
+   "nar-2026-12-03-笠松-06",
+   "nar-2026-12-03-笠松-07",
+   "nar-2026-12-03-笠松-08",
+   "nar-2026-12-03-笠松-09",
+   "nar-2026-12-03-笠松-10",
+   "nar-2026-12-03-笠松-11"
+  ],
+  "provisional": [],
+  "pending": [],
+  "failed": [
+   "nar-2026-12-03-園田-11",
+   "nar-2026-12-03-園田-12",
+   "nar-2026-12-03-大井-04",
+   "nar-2026-12-03-大井-05",
+   "nar-2026-12-03-大井-06",
+   "nar-2026-12-03-大井-07",
+   "nar-2026-12-03-大井-08",
+   "nar-2026-12-03-大井-09",
+   "nar-2026-12-03-大井-10",
+   "nar-2026-12-03-大井-11",
+   "nar-2026-12-03-大井-12",
+   "nar-2026-12-03-笠松-12"
+  ]
+ }
+}
