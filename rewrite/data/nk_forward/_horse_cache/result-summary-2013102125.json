@@ -1,0 +1,408 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013102125",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2018/04/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "マロンマロン乗馬訓練(C)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C4組",
+    "finish": "3",
+    "prize": 2.8
+   },
+   {
+    "date": "2018/03/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C4組",
+    "finish": "3",
+    "prize": 2.0
+   },
+   {
+    "date": "2018/03/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C5組",
+    "finish": "3",
+    "prize": 2.0
+   },
+   {
+    "date": "2018/03/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C8組",
+    "finish": "4",
+    "prize": 1.2
+   },
+   {
+    "date": "2018/02/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "祝巌勝久生誕50周年(C)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C10組",
+    "finish": "3",
+    "prize": 2.0
+   },
+   {
+    "date": "2018/01/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C3組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "貴洋先生40歳おめで(C)",
+    "finish": "3",
+    "prize": 2.0
+   },
+   {
+    "date": "2017/12/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C5組",
+    "finish": "3",
+    "prize": 2.0
+   },
+   {
+    "date": "2017/12/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C4組",
+    "finish": "3",
+    "prize": 2.0
+   },
+   {
+    "date": "2017/11/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "よりこ☆ハッピーバー(C)",
+    "finish": "5",
+    "prize": 0.9
+   },
+   {
+    "date": "2017/11/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C6組",
+    "finish": "5",
+    "prize": 0.9
+   },
+   {
+    "date": "2017/10/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松競馬を応援します(C)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C5組",
+    "finish": "4",
+    "prize": 1.3
+   },
+   {
+    "date": "2017/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2八 九",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2九 十",
+    "finish": "3",
+    "prize": 27.5
+   },
+   {
+    "date": "2017/05/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3一 二",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2017/04/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3一 二",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2017/03/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3五 六",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2017/03/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3三 四",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3五 六",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2017/01/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3四 五",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "新穂高特別(C)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C14組",
+    "finish": "1",
+    "prize": 16.0
+   },
+   {
+    "date": "2016/11/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C14組",
+    "finish": "2",
+    "prize": 3.7
+   },
+   {
+    "date": "2016/10/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳2組特選",
+    "finish": "3",
+    "prize": 2.9
+   },
+   {
+    "date": "2016/10/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "第2回吉井きゅんきゅ(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "仲秋特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "金の弩標賞(3歳)",
+    "finish": "2",
+    "prize": 6.7
+   },
+   {
+    "date": "2016/07/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "カンナ賞(3歳)",
+    "finish": "5",
+    "prize": 1.5
+   },
+   {
+    "date": "2016/07/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "MRO金賞[G1ス(重賞)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2016/06/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "あじめ峡賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/01",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳3組",
+    "finish": "1",
+    "prize": 23.0
+   },
+   {
+    "date": "2016/05/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "駿蹄賞(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳1組特別",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/01",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "新緑賞(重賞)",
+    "finish": "3",
+    "prize": 13.2
+   },
+   {
+    "date": "2016/03/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "盛春賞(3歳)",
+    "finish": "3",
+    "prize": 3.7
+   },
+   {
+    "date": "2016/03/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "つくし賞(3歳)",
+    "finish": "3",
+    "prize": 3.7
+   },
+   {
+    "date": "2016/02/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳5組",
+    "finish": "1",
+    "prize": 23.0
+   },
+   {
+    "date": "2016/02/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳6組",
+    "finish": "2",
+    "prize": 4.6
+   },
+   {
+    "date": "2016/01/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳4組",
+    "finish": "3",
+    "prize": 2.3
+   },
+   {
+    "date": "2015/12/16",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "空斗記念(2歳)",
+    "finish": "2",
+    "prize": 7.4
+   },
+   {
+    "date": "2015/11/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系2歳6組",
+    "finish": "1",
+    "prize": 37.0
+   },
+   {
+    "date": "2015/11/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系2歳5組",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2018/04/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/11/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/06/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/02/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/11/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

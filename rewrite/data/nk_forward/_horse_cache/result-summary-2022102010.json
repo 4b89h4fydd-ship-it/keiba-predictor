@@ -1,0 +1,103 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102010",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2025/04/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アルコンスィエル賞(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳5",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "テンペスタース賞(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 181P",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "だるま落とし賞(3歳)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳6 ロ",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2024/07/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳3",
+    "finish": "4",
+    "prize": 33.0
+   },
+   {
+    "date": "2024/07/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "カブトムシ賞(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "4",
+    "prize": 63.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/04/09",
+  "graded": [],
+  "win_races": []
+ }
+}

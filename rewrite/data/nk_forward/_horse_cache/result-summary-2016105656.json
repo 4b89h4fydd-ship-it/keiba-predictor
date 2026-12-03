@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016105656",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2019/05/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "シーサイドアイドル特(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2018/10/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ポートサイドアイドル(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2018/07/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "Confit記念(2歳)",
+    "finish": "3",
+    "prize": 40.0
+   },
+   {
+    "date": "2018/06/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ライラックデビュー(2歳)",
+    "finish": "4",
+    "prize": 40.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/05/08",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015106027",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2018/10/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "秋涼特別(C1)",
+    "finish": "5",
+    "prize": 20.0
+   },
+   {
+    "date": "2018/09/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "サルサバンド「オルケ(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "名水はだの富士見の湯(C1)",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2018/07/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "山梨高原特別(A)",
+    "finish": "3",
+    "prize": 3.7
+   },
+   {
+    "date": "2018/07/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系A4組",
+    "finish": "4",
+    "prize": 1.7
+   },
+   {
+    "date": "2018/06/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "クイーンC(重賞)",
+    "finish": "3",
+    "prize": 22.0
+   },
+   {
+    "date": "2018/06/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "恵那峡特別(A)",
+    "finish": "3",
+    "prize": 3.7
+   },
+   {
+    "date": "2018/05/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "初夏特別(A)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ぎふ清流C(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/04",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "新緑賞(重賞)",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2018/03/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "菜の花特別競走(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "若獅子特別競走(3歳)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フリオーソ・メモリア(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "’18桃花賞競走(OP)(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京2歳優駿牝馬競走(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/26",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "プリンセスC(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢シンデレラC(重賞)",
+    "finish": "3",
+    "prize": 36.0
+   },
+   {
+    "date": "2017/09/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "園田プリンセスC(重賞)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2017/08/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2017/07/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2017/06/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "「DOバリュー」賞(2歳)",
+    "finish": "2",
+    "prize": 6.0
+   },
+   {
+    "date": "2017/06/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "3",
+    "prize": 22.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2018/10/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/09/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/08/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/07/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

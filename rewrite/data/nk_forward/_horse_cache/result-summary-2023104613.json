@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104613",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C13組",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/10/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "はやT、大学からの脱(C)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/10/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C20組",
+    "finish": "4",
+    "prize": 6.0
+   },
+   {
+    "date": "2026/04/05",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/29",
+    "venue": "2阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 59.0
+   },
+   {
+    "date": "2025/12/27",
+    "venue": "5阪神7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/02",
+  "graded": [],
+  "win_races": []
+ }
+}

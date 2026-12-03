@@ -1,0 +1,152 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105477",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/01",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "土佐秋月賞(重賞)",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2026/09/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "西日本3歳優駿(重賞)",
+    "finish": "2",
+    "prize": 256.0
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "黒潮菊花賞[地方交流(重賞)",
+    "finish": "1",
+    "prize": 1000.0
+   },
+   {
+    "date": "2026/06/14",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "高知優駿(重賞)",
+    "finish": "1",
+    "prize": 1600.0
+   },
+   {
+    "date": "2026/05/16",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "山桃特別(3歳)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2026/05/03",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "黒潮皐月賞(重賞)",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2026/03/22",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ネクストスター西日本(重賞)",
+    "finish": "1",
+    "prize": 1200.0
+   },
+   {
+    "date": "2026/03/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "土佐春花賞(重賞)",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2026/02/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "土佐有楽特別(3歳)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2026/01/27",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "室戸盃(3歳)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2026/01/10",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー2",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/12/29",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 240.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 10,
+  "ovs_wins": 0,
+  "last_date": "2026/11/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/08/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

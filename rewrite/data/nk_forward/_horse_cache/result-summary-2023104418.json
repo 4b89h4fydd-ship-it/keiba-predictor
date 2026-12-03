@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104418",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "尾上7ハロンC2一",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/09/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "3",
+    "prize": 17.5
+   },
+   {
+    "date": "2026/08/08",
+    "venue": "2中京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/19",
+    "venue": "2小倉8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 58.0
+   },
+   {
+    "date": "2026/06/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流氷ノ山特別",
+    "finish": "2",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/03/29",
+    "venue": "1中京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/24",
+    "venue": "1京都8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/05",
+    "venue": "1京都2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/03",
+    "venue": "1札幌4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

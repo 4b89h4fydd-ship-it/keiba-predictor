@@ -1,0 +1,164 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020101844",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2024/03/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天ポイントでネット(A2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B13",
+    "finish": "2",
+    "prize": 14.7
+   },
+   {
+    "date": "2023/10/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "MRO金賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B13",
+    "finish": "2",
+    "prize": 14.7
+   },
+   {
+    "date": "2023/09/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "山中節の祭典こいこい(B1)",
+    "finish": "3",
+    "prize": 7.3
+   },
+   {
+    "date": "2023/09/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "サラブレッド大賞典(重賞)",
+    "finish": "3",
+    "prize": 42.0
+   },
+   {
+    "date": "2023/08/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "いしかわ百万石文化祭(B2)",
+    "finish": "1",
+    "prize": 44.0
+   },
+   {
+    "date": "2023/07/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "奥能登地震被災地復興(C1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2023/06/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "石川ダービー(重賞)",
+    "finish": "4",
+    "prize": 70.0
+   },
+   {
+    "date": "2023/05/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "北日本新聞杯【石川ダ(重賞)",
+    "finish": "2",
+    "prize": 84.0
+   },
+   {
+    "date": "2023/05/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天ポイントで投票し(3歳)",
+    "finish": "1",
+    "prize": 53.0
+   },
+   {
+    "date": "2023/04/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ホースガーデンしらお(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2023/03/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "シトリン特別(3歳)",
+    "finish": "1",
+    "prize": 41.0
+   },
+   {
+    "date": "2023/03/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "待ってました!金沢競(3歳)",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2022/12/25",
+    "venue": "6阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/11",
+    "venue": "6阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2024/03/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/08/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/07/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/05/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/04/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/03/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

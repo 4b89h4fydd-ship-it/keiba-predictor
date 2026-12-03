@@ -1,0 +1,188 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011104975",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2014/10/09",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "川越藩のお蔵米記念",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/11",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "コスモス賞",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2014/08/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2014/07/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若竹特別",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 330万",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳2 イ",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "チューリップ特別",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若盛特別",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若水特別",
+    "finish": "4",
+    "prize": 32.5
+   },
+   {
+    "date": "2013/12/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "フロンティアジュベナ",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/10",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新風特別",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/11/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新番特別",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新星特別",
+    "finish": "4",
+    "prize": 32.5
+   },
+   {
+    "date": "2013/09/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "つばめ特別競走",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/11",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳 選抜馬イ",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2013/08/08",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳 選抜馬イ",
+    "finish": "3",
+    "prize": 25.5
+   },
+   {
+    "date": "2013/07/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬ウ",
+    "finish": "4",
+    "prize": 26.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2014/10/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/09/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/08/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/09/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

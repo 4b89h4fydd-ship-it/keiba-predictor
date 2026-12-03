@@ -1,0 +1,119 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022103465",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/02/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "仁輝くん卒園おめでと(C)",
+    "finish": "2",
+    "prize": 19.3
+   },
+   {
+    "date": "2026/01/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "丙午記念(C)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C32組",
+    "finish": "5",
+    "prize": 5.5
+   },
+   {
+    "date": "2025/11/07",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C37組",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C29組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C28組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳牝馬凛",
+    "finish": "5",
+    "prize": 5.5
+   },
+   {
+    "date": "2025/09/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳16組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "湧平、伶香さん御結婚(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA交流サマーカッ(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/18",
+    "venue": "1新潟6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/15",
+    "venue": "2中京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/02",
+    "venue": "1阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "17",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/02/23",
+  "graded": [],
+  "win_races": []
+ }
+}

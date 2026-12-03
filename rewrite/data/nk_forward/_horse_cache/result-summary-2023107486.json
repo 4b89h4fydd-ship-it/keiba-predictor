@@ -1,0 +1,120 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023107486",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/10/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/08/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ラファール賞(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツイントップ特別(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "リュフトヒエン賞(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "破魔矢賞(3歳)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2025/12/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

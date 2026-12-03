@@ -1,0 +1,60 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103786",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C12組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C11組",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/10/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "マサキ・ミズキ結婚記(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/08/23",
+    "venue": "2札幌2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/14",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/19",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/06",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,512 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2008105927",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2013/04/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系B4組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系B5組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "たにし賞",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系B4組",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/07",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "春が待ち遠しい!第2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系B5組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "シャクヤク賞",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系B5組",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "フェブルウス賞",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/01/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "寒月賞",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/01/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系B4組",
+    "finish": "3",
+    "prize": 1.4
+   },
+   {
+    "date": "2013/01/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラB8組",
+    "finish": "2",
+    "prize": 2.5
+   },
+   {
+    "date": "2013/01/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系B4組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "日英シャッター杯",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "事始賞",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系B2組特選",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/11/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラB4組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/11/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松競馬を愛する男た",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/11/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "柊の花賞",
+    "finish": "4",
+    "prize": 0.7
+   },
+   {
+    "date": "2012/11/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "東京2020招致祈念",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/10/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3一 二",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/09/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 選抜馬",
+    "finish": "5",
+    "prize": 9.0
+   },
+   {
+    "date": "2012/09/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3一 二",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/08/24",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3一 二",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3六 七八",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2012/07/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3六 七",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/06/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 選抜馬",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/06/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3一 二三",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/05/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3三",
+    "finish": "3",
+    "prize": 14.4
+   },
+   {
+    "date": "2012/05/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 選抜馬",
+    "finish": "2",
+    "prize": 27.0
+   },
+   {
+    "date": "2012/04/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3四 五六",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/02/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "4歳5 イ",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2012/02/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "4歳 イ",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/01/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "4歳4 ロ",
+    "finish": "4",
+    "prize": 9.6
+   },
+   {
+    "date": "2012/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "4歳7 イ",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2011/12/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳6 ロ",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2011/11/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/11/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳5 ロ",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/10/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2011/10/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2011/10/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7 ロ",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/09/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳7組",
+    "finish": "1",
+    "prize": 18.0
+   },
+   {
+    "date": "2011/08/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳7組",
+    "finish": "1",
+    "prize": 21.0
+   },
+   {
+    "date": "2011/08/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳5組",
+    "finish": "3",
+    "prize": 2.1
+   },
+   {
+    "date": "2011/07/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "月の祝日",
+    "finish": "3",
+    "prize": 2.1
+   },
+   {
+    "date": "2011/07/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳8組",
+    "finish": "2",
+    "prize": 4.2
+   },
+   {
+    "date": "2011/06/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳8組",
+    "finish": "3",
+    "prize": 2.1
+   },
+   {
+    "date": "2011/06/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳13組",
+    "finish": "1",
+    "prize": 21.0
+   },
+   {
+    "date": "2011/05/07",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/05/01",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/03/26",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/12/05",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/11/28",
+    "venue": "6京都8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/11/14",
+    "venue": "6京都4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/10/31",
+    "venue": "5京都8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/10/16",
+    "venue": "5京都3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/09/25",
+    "venue": "4阪神5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/09/12",
+    "venue": "4阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/08/22",
+    "venue": "2小倉4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/08/14",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2013/04/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2012/07/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2011/09/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2011/08/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2011/06/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

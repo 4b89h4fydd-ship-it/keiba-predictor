@@ -1,0 +1,140 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106909",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ツワブキ賞C2一",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/07/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1二",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/05/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2026/04/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/03/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "河内町7ハロンC3一",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/12/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2025/07/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1二",
+    "finish": "3",
+    "prize": 27.5
+   },
+   {
+    "date": "2025/06/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ラベンダー賞3歳B",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2025/05/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/04/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/03/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "1",
+    "prize": 60.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 7,
+  "ovs_wins": 0,
+  "last_date": "2026/11/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/05/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/05/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/04/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/03/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

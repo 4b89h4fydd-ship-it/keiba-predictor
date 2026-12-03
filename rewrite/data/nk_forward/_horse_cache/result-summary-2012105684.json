@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012105684",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2016/08/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "立秋特別競走(C1)",
+    "finish": "2",
+    "prize": 92.0
+   },
+   {
+    "date": "2016/08/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "盛夏特別競走(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "海王星特別競走(C1)",
+    "finish": "5",
+    "prize": 23.0
+   },
+   {
+    "date": "2016/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "仲夏特別競走(C1)",
+    "finish": "5",
+    "prize": 23.0
+   },
+   {
+    "date": "2016/05/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "薫風特別競走(C1)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/02/21",
+    "venue": "1小倉4",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/21",
+    "venue": "5東京5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/19",
+    "venue": "2福島6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/09",
+    "venue": "2東京5",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/02/28",
+    "venue": "2中山1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2015/01/18",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/20",
+    "venue": "4中山5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2014/12/06",
+    "venue": "4中山1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/08/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/02/28",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

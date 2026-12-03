@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106444",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳九",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2022/03/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハイビスカスデビュー(2歳)",
+    "finish": "5",
+    "prize": 27.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/04/15",
+  "graded": [],
+  "win_races": []
+ }
+}

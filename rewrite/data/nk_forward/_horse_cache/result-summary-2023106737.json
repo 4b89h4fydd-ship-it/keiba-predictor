@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106737",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "てんびん座特選(C2)",
+    "finish": "2",
+    "prize": 17.5
+   },
+   {
+    "date": "2026/09/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "サガデーナイト競馬賞(C2)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/08/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/07/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/06/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー8組",
+    "finish": "2",
+    "prize": 17.5
+   },
+   {
+    "date": "2026/02/21",
+    "venue": "1東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/31",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "5",
+    "prize": 65.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/10/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/08/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

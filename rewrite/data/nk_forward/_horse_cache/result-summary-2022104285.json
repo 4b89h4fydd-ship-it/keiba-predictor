@@ -1,0 +1,144 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104285",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2二 三四(C2三)",
+    "finish": "5",
+    "prize": 17.0
+   },
+   {
+    "date": "2026/10/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "世界遺産のあるまち台(C2五)",
+    "finish": "5",
+    "prize": 17.0
+   },
+   {
+    "date": "2026/10/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2七 八九(C2八)",
+    "finish": "4",
+    "prize": 25.5
+   },
+   {
+    "date": "2026/09/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2八 九",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2026/08/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "晩夏賞(C2九)",
+    "finish": "3",
+    "prize": 42.5
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2九 十",
+    "finish": "2",
+    "prize": 68.0
+   },
+   {
+    "date": "2026/01/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "烏山川賞(C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2九 十11(C2十)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2025/10/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "伝統と未来、躍進する(3歳)",
+    "finish": "3",
+    "prize": 35.0
+   },
+   {
+    "date": "2025/01/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳六 七",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳11 12",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2024/12/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 選抜牝馬",
+    "finish": "4",
+    "prize": 45.0
+   },
+   {
+    "date": "2024/11/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100173",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "栃木県畜産協会長賞特(B3)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2026/09/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "日和風特別(B3二)",
+    "finish": "4",
+    "prize": 36.0
+   },
+   {
+    "date": "2026/07/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "百日紅賞(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/07/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "姫百合賞(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2026/05/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "優駿スプリントトライ(OP)(3歳)",
+    "finish": "4",
+    "prize": 90.0
+   },
+   {
+    "date": "2026/04/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若駒特別(3歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/04/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "レインボー賞(3歳)",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/01/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "羽根つき賞(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "あさま賞(2歳)",
+    "finish": "2",
+    "prize": 88.0
+   },
+   {
+    "date": "2025/11/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

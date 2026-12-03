@@ -1,0 +1,220 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105702",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/05",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2026/07/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2026/07/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "祝!ゆっきー支店長就(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ブラックダイヤモンド(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ピンクコーラル特別(3歳)",
+    "finish": "4",
+    "prize": 5.8
+   },
+   {
+    "date": "2026/05/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "皐空くんお誕生日記念(3歳)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/04/12",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー7",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/23",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー5",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/01",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー3",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/17",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー3",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/25",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー5",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2026/01/12",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー6",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/20",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー6",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/06",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー5",
+    "finish": "4",
+    "prize": 13.5
+   },
+   {
+    "date": "2025/10/18",
+    "venue": "4東京6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/05",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/13",
+    "venue": "4中山3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/05/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

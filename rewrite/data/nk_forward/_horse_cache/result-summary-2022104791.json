@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104791",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2025/11/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2八組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/16",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十組",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2025/11/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "盛岡市職員盛駿会会長(C2)",
+    "finish": "2",
+    "prize": 14.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/11/30",
+  "graded": [],
+  "win_races": []
+ }
+}

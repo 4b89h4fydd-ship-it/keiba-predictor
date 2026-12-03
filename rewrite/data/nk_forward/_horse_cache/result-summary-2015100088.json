@@ -1,0 +1,135 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015100088",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2019/01/09",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー16",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/01",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー17",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/10",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ハ",
+    "finish": "5",
+    "prize": 0.6
+   },
+   {
+    "date": "2018/11/03",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ファイナルレース(C3)",
+    "finish": "4",
+    "prize": 2.0
+   },
+   {
+    "date": "2018/10/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ファイナルレース(C3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/13",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ロ",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/29",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/16",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/01",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー4",
+    "finish": "2",
+    "prize": 6.0
+   },
+   {
+    "date": "2018/08/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー5",
+    "finish": "3",
+    "prize": 3.0
+   },
+   {
+    "date": "2018/07/07",
+    "venue": "3中京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/16",
+    "venue": "3阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/25",
+    "venue": "1阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/11",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/20",
+    "venue": "1京都6",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/01/09",
+  "graded": [],
+  "win_races": []
+ }
+}

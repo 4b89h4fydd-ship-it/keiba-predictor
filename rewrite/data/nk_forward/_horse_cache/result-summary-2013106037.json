@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013106037",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2016/09/10",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/23",
+    "venue": "3中京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/09/10",
+  "graded": [],
+  "win_races": []
+ }
+}

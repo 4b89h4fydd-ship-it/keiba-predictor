@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021101198",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2024/03/12",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー7",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/27",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー6",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/14",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー8",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "花吹雪賞(重賞)",
+    "finish": "2",
+    "prize": 140.0
+   },
+   {
+    "date": "2024/01/07",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー2",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2023/12/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "満天星特別(2歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/09",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー4",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2023/11/26",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー4",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2023/10/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー3",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/15",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー4",
+    "finish": "2",
+    "prize": 31.5
+   },
+   {
+    "date": "2023/09/09",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "エクレウス特別(2歳)",
+    "finish": "3",
+    "prize": 24.0
+   },
+   {
+    "date": "2023/08/13",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "グルス特別(2歳)",
+    "finish": "2",
+    "prize": 42.0
+   },
+   {
+    "date": "2023/07/23",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳新馬壱",
+    "finish": "3",
+    "prize": 48.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/03/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/12/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018100248",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "4",
+    "prize": 10.5
+   },
+   {
+    "date": "2022/03/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2022/03/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "はまぎく賞C1",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1二",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "5",
+    "prize": 9.0
+   },
+   {
+    "date": "2021/08/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2021/07/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2021/05/22",
+    "venue": "2新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/24",
+    "venue": "1新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2021/03/28",
+    "venue": "3中山2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/10",
+    "venue": "4東京1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/12",
+    "venue": "4中山1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2022/04/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/08/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/07/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

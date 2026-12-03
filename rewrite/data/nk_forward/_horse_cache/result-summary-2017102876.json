@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017102876",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2020/08/29",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/11",
+    "venue": "4阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/20",
+    "venue": "3阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/24",
+    "venue": "3京都10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2020/05/03",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/04",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/18",
+    "venue": "1京都6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/06",
+    "venue": "1京都2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/28",
+    "venue": "1札幌2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/08/29",
+  "graded": [],
+  "win_races": []
+ }
+}

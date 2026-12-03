@@ -1,0 +1,144 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023101784",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C5組",
+    "finish": "4",
+    "prize": 6.0
+   },
+   {
+    "date": "2026/10/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "プレミアム住マイル杯(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "マックル賞(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/09/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "岐阜リオレーナ×笠松(3歳)",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/07/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ぎふ清流C(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "土岐川特別(3歳)",
+    "finish": "3",
+    "prize": 17.5
+   },
+   {
+    "date": "2026/03/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ごろごろの滝特別(3歳)",
+    "finish": "3",
+    "prize": 17.5
+   },
+   {
+    "date": "2026/02/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "梅花特別(3歳)",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/02/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ゴールドジュニア(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松若駒杯(OP)(3歳)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2025/12/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "レンゲソウ特別(2歳)",
+    "finish": "2",
+    "prize": 32.8
+   },
+   {
+    "date": "2025/11/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "2歳2組",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/10/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松デビュー馬未勝利(2歳)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/09/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松デビュー馬未勝利(2歳)",
+    "finish": "2",
+    "prize": 24.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/19",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

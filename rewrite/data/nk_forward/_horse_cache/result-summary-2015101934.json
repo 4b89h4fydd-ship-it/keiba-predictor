@@ -1,0 +1,165 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015101934",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2019/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "報知オールスターカッ(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ロジータ記念(重賞)",
+    "finish": "3",
+    "prize": 440.0
+   },
+   {
+    "date": "2018/10/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "サルビアC(OP)(A1)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2018/09/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "戸塚記念(重賞)",
+    "finish": "4",
+    "prize": 300.0
+   },
+   {
+    "date": "2018/06/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "関東オークス【指定交(JpnII)",
+    "finish": "2",
+    "prize": 1120.0
+   },
+   {
+    "date": "2018/05/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京プリンセス賞競走(重賞)",
+    "finish": "3",
+    "prize": 400.0
+   },
+   {
+    "date": "2018/03/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "桜花賞(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ユングフラウ賞(重賞)",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2017/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京2歳優駿牝馬競走(重賞)",
+    "finish": "3",
+    "prize": 400.0
+   },
+   {
+    "date": "2017/11/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ローレル賞(重賞)",
+    "finish": "1",
+    "prize": 1100.0
+   },
+   {
+    "date": "2017/10/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鎌倉記念(重賞)",
+    "finish": "3",
+    "prize": 240.0
+   },
+   {
+    "date": "2017/09/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "若武者賞(2歳)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2017/08/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ゴールデンルーキー賞(2歳)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2017/06/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "サンライズ賞(2歳)",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2017/05/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2019/01/03",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "関東オークス",
+    "grade": "G2",
+    "prize": 1120.0,
+    "date": "2018/06/13",
+    "race_name": "関東オークス【指定交(JpnII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2018/10/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/11/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/09/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/06/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/05/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

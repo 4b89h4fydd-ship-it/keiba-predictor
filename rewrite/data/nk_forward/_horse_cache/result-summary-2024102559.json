@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024102559",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳一 二",
+    "finish": "5",
+    "prize": 34.0
+   },
+   {
+    "date": "2026/10/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳六 七",
+    "finish": "2",
+    "prize": 136.0
+   },
+   {
+    "date": "2026/09/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "3",
+    "prize": 120.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/20",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020106268",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2024/01/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "4",
+    "prize": 10.5
+   },
+   {
+    "date": "2023/12/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "3",
+    "prize": 17.5
+   },
+   {
+    "date": "2023/11/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/07",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "3歳B",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/01/24",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "3歳B",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳300万円以下",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利一",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2022/12/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利二",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2022/11/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ドーレくん賞(2歳)",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2022/10/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2022/07/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/01/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/12/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

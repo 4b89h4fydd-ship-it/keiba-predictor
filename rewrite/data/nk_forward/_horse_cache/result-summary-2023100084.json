@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100084",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/07",
+    "venue": "3福島1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "オクトーバースター賞(B2B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/14",
+    "venue": "1中京1",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/15",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ベストサドル特別(3歳未格)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2026/01/05",
+    "venue": "1中山2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/19",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/07",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/01/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

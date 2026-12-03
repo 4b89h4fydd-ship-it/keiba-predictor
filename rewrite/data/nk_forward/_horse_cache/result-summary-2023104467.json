@@ -1,0 +1,188 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104467",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "楠賞(重賞)",
+    "finish": "3",
+    "prize": 500.0
+   },
+   {
+    "date": "2026/10/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "3",
+    "prize": 35.0
+   },
+   {
+    "date": "2026/09/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "秋涼特別B2",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2026/09/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B2二",
+    "finish": "2",
+    "prize": 56.0
+   },
+   {
+    "date": "2026/08/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "2",
+    "prize": 44.0
+   },
+   {
+    "date": "2026/07/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ブーゲンビリア賞C1",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2026/06/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "3",
+    "prize": 32.5
+   },
+   {
+    "date": "2026/06/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "3",
+    "prize": 32.5
+   },
+   {
+    "date": "2026/03/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流諭鶴羽山特",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/11",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "兵庫オーナーズセレク",
+    "finish": "4",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/02/19",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "兵庫ユースC(重賞)",
+    "finish": "5",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/01/27",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "3歳AB",
+    "finish": "3",
+    "prize": 32.5
+   },
+   {
+    "date": "2025/12/31",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "園田ジュニアC(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/09/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫ジュベナイルカッ(重賞)",
+    "finish": "4",
+    "prize": 105.0
+   },
+   {
+    "date": "2025/09/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "3",
+    "prize": 35.0
+   },
+   {
+    "date": "2025/08/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2025/07/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "海内7ハロン2歳未勝",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/07/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "2",
+    "prize": 56.0
+   },
+   {
+    "date": "2025/06/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "NewBeginni(初出)",
+    "finish": "2",
+    "prize": 100.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

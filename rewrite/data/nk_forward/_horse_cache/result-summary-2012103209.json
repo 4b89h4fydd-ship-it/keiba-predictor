@@ -1,0 +1,244 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012103209",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2017/11/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1七 八九(C1八)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京ウォーカー創刊1(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "饅頭怖い賞(C2)",
+    "finish": "2",
+    "prize": 44.0
+   },
+   {
+    "date": "2017/09/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2一 二三(C2二)",
+    "finish": "2",
+    "prize": 44.0
+   },
+   {
+    "date": "2017/08/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2二 三",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "4",
+    "prize": 16.5
+   },
+   {
+    "date": "2017/07/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "シェフの隠し味クレイ(C2五)",
+    "finish": "3",
+    "prize": 27.5
+   },
+   {
+    "date": "2017/07/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2五 六",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2017/04/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3一 二",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2017/02/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3一 二",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2九 十",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2016/06/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七八(C2七)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七八(C2七)",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2016/05/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2八 九",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2016/04/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2十 11",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2016/03/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C216 C3一(C2C3)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2016/02/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3四 五六(C3五)",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2015/11/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 170万",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2015/09/12",
+    "venue": "4中山1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/22",
+    "venue": "2札幌1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/25",
+    "venue": "2函館5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/05",
+    "venue": "1函館6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/21",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2014/11/23",
+    "venue": "5東京6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2017/11/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/06/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/03/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/03/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012103099",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2017/10/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2五 六",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2017/09/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 選抜馬",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2017/05/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2五",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2017/03/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2八",
+    "finish": "4",
+    "prize": 13.0
+   },
+   {
+    "date": "2017/03/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2五 六",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "越生梅林魁雪賞(C2)",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2017/02/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3三 四",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2017/01/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3二 三ア(C3三)",
+    "finish": "3",
+    "prize": 14.4
+   },
+   {
+    "date": "2016/12/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "まかべまお記念絶対ま(C2)",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2016/11/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 十一",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2016/10/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3二 三四(C3三)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/06/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬イ",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 十二",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2016/04/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "斉藤敦課長御苦労様で(C3)",
+    "finish": "2",
+    "prize": 27.0
+   },
+   {
+    "date": "2016/03/31",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "すみれ賞(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/03/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3二 三イ(C3三)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/02/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 十",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/01/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 四歳選定",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2015/12/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "聖子今日もありがとう(3歳)",
+    "finish": "3",
+    "prize": 18.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2017/10/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/01/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/10/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/02/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/01/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

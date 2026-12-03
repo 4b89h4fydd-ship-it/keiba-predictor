@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106570",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2022/10/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー16組",
+    "finish": "3",
+    "prize": 5.9
+   },
+   {
+    "date": "2022/09/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー10組",
+    "finish": "1",
+    "prize": 24.4
+   },
+   {
+    "date": "2022/09/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー9組",
+    "finish": "3",
+    "prize": 6.7
+   },
+   {
+    "date": "2022/08/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "風鈴賞(3歳)",
+    "finish": "4",
+    "prize": 4.4
+   },
+   {
+    "date": "2022/07/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー10組",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2022/06/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋CCミント賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/30",
+    "venue": "1福島5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/13",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/10/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/09/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105505",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/15",
+    "venue": "5東京4",
+    "circuit": "JRA",
+    "race_name": "オーロC(L)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/27",
+    "venue": "4阪神9",
+    "circuit": "JRA",
+    "race_name": "ポートアイランドS(L)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/23",
+    "venue": "2札幌2",
+    "circuit": "JRA",
+    "race_name": "キーンランドC(GIII)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/30",
+    "venue": "3京都11",
+    "circuit": "JRA",
+    "race_name": "葵S(GIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/21",
+    "venue": "1中京3",
+    "circuit": "JRA",
+    "race_name": "中スポ賞ファルコンS(GIII)",
+    "finish": "2",
+    "prize": 1617.6
+   },
+   {
+    "date": "2025/11/15",
+    "venue": "4京都3",
+    "circuit": "JRA",
+    "race_name": "デイリー杯2歳S(GII)",
+    "finish": "4",
+    "prize": 570.0
+   },
+   {
+    "date": "2025/07/20",
+    "venue": "1函館12",
+    "circuit": "JRA",
+    "race_name": "函館2歳S(GIII)",
+    "finish": "1",
+    "prize": 3144.1
+   },
+   {
+    "date": "2025/06/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/05/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "2",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/15",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "中スポ賞ファルコンS",
+    "grade": "G3",
+    "prize": 1617.6,
+    "date": "2026/03/21",
+    "race_name": "中スポ賞ファルコンS(GIII)"
+   },
+   {
+    "finish": 1,
+    "name": "函館2歳S",
+    "grade": "G3",
+    "prize": 3144.1,
+    "date": "2025/07/20",
+    "race_name": "函館2歳S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/07/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/06/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

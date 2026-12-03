@@ -1,0 +1,119 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012104807",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2016/02/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/02/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "5",
+    "prize": 1.5
+   },
+   {
+    "date": "2015/10/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/30",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/06/21",
+    "venue": "3阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/03",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/14",
+    "venue": "4阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/06",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/02/24",
+  "graded": [],
+  "win_races": []
+ }
+}

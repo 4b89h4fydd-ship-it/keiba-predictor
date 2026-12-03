@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023107037",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "金風特別競走(C1三)",
+    "finish": "1",
+    "prize": 320.0
+   },
+   {
+    "date": "2026/09/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "シャンゼリゼ賞(C1四)",
+    "finish": "1",
+    "prize": 230.0
+   },
+   {
+    "date": "2026/05/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "あおば特別競走(3歳二)",
+    "finish": "2",
+    "prize": 104.0
+   },
+   {
+    "date": "2026/03/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳四 五六(3歳五)",
+    "finish": "1",
+    "prize": 280.0
+   },
+   {
+    "date": "2025/12/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "都市生活共創拠点本格(2歳三)",
+    "finish": "3",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/10/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "絵本のまち板橋賞(2歳)",
+    "finish": "2",
+    "prize": 128.0
+   },
+   {
+    "date": "2025/09/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "2",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/10/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/09/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

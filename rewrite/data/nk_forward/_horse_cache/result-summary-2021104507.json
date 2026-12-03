@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021104507",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2024/08/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "やすす協賛熱いぜ笠松(3歳)",
+    "finish": "4",
+    "prize": 4.5
+   },
+   {
+    "date": "2024/05/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "紅羽まりんお誕生日お(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "姫小菊特別(2歳)",
+    "finish": "4",
+    "prize": 8.2
+   },
+   {
+    "date": "2023/10/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松デビュー馬未勝利(2歳)",
+    "finish": "1",
+    "prize": 60.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/08/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/10/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

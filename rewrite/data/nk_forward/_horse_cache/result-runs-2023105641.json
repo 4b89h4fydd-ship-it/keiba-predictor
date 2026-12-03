@@ -1,0 +1,115 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023105641",
+ "as_of": "2026-12-04",
+ "value": [
+  {
+   "date": "2026-11-06",
+   "track": "園田",
+   "raceNumber": 8,
+   "raceId": "202650110608",
+   "title": "C2一",
+   "surface": "ダート",
+   "distance": 1870,
+   "timeSeconds": 125.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-15",
+   "track": "園田",
+   "raceNumber": 9,
+   "raceId": "202650101509",
+   "title": "C2一",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-23",
+   "track": "園田",
+   "raceNumber": 7,
+   "raceId": "202650092307",
+   "title": "オダウエダ☆来場記念(C2)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-29",
+   "track": "新潟",
+   "raceNumber": 5,
+   "raceId": "202604030305",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 2200,
+   "timeSeconds": 140.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-15",
+   "track": "中京",
+   "raceNumber": 5,
+   "raceId": "202607020705",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 116.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-20",
+   "track": "阪神",
+   "raceNumber": 3,
+   "raceId": "202609030503",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 115.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-28",
+   "track": "中京",
+   "raceNumber": 2,
+   "raceId": "202607010502",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 119.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-17",
+   "track": "京都",
+   "raceNumber": 3,
+   "raceId": "202608010603",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1900,
+   "timeSeconds": 124.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-11",
+   "track": "京都",
+   "raceNumber": 2,
+   "raceId": "202608010402",
+   "title": "3歳新馬",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 117.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

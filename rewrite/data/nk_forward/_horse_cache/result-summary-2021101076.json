@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021101076",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2024/05/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登半島地震復興支援(3歳)",
+    "finish": "5",
+    "prize": 4.8
+   },
+   {
+    "date": "2024/04/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 2",
+    "finish": "5",
+    "prize": 4.8
+   },
+   {
+    "date": "2024/03/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬ならポイント(3歳)",
+    "finish": "1",
+    "prize": 41.0
+   },
+   {
+    "date": "2023/12/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳4",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2023/11/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳4",
+    "finish": "4",
+    "prize": 6.6
+   },
+   {
+    "date": "2023/10/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳3",
+    "finish": "1",
+    "prize": 55.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2024/05/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/03/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/12/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

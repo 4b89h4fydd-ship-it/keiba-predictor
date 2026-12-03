@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2022100134",
+ "as_of": "2026-12-04",
+ "value": [
+  {
+   "date": "2026-03-11",
+   "track": "高知",
+   "raceNumber": 1,
+   "raceId": "202654031101",
+   "title": "C3ー9",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 110.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-19",
+   "track": "京都",
+   "raceNumber": 7,
+   "raceId": "202508030707",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 73.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-09-13",
+   "track": "阪神",
+   "raceNumber": 12,
+   "raceId": "202509040312",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 120.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-08-31",
+   "track": "中京",
+   "raceNumber": 4,
+   "raceId": "202507040404",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 89.2,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

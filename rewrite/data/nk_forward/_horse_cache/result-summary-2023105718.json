@@ -1,0 +1,188 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105718",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "冬桜舞う神川町賞(C1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ルドベキア特別(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "入道雲特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/07",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "花氷特別(3歳)",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/07/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "仏法僧賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "サマーライジングオー(OP)(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳 未格付",
+    "finish": "4",
+    "prize": 27.0
+   },
+   {
+    "date": "2026/06/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ヴィントシュトース賞(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(3歳)",
+    "finish": "2",
+    "prize": 72.0
+   },
+   {
+    "date": "2026/05/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アウラー賞(3歳)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "涙も花束にして賞(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2026/01/07",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若水特別(3歳)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2025/12/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若鷹特別(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナイキアディライト・(2歳)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新風特別(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "1",
+    "prize": 240.0
+   },
+   {
+    "date": "2025/05/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "4",
+    "prize": 63.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/09/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/07/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

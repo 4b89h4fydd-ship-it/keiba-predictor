@@ -1,0 +1,1409 @@
+{
+ "date": "2026-12-04",
+ "material": "pace forecast",
+ "venue": "園田",
+ "races": {
+  "202650120401": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "start": [
+     [
+      7,
+      3,
+      6,
+      2,
+      1
+     ],
+     [
+      4,
+      10
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      9
+     ]
+    ],
+    "c3": [
+     [
+      7,
+      2,
+      4,
+      10,
+      1
+     ],
+     [
+      3,
+      8,
+      5
+     ],
+     [
+      9,
+      6
+     ]
+    ],
+    "c4": [
+     [
+      7,
+      2,
+      10,
+      1
+     ],
+     [
+      3,
+      4,
+      8,
+      5
+     ],
+     [
+      9,
+      6
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "ベーディーナ",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "2": {
+     "name": "チョウハクタカ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "3": {
+     "name": "サンライズアトム",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "4": {
+     "name": "テイケイヴィーノ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "5": {
+     "name": "ワキノフラッシュ",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "6": {
+     "name": "ワンダーエトワール",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "7": {
+     "name": "ラロワイヤル",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "8": {
+     "name": "ピロコギガマックス",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "9": {
+     "name": "フロストシティ",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "10": {
+     "name": "シマノダイヤモンド",
+     "stretch": null,
+     "style_class": "差し"
+    }
+   }
+  },
+  "202650120402": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "start": [
+     [
+      1,
+      3,
+      2,
+      5
+     ],
+     [
+      4
+     ]
+    ],
+    "c3": [
+     [
+      2,
+      1,
+      4,
+      3
+     ],
+     [
+      5
+     ]
+    ],
+    "c4": [
+     [
+      2,
+      1,
+      3
+     ],
+     [
+      5,
+      4
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "ヤシロキャンディ",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "2": {
+     "name": "ダイヤクシン",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "3": {
+     "name": "ゴールドイコロアイ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "4": {
+     "name": "フライトリーダー",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "5": {
+     "name": "アクベンス",
+     "stretch": null,
+     "style_class": "先行"
+    }
+   }
+  },
+  "202650120403": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "start": [
+     [
+      11,
+      8,
+      10,
+      2,
+      7,
+      1
+     ],
+     [
+      3,
+      4,
+      6
+     ],
+     [
+      5,
+      9
+     ]
+    ],
+    "c3": [
+     [
+      11,
+      10,
+      7,
+      4,
+      5,
+      9
+     ],
+     [
+      8,
+      2,
+      1,
+      6
+     ],
+     [
+      3
+     ]
+    ],
+    "c4": [
+     [
+      11,
+      10,
+      4,
+      5,
+      9
+     ],
+     [
+      8,
+      7,
+      2,
+      1
+     ],
+     [
+      3,
+      6
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "リュコス",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "2": {
+     "name": "クラインアベニュー",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "3": {
+     "name": "ダランダダーン",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "4": {
+     "name": "ホクザンオーロ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "5": {
+     "name": "マソラ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "6": {
+     "name": "アウローラボルト",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "7": {
+     "name": "ウメスイショウ",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "8": {
+     "name": "サマサマ",
+     "stretch": null,
+     "style_class": "逃げ"
+    },
+    "9": {
+     "name": "オーガ",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "10": {
+     "name": "ワンライトマン",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "11": {
+     "name": "デーモンバローズ",
+     "stretch": null,
+     "style_class": "差し"
+    }
+   }
+  },
+  "202650120404": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "start": [
+     [
+      10,
+      3,
+      5,
+      2,
+      8,
+      7
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      9
+     ],
+     [
+      1
+     ]
+    ],
+    "c3": [
+     [
+      10,
+      3,
+      8,
+      7,
+      1
+     ],
+     [
+      5,
+      9,
+      6,
+      4
+     ],
+     [
+      2
+     ]
+    ],
+    "c4": [
+     [
+      10,
+      3,
+      8,
+      7,
+      1
+     ],
+     [
+      5,
+      6,
+      9,
+      4
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "ワンダーアウメント",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "2": {
+     "name": "サティンボディス",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "3": {
+     "name": "シバノストムキット",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "4": {
+     "name": "アウトサイドベット",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "5": {
+     "name": "アビル",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "6": {
+     "name": "アネモスエルピーダ",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "7": {
+     "name": "レディアエラ",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "8": {
+     "name": "アカキチノイレブン",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "9": {
+     "name": "ケンシロウニセイ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "10": {
+     "name": "メイショウウナバラ",
+     "stretch": null,
+     "style_class": "差し"
+    }
+   }
+  },
+  "202650120405": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "start": [
+     [
+      6,
+      4,
+      12,
+      2,
+      7,
+      10
+     ],
+     [
+      1,
+      9,
+      3
+     ],
+     [
+      8,
+      11,
+      5
+     ]
+    ],
+    "c3": [
+     [
+      4,
+      6,
+      1,
+      9,
+      7,
+      10
+     ],
+     [
+      8,
+      2,
+      5
+     ],
+     [
+      11,
+      3
+     ],
+     [
+      12
+     ]
+    ],
+    "c4": [
+     [
+      4,
+      6,
+      9,
+      7,
+      10
+     ],
+     [
+      1,
+      2,
+      5
+     ],
+     [
+      8,
+      11,
+      3
+     ],
+     [
+      12
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "アコーダンス",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "2": {
+     "name": "ハイライフ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "3": {
+     "name": "ヒーローエフエー",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "4": {
+     "name": "メイショウロンド",
+     "stretch": null,
+     "style_class": "逃げ"
+    },
+    "5": {
+     "name": "ラブリーローラー",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "6": {
+     "name": "プリュスエクラ",
+     "stretch": null,
+     "style_class": "逃げ"
+    },
+    "7": {
+     "name": "メイショウコウラン",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "8": {
+     "name": "エイシンジコクテン",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "9": {
+     "name": "ナムラデュラン",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "10": {
+     "name": "サンライズプライド",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "11": {
+     "name": "テイケイアンジェ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "12": {
+     "name": "ファルコンエース",
+     "stretch": null,
+     "style_class": "追込"
+    }
+   }
+  },
+  "202650120406": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "start": [
+     [
+      4,
+      3,
+      9,
+      2,
+      5
+     ],
+     [
+      12,
+      8,
+      10
+     ],
+     [
+      1,
+      6,
+      7
+     ],
+     [
+      11
+     ]
+    ],
+    "c3": [
+     [
+      7,
+      4,
+      11,
+      5
+     ],
+     [
+      1,
+      3,
+      9
+     ],
+     [
+      12,
+      6
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      8
+     ]
+    ],
+    "c4": [
+     [
+      7,
+      4,
+      11,
+      5
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      12,
+      3
+     ],
+     [
+      10,
+      6
+     ],
+     [
+      2,
+      8
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "ルクスアンジュ",
+     "stretch": null,
+     "style_class": "逃げ"
+    },
+    "2": {
+     "name": "ホワイトフレイムス",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "3": {
+     "name": "アースジュエル",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "4": {
+     "name": "モアベター",
+     "stretch": null,
+     "style_class": "逃げ"
+    },
+    "5": {
+     "name": "ヨキカナ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "6": {
+     "name": "ラベンサラ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "7": {
+     "name": "ルナフィオーレ",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "8": {
+     "name": "エイラク",
+     "stretch": null,
+     "style_class": "逃げ"
+    },
+    "9": {
+     "name": "ペンペングサ",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "10": {
+     "name": "グッデイ",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "11": {
+     "name": "エコロデュラン",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "12": {
+     "name": "アセンディア",
+     "stretch": null,
+     "style_class": "先行"
+    }
+   }
+  },
+  "202650120407": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "start": [
+     [
+      6,
+      4,
+      9,
+      7,
+      5
+     ],
+     [
+      8,
+      3,
+      2
+     ],
+     [
+      1
+     ]
+    ],
+    "c3": [
+     [
+      6,
+      1,
+      3,
+      4,
+      2,
+      5
+     ],
+     [
+      8,
+      9,
+      7
+     ]
+    ],
+    "c4": [
+     [
+      6,
+      1,
+      4,
+      3,
+      5
+     ],
+     [
+      8,
+      2,
+      7
+     ],
+     [
+      9
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "マキシマムレーヴ",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "2": {
+     "name": "シナモンショコラ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "3": {
+     "name": "テンクウワールド",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "4": {
+     "name": "クールブレーブ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "5": {
+     "name": "フィーユチャン",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "6": {
+     "name": "ニネンエフグミ",
+     "stretch": null,
+     "style_class": "逃げ"
+    },
+    "7": {
+     "name": "キャノンボール",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "8": {
+     "name": "クオンタムゲート",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "9": {
+     "name": "ママトモ",
+     "stretch": null,
+     "style_class": "差し"
+    }
+   }
+  },
+  "202650120408": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "start": [
+     [
+      1,
+      3,
+      4,
+      2
+     ],
+     [
+      7,
+      5,
+      9,
+      10
+     ],
+     [
+      6
+     ],
+     [
+      8
+     ]
+    ],
+    "c3": [
+     [
+      1,
+      7,
+      6,
+      3,
+      2
+     ],
+     [
+      8
+     ],
+     [
+      4
+     ],
+     [
+      9
+     ],
+     [
+      5
+     ],
+     [
+      10
+     ]
+    ],
+    "c4": [
+     [
+      1,
+      7,
+      3,
+      2
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      4
+     ],
+     [
+      9
+     ],
+     [
+      5
+     ],
+     [
+      10
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "エイシンミスリル",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "2": {
+     "name": "キタノセレナード",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "3": {
+     "name": "リフラ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "4": {
+     "name": "ブライトキングダム",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "5": {
+     "name": "ラプスドール",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "6": {
+     "name": "アドフランマム",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "7": {
+     "name": "ベスポジ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "8": {
+     "name": "コスモサンビタリア",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "9": {
+     "name": "キヨタリート",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "10": {
+     "name": "ヴィオマージュ",
+     "stretch": null,
+     "style_class": "追込"
+    }
+   }
+  },
+  "202650120409": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "start": [
+     [
+      5,
+      2,
+      6,
+      7
+     ],
+     [
+      9,
+      3,
+      1
+     ],
+     [
+      8
+     ],
+     [
+      4
+     ]
+    ],
+    "c3": [
+     [
+      9,
+      3,
+      4,
+      1,
+      6
+     ],
+     [
+      5,
+      8,
+      7
+     ],
+     [
+      2
+     ]
+    ],
+    "c4": [
+     [
+      9,
+      4,
+      1
+     ],
+     [
+      5,
+      3,
+      6,
+      7
+     ],
+     [
+      2,
+      8
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "グローバルサウス",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "2": {
+     "name": "カフジミモレット",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "3": {
+     "name": "ブリリアドロ",
+     "stretch": null,
+     "style_class": "逃げ"
+    },
+    "4": {
+     "name": "ワンダーブレス",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "5": {
+     "name": "マカホウ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "6": {
+     "name": "ディープカインズ",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "7": {
+     "name": "ウイングラドナス",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "8": {
+     "name": "シンショク",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "9": {
+     "name": "エイシンキーンラン",
+     "stretch": null,
+     "style_class": "逃げ"
+    }
+   }
+  },
+  "202650120410": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "start": [
+     [
+      5,
+      8,
+      7,
+      6,
+      10,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      3
+     ],
+     [
+      9
+     ]
+    ],
+    "c3": [
+     [
+      1,
+      2,
+      8,
+      6,
+      10
+     ],
+     [
+      5,
+      3,
+      7
+     ],
+     [
+      9
+     ],
+     [
+      4
+     ]
+    ],
+    "c4": [
+     [
+      2,
+      8,
+      6,
+      10
+     ],
+     [
+      5,
+      1,
+      3,
+      7
+     ],
+     [
+      9
+     ],
+     [
+      4
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "イマジンレノン",
+     "stretch": null,
+     "style_class": "逃げ"
+    },
+    "2": {
+     "name": "ヤマタケボニータ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "3": {
+     "name": "ダンジョンヒーロー",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "4": {
+     "name": "シタベッド",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "5": {
+     "name": "アティラン",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "6": {
+     "name": "トゥレネヴェリテ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "7": {
+     "name": "アイファーキャップ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "8": {
+     "name": "ボンヌーヴェル",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "9": {
+     "name": "オキョンピー",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "10": {
+     "name": "インオービット",
+     "stretch": null,
+     "style_class": "追込"
+    }
+   }
+  },
+  "202650120411": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "start": [
+     [
+      3,
+      2,
+      10,
+      4,
+      5,
+      9,
+      1
+     ],
+     [
+      11,
+      12,
+      8
+     ],
+     [
+      6
+     ],
+     [
+      7
+     ]
+    ],
+    "c3": [
+     [
+      11,
+      7,
+      2,
+      10,
+      12,
+      1
+     ],
+     [
+      3,
+      5,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      4
+     ]
+    ],
+    "c4": [
+     [
+      11,
+      7,
+      2,
+      10,
+      12,
+      1
+     ],
+     [
+      3,
+      5,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      4
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "ブリスタイム",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "2": {
+     "name": "アンノドミニ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "3": {
+     "name": "ミルトプライム",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "4": {
+     "name": "ニシノタンギー",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "5": {
+     "name": "キングレジェンド",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "6": {
+     "name": "ライトニングブルー",
+     "stretch": null,
+     "style_class": "逃げ"
+    },
+    "7": {
+     "name": "オーケン",
+     "stretch": null,
+     "style_class": "逃げ"
+    },
+    "8": {
+     "name": "ワールドシリーズ",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "9": {
+     "name": "ブーヤカ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "10": {
+     "name": "シアージスト",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "11": {
+     "name": "エイシンリガーズ",
+     "stretch": null,
+     "style_class": "先行"
+    },
+    "12": {
+     "name": "フレッシュラン",
+     "stretch": null,
+     "style_class": "差し"
+    }
+   }
+  },
+  "202650120412": {
+   "pace_ai": "H",
+   "positions_groups": {
+    "start": [
+     [
+      1,
+      5,
+      9,
+      4,
+      3
+     ],
+     [
+      10,
+      12,
+      6,
+      7
+     ],
+     [
+      2
+     ],
+     [
+      8
+     ],
+     [
+      11
+     ]
+    ],
+    "c3": [
+     [
+      1,
+      2,
+      8,
+      6,
+      4,
+      7
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      12
+     ],
+     [
+      9
+     ],
+     [
+      10
+     ],
+     [
+      11
+     ]
+    ],
+    "c4": [
+     [
+      1,
+      8,
+      6,
+      4,
+      7
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      5
+     ],
+     [
+      12,
+      9
+     ],
+     [
+      10
+     ],
+     [
+      11
+     ]
+    ]
+   },
+   "horses_extra": {
+    "1": {
+     "name": "カワキタホクレア",
+     "stretch": null,
+     "style_class": "逃げ"
+    },
+    "2": {
+     "name": "パズー",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "3": {
+     "name": "ナムラオリビア",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "4": {
+     "name": "トンボ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "5": {
+     "name": "アースインハマー",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "6": {
+     "name": "モイル",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "7": {
+     "name": "ヴォラヴィア",
+     "stretch": null,
+     "style_class": "追込"
+    },
+    "8": {
+     "name": "シャオシンユン",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "9": {
+     "name": "ドンデンガエシ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "10": {
+     "name": "ゼウスシルエット",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "11": {
+     "name": "ヴォメロ",
+     "stretch": null,
+     "style_class": "差し"
+    },
+    "12": {
+     "name": "メリッササンライズ",
+     "stretch": null,
+     "style_class": "差し"
+    }
+   }
+  }
+ }
+}

@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2022106482",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-04",
  "value": {
   "races": [
+   {
+    "date": "2026/12/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C級未勝利",
+    "finish": "1",
+    "prize": 40.0
+   },
    {
     "date": "2026/11/18",
     "venue": "笠松",
@@ -150,10 +158,15 @@
    }
   ],
   "jra_wins": 0,
-  "nar_wins": 0,
+  "nar_wins": 1,
   "ovs_wins": 0,
-  "last_date": "2026/11/18",
+  "last_date": "2026/12/02",
   "graded": [],
-  "win_races": []
+  "win_races": [
+   {
+    "date": "2026/12/02",
+    "circuit": "NAR"
+   }
+  ]
  }
 }

@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104084",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2025/04/27",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2一組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/14",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2一組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2一組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/17",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2一組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C2二組",
+    "finish": "4",
+    "prize": 7.8
+   },
+   {
+    "date": "2024/10/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/04/27",
+  "graded": [],
+  "win_races": []
+ }
+}

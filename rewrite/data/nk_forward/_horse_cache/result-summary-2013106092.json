@@ -1,0 +1,120 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013106092",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2016/08/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "盛夏特別競走(C1)",
+    "finish": "3",
+    "prize": 57.5
+   },
+   {
+    "date": "2016/06/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "優駿スプリント競走(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "優駿スプリントトライ(OP)(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "オープス中郷賞競走(3歳)",
+    "finish": "4",
+    "prize": 36.0
+   },
+   {
+    "date": "2016/04/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ひなげし特別競走(3歳)",
+    "finish": "3",
+    "prize": 60.0
+   },
+   {
+    "date": "2016/01/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ゆきやなぎ特別競走(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "白鳥特別競走(2歳)",
+    "finish": "2",
+    "prize": 91.0
+   },
+   {
+    "date": "2015/11/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ひばり特別競走(2歳)",
+    "finish": "2",
+    "prize": 91.0
+   },
+   {
+    "date": "2015/10/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サンライズカップ〔H(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サンライズカップ〔H(重賞)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "カネヒキリ賞(OP)(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2015/07/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "1",
+    "prize": 150.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2016/08/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/08/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/07/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

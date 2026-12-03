@@ -1,0 +1,149 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021100350",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2025/07/12",
+    "venue": "2福島5",
+    "circuit": "JRA",
+    "race_name": "会津S(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/19",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "若潮S(3勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/24",
+    "venue": "6京都8",
+    "circuit": "JRA",
+    "race_name": "清水S(3勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/20",
+    "venue": "5京都6",
+    "circuit": "JRA",
+    "race_name": "キセキC(3勝クラス)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/15",
+    "venue": "3中京4",
+    "circuit": "JRA",
+    "race_name": "納屋橋S(3勝クラス)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/05",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "NHKマイルC(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/13",
+    "venue": "2阪神7",
+    "circuit": "JRA",
+    "race_name": "アーリントンC(GIII)",
+    "finish": "2",
+    "prize": 1616.2
+   },
+   {
+    "date": "2024/03/23",
+    "venue": "3中山1",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "2",
+    "prize": 310.0
+   },
+   {
+    "date": "2024/01/27",
+    "venue": "2京都1",
+    "circuit": "JRA",
+    "race_name": "白梅賞(1勝クラス)",
+    "finish": "4",
+    "prize": 160.0
+   },
+   {
+    "date": "2024/01/06",
+    "venue": "1中山1",
+    "circuit": "JRA",
+    "race_name": "ジュニアC(L)",
+    "finish": "4",
+    "prize": 300.0
+   },
+   {
+    "date": "2023/12/17",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2023/12/03",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2023/11/18",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/13",
+    "venue": "2札幌2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 140.0
+   },
+   {
+    "date": "2023/08/05",
+    "venue": "1札幌5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/07/12",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "アーリントンC",
+    "grade": "G3",
+    "prize": 1616.2,
+    "date": "2024/04/13",
+    "race_name": "アーリントンC(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2023/12/17",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

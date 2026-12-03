@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017102064",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2020/11/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四 五",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/09",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "5",
+    "prize": 17.0
+   },
+   {
+    "date": "2019/09/13",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "2",
+    "prize": 94.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/11/24",
+  "graded": [],
+  "win_races": []
+ }
+}

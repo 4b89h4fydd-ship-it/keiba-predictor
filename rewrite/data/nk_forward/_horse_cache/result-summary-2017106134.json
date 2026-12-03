@@ -1,0 +1,127 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017106134",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3三",
+    "finish": "2",
+    "prize": 20.0
+   },
+   {
+    "date": "2022/03/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "3",
+    "prize": 12.5
+   },
+   {
+    "date": "2022/02/15",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C3五",
+    "finish": "3",
+    "prize": 12.5
+   },
+   {
+    "date": "2021/10/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2021/09/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3三",
+    "finish": "2",
+    "prize": 20.0
+   },
+   {
+    "date": "2021/08/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3三",
+    "finish": "2",
+    "prize": 20.0
+   },
+   {
+    "date": "2021/05/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3三",
+    "finish": "2",
+    "prize": 20.0
+   },
+   {
+    "date": "2021/05/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/06",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C3二",
+    "finish": "3",
+    "prize": 12.5
+   },
+   {
+    "date": "2020/11/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2020/06/27",
+    "venue": "3阪神7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/04/12",
+  "graded": [],
+  "win_races": []
+ }
+}

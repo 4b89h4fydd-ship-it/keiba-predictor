@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019104472",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2022/07/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "さがけいば無料ネット(3歳)",
+    "finish": "1",
+    "prize": 37.0
+   },
+   {
+    "date": "2022/06/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フォーチュネイトあじ(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/31",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "桂浜盃(3歳)",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2022/03/12",
+    "venue": "2中京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "マーチフラワー賞(3歳)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/30",
+    "venue": "1中京10",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/07/31",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/07/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

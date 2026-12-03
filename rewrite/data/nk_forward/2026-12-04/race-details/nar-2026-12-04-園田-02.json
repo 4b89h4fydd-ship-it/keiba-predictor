@@ -1,0 +1,101 @@
+{
+ "summary": {
+  "race_id": "nar-2026-12-04-園田-02",
+  "id": "nar-2026-12-04-園田-02",
+  "date": "2026-12-04",
+  "circuit": "地方",
+  "track": "園田",
+  "race_no": 2,
+  "raceNumber": 2,
+  "title": "NewBeginni",
+  "start_time": "11:10",
+  "startTime": "11:10",
+  "distance": 820,
+  "surface": "ダート",
+  "condition": "−",
+  "weather": null
+ },
+ "detail": {
+  "id": "nar-2026-12-04-園田-02",
+  "date": "2026-12-04",
+  "circuit": "地方",
+  "track": "園田",
+  "raceNumber": 2,
+  "title": "NewBeginni",
+  "distance": 820,
+  "surface": "ダート",
+  "condition": "−",
+  "weather": null,
+  "startTime": "11:10",
+  "horses": [
+   {
+    "horseNumber": 1,
+    "frameNumber": 1,
+    "name": "ヤシロキャンディ",
+    "id": "2024108194",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "下原理",
+    "carriedWeight": 55.0,
+    "trainer": null,
+    "recentRaces": [],
+    "allPastRuns": []
+   },
+   {
+    "horseNumber": 2,
+    "frameNumber": 2,
+    "name": "ダイヤクシン",
+    "id": "2024101738",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "田野豊三",
+    "carriedWeight": 56.0,
+    "trainer": null,
+    "recentRaces": [],
+    "allPastRuns": []
+   },
+   {
+    "horseNumber": 3,
+    "frameNumber": 3,
+    "name": "ゴールドイコロアイ",
+    "id": "2024105139",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "吉村智洋",
+    "carriedWeight": 55.0,
+    "trainer": null,
+    "recentRaces": [],
+    "allPastRuns": []
+   },
+   {
+    "horseNumber": 4,
+    "frameNumber": 4,
+    "name": "フライトリーダー",
+    "id": "2024106773",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "小牧太",
+    "carriedWeight": 55.0,
+    "trainer": null,
+    "recentRaces": [],
+    "allPastRuns": []
+   },
+   {
+    "horseNumber": 5,
+    "frameNumber": 5,
+    "name": "アクベンス",
+    "id": "2024107252",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "山本咲希",
+    "carriedWeight": 56.0,
+    "trainer": null,
+    "recentRaces": [],
+    "allPastRuns": []
+   }
+  ],
+  "source": "netkeiba_direct_collect (db.netkeiba result pages)",
+  "netkeibaRaceId": "202650120402"
+ },
+ "debutHorses": []
+}

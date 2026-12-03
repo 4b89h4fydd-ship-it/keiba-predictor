@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020106225",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2023/07/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー9組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー9組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー8組",
+    "finish": "4",
+    "prize": 4.8
+   },
+   {
+    "date": "2023/05/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー10組",
+    "finish": "4",
+    "prize": 4.8
+   },
+   {
+    "date": "2023/05/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "5",
+    "prize": 3.2
+   },
+   {
+    "date": "2023/04/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2023/03/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー8組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/05",
+    "venue": "1小倉8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/15",
+    "venue": "1小倉2",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "18",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/07/01",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106186",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2023/02/12",
+    "venue": "2小倉2",
+    "circuit": "JRA",
+    "race_name": "北九州短距離S(OP)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/19",
+    "venue": "3福島5",
+    "circuit": "JRA",
+    "race_name": "みちのくS(3勝クラス)",
+    "finish": "1",
+    "prize": 1873.6
+   },
+   {
+    "date": "2022/09/24",
+    "venue": "5中京6",
+    "circuit": "JRA",
+    "race_name": "豊明S(3勝クラス)",
+    "finish": "5",
+    "prize": 184.0
+   },
+   {
+    "date": "2022/07/23",
+    "venue": "1札幌1",
+    "circuit": "JRA",
+    "race_name": "しらかばS(3勝クラス)",
+    "finish": "2",
+    "prize": 749.0
+   },
+   {
+    "date": "2022/06/18",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "STV杯(2勝クラス)",
+    "finish": "1",
+    "prize": 1538.0
+   },
+   {
+    "date": "2022/02/27",
+    "venue": "1阪神6",
+    "circuit": "JRA",
+    "race_name": "マーガレットS(L)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/15",
+    "venue": "1中京5",
+    "circuit": "JRA",
+    "race_name": "紅梅S(L)",
+    "finish": "2",
+    "prize": 806.2
+   },
+   {
+    "date": "2021/12/12",
+    "venue": "6阪神4",
+    "circuit": "JRA",
+    "race_name": "阪神ジュベナイルF(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/09",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "りんどう賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1031.0
+   },
+   {
+    "date": "2021/09/04",
+    "venue": "4小倉7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/02/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/11/19",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/06/18",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/10/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/09/04",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

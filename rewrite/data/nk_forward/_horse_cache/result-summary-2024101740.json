@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024101740",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利一",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/05",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利一",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2026/10/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/09/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/09/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳一",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳特別",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/07/30",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ステップアップ202(2歳)",
+    "finish": "2",
+    "prize": 76.0
+   },
+   {
+    "date": "2026/06/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "NewBeginni(初出)",
+    "finish": "5",
+    "prize": 35.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/19",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018104300",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2022/09/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "シャンゼリゼ賞(C1三)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2022/08/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マンハッタン賞(C1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "バックス・フィズ賞(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2022/06/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ウマきゅん賞(C1)",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2022/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1五 六七(C1六)",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2022/05/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "バレンシア賞(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ネバダ賞(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2022/04/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ビアーグルト賞(C1八)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "グラッド・アイ賞(C1)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2022/03/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1八 九",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1七 八",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1六 七",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "キャロル賞(C111)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/12/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2一 二三(C2二)",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2021/11/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "がけっぷちリゾート賞(C2)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2二 三",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2一 二三(C2二)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 475万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 200万",
+    "finish": "1",
+    "prize": 210.0
+   },
+   {
+    "date": "2021/03/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 185万",
+    "finish": "3",
+    "prize": 55.0
+   },
+   {
+    "date": "2021/03/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 135万",
+    "finish": "5",
+    "prize": 22.0
+   },
+   {
+    "date": "2021/02/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 75万円",
+    "finish": "4",
+    "prize": 33.0
+   },
+   {
+    "date": "2021/01/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 95万円",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "3",
+    "prize": 72.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2022/09/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/07/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/04/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

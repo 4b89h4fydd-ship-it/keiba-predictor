@@ -1,0 +1,152 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103995",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "名光坂賞競走(B3)",
+    "finish": "4",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/10/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "銀杏坂賞競走(B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "花野特別競走(C1C2)",
+    "finish": "1",
+    "prize": 320.0
+   },
+   {
+    "date": "2026/08/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1五 六",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "夏椿特別競走(3歳)",
+    "finish": "3",
+    "prize": 55.0
+   },
+   {
+    "date": "2026/06/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2026/05/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 選抜牝馬",
+    "finish": "4",
+    "prize": 27.0
+   },
+   {
+    "date": "2026/05/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "’26桃花賞(OP)(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京2歳優駿牝馬競走(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "カナリア特別競走(2歳)",
+    "finish": "5",
+    "prize": 48.0
+   },
+   {
+    "date": "2025/11/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "スターレット賞(2歳)",
+    "finish": "5",
+    "prize": 32.0
+   },
+   {
+    "date": "2025/10/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "あだワンCMグランプ(2歳)",
+    "finish": "1",
+    "prize": 320.0
+   },
+   {
+    "date": "2025/07/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳一 二",
+    "finish": "2",
+    "prize": 128.0
+   },
+   {
+    "date": "2025/07/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳一 二",
+    "finish": "3",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/05/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "5",
+    "prize": 45.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/10/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

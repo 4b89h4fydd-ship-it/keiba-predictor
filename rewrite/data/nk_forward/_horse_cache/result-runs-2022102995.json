@@ -1,0 +1,163 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2022102995",
+ "as_of": "2026-12-04",
+ "value": [
+  {
+   "date": "2026-11-06",
+   "track": "園田",
+   "raceNumber": 7,
+   "raceId": "202650110607",
+   "title": "A2B1",
+   "surface": "ダート",
+   "distance": 1230,
+   "timeSeconds": 81.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-14",
+   "track": "園田",
+   "raceNumber": 10,
+   "raceId": "202650101410",
+   "title": "A2",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-30",
+   "track": "新潟",
+   "raceNumber": 9,
+   "raceId": "202604030409",
+   "title": "閃光特別(2勝クラス)",
+   "surface": "芝",
+   "distance": 1000,
+   "timeSeconds": 57.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-11",
+   "track": "函館",
+   "raceNumber": 10,
+   "raceId": "202602010910",
+   "title": "HTB杯(2勝クラス)",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 70.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-26",
+   "track": "東京",
+   "raceNumber": 12,
+   "raceId": "202605020212",
+   "title": "4歳以上2勝クラス",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 86.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-12",
+   "track": "福島",
+   "raceNumber": 10,
+   "raceId": "202603010210",
+   "title": "喜多方特別(2勝クラス)",
+   "surface": "ダート",
+   "distance": 1150,
+   "timeSeconds": 71.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-31",
+   "track": "小倉",
+   "raceNumber": 9,
+   "raceId": "202610010309",
+   "title": "有田特別(2勝クラス)",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 59.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-18",
+   "track": "京都",
+   "raceNumber": 9,
+   "raceId": "202508030609",
+   "title": "3歳以上2勝クラス",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 85.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-09-27",
+   "track": "中山",
+   "raceNumber": 12,
+   "raceId": "202506040812",
+   "title": "3歳以上2勝クラス",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 71.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-07-06",
+   "track": "福島",
+   "raceNumber": 9,
+   "raceId": "202503020409",
+   "title": "さくらんぼ特別(2勝クラス)",
+   "surface": "ダート",
+   "distance": 1150,
+   "timeSeconds": 82.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-03-16",
+   "track": "中京",
+   "raceNumber": 10,
+   "raceId": "202507020210",
+   "title": "昇竜S(OP)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 84.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2024-12-01",
+   "track": "中山",
+   "raceNumber": 6,
+   "raceId": "202406050206",
+   "title": "2歳1勝クラス",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 71.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2024-09-22",
+   "track": "中山",
+   "raceNumber": 4,
+   "raceId": "202406040704",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 73.4,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

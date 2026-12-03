@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018106842",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2021/09/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2021/08/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳三 四",
+    "finish": "4",
+    "prize": 21.0
+   },
+   {
+    "date": "2021/06/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五 六",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2020/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 265万",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳五",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2020/10/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アマリネデビュー(2歳)",
+    "finish": "4",
+    "prize": 40.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2021/09/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/10/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

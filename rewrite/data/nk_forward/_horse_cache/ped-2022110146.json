@@ -1,0 +1,23 @@
+{
+ "kind": "ped",
+ "horse_id": "2022110146",
+ "as_of": "2026-12-04",
+ "value": {
+  "sire": "Spun To Run",
+  "sireSire": "ハードスパン",
+  "sireSireSire": "Danzig",
+  "sireSireDam": "Turkish Tryst",
+  "sireDam": "Yawkey Way",
+  "sireDamSire": "Grand Slam",
+  "sireDamDam": "Is Kylie Good",
+  "dam": "Malibu Mudslide",
+  "damSire": "Malibu Moon",
+  "damSireSire": "A.P. Indy",
+  "damSireDam": "Macoumba",
+  "damDam": "Cat Minstrel",
+  "damDamSire": "Storm Cat",
+  "damDamDam": "Colonial Minstrel",
+  "dam_id": "000a01ff79",
+  "sire_id": "000a014e70"
+ }
+}

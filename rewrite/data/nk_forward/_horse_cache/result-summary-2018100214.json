@@ -1,0 +1,192 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018100214",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2023/03/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "アルメリア特別(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C15",
+    "finish": "4",
+    "prize": 4.4
+   },
+   {
+    "date": "2022/11/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C17",
+    "finish": "4",
+    "prize": 4.4
+   },
+   {
+    "date": "2022/11/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "日高軽種馬農業協同組(C1)",
+    "finish": "4",
+    "prize": 4.4
+   },
+   {
+    "date": "2022/11/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C17",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "命名馬重賞制覇祈願記(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C27",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2022/08/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "耕輔&由紀恵結婚55(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C28",
+    "finish": "3",
+    "prize": 5.6
+   },
+   {
+    "date": "2022/07/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ひまわり賞(C2以下)",
+    "finish": "2",
+    "prize": 11.5
+   },
+   {
+    "date": "2022/06/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "たくみとやすは結婚記(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ガーネット賞(C2以下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C211",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2022/05/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "白河ネエサン生誕記念(C2)",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2022/05/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "祭りなら!俺の中にあ(C2)",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2022/04/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "第2回板橋競馬倶楽部(C2)",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2022/03/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C212",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2022/03/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "くれえいぞうあやちゃ(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ミーアキャット賞(C3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "クリフハンガー賞(C3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "弁才天賞(C3)",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2023/03/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/09/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/05/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

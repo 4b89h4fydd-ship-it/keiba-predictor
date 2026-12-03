@@ -1,0 +1,184 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106532",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JBCデーはSPAT(C3)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2026/10/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2026/09/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "Aiba札幌駅前8周(C3)",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2026/09/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "新冠町軽種馬生産振興(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JAさっぽろとれのさ(C3)",
+    "finish": "3",
+    "prize": 11.6
+   },
+   {
+    "date": "2026/08/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヒマワリ特別(C3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アポイ岳世界ジオパー(C3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町水道協会特別(C3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "バターが切れTENズ(C3)",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2026/05/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(C3)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "カーネーション特別(C3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/05",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ネクストスター北日本(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道2歳スプリント(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走ウィナ(OP)(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走ターフ(OP)(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "栄冠賞〔H2〕(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2025/05/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "3",
+    "prize": 63.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/05/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

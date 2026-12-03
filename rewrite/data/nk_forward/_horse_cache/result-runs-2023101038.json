@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023101038",
+ "as_of": "2026-12-04",
+ "value": [
+  {
+   "date": "2026-11-19",
+   "track": "笠松",
+   "raceNumber": 4,
+   "raceId": "202647111904",
+   "title": "C9組",
+   "surface": "ダート",
+   "distance": 1580,
+   "timeSeconds": 109.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-05",
+   "track": "笠松",
+   "raceNumber": 11,
+   "raceId": "202647110511",
+   "title": "ヤマモミジ特別(C)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 91.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-23",
+   "track": "笠松",
+   "raceNumber": 8,
+   "raceId": "202647102308",
+   "title": "C11組",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 89.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-06",
+   "track": "笠松",
+   "raceNumber": 4,
+   "raceId": "202647100604",
+   "title": "令和8年熊本地震被災(C)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-16",
+   "track": "名古屋",
+   "raceNumber": 10,
+   "raceId": "202648091610",
+   "title": "名古屋チャレンジカッ(3歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 98.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-31",
+   "track": "京都",
+   "raceNumber": 2,
+   "raceId": "202608031202",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

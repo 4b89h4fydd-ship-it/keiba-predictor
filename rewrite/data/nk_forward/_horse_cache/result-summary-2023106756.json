@@ -1,0 +1,127 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106756",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松けいば重賞開催日(C)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "だいちゃん4歳おめで(C)",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2026/10/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "きたさかいおり昨日で(C)",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/10/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C15組",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/09/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "悠大が好きすぎて滅!(3歳)",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/07/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "2",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/07/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ガンバロウ笠松競馬(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳2組",
+    "finish": "4",
+    "prize": 6.7
+   },
+   {
+    "date": "2026/06/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "北の単勝プリンセス熊(3歳)",
+    "finish": "2",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/05/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "第3回レディースリカ(3歳)",
+    "finish": "2",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/05/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/03/21",
+    "venue": "1中京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/01",
+    "venue": "4東京10",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/26",
+    "venue": "4新潟4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "17",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/19",
+  "graded": [],
+  "win_races": []
+ }
+}

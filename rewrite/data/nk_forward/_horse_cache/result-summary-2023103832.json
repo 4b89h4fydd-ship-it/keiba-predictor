@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103832",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/02/03",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "PLAY!オッズパー(B)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳特別",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2025/12/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳特別",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2025/11/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2025/10/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2025/06/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "2",
+    "prize": 84.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/02/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/10/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

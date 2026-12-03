@@ -1,0 +1,88 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100001",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "好きです笠松競馬(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "地方競馬騎手課程募集(3歳)",
+    "finish": "4",
+    "prize": 6.7
+   },
+   {
+    "date": "2026/07/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/06/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "北の単勝プリンセス熊(3歳)",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/05/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳6組",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/04/17",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2026/04/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 45.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/09/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/03",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

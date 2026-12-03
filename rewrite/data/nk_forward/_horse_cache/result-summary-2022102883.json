@@ -1,0 +1,156 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102883",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/01/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ガーネット特選(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "さがけいば×焼肉ウエ(C1)",
+    "finish": "3",
+    "prize": 7.6
+   },
+   {
+    "date": "2025/11/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2025/10/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ロータスクラウン賞(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "九州優駿栄城賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀皐月賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ル・プランタン賞(重賞)",
+    "finish": "5",
+    "prize": 70.0
+   },
+   {
+    "date": "2025/01/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "花吹雪賞(重賞)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2025/01/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀若駒賞(重賞)",
+    "finish": "3",
+    "prize": 80.0
+   },
+   {
+    "date": "2024/12/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "3",
+    "prize": 10.8
+   },
+   {
+    "date": "2024/12/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "3",
+    "prize": 10.8
+   },
+   {
+    "date": "2024/11/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "KYUSHUDREA(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ネクストスター佐賀(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "カペラ賞(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "4",
+    "prize": 7.2
+   },
+   {
+    "date": "2024/08/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ホープフルデビュー2(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/01/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/11/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/01/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

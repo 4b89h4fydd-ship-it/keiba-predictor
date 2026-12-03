@@ -1,0 +1,125 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022101193",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/24",
+    "venue": "4京都8",
+    "circuit": "JRA",
+    "race_name": "カシオペアS(L)",
+    "finish": "2",
+    "prize": 1109.8
+   },
+   {
+    "date": "2026/09/12",
+    "venue": "4阪神3",
+    "circuit": "JRA",
+    "race_name": "チャレンジC(GIII)",
+    "finish": "3",
+    "prize": 1108.0
+   },
+   {
+    "date": "2026/07/19",
+    "venue": "2小倉8",
+    "circuit": "JRA",
+    "race_name": "小倉記念(GIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/24",
+    "venue": "3京都10",
+    "circuit": "JRA",
+    "race_name": "都大路S(L)",
+    "finish": "3",
+    "prize": 704.0
+   },
+   {
+    "date": "2026/03/14",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "難波S(3勝クラス)",
+    "finish": "1",
+    "prize": 1893.8
+   },
+   {
+    "date": "2026/02/14",
+    "venue": "2京都5",
+    "circuit": "JRA",
+    "race_name": "飛鳥S(3勝クラス)",
+    "finish": "2",
+    "prize": 760.0
+   },
+   {
+    "date": "2025/10/26",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "菊花賞(GI)",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/15",
+    "venue": "4中山5",
+    "circuit": "JRA",
+    "race_name": "朝日セントライト記念(GII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/20",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/01",
+    "venue": "1阪神1",
+    "circuit": "JRA",
+    "race_name": "すみれS(L)",
+    "finish": "1",
+    "prize": 2020.3
+   },
+   {
+    "date": "2025/01/05",
+    "venue": "1中京1",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "1",
+    "prize": 620.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/24",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "チャレンジC",
+    "grade": "G3",
+    "prize": 1108.0,
+    "date": "2026/09/12",
+    "race_name": "チャレンジC(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/03/14",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/03/01",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/01/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

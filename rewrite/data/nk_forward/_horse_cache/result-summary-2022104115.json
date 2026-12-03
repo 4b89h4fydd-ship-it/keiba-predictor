@@ -1,0 +1,196 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104115",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/04/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C15",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "今こそ握れ夢を!サン(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "惣惟くん爆誕おめでと(B2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B26",
+    "finish": "2",
+    "prize": 17.0
+   },
+   {
+    "date": "2025/12/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢競馬C1プレミア",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C18",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/11/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "藤代300パーセント(C1)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/10/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "あいたん☆生誕祭杯(C1)",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/10/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "さくらってぃ誕生日お(C2)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2025/09/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "3",
+    "prize": 8.4
+   },
+   {
+    "date": "2025/08/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JAアグリアクション(C4)",
+    "finish": "3",
+    "prize": 8.4
+   },
+   {
+    "date": "2025/07/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2025/06/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "渓流の女王ヤマベ賞(C4)",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2025/06/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "DOたび賞(3歳)",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2025/05/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件未勝利",
+    "finish": "3",
+    "prize": 10.5
+   },
+   {
+    "date": "2025/04/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/04/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/11/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/06",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

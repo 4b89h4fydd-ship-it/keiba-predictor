@@ -1,0 +1,604 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011101948",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2017/10/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "かえで特別(A)",
+    "finish": "5",
+    "prize": 2.3
+   },
+   {
+    "date": "2017/09/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "秋桜(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "きんもくせい特別(A)",
+    "finish": "2",
+    "prize": 14.5
+   },
+   {
+    "date": "2017/08/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "コスモス賞(OP)",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2017/07/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サマースプリント特別(A)",
+    "finish": "3",
+    "prize": 5.8
+   },
+   {
+    "date": "2017/07/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サマーC(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ルビーOP(A)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "磯ノ木特別(A)",
+    "finish": "2",
+    "prize": 14.5
+   },
+   {
+    "date": "2017/06/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "パールOP(A)",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2017/05/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "エメラルド特別(A)",
+    "finish": "2",
+    "prize": 14.5
+   },
+   {
+    "date": "2017/05/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "かきつばた記念(JpnIII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "昇竜杯(A)",
+    "finish": "2",
+    "prize": 18.8
+   },
+   {
+    "date": "2017/03/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "昇竜杯(A)",
+    "finish": "2",
+    "prize": 15.0
+   },
+   {
+    "date": "2017/03/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "コーラルOP(A)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ねこやなぎ特別(A)",
+    "finish": "1",
+    "prize": 57.0
+   },
+   {
+    "date": "2017/01/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ガーネットOP(A)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "新春盃(重賞)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2016/12/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "もみの木特別(A)",
+    "finish": "3",
+    "prize": 5.7
+   },
+   {
+    "date": "2016/07/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ルビーOP(A)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "昇竜杯(A)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "しゃくなげ特別(A)",
+    "finish": "2",
+    "prize": 11.4
+   },
+   {
+    "date": "2016/05/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "合歓の木OP(A)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "カーネーション特別(A)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2016/05/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "昇竜杯(A)",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2016/04/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "吉野桜特別(A)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/03/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "アクアマリンOP(A)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/03/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "里桜特別(A)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2016/02/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "紅梅特別(A)",
+    "finish": "2",
+    "prize": 8.1
+   },
+   {
+    "date": "2016/02/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ねこやなぎ特別(A)",
+    "finish": "2",
+    "prize": 8.1
+   },
+   {
+    "date": "2016/01/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ガーネットOP(A)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "尾張名古屋杯(重賞)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2015/12/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "寒椿特別(A)",
+    "finish": "2",
+    "prize": 8.1
+   },
+   {
+    "date": "2015/08/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "くろゆり賞(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "くすの木特別(A)",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/01",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "雷鳥特別(A)",
+    "finish": "1",
+    "prize": 32.5
+   },
+   {
+    "date": "2015/06/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サマーC(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "エメラルドOP(A)",
+    "finish": "3",
+    "prize": 7.0
+   },
+   {
+    "date": "2015/05/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ライラック特別(A)",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2015/04/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラA4組",
+    "finish": "1",
+    "prize": 21.5
+   },
+   {
+    "date": "2015/01/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋LJケンタウロ",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2015/01/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラB4組",
+    "finish": "1",
+    "prize": 14.5
+   },
+   {
+    "date": "2014/12/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "かきまつり特別",
+    "finish": "5",
+    "prize": 1.6
+   },
+   {
+    "date": "2014/12/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "鵜祭り特別Aー4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "鵜祭り特別",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "鵜祭り特別",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢料亭巡り特別",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "クイーンC(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "のじぎく賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "よみうりランド賞",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2014/04/28",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "留守杯日高賞(重賞)",
+    "finish": "3",
+    "prize": 32.5
+   },
+   {
+    "date": "2014/04/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "昇竜スプリント",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "若草賞(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "飛脚スプリント",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/02",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "サカメン杯",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2014/01/18",
+    "venue": "1中京1",
+    "circuit": "JRA",
+    "race_name": "はこべら賞(500万下)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京2歳優駿牝馬競走(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "チャレンジ",
+    "finish": "2",
+    "prize": 62.5
+   },
+   {
+    "date": "2013/11/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ブロッサムカップ〔H(重賞)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(OP)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳OP(OP)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2013/09/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サマーバード賞(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳4組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2013/08/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "リリーカップ〔H3〕(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "栄冠賞〔H2〕(重賞)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/06/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2013/05/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ",
+    "finish": "2",
+    "prize": 30.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 13,
+  "ovs_wins": 0,
+  "last_date": "2017/10/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/02/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/01/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/05/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/03/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/01/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/07/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/05/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/04/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/01/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/01/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/10/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/09/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/06/13",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

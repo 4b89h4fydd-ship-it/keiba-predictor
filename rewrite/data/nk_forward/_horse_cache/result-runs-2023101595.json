@@ -1,0 +1,31 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023101595",
+ "as_of": "2026-12-04",
+ "value": [
+  {
+   "date": "2026-11-11",
+   "track": "園田",
+   "raceNumber": 8,
+   "raceId": "202650111108",
+   "title": "C2二",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 97.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-23",
+   "track": "園田",
+   "raceNumber": 1,
+   "raceId": "202650102301",
+   "title": "C3二",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.1,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

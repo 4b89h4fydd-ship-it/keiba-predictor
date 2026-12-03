@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020103583",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2023/12/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C13組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C16組",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2023/11/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "乳岩川特別(C)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/31",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C24組",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2023/08/05",
+    "venue": "2新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 83.0
+   },
+   {
+    "date": "2023/02/11",
+    "venue": "1阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/12/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/10/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

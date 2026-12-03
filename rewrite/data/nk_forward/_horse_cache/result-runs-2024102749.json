@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024102749",
+ "as_of": "2026-12-04",
+ "value": [
+  {
+   "date": "2026-11-10",
+   "track": "川崎",
+   "raceNumber": 3,
+   "raceId": "202645111003",
+   "title": "トノサマバッタ賞(2歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 99.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-15",
+   "track": "川崎",
+   "raceNumber": 2,
+   "raceId": "202645101502",
+   "title": "馬追賞(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": null,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-27",
+   "track": "川崎",
+   "raceNumber": 6,
+   "raceId": "202645072706",
+   "title": "未勝利(2歳)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 106.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-09",
+   "track": "川崎",
+   "raceNumber": 3,
+   "raceId": "202645070903",
+   "title": "スパーキングデビュー(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 95.4,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

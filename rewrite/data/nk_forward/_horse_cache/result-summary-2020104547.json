@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104547",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2023/06/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ウンバライト特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "北日本新聞杯【石川ダ(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "無料ネット新聞うまか(3歳)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2023/04/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/03/26",
+    "venue": "2阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/24",
+    "venue": "6阪神7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/10",
+    "venue": "6阪神3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/25",
+    "venue": "5中京7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 52.0
+   },
+   {
+    "date": "2022/09/11",
+    "venue": "5中京2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2023/06/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/05/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/04/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

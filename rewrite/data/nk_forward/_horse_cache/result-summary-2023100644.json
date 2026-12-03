@@ -1,0 +1,156 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100644",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/06/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 3",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 2",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "若い力特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ごろごろの滝特別(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "梅花特別(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "金華特別(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "駿馬特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "レンゲソウ特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2025/11/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走スフェ(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ネクストスター金沢(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "くろゆり賞(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "石川テレビ杯【ネクス(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "向日葵特別(2歳)",
+    "finish": "5",
+    "prize": 9.0
+   },
+   {
+    "date": "2025/07/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 160.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/06/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/07/07",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

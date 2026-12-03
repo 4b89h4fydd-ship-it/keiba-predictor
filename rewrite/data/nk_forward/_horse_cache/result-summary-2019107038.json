@@ -1,0 +1,164 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019107038",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2022/08/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "テキーラ・サンセット(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2022/07/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "グリーン・アイズ賞(C1)",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2022/07/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 348.",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "若竹賞競走(OP)(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 355万",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 358.",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 470.",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 359万",
+    "finish": "2",
+    "prize": 88.0
+   },
+   {
+    "date": "2022/02/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 211.",
+    "finish": "5",
+    "prize": 22.0
+   },
+   {
+    "date": "2021/10/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "平和賞(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(2歳)",
+    "finish": "1",
+    "prize": 220.0
+   },
+   {
+    "date": "2021/09/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "深み出汁日高昆布賞(2歳)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2021/09/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ホクレン丸賞(2歳)",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2021/08/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2021/07/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "DOシニア65賞(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "5",
+    "prize": 14.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/08/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/08/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/10/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/09/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

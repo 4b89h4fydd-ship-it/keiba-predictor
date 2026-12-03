@@ -1,0 +1,44 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104934",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2025/12/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クラーベセクレタ・メ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳 29P",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2025/10/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ローズデビュー(2歳)",
+    "finish": "5",
+    "prize": 41.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/12/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/11/07",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

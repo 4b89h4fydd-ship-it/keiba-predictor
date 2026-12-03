@@ -1,0 +1,128 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102377",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2020/05/11",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1三組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/17",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳B2二組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2019/08/03",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳B1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/21",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "アハルテケイオン杯ピ(3歳B2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳B2一組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳B2二組",
+    "finish": "2",
+    "prize": 10.4
+   },
+   {
+    "date": "2019/05/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "はまなす賞(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳B2二組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2019/03/23",
+    "venue": "2中京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/02",
+    "venue": "1小倉7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/10",
+    "venue": "1小倉2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/12",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/23",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2020/05/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/08/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/04/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "summary": {
+  "race_id": "nar-2026-12-04-大井-04",
+  "id": "nar-2026-12-04-大井-04",
+  "date": "2026-12-04",
+  "circuit": "地方",
+  "track": "大井",
+  "race_no": 4,
+  "raceNumber": 4,
+  "title": "2歳新馬",
+  "start_time": "16:07",
+  "startTime": "16:07",
+  "distance": 1200,
+  "surface": "ダート",
+  "condition": "−",
+  "weather": null
+ },
+ "detail": {
+  "id": "nar-2026-12-04-大井-04",
+  "date": "2026-12-04",
+  "circuit": "地方",
+  "track": "大井",
+  "raceNumber": 4,
+  "title": "2歳新馬",
+  "distance": 1200,
+  "surface": "ダート",
+  "condition": "−",
+  "weather": null,
+  "startTime": "16:07",
+  "horses": [
+   {
+    "horseNumber": 1,
+    "frameNumber": 1,
+    "name": "カンカンガクガク",
+    "id": "2024102089",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "本田正重",
+    "carriedWeight": 54.0,
+    "trainer": null,
+    "recentRaces": [],
+    "allPastRuns": []
+   },
+   {
+    "horseNumber": 2,
+    "frameNumber": 2,
+    "name": "ルビーカナロア",
+    "id": "2024100998",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "藤田凌",
+    "carriedWeight": 55.0,
+    "trainer": null,
+    "recentRaces": [],
+    "allPastRuns": []
+   },
+   {
+    "horseNumber": 3,
+    "frameNumber": 3,
+    "name": "テッパンヤンキー",
+    "id": "2024109019",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "高橋優",
+    "carriedWeight": 52.0,
+    "trainer": null,
+    "recentRaces": [],
+    "allPastRuns": []
+   },
+   {
+    "horseNumber": 4,
+    "frameNumber": 4,
+    "name": "テンプノサイ",
+    "id": "2024101376",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "笹川翼",
+    "carriedWeight": 55.0,
+    "trainer": null,
+    "recentRaces": [],
+    "allPastRuns": []
+   },
+   {
+    "horseNumber": 5,
+    "frameNumber": 5,
+    "name": "パラダイスジョイ",
+    "id": "2024105132",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "藤本現暉",
+    "carriedWeight": 54.0,
+    "trainer": null,
+    "recentRaces": [],
+    "allPastRuns": []
+   },
+   {
+    "horseNumber": 6,
+    "frameNumber": 6,
+    "name": "アロストーン",
+    "id": "2024107123",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "吉井章",
+    "carriedWeight": 55.0,
+    "trainer": null,
+    "recentRaces": [],
+    "allPastRuns": []
+   },
+   {
+    "horseNumber": 7,
+    "frameNumber": 7,
+    "name": "ツキノワルツ",
+    "id": "2024103796",
+    "sex": "牝",
+    "age": 2,
+    "jockey": "矢野貴之",
+    "carriedWeight": 54.0,
+    "trainer": null,
+    "recentRaces": [
+     {
+      "date": "2026-08-05",
+      "track": "門別",
+      "raceNumber": 5,
+      "raceId": "202630080505",
+      "title": "JRA認定競走フレッ(2歳)",
+      "surface": "ダート",
+      "distance": 1000,
+      "timeSeconds": null,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-08-05",
+      "track": "門別",
+      "raceNumber": 5,
+      "raceId": "202630080505",
+      "title": "JRA認定競走フレッ(2歳)",
+      "surface": "ダート",
+      "distance": 1000,
+      "timeSeconds": null,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   }
+  ],
+  "source": "netkeiba_direct_collect (db.netkeiba result pages)",
+  "netkeibaRaceId": "202644120404"
+ },
+ "debutHorses": []
+}

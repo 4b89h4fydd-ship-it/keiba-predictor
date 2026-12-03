@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021101768",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2024/07/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽々は辰年女の24歳(3歳)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "4",
+    "prize": 4.8
+   },
+   {
+    "date": "2024/05/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢競馬3歳Bプレミ",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 5",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/04/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/02",
+    "venue": "2中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/17",
+    "venue": "2小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/02",
+    "venue": "5中山1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/04",
+    "venue": "3京都1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/07/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/04/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

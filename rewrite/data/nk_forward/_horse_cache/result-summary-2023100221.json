@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100221",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "初霜特別(B3二)",
+    "finish": "2",
+    "prize": 96.0
+   },
+   {
+    "date": "2026/10/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "おいしくお茶を飲みま(B3二)",
+    "finish": "4",
+    "prize": 36.0
+   },
+   {
+    "date": "2026/09/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "第41回津久井やまび(B3二)",
+    "finish": "5",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/08/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ポータルサイト「やま(C1)",
+    "finish": "2",
+    "prize": 72.0
+   },
+   {
+    "date": "2026/07/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "芙蓉賞(OP)(3歳)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アンドロメダ賞(C1)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/11/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "平和賞(重賞)",
+    "finish": "5",
+    "prize": 90.0
+   },
+   {
+    "date": "2025/10/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "影武者賞(2歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2025/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "チバテレ盃(OP)(2歳)",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/09/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "若武者(重賞)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 420.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/10/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/08/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

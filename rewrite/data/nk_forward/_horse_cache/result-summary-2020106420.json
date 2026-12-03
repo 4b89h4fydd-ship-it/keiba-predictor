@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020106420",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2022/09/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー6組",
+    "finish": "4",
+    "prize": 6.6
+   },
+   {
+    "date": "2022/08/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー5組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/09/04",
+  "graded": [],
+  "win_races": []
+ }
+}

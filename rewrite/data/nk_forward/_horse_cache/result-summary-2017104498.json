@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017104498",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2021/04/22",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1一 二三(C1二)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "高麗川特別(C1)",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2021/02/03",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "宝登山特別(C1)",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2021/01/07",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "水仙特別(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "秋陽特別(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "秋遅草特別(C1)",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2020/08/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "向日葵特別(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(3歳C1)",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2020/07/03",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "夏帽子特別(B3)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2020/05/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若駒特別(3歳)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2020/01/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若水特別(3歳)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2020/01/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2020幕開け特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和ジュニアチャンピ(2歳)",
+    "finish": "2",
+    "prize": 175.0
+   },
+   {
+    "date": "2019/11/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新風特別(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/06",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新鋭特別(2歳)",
+    "finish": "3",
+    "prize": 60.0
+   },
+   {
+    "date": "2019/07/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "1",
+    "prize": 270.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2021/04/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/07/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

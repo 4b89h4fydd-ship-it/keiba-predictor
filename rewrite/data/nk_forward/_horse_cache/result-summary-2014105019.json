@@ -1,0 +1,441 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014105019",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2021/12/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ビオラ賞競走(OP)(3上)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "JBCスプリント(JpnI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京盃競走(JpnII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アフター5スター賞競(重賞)",
+    "finish": "3",
+    "prize": 260.0
+   },
+   {
+    "date": "2021/04/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京スプリント競走(JpnIII)",
+    "finish": "2",
+    "prize": 945.0
+   },
+   {
+    "date": "2021/03/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フジノウェーブ記念競(重賞)",
+    "finish": "4",
+    "prize": 130.0
+   },
+   {
+    "date": "2021/01/31",
+    "venue": "1東京2",
+    "circuit": "JRA",
+    "race_name": "根岸S(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/13",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "カペラS(GIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "JBCスプリント競走(JpnI)",
+    "finish": "1",
+    "prize": 6000.0
+   },
+   {
+    "date": "2020/10/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京盃競走(JpnII)",
+    "finish": "5",
+    "prize": 175.0
+   },
+   {
+    "date": "2020/09/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アフター5スター賞競(重賞)",
+    "finish": "1",
+    "prize": 1300.0
+   },
+   {
+    "date": "2020/07/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジュライ賞競走(OP)(3上)",
+    "finish": "1",
+    "prize": 610.0
+   },
+   {
+    "date": "2020/04/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "神田川オープン競走(OP)(4上)",
+    "finish": "1",
+    "prize": 610.0
+   },
+   {
+    "date": "2020/04/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京スプリント競走(JpnIII)",
+    "finish": "2",
+    "prize": 945.0
+   },
+   {
+    "date": "2020/02/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フジノウェーブ記念競(重賞)",
+    "finish": "4",
+    "prize": 130.0
+   },
+   {
+    "date": "2020/01/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "’20ウインタースプ(OP)(4上)",
+    "finish": "1",
+    "prize": 750.0
+   },
+   {
+    "date": "2019/11/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "黄葉賞競走(OP)(3上)",
+    "finish": "1",
+    "prize": 610.0
+   },
+   {
+    "date": "2019/10/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マイルグランプリ競走(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マイルグランプリトラ(OP)(3上)",
+    "finish": "2",
+    "prize": 244.0
+   },
+   {
+    "date": "2019/08/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アフター5スター賞競(重賞)",
+    "finish": "3",
+    "prize": 260.0
+   },
+   {
+    "date": "2019/07/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "サンタアニタトロフィ(重賞)",
+    "finish": "5",
+    "prize": 65.0
+   },
+   {
+    "date": "2018/11/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "黄葉賞競走(OP)(3上)",
+    "finish": "2",
+    "prize": 244.0
+   },
+   {
+    "date": "2018/10/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マイルグランプリ競走(重賞)",
+    "finish": "5",
+    "prize": 125.0
+   },
+   {
+    "date": "2018/09/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マイルグランプリトラ(OP)(3上)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京スプリント競走(JpnIII)",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2018/03/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "弥生賞競走(A1)",
+    "finish": "3",
+    "prize": 147.5
+   },
+   {
+    "date": "2018/03/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フジノウェーブ記念競(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "’18ウインタースプ(OP)(4上)",
+    "finish": "2",
+    "prize": 270.0
+   },
+   {
+    "date": "2017/12/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ゴールドC(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京トゥインクルマル(OP)(3上)",
+    "finish": "2",
+    "prize": 236.0
+   },
+   {
+    "date": "2017/11/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "しぶやダイバーシティ(A2B1)",
+    "finish": "1",
+    "prize": 510.0
+   },
+   {
+    "date": "2017/10/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "印西市コスモス賞競走(A2)",
+    "finish": "2",
+    "prize": 204.0
+   },
+   {
+    "date": "2017/08/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アフター5スター賞競(重賞)",
+    "finish": "4",
+    "prize": 130.0
+   },
+   {
+    "date": "2017/06/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "優駿スプリント競走(重賞)",
+    "finish": "2",
+    "prize": 700.0
+   },
+   {
+    "date": "2017/05/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "優駿スプリントトライ(OP)(3歳)",
+    "finish": "1",
+    "prize": 320.0
+   },
+   {
+    "date": "2017/04/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マーガレット特別競走(3歳)",
+    "finish": "1",
+    "prize": 320.0
+   },
+   {
+    "date": "2017/03/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "菜の花特別競走(3歳)",
+    "finish": "1",
+    "prize": 280.0
+   },
+   {
+    "date": "2017/02/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "クロッカス特別競走(3歳)",
+    "finish": "1",
+    "prize": 280.0
+   },
+   {
+    "date": "2017/01/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "寒椿特別競走(3歳)",
+    "finish": "3",
+    "prize": 70.0
+   },
+   {
+    "date": "2016/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 270万",
+    "finish": "1",
+    "prize": 190.0
+   },
+   {
+    "date": "2016/11/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 170万",
+    "finish": "2",
+    "prize": 76.0
+   },
+   {
+    "date": "2016/11/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 275万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 125万",
+    "finish": "3",
+    "prize": 47.5
+   },
+   {
+    "date": "2016/09/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "2",
+    "prize": 108.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 12,
+  "ovs_wins": 0,
+  "last_date": "2021/12/09",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "東京スプリント競走",
+    "grade": "G3",
+    "prize": 945.0,
+    "date": "2021/04/14",
+    "race_name": "東京スプリント競走(JpnIII)"
+   },
+   {
+    "finish": 1,
+    "name": "JBCスプリント競走",
+    "grade": "G1",
+    "prize": 6000.0,
+    "date": "2020/11/03",
+    "race_name": "JBCスプリント競走(JpnI)"
+   },
+   {
+    "finish": 2,
+    "name": "東京スプリント競走",
+    "grade": "G3",
+    "prize": 945.0,
+    "date": "2020/04/08",
+    "race_name": "東京スプリント競走(JpnIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2020/11/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/09/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/07/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/04/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/01/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/11/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/11/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/05/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/04/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/03/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/02/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/12/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

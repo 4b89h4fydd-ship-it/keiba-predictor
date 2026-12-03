@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104526",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/02/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C23組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C級サバイバル",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2026/01/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C26組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C23組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C26組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/21",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C28組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "カサオク・サンクス賞(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳12組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳10組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/19",
+    "venue": "2小倉7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/08",
+    "venue": "3阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/18",
+    "venue": "1新潟6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/02/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/02/02",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

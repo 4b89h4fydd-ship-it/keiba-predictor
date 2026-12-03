@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102602",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2020/01/13",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "初春S(3勝クラス)",
+    "finish": "3",
+    "prize": 465.1
+   },
+   {
+    "date": "2019/12/15",
+    "venue": "5中山6",
+    "circuit": "JRA",
+    "race_name": "舞浜特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1540.6
+   },
+   {
+    "date": "2019/10/21",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "三峰山特別(2勝クラス)",
+    "finish": "2",
+    "prize": 612.4
+   },
+   {
+    "date": "2019/07/07",
+    "venue": "3中京4",
+    "circuit": "JRA",
+    "race_name": "大府特別(2勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/28",
+    "venue": "3京都3",
+    "circuit": "JRA",
+    "race_name": "端午S(OP)",
+    "finish": "5",
+    "prize": 180.0
+   },
+   {
+    "date": "2019/03/31",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "1",
+    "prize": 720.0
+   },
+   {
+    "date": "2019/01/19",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "2",
+    "prize": 290.0
+   },
+   {
+    "date": "2018/12/23",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "2歳500万下",
+    "finish": "2",
+    "prize": 290.0
+   },
+   {
+    "date": "2018/12/09",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳500万下",
+    "finish": "2",
+    "prize": 290.0
+   },
+   {
+    "date": "2018/10/07",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2018/09/17",
+    "venue": "4中山5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2018/08/25",
+    "venue": "2札幌3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/01/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/12/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/03/31",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/10/07",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

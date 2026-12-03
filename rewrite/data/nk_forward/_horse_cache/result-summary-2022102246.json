@@ -1,0 +1,157 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102246",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マイルグランプリ競走(重賞)",
+    "finish": "2",
+    "prize": 1050.0
+   },
+   {
+    "date": "2026/07/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "サンタアニタトロフィ(重賞)",
+    "finish": "1",
+    "prize": 1500.0
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "かしわ記念(JpnI)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "京成盃グランドマイラ(重賞)",
+    "finish": "3",
+    "prize": 620.0
+   },
+   {
+    "date": "2026/01/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "初富士賞競走(A2B1)",
+    "finish": "1",
+    "prize": 620.0
+   },
+   {
+    "date": "2025/12/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "クリスマスイヴ特別(A2)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2025/03/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "京浜盃競走(JpnII)",
+    "finish": "2",
+    "prize": 1050.0
+   },
+   {
+    "date": "2025/02/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "雲取賞競走(JpnIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JBC2歳優駿(JpnIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サンライズカップ〔H(重賞)",
+    "finish": "1",
+    "prize": 1000.0
+   },
+   {
+    "date": "2024/08/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ブリーダーズゴールド(重賞)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2024/07/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走ターフ(OP)(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2024/05/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 7,
+  "ovs_wins": 0,
+  "last_date": "2026/10/28",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "京浜盃競走",
+    "grade": "G2",
+    "prize": 1050.0,
+    "date": "2025/03/26",
+    "race_name": "京浜盃競走(JpnII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/07/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/10/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/07/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/05/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

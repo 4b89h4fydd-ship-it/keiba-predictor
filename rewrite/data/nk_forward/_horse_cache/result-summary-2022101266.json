@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022101266",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2025/04/20",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/23",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "オッズパーク特別(2歳B1)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/16",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳B1",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/03",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "岩手デビュー限定競走(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/17",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳B1",
+    "finish": "2",
+    "prize": 31.5
+   },
+   {
+    "date": "2024/09/08",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/04/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/09/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

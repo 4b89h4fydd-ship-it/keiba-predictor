@@ -1,0 +1,216 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011104858",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2016/10/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "すみだ特別競走(B2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "トゥインクルバースデ(B2B3)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ベガ賞競走(B2B3)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "特選(B2)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2016/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アーバンステージ水無(B2B3)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ダイアモンド賞競走(B2B3)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2016/03/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ブラッドストーン賞競(B1B2)",
+    "finish": "5",
+    "prize": 25.6
+   },
+   {
+    "date": "2016/02/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "スプリングタイム賞競(B1B2)",
+    "finish": "5",
+    "prize": 25.6
+   },
+   {
+    "date": "2016/02/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アメジスト賞競走(B2B3)",
+    "finish": "2",
+    "prize": 81.0
+   },
+   {
+    "date": "2016/01/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "初夢賞競走(B1B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "カウントダウン201(B2B3)",
+    "finish": "2",
+    "prize": 81.0
+   },
+   {
+    "date": "2015/11/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "リゲル賞競走(B2B3)",
+    "finish": "3",
+    "prize": 54.0
+   },
+   {
+    "date": "2015/11/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "斉藤工&剛力彩芽賞競(B2)",
+    "finish": "3",
+    "prize": 58.0
+   },
+   {
+    "date": "2015/09/26",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "スプリント特別(OP)",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2015/07/11",
+    "venue": "2福島3",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/31",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/11",
+    "venue": "1中山4",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "1",
+    "prize": 750.0
+   },
+   {
+    "date": "2014/12/06",
+    "venue": "4中京1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/02",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 460.0
+   },
+   {
+    "date": "2014/07/06",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2014/06/15",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 46.0
+   },
+   {
+    "date": "2014/02/22",
+    "venue": "1小倉5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2014/02/09",
+    "venue": "1小倉2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2014/01/19",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "5",
+    "prize": 60.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/10/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/01/11",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2014/08/02",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

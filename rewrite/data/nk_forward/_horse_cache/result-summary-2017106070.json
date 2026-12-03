@@ -1,0 +1,119 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017106070",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2020/11/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 200万",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(3歳)",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2020/10/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "啄木鳥特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アステール特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/31",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "モルゲンゾンネ特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/24",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "モルゲンゾンネ特別(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アウローラ特別(3歳)",
+    "finish": "4",
+    "prize": 21.0
+   },
+   {
+    "date": "2020/07/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ブリクスム特別(3歳)",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2020/04/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "3",
+    "prize": 35.0
+   },
+   {
+    "date": "2020/03/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "3",
+    "prize": 32.5
+   },
+   {
+    "date": "2020/01/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7 ロ",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "4",
+    "prize": 19.5
+   },
+   {
+    "date": "2019/12/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "4",
+    "prize": 40.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/11/20",
+  "graded": [],
+  "win_races": []
+ }
+}

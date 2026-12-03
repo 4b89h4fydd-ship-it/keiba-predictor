@@ -1,0 +1,156 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010105615",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2014/09/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3三 四",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3一 二 4歳",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2013/12/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/11/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳6 イ",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "楽天競馬賞",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7 ロ",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/22",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2013/07/25",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7 イ",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2013/06/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7 ハ",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/05/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳9 ロ",
+    "finish": "5",
+    "prize": 11.0
+   },
+   {
+    "date": "2013/05/02",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/09/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳3 ロ",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/08/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "特選",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー",
+    "finish": "3",
+    "prize": 45.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2014/09/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2013/12/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

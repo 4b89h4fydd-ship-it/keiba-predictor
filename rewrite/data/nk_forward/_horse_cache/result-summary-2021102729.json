@@ -1,0 +1,277 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021102729",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "JBCレディスクラシ(JpnI)",
+    "finish": "4",
+    "prize": 720.0
+   },
+   {
+    "date": "2026/10/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "レディスプレリュード(JpnII)",
+    "finish": "3",
+    "prize": 800.0
+   },
+   {
+    "date": "2026/05/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "エンプレス杯キヨフジ(JpnII)",
+    "finish": "2",
+    "prize": 1400.0
+   },
+   {
+    "date": "2026/04/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川崎記念(JpnI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クイーン賞(JpnIII)",
+    "finish": "1",
+    "prize": 3000.0
+   },
+   {
+    "date": "2025/12/07",
+    "venue": "5中京2",
+    "circuit": "JRA",
+    "race_name": "チャンピオンズC(GI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "JBCレディスクラシ(JpnI)",
+    "finish": "2",
+    "prize": 2100.0
+   },
+   {
+    "date": "2025/10/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "レディスプレリュード(JpnII)",
+    "finish": "2",
+    "prize": 1400.0
+   },
+   {
+    "date": "2025/07/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングレディー(JpnIII)",
+    "finish": "3",
+    "prize": 600.0
+   },
+   {
+    "date": "2025/05/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "エンプレス杯キヨフジ(JpnII)",
+    "finish": "1",
+    "prize": 4000.0
+   },
+   {
+    "date": "2025/04/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫女王盃(JpnIII)",
+    "finish": "1",
+    "prize": 3000.0
+   },
+   {
+    "date": "2025/02/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クイーン賞(JpnIII)",
+    "finish": "3",
+    "prize": 600.0
+   },
+   {
+    "date": "2024/11/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JBCレディスクラシ(JpnI)",
+    "finish": "3",
+    "prize": 1080.0
+   },
+   {
+    "date": "2024/09/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "マリーンC(JpnIII)",
+    "finish": "1",
+    "prize": 3000.0
+   },
+   {
+    "date": "2024/06/08",
+    "venue": "4京都3",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "1",
+    "prize": 1140.0
+   },
+   {
+    "date": "2024/03/30",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 780.0
+   },
+   {
+    "date": "2024/03/02",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "3",
+    "prize": 200.0
+   },
+   {
+    "date": "2024/02/03",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "1",
+    "prize": 620.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/03",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "レディスプレリュード",
+    "grade": "G2",
+    "prize": 800.0,
+    "date": "2026/10/06",
+    "race_name": "レディスプレリュード(JpnII)"
+   },
+   {
+    "finish": 2,
+    "name": "エンプレス杯キヨフジ",
+    "grade": "G2",
+    "prize": 1400.0,
+    "date": "2026/05/13",
+    "race_name": "エンプレス杯キヨフジ(JpnII)"
+   },
+   {
+    "finish": 1,
+    "name": "クイーン賞",
+    "grade": "G3",
+    "prize": 3000.0,
+    "date": "2026/02/11",
+    "race_name": "クイーン賞(JpnIII)"
+   },
+   {
+    "finish": 2,
+    "name": "JBCレディスクラシ",
+    "grade": "G1",
+    "prize": 2100.0,
+    "date": "2025/11/03",
+    "race_name": "JBCレディスクラシ(JpnI)"
+   },
+   {
+    "finish": 2,
+    "name": "レディスプレリュード",
+    "grade": "G2",
+    "prize": 1400.0,
+    "date": "2025/10/07",
+    "race_name": "レディスプレリュード(JpnII)"
+   },
+   {
+    "finish": 3,
+    "name": "スパーキングレディー",
+    "grade": "G3",
+    "prize": 600.0,
+    "date": "2025/07/09",
+    "race_name": "スパーキングレディー(JpnIII)"
+   },
+   {
+    "finish": 1,
+    "name": "エンプレス杯キヨフジ",
+    "grade": "G2",
+    "prize": 4000.0,
+    "date": "2025/05/14",
+    "race_name": "エンプレス杯キヨフジ(JpnII)"
+   },
+   {
+    "finish": 1,
+    "name": "兵庫女王盃",
+    "grade": "G3",
+    "prize": 3000.0,
+    "date": "2025/04/03",
+    "race_name": "兵庫女王盃(JpnIII)"
+   },
+   {
+    "finish": 3,
+    "name": "クイーン賞",
+    "grade": "G3",
+    "prize": 600.0,
+    "date": "2025/02/11",
+    "race_name": "クイーン賞(JpnIII)"
+   },
+   {
+    "finish": 3,
+    "name": "JBCレディスクラシ",
+    "grade": "G1",
+    "prize": 1080.0,
+    "date": "2024/11/04",
+    "race_name": "JBCレディスクラシ(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "マリーンC",
+    "grade": "G3",
+    "prize": 3000.0,
+    "date": "2024/09/26",
+    "race_name": "マリーンC(JpnIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/02/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/05/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/04/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/09/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/06/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/03/30",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/02/03",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

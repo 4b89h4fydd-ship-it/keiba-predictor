@@ -1,0 +1,356 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015103948",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2019/12/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C12",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "令和元年台風第19号(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C1級スプリント特別",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B28",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "千枚田あぜのきらめき(C1特別)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "カシオペア賞(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B26",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C13",
+    "finish": "3",
+    "prize": 3.2
+   },
+   {
+    "date": "2019/08/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "秋の七草賞(C1)",
+    "finish": "5",
+    "prize": 1.6
+   },
+   {
+    "date": "2019/08/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "第4回木本鴻ダイエッ(C1)",
+    "finish": "2",
+    "prize": 6.2
+   },
+   {
+    "date": "2019/07/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C13",
+    "finish": "3",
+    "prize": 3.2
+   },
+   {
+    "date": "2019/07/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C1二走 1",
+    "finish": "2",
+    "prize": 6.2
+   },
+   {
+    "date": "2019/07/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C14",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C1二走 1",
+    "finish": "3",
+    "prize": 3.2
+   },
+   {
+    "date": "2019/06/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C16",
+    "finish": "2",
+    "prize": 6.2
+   },
+   {
+    "date": "2019/06/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C14",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C13",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "マリーゴールド賞(B2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "美川おかえり祭り特別(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "九谷茶碗まつり特別(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B22",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬特別(B2)",
+    "finish": "5",
+    "prize": 1.8
+   },
+   {
+    "date": "2018/12/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C13",
+    "finish": "5",
+    "prize": 1.6
+   },
+   {
+    "date": "2018/12/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "スマイルシティ・しな(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 200万",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "足立ビューティフルウ(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 130万",
+    "finish": "2",
+    "prize": 56.0
+   },
+   {
+    "date": "2018/09/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 二走1(3歳二走)",
+    "finish": "3",
+    "prize": 3.0
+   },
+   {
+    "date": "2018/08/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 二走3(3歳二走)",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2018/08/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 5",
+    "finish": "2",
+    "prize": 5.7
+   },
+   {
+    "date": "2018/08/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 4",
+    "finish": "4",
+    "prize": 2.2
+   },
+   {
+    "date": "2018/07/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "オッズパーク・マキバ(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 130万",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 125万",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 55万",
+    "finish": "3",
+    "prize": 42.5
+   },
+   {
+    "date": "2018/03/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 70万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 85万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 80万",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 85万",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 20万",
+    "finish": "3",
+    "prize": 47.5
+   },
+   {
+    "date": "2017/11/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2019/12/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/08/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

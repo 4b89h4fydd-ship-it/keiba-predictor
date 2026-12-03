@@ -1,0 +1,228 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012104782",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2016/12/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー43組",
+    "finish": "5",
+    "prize": 0.3
+   },
+   {
+    "date": "2016/11/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー15組",
+    "finish": "2",
+    "prize": 3.0
+   },
+   {
+    "date": "2016/11/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー13組",
+    "finish": "3",
+    "prize": 1.2
+   },
+   {
+    "date": "2016/10/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー18組",
+    "finish": "1",
+    "prize": 13.0
+   },
+   {
+    "date": "2016/10/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー20組",
+    "finish": "2",
+    "prize": 3.0
+   },
+   {
+    "date": "2016/09/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "エトワールC(C2)",
+    "finish": "5",
+    "prize": 0.4
+   },
+   {
+    "date": "2016/09/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー8組",
+    "finish": "5",
+    "prize": 0.4
+   },
+   {
+    "date": "2016/08/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー9組",
+    "finish": "2",
+    "prize": 3.2
+   },
+   {
+    "date": "2016/08/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー17組",
+    "finish": "1",
+    "prize": 11.0
+   },
+   {
+    "date": "2016/08/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー12組",
+    "finish": "2",
+    "prize": 3.0
+   },
+   {
+    "date": "2016/07/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラC14組",
+    "finish": "1",
+    "prize": 17.0
+   },
+   {
+    "date": "2016/07/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラC15組",
+    "finish": "4",
+    "prize": 1.0
+   },
+   {
+    "date": "2016/06/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラC18組",
+    "finish": "4",
+    "prize": 1.0
+   },
+   {
+    "date": "2016/01/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "第5回さなの夢馬券記(C)",
+    "finish": "3",
+    "prize": 1.1
+   },
+   {
+    "date": "2015/12/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "オヤマリンドウ特別(C)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "勢いある太田の勢太記(C)",
+    "finish": "1",
+    "prize": 16.0
+   },
+   {
+    "date": "2015/11/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラC7組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳8組",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳13組",
+    "finish": "1",
+    "prize": 23.0
+   },
+   {
+    "date": "2015/09/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳12組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳13組",
+    "finish": "2",
+    "prize": 4.1
+   },
+   {
+    "date": "2015/08/31",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳13組",
+    "finish": "2",
+    "prize": 4.1
+   },
+   {
+    "date": "2015/07/12",
+    "venue": "3中京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/24",
+    "venue": "3京都10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2016/12/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/10/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/08/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/07/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/11/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/10/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

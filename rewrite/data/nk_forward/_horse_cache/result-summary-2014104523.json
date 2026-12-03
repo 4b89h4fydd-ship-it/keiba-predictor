@@ -1,0 +1,220 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014104523",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2018/12/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流揖保川特別",
+    "finish": "5",
+    "prize": 12.8
+   },
+   {
+    "date": "2018/07/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C11・14組(C・)",
+    "finish": "1",
+    "prize": 18.0
+   },
+   {
+    "date": "2018/07/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "宵待草特別(C)",
+    "finish": "5",
+    "prize": 1.1
+   },
+   {
+    "date": "2018/06/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "トライアルラウンド笠(C)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "好きです笠松競馬(C)",
+    "finish": "1",
+    "prize": 18.0
+   },
+   {
+    "date": "2018/05/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "マイちゃん誕生日おめ(C)",
+    "finish": "2",
+    "prize": 4.2
+   },
+   {
+    "date": "2018/05/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "マロン。今までありが(C)",
+    "finish": "3",
+    "prize": 1.8
+   },
+   {
+    "date": "2018/04/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "Clover記念",
+    "finish": "3",
+    "prize": 1.8
+   },
+   {
+    "date": "2018/03/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "桃花特別(C)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C27組",
+    "finish": "1",
+    "prize": 18.0
+   },
+   {
+    "date": "2018/01/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C28組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C26組",
+    "finish": "4",
+    "prize": 1.3
+   },
+   {
+    "date": "2017/12/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C26組",
+    "finish": "5",
+    "prize": 0.9
+   },
+   {
+    "date": "2017/12/04",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C24組",
+    "finish": "3",
+    "prize": 1.8
+   },
+   {
+    "date": "2017/11/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C23組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C27組",
+    "finish": "2",
+    "prize": 4.2
+   },
+   {
+    "date": "2017/10/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳9組",
+    "finish": "4",
+    "prize": 1.8
+   },
+   {
+    "date": "2017/10/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳12組",
+    "finish": "2",
+    "prize": 5.8
+   },
+   {
+    "date": "2017/09/16",
+    "venue": "4阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/21",
+    "venue": "3京都10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/06",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/22",
+    "venue": "3京都1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/01",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/18",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2018/12/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/07/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/06/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/02/05",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

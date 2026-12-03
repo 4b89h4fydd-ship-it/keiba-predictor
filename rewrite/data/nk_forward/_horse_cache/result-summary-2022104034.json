@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104034",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2025/04/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 未出走(未出走)",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2025/01/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "茨城の銘柄和牛常陸牛(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳六",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳五",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ユーカリデビュー(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/04/04",
+  "graded": [],
+  "win_races": []
+ }
+}

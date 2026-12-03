@@ -1,0 +1,44 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020105821",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2023/02/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "迦陵頻伽賞(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "坊主めくり賞(3歳)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2022/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "2",
+    "prize": 108.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/02/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/01/02",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

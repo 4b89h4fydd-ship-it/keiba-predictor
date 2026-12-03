@@ -1,0 +1,160 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014102053",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2017/11/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー9組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー9組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー9組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー9組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー7組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "サガン鳥栖サマーカー(3歳)",
+    "finish": "2",
+    "prize": 5.3
+   },
+   {
+    "date": "2017/08/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ホットスター特選(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ヤングジョッキーズT(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "川上峡特選(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー3組",
+    "finish": "4",
+    "prize": 1.2
+   },
+   {
+    "date": "2017/06/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "虹の松原特選(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "つばき賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "筑紫野賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー2組",
+    "finish": "1",
+    "prize": 23.0
+   },
+   {
+    "date": "2016/12/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2016/11/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "2",
+    "prize": 6.2
+   },
+   {
+    "date": "2016/10/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー5組",
+    "finish": "1",
+    "prize": 25.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2017/11/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/01/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/10/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

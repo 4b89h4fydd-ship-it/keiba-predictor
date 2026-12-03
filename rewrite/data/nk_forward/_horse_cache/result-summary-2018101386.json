@@ -1,0 +1,64 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018101386",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2022/10/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流円山川特別",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2021/05/16",
+    "venue": "3中京4",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/24",
+    "venue": "2阪神9",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/24",
+    "venue": "1中京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 510.0
+   },
+   {
+    "date": "2021/01/10",
+    "venue": "1中京3",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/10/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/10/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/01/24",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

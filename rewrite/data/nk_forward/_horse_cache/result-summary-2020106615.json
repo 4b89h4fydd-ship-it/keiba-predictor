@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020106615",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2023/09/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "サラブレッド大賞典(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "祝!ボックルさん結婚(3歳)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2023/07/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "奥能登地震被災地復興(3歳)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/07/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "無料ネット新聞うまか(3歳)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/05/21",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/23",
+    "venue": "1福島6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2023/09/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/08/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/07/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/07/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

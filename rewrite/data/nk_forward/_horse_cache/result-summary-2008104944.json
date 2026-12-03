@@ -1,0 +1,40 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2008104944",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2010/06/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "シニスターミニスター(OP)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2010/05/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ",
+    "finish": "1",
+    "prize": 170.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2010/06/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2010/06/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2010/05/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

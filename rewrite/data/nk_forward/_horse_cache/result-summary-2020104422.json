@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104422",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2024/10/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C214",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/13",
+    "venue": "5東京4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/10/29",
+  "graded": [],
+  "win_races": []
+ }
+}

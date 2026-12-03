@@ -1,0 +1,144 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014104725",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2018/05/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "小田原開府五百年記念(B2B3)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ベンジャミン賞競走(B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "京急創立120周年記(B3)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "桜月賞(B3)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "大師線をめぐるキャン(B3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/31",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ロジータ追悼特別(B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "みんなあつまれ201(B3)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "芙蓉賞(3歳B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京ダービー競走(重賞)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京ダービートライア(OP)(3歳)",
+    "finish": "1",
+    "prize": 320.0
+   },
+   {
+    "date": "2017/02/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "雪柳特別(3歳)",
+    "finish": "1",
+    "prize": 220.0
+   },
+   {
+    "date": "2017/01/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳3 イ",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2017/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2016/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2018/05/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/05/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/02/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/01/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/01/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

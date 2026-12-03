@@ -1,0 +1,72 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023101324",
+ "as_of": "2026-12-04",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1三 四",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2026/08/11",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "白岡美人で元気100(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和競馬公式ファンク(3歳)",
+    "finish": "3",
+    "prize": 62.5
+   },
+   {
+    "date": "2026/06/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2026/05/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳九",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2026/04/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "4",
+    "prize": 22.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}
