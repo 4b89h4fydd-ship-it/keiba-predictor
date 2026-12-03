@@ -765,8 +765,12 @@ _PERSONS: dict[int, dict] = {}
 
 
 def parse_persons(html: str) -> dict[str, dict]:
-    """Jockey and trainer per horse number from the result table, kept
-    beside the result block (2026-12-02, jockey-habit research)."""
+    """Jockey, trainer and carried weight per horse number from the
+    result table, kept beside the result block (2026-12-02, jockey-habit
+    research). The 斤量 column rides along (2026-12-03): the weight a
+    horse actually carried is published only in this table, and the
+    research archive merges it into each finisher for the learning-data
+    foundation. The result block itself keeps the pack shape."""
     out: dict[str, dict] = {}
     clean = _clean
     try:
@@ -796,6 +800,12 @@ def parse_persons(html: str) -> dict[str, dict]:
             jk = re.sub(r"^[▲△☆◇★]+\s*", "", at("騎手")).strip()
             tn = re.sub(r"^\[[^\]]*\]\s*", "", at("調教師") or at("厩舎")).strip()
             rec = {k: v for k, v in (("jockey", jk), ("trainer", tn)) if v}
+            wm = re.search(r"\d+(?:\.\d+)?", at("斤量"))
+            if wm:
+                try:
+                    rec["carriedWeight"] = float(wm.group())
+                except ValueError:
+                    pass
             if rec:
                 out[m.group()] = rec
         if out:
@@ -807,13 +817,31 @@ _META: dict[int, dict] = {}
 
 
 def parse_race_meta(html: str) -> dict:
-    """Distance, surface, weather and going from the result page header
-    (RaceData01), kept beside the result block (2026-12-02, 展開予想 study)."""
+    """Title, distance, surface, weather and going from the result page
+    header, kept beside the result block (2026-12-02, 展開予想 study;
+    title added 2026-12-03 for the learning-data foundation — the
+    research archive spreads raceMeta into each archived race)."""
     out: dict = {}
     try:
         soup = BeautifulSoup(html, "html.parser")
     except Exception:
         return out
+    # Race title: the header name box (RaceName on the shutuba lane's
+    # pages, Race_Name in the current RaceList_NameBox), else the
+    # document title. Result pages are titled "<レース名> 結果・払戻 |
+    # ..." on both JRA and NAR (verified live 2026-12-03); only that
+    # exact form is trusted, never a generic page title.
+    title = ""
+    h1 = soup.find("h1", class_="RaceName") or \
+        soup.find(["h1", "dt", "dd"], class_="Race_Name")
+    if h1:
+        title = _clean(h1.get_text(" ", strip=True))
+    if not title and soup.title:
+        raw = _clean(soup.title.get_text(" ", strip=True))
+        if " 結果・払戻" in raw:
+            title = raw.split(" 結果・払戻")[0].strip()
+    if title:
+        out["title"] = title
     rd = soup.find("div", class_="RaceData01") or soup.find("div", class_="RaceData")
     text = _clean(rd.get_text(" ", strip=True)) if rd else ""
     if not text:
