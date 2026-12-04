@@ -1,0 +1,65 @@
+name: arvexq-candidate-tracking
+
+# Research only (2026-12-04, user order): daily tracking of the two
+# "odds mispricing" candidates A (late-backed horses) and B (layoff
+# >= 60 days + body-weight gain >= 10 kg). Results are recorded, never
+# fed into prediction, until the 2026-12-09 interim check and the
+# 2026-12-20 final judgment. Isolated from production flows: a failure
+# here never blocks collection, prediction, publishing or posting.
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "対象日 YYYY-MM-DD（空欄なら当日 JST）"
+        required: false
+        type: string
+  schedule:
+    - cron: "42 14 * * *"   # 23:42 JST
+    - cron: "17 15 * * *"   # 00:17 JST (second chance; run is idempotent)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-candidate-tracking
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Record candidate A/B qualifiers and commit
+        env:
+          TARGET_DATE: ${{ inputs.date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git checkout -q -B candidate-tracking origin/main
+            if [ -n "$TARGET_DATE" ]; then
+              python scripts/arvexq_candidate_tracking.py --date "$TARGET_DATE"
+            else
+              python scripts/arvexq_candidate_tracking.py
+            fi
+            git add rewrite/data/research/candidate_tracking
+            if git diff --cached --quiet; then
+              echo "CANDIDATE_TRACKING_UNCHANGED"
+              exit 0
+            fi
+            git commit -q -m "data: candidate A/B tracking"
+            if git push -q origin HEAD:main; then
+              echo "CANDIDATE_TRACKING_PUBLISHED"
+              exit 0
+            fi
+            echo "::warning::push race (attempt $attempt); retrying on latest main"
+            sleep $((attempt * 5))
+          done
+          echo "::error::candidate tracking could not be pushed"
+          exit 1
