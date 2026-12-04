@@ -12,15 +12,28 @@ name: ARVEXQ Odds Timeline Static
 # (oddsfree policy); the research JSONL stays the record of truth.
 #
 # Freshness, stated plainly: bounded by the research capture commits
-# (~every 10 min while racing), this job's schedule, and the Pages
+# (~every 10 min while racing), this job's triggers, and the Pages
 # deploy cycle — minutes, not seconds.  The research bot commits
-# with GITHUB_TOKEN, whose pushes do not trigger workflows, so this
-# job runs on the same layered cadence as the live-odds static feed
-# (5-minute schedule + VM heartbeat pushes + manual dispatch) and
-# dispatches the Pages deploy explicitly when anything changed.
+# with GITHUB_TOKEN, whose pushes do not trigger workflows.
+#
+# Trigger history (2026-12-04 outage): the original design relied on
+# a bare */5 schedule plus VM heartbeat pushes.  Neither fired: the
+# heartbeat pushes stopped on 2026-11-10, and the */5 schedule never
+# produced a single run (this repository has a known pattern of
+# dropped bare 5-minute schedules — see arvexq-research-capture,
+# which is why that workflow uses a self-perpetuating loop instead).
+# The timeline sat stale from 10:14 JST while captures kept landing.
+# Primary trigger is now the research-capture completion chain
+# (workflow_run), which fires regardless of token type; the */5
+# schedule stays only as a spare layer, and this job dispatches the
+# Pages deploy explicitly when anything changed.
 
 "on":
   workflow_dispatch:
+  workflow_run:
+    workflows: ["arvexq-research-capture"]
+    types: [completed]
+    branches: [main]
   push:
     branches: [main]
     paths:
