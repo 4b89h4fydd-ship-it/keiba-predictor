@@ -64,10 +64,41 @@ def targets(date: str) -> tuple[str, list[str]] | None:
     return None
 
 
+def _frozen(date: str) -> str | None:
+    """Freeze guard (2026-12-04 delivery flow): the formal triple
+    bets are posted once, about 60 minutes before the first leg,
+    from this file's plans, and never changed afterwards — so
+    once that post is due, regenerating the file would silently
+    change what was posted (and what the nightly report scores).
+    Returns a reason when today's published file must be left
+    untouched; other days and plan-less files rebuild as before.
+    """
+    import datetime as dt
+    jst = dt.timezone(dt.timedelta(hours=9))
+    if date != dt.datetime.now(jst).date().isoformat():
+        return None
+    path = os.path.join(API, "triple-umantan", f"{date}.json")
+    try:
+        data = json.load(open(path, encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    if not data.get("plans"):
+        return None
+    first = (data.get("races") or [{}])[0]
+    due = planmod.formal_post_at(date, first.get("startTime") or "", "triple")
+    if due is not None and dt.datetime.now(jst) >= due:
+        return f"formal post was due at {due:%H:%M} JST; published plans are frozen"
+    return None
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True)
     a = ap.parse_args()
+    frozen = _frozen(a.date)
+    if frozen:
+        print(json.dumps({"date": a.date, "triple": None, "frozen": True, "reason": frozen}, ensure_ascii=False))
+        return 0
     t = targets(a.date)
     if not t:
         print(json.dumps({"date": a.date, "triple": None, "reason": "no 南関東 venue with 3 published races"}, ensure_ascii=False))
