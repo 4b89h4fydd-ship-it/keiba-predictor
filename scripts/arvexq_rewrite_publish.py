@@ -3239,6 +3239,18 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
     # 2026-11-25 Nagoya 12R pack). Temperature scaling of the v9b lane
     # is not validated probability calibration, so the texts follow the
     # flag until a calibration validation actually passes.
+    # Pace goal stage (2026-12-04, user report: 展開と印が合ってない):
+    # the pace forecast computed above predates the vector stages
+    # (the odds-free lane and the odds-marks rebuild replace the
+    # forecast AFTER it), so a goal stage graded on that first pass
+    # would carry no strength material while the marks beside it
+    # follow the final issued vector. Recompute the pace here, at
+    # its one consumer, with the final forecast's win probabilities:
+    # the goal order then comes out of the formation flow with the
+    # issued strength moving runners inside the last stage only
+    # (see forecast_pace in rewrite/analysis/pace.py).
+    pace = forecast_pace(race, win_probabilities={
+        r.number: r.p_win for r in forecast.runners})
     payload = race_payload(
         race, forecast, pace, tickets,
         provenance={"captured_at": captured, "snapshot_sha256": None},
