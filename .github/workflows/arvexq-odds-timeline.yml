@@ -45,6 +45,7 @@ name: ARVEXQ Odds Timeline Static
     branches: [main]
     paths:
       - scripts/arvexq_odds_timeline_static.mjs
+      - scripts/arvexq_late_bet.mjs
       - .github/workflows/arvexq-odds-timeline.yml
       - sync-heartbeat/heartbeat.txt
   schedule:
@@ -129,3 +130,66 @@ jobs:
           # GITHUB_TOKEN pushes do not trigger push workflows; deploy explicitly.
           gh workflow run arvexq-pages.yml --ref main || echo "::warning::Odds timeline committed; Pages dispatch not accepted"
           echo "ODDS_TIMELINE_PUBLISHED"
+
+      - name: Generate and publish late bets (spare layer)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The primary late-bet publishing lives inside
+          # arvexq-research-capture (publish_late_bets, at every band
+          # commit).  This step is only a spare: it regenerates from
+          # the same data with the same idempotent generator and
+          # never fails the job.
+          git config user.name "ARVEXQ Odds Timeline Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          DATE=$(TZ=Asia/Tokyo date +%F)
+          git -c rebase.autoStash=true pull -q --rebase origin main || true
+          if ! node scripts/arvexq_late_bet.mjs \
+            --research-dir rewrite/data/research \
+            --packs-dir arvexq/ui/static/api-static/race \
+            --out-dir arvexq/ui/static/api-static/late-bet \
+            --ledger-dir rewrite/data/research/late_bet \
+            --date "$DATE"; then
+            echo "::warning::Late bet generation failed (spare layer)"
+            exit 0
+          fi
+          git add arvexq/ui/static/api-static/late-bet rewrite/data/research/late_bet || true
+          if git diff --cached --quiet; then
+            echo "LATE_BET_UNCHANGED"
+            exit 0
+          fi
+          git commit -m "data: late bet static"
+          done_push=0
+          for try in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              done_push=1
+              break
+            fi
+            git fetch origin main
+            if ! git -c rebase.autoStash=true pull --rebase origin main; then
+              git rebase --abort || true
+              git reset --hard origin/main
+              if ! node scripts/arvexq_late_bet.mjs \
+                --research-dir rewrite/data/research \
+                --packs-dir arvexq/ui/static/api-static/race \
+                --out-dir arvexq/ui/static/api-static/late-bet \
+                --ledger-dir rewrite/data/research/late_bet \
+                --date "$DATE"; then
+                exit 0
+              fi
+              git add arvexq/ui/static/api-static/late-bet rewrite/data/research/late_bet || true
+              if git diff --cached --quiet; then
+                done_push=1
+                break
+              fi
+              git commit -m "data: late bet static"
+              continue
+            fi
+          done
+          if [ "$done_push" -ne 1 ]; then
+            echo "::warning::Late bet files could not be published (spare layer)"
+            exit 0
+          fi
+          gh workflow run arvexq-pages.yml --ref main || echo "::warning::Late bet committed; Pages dispatch not accepted"
+          echo "LATE_BET_PUBLISHED"
