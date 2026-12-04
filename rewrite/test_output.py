@@ -161,9 +161,9 @@ class RacePayloadTests(unittest.TestCase):
                 self.assertEqual(entry["top3Probability"],
                                  marked["top3Probability"])
 
-    def test_four_pace_stages(self):
+    def test_five_pace_stages(self):
         keys = [s["key"] for s in self.unified["paceStages"]]
-        self.assertEqual(keys, ["start", "turn3", "turn4", "straight"])
+        self.assertEqual(keys, ["start", "turn3", "turn4", "straight", "goal"])
         roster = {h["horseNumber"] for h in self.detail["horses"]}
         for stage in self.unified["paceStages"]:
             self.assertTrue(stage["pack"])
