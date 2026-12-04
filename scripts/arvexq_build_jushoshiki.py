@@ -252,6 +252,14 @@ def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict,
         "startTime": str(detail.get("startTime") or detail.get("scheduledStartTime") or ""),
         "candidates": horses,
     }
+    # Which odds the plan basis rests on (2026-12-04, user order):
+    # generation runs before the closing odds exist, so the pack's
+    # latest captured odds are used and their capture stamp is
+    # carried into the file (and from there into the nightly
+    # report) -- never silently presented as closing odds.
+    for key in ("oddsUpdatedAt", "oddsSource", "oddsType"):
+        if detail.get(key) not in (None, ""):
+            entry[key] = detail[key]
     if kind == "win5":
         # The 本命 line follows the plan basis (2026-12-04): the
         # market's top runner when every runner carries a market
@@ -284,12 +292,12 @@ def _leg_base_probs(race: dict, date: str | None) -> tuple[dict, str, list]:
     cands = race.get("candidates") or []
     if cands and all(c.get("marketProbability") is not None for c in cands):
         base = {int(c["number"]): float(c["marketProbability"]) for c in cands}
-        now_odds = {int(c["number"]): c["winOdds"] for c in cands
-                    if c.get("winOdds") is not None}
-        movements = (planmod.load_movements(str(ROOT), date, str(race.get("raceId") or ""), now_odds)
-                     if date else {})
-        corrected, boosted = planmod.apply_late_money_boost(base, movements)
-        return corrected, "market", boosted
+        # No correction is applied (2026-12-04, user order): both
+        # candidates (late money / layoff+weight) are still under
+        # tracking and unjudged until 2026-12-20, so the plans are
+        # odds-only.  The gated machinery lives in
+        # arvexq_jushoshiki_plan.CORRECTION_REGISTRY.
+        return base, "market", []
     base = {int(c["number"]): float(c.get("winProbability") or 0) for c in cands}
     return base, "engine-fallback", []
 
@@ -398,17 +406,9 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
         probs, basis, boosted = _leg_base_probs(race, date)
         bases.append((race["raceId"], basis, boosted))
         leg_probs.append(probs)
-        # _leg_base_probs already applied any correction; the raw
-        # movements are recomputed here only so the shared builder
-        # sees the same inputs (it applies the boost itself).
-        cands = race.get("candidates") or []
-        if basis == "market":
-            now_odds = {int(c["number"]): c["winOdds"] for c in cands
-                        if c.get("winOdds") is not None}
-            movements.append(planmod.load_movements(
-                str(ROOT), date, str(race.get("raceId") or ""), now_odds))
-        else:
-            movements.append({})
+        # No correction is enabled (2026-12-04); the shared
+        # builder receives no movements.
+        movements.append({})
     raw = planmod.build_win5_plans(
         [{n: (float(c.get("marketProbability")) if basis == "market"
               else float(c.get("winProbability") or 0))
@@ -457,7 +457,11 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
                     pick["mark"] = mark
                 pick["reason"] = reason
                 picks.append(pick)
-            out_legs.append({"raceId": race["raceId"], "picks": picks})
+            leg_out = {"raceId": race["raceId"], "picks": picks}
+            for key in ("oddsUpdatedAt", "oddsSource", "oddsType"):
+                if race.get(key) not in (None, ""):
+                    leg_out[key] = race[key]
+            out_legs.append(leg_out)
         plan = {
             "points": raw_plan["points"],
             "amount": raw_plan["amount"],
@@ -493,14 +497,7 @@ def _triple_plans(races: list[dict], date: str) -> dict:
         probs, basis, boosted = _leg_base_probs(race, date)
         bases.append((race["raceId"], basis, boosted))
         leg_probs.append(probs)
-        cands = race.get("candidates") or []
-        if basis == "market":
-            now_odds = {int(c["number"]): c["winOdds"] for c in cands
-                        if c.get("winOdds") is not None}
-            movements.append(planmod.load_movements(
-                str(ROOT), date, str(race.get("raceId") or ""), now_odds))
-        else:
-            movements.append({})
+        movements.append({})
     raw = planmod.build_triple_plans(
         [{n: (float(c.get("marketProbability")) if basis == "market"
               else float(c.get("winProbability") or 0))
@@ -535,7 +532,11 @@ def _triple_plans(races: list[dict], date: str) -> dict:
                     "prob": round(p, 6),
                     "reason": reason,
                 })
-            out_legs.append({"raceId": race["raceId"], "pairs": pairs})
+            leg_out = {"raceId": race["raceId"], "pairs": pairs}
+            for key in ("oddsUpdatedAt", "oddsSource", "oddsType"):
+                if race.get(key) not in (None, ""):
+                    leg_out[key] = race[key]
+            out_legs.append(leg_out)
         plan = {
             "points": raw_plan["points"],
             "amount": raw_plan["amount"],
