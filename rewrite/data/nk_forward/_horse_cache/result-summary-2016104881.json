@@ -1,0 +1,93 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104881",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/05/30",
+    "venue": "2東京11",
+    "circuit": "JRA",
+    "race_name": "4歳以上2勝クラス",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/16",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "4歳以上2勝クラス",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/25",
+    "venue": "1中山8",
+    "circuit": "JRA",
+    "race_name": "東雲賞(2勝クラス)",
+    "finish": "5",
+    "prize": 150.0
+   },
+   {
+    "date": "2019/11/03",
+    "venue": "5東京2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1000万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/20",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "鷹巣山特別(2勝クラス)",
+    "finish": "5",
+    "prize": 150.0
+   },
+   {
+    "date": "2019/08/25",
+    "venue": "2新潟10",
+    "circuit": "JRA",
+    "race_name": "五頭連峰特別(2勝クラス)",
+    "finish": "3",
+    "prize": 384.5
+   },
+   {
+    "date": "2018/08/26",
+    "venue": "2新潟10",
+    "circuit": "JRA",
+    "race_name": "新潟2歳S(GIII)",
+    "finish": "2",
+    "prize": 1211.2
+   },
+   {
+    "date": "2018/06/24",
+    "venue": "3東京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/05/30",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "新潟2歳S",
+    "grade": "G3",
+    "prize": 1211.2,
+    "date": "2018/08/26",
+    "race_name": "新潟2歳S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2018/06/24",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023104231",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-11-25",
+   "track": "名古屋",
+   "raceNumber": 10,
+   "raceId": "202648112510",
+   "title": "名古屋チャレンジカッ(A)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 96.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-25",
+   "track": "中京",
+   "raceNumber": 10,
+   "raceId": "202607020110",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 116.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-12",
+   "track": "小倉",
+   "raceNumber": 8,
+   "raceId": "202610020608",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 109.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-12",
+   "track": "阪神",
+   "raceNumber": 5,
+   "raceId": "202609020605",
+   "title": "3歳1勝クラス",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 85.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-18",
+   "track": "笠松",
+   "raceNumber": 8,
+   "raceId": "202647031808",
+   "title": "関ヶ原宿特別(3歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 89.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-08",
+   "track": "福島",
+   "raceNumber": 1,
+   "raceId": "202503030101",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 110.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-12",
+   "track": "京都",
+   "raceNumber": 1,
+   "raceId": "202508030401",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 86.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-09-27",
+   "track": "阪神",
+   "raceNumber": 4,
+   "raceId": "202509040804",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 96.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

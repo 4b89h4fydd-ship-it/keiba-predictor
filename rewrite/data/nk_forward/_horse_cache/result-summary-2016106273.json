@@ -1,0 +1,152 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016106273",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/09/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2四 五六(C2五)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2四 五六(C2五)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "法師蝉賞(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2四 五六(C2五)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/02",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2十 11",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2020/06/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2七 八九(C2八)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2九 十",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "祝!定年退職!渡辺等(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/29",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3三 四五(C3四)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2020/01/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3七 八九 特選(C3八)",
+    "finish": "3",
+    "prize": 22.5
+   },
+   {
+    "date": "2019/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳4",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "コイン怪獣カネゴン杯(3歳)",
+    "finish": "5",
+    "prize": 13.2
+   },
+   {
+    "date": "2019/10/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ENJOY!HANE(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/11",
+    "venue": "1札幌6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/18",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/29",
+    "venue": "1新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2020/09/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/07/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/01/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

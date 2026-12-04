@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100503",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-11-21",
+   "track": "福島",
+   "raceNumber": 8,
+   "raceId": "202603030508",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 124.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-21",
+   "track": "函館",
+   "raceNumber": 9,
+   "raceId": "202602010409",
+   "title": "遊楽部特別(1勝クラス)",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 121.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-11",
+   "track": "中山",
+   "raceNumber": 9,
+   "raceId": "202606030509",
+   "title": "山藤賞(1勝クラス)",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 121.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-22",
+   "track": "小倉",
+   "raceNumber": 6,
+   "raceId": "202610011006",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 108.4,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

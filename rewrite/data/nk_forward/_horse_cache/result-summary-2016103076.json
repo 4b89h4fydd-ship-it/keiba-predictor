@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016103076",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2019/01/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "みずがめ座特別(3歳)",
+    "finish": "4",
+    "prize": 3.1
+   },
+   {
+    "date": "2019/01/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳3組",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2018/12/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系2歳5組",
+    "finish": "1",
+    "prize": 38.0
+   },
+   {
+    "date": "2018/12/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系2歳5組",
+    "finish": "2",
+    "prize": 8.8
+   },
+   {
+    "date": "2018/12/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳5組",
+    "finish": "3",
+    "prize": 5.0
+   },
+   {
+    "date": "2018/11/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "オータムライト級カッ(2歳)",
+    "finish": "5",
+    "prize": 2.5
+   },
+   {
+    "date": "2018/10/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2019/01/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/01/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/12/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

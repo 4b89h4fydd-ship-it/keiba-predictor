@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023110055",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/25",
+    "venue": "4京都9",
+    "circuit": "JRA",
+    "race_name": "壬生特別(2勝クラス)",
+    "finish": "4",
+    "prize": 240.0
+   },
+   {
+    "date": "2026/10/04",
+    "venue": "4京都2",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "5",
+    "prize": 119.0
+   },
+   {
+    "date": "2026/07/04",
+    "venue": "2小倉3",
+    "circuit": "JRA",
+    "race_name": "小郡特別(1勝クラス)",
+    "finish": "1",
+    "prize": 1168.7
+   },
+   {
+    "date": "2026/04/11",
+    "venue": "2阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "3",
+    "prize": 210.0
+   },
+   {
+    "date": "2026/03/15",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "5",
+    "prize": 82.0
+   },
+   {
+    "date": "2026/01/31",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "クロッカスS(L)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/21",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "朝日フューチュリティ(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/15",
+    "venue": "4京都3",
+    "circuit": "JRA",
+    "race_name": "デイリー杯2歳S(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/20",
+    "venue": "4阪神6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 750.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/07/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/09/20",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

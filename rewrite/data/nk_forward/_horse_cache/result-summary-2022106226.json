@@ -1,0 +1,128 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106226",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/11/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベFEVE(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C15組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C7組",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/09/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ゆうた&なな結婚記念(C)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "仕掛け花火特別(C)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "好きです笠松競馬(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/08/24",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/12",
+    "venue": "2福島5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/25",
+    "venue": "1新潟8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 56.0
+   },
+   {
+    "date": "2025/03/16",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/02",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

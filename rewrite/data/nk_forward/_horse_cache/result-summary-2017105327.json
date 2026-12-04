@@ -1,0 +1,229 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017105327",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2022/12/11",
+    "venue": "シャティン",
+    "circuit": "OVS",
+    "race_name": "香港マイル(GI)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/20",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "マイルチャンピオンS(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/09",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "毎日王冠(GII)",
+    "finish": "1",
+    "prize": 6770.0
+   },
+   {
+    "date": "2022/06/05",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "安田記念(GI)",
+    "finish": "3",
+    "prize": 4554.6
+   },
+   {
+    "date": "2022/03/27",
+    "venue": "2中京6",
+    "circuit": "JRA",
+    "race_name": "高松宮記念(GI)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/12",
+    "venue": "シャティン",
+    "circuit": "OVS",
+    "race_name": "香港マイル(GI)",
+    "finish": "3",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/21",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "マイルチャンピオンS(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/06",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "安田記念(GI)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/04",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "大阪杯(GI)",
+    "finish": "5",
+    "prize": 1350.0
+   },
+   {
+    "date": "2020/11/22",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "マイルチャンピオンS(GI)",
+    "finish": "5",
+    "prize": 1300.0
+   },
+   {
+    "date": "2020/10/11",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "毎日王冠(GII)",
+    "finish": "1",
+    "prize": 6777.0
+   },
+   {
+    "date": "2020/05/31",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "2",
+    "prize": 8762.8
+   },
+   {
+    "date": "2020/04/19",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "2",
+    "prize": 5103.8
+   },
+   {
+    "date": "2019/12/15",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "朝日フューチュリティ(GI)",
+    "finish": "1",
+    "prize": 7113.4
+   },
+   {
+    "date": "2019/10/05",
+    "venue": "4東京1",
+    "circuit": "JRA",
+    "race_name": "サウジアラビアRC(GIII)",
+    "finish": "1",
+    "prize": 3331.5
+   },
+   {
+    "date": "2019/06/02",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/12/11",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "毎日王冠",
+    "grade": "G2",
+    "prize": 6770.0,
+    "date": "2022/10/09",
+    "race_name": "毎日王冠(GII)"
+   },
+   {
+    "finish": 3,
+    "name": "安田記念",
+    "grade": "G1",
+    "prize": 4554.6,
+    "date": "2022/06/05",
+    "race_name": "安田記念(GI)"
+   },
+   {
+    "finish": 3,
+    "name": "香港マイル",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2021/12/12",
+    "race_name": "香港マイル(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "毎日王冠",
+    "grade": "G2",
+    "prize": 6777.0,
+    "date": "2020/10/11",
+    "race_name": "毎日王冠(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "東京優駿",
+    "grade": "G1",
+    "prize": 8762.8,
+    "date": "2020/05/31",
+    "race_name": "東京優駿(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "皐月賞",
+    "grade": "G1",
+    "prize": 5103.8,
+    "date": "2020/04/19",
+    "race_name": "皐月賞(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "朝日フューチュリティ",
+    "grade": "G1",
+    "prize": 7113.4,
+    "date": "2019/12/15",
+    "race_name": "朝日フューチュリティ(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "サウジアラビアRC",
+    "grade": "G3",
+    "prize": 3331.5,
+    "date": "2019/10/05",
+    "race_name": "サウジアラビアRC(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2022/10/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/10/11",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/12/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/10/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/06/02",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

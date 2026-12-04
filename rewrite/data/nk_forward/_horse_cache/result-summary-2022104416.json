@@ -1,0 +1,133 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104416",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/01",
+    "venue": "4東京11",
+    "circuit": "JRA",
+    "race_name": "天皇賞(秋)(GI)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/04",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "毎日王冠(GII)",
+    "finish": "3",
+    "prize": 1717.2
+   },
+   {
+    "date": "2026/08/16",
+    "venue": "1札幌8",
+    "circuit": "JRA",
+    "race_name": "札幌記念(GII)",
+    "finish": "3",
+    "prize": 1816.0
+   },
+   {
+    "date": "2026/07/12",
+    "venue": "1函館10",
+    "circuit": "JRA",
+    "race_name": "巴賞(OP)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/31",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "白富士S(L)",
+    "finish": "4",
+    "prize": 420.0
+   },
+   {
+    "date": "2025/12/07",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "元町S(3勝クラス)",
+    "finish": "1",
+    "prize": 1877.8
+   },
+   {
+    "date": "2025/10/19",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "甲斐路S(3勝クラス)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/01",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/04",
+    "venue": "2東京4",
+    "circuit": "JRA",
+    "race_name": "プリンシパルS(L)",
+    "finish": "1",
+    "prize": 2029.4
+   },
+   {
+    "date": "2025/03/09",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "報知弥生ディープ記念(GII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/08",
+    "venue": "1東京3",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "1",
+    "prize": 620.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/01",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "毎日王冠",
+    "grade": "G2",
+    "prize": 1717.2,
+    "date": "2026/10/04",
+    "race_name": "毎日王冠(GII)"
+   },
+   {
+    "finish": 3,
+    "name": "札幌記念",
+    "grade": "G2",
+    "prize": 1816.0,
+    "date": "2026/08/16",
+    "race_name": "札幌記念(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/12/07",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/05/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/02/08",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

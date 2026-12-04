@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022103387",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2024/08/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アイヌ文化のふるさと(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2024/06/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/08/21",
+  "graded": [],
+  "win_races": []
+ }
+}

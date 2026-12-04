@@ -1,0 +1,91 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023103752",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-08-01",
+   "track": "中京",
+   "raceNumber": 7,
+   "raceId": "202607020307",
+   "title": "豊橋S(3勝クラス)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 93.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-10",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202605020611",
+   "title": "NHKマイルC(GI)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 92.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-04",
+   "track": "阪神",
+   "raceNumber": 11,
+   "raceId": "202609020311",
+   "title": "チャーチルダウンズC(GIII)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 95.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-12-27",
+   "track": "中山",
+   "raceNumber": 11,
+   "raceId": "202506050711",
+   "title": "ホープフルS(GI)",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 121.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-18",
+   "track": "東京",
+   "raceNumber": 9,
+   "raceId": "202505040609",
+   "title": "アイビーS(L)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 106.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-08-10",
+   "track": "中京",
+   "raceNumber": 3,
+   "raceId": "202507030603",
+   "title": "2歳未勝利",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 93.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-06-07",
+   "track": "阪神",
+   "raceNumber": 5,
+   "raceId": "202509030105",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 96.3,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

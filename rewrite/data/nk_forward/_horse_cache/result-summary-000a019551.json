@@ -1,0 +1,48 @@
+{
+ "kind": "result-summary",
+ "horse_id": "000a019551",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/08/20",
+    "venue": "ヨーク",
+    "circuit": "OVS",
+    "race_name": "ヨークシャーオークス(GI)",
+    "finish": "3",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/30",
+    "venue": "イギリス",
+    "circuit": "OVS",
+    "race_name": "ナッソーS(GI)",
+    "finish": "2",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/08/20",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "ヨークシャーオークス",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2020/08/20",
+    "race_name": "ヨークシャーオークス(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "ナッソーS",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2020/07/30",
+    "race_name": "ナッソーS(GI)"
+   }
+  ],
+  "win_races": []
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021106211",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2025/08/17",
+    "venue": "1札幌8",
+    "circuit": "JRA",
+    "race_name": "阿寒湖特別(2勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/26",
+    "venue": "1札幌1",
+    "circuit": "JRA",
+    "race_name": "ライラック賞(2勝クラス)",
+    "finish": "2",
+    "prize": 628.2
+   },
+   {
+    "date": "2024/06/30",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "ラジオNIKKEI賞(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/27",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "テレビ東京杯青葉賞(GII)",
+    "finish": "5",
+    "prize": 540.0
+   },
+   {
+    "date": "2024/02/04",
+    "venue": "1東京4",
+    "circuit": "JRA",
+    "race_name": "ゆりかもめ賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1091.0
+   },
+   {
+    "date": "2023/12/28",
+    "venue": "5中山9",
+    "circuit": "JRA",
+    "race_name": "ホープフルS(GI)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/03",
+    "venue": "5中山2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2023/11/12",
+    "venue": "5東京4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2023/08/20",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 290.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/08/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/02/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/12/03",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

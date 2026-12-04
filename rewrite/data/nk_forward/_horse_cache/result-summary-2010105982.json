@@ -1,0 +1,228 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010105982",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2014/05/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3二",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3 4歳ア",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3 4歳ウ",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2014/01/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3 4歳ウ",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/21",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/09",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B2七組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/25",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "二戸まつりレースB2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳B1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/28",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ひまわり賞(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "楽天銀行賞3歳100",
+    "finish": "4",
+    "prize": 1.7
+   },
+   {
+    "date": "2013/06/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳1組特選",
+    "finish": "2",
+    "prize": 4.8
+   },
+   {
+    "date": "2013/06/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋CCメロン賞",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/06/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳3組",
+    "finish": "1",
+    "prize": 21.0
+   },
+   {
+    "date": "2013/05/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳5組",
+    "finish": "1",
+    "prize": 21.0
+   },
+   {
+    "date": "2013/05/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "祝愛知県馬主協会50",
+    "finish": "4",
+    "prize": 1.0
+   },
+   {
+    "date": "2013/05/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳2組",
+    "finish": "4",
+    "prize": 1.0
+   },
+   {
+    "date": "2013/04/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳5組",
+    "finish": "1",
+    "prize": 21.0
+   },
+   {
+    "date": "2013/04/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳9組",
+    "finish": "1",
+    "prize": 21.0
+   },
+   {
+    "date": "2013/03/09",
+    "venue": "2中山5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/01/20",
+    "venue": "1中京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/16",
+    "venue": "5中山6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/28",
+    "venue": "2新潟5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/14",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2014/05/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/02/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/06/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/05/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/04/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/04/05",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

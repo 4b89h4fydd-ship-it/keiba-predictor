@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021104259",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2024/02/08",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "御嶽宿特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "中津川宿特別(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "初時雨特別(2歳)",
+    "finish": "3",
+    "prize": 16.4
+   },
+   {
+    "date": "2023/11/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "仲の冬特別(2歳)",
+    "finish": "5",
+    "prize": 4.1
+   },
+   {
+    "date": "2023/11/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "姫小菊特別(2歳)",
+    "finish": "5",
+    "prize": 4.1
+   },
+   {
+    "date": "2023/10/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "星月夜特別(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ネクストスター笠松(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ローズ特別(2歳)",
+    "finish": "5",
+    "prize": 4.1
+   },
+   {
+    "date": "2023/09/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ジュニアクラウン(OP)(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "秋風ジュニア(OP)(2歳)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2023/08/04",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "2歳2組",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/07/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "芙蓉特別(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "2歳新馬戦",
+    "finish": "2",
+    "prize": 59.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/02/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/08/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

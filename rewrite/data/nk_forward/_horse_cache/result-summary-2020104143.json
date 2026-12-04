@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104143",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2023/01/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ストーム賞(3歳)",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2023/01/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川崎デビュー新馬(3歳)",
+    "finish": "2",
+    "prize": 100.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/01/30",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106014",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2エ C3 選抜馬(C2C3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(C3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイム(C3)",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/03/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3 4歳イ",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3 4歳エ",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2026/02/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3五 六",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2026/01/09",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイムチャレン(C3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2025/11/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイムチャレン(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/31",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017106613",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/10/18",
+    "venue": "4新潟4",
+    "circuit": "JRA",
+    "race_name": "信越S(L)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/20",
+    "venue": "2中京4",
+    "circuit": "JRA",
+    "race_name": "関西TVローズS(GII)",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/24",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "優駿牝馬(GI)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/12",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/07",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "チューリップ賞(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/08",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "阪神ジュベナイルF(GI)",
+    "finish": "4",
+    "prize": 980.0
+   },
+   {
+    "date": "2019/08/25",
+    "venue": "2新潟10",
+    "circuit": "JRA",
+    "race_name": "新潟2歳S(GIII)",
+    "finish": "1",
+    "prize": 3156.7
+   },
+   {
+    "date": "2019/08/03",
+    "venue": "2新潟3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/10/18",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "新潟2歳S",
+    "grade": "G3",
+    "prize": 3156.7,
+    "date": "2019/08/25",
+    "race_name": "新潟2歳S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2019/08/25",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/08/03",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

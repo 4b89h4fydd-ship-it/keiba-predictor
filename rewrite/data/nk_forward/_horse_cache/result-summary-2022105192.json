@@ -1,0 +1,153 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022105192",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/01",
+    "venue": "4京都11",
+    "circuit": "JRA",
+    "race_name": "まほろばS(L)",
+    "finish": "5",
+    "prize": 270.0
+   },
+   {
+    "date": "2026/09/27",
+    "venue": "4阪神9",
+    "circuit": "JRA",
+    "race_name": "ポートアイランドS(L)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/21",
+    "venue": "3東京6",
+    "circuit": "JRA",
+    "race_name": "府中牝馬S(GIII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/11",
+    "venue": "2阪神5",
+    "circuit": "JRA",
+    "race_name": "サンスポ杯阪神牝馬S(GII)",
+    "finish": "5",
+    "prize": 550.0
+   },
+   {
+    "date": "2026/01/24",
+    "venue": "1京都8",
+    "circuit": "JRA",
+    "race_name": "睦月S(OP)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/20",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "ターコイズS(GIII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/19",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "秋華賞(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/14",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "関西TVローズS(GII)",
+    "finish": "4",
+    "prize": 780.0
+   },
+   {
+    "date": "2025/05/25",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "優駿牝馬(GI)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/13",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/02",
+    "venue": "1阪神2",
+    "circuit": "JRA",
+    "race_name": "チューリップ賞(GII)",
+    "finish": "3",
+    "prize": 1315.4
+   },
+   {
+    "date": "2024/12/08",
+    "venue": "7京都4",
+    "circuit": "JRA",
+    "race_name": "阪神ジュベナイルF(GI)",
+    "finish": "2",
+    "prize": 2636.4
+   },
+   {
+    "date": "2024/10/12",
+    "venue": "5京都3",
+    "circuit": "JRA",
+    "race_name": "紫菊賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1085.4
+   },
+   {
+    "date": "2024/08/18",
+    "venue": "2中京4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/01",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "チューリップ賞",
+    "grade": "G2",
+    "prize": 1315.4,
+    "date": "2025/03/02",
+    "race_name": "チューリップ賞(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "阪神ジュベナイルF",
+    "grade": "G1",
+    "prize": 2636.4,
+    "date": "2024/12/08",
+    "race_name": "阪神ジュベナイルF(GI)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2024/10/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/08/18",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023106850",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-08-30",
+   "track": "新潟",
+   "raceNumber": 8,
+   "raceId": "202604030408",
+   "title": "新潟記念(GIII)",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 119.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-19",
+   "track": "中山",
+   "raceNumber": 11,
+   "raceId": "202606030811",
+   "title": "皐月賞(GI)",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 117.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-10",
+   "track": "京都",
+   "raceNumber": 11,
+   "raceId": "202608020411",
+   "title": "きさらぎ賞(GIII)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 108.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-24",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202505050611",
+   "title": "東京スポーツ杯2歳S(GII)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 106.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-11",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202505040311",
+   "title": "サウジアラビアRC(GIII)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 94.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-07-27",
+   "track": "新潟",
+   "raceNumber": 2,
+   "raceId": "202504020202",
+   "title": "2歳未勝利",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 107.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-06-07",
+   "track": "東京",
+   "raceNumber": 5,
+   "raceId": "202505030105",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 95.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

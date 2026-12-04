@@ -1,0 +1,224 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019103030",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2023/12/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "さな夢賞ことり大神祭(B1)",
+    "finish": "2",
+    "prize": 14.7
+   },
+   {
+    "date": "2023/12/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "KDB陽子初金沢競馬(B1特別)",
+    "finish": "2",
+    "prize": 14.7
+   },
+   {
+    "date": "2023/11/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "七五三特別(B1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "恋路賞(B1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B13",
+    "finish": "1",
+    "prize": 46.0
+   },
+   {
+    "date": "2023/09/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "山中節の祭典こいこい(B1)",
+    "finish": "4",
+    "prize": 5.5
+   },
+   {
+    "date": "2023/08/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "笹川慎司中村実郎片山(B2)",
+    "finish": "1",
+    "prize": 44.0
+   },
+   {
+    "date": "2023/08/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "アンモビウム賞(B2以下)",
+    "finish": "2",
+    "prize": 14.4
+   },
+   {
+    "date": "2023/07/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "奥能登地震被災地復興(B2)",
+    "finish": "4",
+    "prize": 5.2
+   },
+   {
+    "date": "2023/05/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3二 三",
+    "finish": "5",
+    "prize": 8.8
+   },
+   {
+    "date": "2023/04/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "さいたまスイーツ賞(C3)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2023/03/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3 4歳イ",
+    "finish": "3",
+    "prize": 16.0
+   },
+   {
+    "date": "2023/02/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3 4歳エ",
+    "finish": "3",
+    "prize": 16.0
+   },
+   {
+    "date": "2022/12/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "エリカ賞(C2以下)",
+    "finish": "1",
+    "prize": 36.0
+   },
+   {
+    "date": "2022/11/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C111",
+    "finish": "3",
+    "prize": 5.9
+   },
+   {
+    "date": "2022/11/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "持田裕☆馬主になりた(C2)",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2022/10/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C29",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2022/10/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C29",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2022/09/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C215",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2022/08/20",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/16",
+    "venue": "2福島5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/15",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/29",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 6,
+  "ovs_wins": 0,
+  "last_date": "2023/12/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/10/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/08/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/04/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/12/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/11/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/09/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

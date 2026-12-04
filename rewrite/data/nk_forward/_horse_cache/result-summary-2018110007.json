@@ -1,0 +1,245 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018110007",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2023/11/19",
+    "venue": "3京都6",
+    "circuit": "JRA",
+    "race_name": "マイルチャンピオンS(GI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/08",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "毎日王冠(GII)",
+    "finish": "3",
+    "prize": 1712.2
+   },
+   {
+    "date": "2023/06/04",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "安田記念(GI)",
+    "finish": "3",
+    "prize": 4554.0
+   },
+   {
+    "date": "2023/04/23",
+    "venue": "1京都2",
+    "circuit": "JRA",
+    "race_name": "読売マイラーズC(GII)",
+    "finish": "1",
+    "prize": 6006.4
+   },
+   {
+    "date": "2023/02/26",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "中山記念(GII)",
+    "finish": "4",
+    "prize": 1000.0
+   },
+   {
+    "date": "2022/12/11",
+    "venue": "シャティン",
+    "circuit": "OVS",
+    "race_name": "香港マイル(GI)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/20",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "マイルチャンピオンS(GI)",
+    "finish": "5",
+    "prize": 1800.0
+   },
+   {
+    "date": "2022/10/02",
+    "venue": "4中山9",
+    "circuit": "JRA",
+    "race_name": "スプリンターズS(GI)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/05",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "安田記念(GI)",
+    "finish": "2",
+    "prize": 7309.2
+   },
+   {
+    "date": "2022/03/26",
+    "venue": "メイダン",
+    "circuit": "OVS",
+    "race_name": "ドバイターフ(GI)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/21",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "マイルチャンピオンS(GI)",
+    "finish": "2",
+    "prize": 5298.4
+   },
+   {
+    "date": "2021/10/10",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "毎日王冠(GII)",
+    "finish": "1",
+    "prize": 6791.0
+   },
+   {
+    "date": "2021/06/06",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "安田記念(GI)",
+    "finish": "3",
+    "prize": 3342.6
+   },
+   {
+    "date": "2021/05/09",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "NHKマイルC(GI)",
+    "finish": "1",
+    "prize": 10882.2
+   },
+   {
+    "date": "2021/03/07",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "報知弥生ディープ記念(GII)",
+    "finish": "2",
+    "prize": 2220.8
+   },
+   {
+    "date": "2020/12/19",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "ひいらぎ賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1035.2
+   },
+   {
+    "date": "2020/09/05",
+    "venue": "2札幌7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/11/19",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "毎日王冠",
+    "grade": "G2",
+    "prize": 1712.2,
+    "date": "2023/10/08",
+    "race_name": "毎日王冠(GII)"
+   },
+   {
+    "finish": 3,
+    "name": "安田記念",
+    "grade": "G1",
+    "prize": 4554.0,
+    "date": "2023/06/04",
+    "race_name": "安田記念(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "読売マイラーズC",
+    "grade": "G2",
+    "prize": 6006.4,
+    "date": "2023/04/23",
+    "race_name": "読売マイラーズC(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "安田記念",
+    "grade": "G1",
+    "prize": 7309.2,
+    "date": "2022/06/05",
+    "race_name": "安田記念(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "マイルチャンピオンS",
+    "grade": "G1",
+    "prize": 5298.4,
+    "date": "2021/11/21",
+    "race_name": "マイルチャンピオンS(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "毎日王冠",
+    "grade": "G2",
+    "prize": 6791.0,
+    "date": "2021/10/10",
+    "race_name": "毎日王冠(GII)"
+   },
+   {
+    "finish": 3,
+    "name": "安田記念",
+    "grade": "G1",
+    "prize": 3342.6,
+    "date": "2021/06/06",
+    "race_name": "安田記念(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "NHKマイルC",
+    "grade": "G1",
+    "prize": 10882.2,
+    "date": "2021/05/09",
+    "race_name": "NHKマイルC(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "報知弥生ディープ記念",
+    "grade": "G2",
+    "prize": 2220.8,
+    "date": "2021/03/07",
+    "race_name": "報知弥生ディープ記念(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2023/04/23",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/10/10",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/05/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/12/19",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/09/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

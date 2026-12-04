@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104535",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2023/10/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "天王山賞(C2二)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "しらおか大好き!シラ(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "イエローゴールド特別(3歳)",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2023/07/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ウォーターメロン賞(3歳)",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2023/06/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六 七",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2023/05/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "3",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/04/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 選抜馬",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ローズデビュー(2歳)",
+    "finish": "2",
+    "prize": 108.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/10/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/07/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

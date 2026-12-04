@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104300",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2019/03/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "5",
+    "prize": 15.6
+   },
+   {
+    "date": "2019/02/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8 未受賞(未出走)",
+    "finish": "2",
+    "prize": 49.4
+   },
+   {
+    "date": "2018/12/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/03/01",
+  "graded": [],
+  "win_races": []
+ }
+}

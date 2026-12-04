@@ -1,0 +1,111 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024103009",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2026/10/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "パッカルくんのおとし(2歳)",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2026/10/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "赤十字佐賀県支部杯(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "3",
+    "prize": 10.5
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/08/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2026/07/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道きたやさい賞(2歳)",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2026/07/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北のハードワーカー菊(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町の地酒「縁」と(2歳)",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2026/05/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "3",
+    "prize": 31.5
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "2",
+    "prize": 42.0
+   },
+   {
+    "date": "2026/04/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "3",
+    "prize": 63.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/07",
+  "graded": [],
+  "win_races": []
+ }
+}

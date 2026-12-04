@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019102026",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2023/01/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C29組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C25組",
+    "finish": "3",
+    "prize": 7.0
+   },
+   {
+    "date": "2022/11/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "競馬って素晴らしい!(C)",
+    "finish": "2",
+    "prize": 11.6
+   },
+   {
+    "date": "2021/12/12",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/10",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/05",
+    "venue": "4新潟8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/14",
+    "venue": "4新潟1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/01/30",
+  "graded": [],
+  "win_races": []
+ }
+}

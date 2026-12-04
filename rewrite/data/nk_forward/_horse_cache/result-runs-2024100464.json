@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024100464",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-10-17",
+   "track": "東京",
+   "raceNumber": 9,
+   "raceId": "202605040609",
+   "title": "アイビーS(L)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 107.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-02",
+   "track": "新潟",
+   "raceNumber": 1,
+   "raceId": "202604020401",
+   "title": "2歳未勝利",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 94.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-21",
+   "track": "東京",
+   "raceNumber": 5,
+   "raceId": "202605030605",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 112.3,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

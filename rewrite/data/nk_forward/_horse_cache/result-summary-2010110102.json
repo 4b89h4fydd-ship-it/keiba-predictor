@@ -1,0 +1,409 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010110102",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2016/11/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "JBCスプリント(JpnI)",
+    "finish": "1",
+    "prize": 6000.0
+   },
+   {
+    "date": "2016/09/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京盃競走(JpnII)",
+    "finish": "5",
+    "prize": 175.0
+   },
+   {
+    "date": "2016/08/16",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "クラスターC(JpnIII)",
+    "finish": "1",
+    "prize": 2300.0
+   },
+   {
+    "date": "2016/06/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道スプリントカッ(JpnIII)",
+    "finish": "1",
+    "prize": 2200.0
+   },
+   {
+    "date": "2016/04/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京スプリント競走(JpnIII)",
+    "finish": "3",
+    "prize": 540.0
+   },
+   {
+    "date": "2016/03/15",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "黒船賞[指定交流](JpnIII)",
+    "finish": "1",
+    "prize": 2100.0
+   },
+   {
+    "date": "2015/11/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "JBCスプリント競走(JpnI)",
+    "finish": "2",
+    "prize": 2100.0
+   },
+   {
+    "date": "2015/09/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京盃競走(JpnII)",
+    "finish": "1",
+    "prize": 3500.0
+   },
+   {
+    "date": "2015/08/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "クラスターC(JpnIII)",
+    "finish": "1",
+    "prize": 2300.0
+   },
+   {
+    "date": "2015/06/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道スプリントカッ(JpnIII)",
+    "finish": "3",
+    "prize": 330.0
+   },
+   {
+    "date": "2015/04/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京スプリント競走(JpnIII)",
+    "finish": "1",
+    "prize": 2700.0
+   },
+   {
+    "date": "2015/03/17",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "黒船賞[指定交流](JpnIII)",
+    "finish": "1",
+    "prize": 2100.0
+   },
+   {
+    "date": "2014/12/14",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "カペラS(GIII)",
+    "finish": "1",
+    "prize": 3565.1
+   },
+   {
+    "date": "2014/11/30",
+    "venue": "5京都9",
+    "circuit": "JRA",
+    "race_name": "オータムリーフS(OP)",
+    "finish": "5",
+    "prize": 200.0
+   },
+   {
+    "date": "2014/10/12",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "テレビ静岡賞(1600万下)",
+    "finish": "1",
+    "prize": 1824.3
+   },
+   {
+    "date": "2014/09/27",
+    "venue": "4阪神5",
+    "circuit": "JRA",
+    "race_name": "大阪スポーツ杯(1600万下)",
+    "finish": "3",
+    "prize": 453.8
+   },
+   {
+    "date": "2014/05/18",
+    "venue": "3京都8",
+    "circuit": "JRA",
+    "race_name": "栗東S(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/03",
+    "venue": "3京都3",
+    "circuit": "JRA",
+    "race_name": "天王山S(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/22",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "なにわS(1600万下)",
+    "finish": "1",
+    "prize": 1819.4
+   },
+   {
+    "date": "2014/03/09",
+    "venue": "1阪神4",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "1",
+    "prize": 1020.0
+   },
+   {
+    "date": "2014/02/02",
+    "venue": "1東京2",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/11/23",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "3歳以上1000万下",
+    "finish": "5",
+    "prize": 99.0
+   },
+   {
+    "date": "2013/09/21",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "市原特別(1000万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "数河特別",
+    "finish": "1",
+    "prize": 41.0
+   },
+   {
+    "date": "2013/07/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "恵那峡特別",
+    "finish": "2",
+    "prize": 10.3
+   },
+   {
+    "date": "2013/05/25",
+    "venue": "3京都11",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/20",
+    "venue": "3京都1",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/01/26",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "2",
+    "prize": 280.0
+   },
+   {
+    "date": "2012/12/01",
+    "venue": "5阪神1",
+    "circuit": "JRA",
+    "race_name": "ポインセチア賞(500万下)",
+    "finish": "2",
+    "prize": 391.2
+   },
+   {
+    "date": "2012/11/10",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 9,
+  "ovs_wins": 0,
+  "last_date": "2016/11/03",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "JBCスプリント",
+    "grade": "G1",
+    "prize": 6000.0,
+    "date": "2016/11/03",
+    "race_name": "JBCスプリント(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "クラスターC",
+    "grade": "G3",
+    "prize": 2300.0,
+    "date": "2016/08/16",
+    "race_name": "クラスターC(JpnIII)"
+   },
+   {
+    "finish": 1,
+    "name": "北海道スプリントカッ",
+    "grade": "G3",
+    "prize": 2200.0,
+    "date": "2016/06/09",
+    "race_name": "北海道スプリントカッ(JpnIII)"
+   },
+   {
+    "finish": 3,
+    "name": "東京スプリント競走",
+    "grade": "G3",
+    "prize": 540.0,
+    "date": "2016/04/06",
+    "race_name": "東京スプリント競走(JpnIII)"
+   },
+   {
+    "finish": 1,
+    "name": "黒船賞[指定交流]",
+    "grade": "G3",
+    "prize": 2100.0,
+    "date": "2016/03/15",
+    "race_name": "黒船賞[指定交流](JpnIII)"
+   },
+   {
+    "finish": 2,
+    "name": "JBCスプリント競走",
+    "grade": "G1",
+    "prize": 2100.0,
+    "date": "2015/11/03",
+    "race_name": "JBCスプリント競走(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "東京盃競走",
+    "grade": "G2",
+    "prize": 3500.0,
+    "date": "2015/09/30",
+    "race_name": "東京盃競走(JpnII)"
+   },
+   {
+    "finish": 1,
+    "name": "クラスターC",
+    "grade": "G3",
+    "prize": 2300.0,
+    "date": "2015/08/12",
+    "race_name": "クラスターC(JpnIII)"
+   },
+   {
+    "finish": 3,
+    "name": "北海道スプリントカッ",
+    "grade": "G3",
+    "prize": 330.0,
+    "date": "2015/06/11",
+    "race_name": "北海道スプリントカッ(JpnIII)"
+   },
+   {
+    "finish": 1,
+    "name": "東京スプリント競走",
+    "grade": "G3",
+    "prize": 2700.0,
+    "date": "2015/04/08",
+    "race_name": "東京スプリント競走(JpnIII)"
+   },
+   {
+    "finish": 1,
+    "name": "黒船賞[指定交流]",
+    "grade": "G3",
+    "prize": 2100.0,
+    "date": "2015/03/17",
+    "race_name": "黒船賞[指定交流](JpnIII)"
+   },
+   {
+    "finish": 1,
+    "name": "カペラS",
+    "grade": "G3",
+    "prize": 3565.1,
+    "date": "2014/12/14",
+    "race_name": "カペラS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2016/11/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/08/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/06/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/03/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/09/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/08/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/04/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/03/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/12/14",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2014/10/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2014/03/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2014/03/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2013/08/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2012/11/10",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

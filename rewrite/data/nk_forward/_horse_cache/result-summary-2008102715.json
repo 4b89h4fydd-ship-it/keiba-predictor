@@ -1,0 +1,104 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2008102715",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2012/04/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1五 六",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/04/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1五 六",
+    "finish": "3",
+    "prize": 21.6
+   },
+   {
+    "date": "2012/02/27",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1三 四",
+    "finish": "2",
+    "prize": 36.0
+   },
+   {
+    "date": "2012/02/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "二和特別",
+    "finish": "2",
+    "prize": 51.0
+   },
+   {
+    "date": "2012/01/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2二 三四",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2012/01/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "門松特別",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/12/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "フレッシュステッキ特",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2010/11/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "特選",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2010/10/25",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳3 イ",
+    "finish": "2",
+    "prize": 39.0
+   },
+   {
+    "date": "2010/10/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走新馬",
+    "finish": "2",
+    "prize": 60.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2012/04/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2010/12/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2010/11/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019100830",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2022/07/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 172.",
+    "finish": "2",
+    "prize": 60.0
+   },
+   {
+    "date": "2022/07/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 199万",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 187万",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 208万",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 205万",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 170万",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 246.",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 91万円",
+    "finish": "2",
+    "prize": 104.0
+   },
+   {
+    "date": "2021/08/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 68万円",
+    "finish": "5",
+    "prize": 26.0
+   },
+   {
+    "date": "2021/07/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "5",
+    "prize": 29.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/07/26",
+  "graded": [],
+  "win_races": []
+ }
+}

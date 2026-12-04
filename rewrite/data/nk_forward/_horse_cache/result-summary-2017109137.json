@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017109137",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/01/14",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/29",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "アンドロメダ特別(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/24",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "黒潮ジュニアチャンピ(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/13",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ツガニうどん特別(2歳)",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2019/09/23",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "土佐ジロー特別(2歳)",
+    "finish": "3",
+    "prize": 8.0
+   },
+   {
+    "date": "2019/09/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー1",
+    "finish": "4",
+    "prize": 6.0
+   },
+   {
+    "date": "2019/08/25",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー1",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2019/08/04",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳新馬壱",
+    "finish": "2",
+    "prize": 24.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/01/14",
+  "graded": [],
+  "win_races": []
+ }
+}

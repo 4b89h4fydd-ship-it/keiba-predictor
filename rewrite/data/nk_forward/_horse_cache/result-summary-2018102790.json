@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018102790",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ヤエザクラ賞(C2)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!卵はサンサンエ(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!八丈島レモンジ(C2)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2022/01/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2三 四",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2021/12/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "大豆の特産地鳩山賞(C2五)",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2021/08/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナイスビット特別(3歳C1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳三 四",
+    "finish": "2",
+    "prize": 56.0
+   },
+   {
+    "date": "2021/06/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 七組下",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2021/04/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 四組下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四 五",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "パプリカデビュー(3歳)",
+    "finish": "2",
+    "prize": 108.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/04/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/06/23",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

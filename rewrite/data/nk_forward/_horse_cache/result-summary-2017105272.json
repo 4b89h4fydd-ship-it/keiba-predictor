@@ -1,0 +1,324 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017105272",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2025/07/05",
+    "venue": "2福島3",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上OP",
+    "finish": "5",
+    "prize": 143.0
+   },
+   {
+    "date": "2025/05/03",
+    "venue": "1新潟1",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上OP",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/01",
+    "venue": "1小倉3",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上OP",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/11",
+    "venue": "1中京3",
+    "circuit": "JRA",
+    "race_name": "牛若丸ジャンプS(OP)",
+    "finish": "5",
+    "prize": 175.0
+   },
+   {
+    "date": "2024/10/19",
+    "venue": "4新潟5",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上OP",
+    "finish": "5",
+    "prize": 135.0
+   },
+   {
+    "date": "2024/08/31",
+    "venue": "3新潟7",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上OP",
+    "finish": "3",
+    "prize": 340.0
+   },
+   {
+    "date": "2024/07/27",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "新潟ジャンプS(JGIII)",
+    "finish": "4",
+    "prize": 440.0
+   },
+   {
+    "date": "2024/06/29",
+    "venue": "2福島1",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上OP",
+    "finish": "5",
+    "prize": 135.0
+   },
+   {
+    "date": "2024/04/27",
+    "venue": "1新潟1",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上未勝利",
+    "finish": "1",
+    "prize": 790.0
+   },
+   {
+    "date": "2024/04/06",
+    "venue": "1福島1",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/14",
+    "venue": "1京都5",
+    "circuit": "JRA",
+    "race_name": "日経新春杯(GII)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/05",
+    "venue": "3福島2",
+    "circuit": "JRA",
+    "race_name": "みちのくS(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/16",
+    "venue": "2福島6",
+    "circuit": "JRA",
+    "race_name": "福島テレビOP(OP)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/07",
+    "venue": "1京都6",
+    "circuit": "JRA",
+    "race_name": "鞍馬S(OP)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/26",
+    "venue": "1阪神6",
+    "circuit": "JRA",
+    "race_name": "阪急杯(GIII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/12",
+    "venue": "2小倉2",
+    "circuit": "JRA",
+    "race_name": "北九州短距離S(OP)",
+    "finish": "4",
+    "prize": 350.0
+   },
+   {
+    "date": "2022/11/13",
+    "venue": "5東京4",
+    "circuit": "JRA",
+    "race_name": "オーロC(L)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/22",
+    "venue": "4東京6",
+    "circuit": "JRA",
+    "race_name": "富士S(GII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/26",
+    "venue": "3東京8",
+    "circuit": "JRA",
+    "race_name": "パラダイスS(L)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/29",
+    "venue": "3中京8",
+    "circuit": "JRA",
+    "race_name": "安土城S(L)",
+    "finish": "4",
+    "prize": 380.0
+   },
+   {
+    "date": "2022/05/14",
+    "venue": "2東京7",
+    "circuit": "JRA",
+    "race_name": "京王杯スプリングC(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/27",
+    "venue": "1阪神6",
+    "circuit": "JRA",
+    "race_name": "阪急杯(GIII)",
+    "finish": "4",
+    "prize": 650.0
+   },
+   {
+    "date": "2022/01/08",
+    "venue": "1中山2",
+    "circuit": "JRA",
+    "race_name": "ニューイヤーS(L)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/30",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "MBS賞スワンS(GII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/10",
+    "venue": "4阪神2",
+    "circuit": "JRA",
+    "race_name": "戎橋S(3勝クラス)",
+    "finish": "1",
+    "prize": 1855.7
+   },
+   {
+    "date": "2021/06/20",
+    "venue": "3東京6",
+    "circuit": "JRA",
+    "race_name": "多摩川S(3勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/29",
+    "venue": "3中京7",
+    "circuit": "JRA",
+    "race_name": "志摩S(3勝クラス)",
+    "finish": "2",
+    "prize": 738.0
+   },
+   {
+    "date": "2021/01/31",
+    "venue": "1小倉6",
+    "circuit": "JRA",
+    "race_name": "巌流島S(3勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/05",
+    "venue": "1中京1",
+    "circuit": "JRA",
+    "race_name": "4歳以上2勝クラス",
+    "finish": "1",
+    "prize": 1100.0
+   },
+   {
+    "date": "2020/12/12",
+    "venue": "3中京3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 760.0
+   },
+   {
+    "date": "2020/10/10",
+    "venue": "4新潟1",
+    "circuit": "JRA",
+    "race_name": "朝日岳特別(1勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/26",
+    "venue": "2中京6",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2020/01/18",
+    "venue": "1小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 510.0
+   },
+   {
+    "date": "2019/12/22",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2019/10/05",
+    "venue": "4京都1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/15",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/07/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/04/27",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/10/10",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/01/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/12/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/01/18",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019105207",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2025/01/19",
+    "venue": "1中京7",
+    "circuit": "JRA",
+    "race_name": "日経新春杯(GII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/10",
+    "venue": "6京都4",
+    "circuit": "JRA",
+    "race_name": "エリザベス女王杯(GI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/22",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "産経賞オールカマー(GII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/28",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "天皇賞(春)(GI)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/17",
+    "venue": "1東京7",
+    "circuit": "JRA",
+    "race_name": "ダイヤモンドS(GIII)",
+    "finish": "2",
+    "prize": 1710.0
+   },
+   {
+    "date": "2023/11/12",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "エリザベス女王杯(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/03",
+    "venue": "3新潟8",
+    "circuit": "JRA",
+    "race_name": "新潟記念(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/28",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "目黒記念(GII)",
+    "finish": "3",
+    "prize": 1418.6
+   },
+   {
+    "date": "2023/01/28",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "白富士S(L)",
+    "finish": "1",
+    "prize": 2821.0
+   },
+   {
+    "date": "2022/09/18",
+    "venue": "5中京4",
+    "circuit": "JRA",
+    "race_name": "関西TVローズS(GII)",
+    "finish": "2",
+    "prize": 2128.4
+   },
+   {
+    "date": "2022/06/04",
+    "venue": "3東京1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 770.0
+   },
+   {
+    "date": "2021/11/28",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/01/19",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "ダイヤモンドS",
+    "grade": "G3",
+    "prize": 1710.0,
+    "date": "2024/02/17",
+    "race_name": "ダイヤモンドS(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "目黒記念",
+    "grade": "G2",
+    "prize": 1418.6,
+    "date": "2023/05/28",
+    "race_name": "目黒記念(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "関西TVローズS",
+    "grade": "G2",
+    "prize": 2128.4,
+    "date": "2022/09/18",
+    "race_name": "関西TVローズS(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2023/01/28",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/06/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/11/28",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

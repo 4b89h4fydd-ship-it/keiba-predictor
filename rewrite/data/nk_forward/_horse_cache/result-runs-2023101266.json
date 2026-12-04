@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023101266",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-11-22",
+   "track": "佐賀",
+   "raceNumber": 8,
+   "raceId": "202655112208",
+   "title": "SAGAリベンジャー(C2)",
+   "surface": "ダート",
+   "distance": 900,
+   "timeSeconds": 56.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-08",
+   "track": "佐賀",
+   "raceNumber": 7,
+   "raceId": "202655110807",
+   "title": "SAGAリベンジャー(C2)",
+   "surface": "ダート",
+   "distance": 900,
+   "timeSeconds": 56.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-11",
+   "track": "川崎",
+   "raceNumber": 2,
+   "raceId": "202645091102",
+   "title": "3歳6",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 100.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-21",
+   "track": "川崎",
+   "raceNumber": 6,
+   "raceId": "202645082106",
+   "title": "ユニヴェール賞(3歳)",
+   "surface": "ダート",
+   "distance": 900,
+   "timeSeconds": 58.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-15",
+   "track": "川崎",
+   "raceNumber": 1,
+   "raceId": "202645051501",
+   "title": "3歳9",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 96.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

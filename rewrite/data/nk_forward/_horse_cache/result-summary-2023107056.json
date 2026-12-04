@@ -1,0 +1,80 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023107056",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/29",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "ウェルカムS(3勝クラス)",
+    "finish": "1",
+    "prize": 1897.3
+   },
+   {
+    "date": "2026/09/21",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "神戸新聞杯(GII)",
+    "finish": "4",
+    "prize": 810.0
+   },
+   {
+    "date": "2026/06/07",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "香港ジョッキーCT(2勝クラス)",
+    "finish": "1",
+    "prize": 1597.5
+   },
+   {
+    "date": "2026/04/11",
+    "venue": "3中山5",
+    "circuit": "JRA",
+    "race_name": "ニュージーランドT(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/22",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 820.0
+   },
+   {
+    "date": "2025/11/30",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 750.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/29",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/06/07",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/02/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/11/30",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

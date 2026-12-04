@@ -1,0 +1,125 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104767",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/15",
+    "venue": "5京都4",
+    "circuit": "JRA",
+    "race_name": "エリザベス女王杯(GI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/11",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "アイルランドT(GII)",
+    "finish": "2",
+    "prize": 2232.8
+   },
+   {
+    "date": "2026/05/17",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "ヴィクトリアマイル(GI)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/24",
+    "venue": "1小倉1",
+    "circuit": "JRA",
+    "race_name": "小倉牝馬S(GIII)",
+    "finish": "1",
+    "prize": 3865.1
+   },
+   {
+    "date": "2025/10/19",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "秋華賞(GI)",
+    "finish": "4",
+    "prize": 1700.0
+   },
+   {
+    "date": "2025/09/07",
+    "venue": "4中山2",
+    "circuit": "JRA",
+    "race_name": "紫苑S(GII)",
+    "finish": "2",
+    "prize": 2126.8
+   },
+   {
+    "date": "2025/05/24",
+    "venue": "2東京9",
+    "circuit": "JRA",
+    "race_name": "カーネーションC(1勝クラス)",
+    "finish": "1",
+    "prize": 1134.5
+   },
+   {
+    "date": "2025/03/22",
+    "venue": "2中山7",
+    "circuit": "JRA",
+    "race_name": "フラワーC(GIII)",
+    "finish": "4",
+    "prize": 570.0
+   },
+   {
+    "date": "2024/12/21",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/15",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "アイルランドT",
+    "grade": "G2",
+    "prize": 2232.8,
+    "date": "2026/10/11",
+    "race_name": "アイルランドT(GII)"
+   },
+   {
+    "finish": 1,
+    "name": "小倉牝馬S",
+    "grade": "G3",
+    "prize": 3865.1,
+    "date": "2026/01/24",
+    "race_name": "小倉牝馬S(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "紫苑S",
+    "grade": "G2",
+    "prize": 2126.8,
+    "date": "2025/09/07",
+    "race_name": "紫苑S(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/01/24",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/05/24",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/12/21",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

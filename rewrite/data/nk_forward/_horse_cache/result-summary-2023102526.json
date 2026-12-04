@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102526",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "高知ユナイテッドSC(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/07",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー9",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "坂ノ下賞(C2)",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2026/05/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "大瑠璃賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "5",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/04/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "頬白賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "連翹賞(3歳)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2026/02/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "青鵐特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "六座頭賞(3歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2025/12/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ジングルベル賞(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "初陣(OP)(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳3",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2025/06/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "5",
+    "prize": 42.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/07/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

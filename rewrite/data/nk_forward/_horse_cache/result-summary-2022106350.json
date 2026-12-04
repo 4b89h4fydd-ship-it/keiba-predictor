@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106350",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/06/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ホクレンBB肥料賞(C4)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高山脈襟裳十勝国立(C4)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/15",
+    "venue": "2中山5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/05",
+    "venue": "1中山1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/23",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/06/30",
+  "graded": [],
+  "win_races": []
+ }
+}

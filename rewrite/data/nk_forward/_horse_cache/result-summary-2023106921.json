@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106921",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/17",
+    "venue": "4新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "3",
+    "prize": 210.0
+   },
+   {
+    "date": "2026/08/16",
+    "venue": "1札幌8",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/01",
+    "venue": "1札幌3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "5",
+    "prize": 82.0
+   },
+   {
+    "date": "2026/05/17",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/04/26",
+    "venue": "2東京2",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "5",
+    "prize": 82.0
+   },
+   {
+    "date": "2026/03/22",
+    "venue": "1中京4",
+    "circuit": "JRA",
+    "race_name": "フローラルウォーク賞(1勝クラス)",
+    "finish": "3",
+    "prize": 294.1
+   },
+   {
+    "date": "2026/02/01",
+    "venue": "1東京2",
+    "circuit": "JRA",
+    "race_name": "セントポーリア賞(1勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/13",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "エリカ賞(1勝クラス)",
+    "finish": "4",
+    "prize": 170.0
+   },
+   {
+    "date": "2025/10/11",
+    "venue": "3京都3",
+    "circuit": "JRA",
+    "race_name": "紫菊賞(1勝クラス)",
+    "finish": "4",
+    "prize": 170.0
+   },
+   {
+    "date": "2025/09/14",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 750.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/09/14",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

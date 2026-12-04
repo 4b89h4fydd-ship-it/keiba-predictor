@@ -1,0 +1,224 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104525",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2024/11/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫馬事畜産特別B1(B1B2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/31",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1B2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "尼崎そのだライオンズ(B1B2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1B2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2024/07/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "七夕賞(B2B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "第37回開成町阿波お(B2B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "橘月特別(B1B2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "綾瀬市「オリジナルば(B1B2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "山吹特別(B3)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2024/02/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "初音特別(B2B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "優駿スプリント競走(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "優駿スプリントトライ(OP)(3歳)",
+    "finish": "4",
+    "prize": 51.0
+   },
+   {
+    "date": "2023/05/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "羽田盃競走(重賞)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "京浜盃競走(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/29",
+    "venue": "1小倉6",
+    "circuit": "JRA",
+    "race_name": "くすのき賞(1勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/09",
+    "venue": "1中京4",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "3",
+    "prize": 200.0
+   },
+   {
+    "date": "2022/12/11",
+    "venue": "6阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 520.0
+   },
+   {
+    "date": "2022/11/13",
+    "venue": "3福島4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 210.0
+   },
+   {
+    "date": "2022/10/15",
+    "venue": "4新潟1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 78.0
+   },
+   {
+    "date": "2022/09/24",
+    "venue": "5中京6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 210.0
+   },
+   {
+    "date": "2022/09/03",
+    "venue": "2札幌7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2022/08/20",
+    "venue": "2札幌3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/07",
+    "venue": "1札幌6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/18",
+    "venue": "3阪神1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/11/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/04/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/12/11",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

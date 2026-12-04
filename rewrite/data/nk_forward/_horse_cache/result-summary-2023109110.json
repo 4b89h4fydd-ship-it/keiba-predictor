@@ -1,0 +1,188 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023109110",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "鳥栖市の木モチノキ賞(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー8組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー9組",
+    "finish": "4",
+    "prize": 6.8
+   },
+   {
+    "date": "2026/10/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー10組",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2026/09/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベFEVE(C2)",
+    "finish": "2",
+    "prize": 15.8
+   },
+   {
+    "date": "2026/09/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "九州馬主協会☆結☆佐",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー3組",
+    "finish": "4",
+    "prize": 7.5
+   },
+   {
+    "date": "2026/06/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー3組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "4",
+    "prize": 7.5
+   },
+   {
+    "date": "2026/05/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "パドックリニューアル(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー3組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀ひなたまる賞(3歳)",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/03/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー3組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー3組",
+    "finish": "5",
+    "prize": 3.6
+   },
+   {
+    "date": "2026/02/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "パッカルくんのおとし(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA交流ミヤマキリ(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "山口勲騎手監修「重賞(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ベテルギウス特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "九州産スーパーホープ(2歳)",
+    "finish": "1",
+    "prize": 260.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/05/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

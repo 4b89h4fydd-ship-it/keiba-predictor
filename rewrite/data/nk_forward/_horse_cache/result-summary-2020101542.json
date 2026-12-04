@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020101542",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2023/11/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C28組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/31",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "夜空メル生誕記念20(C)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "かぐら生誕記念(C)",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2023/10/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C31組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/19",
+    "venue": "3小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/16",
+    "venue": "3中京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/04",
+    "venue": "3阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/13",
+    "venue": "1新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/11/14",
+  "graded": [],
+  "win_races": []
+ }
+}

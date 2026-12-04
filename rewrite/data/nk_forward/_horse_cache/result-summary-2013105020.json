@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105020",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2016/10/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー6",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー5",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "新ひだか町百年の赤松(C4)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ルビーフラワー賞(3歳C1)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/15",
+    "venue": "1新潟6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/10/11",
+  "graded": [],
+  "win_races": []
+ }
+}

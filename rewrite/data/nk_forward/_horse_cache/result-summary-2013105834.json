@@ -1,0 +1,492 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105834",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2019/05/03",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "シュラブローズ賞(B2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/20",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B2四組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/07",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "カリブラコア賞(B2)",
+    "finish": "4",
+    "prize": 3.5
+   },
+   {
+    "date": "2019/03/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B2二組",
+    "finish": "5",
+    "prize": 1.7
+   },
+   {
+    "date": "2018/11/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "シュウメイギク賞(B1)",
+    "finish": "2",
+    "prize": 10.4
+   },
+   {
+    "date": "2018/10/28",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B2二組",
+    "finish": "2",
+    "prize": 8.1
+   },
+   {
+    "date": "2018/10/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B2一組",
+    "finish": "3",
+    "prize": 4.5
+   },
+   {
+    "date": "2018/10/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "南部杯カウントダウン(B2)",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2018/09/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "メトロポリタン盛岡N(B2)",
+    "finish": "3",
+    "prize": 4.5
+   },
+   {
+    "date": "2018/09/01",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B2三組",
+    "finish": "3",
+    "prize": 4.5
+   },
+   {
+    "date": "2018/08/21",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "シュウカイドウ賞(B1B2)",
+    "finish": "3",
+    "prize": 5.8
+   },
+   {
+    "date": "2018/08/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ホトトギス賞(B2)",
+    "finish": "4",
+    "prize": 3.2
+   },
+   {
+    "date": "2018/07/23",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B2三組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/09",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ムラサキゴテン賞(B2)",
+    "finish": "4",
+    "prize": 3.2
+   },
+   {
+    "date": "2018/06/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B2一組",
+    "finish": "5",
+    "prize": 1.7
+   },
+   {
+    "date": "2018/06/11",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ナツツバキ賞(B2)",
+    "finish": "4",
+    "prize": 3.2
+   },
+   {
+    "date": "2018/05/27",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "花菜好き胡蝶蘭賞(B2)",
+    "finish": "4",
+    "prize": 3.2
+   },
+   {
+    "date": "2018/05/13",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "メイC(B2)",
+    "finish": "5",
+    "prize": 2.5
+   },
+   {
+    "date": "2018/04/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ハナズオウ賞(B2)",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2018/04/16",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ボンボリザクラ賞(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/01",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ナノハナ賞(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/21",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "春色賞(B2)",
+    "finish": "2",
+    "prize": 8.1
+   },
+   {
+    "date": "2018/01/03",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "門松賞(B1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2017/12/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "バートレイ賞(B1)",
+    "finish": "3",
+    "prize": 4.2
+   },
+   {
+    "date": "2017/12/09",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "アフリカーナ賞(B1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/25",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "オブコニカ賞(B1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/12",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ホワイトベル賞(B1)",
+    "finish": "4",
+    "prize": 3.0
+   },
+   {
+    "date": "2017/10/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "セツザン賞(B1B2)",
+    "finish": "5",
+    "prize": 1.2
+   },
+   {
+    "date": "2017/10/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "セイカルト賞(B1)",
+    "finish": "5",
+    "prize": 1.2
+   },
+   {
+    "date": "2017/09/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "南部杯カウントダウン(B1)",
+    "finish": "2",
+    "prize": 8.4
+   },
+   {
+    "date": "2017/09/16",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "南部杯カウントダウン(B1)",
+    "finish": "4",
+    "prize": 3.0
+   },
+   {
+    "date": "2017/09/04",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "盛岡秋まつり山車賞(B2)",
+    "finish": "3",
+    "prize": 3.0
+   },
+   {
+    "date": "2017/08/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "シルバーメモリー賞(B2)",
+    "finish": "2",
+    "prize": 6.0
+   },
+   {
+    "date": "2017/08/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "テディーベア賞(B1B2)",
+    "finish": "2",
+    "prize": 8.4
+   },
+   {
+    "date": "2017/07/24",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B1三組B2一組混合(B1B2)",
+    "finish": "3",
+    "prize": 4.2
+   },
+   {
+    "date": "2017/07/09",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "たねいちウニまつり賞(B1)",
+    "finish": "5",
+    "prize": 1.2
+   },
+   {
+    "date": "2017/06/25",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "北上みちのく芸能まつ(B1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/12",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "震災復興子ども達に夢(B1)",
+    "finish": "2",
+    "prize": 8.4
+   },
+   {
+    "date": "2017/05/28",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "新食感!岩手・盛岡純(B1)",
+    "finish": "4",
+    "prize": 3.0
+   },
+   {
+    "date": "2017/05/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "アンタレス賞(B1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "清流中津川賞(B1)",
+    "finish": "4",
+    "prize": 3.0
+   },
+   {
+    "date": "2017/04/17",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "震災復興子ども達に夢(B1)",
+    "finish": "3",
+    "prize": 4.2
+   },
+   {
+    "date": "2017/04/03",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "震災復興子ども達に夢(B1)",
+    "finish": "5",
+    "prize": 1.2
+   },
+   {
+    "date": "2017/03/19",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "花巻ひえカレープロジ(B1)",
+    "finish": "5",
+    "prize": 1.2
+   },
+   {
+    "date": "2017/01/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "14thゴールデンホ(C1C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "除月賞(C1C2)",
+    "finish": "4",
+    "prize": 15.6
+   },
+   {
+    "date": "2016/10/31",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "午後の紅茶かなふぅ特(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "稲村ヶ崎特別(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/28",
+    "venue": "2新潟10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/13",
+    "venue": "2新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2016/07/23",
+    "venue": "2福島7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 190.0
+   },
+   {
+    "date": "2016/06/25",
+    "venue": "3東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/19",
+    "venue": "3東京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/03",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/10",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/27",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2015/12/12",
+    "venue": "5中山3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2015/11/01",
+    "venue": "4東京9",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2019/05/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/10/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/04/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/01/03",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

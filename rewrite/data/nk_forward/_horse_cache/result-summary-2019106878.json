@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106878",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2023/07/02",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/25",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "脊振山特別(1勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/27",
+    "venue": "1阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/07/02",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2005103275",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2008/05/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳ア イ",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/04/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳ア イ",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/03/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳ア イ",
+    "finish": "4",
+    "prize": 14.4
+   },
+   {
+    "date": "2008/02/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳ア イ 未出走(未出走)",
+    "finish": "3",
+    "prize": 21.6
+   },
+   {
+    "date": "2008/01/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳ア イ 未受賞",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2007/12/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2008/05/09",
+  "graded": [],
+  "win_races": []
+ }
+}

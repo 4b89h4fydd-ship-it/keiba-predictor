@@ -1,0 +1,104 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102277",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー13",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "花吹雪賞(重賞)",
+    "finish": "3",
+    "prize": 100.0
+   },
+   {
+    "date": "2025/12/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "満天星特別(2歳)",
+    "finish": "4",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/11/29",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "おいでよ東出雲特別(2歳)",
+    "finish": "5",
+    "prize": 9.0
+   },
+   {
+    "date": "2025/11/15",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "JRA認定土佐寒蘭特(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2025/11/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー1",
+    "finish": "4",
+    "prize": 13.5
+   },
+   {
+    "date": "2025/10/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー3",
+    "finish": "4",
+    "prize": 13.5
+   },
+   {
+    "date": "2025/10/04",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "JRA認定潮菊特別(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/13",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "JRA認定堆金菊特別(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/27",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳新馬弐",
+    "finish": "1",
+    "prize": 240.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/11/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

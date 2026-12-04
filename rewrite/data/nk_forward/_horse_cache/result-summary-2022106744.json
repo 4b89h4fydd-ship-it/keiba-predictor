@@ -1,0 +1,101 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106744",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/05/02",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "4歳以上2勝クラス",
+    "finish": "1",
+    "prize": 1190.0
+   },
+   {
+    "date": "2026/02/01",
+    "venue": "1東京2",
+    "circuit": "JRA",
+    "race_name": "4歳以上2勝クラス",
+    "finish": "2",
+    "prize": 480.0
+   },
+   {
+    "date": "2025/02/16",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "共同通信杯(GIII)",
+    "finish": "3",
+    "prize": 1004.7
+   },
+   {
+    "date": "2025/01/26",
+    "venue": "1中山9",
+    "circuit": "JRA",
+    "race_name": "若竹賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1134.5
+   },
+   {
+    "date": "2024/11/30",
+    "venue": "5中山1",
+    "circuit": "JRA",
+    "race_name": "葉牡丹賞(1勝クラス)",
+    "finish": "3",
+    "prize": 273.7
+   },
+   {
+    "date": "2024/10/19",
+    "venue": "4東京5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2024/09/01",
+    "venue": "3新潟8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 83.0
+   },
+   {
+    "date": "2024/07/07",
+    "venue": "2福島4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 290.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/05/02",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "共同通信杯",
+    "grade": "G3",
+    "prize": 1004.7,
+    "date": "2025/02/16",
+    "race_name": "共同通信杯(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/05/02",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/01/26",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/10/19",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

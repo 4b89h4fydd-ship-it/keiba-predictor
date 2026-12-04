@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010100591",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2013/08/03",
+    "venue": "3函館3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/28",
+    "venue": "3函館2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 69.0
+   },
+   {
+    "date": "2013/07/14",
+    "venue": "2函館4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 46.0
+   },
+   {
+    "date": "2013/06/29",
+    "venue": "1函館5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 46.0
+   },
+   {
+    "date": "2013/06/16",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2013/05/11",
+    "venue": "2東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/29",
+    "venue": "1福島6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2013/08/03",
+  "graded": [],
+  "win_races": []
+ }
+}

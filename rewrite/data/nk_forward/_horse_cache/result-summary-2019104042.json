@@ -1,0 +1,64 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019104042",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2023/02/11",
+    "venue": "1阪神1",
+    "circuit": "JRA",
+    "race_name": "須磨特別(2勝クラス)",
+    "finish": "5",
+    "prize": 155.0
+   },
+   {
+    "date": "2023/01/22",
+    "venue": "1中京8",
+    "circuit": "JRA",
+    "race_name": "西尾特別(2勝クラス)",
+    "finish": "3",
+    "prize": 392.4
+   },
+   {
+    "date": "2022/12/17",
+    "venue": "6阪神5",
+    "circuit": "JRA",
+    "race_name": "甲東特別(2勝クラス)",
+    "finish": "2",
+    "prize": 608.0
+   },
+   {
+    "date": "2021/09/25",
+    "venue": "5中京6",
+    "circuit": "JRA",
+    "race_name": "野路菊S(OP)",
+    "finish": "1",
+    "prize": 1616.8
+   },
+   {
+    "date": "2021/08/01",
+    "venue": "1函館10",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/02/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/09/25",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/08/01",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

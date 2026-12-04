@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019109105",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2022/09/09",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2022/08/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳未勝利リミテッド",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2021/12/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利リミテッド",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利リミテッド",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2021/10/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳初出走",
+    "finish": "2",
+    "prize": 92.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/09/09",
+  "graded": [],
+  "win_races": []
+ }
+}

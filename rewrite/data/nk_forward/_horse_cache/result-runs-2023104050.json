@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023104050",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-11-14",
+   "track": "福島",
+   "raceNumber": 4,
+   "raceId": "202603030304",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1150,
+   "timeSeconds": 68.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-25",
+   "track": "新潟",
+   "raceNumber": 12,
+   "raceId": "202604040412",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 71.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-23",
+   "track": "中京",
+   "raceNumber": 8,
+   "raceId": "202607030208",
+   "title": "豊川特別(1勝クラス)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 73.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-19",
+   "track": "阪神",
+   "raceNumber": 6,
+   "raceId": "202609020806",
+   "title": "3歳1勝クラス",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 72.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-22",
+   "track": "阪神",
+   "raceNumber": 2,
+   "raceId": "202609010202",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 72.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-12-27",
+   "track": "中山",
+   "raceNumber": 6,
+   "raceId": "202506050706",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 73.5,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

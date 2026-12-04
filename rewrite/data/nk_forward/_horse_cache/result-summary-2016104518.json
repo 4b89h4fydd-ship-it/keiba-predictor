@@ -1,0 +1,151 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104518",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/01/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C16組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C17組",
+    "finish": "3",
+    "prize": 4.3
+   },
+   {
+    "date": "2019/12/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C18組",
+    "finish": "4",
+    "prize": 2.7
+   },
+   {
+    "date": "2019/11/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C17組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C7組",
+    "finish": "5",
+    "prize": 1.6
+   },
+   {
+    "date": "2019/10/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳9組",
+    "finish": "4",
+    "prize": 3.0
+   },
+   {
+    "date": "2019/10/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳10組",
+    "finish": "2",
+    "prize": 8.4
+   },
+   {
+    "date": "2019/09/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "3",
+    "prize": 4.8
+   },
+   {
+    "date": "2019/09/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "2",
+    "prize": 8.4
+   },
+   {
+    "date": "2019/08/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "3",
+    "prize": 4.8
+   },
+   {
+    "date": "2019/08/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "3",
+    "prize": 4.8
+   },
+   {
+    "date": "2019/07/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳10組",
+    "finish": "4",
+    "prize": 3.0
+   },
+   {
+    "date": "2019/07/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "2",
+    "prize": 8.4
+   },
+   {
+    "date": "2019/05/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインゴールド特別(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/30",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/28",
+    "venue": "5阪神9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/13",
+    "venue": "4京都4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/01/15",
+  "graded": [],
+  "win_races": []
+ }
+}

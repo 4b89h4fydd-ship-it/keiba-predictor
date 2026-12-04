@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019109117",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2022/07/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ブルースター賞(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "スターダム特別(3歳)",
+    "finish": "5",
+    "prize": 6.4
+   },
+   {
+    "date": "2022/06/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀競馬移転開設50(3歳)",
+    "finish": "1",
+    "prize": 37.0
+   },
+   {
+    "date": "2022/05/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "スターダスト特別(3歳)",
+    "finish": "3",
+    "prize": 14.4
+   },
+   {
+    "date": "2022/05/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "うまかつジョッキーズ(3歳)",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2022/04/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "さがけいば無料ネット(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ブライトスター特選(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ウインタースター特選(OP)(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "花吹雪賞(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA交流ミヤマキリ(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "たんぽぽ賞チャレンジ(2歳)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2021/11/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA認定天山特別(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "落葉賞(2歳)",
+    "finish": "3",
+    "prize": 6.4
+   },
+   {
+    "date": "2021/10/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "おおいた和牛争奪杯(2歳)",
+    "finish": "4",
+    "prize": 3.2
+   },
+   {
+    "date": "2021/10/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ベテルギウス特別(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA認定九州ジュニ(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "令和3年8月佐賀県豪(2歳)",
+    "finish": "3",
+    "prize": 6.4
+   },
+   {
+    "date": "2021/08/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "うまかつ.net賞(2歳)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2021/08/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ひまわり賞チャレンジ",
+    "finish": "3",
+    "prize": 12.8
+   },
+   {
+    "date": "2021/05/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 9.6
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/07/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/06/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/12/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/08/28",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

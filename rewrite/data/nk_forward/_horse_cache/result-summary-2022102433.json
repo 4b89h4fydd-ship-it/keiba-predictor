@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102433",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2025/06/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳11 1213(3歳12)",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2025/06/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳12 13",
+    "finish": "2",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/03/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳14 1516(3歳15)",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/06/30",
+  "graded": [],
+  "win_races": []
+ }
+}

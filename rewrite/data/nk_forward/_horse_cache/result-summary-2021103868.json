@@ -1,0 +1,281 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021103868",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松グランプリ(重賞)",
+    "finish": "1",
+    "prize": 1400.0
+   },
+   {
+    "date": "2026/07/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "オッズパーク杯A1",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京スプリント競走(JpnIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フジノウェーブ記念競(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/01",
+    "venue": "1東京2",
+    "circuit": "JRA",
+    "race_name": "根岸S(GIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "カペラS(GIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "JBCスプリント(JpnI)",
+    "finish": "4",
+    "prize": 800.0
+   },
+   {
+    "date": "2025/09/07",
+    "venue": "ソウル",
+    "circuit": "OVS",
+    "race_name": "コリアスプリント(GIII)",
+    "finish": "2",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/11",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "クラスターC(JpnIII)",
+    "finish": "4",
+    "prize": 390.0
+   },
+   {
+    "date": "2025/06/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "さきたま杯[指定交流(JpnI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/22",
+    "venue": "キングアブドゥル",
+    "circuit": "OVS",
+    "race_name": "リヤドダートスプリン(GII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/08",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "カペラS(GIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JBCスプリント(JpnI)",
+    "finish": "2",
+    "prize": 2560.0
+   },
+   {
+    "date": "2024/10/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京盃競走(JpnII)",
+    "finish": "1",
+    "prize": 4000.0
+   },
+   {
+    "date": "2024/08/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道スプリントカッ(JpnIII)",
+    "finish": "1",
+    "prize": 2400.0
+   },
+   {
+    "date": "2024/04/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫チャンピオンシッ(JpnII)",
+    "finish": "2",
+    "prize": 1600.0
+   },
+   {
+    "date": "2024/03/10",
+    "venue": "1中京2",
+    "circuit": "JRA",
+    "race_name": "昇竜S(OP)",
+    "finish": "1",
+    "prize": 1821.7
+   },
+   {
+    "date": "2024/02/18",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "ヒヤシンスS(L)",
+    "finish": "5",
+    "prize": 190.0
+   },
+   {
+    "date": "2023/12/23",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "2歳1勝クラス",
+    "finish": "1",
+    "prize": 780.0
+   },
+   {
+    "date": "2023/11/11",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "オキザリス賞(1勝クラス)",
+    "finish": "2",
+    "prize": 440.2
+   },
+   {
+    "date": "2023/10/21",
+    "venue": "4新潟3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2023/09/30",
+    "venue": "4阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2023/09/09",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2023/07/01",
+    "venue": "3中京1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/04",
+    "venue": "3阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 290.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/19",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "コリアスプリント",
+    "grade": "G3",
+    "prize": 0.0,
+    "date": "2025/09/07",
+    "race_name": "コリアスプリント(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "JBCスプリント",
+    "grade": "G1",
+    "prize": 2560.0,
+    "date": "2024/11/04",
+    "race_name": "JBCスプリント(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "東京盃競走",
+    "grade": "G2",
+    "prize": 4000.0,
+    "date": "2024/10/03",
+    "race_name": "東京盃競走(JpnII)"
+   },
+   {
+    "finish": 1,
+    "name": "北海道スプリントカッ",
+    "grade": "G3",
+    "prize": 2400.0,
+    "date": "2024/08/15",
+    "race_name": "北海道スプリントカッ(JpnIII)"
+   },
+   {
+    "finish": 2,
+    "name": "兵庫チャンピオンシッ",
+    "grade": "G2",
+    "prize": 1600.0,
+    "date": "2024/04/29",
+    "race_name": "兵庫チャンピオンシッ(JpnII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/11/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/10/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/03/10",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/12/23",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/10/21",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

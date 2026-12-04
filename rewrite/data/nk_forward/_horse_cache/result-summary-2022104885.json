@@ -1,0 +1,125 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104885",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/05",
+    "venue": "4中山1",
+    "circuit": "JRA",
+    "race_name": "京成杯オータムH(GIII)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/21",
+    "venue": "3東京6",
+    "circuit": "JRA",
+    "race_name": "府中牝馬S(GIII)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/19",
+    "venue": "1福島4",
+    "circuit": "JRA",
+    "race_name": "福島牝馬S(GIII)",
+    "finish": "5",
+    "prize": 400.0
+   },
+   {
+    "date": "2026/01/24",
+    "venue": "1小倉1",
+    "circuit": "JRA",
+    "race_name": "小倉牝馬S(GIII)",
+    "finish": "4",
+    "prize": 570.0
+   },
+   {
+    "date": "2025/10/19",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "秋華賞(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/14",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "関西TVローズS(GII)",
+    "finish": "2",
+    "prize": 2137.2
+   },
+   {
+    "date": "2025/06/28",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "柳川特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1563.3
+   },
+   {
+    "date": "2025/05/03",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "スイートピーS(L)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/09",
+    "venue": "1阪神4",
+    "circuit": "JRA",
+    "race_name": "アルメリア賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1129.6
+   },
+   {
+    "date": "2024/12/07",
+    "venue": "4中京3",
+    "circuit": "JRA",
+    "race_name": "つわぶき賞(1勝クラス)",
+    "finish": "4",
+    "prize": 160.0
+   },
+   {
+    "date": "2024/10/05",
+    "venue": "5京都1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/09/05",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "関西TVローズS",
+    "grade": "G2",
+    "prize": 2137.2,
+    "date": "2025/09/14",
+    "race_name": "関西TVローズS(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/06/28",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/03/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/10/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

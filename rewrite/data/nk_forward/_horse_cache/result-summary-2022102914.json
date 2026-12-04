@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2022102914",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-05",
  "value": {
   "races": [
+   {
+    "date": "2026/12/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "飛騨高山温泉特別(C)",
+    "finish": "5",
+    "prize": 6.0
+   },
    {
     "date": "2026/11/19",
     "venue": "笠松",
@@ -168,7 +176,7 @@
   "jra_wins": 0,
   "nar_wins": 3,
   "ovs_wins": 0,
-  "last_date": "2026/11/19",
+  "last_date": "2026/12/03",
   "graded": [],
   "win_races": [
    {

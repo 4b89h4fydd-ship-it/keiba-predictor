@@ -1,0 +1,152 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013101171",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2017/02/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3六 七",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3 4歳エオ",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3八 九十(C3九)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7 ロ",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2016/10/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "和☆智結婚25周年記(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "飯田風の盆特別(C2)",
+    "finish": "5",
+    "prize": 0.8
+   },
+   {
+    "date": "2016/09/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 5",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2016/09/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3B二走ー3(3歳二走)",
+    "finish": "4",
+    "prize": 1.4
+   },
+   {
+    "date": "2016/08/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー4(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー3(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー5(3歳)",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2016/07/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー6(3歳)",
+    "finish": "2",
+    "prize": 4.0
+   },
+   {
+    "date": "2016/06/24",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "金シャチけいばジョッ(3歳)",
+    "finish": "3",
+    "prize": 2.3
+   },
+   {
+    "date": "2016/06/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "金シャチけいばジョッ(3歳)",
+    "finish": "3",
+    "prize": 2.3
+   },
+   {
+    "date": "2016/05/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "若鮎賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/03",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2017/02/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/09/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/07/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

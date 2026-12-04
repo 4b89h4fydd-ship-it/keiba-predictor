@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100049",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-11-21",
+   "track": "佐賀",
+   "raceNumber": 10,
+   "raceId": "202655112110",
+   "title": "SAGAリベンジャー(C2)",
+   "surface": "ダート",
+   "distance": 1750,
+   "timeSeconds": 127.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-08",
+   "track": "佐賀",
+   "raceNumber": 1,
+   "raceId": "202655110801",
+   "title": "C2ー23組",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 89.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-09",
+   "track": "園田",
+   "raceNumber": 1,
+   "raceId": "202650100901",
+   "title": "C3三",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 96.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-25",
+   "track": "園田",
+   "raceNumber": 1,
+   "raceId": "202650092501",
+   "title": "C3三",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 95.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-04",
+   "track": "園田",
+   "raceNumber": 4,
+   "raceId": "202650090404",
+   "title": "C3二",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 96.3,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

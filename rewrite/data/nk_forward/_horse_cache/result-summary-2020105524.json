@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020105524",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2022/11/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー6組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "KYUSHUDREA(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀競馬移転開設50(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー5組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/11/12",
+  "graded": [],
+  "win_races": []
+ }
+}

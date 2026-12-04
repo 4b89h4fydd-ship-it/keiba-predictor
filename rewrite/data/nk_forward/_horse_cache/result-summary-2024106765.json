@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024106765",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/10/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "道産牛乳飲んで健康に(2歳)",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2026/09/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "優駿の里サラブレッド(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/11",
+  "graded": [],
+  "win_races": []
+ }
+}

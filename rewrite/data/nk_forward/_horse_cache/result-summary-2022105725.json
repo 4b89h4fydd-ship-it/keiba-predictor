@@ -1,0 +1,140 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022105725",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/04/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "春の風特別(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "プリマヴェーラ賞(C1)",
+    "finish": "4",
+    "prize": 27.0
+   },
+   {
+    "date": "2026/02/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アリアンロッド賞(C1)",
+    "finish": "5",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "七福神特別(C1C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "やまなし畜産特別(B3C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "OMOTANはだの賞(C1)",
+    "finish": "5",
+    "prize": 18.0
+   },
+   {
+    "date": "2025/10/31",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "晩秋特別(C2)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2025/10/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "弓弦賞(C23歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "小千鳥賞(3歳)",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2025/05/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "エメラルドフラワー賞(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鶴鷸賞(3歳)",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/03/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2024/12/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳8",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2024/11/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "4",
+    "prize": 60.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/04/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/10/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

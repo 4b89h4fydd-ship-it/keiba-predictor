@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017105533",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2022/02/27",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "ブラッドストーンS(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/10",
+    "venue": "4阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "1",
+    "prize": 1100.0
+   },
+   {
+    "date": "2021/09/19",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "浦安特別(2勝クラス)",
+    "finish": "2",
+    "prize": 610.2
+   },
+   {
+    "date": "2020/08/01",
+    "venue": "1札幌3",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/17",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "青竜S(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/03",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "端午S(OP)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/08",
+    "venue": "1中京4",
+    "circuit": "JRA",
+    "race_name": "昇竜S(OP)",
+    "finish": "2",
+    "prize": 726.8
+   },
+   {
+    "date": "2020/02/09",
+    "venue": "2京都4",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 730.0
+   },
+   {
+    "date": "2020/01/05",
+    "venue": "1京都1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 510.0
+   },
+   {
+    "date": "2019/12/07",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2019/11/17",
+    "venue": "5京都6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2019/06/15",
+    "venue": "3阪神5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/02/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/10/10",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/02/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/01/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

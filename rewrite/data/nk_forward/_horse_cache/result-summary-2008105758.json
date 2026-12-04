@@ -1,0 +1,101 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2008105758",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2011/05/29",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/04/24",
+    "venue": "2東京2",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "4",
+    "prize": 1500.0
+   },
+   {
+    "date": "2011/03/06",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "報知杯弥生賞(GII)",
+    "finish": "3",
+    "prize": 1411.8
+   },
+   {
+    "date": "2011/01/16",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "京成杯(GIII)",
+    "finish": "2",
+    "prize": 1616.8
+   },
+   {
+    "date": "2010/12/26",
+    "venue": "3小倉8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2010/12/05",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/10/03",
+    "venue": "2札幌8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2010/09/18",
+    "venue": "2札幌3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2011/05/29",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "報知杯弥生賞",
+    "grade": "G2",
+    "prize": 1411.8,
+    "date": "2011/03/06",
+    "race_name": "報知杯弥生賞(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "京成杯",
+    "grade": "G3",
+    "prize": 1616.8,
+    "date": "2011/01/16",
+    "race_name": "京成杯(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2010/12/26",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

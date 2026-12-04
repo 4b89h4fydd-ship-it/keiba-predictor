@@ -1,0 +1,225 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015102099",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/09/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B2六",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2020/08/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "清水坂賞競走(B2)",
+    "finish": "5",
+    "prize": 34.0
+   },
+   {
+    "date": "2020/02/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "如月賞競走(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ローズマリー賞(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "カウントダウン202(B2)",
+    "finish": "3",
+    "prize": 85.0
+   },
+   {
+    "date": "2019/09/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B2四 五",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2019/08/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "琉球新報賞競走(B2)",
+    "finish": "3",
+    "prize": 85.0
+   },
+   {
+    "date": "2019/08/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ドリームナイト賞競走(B1B2)",
+    "finish": "3",
+    "prize": 92.5
+   },
+   {
+    "date": "2019/07/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B2二 三四(B2三)",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2019/07/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B2六",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "明日もエキサイティン(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ハッピーナイト賞競走(B3)",
+    "finish": "1",
+    "prize": 210.0
+   },
+   {
+    "date": "2019/01/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジャニュアリー賞競走(B3)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2018/12/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B3四",
+    "finish": "2",
+    "prize": 84.0
+   },
+   {
+    "date": "2018/12/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B3四 五",
+    "finish": "3",
+    "prize": 52.5
+   },
+   {
+    "date": "2018/08/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "りょうくん特別競走(C1)",
+    "finish": "3",
+    "prize": 65.0
+   },
+   {
+    "date": "2018/06/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "夏椿特別競走(3歳)",
+    "finish": "1",
+    "prize": 220.0
+   },
+   {
+    "date": "2017/10/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "エーデルワイス賞(JpnIII)",
+    "finish": "3",
+    "prize": 300.0
+   },
+   {
+    "date": "2017/09/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フローラルカップ〔H(重賞)",
+    "finish": "4",
+    "prize": 25.0
+   },
+   {
+    "date": "2017/08/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "リリーカップ〔H3〕(重賞)",
+    "finish": "3",
+    "prize": 37.5
+   },
+   {
+    "date": "2017/08/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フルールカップ〔H3(重賞)",
+    "finish": "5",
+    "prize": 12.5
+   },
+   {
+    "date": "2017/07/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(OP)(2歳)",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2017/06/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "1",
+    "prize": 150.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2020/09/10",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "エーデルワイス賞",
+    "grade": "G3",
+    "prize": 300.0,
+    "date": "2017/10/12",
+    "race_name": "エーデルワイス賞(JpnIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2020/09/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/06/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/06/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/06/28",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

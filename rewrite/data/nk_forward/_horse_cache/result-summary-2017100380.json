@@ -1,0 +1,248 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017100380",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/09/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "爽秋特別(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "根の上高原特別(3歳)",
+    "finish": "1",
+    "prize": 48.0
+   },
+   {
+    "date": "2020/08/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "岐阜金賞(重賞)",
+    "finish": "3",
+    "prize": 55.0
+   },
+   {
+    "date": "2020/08/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "吉田川特別(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "クイーンC(重賞)",
+    "finish": "3",
+    "prize": 22.0
+   },
+   {
+    "date": "2020/06/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "愛知県知事杯東海ダー(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "蘇水峡特別(3歳)",
+    "finish": "3",
+    "prize": 4.8
+   },
+   {
+    "date": "2020/05/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "漁火特別(3歳)",
+    "finish": "2",
+    "prize": 11.1
+   },
+   {
+    "date": "2020/04/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ふじの花特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/16",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "春風特別(3歳)",
+    "finish": "2",
+    "prize": 11.1
+   },
+   {
+    "date": "2020/04/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "花霞特別(3歳)",
+    "finish": "1",
+    "prize": 48.0
+   },
+   {
+    "date": "2020/03/17",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳2組特選",
+    "finish": "1",
+    "prize": 38.0
+   },
+   {
+    "date": "2020/03/04",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳3組",
+    "finish": "2",
+    "prize": 6.7
+   },
+   {
+    "date": "2020/02/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳3組",
+    "finish": "5",
+    "prize": 1.5
+   },
+   {
+    "date": "2020/02/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳3組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳2組特選",
+    "finish": "2",
+    "prize": 8.8
+   },
+   {
+    "date": "2020/01/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳4組",
+    "finish": "1",
+    "prize": 29.0
+   },
+   {
+    "date": "2019/12/31",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "宥斗笠松初見参記念カ(2歳)",
+    "finish": "2",
+    "prize": 9.2
+   },
+   {
+    "date": "2019/12/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系2歳5組",
+    "finish": "4",
+    "prize": 2.8
+   },
+   {
+    "date": "2019/10/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "4",
+    "prize": 5.0
+   },
+   {
+    "date": "2019/10/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "オータムライト級カッ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ホクレンSS賞(2歳)",
+    "finish": "5",
+    "prize": 2.5
+   },
+   {
+    "date": "2019/08/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 5.0
+   },
+   {
+    "date": "2019/08/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "びらとり黒豚賞(2歳)",
+    "finish": "5",
+    "prize": 2.5
+   },
+   {
+    "date": "2019/07/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2020/09/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/09/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/04/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/03/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/01/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

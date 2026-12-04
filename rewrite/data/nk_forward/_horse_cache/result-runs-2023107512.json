@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023107512",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-09-09",
+   "track": "門別",
+   "raceNumber": 7,
+   "raceId": "202630090907",
+   "title": "プレセペ特別(C1)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 82.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-11",
+   "track": "小倉",
+   "raceNumber": 6,
+   "raceId": "202610020506",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 70.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-16",
+   "track": "新潟",
+   "raceNumber": 5,
+   "raceId": "202604010505",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 109.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-21",
+   "track": "中京",
+   "raceNumber": 6,
+   "raceId": "202607010306",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 81.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

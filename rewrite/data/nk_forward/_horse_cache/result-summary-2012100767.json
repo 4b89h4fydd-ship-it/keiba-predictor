@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012100767",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2014/09/14",
+    "venue": "4阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/24",
+    "venue": "2小倉8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2014/09/14",
+  "graded": [],
+  "win_races": []
+ }
+}

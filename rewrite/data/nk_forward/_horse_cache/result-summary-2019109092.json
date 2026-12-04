@@ -1,0 +1,127 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019109092",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2023/04/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "界雷賞(C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "天雷賞(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2九 十",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "毘沙門天賞(C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "寒雷賞(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C18組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "第1回ルネッタ見月杯(C)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/27",
+    "venue": "4小倉5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/01",
+    "venue": "1福島6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/13",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/19",
+    "venue": "2小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 210.0
+   },
+   {
+    "date": "2021/11/21",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/31",
+    "venue": "4阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/04/03",
+  "graded": [],
+  "win_races": []
+ }
+}

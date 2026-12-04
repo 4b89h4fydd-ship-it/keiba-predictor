@@ -1,0 +1,384 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021106565",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "鳥栖大賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "九州大賞典(重賞)",
+    "finish": "1",
+    "prize": 600.0
+   },
+   {
+    "date": "2026/09/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "天山特別(OP)",
+    "finish": "2",
+    "prize": 87.5
+   },
+   {
+    "date": "2026/09/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "脊振山特別",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2026/08/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "九州チャンピオンシッ(重賞)",
+    "finish": "2",
+    "prize": 140.0
+   },
+   {
+    "date": "2026/07/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "オーシャン賞",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/06/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(A2)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/05/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "FUJI4周年記念レ(A2)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/05/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "フクシア賞(A2)",
+    "finish": "2",
+    "prize": 35.0
+   },
+   {
+    "date": "2026/05/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "若葉特別(B)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/04/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "発明の日賞",
+    "finish": "2",
+    "prize": 35.0
+   },
+   {
+    "date": "2026/04/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "チューリップ特別(B)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/03/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(B)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/03/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "第11回エーエスピー(B)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/02/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道彼杵宿特選(C1)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2026/02/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "AIパッカル賞(C1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2026/01/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2025/12/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "冬至特選(C2)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/11/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ロードカナロア・プレ(B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "オキザリス特別(B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ホクレン玉ねぎ「真白(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町建設協会2特別(B4)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2025/09/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(B4)",
+    "finish": "3",
+    "prize": 13.7
+   },
+   {
+    "date": "2025/08/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高建設協会特別(C1)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2025/07/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "湧別サロマ湖関野賞(C3)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/05/18",
+    "venue": "1新潟6",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/20",
+    "venue": "2阪神8",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/30",
+    "venue": "2阪神2",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/16",
+    "venue": "1阪神6",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2024/07/20",
+    "venue": "3小倉7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/18",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フォーチュネイト菖蒲(3歳)",
+    "finish": "5",
+    "prize": 28.0
+   },
+   {
+    "date": "2024/03/23",
+    "venue": "2阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 55.0
+   },
+   {
+    "date": "2024/02/25",
+    "venue": "1阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 55.0
+   },
+   {
+    "date": "2024/02/03",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/07",
+    "venue": "1京都2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 55.0
+   },
+   {
+    "date": "2023/12/28",
+    "venue": "5阪神9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/14",
+    "venue": "2京都4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 16,
+  "ovs_wins": 0,
+  "last_date": "2026/11/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/09/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/09/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/08/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

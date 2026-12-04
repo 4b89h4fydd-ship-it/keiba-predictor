@@ -1,0 +1,160 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020102576",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/02/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ミモザ特別(B1)",
+    "finish": "3",
+    "prize": 82.5
+   },
+   {
+    "date": "2025/09/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "馬産地日高特別(B2B3)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2025/08/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "かなテクカレッジ記念(B1B2)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/06/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ジューンスター賞(B2B3)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2025/05/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "第38回開成町あじさ(B1B2)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "レコードな町にいかっ(B2B3)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2025/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "宝船特別(B3)",
+    "finish": "1",
+    "prize": 240.0
+   },
+   {
+    "date": "2024/11/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "初霜特別(B3)",
+    "finish": "1",
+    "prize": 240.0
+   },
+   {
+    "date": "2024/06/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "短夜特別(B3)",
+    "finish": "3",
+    "prize": 60.0
+   },
+   {
+    "date": "2024/05/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "レイノ賞(C1二)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2024/01/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "雪割草賞(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2023/12/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "45thホワイトクリ(C1C2)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2022/11/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "オオカマキリ特別(2歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/10/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 270.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 8,
+  "ovs_wins": 0,
+  "last_date": "2026/02/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/09/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/03/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/01/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/11/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/05/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/01/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/12/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/10/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024106458",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-09-26",
+   "track": "阪神",
+   "raceNumber": 9,
+   "raceId": "202609040809",
+   "title": "ヤマボウシ賞(1勝クラス)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 86.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-05",
+   "track": "阪神",
+   "raceNumber": 1,
+   "raceId": "202609040101",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 86.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-25",
+   "track": "中京",
+   "raceNumber": 2,
+   "raceId": "202607020102",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 83.1,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

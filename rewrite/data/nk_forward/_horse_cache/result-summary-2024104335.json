@@ -1,0 +1,72 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024104335",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ハイセイコー記念競走(重賞)",
+    "finish": "3",
+    "prize": 600.0
+   },
+   {
+    "date": "2026/10/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新鋭特別(2歳)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2026/09/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新生特別(2歳)",
+    "finish": "3",
+    "prize": 87.5
+   },
+   {
+    "date": "2026/08/11",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ルーキーズサマーカッ(重賞)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(2歳)",
+    "finish": "1",
+    "prize": 280.0
+   },
+   {
+    "date": "2026/05/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "2",
+    "prize": 168.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/23",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

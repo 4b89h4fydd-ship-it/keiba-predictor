@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016101290",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2019/09/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳13組",
+    "finish": "2",
+    "prize": 6.3
+   },
+   {
+    "date": "2019/09/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳12組",
+    "finish": "4",
+    "prize": 1.9
+   },
+   {
+    "date": "2019/04/13",
+    "venue": "3中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/16",
+    "venue": "2中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/05",
+    "venue": "1中山1",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/09/25",
+  "graded": [],
+  "win_races": []
+ }
+}

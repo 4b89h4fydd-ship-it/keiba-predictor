@@ -1,0 +1,136 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009106379",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2014/08/23",
+    "venue": "2札幌1",
+    "circuit": "JRA",
+    "race_name": "十勝岳特別(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/13",
+    "venue": "4京都4",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/21",
+    "venue": "4阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/03",
+    "venue": "2小倉3",
+    "circuit": "JRA",
+    "race_name": "都井岬特別(500万下)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/09",
+    "venue": "2京都5",
+    "circuit": "JRA",
+    "race_name": "宇治川特別(1000万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/23",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "クリスマスキャロル賞(1000万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/09",
+    "venue": "3中京4",
+    "circuit": "JRA",
+    "race_name": "大須特別(1000万下)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/10/14",
+    "venue": "4京都5",
+    "circuit": "JRA",
+    "race_name": "堀川特別(1000万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/09/22",
+    "venue": "4阪神6",
+    "circuit": "JRA",
+    "race_name": "夕月特別(1000万下)",
+    "finish": "2",
+    "prize": 568.2
+   },
+   {
+    "date": "2012/08/19",
+    "venue": "2札幌2",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 720.0
+   },
+   {
+    "date": "2012/04/14",
+    "venue": "2阪神7",
+    "circuit": "JRA",
+    "race_name": "はなみずき賞(500万下)",
+    "finish": "5",
+    "prize": 95.0
+   },
+   {
+    "date": "2011/12/11",
+    "venue": "6阪神4",
+    "circuit": "JRA",
+    "race_name": "阪神ジュベナイルF(GI)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/10/29",
+    "venue": "5京都7",
+    "circuit": "JRA",
+    "race_name": "萩S(OP)",
+    "finish": "4",
+    "prize": 240.0
+   },
+   {
+    "date": "2011/10/09",
+    "venue": "5京都2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2014/08/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2012/08/19",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2011/10/09",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

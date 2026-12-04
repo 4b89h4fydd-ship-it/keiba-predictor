@@ -1,0 +1,324 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019100788",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/18",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "東京ハイジャンプ(JGII)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/05",
+    "venue": "4中山1",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上OP",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/14",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "阪神スプリングJ(JGII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/31",
+    "venue": "1小倉3",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上OP",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/19",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "東京ハイジャンプ(JGII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/11",
+    "venue": "3京都3",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上OP",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/20",
+    "venue": "2福島8",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "1",
+    "prize": 840.0
+   },
+   {
+    "date": "2025/02/22",
+    "venue": "1小倉9",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/26",
+    "venue": "1小倉2",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上未勝利",
+    "finish": "3",
+    "prize": 210.0
+   },
+   {
+    "date": "2024/12/01",
+    "venue": "7京都2",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/02",
+    "venue": "3福島1",
+    "circuit": "JRA",
+    "race_name": "三陸特別(2勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/21",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "九十九里特別(2勝クラス)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/28",
+    "venue": "1札幌4",
+    "circuit": "JRA",
+    "race_name": "阿寒湖特別(2勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/14",
+    "venue": "1福島4",
+    "circuit": "JRA",
+    "race_name": "奥の細道特別(2勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/31",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "安房特別(2勝クラス)",
+    "finish": "5",
+    "prize": 155.0
+   },
+   {
+    "date": "2024/03/16",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "淡路特別(2勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/17",
+    "venue": "2小倉3",
+    "circuit": "JRA",
+    "race_name": "皿倉山特別(2勝クラス)",
+    "finish": "3",
+    "prize": 395.1
+   },
+   {
+    "date": "2023/12/24",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "グッドラックH(2勝クラス)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/12",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/23",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "九十九里特別(2勝クラス)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/27",
+    "venue": "2札幌6",
+    "circuit": "JRA",
+    "race_name": "オールスターJ第4戦(2勝クラス)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/30",
+    "venue": "1札幌4",
+    "circuit": "JRA",
+    "race_name": "阿寒湖特別(2勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/26",
+    "venue": "2小倉6",
+    "circuit": "JRA",
+    "race_name": "八代特別(2勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/22",
+    "venue": "1小倉4",
+    "circuit": "JRA",
+    "race_name": "海の中道特別(2勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/25",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "グッドラックH(2勝クラス)",
+    "finish": "5",
+    "prize": 151.0
+   },
+   {
+    "date": "2022/11/20",
+    "venue": "3福島6",
+    "circuit": "JRA",
+    "race_name": "磐梯山特別(1勝クラス)",
+    "finish": "1",
+    "prize": 1107.8
+   },
+   {
+    "date": "2022/11/05",
+    "venue": "3福島1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2022/10/02",
+    "venue": "4中山9",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/17",
+    "venue": "4中山3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "5",
+    "prize": 77.0
+   },
+   {
+    "date": "2022/08/13",
+    "venue": "2札幌1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/31",
+    "venue": "1札幌4",
+    "circuit": "JRA",
+    "race_name": "積丹特別(1勝クラス)",
+    "finish": "3",
+    "prize": 273.2
+   },
+   {
+    "date": "2022/05/28",
+    "venue": "2東京11",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "5",
+    "prize": 75.0
+   },
+   {
+    "date": "2022/05/01",
+    "venue": "1福島6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 520.0
+   },
+   {
+    "date": "2022/03/06",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 210.0
+   },
+   {
+    "date": "2022/02/05",
+    "venue": "1東京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 210.0
+   },
+   {
+    "date": "2022/01/10",
+    "venue": "1中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 210.0
+   },
+   {
+    "date": "2021/12/18",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/07/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/11/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/05/01",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

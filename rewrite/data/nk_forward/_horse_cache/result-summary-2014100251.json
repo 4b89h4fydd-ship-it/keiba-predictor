@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014100251",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2017/10/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3三",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3三",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3三",
+    "finish": "5",
+    "prize": 1.5
+   },
+   {
+    "date": "2017/07/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "2",
+    "prize": 6.0
+   },
+   {
+    "date": "2017/06/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/31",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/10/04",
+  "graded": [],
+  "win_races": []
+ }
+}

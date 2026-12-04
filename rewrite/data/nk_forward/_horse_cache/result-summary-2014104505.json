@@ -1,0 +1,160 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014104505",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2019/01/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B2五",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2018/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アデュー2018賞競(B2)",
+    "finish": "2",
+    "prize": 136.0
+   },
+   {
+    "date": "2018/08/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京中日スポーツ賞競(B2B3)",
+    "finish": "2",
+    "prize": 128.0
+   },
+   {
+    "date": "2018/07/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B2四 B3四(B2B3)",
+    "finish": "2",
+    "prize": 92.0
+   },
+   {
+    "date": "2018/07/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "オフト祭り賞競走(B3)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2017/07/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "サマーナイト賞競走(B3)",
+    "finish": "2",
+    "prize": 112.0
+   },
+   {
+    "date": "2017/06/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "優駿スプリント競走(重賞)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 800万",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2016/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京2歳優駿牝馬競走(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ブロッサムカップ〔H(重賞)",
+    "finish": "3",
+    "prize": 37.5
+   },
+   {
+    "date": "2016/10/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "エーデルワイス賞(JpnIII)",
+    "finish": "4",
+    "prize": 200.0
+   },
+   {
+    "date": "2016/09/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フローラルカップ〔H(重賞)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2016/09/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "リリーカップ〔H3〕(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ターフチャ(OP)(2歳)",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2016/06/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/06/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "2",
+    "prize": 30.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2019/01/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/07/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/05/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/09/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/06/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024106514",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/25",
+    "venue": "4京都9",
+    "circuit": "JRA",
+    "race_name": "萩S(L)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/27",
+    "venue": "4中山9",
+    "circuit": "JRA",
+    "race_name": "サフラン賞(1勝クラス)",
+    "finish": "5",
+    "prize": 114.0
+   },
+   {
+    "date": "2026/09/05",
+    "venue": "2札幌5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 780.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017102890",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2021/05/11",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "菖蒲月特別(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2八 九",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2九 十",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/06",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(C3)",
+    "finish": "2",
+    "prize": 31.5
+   },
+   {
+    "date": "2020/12/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳四 選抜馬ウ",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2020/03/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "3",
+    "prize": 24.0
+   },
+   {
+    "date": "2020/02/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳九",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "2",
+    "prize": 45.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2021/05/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/11/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

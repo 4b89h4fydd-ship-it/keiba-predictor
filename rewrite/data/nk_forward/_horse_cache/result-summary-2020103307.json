@@ -1,0 +1,217 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020103307",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "かしわ記念(JpnI)",
+    "finish": "4",
+    "prize": 800.0
+   },
+   {
+    "date": "2026/02/22",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "フェブラリーS(GI)",
+    "finish": "1",
+    "prize": 15348.6
+   },
+   {
+    "date": "2025/11/15",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "武蔵野S(GIII)",
+    "finish": "2",
+    "prize": 1616.8
+   },
+   {
+    "date": "2025/06/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "さきたま杯[指定交流(JpnI)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "かしわ記念(JpnI)",
+    "finish": "3",
+    "prize": 1600.0
+   },
+   {
+    "date": "2025/02/23",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "フェブラリーS(GI)",
+    "finish": "1",
+    "prize": 12357.0
+   },
+   {
+    "date": "2025/02/02",
+    "venue": "1東京2",
+    "circuit": "JRA",
+    "race_name": "根岸S(GIII)",
+    "finish": "1",
+    "prize": 4056.0
+   },
+   {
+    "date": "2024/08/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "クラスターC(JpnIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "クラスターC(JpnIII)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/25",
+    "venue": "2東京11",
+    "circuit": "JRA",
+    "race_name": "欅S(OP)",
+    "finish": "1",
+    "prize": 2235.7
+   },
+   {
+    "date": "2024/02/04",
+    "venue": "1東京4",
+    "circuit": "JRA",
+    "race_name": "白嶺S(3勝クラス)",
+    "finish": "1",
+    "prize": 1873.6
+   },
+   {
+    "date": "2023/11/26",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "アプローズ賞(2勝クラス)",
+    "finish": "1",
+    "prize": 1587.8
+   },
+   {
+    "date": "2023/09/03",
+    "venue": "3新潟8",
+    "circuit": "JRA",
+    "race_name": "両津湾特別(2勝クラス)",
+    "finish": "2",
+    "prize": 629.0
+   },
+   {
+    "date": "2023/06/04",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2023/03/11",
+    "venue": "2中山5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2022/12/25",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 8,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/05/05",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "フェブラリーS",
+    "grade": "G1",
+    "prize": 15348.6,
+    "date": "2026/02/22",
+    "race_name": "フェブラリーS(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "武蔵野S",
+    "grade": "G3",
+    "prize": 1616.8,
+    "date": "2025/11/15",
+    "race_name": "武蔵野S(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "かしわ記念",
+    "grade": "G1",
+    "prize": 1600.0,
+    "date": "2025/05/05",
+    "race_name": "かしわ記念(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "フェブラリーS",
+    "grade": "G1",
+    "prize": 12357.0,
+    "date": "2025/02/23",
+    "race_name": "フェブラリーS(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "根岸S",
+    "grade": "G3",
+    "prize": 4056.0,
+    "date": "2025/02/02",
+    "race_name": "根岸S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/02/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/02/23",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/02/02",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/05/25",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/02/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/11/26",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/06/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/03/11",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

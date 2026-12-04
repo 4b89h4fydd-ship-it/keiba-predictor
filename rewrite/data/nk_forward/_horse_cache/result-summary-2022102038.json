@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102038",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2024/06/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "NewBeginni(初出)",
+    "finish": "5",
+    "prize": 30.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/06/20",
+  "graded": [],
+  "win_races": []
+ }
+}

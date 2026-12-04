@@ -1,0 +1,161 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100157",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2025/06/15",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "宝塚記念(GI)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/06",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "大阪杯(GI)",
+    "finish": "2",
+    "prize": 12092.4
+   },
+   {
+    "date": "2025/01/19",
+    "venue": "1中京7",
+    "circuit": "JRA",
+    "race_name": "日経新春杯(GII)",
+    "finish": "1",
+    "prize": 5814.8
+   },
+   {
+    "date": "2024/12/07",
+    "venue": "4中京3",
+    "circuit": "JRA",
+    "race_name": "中日新聞杯(GIII)",
+    "finish": "2",
+    "prize": 1718.2
+   },
+   {
+    "date": "2024/11/16",
+    "venue": "6京都5",
+    "circuit": "JRA",
+    "race_name": "アンドロメダS(L)",
+    "finish": "2",
+    "prize": 1109.0
+   },
+   {
+    "date": "2024/06/01",
+    "venue": "4京都1",
+    "circuit": "JRA",
+    "race_name": "鳴尾記念(GIII)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/27",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "白富士S(L)",
+    "finish": "1",
+    "prize": 2825.9
+   },
+   {
+    "date": "2023/11/26",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "ウェルカムS(3勝クラス)",
+    "finish": "1",
+    "prize": 1868.0
+   },
+   {
+    "date": "2023/09/24",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "神戸新聞杯(GII)",
+    "finish": "4",
+    "prize": 810.0
+   },
+   {
+    "date": "2023/09/02",
+    "venue": "3新潟7",
+    "circuit": "JRA",
+    "race_name": "赤倉特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1572.4
+   },
+   {
+    "date": "2023/02/18",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "つばき賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1096.6
+   },
+   {
+    "date": "2023/01/29",
+    "venue": "1東京2",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "1",
+    "prize": 620.0
+   }
+  ],
+  "jra_wins": 6,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/06/15",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "大阪杯",
+    "grade": "G1",
+    "prize": 12092.4,
+    "date": "2025/04/06",
+    "race_name": "大阪杯(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "日経新春杯",
+    "grade": "G2",
+    "prize": 5814.8,
+    "date": "2025/01/19",
+    "race_name": "日経新春杯(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "中日新聞杯",
+    "grade": "G3",
+    "prize": 1718.2,
+    "date": "2024/12/07",
+    "race_name": "中日新聞杯(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/01/19",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/01/27",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/11/26",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/09/02",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/02/18",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/01/29",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

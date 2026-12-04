@@ -1,0 +1,212 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021103664",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/05/03",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C1ー2",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/03/25",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "龍河洞特別(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/03",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "猿田洞特別(C1)",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2026/02/11",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C1ー3",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2026/01/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "寒中特別(C2)",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2025/12/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "お疲れ様特別(C2)",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2025/10/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "むかわ町長杯鵡川しし(B3)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2025/10/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ポットマム特別(B3)",
+    "finish": "2",
+    "prize": 18.2
+   },
+   {
+    "date": "2025/09/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "モミジアオイ特別(B3)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2025/09/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "クレオメ特別(B3)",
+    "finish": "3",
+    "prize": 13.7
+   },
+   {
+    "date": "2025/09/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "連合北海道日高地域協(B3)",
+    "finish": "2",
+    "prize": 18.2
+   },
+   {
+    "date": "2025/08/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ようこそ国立公園・日(B3)",
+    "finish": "3",
+    "prize": 13.7
+   },
+   {
+    "date": "2025/08/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "平取町長杯「平取すず(B3)",
+    "finish": "2",
+    "prize": 18.2
+   },
+   {
+    "date": "2025/07/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "キリンソウ特別(B3)",
+    "finish": "4",
+    "prize": 9.1
+   },
+   {
+    "date": "2025/06/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ひだか樹魂まつり特別(C1)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2025/06/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(C2)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2025/05/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "DOセール賞(C3)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/05/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/05/18",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/30",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 9,
+  "ovs_wins": 0,
+  "last_date": "2026/05/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/05/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/05/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/05/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

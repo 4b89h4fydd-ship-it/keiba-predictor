@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-05",
+ "collector": "netkeiba_direct_collect",
+ "failures": [
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202606050105",
+   "arvexqRaceId": "jra-2026-12-05-中山-05",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202606050105",
+   "arvexqRaceId": "jra-2026-12-05-中山-05",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202606050105",
+   "arvexqRaceId": "jra-2026-12-05-中山-05",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 1番クインテッサ、2番ラエスペーロ、3番サンクリストヴァン、4番サンリットブーケ、5番ロードン、6番フロントページ、7番ピコレモン、8番エデンクライマー、9番ディノフェリス、10番ソルティエタニティ",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202606050106",
+   "arvexqRaceId": "jra-2026-12-05-中山-06",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202606050106",
+   "arvexqRaceId": "jra-2026-12-05-中山-06",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202606050106",
+   "arvexqRaceId": "jra-2026-12-05-中山-06",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 1番デルマシナノ、2番マルコチョール、3番エコロジャンヌ、4番アンニンチャン、5番ホッコーエテルネル、6番ツリートッパー、7番モリガクブレイン、8番アーヴディレージュ、9番アニマルセンス、10番ブランレガーロ、11番ニューマン、12番ワイングラスビーチ",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202606050109",
+   "arvexqRaceId": "jra-2026-12-05-中山-09",
+   "material": "analysis",
+   "reason": "AplFreqSum API has no race data for 202606050109",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202607040101",
+   "arvexqRaceId": "jra-2026-12-05-中京-01",
+   "material": "analysis",
+   "reason": "AplFreqSum API has no race data for 202607040101",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202607040107",
+   "arvexqRaceId": "jra-2026-12-05-中京-07",
+   "material": "analysis",
+   "reason": "AplFreqSum API has no race data for 202607040107",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202609050103",
+   "arvexqRaceId": "jra-2026-12-05-阪神-03",
+   "material": "analysis",
+   "reason": "AplFreqSum API has no race data for 202609050103",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202609050105",
+   "arvexqRaceId": "jra-2026-12-05-阪神-05",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202609050105",
+   "arvexqRaceId": "jra-2026-12-05-阪神-05",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202609050105",
+   "arvexqRaceId": "jra-2026-12-05-阪神-05",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 1番ダノンフィガロ、2番バーニングソネット、3番ヴェレアモー、4番エアヘンドリックス、5番ドラゴンファントム、6番レポゼ、7番ディーエスエトゥ、8番カレンチェイル",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202609050106",
+   "arvexqRaceId": "jra-2026-12-05-阪神-06",
+   "material": "speed",
+   "reason": "speed parse empty",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202609050106",
+   "arvexqRaceId": "jra-2026-12-05-阪神-06",
+   "material": "analysis",
+   "reason": "AplFreqSum に freq_horse 配列がない",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202609050106",
+   "arvexqRaceId": "jra-2026-12-05-阪神-06",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 1番ホーショプレート、2番ニホンピロブルース、3番ガリー、4番ワンライトガール、5番エイシンヌケコージ、6番モズノブリン、7番ミネルヴァ、8番モグモグモグ、9番タガノビハール",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202609050108",
+   "arvexqRaceId": "jra-2026-12-05-阪神-08",
+   "material": "analysis",
+   "reason": "AplFreqSum API has no race data for 202609050108",
+   "source": "netkeiba_direct_collect"
+  },
+  {
+   "date": "2026-12-05",
+   "circuit": "jra",
+   "raceId": "202609050111",
+   "arvexqRaceId": "jra-2026-12-05-阪神-11",
+   "material": "analysis",
+   "reason": "AplFreqSum API has no race data for 202609050111",
+   "source": "netkeiba_direct_collect"
+  }
+ ]
+}

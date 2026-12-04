@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2022103167",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-05",
  "value": {
   "races": [
+   {
+    "date": "2026/12/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "HUK企画☆不撓不屈(C3)",
+    "finish": "2",
+    "prize": 32.0
+   },
    {
     "date": "2026/11/20",
     "venue": "園田",
@@ -248,7 +256,7 @@
   "jra_wins": 0,
   "nar_wins": 1,
   "ovs_wins": 0,
-  "last_date": "2026/11/20",
+  "last_date": "2026/12/03",
   "graded": [],
   "win_races": [
    {

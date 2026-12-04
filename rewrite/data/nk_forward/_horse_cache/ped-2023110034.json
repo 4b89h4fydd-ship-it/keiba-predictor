@@ -1,0 +1,23 @@
+{
+ "kind": "ped",
+ "horse_id": "2023110034",
+ "as_of": "2026-12-05",
+ "value": {
+  "sire": "Omaha Beach",
+  "sireSire": "War Front",
+  "sireSireSire": "Danzig",
+  "sireSireDam": "Starry Dreamer",
+  "sireDam": "Charming",
+  "sireDamSire": "Seeking the Gold",
+  "sireDamDam": "Take Charge Lady",
+  "dam": "Song of Solomon",
+  "damSire": "Unbridled's Song",
+  "damSireSire": "Unbridled",
+  "damSireDam": "Trolley Song",
+  "damDam": "Regal Miss Copelan",
+  "damDamSire": "Copelan",
+  "damDamDam": "Regal Pennant",
+  "dam_id": "000a02485b",
+  "sire_id": "000a014577"
+ }
+}

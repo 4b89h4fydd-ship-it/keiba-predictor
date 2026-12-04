@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2022102279",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-05",
  "value": {
   "races": [
+   {
+    "date": "2026/12/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "レペゼン貞和☆本厄爆(BC)",
+    "finish": "12",
+    "prize": 0.0
+   },
    {
     "date": "2026/11/20",
     "venue": "笠松",
@@ -392,7 +400,7 @@
   "jra_wins": 0,
   "nar_wins": 4,
   "ovs_wins": 0,
-  "last_date": "2026/11/20",
+  "last_date": "2026/12/03",
   "graded": [],
   "win_races": [
    {

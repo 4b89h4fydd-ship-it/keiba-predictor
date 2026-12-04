@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014101795",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2017/07/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ゴールデンキウイ賞3(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2一",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2017/05/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2017/04/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/05",
+    "venue": "1小倉8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/11",
+    "venue": "4中京4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2017/07/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/05/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

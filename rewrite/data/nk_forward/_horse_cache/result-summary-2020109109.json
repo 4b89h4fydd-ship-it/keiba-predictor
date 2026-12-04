@@ -1,0 +1,80 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020109109",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2023/12/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C9組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "デンドロビウム賞(C2以下)",
+    "finish": "1",
+    "prize": 41.0
+   },
+   {
+    "date": "2023/11/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "勤労お疲れさん!みん(C2)",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2023/10/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C29 特別編成(C2特別)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/10/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "うまかつ.net金沢(C2)",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2023/09/03",
+    "venue": "2札幌8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/22",
+    "venue": "2福島7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2023/12/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/12/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

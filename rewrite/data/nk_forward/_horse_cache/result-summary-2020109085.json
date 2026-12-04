@@ -1,0 +1,152 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020109085",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2025/07/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "JBCまで120日記(B2B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ムーンストーン220(B1B2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "DIGITAL賞(B2)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "冬夏青青2200(B2B3)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/01/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ガーネット2200(B2B3)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ノエル2200(B2B3)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2024/08/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "夏の大三角賞(C1)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2024/07/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スターマイン特別(C1)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2024/06/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!いざなみ淡路玉(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2023/08/19",
+    "venue": "2札幌3",
+    "circuit": "JRA",
+    "race_name": "富良野特別(1勝クラス)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/12",
+    "venue": "2札幌1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/24",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 78.0
+   },
+   {
+    "date": "2022/11/27",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2022/11/05",
+    "venue": "5東京1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2022/09/24",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2025/07/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/12/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/07/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/06/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

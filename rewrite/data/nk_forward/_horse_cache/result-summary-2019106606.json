@@ -1,0 +1,127 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106606",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2023/10/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C2ー2C3",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2023/09/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C2ー2C3",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2023/08/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JA日胆サスティナブ(C2)",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2023/08/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー1",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2023/07/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2",
+    "finish": "3",
+    "prize": 8.4
+   },
+   {
+    "date": "2023/07/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー3",
+    "finish": "3",
+    "prize": 8.4
+   },
+   {
+    "date": "2023/06/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町水道協会賞(C3)",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2023/06/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー1",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2023/05/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "DOスカイオンデマン(C3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/12",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2022/05/14",
+    "venue": "2東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/30",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/22",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/31",
+    "venue": "1函館9",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/10/03",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013101074",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2016/12/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "今年の締めは乗馬に挑(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬イ",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2016/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "コスモス賞(3歳)",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2016/09/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "有りの実特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "トマト特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "西瓜特別(3歳)",
+    "finish": "2",
+    "prize": 54.0
+   },
+   {
+    "date": "2016/06/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ローズ賞(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リバーサイドスター特(2歳)",
+    "finish": "2",
+    "prize": 75.0
+   },
+   {
+    "date": "2015/08/07",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新生特別(2歳)",
+    "finish": "3",
+    "prize": 42.5
+   },
+   {
+    "date": "2015/06/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ライラックデビュー(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2016/12/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/06/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

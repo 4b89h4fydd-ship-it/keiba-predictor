@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019103330",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "荘川桜賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳3組",
+    "finish": "5",
+    "prize": 1.6
+   },
+   {
+    "date": "2022/01/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "若菜賞(3歳)",
+    "finish": "5",
+    "prize": 2.3
+   },
+   {
+    "date": "2022/01/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "若竹賞(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "カサブランカ特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/16",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "寒椿特別(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳2組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ノベンバーフューチャ(2歳)",
+    "finish": "5",
+    "prize": 5.8
+   },
+   {
+    "date": "2021/11/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "1",
+    "prize": 52.0
+   },
+   {
+    "date": "2021/09/20",
+    "venue": "5中京5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/29",
+    "venue": "4小倉6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/04/07",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/11/05",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

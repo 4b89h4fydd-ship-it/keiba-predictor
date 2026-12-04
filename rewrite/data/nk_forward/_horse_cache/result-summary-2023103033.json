@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2023103033",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-05",
  "value": {
   "races": [
+   {
+    "date": "2026/12/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2九 十",
+    "finish": "5",
+    "prize": 17.0
+   },
    {
     "date": "2026/11/17",
     "venue": "大井",
@@ -112,7 +120,7 @@
   "jra_wins": 0,
   "nar_wins": 1,
   "ovs_wins": 0,
-  "last_date": "2026/11/17",
+  "last_date": "2026/12/02",
   "graded": [],
   "win_races": [
    {

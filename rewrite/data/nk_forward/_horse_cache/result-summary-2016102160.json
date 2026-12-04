@@ -1,0 +1,144 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102160",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/23",
+    "venue": "2阪神9",
+    "circuit": "JRA",
+    "race_name": "難波S(3勝クラス)",
+    "finish": "1",
+    "prize": 1856.1
+   },
+   {
+    "date": "2021/06/20",
+    "venue": "3阪神2",
+    "circuit": "JRA",
+    "race_name": "垂水S(3勝クラス)",
+    "finish": "2",
+    "prize": 742.2
+   },
+   {
+    "date": "2021/05/30",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "むらさき賞(3勝クラス)",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2021/05/08",
+    "venue": "3中京1",
+    "circuit": "JRA",
+    "race_name": "安城特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1525.2
+   },
+   {
+    "date": "2020/12/13",
+    "venue": "3中京4",
+    "circuit": "JRA",
+    "race_name": "名古屋日刊スポーツ杯(2勝クラス)",
+    "finish": "3",
+    "prize": 384.3
+   },
+   {
+    "date": "2020/11/15",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "4",
+    "prize": 170.0
+   },
+   {
+    "date": "2020/10/17",
+    "venue": "4京都3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 760.0
+   },
+   {
+    "date": "2020/10/03",
+    "venue": "2中京8",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "3",
+    "prize": 190.0
+   },
+   {
+    "date": "2020/08/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "羊のまち士別特別(C3)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2020/08/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "マリーゴールド特別(C3)",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2020/07/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2020/04/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2018/07/22",
+    "venue": "3中京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/04/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/04/23",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/05/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/10/17",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/08/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/07/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/04/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

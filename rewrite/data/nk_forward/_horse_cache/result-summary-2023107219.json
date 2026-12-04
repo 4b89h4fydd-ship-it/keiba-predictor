@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023107219",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー19組",
+    "finish": "4",
+    "prize": 6.8
+   },
+   {
+    "date": "2026/10/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C27",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "喜代子古希記念まだま(C2)",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2026/08/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "だいちくんゆりなさん(3歳)",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2026/08/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 8",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/02/21",
+    "venue": "1阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

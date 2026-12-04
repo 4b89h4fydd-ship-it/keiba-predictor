@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102391",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/02/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3三 四",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3二 三",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 選抜馬",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳6",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2019/11/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬に乗りガッチリスポ(3歳)",
+    "finish": "4",
+    "prize": 16.5
+   },
+   {
+    "date": "2019/09/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2019/09/13",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳11",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ダンディ坂野来場記念(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2020/02/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/11/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

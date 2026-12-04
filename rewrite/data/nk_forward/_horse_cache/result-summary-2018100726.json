@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018100726",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2022/06/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "アヤメ賞C1",
+    "finish": "5",
+    "prize": 11.0
+   },
+   {
+    "date": "2022/04/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2022/03/31",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/09",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2021/10/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "京都畜産特別C2一",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2021/10/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2021/09/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2021/08/22",
+    "venue": "4小倉4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/03",
+    "venue": "3小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/05",
+    "venue": "4中京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2022/06/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/04/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/11/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

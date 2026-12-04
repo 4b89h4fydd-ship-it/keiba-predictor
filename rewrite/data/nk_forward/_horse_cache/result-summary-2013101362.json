@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013101362",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2016/09/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "白露特別競走(C1)",
+    "finish": "2",
+    "prize": 92.0
+   },
+   {
+    "date": "2016/08/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "タフってこうぜ!タフ(C1)",
+    "finish": "4",
+    "prize": 34.5
+   },
+   {
+    "date": "2016/08/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "はくちょう座特別競走(C1)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "盛夏特別競走(C1)",
+    "finish": "5",
+    "prize": 23.0
+   },
+   {
+    "date": "2016/06/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "白百合特別競走(3歳)",
+    "finish": "2",
+    "prize": 96.0
+   },
+   {
+    "date": "2016/06/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 465万",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2016/05/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アイラブ大井賞(3歳)",
+    "finish": "4",
+    "prize": 27.0
+   },
+   {
+    "date": "2016/04/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 255万",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2016/03/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 250万",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2016/02/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 205万",
+    "finish": "2",
+    "prize": 52.5
+   },
+   {
+    "date": "2015/12/05",
+    "venue": "5阪神1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/11",
+    "venue": "4京都2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/03",
+    "venue": "4阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/20",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/30",
+    "venue": "2小倉10",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 165.0
+   },
+   {
+    "date": "2015/08/23",
+    "venue": "2小倉8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2016/09/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/04/07",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

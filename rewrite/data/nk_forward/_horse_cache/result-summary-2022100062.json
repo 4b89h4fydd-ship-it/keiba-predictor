@@ -1,0 +1,172 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022100062",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スコーピオンスプリン(B2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "招き猫特別(B1B2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ゴーゴーマイル(B2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カシオペア座特別(B2B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アストロメリア賞(B2)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2026/02/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "桜梅桃李賞(B2)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2026/01/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スイートピー特別(B2B3)",
+    "finish": "4",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/12/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ディセンバー特別(B3)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2025/08/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "威風堂々特別(B3)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "芙蓉(OP)(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "館山特別(B3)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アクアマリンC(3歳)",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/02/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋フューチュリティ(3歳)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2025/01/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "インテリパワー・メモ(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナイキアディライト・(2歳)",
+    "finish": "2",
+    "prize": 180.0
+   },
+   {
+    "date": "2024/11/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳一",
+    "finish": "1",
+    "prize": 290.0
+   },
+   {
+    "date": "2024/10/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ユーカリデビュー(2歳)",
+    "finish": "1",
+    "prize": 410.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2026/11/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/02/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/02/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/11/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/10/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019101002",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2024/04/27",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "府中市70周年記念(3勝クラス)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/31",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "美浦S(3勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/09",
+    "venue": "5中山3",
+    "circuit": "JRA",
+    "race_name": "常総S(3勝クラス)",
+    "finish": "5",
+    "prize": 184.0
+   },
+   {
+    "date": "2023/11/04",
+    "venue": "5東京1",
+    "circuit": "JRA",
+    "race_name": "ノベンバーS(3勝クラス)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/30",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "佐渡S(3勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/24",
+    "venue": "3東京7",
+    "circuit": "JRA",
+    "race_name": "江の島S(3勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/06",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "報知弥生ディープ記念(GII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/16",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "京成杯(GIII)",
+    "finish": "2",
+    "prize": 1616.2
+   },
+   {
+    "date": "2021/12/12",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 510.0
+   },
+   {
+    "date": "2021/11/13",
+    "venue": "2福島3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/04/27",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "京成杯",
+    "grade": "G3",
+    "prize": 1616.2,
+    "date": "2022/01/16",
+    "race_name": "京成杯(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2021/12/12",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

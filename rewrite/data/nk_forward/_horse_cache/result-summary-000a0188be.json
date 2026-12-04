@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "000a0188be",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2021/10/02",
+    "venue": "サンタアニタパー",
+    "circuit": "OVS",
+    "race_name": "ロデオドライブS(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/17",
+    "venue": "アメリカ",
+    "circuit": "OVS",
+    "race_name": "ダイアナS(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/04",
+    "venue": "ベルモントパーク",
+    "circuit": "OVS",
+    "race_name": "ニューヨークS(GII)",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/10/02",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023101705",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-06-27",
+   "track": "福島",
+   "raceNumber": 3,
+   "raceId": "202603020103",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 107.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-02",
+   "track": "新潟",
+   "raceNumber": 9,
+   "raceId": "202604010109",
+   "title": "わらび賞(1勝クラス)",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 116.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-01",
+   "track": "中山",
+   "raceNumber": 4,
+   "raceId": "202606020204",
+   "title": "3歳1勝クラス",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 113.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-17",
+   "track": "中山",
+   "raceNumber": 3,
+   "raceId": "202606010603",
+   "title": "3歳新馬",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 116.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020105980",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2024/10/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/07/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3C4ー1",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2024/06/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高沙流川オートキャ(C3)",
+    "finish": "3",
+    "prize": 8.4
+   },
+   {
+    "date": "2024/05/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ムスカリ特別(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3C4ー1",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/04/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3C4ー1",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C2ー2C3",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー3C4",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/06/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町商工会賞(C4)",
+    "finish": "5",
+    "prize": 2.8
+   },
+   {
+    "date": "2023/06/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2023/05/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2023/05/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/03/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳2組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "3",
+    "prize": 8.0
+   },
+   {
+    "date": "2023/02/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳6組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/01/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "3",
+    "prize": 8.0
+   },
+   {
+    "date": "2023/01/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳6組",
+    "finish": "2",
+    "prize": 13.2
+   },
+   {
+    "date": "2022/12/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "マオ・ユカ結婚お祝い(2歳)",
+    "finish": "3",
+    "prize": 10.8
+   },
+   {
+    "date": "2022/11/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2024/10/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/10/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/05/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/07/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/04/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/02/02",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

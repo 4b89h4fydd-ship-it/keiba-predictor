@@ -1,0 +1,111 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019104796",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2022/11/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C211",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C212",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2022/10/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "川添裕起☆40勝記念(C2)",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2022/09/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C213",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "馬券が買えるね!ふみ(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "白河トウサン生誕記念(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "白河ニイサン生誕記念(3歳)",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2022/08/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "未勝利(3歳)",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2022/07/02",
+    "venue": "3小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/24",
+    "venue": "2阪神10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/06",
+    "venue": "1中京12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/22",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/11/08",
+  "graded": [],
+  "win_races": []
+ }
+}

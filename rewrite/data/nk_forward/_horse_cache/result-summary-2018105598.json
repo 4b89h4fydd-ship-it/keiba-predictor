@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018105598",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2021/05/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "桜梅桃李賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/22",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鳥語花香賞(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "桜花爛漫賞(3歳)",
+    "finish": "5",
+    "prize": 19.2
+   },
+   {
+    "date": "2020/10/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "小町特別(2歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "花朝月夕賞(2歳)",
+    "finish": "2",
+    "prize": 60.8
+   },
+   {
+    "date": "2020/09/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ギンヤンマ特別(2歳)",
+    "finish": "3",
+    "prize": 47.5
+   },
+   {
+    "date": "2020/08/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ギンヤンマ特別(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "4",
+    "prize": 40.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/05/26",
+  "graded": [],
+  "win_races": []
+ }
+}

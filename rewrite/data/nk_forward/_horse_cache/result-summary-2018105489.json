@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018105489",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2023/03/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "萌黄賞競走(B1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カサブランカ特別(A2B1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "長月特別(A2B1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/28",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ビューチフルドリーマ(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "幸OP(OP)(4上)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "エンプレス杯(JpnII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京シンデレラマイル(重賞)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ロジータ記念(重賞)",
+    "finish": "1",
+    "prize": 2200.0
+   },
+   {
+    "date": "2021/09/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ルドベキア特別(B3)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2021/07/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "トゥインクルのきせき(B3)",
+    "finish": "5",
+    "prize": 24.0
+   },
+   {
+    "date": "2021/04/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京プリンセス賞競走(重賞)",
+    "finish": "5",
+    "prize": 100.0
+   },
+   {
+    "date": "2020/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京2歳優駿牝馬競走(重賞)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JBC2歳優駿(JpnIII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "つばめ特別競走(2歳)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2020/08/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "1",
+    "prize": 290.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2023/03/31",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/11/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/09/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/08/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

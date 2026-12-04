@@ -1,0 +1,72 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021104862",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2024/12/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C15組",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2024/12/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "王滝渓谷特別(C)",
+    "finish": "5",
+    "prize": 7.5
+   },
+   {
+    "date": "2024/11/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C21組",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2024/06/02",
+    "venue": "4京都2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/04",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/21",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 83.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2024/12/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/12/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/11/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

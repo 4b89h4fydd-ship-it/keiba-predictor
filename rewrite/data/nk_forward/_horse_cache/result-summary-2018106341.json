@@ -1,0 +1,104 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018106341",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2022/03/21",
+    "venue": "2中京4",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/20",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "1",
+    "prize": 29.0
+   },
+   {
+    "date": "2021/12/20",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2五組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/06",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2六組",
+    "finish": "2",
+    "prize": 10.2
+   },
+   {
+    "date": "2021/10/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "うらかわ優駿ビレッジ(C4)",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2021/10/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー6",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/09/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー5",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2021/09/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "身体能力抜群道産子玉(C4)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/15",
+    "venue": "2札幌2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2022/03/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/12/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/10/13",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

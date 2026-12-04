@@ -1,0 +1,4223 @@
+{
+ "coverage": {
+  "horses": 469,
+  "horses_with_chokyo": 467,
+  "horses_with_marks": 316,
+  "races": 36
+ },
+ "date": "2026-12-05",
+ "material": "newspaper_marks_per_horse",
+ "races": {
+  "202606050101": {
+   "columns": [
+    "本紙",
+    "田沼",
+    "浅野",
+    "大石川",
+    "CP予想",
+    "山河"
+   ],
+   "horses": {
+    "1": {
+     "name": "タマモチーキー",
+     "marks": {},
+     "chokyo": "変わらずC",
+     "rating": null
+    },
+    "2": {
+     "name": "ポケットブック",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "3": {
+     "name": "ヴォルールドクール",
+     "marks": {},
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "4": {
+     "name": "トルタネーラ",
+     "marks": {},
+     "chokyo": "気配平凡C",
+     "rating": null
+    },
+    "5": {
+     "name": "シュネルアステリア",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "多少良化C",
+     "rating": null
+    },
+    "6": {
+     "name": "リュウノタキノボリ",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "7": {
+     "name": "ケッパレ",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "気配抜群A",
+     "rating": null
+    },
+    "8": {
+     "name": "アップルザビート",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "伸び平凡D",
+     "rating": null
+    },
+    "9": {
+     "name": "ルスデルカミーノ",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "やや良化C",
+     "rating": null
+    },
+    "10": {
+     "name": "トラストヨシノブ",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "やや良化C",
+     "rating": null
+    },
+    "11": {
+     "name": "ドンドキリシマ",
+     "marks": {},
+     "chokyo": "気配平凡C",
+     "rating": null
+    },
+    "12": {
+     "name": "フェザリー",
+     "marks": {},
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "13": {
+     "name": "アフォーダビリティ",
+     "marks": {},
+     "chokyo": "目立たずC",
+     "rating": null
+    }
+   }
+  },
+  "202606050102": {
+   "columns": [
+    "本紙",
+    "田沼",
+    "浅野",
+    "大石川",
+    "CP予想",
+    "山河"
+   ],
+   "horses": {
+    "1": {
+     "name": "サンプラザマツモト",
+     "marks": {
+      "本紙": "△",
+      "田沼": "△",
+      "大石川": "△",
+      "山河": "☆"
+     },
+     "chokyo": "追毎良化B",
+     "rating": null
+    },
+    "2": {
+     "name": "リアンフィル",
+     "marks": {
+      "本紙": "☆",
+      "浅野": "△"
+     },
+     "chokyo": "調整程度C",
+     "rating": null
+    },
+    "3": {
+     "name": "ゴクラクチョウカ",
+     "marks": {
+      "CP予想": "◎"
+     },
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "4": {
+     "name": "エンドレスリピート",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "一歩前進B",
+     "rating": null
+    },
+    "5": {
+     "name": "スカーレットクラン",
+     "marks": {
+      "本紙": "△",
+      "田沼": "☆",
+      "浅野": "▲",
+      "大石川": "○",
+      "山河": "▲"
+     },
+     "chokyo": "仕上がるC",
+     "rating": null
+    },
+    "6": {
+     "name": "オーケーマドンナ",
+     "marks": {},
+     "chokyo": "遅れ上々C",
+     "rating": null
+    },
+    "7": {
+     "name": "コーズダンサー",
+     "marks": {
+      "本紙": "▲",
+      "田沼": "△",
+      "浅野": "☆",
+      "大石川": "△",
+      "CP予想": "▲",
+      "山河": "◎"
+     },
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "8": {
+     "name": "ルージュロマーナ",
+     "marks": {
+      "本紙": "○",
+      "田沼": "▲",
+      "浅野": "△",
+      "大石川": "☆",
+      "山河": "△"
+     },
+     "chokyo": "キビキビB",
+     "rating": null
+    },
+    "9": {
+     "name": "オペレッタテソーロ",
+     "marks": {
+      "本紙": "◎",
+      "田沼": "○",
+      "浅野": "○",
+      "大石川": "▲",
+      "CP予想": "△",
+      "山河": "△"
+     },
+     "chokyo": "変わらずC",
+     "rating": null
+    },
+    "10": {
+     "name": "ファルコシニョーラ",
+     "marks": {
+      "本紙": "△",
+      "田沼": "△",
+      "大石川": "△",
+      "山河": "△"
+     },
+     "chokyo": "前走以上B",
+     "rating": null
+    },
+    "11": {
+     "name": "マルスレジーナ",
+     "marks": {
+      "本紙": "◎",
+      "田沼": "◎",
+      "浅野": "◎",
+      "大石川": "◎",
+      "CP予想": "○",
+      "山河": "○"
+     },
+     "chokyo": "好気配B",
+     "rating": null
+    }
+   }
+  },
+  "202606050103": {
+   "columns": [
+    "本紙",
+    "田沼",
+    "浅野",
+    "大石川",
+    "CP予想",
+    "山河"
+   ],
+   "horses": {
+    "1": {
+     "name": "フレンドクール",
+     "marks": {
+      "本紙": "△",
+      "田沼": "△",
+      "浅野": "△",
+      "大石川": "☆",
+      "山河": "◎"
+     },
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "2": {
+     "name": "チェンジオブペース",
+     "marks": {
+      "本紙": "☆",
+      "CP予想": "▲"
+     },
+     "chokyo": "変身十分B",
+     "rating": null
+    },
+    "3": {
+     "name": "ソウカイファンキー",
+     "marks": {
+      "本紙": "◎",
+      "大石川": "△"
+     },
+     "chokyo": "好調子B",
+     "rating": null
+    },
+    "4": {
+     "name": "ジャストゴーイング",
+     "marks": {
+      "本紙": "△",
+      "田沼": "☆",
+      "浅野": "▲",
+      "大石川": "▲",
+      "山河": "○"
+     },
+     "chokyo": "前走並みC",
+     "rating": null
+    },
+    "5": {
+     "name": "プラティナライヴァ",
+     "marks": {
+      "本紙": "◎",
+      "田沼": "○",
+      "浅野": "◎",
+      "大石川": "◎",
+      "CP予想": "△",
+      "山河": "☆"
+     },
+     "chokyo": "先着平凡C",
+     "rating": null
+    },
+    "6": {
+     "name": "コスモティタノ",
+     "marks": {
+      "本紙": "△",
+      "田沼": "▲",
+      "浅野": "○",
+      "大石川": "△",
+      "山河": "△"
+     },
+     "chokyo": "出来は良B",
+     "rating": null
+    },
+    "7": {
+     "name": "マーズワース",
+     "marks": {
+      "本紙": "△",
+      "田沼": "△",
+      "浅野": "△",
+      "山河": "△"
+     },
+     "chokyo": "多少良化C",
+     "rating": null
+    },
+    "8": {
+     "name": "ゾネンバーデン",
+     "marks": {
+      "本紙": "▲",
+      "田沼": "◎",
+      "浅野": "☆",
+      "大石川": "△",
+      "CP予想": "◎",
+      "山河": "▲"
+     },
+     "chokyo": "気配上々B",
+     "rating": null
+    },
+    "9": {
+     "name": "スターマイン",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "キビキビB",
+     "rating": null
+    },
+    "10": {
+     "name": "フォンターナドーロ",
+     "marks": {
+      "本紙": "▲",
+      "田沼": "△",
+      "山河": "△"
+     },
+     "chokyo": "気配上々B",
+     "rating": null
+    },
+    "11": {
+     "name": "サウザンボム",
+     "marks": {},
+     "chokyo": "平行線C",
+     "rating": null
+    },
+    "12": {
+     "name": "ソニックウェーブ",
+     "marks": {},
+     "chokyo": "前走並みC",
+     "rating": null
+    },
+    "13": {
+     "name": "ランドフォートレス",
+     "marks": {},
+     "chokyo": "反応平凡C",
+     "rating": null
+    },
+    "14": {
+     "name": "テリオスブギ",
+     "marks": {},
+     "chokyo": "やや良化C",
+     "rating": null
+    },
+    "15": {
+     "name": "ケイツーロチ",
+     "marks": {
+      "大石川": "○",
+      "CP予想": "○"
+     },
+     "chokyo": "反応平凡C",
+     "rating": null
+    },
+    "16": {
+     "name": "トーセンマライカ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "出来は良B",
+     "rating": null
+    }
+   }
+  },
+  "202606050104": {
+   "columns": [
+    "本紙",
+    "田沼",
+    "浅野",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ミリオ",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "好気配B",
+     "rating": null
+    },
+    "2": {
+     "name": "コスモスピログラフ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "多少良化C",
+     "rating": null
+    },
+    "3": {
+     "name": "ビタークレス",
+     "marks": {},
+     "chokyo": "反応平凡C",
+     "rating": null
+    },
+    "4": {
+     "name": "ルボワ",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "5": {
+     "name": "モッキンバード",
+     "marks": {},
+     "chokyo": "変わらずC",
+     "rating": null
+    },
+    "6": {
+     "name": "エコロゴッド",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "伸び一息C",
+     "rating": null
+    },
+    "7": {
+     "name": "キャスバルキック",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "まだまだD",
+     "rating": null
+    },
+    "8": {
+     "name": "リキマル",
+     "marks": {},
+     "chokyo": "伸び一息C",
+     "rating": null
+    },
+    "9": {
+     "name": "ニシノイブシギン",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "前走以上B",
+     "rating": null
+    },
+    "10": {
+     "name": "ブロンクス",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "仕上上々B",
+     "rating": null
+    },
+    "11": {
+     "name": "ロックフォール",
+     "marks": {},
+     "chokyo": "目立たずC",
+     "rating": null
+    }
+   }
+  },
+  "202606050105": {
+   "columns": [
+    "本紙",
+    "田沼",
+    "浅野",
+    "大石川"
+   ],
+   "horses": {
+    "1": {
+     "name": "クインテッサ",
+     "marks": {
+      "大石川": "△"
+     },
+     "chokyo": "クインテッサ",
+     "rating": null
+    },
+    "2": {
+     "name": "ラエスペーロ",
+     "marks": {
+      "本紙": "△",
+      "浅野": "△"
+     },
+     "chokyo": "ラエスペーロ",
+     "rating": null
+    },
+    "3": {
+     "name": "サンクリストヴァン",
+     "marks": {
+      "本紙": "☆",
+      "田沼": "△",
+      "浅野": "○",
+      "大石川": "▲"
+     },
+     "chokyo": "サンクリストヴァン",
+     "rating": null
+    },
+    "4": {
+     "name": "サンリットブーケ",
+     "marks": {
+      "本紙": "○",
+      "田沼": "○",
+      "大石川": "☆"
+     },
+     "chokyo": "サンリットブーケ",
+     "rating": null
+    },
+    "5": {
+     "name": "ロードン",
+     "marks": {
+      "本紙": "△",
+      "田沼": "△",
+      "大石川": "△"
+     },
+     "chokyo": "ロードン",
+     "rating": null
+    },
+    "6": {
+     "name": "フロントページ",
+     "marks": {
+      "本紙": "△",
+      "田沼": "☆",
+      "浅野": "▲",
+      "大石川": "◎"
+     },
+     "chokyo": "フロントページ",
+     "rating": null
+    },
+    "7": {
+     "name": "ピコレモン",
+     "marks": {
+      "本紙": "▲",
+      "田沼": "◎",
+      "浅野": "△",
+      "大石川": "△"
+     },
+     "chokyo": "ピコレモン",
+     "rating": null
+    },
+    "8": {
+     "name": "エデンクライマー",
+     "marks": {
+      "本紙": "△",
+      "田沼": "▲",
+      "浅野": "◎",
+      "大石川": "○"
+     },
+     "chokyo": "エデンクライマー",
+     "rating": null
+    },
+    "9": {
+     "name": "ディノフェリス",
+     "marks": {
+      "本紙": "◎",
+      "浅野": "☆"
+     },
+     "chokyo": "ディノフェリス",
+     "rating": null
+    },
+    "10": {
+     "name": "ソルティエタニティ",
+     "marks": {
+      "本紙": "△",
+      "田沼": "△"
+     },
+     "chokyo": "ソルティエタニティ",
+     "rating": null
+    }
+   }
+  },
+  "202606050106": {
+   "columns": [
+    "本紙",
+    "田沼",
+    "浅野",
+    "大石川"
+   ],
+   "horses": {
+    "1": {
+     "name": "デルマシナノ",
+     "marks": {},
+     "chokyo": "デルマシナノ",
+     "rating": null
+    },
+    "2": {
+     "name": "マルコチョール",
+     "marks": {},
+     "chokyo": "マルコチョール",
+     "rating": null
+    },
+    "3": {
+     "name": "エコロジャンヌ",
+     "marks": {},
+     "chokyo": "エコロジャンヌ",
+     "rating": null
+    },
+    "4": {
+     "name": "アンニンチャン",
+     "marks": {
+      "本紙": "○",
+      "浅野": "▲"
+     },
+     "chokyo": "アンニンチャン",
+     "rating": null
+    },
+    "5": {
+     "name": "ホッコーエテルネル",
+     "marks": {
+      "本紙": "△",
+      "浅野": "◎"
+     },
+     "chokyo": "ホッコーエテルネル",
+     "rating": null
+    },
+    "6": {
+     "name": "ツリートッパー",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "ツリートッパー",
+     "rating": null
+    },
+    "7": {
+     "name": "モリガクブレイン",
+     "marks": {
+      "本紙": "☆",
+      "浅野": "○"
+     },
+     "chokyo": "モリガクブレイン",
+     "rating": null
+    },
+    "8": {
+     "name": "アーヴディレージュ",
+     "marks": {},
+     "chokyo": "アーヴディレージュ",
+     "rating": null
+    },
+    "9": {
+     "name": "アニマルセンス",
+     "marks": {
+      "浅野": "△"
+     },
+     "chokyo": "アニマルセンス",
+     "rating": null
+    },
+    "10": {
+     "name": "ブランレガーロ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "ブランレガーロ",
+     "rating": null
+    },
+    "11": {
+     "name": "ニューマン",
+     "marks": {
+      "本紙": "△",
+      "浅野": "☆"
+     },
+     "chokyo": "ニューマン",
+     "rating": null
+    },
+    "12": {
+     "name": "ワイングラスビーチ",
+     "marks": {
+      "本紙": "▲",
+      "浅野": "△"
+     },
+     "chokyo": "ワイングラスビーチ",
+     "rating": null
+    }
+   }
+  },
+  "202606050107": {
+   "columns": [
+    "本紙",
+    "田沼",
+    "浅野",
+    "大石川",
+    "CP予想",
+    "山河"
+   ],
+   "horses": {
+    "1": {
+     "name": "ラルフテソーロ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "気配上々B",
+     "rating": null
+    },
+    "2": {
+     "name": "ガルディーノ",
+     "marks": {},
+     "chokyo": "多少良化C",
+     "rating": null
+    },
+    "3": {
+     "name": "ケイツープラ",
+     "marks": {},
+     "chokyo": "出来は良B",
+     "rating": null
+    },
+    "4": {
+     "name": "トモジャシーマ",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "5": {
+     "name": "ベアハンドキャッチ",
+     "marks": {},
+     "chokyo": "好気合B",
+     "rating": null
+    },
+    "6": {
+     "name": "チケットトゥヘブン",
+     "marks": {},
+     "chokyo": "やや良化C",
+     "rating": null
+    },
+    "7": {
+     "name": "ブーケドリス",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "キビキビB",
+     "rating": null
+    },
+    "8": {
+     "name": "シェリアドレ",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "余力有りC",
+     "rating": null
+    },
+    "9": {
+     "name": "オオゾラヒバリ",
+     "marks": {},
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "10": {
+     "name": "バルジール",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "まずまずC",
+     "rating": null
+    },
+    "11": {
+     "name": "ヌクレオチド",
+     "marks": {},
+     "chokyo": "前走並みC",
+     "rating": null
+    },
+    "12": {
+     "name": "ゴールドシャーク",
+     "marks": {},
+     "chokyo": "仕上がるC",
+     "rating": null
+    },
+    "13": {
+     "name": "ミッキーサウザンド",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "14": {
+     "name": "コウジハラ",
+     "marks": {},
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "15": {
+     "name": "トニケンサンバ",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "動き良化B",
+     "rating": null
+    },
+    "16": {
+     "name": "アイランドピーク",
+     "marks": {},
+     "chokyo": "気配一息D",
+     "rating": null
+    }
+   }
+  },
+  "202606050108": {
+   "columns": [
+    "本紙",
+    "丹下",
+    "田沼",
+    "浅野",
+    "藤村",
+    "大石川",
+    "CP予想",
+    "安田"
+   ],
+   "horses": {
+    "1": {
+     "name": "ネビーイーム",
+     "marks": {
+      "本紙": "▲",
+      "丹下": "◎",
+      "田沼": "◎",
+      "浅野": "◎",
+      "藤村": "◎",
+      "大石川": "◎",
+      "安田": "◎"
+     },
+     "chokyo": "ネビーイーム 前走",
+     "rating": null
+    },
+    "2": {
+     "name": "メイショウソムリエ",
+     "marks": {
+      "本紙": "☆",
+      "丹下": "▲",
+      "浅野": "☆",
+      "藤村": "△",
+      "大石川": "△",
+      "安田": "▲"
+     },
+     "chokyo": "メイショウソムリエ 前走",
+     "rating": null
+    },
+    "3": {
+     "name": "シャンデルナゴル",
+     "marks": {
+      "本紙": "△",
+      "丹下": "△",
+      "田沼": "☆",
+      "浅野": "△",
+      "藤村": "△",
+      "大石川": "▲",
+      "CP予想": "○"
+     },
+     "chokyo": "シャンデルナゴル 前走",
+     "rating": null
+    },
+    "4": {
+     "name": "アドアプローズ",
+     "marks": {
+      "本紙": "◎",
+      "丹下": "○",
+      "田沼": "△",
+      "藤村": "△",
+      "大石川": "☆"
+     },
+     "chokyo": "アドアプローズ 前走",
+     "rating": null
+    },
+    "5": {
+     "name": "ヴェールランス",
+     "marks": {
+      "本紙": "○",
+      "丹下": "△",
+      "浅野": "○",
+      "藤村": "☆",
+      "大石川": "△",
+      "CP予想": "◎",
+      "安田": "○"
+     },
+     "chokyo": "ヴェールランス 前走",
+     "rating": null
+    },
+    "6": {
+     "name": "アトラクティーボ",
+     "marks": {
+      "本紙": "☆",
+      "CP予想": "△",
+      "安田": "☆"
+     },
+     "chokyo": "アトラクティーボ 前走",
+     "rating": null
+    },
+    "7": {
+     "name": "コンテナワールド",
+     "marks": {
+      "本紙": "△",
+      "丹下": "△",
+      "田沼": "△",
+      "浅野": "▲",
+      "大石川": "△",
+      "安田": "△"
+     },
+     "chokyo": "コンテナワールド 前走",
+     "rating": null
+    },
+    "8": {
+     "name": "ブラックバラード",
+     "marks": {
+      "本紙": "△",
+      "田沼": "△",
+      "安田": "△"
+     },
+     "chokyo": "ブラックバラード 前走",
+     "rating": null
+    },
+    "9": {
+     "name": "ヒットアンドロール",
+     "marks": {},
+     "chokyo": "ヒットアンドロール 前走",
+     "rating": null
+    },
+    "10": {
+     "name": "ヴェストラン",
+     "marks": {
+      "本紙": "△",
+      "丹下": "☆",
+      "田沼": "○",
+      "浅野": "△",
+      "藤村": "▲",
+      "大石川": "○"
+     },
+     "chokyo": "ヴェストラン 前走",
+     "rating": null
+    },
+    "11": {
+     "name": "メイショウソウセキ",
+     "marks": {},
+     "chokyo": "メイショウソウセキ 前走",
+     "rating": null
+    },
+    "12": {
+     "name": "アンクルブラック",
+     "marks": {
+      "本紙": "◎",
+      "田沼": "▲",
+      "藤村": "○",
+      "CP予想": "▲",
+      "安田": "△"
+     },
+     "chokyo": "アンクルブラック 前走",
+     "rating": null
+    },
+    "13": {
+     "name": "カルマンフィルター",
+     "marks": {},
+     "chokyo": "カルマンフィルター 前走",
+     "rating": null
+    }
+   }
+  },
+  "202606050109": {
+   "columns": [
+    "本紙",
+    "丹下",
+    "田沼",
+    "浅野",
+    "藤村",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "マイネルラビリンス",
+     "marks": {},
+     "chokyo": "マイネルラビリンス 前走",
+     "rating": null
+    },
+    "2": {
+     "name": "ジーフォーリア",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "ジーフォーリア 前走",
+     "rating": null
+    },
+    "3": {
+     "name": "ホウオウワールド",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "ホウオウワールド 前走",
+     "rating": null
+    },
+    "4": {
+     "name": "トーセンマスラオ",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "トーセンマスラオ 前走",
+     "rating": null
+    },
+    "5": {
+     "name": "シュテルンライト",
+     "marks": {},
+     "chokyo": "シュテルンライト 前走",
+     "rating": null
+    },
+    "6": {
+     "name": "ノドゥス",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "ノドゥス 前走",
+     "rating": null
+    },
+    "7": {
+     "name": "タッカーヴィーナス",
+     "marks": {},
+     "chokyo": "タッカーヴィーナス 前走",
+     "rating": null
+    },
+    "8": {
+     "name": "ヴェトロテンペスタ",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "ヴェトロテンペスタ 前走",
+     "rating": null
+    },
+    "9": {
+     "name": "ネオロマーネ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "ネオロマーネ 前走",
+     "rating": null
+    }
+   }
+  },
+  "202606050110": {
+   "columns": [
+    "本紙",
+    "丹下",
+    "田沼",
+    "浅野",
+    "藤村",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ドゥマーヴェリック",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "ドゥマーヴェリック 前走",
+     "rating": null
+    },
+    "2": {
+     "name": "マンダリンボレロ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "マンダリンボレロ 前走",
+     "rating": null
+    },
+    "3": {
+     "name": "セキテイオー",
+     "marks": {},
+     "chokyo": "セキテイオー 前走",
+     "rating": null
+    },
+    "4": {
+     "name": "ミスターキャンベラ",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "ミスターキャンベラ 前走",
+     "rating": null
+    },
+    "5": {
+     "name": "エーリアル",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "エーリアル 前走",
+     "rating": null
+    },
+    "6": {
+     "name": "マリンバンカー",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "マリンバンカー 前走",
+     "rating": null
+    },
+    "7": {
+     "name": "ルージュマローネ",
+     "marks": {},
+     "chokyo": "ルージュマローネ 前走",
+     "rating": null
+    },
+    "8": {
+     "name": "コンティオ",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "コンティオ 前走",
+     "rating": null
+    },
+    "9": {
+     "name": "ジオパーククラウン",
+     "marks": {},
+     "chokyo": "ジオパーククラウン 前走",
+     "rating": null
+    },
+    "10": {
+     "name": "レイヤードレッド",
+     "marks": {},
+     "chokyo": "レイヤードレッド 前走",
+     "rating": null
+    },
+    "11": {
+     "name": "アイファーシャドー",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "アイファーシャドー 前走",
+     "rating": null
+    }
+   }
+  },
+  "202606050111": {
+   "columns": [
+    "本紙",
+    "須田",
+    "丹下",
+    "田沼",
+    "浅野",
+    "藤村",
+    "大石川",
+    "CP予想",
+    "デスク",
+    "鈴木麻",
+    "鈴木正",
+    "伊吹",
+    "山河",
+    "大野",
+    "安田",
+    "やなぎ"
+   ],
+   "horses": {
+    "1": {
+     "name": "ゴールデンスナップ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "ゴールデンスナップ 前走",
+     "rating": null
+    },
+    "2": {
+     "name": "シルブロン",
+     "marks": {},
+     "chokyo": "シルブロン 前走",
+     "rating": null
+    },
+    "3": {
+     "name": "ミラージュナイト",
+     "marks": {
+      "本紙": "▲",
+      "CP予想": "○"
+     },
+     "chokyo": "ミラージュナイト 前走",
+     "rating": null
+    },
+    "4": {
+     "name": "マイネルカンパーナ",
+     "marks": {},
+     "chokyo": "マイネルカンパーナ 前走",
+     "rating": null
+    },
+    "5": {
+     "name": "メリオーレム",
+     "marks": {},
+     "chokyo": "メリオーレム 前走",
+     "rating": null
+    },
+    "6": {
+     "name": "ヴェルミセル",
+     "marks": {
+      "CP予想": "△"
+     },
+     "chokyo": "ヴェルミセル 前走",
+     "rating": null
+    },
+    "7": {
+     "name": "メイショウブレゲ",
+     "marks": {},
+     "chokyo": "メイショウブレゲ 前走",
+     "rating": null
+    },
+    "8": {
+     "name": "チャックネイト",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "チャックネイト 前走",
+     "rating": null
+    },
+    "9": {
+     "name": "ローシャムパーク",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "ローシャムパーク 前走",
+     "rating": null
+    },
+    "10": {
+     "name": "ブレイヴロッカー",
+     "marks": {
+      "CP予想": "▲",
+      "鈴木麻": "◎"
+     },
+     "chokyo": "ブレイヴロッカー 前走",
+     "rating": null
+    },
+    "11": {
+     "name": "コーチェラバレー",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "コーチェラバレー 前走",
+     "rating": null
+    },
+    "12": {
+     "name": "パンジャ",
+     "marks": {
+      "CP予想": "◎"
+     },
+     "chokyo": "パンジャ 前走",
+     "rating": null
+    },
+    "13": {
+     "name": "ホーエリート",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "ホーエリート 前走",
+     "rating": null
+    },
+    "14": {
+     "name": "ショウナンラプンタ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "ショウナンラプンタ 前走",
+     "rating": null
+    },
+    "15": {
+     "name": "コスモブッドレア",
+     "marks": {},
+     "chokyo": "コスモブッドレア 前走",
+     "rating": null
+    }
+   }
+  },
+  "202606050112": {
+   "columns": [
+    "本紙",
+    "須田",
+    "田沼",
+    "浅野",
+    "藤村",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "レザンノワール",
+     "marks": {},
+     "chokyo": "仕上十分C",
+     "rating": null
+    },
+    "2": {
+     "name": "マキシマムドライブ",
+     "marks": {},
+     "chokyo": "末脚良しB",
+     "rating": null
+    },
+    "3": {
+     "name": "ラミアメンテ",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "叩き良化B",
+     "rating": null
+    },
+    "4": {
+     "name": "リヴァイ",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "伸び上々B",
+     "rating": null
+    },
+    "5": {
+     "name": "ハイヤーマーク",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "キビキビB",
+     "rating": null
+    },
+    "6": {
+     "name": "ヴィヴァクラウン",
+     "marks": {},
+     "chokyo": "前走並みC",
+     "rating": null
+    },
+    "7": {
+     "name": "イゾラフェリーチェ",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "キビキビB",
+     "rating": null
+    },
+    "8": {
+     "name": "ホワイトドラゴン",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "気配上々B",
+     "rating": null
+    },
+    "9": {
+     "name": "スターウェーブ",
+     "marks": {},
+     "chokyo": "気配上昇B",
+     "rating": null
+    },
+    "10": {
+     "name": "ジャガード",
+     "marks": {},
+     "chokyo": "仕上るもC",
+     "rating": null
+    },
+    "11": {
+     "name": "スムースベルベット",
+     "marks": {},
+     "chokyo": "仕上十分C",
+     "rating": null
+    },
+    "12": {
+     "name": "ホウオウブースター",
+     "marks": {},
+     "chokyo": "仕上るもC",
+     "rating": null
+    },
+    "13": {
+     "name": "アイムインディ",
+     "marks": {},
+     "chokyo": "仕上がるC",
+     "rating": null
+    },
+    "14": {
+     "name": "トラスコンガーデン",
+     "marks": {},
+     "chokyo": "余力有りC",
+     "rating": null
+    },
+    "15": {
+     "name": "ビービーエフォート",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "16": {
+     "name": "ウィングブルー",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "動き上々B",
+     "rating": null
+    }
+   }
+  },
+  "202607040101": {
+   "columns": [
+    "本紙",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "クリコキアナ",
+     "marks": {},
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "2": {
+     "name": "ジューンエアロ",
+     "marks": {},
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "3": {
+     "name": "テーオーローズ",
+     "marks": {},
+     "chokyo": "先着平凡C",
+     "rating": null
+    },
+    "4": {
+     "name": "イヴリーン",
+     "marks": {
+      "本紙": "△",
+      "CP予想": "▲"
+     },
+     "chokyo": "伸び上々B",
+     "rating": null
+    },
+    "5": {
+     "name": "トモジャハナ",
+     "marks": {},
+     "chokyo": "やや良化C",
+     "rating": null
+    },
+    "6": {
+     "name": "パルフェクシオン",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "好気配B",
+     "rating": null
+    },
+    "7": {
+     "name": "スカイランデヴー",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "好調子B",
+     "rating": null
+    },
+    "8": {
+     "name": "ホワイトパンサー",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "9": {
+     "name": "ヘスティア",
+     "marks": {},
+     "chokyo": "反応平凡C",
+     "rating": null
+    },
+    "10": {
+     "name": "スターペスアサミ",
+     "marks": {},
+     "chokyo": "気配上々B",
+     "rating": null
+    },
+    "11": {
+     "name": "ライヴバーボン",
+     "marks": {
+      "本紙": "◎",
+      "CP予想": "◎"
+     },
+     "chokyo": "好調子B",
+     "rating": null
+    },
+    "12": {
+     "name": "バトルディーバ",
+     "marks": {
+      "本紙": "○",
+      "CP予想": "○"
+     },
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "13": {
+     "name": "マヒナリヴァー",
+     "marks": {
+      "CP予想": "△"
+     },
+     "chokyo": "伸び一息C",
+     "rating": null
+    },
+    "14": {
+     "name": "プレシャスローズ",
+     "marks": {},
+     "chokyo": "良化薄いC",
+     "rating": null
+    },
+    "15": {
+     "name": "シャローフォレスト",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "追毎良化B",
+     "rating": null
+    }
+   }
+  },
+  "202607040102": {
+   "columns": [
+    "本紙",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ベストブラザーズ",
+     "marks": {},
+     "chokyo": "気配上々B",
+     "rating": null
+    },
+    "2": {
+     "name": "フランキーバローズ",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "3": {
+     "name": "タリスマン",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "変わらずC",
+     "rating": null
+    },
+    "4": {
+     "name": "ソングコレクター",
+     "marks": {},
+     "chokyo": "状態良好B",
+     "rating": null
+    },
+    "5": {
+     "name": "パーシャングレー",
+     "marks": {},
+     "chokyo": "乗込十分B",
+     "rating": null
+    },
+    "6": {
+     "name": "エコロストーム",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "余力有りC",
+     "rating": null
+    },
+    "7": {
+     "name": "ジャスフォール",
+     "marks": {},
+     "chokyo": "まずまずC",
+     "rating": null
+    },
+    "8": {
+     "name": "ガムラスタン",
+     "marks": {},
+     "chokyo": "仕上がるC",
+     "rating": null
+    },
+    "9": {
+     "name": "ケンフィールド",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "平行線C",
+     "rating": null
+    },
+    "10": {
+     "name": "ウインドワンピース",
+     "marks": {},
+     "chokyo": "動き重いD",
+     "rating": null
+    },
+    "11": {
+     "name": "サイモンセレーノ",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "出来は良B",
+     "rating": null
+    },
+    "12": {
+     "name": "タガノランパート",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "出来安定B",
+     "rating": null
+    },
+    "13": {
+     "name": "ケイアイアマゾン",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "一歩前進B",
+     "rating": null
+    },
+    "14": {
+     "name": "ラテライト",
+     "marks": {},
+     "chokyo": "素軽さ出B",
+     "rating": null
+    }
+   }
+  },
+  "202607040103": {
+   "columns": [
+    "本紙",
+    "大石川",
+    "CP予想",
+    "石井"
+   ],
+   "horses": {
+    "1": {
+     "name": "ザングウィル",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "反応平凡C",
+     "rating": null
+    },
+    "2": {
+     "name": "メティエダール",
+     "marks": {},
+     "chokyo": "反応上々B",
+     "rating": null
+    },
+    "3": {
+     "name": "ホウオウブライツ",
+     "marks": {},
+     "chokyo": "力強いB",
+     "rating": null
+    },
+    "4": {
+     "name": "クラウンアールシー",
+     "marks": {},
+     "chokyo": "余力なしD",
+     "rating": null
+    },
+    "5": {
+     "name": "デュアルロール",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "余力有りC",
+     "rating": null
+    },
+    "6": {
+     "name": "マテンロウミラクル",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "7": {
+     "name": "セルジュバローズ",
+     "marks": {},
+     "chokyo": "仕上上々B",
+     "rating": null
+    },
+    "8": {
+     "name": "タイキプレジール",
+     "marks": {},
+     "chokyo": "出来は良B",
+     "rating": null
+    },
+    "9": {
+     "name": "ガイストライヒ",
+     "marks": {},
+     "chokyo": "反応上々B",
+     "rating": null
+    },
+    "10": {
+     "name": "インディゴ",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "11": {
+     "name": "トワイライトビュー",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "状態良好B",
+     "rating": null
+    },
+    "12": {
+     "name": "カフジクロミエ",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "好調子B",
+     "rating": null
+    },
+    "13": {
+     "name": "シュネーグロッケン",
+     "marks": {},
+     "chokyo": "手応劣るC",
+     "rating": null
+    },
+    "14": {
+     "name": "メイショウサトノヒ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "気配平凡C",
+     "rating": null
+    },
+    "15": {
+     "name": "アルスマグナ",
+     "marks": {},
+     "chokyo": "順調C",
+     "rating": null
+    },
+    "16": {
+     "name": "ホールドミーワンス",
+     "marks": {},
+     "chokyo": "手応勝るB",
+     "rating": null
+    }
+   }
+  },
+  "202607040104": {
+   "columns": [
+    "本紙",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ホウキフジ",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "気配上々B",
+     "rating": null
+    },
+    "2": {
+     "name": "コルシカ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "平行線C",
+     "rating": null
+    },
+    "3": {
+     "name": "エクセルブリーズ",
+     "marks": {},
+     "chokyo": "素軽いB",
+     "rating": null
+    },
+    "4": {
+     "name": "ジーティーイレブン",
+     "marks": {},
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "5": {
+     "name": "ロインクロス",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "好気配B",
+     "rating": null
+    },
+    "6": {
+     "name": "ハクアイソー",
+     "marks": {},
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "7": {
+     "name": "トレビスドンナ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "仕上がるC",
+     "rating": null
+    },
+    "8": {
+     "name": "ポネンテ",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "9": {
+     "name": "ナイトインチュニス",
+     "marks": {},
+     "chokyo": "好調子B",
+     "rating": null
+    },
+    "10": {
+     "name": "サウンドミュー",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "順調C",
+     "rating": null
+    },
+    "11": {
+     "name": "ジャンゴッド",
+     "marks": {},
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "12": {
+     "name": "ラガッタレアーレ",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "好調子B",
+     "rating": null
+    }
+   }
+  },
+  "202607040105": {
+   "columns": [
+    "本紙",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "スロノス",
+     "marks": {
+      "本紙": "◎",
+      "大石川": "△",
+      "CP予想": "○"
+     },
+     "chokyo": "前走並みC",
+     "rating": null
+    },
+    "2": {
+     "name": "ブラッグス",
+     "marks": {
+      "大石川": "○"
+     },
+     "chokyo": "態勢整うB",
+     "rating": null
+    },
+    "3": {
+     "name": "ミラクルケリー",
+     "marks": {},
+     "chokyo": "手応勝るB",
+     "rating": null
+    },
+    "4": {
+     "name": "ハワイミソロジー",
+     "marks": {
+      "CP予想": "▲"
+     },
+     "chokyo": "動き平凡D",
+     "rating": null
+    },
+    "5": {
+     "name": "シャーロットタウン",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "伸び一息C",
+     "rating": null
+    },
+    "6": {
+     "name": "フェリシタル",
+     "marks": {},
+     "chokyo": "まずまずC",
+     "rating": null
+    },
+    "7": {
+     "name": "プリームスリール",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "態勢整うB",
+     "rating": null
+    },
+    "8": {
+     "name": "アモロロプーロ",
+     "marks": {
+      "本紙": "△",
+      "大石川": "◎"
+     },
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "9": {
+     "name": "フロックコート",
+     "marks": {
+      "本紙": "△",
+      "大石川": "▲",
+      "CP予想": "△"
+     },
+     "chokyo": "変わらずC",
+     "rating": null
+    },
+    "10": {
+     "name": "コスモフラムオット",
+     "marks": {
+      "大石川": "☆"
+     },
+     "chokyo": "平行線C",
+     "rating": null
+    },
+    "11": {
+     "name": "エッセンシャルサン",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "12": {
+     "name": "ボワノワール",
+     "marks": {},
+     "chokyo": "良化薄いC",
+     "rating": null
+    },
+    "13": {
+     "name": "コウサイリクリ",
+     "marks": {
+      "大石川": "△"
+     },
+     "chokyo": "まずまずC",
+     "rating": null
+    },
+    "14": {
+     "name": "ジョン",
+     "marks": {
+      "CP予想": "◎"
+     },
+     "chokyo": "伸び一息C",
+     "rating": null
+    },
+    "15": {
+     "name": "サトノセブンス",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "力強いB",
+     "rating": null
+    },
+    "16": {
+     "name": "リリーギャラクシー",
+     "marks": {
+      "大石川": "△"
+     },
+     "chokyo": "先着平凡C",
+     "rating": null
+    },
+    "17": {
+     "name": "エコロリンド",
+     "marks": {},
+     "chokyo": "出来安定B",
+     "rating": null
+    },
+    "18": {
+     "name": "ジーエゴイスト",
+     "marks": {},
+     "chokyo": "余力十分B",
+     "rating": null
+    }
+   }
+  },
+  "202607040106": {
+   "columns": [
+    "本紙",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ウォーターエルピス",
+     "marks": {
+      "CP予想": "△"
+     },
+     "chokyo": "動き良化B",
+     "rating": null
+    },
+    "2": {
+     "name": "エコロスパーダ",
+     "marks": {
+      "本紙": "▲",
+      "CP予想": "○"
+     },
+     "chokyo": "素軽いB",
+     "rating": null
+    },
+    "3": {
+     "name": "フォーオール",
+     "marks": {},
+     "chokyo": "乗込十分B",
+     "rating": null
+    },
+    "4": {
+     "name": "ソナタン",
+     "marks": {
+      "CP予想": "▲"
+     },
+     "chokyo": "出来は良B",
+     "rating": null
+    },
+    "5": {
+     "name": "サヴマ",
+     "marks": {},
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "6": {
+     "name": "ヴァルカンテソーロ",
+     "marks": {},
+     "chokyo": "状態良好B",
+     "rating": null
+    },
+    "7": {
+     "name": "オウケンサクラコ",
+     "marks": {},
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "8": {
+     "name": "ハイドパーク",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "反応平凡C",
+     "rating": null
+    },
+    "9": {
+     "name": "テイエムスターラン",
+     "marks": {
+      "本紙": "△",
+      "CP予想": "◎"
+     },
+     "chokyo": "多少良化C",
+     "rating": null
+    },
+    "10": {
+     "name": "ブルーメサンライズ",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "11": {
+     "name": "ゴールデンダガー",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "出来は良B",
+     "rating": null
+    },
+    "12": {
+     "name": "カシノスパーク",
+     "marks": {},
+     "chokyo": "前走並みC",
+     "rating": null
+    },
+    "13": {
+     "name": "ステイアンビシャス",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "出来安定B",
+     "rating": null
+    },
+    "14": {
+     "name": "スナークシャラク",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "好気配B",
+     "rating": null
+    }
+   }
+  },
+  "202607040107": {
+   "columns": [
+    "本紙",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ジーティートゥルー",
+     "marks": {},
+     "chokyo": "反応平凡C",
+     "rating": null
+    },
+    "2": {
+     "name": "ワンウェイトゥヘル",
+     "marks": {
+      "本紙": "▲",
+      "大石川": "☆"
+     },
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "3": {
+     "name": "メイショウテリオス",
+     "marks": {
+      "本紙": "△",
+      "CP予想": "◎"
+     },
+     "chokyo": "好気合B",
+     "rating": null
+    },
+    "4": {
+     "name": "ラッキーバック",
+     "marks": {
+      "本紙": "◎",
+      "大石川": "▲",
+      "CP予想": "△"
+     },
+     "chokyo": "変身注B",
+     "rating": null
+    },
+    "5": {
+     "name": "タイガーロード",
+     "marks": {
+      "大石川": "△",
+      "CP予想": "○"
+     },
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "6": {
+     "name": "スリーコーズ",
+     "marks": {
+      "本紙": "△",
+      "大石川": "△"
+     },
+     "chokyo": "意欲十分B",
+     "rating": null
+    },
+    "7": {
+     "name": "ディヴァインスカイ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "やや良化C",
+     "rating": null
+    },
+    "8": {
+     "name": "タマモヒロイン",
+     "marks": {
+      "本紙": "△",
+      "大石川": "○"
+     },
+     "chokyo": "時計平凡C",
+     "rating": null
+    },
+    "9": {
+     "name": "クリスタルタワー",
+     "marks": {
+      "本紙": "△",
+      "大石川": "◎"
+     },
+     "chokyo": "テン飛すC",
+     "rating": null
+    },
+    "10": {
+     "name": "シャインミラカナ",
+     "marks": {
+      "CP予想": "▲"
+     },
+     "chokyo": "素軽いB",
+     "rating": null
+    },
+    "11": {
+     "name": "マイネルブリオン",
+     "marks": {},
+     "chokyo": "平行線C",
+     "rating": null
+    },
+    "12": {
+     "name": "ディーエストッキー",
+     "marks": {
+      "本紙": "☆",
+      "大石川": "△"
+     },
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "13": {
+     "name": "ペイシャクロス",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "14": {
+     "name": "ゼンノフォトン",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "動き軽快B",
+     "rating": null
+    }
+   }
+  },
+  "202607040108": {
+   "columns": [
+    "本紙",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "グランツローゼ",
+     "marks": {},
+     "chokyo": "順調C",
+     "rating": null
+    },
+    "2": {
+     "name": "ウインポセイドン",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": null,
+     "rating": null
+    },
+    "3": {
+     "name": "リアルセンター",
+     "marks": {},
+     "chokyo": "出来は良B",
+     "rating": null
+    },
+    "4": {
+     "name": "ジャグアール",
+     "marks": {},
+     "chokyo": "出来は良B",
+     "rating": null
+    },
+    "5": {
+     "name": "ハーディジェナー",
+     "marks": {},
+     "chokyo": "順調C",
+     "rating": null
+    },
+    "6": {
+     "name": "ウインマニフィーク",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "一歩前進B",
+     "rating": null
+    },
+    "7": {
+     "name": "ユメシルベ",
+     "marks": {},
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "8": {
+     "name": "アドミラルシップ",
+     "marks": {},
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "9": {
+     "name": "トリニタリオ",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "追毎良化B",
+     "rating": null
+    },
+    "10": {
+     "name": "ワールドブレイヴ",
+     "marks": {},
+     "chokyo": "多少良化C",
+     "rating": null
+    },
+    "11": {
+     "name": "ウインファヴォリ",
+     "marks": {},
+     "chokyo": "前走並みC",
+     "rating": null
+    },
+    "12": {
+     "name": "ヤマニンリンキング",
+     "marks": {},
+     "chokyo": "出来は良B",
+     "rating": null
+    },
+    "13": {
+     "name": "ディアボリカドンナ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "14": {
+     "name": "ワンダースアン",
+     "marks": {},
+     "chokyo": "攻め十分B",
+     "rating": null
+    },
+    "15": {
+     "name": "アメテュストス",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "好気配B",
+     "rating": null
+    },
+    "16": {
+     "name": "マイネルグレート",
+     "marks": {},
+     "chokyo": "状態良好B",
+     "rating": null
+    },
+    "17": {
+     "name": "フィンガーレイクス",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "仕上良好B",
+     "rating": null
+    },
+    "18": {
+     "name": "タイセイアビオン",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "目立たずC",
+     "rating": null
+    }
+   }
+  },
+  "202607040109": {
+   "columns": [
+    "本紙",
+    "丹下",
+    "田沼",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "キムケンシーサー",
+     "marks": {
+      "丹下": "△",
+      "大石川": "△",
+      "CP予想": "△"
+     },
+     "chokyo": "攻め十分B",
+     "rating": null
+    },
+    "2": {
+     "name": "ロックオンドーロ",
+     "marks": {
+      "本紙": "○",
+      "丹下": "☆",
+      "田沼": "◎",
+      "大石川": "◎",
+      "CP予想": "◎"
+     },
+     "chokyo": "素軽いB",
+     "rating": null
+    },
+    "3": {
+     "name": "メイショウセイクウ",
+     "marks": {
+      "本紙": "▲",
+      "丹下": "▲",
+      "田沼": "▲",
+      "大石川": "▲"
+     },
+     "chokyo": "先着平凡C",
+     "rating": null
+    },
+    "4": {
+     "name": "インテルラゴス",
+     "marks": {
+      "本紙": "△",
+      "田沼": "△",
+      "大石川": "△",
+      "CP予想": "○"
+     },
+     "chokyo": "動き絶好A",
+     "rating": null
+    },
+    "5": {
+     "name": "サウンズオーサム",
+     "marks": {
+      "本紙": "☆",
+      "丹下": "◎",
+      "田沼": "△",
+      "大石川": "☆"
+     },
+     "chokyo": "サウンズオーサム 前走",
+     "rating": null
+    },
+    "6": {
+     "name": "ベルヴェール",
+     "marks": {
+      "本紙": "△",
+      "丹下": "○",
+      "田沼": "○",
+      "大石川": "○",
+      "CP予想": "▲"
+     },
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "7": {
+     "name": "スーサンコルティナ",
+     "marks": {
+      "本紙": "○",
+      "田沼": "☆",
+      "大石川": "△"
+     },
+     "chokyo": "伸び一息C",
+     "rating": null
+    },
+    "8": {
+     "name": "トップレイアー",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "気配上々B",
+     "rating": null
+    }
+   }
+  },
+  "202607040110": {
+   "columns": [
+    "本紙",
+    "丹下",
+    "田沼",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ラヴアンドライク",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "好調子B",
+     "rating": null
+    },
+    "2": {
+     "name": "プウスカンドゥール",
+     "marks": {},
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "3": {
+     "name": "ヴァズレーヌ",
+     "marks": {},
+     "chokyo": "状態良好B",
+     "rating": null
+    },
+    "4": {
+     "name": "セレーノ",
+     "marks": {},
+     "chokyo": "仕上上々B",
+     "rating": null
+    },
+    "5": {
+     "name": "カルミアクラウン",
+     "marks": {},
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "6": {
+     "name": "ヴァンアグレアブル",
+     "marks": {},
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "7": {
+     "name": "タマモチョコチップ",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "8": {
+     "name": "アンティスマ",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "上積十分B",
+     "rating": null
+    },
+    "9": {
+     "name": "シェーラ",
+     "marks": {},
+     "chokyo": "反応平凡C",
+     "rating": null
+    },
+    "10": {
+     "name": "コンアフェット",
+     "marks": {},
+     "chokyo": "キビキビB",
+     "rating": null
+    },
+    "11": {
+     "name": "ベルイストワール",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "多少良化C",
+     "rating": null
+    },
+    "12": {
+     "name": "エリーニック",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "好調持続B",
+     "rating": null
+    },
+    "13": {
+     "name": "マタミカンサン",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "遅れ上々C",
+     "rating": null
+    },
+    "14": {
+     "name": "エイコーンドリーム",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "末脚良しB",
+     "rating": null
+    },
+    "15": {
+     "name": "ハヤブサオヒメサマ",
+     "marks": {},
+     "chokyo": "気配上々B",
+     "rating": null
+    },
+    "16": {
+     "name": "カロローザ",
+     "marks": {},
+     "chokyo": "好気合B",
+     "rating": null
+    }
+   }
+  },
+  "202607040111": {
+   "columns": [
+    "本紙",
+    "丹下",
+    "田沼",
+    "大石川",
+    "CP予想",
+    "大野"
+   ],
+   "horses": {
+    "1": {
+     "name": "アウフヘーベン",
+     "marks": {},
+     "chokyo": "アウフヘーベン 前走",
+     "rating": null
+    },
+    "2": {
+     "name": "テラメリタ",
+     "marks": {
+      "本紙": "△",
+      "CP予想": "◎"
+     },
+     "chokyo": "テラメリタ 前走",
+     "rating": null
+    },
+    "3": {
+     "name": "キングメーカー",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "キングメーカー 前走",
+     "rating": null
+    },
+    "4": {
+     "name": "アンドゥーリル",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "アンドゥーリル 前走",
+     "rating": null
+    },
+    "5": {
+     "name": "ヴォーカライズ",
+     "marks": {
+      "本紙": "◎",
+      "CP予想": "△"
+     },
+     "chokyo": "ヴォーカライズ 前走",
+     "rating": null
+    },
+    "6": {
+     "name": "ネーヴェフレスカ",
+     "marks": {
+      "CP予想": "○"
+     },
+     "chokyo": "ネーヴェフレスカ 前走",
+     "rating": null
+    },
+    "7": {
+     "name": "ウィルオレオール",
+     "marks": {},
+     "chokyo": "ウィルオレオール 前走",
+     "rating": null
+    },
+    "8": {
+     "name": "グローリーリンク",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "グローリーリンク 前走",
+     "rating": null
+    },
+    "9": {
+     "name": "ビップディラン",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "ビップディラン 前走",
+     "rating": null
+    },
+    "10": {
+     "name": "コムユンプリュム",
+     "marks": {
+      "本紙": "☆",
+      "CP予想": "▲"
+     },
+     "chokyo": "コムユンプリュム 前走",
+     "rating": null
+    },
+    "11": {
+     "name": "リゾートアイランド",
+     "marks": {},
+     "chokyo": "リゾートアイランド 前走",
+     "rating": null
+    },
+    "12": {
+     "name": "ウォーターガーベラ",
+     "marks": {},
+     "chokyo": "ウォーターガーベラ 前走",
+     "rating": null
+    }
+   }
+  },
+  "202607040112": {
+   "columns": [
+    "本紙",
+    "田沼",
+    "大石川",
+    "CP予想",
+    "石井"
+   ],
+   "horses": {
+    "1": {
+     "name": "フロンティエール",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "2": {
+     "name": "テルケンレンスキー",
+     "marks": {},
+     "chokyo": "前走並みC",
+     "rating": null
+    },
+    "3": {
+     "name": "フルールジェンヌ",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "先着平凡C",
+     "rating": null
+    },
+    "4": {
+     "name": "ゴッドアイ",
+     "marks": {},
+     "chokyo": "攻め十分B",
+     "rating": null
+    },
+    "5": {
+     "name": "ダングラール",
+     "marks": {},
+     "chokyo": "動き平凡D",
+     "rating": null
+    },
+    "6": {
+     "name": "ドーギッド",
+     "marks": {},
+     "chokyo": "状態良好B",
+     "rating": null
+    },
+    "7": {
+     "name": "スペードギニー",
+     "marks": {},
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "8": {
+     "name": "ルクスノア",
+     "marks": {},
+     "chokyo": "テン飛すC",
+     "rating": null
+    },
+    "9": {
+     "name": "フクノフィアーノン",
+     "marks": {},
+     "chokyo": "伸び一息C",
+     "rating": null
+    },
+    "10": {
+     "name": "エグジスタンス",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "気配上々B",
+     "rating": null
+    },
+    "11": {
+     "name": "チュウワメロディー",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "12": {
+     "name": "ルージュミレネール",
+     "marks": {},
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "13": {
+     "name": "ビーチェマーレ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "素軽いB",
+     "rating": null
+    },
+    "14": {
+     "name": "ホーリーステップ",
+     "marks": {},
+     "chokyo": "素軽いB",
+     "rating": null
+    },
+    "15": {
+     "name": "エナジーショット",
+     "marks": {},
+     "chokyo": "変わらずC",
+     "rating": null
+    },
+    "16": {
+     "name": "ミスターマーボー",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "17": {
+     "name": "ザカリナン",
+     "marks": {},
+     "chokyo": "仕上るもC",
+     "rating": null
+    },
+    "18": {
+     "name": "サリュエ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "元気一杯B",
+     "rating": null
+    }
+   }
+  },
+  "202609050101": {
+   "columns": [
+    "本紙",
+    "小林",
+    "藤村",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ウォーターテオ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "気配平凡C",
+     "rating": null
+    },
+    "2": {
+     "name": "グランヴァレイ",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "好気配B",
+     "rating": null
+    },
+    "3": {
+     "name": "ラストモーメント",
+     "marks": {},
+     "chokyo": "反応平凡C",
+     "rating": null
+    },
+    "4": {
+     "name": "ゴールデンレシオ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "5": {
+     "name": "ゴールドビスケッツ",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "伸び一息C",
+     "rating": null
+    },
+    "6": {
+     "name": "キタノメロディ",
+     "marks": {},
+     "chokyo": "反応平凡C",
+     "rating": null
+    },
+    "7": {
+     "name": "サンライズモロヘイ",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "仕上良好B",
+     "rating": null
+    },
+    "8": {
+     "name": "ミンコフスキー",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "状態良好B",
+     "rating": null
+    },
+    "9": {
+     "name": "パンジャケリー",
+     "marks": {},
+     "chokyo": "仕上上々B",
+     "rating": null
+    },
+    "10": {
+     "name": "グラスアステール",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "好調持続B",
+     "rating": null
+    },
+    "11": {
+     "name": "トリオハピネス",
+     "marks": {},
+     "chokyo": "追毎良化B",
+     "rating": null
+    }
+   }
+  },
+  "202609050102": {
+   "columns": [
+    "本紙",
+    "小林",
+    "藤村",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ジョリーエピキュア",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "2": {
+     "name": "マーゴットマシェリ",
+     "marks": {
+      "本紙": "◎",
+      "小林": "△"
+     },
+     "chokyo": "キビキビB",
+     "rating": null
+    },
+    "3": {
+     "name": "レーヴドヒロイン",
+     "marks": {
+      "本紙": "○",
+      "小林": "▲"
+     },
+     "chokyo": "好調子B",
+     "rating": null
+    },
+    "4": {
+     "name": "ミリオンカラー",
+     "marks": {
+      "小林": "△"
+     },
+     "chokyo": "伸び一息C",
+     "rating": null
+    },
+    "5": {
+     "name": "ヴァシロピタ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "多少良化C",
+     "rating": null
+    },
+    "6": {
+     "name": "トロフィーズ",
+     "marks": {},
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "7": {
+     "name": "ディスクレタメンテ",
+     "marks": {},
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "8": {
+     "name": "ワンダールカ",
+     "marks": {
+      "小林": "○"
+     },
+     "chokyo": "前走並みC",
+     "rating": null
+    },
+    "9": {
+     "name": "ミネットドール",
+     "marks": {},
+     "chokyo": "伸び上々B",
+     "rating": null
+    },
+    "10": {
+     "name": "ノンヴェドローラ",
+     "marks": {
+      "小林": "◎"
+     },
+     "chokyo": "叩き良化B",
+     "rating": null
+    },
+    "11": {
+     "name": "テーオーハピネス",
+     "marks": {
+      "本紙": "△",
+      "小林": "△"
+     },
+     "chokyo": "好気配B",
+     "rating": null
+    },
+    "12": {
+     "name": "ハニーベル",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "好調子B",
+     "rating": null
+    },
+    "13": {
+     "name": "サウンドシェリー",
+     "marks": {
+      "小林": "☆"
+     },
+     "chokyo": "気配上昇B",
+     "rating": null
+    },
+    "14": {
+     "name": "シャトンダンス",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "動き軽快B",
+     "rating": null
+    }
+   }
+  },
+  "202609050103": {
+   "columns": [
+    "本紙",
+    "小林",
+    "藤村",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "オメガマサヤ",
+     "marks": {},
+     "chokyo": "乗込十分B",
+     "rating": null
+    },
+    "2": {
+     "name": "ジュンヴァグネル",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "手応勝るB",
+     "rating": null
+    },
+    "3": {
+     "name": "ソダンキュラ",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "気配平凡C",
+     "rating": null
+    },
+    "4": {
+     "name": "ボビーザグレート",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "伸び一息C",
+     "rating": null
+    },
+    "5": {
+     "name": "イグニアスロック",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "脚色良好B",
+     "rating": null
+    },
+    "6": {
+     "name": "アワジシマ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "先着平凡C",
+     "rating": null
+    },
+    "7": {
+     "name": "ゴールドシューター",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "出来安定B",
+     "rating": null
+    },
+    "8": {
+     "name": "ベイビープレミア",
+     "marks": {},
+     "chokyo": "モタつくD",
+     "rating": null
+    },
+    "9": {
+     "name": "シニスターカイザー",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "反応上々B",
+     "rating": null
+    }
+   }
+  },
+  "202609050104": {
+   "columns": [
+    "本紙",
+    "小林",
+    "藤村",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "エフティヒア",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "一歩前進B",
+     "rating": null
+    },
+    "2": {
+     "name": "フィネスブレード",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "伸び上々B",
+     "rating": null
+    },
+    "3": {
+     "name": "サイモンジェセル",
+     "marks": {},
+     "chokyo": "まずまずC",
+     "rating": null
+    },
+    "4": {
+     "name": "クリノアペイロン",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "前走並みC",
+     "rating": null
+    },
+    "5": {
+     "name": "ジーティーギャング",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "動き上々B",
+     "rating": null
+    },
+    "6": {
+     "name": "ディアサンライズ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "キビキビB",
+     "rating": null
+    },
+    "7": {
+     "name": "マイネルブラントン",
+     "marks": {},
+     "chokyo": "余力十分B",
+     "rating": null
+    },
+    "8": {
+     "name": "レガリアフォリア",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "好気配B",
+     "rating": null
+    }
+   }
+  },
+  "202609050105": {
+   "columns": [
+    "本紙",
+    "小林",
+    "藤村",
+    "大石川"
+   ],
+   "horses": {
+    "1": {
+     "name": "ダノンフィガロ",
+     "marks": {
+      "本紙": "◎",
+      "藤村": "△",
+      "大石川": "○"
+     },
+     "chokyo": "ダノンフィガロ",
+     "rating": null
+    },
+    "2": {
+     "name": "バーニングソネット",
+     "marks": {
+      "本紙": "△",
+      "小林": "▲",
+      "藤村": "▲",
+      "大石川": "◎"
+     },
+     "chokyo": "バーニングソネット",
+     "rating": null
+    },
+    "3": {
+     "name": "ヴェレアモー",
+     "marks": {
+      "本紙": "☆",
+      "小林": "△",
+      "藤村": "○"
+     },
+     "chokyo": "ヴェレアモー",
+     "rating": null
+    },
+    "4": {
+     "name": "エアヘンドリックス",
+     "marks": {
+      "本紙": "△",
+      "小林": "○",
+      "藤村": "△",
+      "大石川": "☆"
+     },
+     "chokyo": "エアヘンドリックス",
+     "rating": null
+    },
+    "5": {
+     "name": "ドラゴンファントム",
+     "marks": {
+      "本紙": "▲",
+      "小林": "△",
+      "大石川": "△"
+     },
+     "chokyo": "ドラゴンファントム",
+     "rating": null
+    },
+    "6": {
+     "name": "レポゼ",
+     "marks": {
+      "本紙": "○",
+      "小林": "◎",
+      "藤村": "△",
+      "大石川": "△"
+     },
+     "chokyo": "レポゼ",
+     "rating": null
+    },
+    "7": {
+     "name": "ディーエスエトゥ",
+     "marks": {
+      "本紙": "△",
+      "藤村": "☆",
+      "大石川": "△"
+     },
+     "chokyo": "ディーエスエトゥ",
+     "rating": null
+    },
+    "8": {
+     "name": "カレンチェイル",
+     "marks": {
+      "本紙": "○",
+      "小林": "☆",
+      "藤村": "◎",
+      "大石川": "▲"
+     },
+     "chokyo": "カレンチェイル",
+     "rating": null
+    }
+   }
+  },
+  "202609050106": {
+   "columns": [
+    "本紙",
+    "須田",
+    "小林",
+    "藤村",
+    "大石川"
+   ],
+   "horses": {
+    "1": {
+     "name": "ホーショプレート",
+     "marks": {
+      "本紙": "▲",
+      "藤村": "▲"
+     },
+     "chokyo": "ホーショプレート",
+     "rating": null
+    },
+    "2": {
+     "name": "ニホンピロブルース",
+     "marks": {
+      "本紙": "△",
+      "小林": "△"
+     },
+     "chokyo": "ニホンピロブルース",
+     "rating": null
+    },
+    "3": {
+     "name": "ガリー",
+     "marks": {
+      "本紙": "△",
+      "小林": "△",
+      "藤村": "○",
+      "大石川": "○"
+     },
+     "chokyo": "ガリー",
+     "rating": null
+    },
+    "4": {
+     "name": "ワンライトガール",
+     "marks": {
+      "本紙": "○",
+      "須田": "○",
+      "小林": "△",
+      "大石川": "◎"
+     },
+     "chokyo": "ワンライトガール",
+     "rating": null
+    },
+    "5": {
+     "name": "エイシンヌケコージ",
+     "marks": {
+      "本紙": "△",
+      "須田": "△",
+      "小林": "▲",
+      "藤村": "△",
+      "大石川": "▲"
+     },
+     "chokyo": "エイシンヌケコージ",
+     "rating": null
+    },
+    "6": {
+     "name": "モズノブリン",
+     "marks": {
+      "本紙": "◎",
+      "須田": "☆",
+      "小林": "☆",
+      "藤村": "◎",
+      "大石川": "☆"
+     },
+     "chokyo": "モズノブリン",
+     "rating": null
+    },
+    "7": {
+     "name": "ミネルヴァ",
+     "marks": {
+      "本紙": "△",
+      "須田": "▲",
+      "小林": "◎",
+      "藤村": "△",
+      "大石川": "△"
+     },
+     "chokyo": "ミネルヴァ",
+     "rating": null
+    },
+    "8": {
+     "name": "モグモグモグ",
+     "marks": {
+      "本紙": "☆",
+      "須田": "◎",
+      "小林": "○",
+      "藤村": "☆",
+      "大石川": "△"
+     },
+     "chokyo": "モグモグモグ",
+     "rating": null
+    },
+    "9": {
+     "name": "タガノビハール",
+     "marks": {
+      "本紙": "△",
+      "藤村": "△",
+      "大石川": "△"
+     },
+     "chokyo": "タガノビハール",
+     "rating": null
+    }
+   }
+  },
+  "202609050107": {
+   "columns": [
+    "本紙",
+    "小林",
+    "藤村",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "ゴールドバローズ",
+     "marks": {
+      "本紙": "△",
+      "小林": "◎",
+      "藤村": "△",
+      "大石川": "☆",
+      "CP予想": "◎"
+     },
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "2": {
+     "name": "ピエナオルフェ",
+     "marks": {
+      "本紙": "☆",
+      "藤村": "☆"
+     },
+     "chokyo": "変わらずC",
+     "rating": null
+    },
+    "3": {
+     "name": "マテンロウゼロ",
+     "marks": {
+      "本紙": "△",
+      "大石川": "△"
+     },
+     "chokyo": "一歩前進B",
+     "rating": null
+    },
+    "4": {
+     "name": "アチーヴァー",
+     "marks": {
+      "本紙": "○",
+      "小林": "☆",
+      "藤村": "▲",
+      "大石川": "○",
+      "CP予想": "△"
+     },
+     "chokyo": "気配上々B",
+     "rating": null
+    },
+    "5": {
+     "name": "レッドホット",
+     "marks": {
+      "本紙": "△",
+      "小林": "△",
+      "藤村": "◎",
+      "大石川": "△"
+     },
+     "chokyo": "伸び一息C",
+     "rating": null
+    },
+    "6": {
+     "name": "ゲタリア",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "余力有りC",
+     "rating": null
+    },
+    "7": {
+     "name": "ビズロード",
+     "marks": {
+      "本紙": "▲",
+      "小林": "▲",
+      "藤村": "△",
+      "大石川": "◎"
+     },
+     "chokyo": "好気配B",
+     "rating": null
+    },
+    "8": {
+     "name": "アミラル",
+     "marks": {
+      "本紙": "☆",
+      "小林": "△",
+      "藤村": "△",
+      "CP予想": "○"
+     },
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "9": {
+     "name": "ジャレッド",
+     "marks": {
+      "本紙": "△",
+      "小林": "○",
+      "藤村": "○",
+      "大石川": "▲",
+      "CP予想": "▲"
+     },
+     "chokyo": "力強いB",
+     "rating": null
+    },
+    "10": {
+     "name": "レーンアジリティ",
+     "marks": {},
+     "chokyo": "キビキビB",
+     "rating": null
+    },
+    "11": {
+     "name": "クラックショット",
+     "marks": {
+      "小林": "△",
+      "大石川": "△"
+     },
+     "chokyo": "仕上上々B",
+     "rating": null
+    },
+    "12": {
+     "name": "レッドフレーザー",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "力強いB",
+     "rating": null
+    }
+   }
+  },
+  "202609050108": {
+   "columns": [
+    "本紙",
+    "丹下",
+    "小林",
+    "藤村",
+    "大石川",
+    "CP予想",
+    "田沼"
+   ],
+   "horses": {
+    "1": {
+     "name": "ゴールドショーマン",
+     "marks": {
+      "本紙": "☆",
+      "大石川": "△"
+     },
+     "chokyo": "ゴールドショーマン 前走",
+     "rating": null
+    },
+    "2": {
+     "name": "ミハテヌユメ",
+     "marks": {
+      "本紙": "△",
+      "丹下": "○",
+      "小林": "▲",
+      "大石川": "○",
+      "CP予想": "◎"
+     },
+     "chokyo": "ミハテヌユメ 前走",
+     "rating": null
+    },
+    "3": {
+     "name": "ウォータージェード",
+     "marks": {
+      "本紙": "○",
+      "丹下": "◎",
+      "小林": "○",
+      "大石川": "◎",
+      "CP予想": "○"
+     },
+     "chokyo": "ウォータージェード 前走",
+     "rating": null
+    },
+    "4": {
+     "name": "アオイイト",
+     "marks": {
+      "本紙": "◎",
+      "丹下": "☆",
+      "小林": "△",
+      "大石川": "△",
+      "CP予想": "△"
+     },
+     "chokyo": "アオイイト 前走",
+     "rating": null
+    },
+    "5": {
+     "name": "アンミツ",
+     "marks": {
+      "本紙": "△",
+      "丹下": "▲",
+      "小林": "◎",
+      "大石川": "☆",
+      "CP予想": "▲"
+     },
+     "chokyo": "アンミツ 前走",
+     "rating": null
+    },
+    "6": {
+     "name": "タケル",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "タケル 前走",
+     "rating": null
+    },
+    "7": {
+     "name": "ヒメハッカ",
+     "marks": {
+      "本紙": "▲",
+      "丹下": "△",
+      "小林": "☆",
+      "大石川": "▲"
+     },
+     "chokyo": "ヒメハッカ 前走",
+     "rating": null
+    }
+   }
+  },
+  "202609050109": {
+   "columns": [
+    "本紙",
+    "田沼",
+    "小林",
+    "藤村",
+    "大石川",
+    "CP予想",
+    "丹下"
+   ],
+   "horses": {
+    "1": {
+     "name": "ビービーシナジー",
+     "marks": {
+      "本紙": "▲",
+      "田沼": "▲",
+      "小林": "△",
+      "藤村": "△",
+      "大石川": "△"
+     },
+     "chokyo": "末脚良しB",
+     "rating": null
+    },
+    "2": {
+     "name": "ベンダバール",
+     "marks": {
+      "本紙": "○",
+      "田沼": "○",
+      "小林": "◎",
+      "藤村": "△",
+      "大石川": "△"
+     },
+     "chokyo": "まずまずC",
+     "rating": null
+    },
+    "3": {
+     "name": "セルヴァンス",
+     "marks": {
+      "小林": "△"
+     },
+     "chokyo": "キビキビB",
+     "rating": null
+    },
+    "4": {
+     "name": "ヨシノヤッタルデー",
+     "marks": {
+      "本紙": "▲",
+      "田沼": "◎",
+      "小林": "☆",
+      "藤村": "△",
+      "大石川": "○"
+     },
+     "chokyo": "テン飛すC",
+     "rating": null
+    },
+    "5": {
+     "name": "レイワサンサン",
+     "marks": {
+      "本紙": "○",
+      "田沼": "△",
+      "CP予想": "○"
+     },
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "6": {
+     "name": "レッドスティンガー",
+     "marks": {
+      "本紙": "◎",
+      "小林": "▲",
+      "大石川": "△"
+     },
+     "chokyo": "伸び上々B",
+     "rating": null
+    },
+    "7": {
+     "name": "レイザリオ",
+     "marks": {
+      "藤村": "☆"
+     },
+     "chokyo": "素軽いB",
+     "rating": null
+    },
+    "8": {
+     "name": "メイショウドライブ",
+     "marks": {
+      "本紙": "△",
+      "田沼": "△",
+      "藤村": "○"
+     },
+     "chokyo": "迫力十分B",
+     "rating": null
+    },
+    "9": {
+     "name": "モンテディアーナ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "伸び上々B",
+     "rating": null
+    },
+    "10": {
+     "name": "グラスブランシュ",
+     "marks": {
+      "藤村": "◎"
+     },
+     "chokyo": "前走並みC",
+     "rating": null
+    },
+    "11": {
+     "name": "ツーネサーン",
+     "marks": {
+      "本紙": "△",
+      "田沼": "△"
+     },
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "12": {
+     "name": "キャッチアシーフ",
+     "marks": {
+      "本紙": "☆",
+      "大石川": "☆",
+      "CP予想": "◎"
+     },
+     "chokyo": "仕上がるC",
+     "rating": null
+    },
+    "13": {
+     "name": "ワイノナオミ",
+     "marks": {},
+     "chokyo": "末脚良しB",
+     "rating": null
+    },
+    "14": {
+     "name": "カーリキュー",
+     "marks": {
+      "本紙": "△",
+      "藤村": "▲",
+      "大石川": "▲",
+      "CP予想": "▲"
+     },
+     "chokyo": "意欲十分B",
+     "rating": null
+    },
+    "15": {
+     "name": "メモリーグラス",
+     "marks": {
+      "小林": "△"
+     },
+     "chokyo": "変わらずC",
+     "rating": null
+    },
+    "16": {
+     "name": "ロードトレゾール",
+     "marks": {
+      "本紙": "△",
+      "田沼": "☆",
+      "小林": "○",
+      "大石川": "◎",
+      "CP予想": "△"
+     },
+     "chokyo": "力強いB",
+     "rating": null
+    }
+   }
+  },
+  "202609050110": {
+   "columns": [
+    "本紙",
+    "丹下",
+    "田沼",
+    "小林",
+    "藤村",
+    "大石川",
+    "CP予想",
+    "やなぎ"
+   ],
+   "horses": {
+    "1": {
+     "name": "テーオーグレーザー",
+     "marks": {
+      "本紙": "△",
+      "丹下": "△"
+     },
+     "chokyo": "テーオーグレーザー 前走",
+     "rating": null
+    },
+    "2": {
+     "name": "ローズカリス",
+     "marks": {
+      "本紙": "△",
+      "丹下": "☆",
+      "田沼": "▲",
+      "小林": "△",
+      "やなぎ": "△"
+     },
+     "chokyo": "ローズカリス 前走",
+     "rating": null
+    },
+    "3": {
+     "name": "タカネノハナコサン",
+     "marks": {
+      "本紙": "○",
+      "藤村": "☆",
+      "大石川": "△",
+      "やなぎ": "☆"
+     },
+     "chokyo": "タカネノハナコサン 前走",
+     "rating": null
+    },
+    "4": {
+     "name": "ナスノカンゲツ",
+     "marks": {},
+     "chokyo": "ナスノカンゲツ 前走",
+     "rating": null
+    },
+    "5": {
+     "name": "クアトロジャック",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "クアトロジャック 前走",
+     "rating": null
+    },
+    "6": {
+     "name": "メイショウバルク",
+     "marks": {
+      "大石川": "☆",
+      "CP予想": "◎"
+     },
+     "chokyo": "メイショウバルク 前走",
+     "rating": null
+    },
+    "7": {
+     "name": "ワークソング",
+     "marks": {
+      "本紙": "△",
+      "藤村": "△"
+     },
+     "chokyo": "ワークソング 前走",
+     "rating": null
+    },
+    "8": {
+     "name": "ハリーケーン",
+     "marks": {
+      "小林": "△"
+     },
+     "chokyo": "ハリーケーン 前走",
+     "rating": null
+    },
+    "9": {
+     "name": "ユウトザレン",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "ユウトザレン 前走",
+     "rating": null
+    },
+    "10": {
+     "name": "ランウインディ",
+     "marks": {
+      "本紙": "◎",
+      "丹下": "◎",
+      "田沼": "○",
+      "小林": "◎",
+      "藤村": "△",
+      "大石川": "△",
+      "CP予想": "▲",
+      "やなぎ": "◎"
+     },
+     "chokyo": "ランウインディ 前走",
+     "rating": null
+    },
+    "11": {
+     "name": "キタノソワレ",
+     "marks": {
+      "丹下": "△",
+      "田沼": "△",
+      "藤村": "△",
+      "大石川": "▲",
+      "CP予想": "△",
+      "やなぎ": "○"
+     },
+     "chokyo": "キタノソワレ 前走",
+     "rating": null
+    },
+    "12": {
+     "name": "ミルテンベルク",
+     "marks": {
+      "丹下": "○",
+      "田沼": "◎",
+      "小林": "☆",
+      "大石川": "○",
+      "やなぎ": "▲"
+     },
+     "chokyo": "ミルテンベルク 前走",
+     "rating": null
+    },
+    "13": {
+     "name": "ライジン",
+     "marks": {
+      "本紙": "☆",
+      "丹下": "△",
+      "田沼": "☆",
+      "小林": "▲",
+      "藤村": "◎",
+      "大石川": "◎",
+      "CP予想": "○",
+      "やなぎ": "△"
+     },
+     "chokyo": "ライジン 前走",
+     "rating": null
+    },
+    "14": {
+     "name": "クロナ",
+     "marks": {
+      "本紙": "▲",
+      "丹下": "▲",
+      "田沼": "△",
+      "小林": "△",
+      "藤村": "○",
+      "大石川": "△"
+     },
+     "chokyo": "クロナ 前走",
+     "rating": null
+    },
+    "15": {
+     "name": "スペシャルナンバー",
+     "marks": {
+      "本紙": "△",
+      "田沼": "△",
+      "小林": "○",
+      "藤村": "▲",
+      "やなぎ": "△"
+     },
+     "chokyo": "スペシャルナンバー 前走",
+     "rating": null
+    }
+   }
+  },
+  "202609050111": {
+   "columns": [
+    "本紙",
+    "須田",
+    "丹下",
+    "田沼",
+    "小林",
+    "藤村",
+    "大石川",
+    "CP予想",
+    "デスク",
+    "鈴木麻",
+    "鈴木正",
+    "伊吹",
+    "山河",
+    "大野",
+    "安田",
+    "やなぎ",
+    "石井"
+   ],
+   "horses": {
+    "1": {
+     "name": "ホウオウビスケッツ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "ホウオウビスケッツ 前走",
+     "rating": null
+    },
+    "2": {
+     "name": "センツブラッド",
+     "marks": {},
+     "chokyo": "センツブラッド 前走",
+     "rating": null
+    },
+    "3": {
+     "name": "ファーヴェント",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "ファーヴェント 前走",
+     "rating": null
+    },
+    "4": {
+     "name": "メイショウハチコウ",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "メイショウハチコウ 前走",
+     "rating": null
+    },
+    "5": {
+     "name": "レディネス",
+     "marks": {},
+     "chokyo": "レディネス 前走",
+     "rating": null
+    },
+    "6": {
+     "name": "レガーロデルシエロ",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "レガーロデルシエロ 前走",
+     "rating": null
+    },
+    "7": {
+     "name": "キープカルム",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "キープカルム 前走",
+     "rating": null
+    },
+    "8": {
+     "name": "ブエナオンダ",
+     "marks": {},
+     "chokyo": "ブエナオンダ 前走",
+     "rating": null
+    },
+    "9": {
+     "name": "デビットバローズ",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "デビットバローズ 前走",
+     "rating": null
+    },
+    "10": {
+     "name": "ヤマニンブークリエ",
+     "marks": {},
+     "chokyo": "ヤマニンブークリエ 前走",
+     "rating": null
+    },
+    "11": {
+     "name": "ガイアメンテ",
+     "marks": {},
+     "chokyo": "ガイアメンテ 前走",
+     "rating": null
+    },
+    "12": {
+     "name": "ロングラン",
+     "marks": {},
+     "chokyo": "ロングラン 前走",
+     "rating": null
+    },
+    "13": {
+     "name": "ゾロアストロ",
+     "marks": {},
+     "chokyo": "ゾロアストロ 前走",
+     "rating": null
+    },
+    "14": {
+     "name": "ロードデルレイ",
+     "marks": {},
+     "chokyo": "ロードデルレイ 前走",
+     "rating": null
+    },
+    "15": {
+     "name": "サトノシャイニング",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "サトノシャイニング 前走",
+     "rating": null
+    },
+    "16": {
+     "name": "ショウナンマグマ",
+     "marks": {},
+     "chokyo": "ショウナンマグマ 前走",
+     "rating": null
+    },
+    "17": {
+     "name": "ゴンバデカーブース",
+     "marks": {},
+     "chokyo": "ゴンバデカーブース 前走",
+     "rating": null
+    },
+    "18": {
+     "name": "サフィラ",
+     "marks": {},
+     "chokyo": "サフィラ 前走",
+     "rating": null
+    }
+   }
+  },
+  "202609050112": {
+   "columns": [
+    "本紙",
+    "田沼",
+    "小林",
+    "藤村",
+    "大石川",
+    "CP予想"
+   ],
+   "horses": {
+    "1": {
+     "name": "マカナアネラ",
+     "marks": {},
+     "chokyo": "好調子B",
+     "rating": null
+    },
+    "2": {
+     "name": "ティタノマキア",
+     "marks": {
+      "本紙": "▲"
+     },
+     "chokyo": "気配上々B",
+     "rating": null
+    },
+    "3": {
+     "name": "レイワノキセキ",
+     "marks": {
+      "本紙": "△",
+      "小林": "▲",
+      "CP予想": "○"
+     },
+     "chokyo": "余力十分B",
+     "rating": null
+    },
+    "4": {
+     "name": "アージュドール",
+     "marks": {
+      "小林": "△",
+      "CP予想": "◎"
+     },
+     "chokyo": "良化遅いC",
+     "rating": null
+    },
+    "5": {
+     "name": "オープンザパンドラ",
+     "marks": {
+      "小林": "△"
+     },
+     "chokyo": "元気一杯B",
+     "rating": null
+    },
+    "6": {
+     "name": "ソングオブザバード",
+     "marks": {
+      "本紙": "☆"
+     },
+     "chokyo": "順調C",
+     "rating": null
+    },
+    "7": {
+     "name": "ピカキウイ",
+     "marks": {
+      "本紙": "○"
+     },
+     "chokyo": "動き軽快B",
+     "rating": null
+    },
+    "8": {
+     "name": "コスモフィレンツェ",
+     "marks": {
+      "本紙": "◎"
+     },
+     "chokyo": "まずまずC",
+     "rating": null
+    },
+    "9": {
+     "name": "マイリトルヒーロー",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "伸び一息C",
+     "rating": null
+    },
+    "10": {
+     "name": "サイモンノーブル",
+     "marks": {
+      "小林": "☆"
+     },
+     "chokyo": "素軽いB",
+     "rating": null
+    },
+    "11": {
+     "name": "ウィスピア",
+     "marks": {
+      "小林": "○"
+     },
+     "chokyo": "目立たずC",
+     "rating": null
+    },
+    "12": {
+     "name": "ルクスキャンディ",
+     "marks": {
+      "小林": "◎",
+      "CP予想": "△"
+     },
+     "chokyo": "叩き良化B",
+     "rating": null
+    },
+    "13": {
+     "name": "ウインキングリー",
+     "marks": {
+      "小林": "△",
+      "CP予想": "▲"
+     },
+     "chokyo": "手応劣るC",
+     "rating": null
+    },
+    "14": {
+     "name": "ゴールデンテティス",
+     "marks": {
+      "本紙": "△"
+     },
+     "chokyo": "軽め順調C",
+     "rating": null
+    }
+   }
+  }
+ }
+}

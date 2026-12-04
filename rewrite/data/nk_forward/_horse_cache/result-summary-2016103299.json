@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016103299",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2019/07/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件未勝利",
+    "finish": "4",
+    "prize": 3.5
+   },
+   {
+    "date": "2019/05/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件未勝利",
+    "finish": "5",
+    "prize": 1.7
+   },
+   {
+    "date": "2018/07/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "2",
+    "prize": 30.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/07/10",
+  "graded": [],
+  "win_races": []
+ }
+}

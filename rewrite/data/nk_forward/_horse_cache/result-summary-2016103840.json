@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016103840",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2019/12/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "クライマックスリレー(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 145万",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "Welcome!TC(3歳)",
+    "finish": "3",
+    "prize": 42.5
+   },
+   {
+    "date": "2019/03/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 95万",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 75万",
+    "finish": "4",
+    "prize": 25.5
+   },
+   {
+    "date": "2019/02/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 45万",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳七 未受賞",
+    "finish": "4",
+    "prize": 21.0
+   },
+   {
+    "date": "2018/11/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ユーカリデビュー(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/12/25",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021106889",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2024/09/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登半島地震復興応援(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ニューウェーブ結成1(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2024/08/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 4",
+    "finish": "2",
+    "prize": 14.4
+   },
+   {
+    "date": "2024/07/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽々は辰年女の24歳(3歳)",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2024/07/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢競馬3歳Bプレミ",
+    "finish": "3",
+    "prize": 6.7
+   },
+   {
+    "date": "2024/06/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 5",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/06/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "石田☆和也さん誕生日(3歳)",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2024/04/27",
+    "venue": "3京都3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/10",
+    "venue": "1阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/24",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2024/09/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/08/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/06/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020102832",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2024/12/22",
+    "venue": "7京都8",
+    "circuit": "JRA",
+    "race_name": "サンタクロースS(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/18",
+    "venue": "4中山5",
+    "circuit": "JRA",
+    "race_name": "朝日セントライト記念(GII)",
+    "finish": "3",
+    "prize": 1415.4
+   },
+   {
+    "date": "2023/05/28",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/16",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/25",
+    "venue": "1阪神5",
+    "circuit": "JRA",
+    "race_name": "すみれS(L)",
+    "finish": "1",
+    "prize": 2012.6
+   },
+   {
+    "date": "2023/01/15",
+    "venue": "1中京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2022/07/31",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/12/22",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "朝日セントライト記念",
+    "grade": "G2",
+    "prize": 1415.4,
+    "date": "2023/09/18",
+    "race_name": "朝日セントライト記念(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2023/02/25",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/01/15",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

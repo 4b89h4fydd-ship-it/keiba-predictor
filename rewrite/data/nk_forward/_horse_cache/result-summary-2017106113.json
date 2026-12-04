@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017106113",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2021/05/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー8組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー8組",
+    "finish": "4",
+    "prize": 2.6
+   },
+   {
+    "date": "2021/02/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー9組",
+    "finish": "2",
+    "prize": 9.6
+   },
+   {
+    "date": "2021/02/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "チャレンジシリーズ(C2)",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/01/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー5組",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2021/01/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー14組",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2020/12/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー21組",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2020/11/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2五",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 未受賞",
+    "finish": "4",
+    "prize": 33.0
+   },
+   {
+    "date": "2020/04/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 未受賞",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2021/05/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/02/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/01/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/12/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

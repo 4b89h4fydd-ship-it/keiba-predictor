@@ -1,0 +1,85 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016105189",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/11/08",
+    "venue": "3福島4",
+    "circuit": "JRA",
+    "race_name": "西郷特別(2勝クラス)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/04",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "芦屋川特別(2勝クラス)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/23",
+    "venue": "1新潟5",
+    "circuit": "JRA",
+    "race_name": "大日岳特別(2勝クラス)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/03",
+    "venue": "5京都2",
+    "circuit": "JRA",
+    "race_name": "醍醐特別(2勝クラス)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/09",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "阪神ジュベナイルF(GI)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/03",
+    "venue": "5京都1",
+    "circuit": "JRA",
+    "race_name": "KBSファンタジーS(GIII)",
+    "finish": "2",
+    "prize": 1209.4
+   },
+   {
+    "date": "2018/08/05",
+    "venue": "2新潟4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/11/08",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "KBSファンタジーS",
+    "grade": "G3",
+    "prize": 1209.4,
+    "date": "2018/11/03",
+    "race_name": "KBSファンタジーS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2018/08/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

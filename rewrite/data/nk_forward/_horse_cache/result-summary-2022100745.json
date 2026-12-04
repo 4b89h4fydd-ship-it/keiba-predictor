@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022100745",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2025/12/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!八丈西浜レモン(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "感動の、渦になれ。記(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "オリオンビール×新潟(C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "灯籠賞(C1七)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カザグルマ賞(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "’25アヴニール賞(OP)(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナイスハルター特別(3歳未格)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ベストビット特別(3歳未格)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若盛特別(3歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2025/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!江戸前オイスタ(3歳)",
+    "finish": "5",
+    "prize": 29.0
+   },
+   {
+    "date": "2025/01/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "インテリパワー・メモ(3歳)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2025/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "招福特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳 300ー176",
+    "finish": "2",
+    "prize": 104.0
+   },
+   {
+    "date": "2024/11/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳 213P",
+    "finish": "3",
+    "prize": 65.0
+   },
+   {
+    "date": "2024/10/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ネクストスター笠松(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ジュニアクラウン(OP)(2歳)",
+    "finish": "4",
+    "prize": 45.0
+   },
+   {
+    "date": "2024/09/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "新月特別(2歳)",
+    "finish": "3",
+    "prize": 16.4
+   },
+   {
+    "date": "2024/08/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "わた雲特別(2歳)",
+    "finish": "1",
+    "prize": 82.0
+   },
+   {
+    "date": "2024/08/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道スポーツクラブ(2歳)",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2024/07/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ホクレングリーンプラ(2歳)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "4",
+    "prize": 35.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/12/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/08/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

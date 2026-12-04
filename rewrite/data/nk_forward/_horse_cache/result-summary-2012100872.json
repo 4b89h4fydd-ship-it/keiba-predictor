@@ -1,0 +1,936 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012100872",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/11/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "サンドリヨン特別(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "第8回藤田記念(B2)",
+    "finish": "5",
+    "prize": 2.4
+   },
+   {
+    "date": "2020/10/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬で金沢けいば(B2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬杯ポイント貯(B2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C23",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2020/09/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C23 特別編成(C2特別)",
+    "finish": "3",
+    "prize": 3.5
+   },
+   {
+    "date": "2020/08/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C22",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C22",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2020/07/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C22",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2020/07/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C15",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2020/06/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C14",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C13",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ピラカンサス賞(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C110",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2020/04/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C19",
+    "finish": "3",
+    "prize": 3.7
+   },
+   {
+    "date": "2020/03/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C19",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2019/12/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "準重賞能登波の花賞(B級)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "令和元年台風第19号(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "スマホでも楽天競馬は(B2)",
+    "finish": "3",
+    "prize": 3.4
+   },
+   {
+    "date": "2019/11/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "もらってうれしい楽天(B2)",
+    "finish": "4",
+    "prize": 2.6
+   },
+   {
+    "date": "2019/10/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "準重賞新冠産駒杯(B1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "恋路賞(B級)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬“ポッ娘”津(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "D13&淀ちゃん金沢(B2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "おトクな楽天スーパー(B2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C13",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2019/06/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C110",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2019/05/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C15",
+    "finish": "4",
+    "prize": 2.4
+   },
+   {
+    "date": "2019/05/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "Gateway五十嵐(C1)",
+    "finish": "5",
+    "prize": 1.6
+   },
+   {
+    "date": "2019/04/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C17",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C13",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C12",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "弓引祭特別(C1)",
+    "finish": "4",
+    "prize": 2.5
+   },
+   {
+    "date": "2018/12/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬でポイントも(B2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ふれてみるいしかわの(B2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "日室の鎌祭り特別(B2)",
+    "finish": "2",
+    "prize": 6.9
+   },
+   {
+    "date": "2018/08/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B22",
+    "finish": "4",
+    "prize": 2.6
+   },
+   {
+    "date": "2018/07/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C12",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2018/07/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B25",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B22 特別編成(B2特別)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "倶利伽羅さん八重桜ま(C1)",
+    "finish": "1",
+    "prize": 28.0
+   },
+   {
+    "date": "2018/04/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "なかのと桜まつり特別(C1)",
+    "finish": "4",
+    "prize": 2.5
+   },
+   {
+    "date": "2018/03/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "すず椿フェスティバル(C1)",
+    "finish": "4",
+    "prize": 2.5
+   },
+   {
+    "date": "2017/12/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B13",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B12",
+    "finish": "2",
+    "prize": 7.1
+   },
+   {
+    "date": "2017/11/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B13",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢でもやっちゃうよ(B1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "準重賞新冠産駒杯(B1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "石川の農林漁業まつり(B1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "牛まつり特別(B1)",
+    "finish": "4",
+    "prize": 3.4
+   },
+   {
+    "date": "2017/09/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B13",
+    "finish": "1",
+    "prize": 31.0
+   },
+   {
+    "date": "2017/09/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "奥能登国際芸術祭特別(B2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "第2回木本鴻ダイエッ(B1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B23",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2017/07/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "北国花火大会(B2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B22",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B22",
+    "finish": "5",
+    "prize": 1.5
+   },
+   {
+    "date": "2017/06/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "生姜まつり特別(B2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B24",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "特選A(A2B1)",
+    "finish": "5",
+    "prize": 2.2
+   },
+   {
+    "date": "2017/04/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B13",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B12",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "スーパースプリント賞(B1C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "山中温泉カニ汁大鍋特(B1)",
+    "finish": "3",
+    "prize": 4.5
+   },
+   {
+    "date": "2017/03/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B2二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "樹氷特別B2",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B22",
+    "finish": "3",
+    "prize": 2.0
+   },
+   {
+    "date": "2016/12/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B23",
+    "finish": "4",
+    "prize": 1.6
+   },
+   {
+    "date": "2016/11/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B23",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B22",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "新冠産駒杯(B1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "石川の農林漁業まつり(B2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B14",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B23",
+    "finish": "4",
+    "prize": 1.6
+   },
+   {
+    "date": "2016/09/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B2ー2",
+    "finish": "5",
+    "prize": 0.9
+   },
+   {
+    "date": "2016/08/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "地蔵祭り特別B2ー1",
+    "finish": "4",
+    "prize": 1.8
+   },
+   {
+    "date": "2016/07/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "山代大田楽特別B2ー",
+    "finish": "5",
+    "prize": 1.0
+   },
+   {
+    "date": "2016/07/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B1ー2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "茅の輪くぐり特別(B2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "熊本地震被災地復興祈(B1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "杜若杯B1ー2",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "御陣乗太鼓特別(B1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "中京スポーツ杯恋路賞(B級)",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2016/04/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "宝達山開山祭特別B2",
+    "finish": "1",
+    "prize": 26.0
+   },
+   {
+    "date": "2016/04/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B13",
+    "finish": "4",
+    "prize": 1.8
+   },
+   {
+    "date": "2016/03/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "うまきち結婚記念カッ(B1)",
+    "finish": "3",
+    "prize": 2.4
+   },
+   {
+    "date": "2015/12/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢芸妓の舞特別(A)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "選抜デイリースポーツ(B級選抜)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2015/11/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "雪吊り作業特別(B1)",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2015/11/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B2ー3",
+    "finish": "1",
+    "prize": 19.0
+   },
+   {
+    "date": "2015/10/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "吉野工芸の里フェスタ(C1)",
+    "finish": "1",
+    "prize": 26.0
+   },
+   {
+    "date": "2015/10/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "福盛杯C2二走ー2",
+    "finish": "1",
+    "prize": 16.0
+   },
+   {
+    "date": "2015/09/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2ー3",
+    "finish": "4",
+    "prize": 1.1
+   },
+   {
+    "date": "2015/09/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3Bー8(3歳)",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2015/08/22",
+    "venue": "2新潟7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/06/28",
+    "venue": "3東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/19",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/03/22",
+    "venue": "2中京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/02/15",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/07",
+    "venue": "4中山2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/01",
+    "venue": "4東京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 14,
+  "ovs_wins": 0,
+  "last_date": "2020/11/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/09/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/04/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/07/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/06/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/07/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/04/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/09/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/08/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/04/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/11/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/11/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/10/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/10/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/09/13",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

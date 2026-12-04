@@ -1,0 +1,176 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021101307",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/01/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "香美町松葉ガニ特別A(A2B1)",
+    "finish": "4",
+    "prize": 34.5
+   },
+   {
+    "date": "2025/12/30",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "オッズパーク2025(A1A2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JAみのり酒米の王様(A2B1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "スピネル賞競走(B1B2)",
+    "finish": "3",
+    "prize": 115.0
+   },
+   {
+    "date": "2025/07/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "デネブ賞競走(B2)",
+    "finish": "5",
+    "prize": 44.0
+   },
+   {
+    "date": "2025/06/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ストロベリームーン賞(B1)",
+    "finish": "4",
+    "prize": 72.0
+   },
+   {
+    "date": "2025/03/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "プリムラ賞競走(B2)",
+    "finish": "3",
+    "prize": 105.0
+   },
+   {
+    "date": "2025/01/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フロストフラワー賞競(B2)",
+    "finish": "3",
+    "prize": 105.0
+   },
+   {
+    "date": "2024/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "カプリコーン賞競走(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "カノープス賞競走(B2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "若潮スプリント(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2023/12/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "’23ジェムストーン(OP)(2歳)",
+    "finish": "1",
+    "prize": 750.0
+   },
+   {
+    "date": "2023/11/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "おおわし特別競走(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2023/11/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "シマエナガ特別競走(2歳)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2023/10/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳五 六",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2023/08/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "5",
+    "prize": 8.4
+   },
+   {
+    "date": "2023/08/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "2",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/01/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/04/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/12/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/11/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

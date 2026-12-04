@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013101980",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2015/10/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2015/08/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "2歳3",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2015/08/06",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳三 未受賞",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2015/10/29",
+  "graded": [],
+  "win_races": []
+ }
+}

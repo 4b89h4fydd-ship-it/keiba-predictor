@@ -1,0 +1,228 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010105509",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2014/02/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B3四 C1四",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "タンザナイト特別競走",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "冬桜特別",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2013/10/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町家畜自衛防疫組",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2013/10/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "道営スプリント〔H2(重賞)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2013/09/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "根室さんま祭り特別",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2013/08/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "王冠賞〔H2〕(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JAバンクちょきんぎ",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2013/07/06",
+    "venue": "2函館1",
+    "circuit": "JRA",
+    "race_name": "基坂特別(500万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/05/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件1?4ー1",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/05/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件1?4ー1",
+    "finish": "2",
+    "prize": 8.0
+   },
+   {
+    "date": "2013/04/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北斗盃〔H2〕(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "昇竜スプリント",
+    "finish": "3",
+    "prize": 25.2
+   },
+   {
+    "date": "2013/03/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "飛脚スプリント",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/25",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "うぐいす特別",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "碧空特別",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2013/01/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ブルーバードC",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2012/11/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定サッポロク(OP)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2012/10/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヤングチャレンジカッ(OP)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2012/10/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サンライズカップ〔H(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/09/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "乙女座特別",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2012/08/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2012/08/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ",
+    "finish": "2",
+    "prize": 30.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2014/02/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2013/09/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/08/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2012/10/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2012/09/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2012/08/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

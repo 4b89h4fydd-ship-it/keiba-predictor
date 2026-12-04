@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023106948",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-10-18",
+   "track": "新潟",
+   "raceNumber": 4,
+   "raceId": "202604040204",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 72.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-13",
+   "track": "阪神",
+   "raceNumber": 8,
+   "raceId": "202609040408",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 115.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-23",
+   "track": "金沢",
+   "raceNumber": 7,
+   "raceId": "202646062307",
+   "title": "加賀手取川賞(3歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 98.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-25",
+   "track": "京都",
+   "raceNumber": 1,
+   "raceId": "202608030101",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 115.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-28",
+   "track": "中京",
+   "raceNumber": 4,
+   "raceId": "202607010504",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 114.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-15",
+   "track": "中京",
+   "raceNumber": 2,
+   "raceId": "202607010202",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 114.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-23",
+   "track": "京都",
+   "raceNumber": 1,
+   "raceId": "202508040601",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 86.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-12",
+   "track": "東京",
+   "raceNumber": 4,
+   "raceId": "202505040404",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 80.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

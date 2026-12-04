@@ -1,0 +1,220 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021100846",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "サフラン特別(B2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "招き猫特別(B1B2)",
+    "finish": "5",
+    "prize": 33.0
+   },
+   {
+    "date": "2026/08/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "鋸山特別(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "納涼特別(B2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "向暑特別(B2B3)",
+    "finish": "4",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "冬夏青青特別(B2B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スイートピー特別(B2B3)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "今年も船橋ケイバをあ(B2)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2025/11/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "堅守猛攻特別(B2B3)",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2025/06/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "麦秋特別(B2B3)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/05/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!淡路イザナミ記(B3)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2025/03/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "駿馬に鞭を加える記念(B3)",
+    "finish": "4",
+    "prize": 40.5
+   },
+   {
+    "date": "2025/03/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "林林総総賞(C1)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2025/02/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!山武たがやす倶(C1)",
+    "finish": "5",
+    "prize": 18.0
+   },
+   {
+    "date": "2025/01/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!八丈完熟レモン(C1三)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2024/12/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クリスマスホーリー特(C2)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2024/11/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2二 三",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/09/01",
+    "venue": "2札幌8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2024/08/25",
+    "venue": "2札幌6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 83.0
+   },
+   {
+    "date": "2024/08/04",
+    "venue": "1札幌6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 55.0
+   },
+   {
+    "date": "2024/07/14",
+    "venue": "1函館12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/23",
+    "venue": "3東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/03",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2026/11/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/12/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/05/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/03/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/01/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/12/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

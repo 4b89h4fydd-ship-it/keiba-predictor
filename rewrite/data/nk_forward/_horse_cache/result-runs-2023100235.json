@@ -1,0 +1,91 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100235",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-10-17",
+   "track": "京都",
+   "raceNumber": 7,
+   "raceId": "202608040607",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 111.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-26",
+   "track": "阪神",
+   "raceNumber": 6,
+   "raceId": "202609040806",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 113.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-05",
+   "track": "小倉",
+   "raceNumber": 12,
+   "raceId": "202610020412",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 104.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-30",
+   "track": "京都",
+   "raceNumber": 9,
+   "raceId": "202608031109",
+   "title": "鳳雛S(L)",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 111.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-24",
+   "track": "京都",
+   "raceNumber": 6,
+   "raceId": "202608031006",
+   "title": "3歳1勝クラス",
+   "surface": "ダート",
+   "distance": 1900,
+   "timeSeconds": null,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-22",
+   "track": "阪神",
+   "raceNumber": 3,
+   "raceId": "202609010203",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 116.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-07",
+   "track": "京都",
+   "raceNumber": 4,
+   "raceId": "202608020304",
+   "title": "3歳新馬",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 115.5,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

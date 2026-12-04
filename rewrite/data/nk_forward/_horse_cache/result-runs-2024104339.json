@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024104339",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-10-02",
+   "track": "園田",
+   "raceNumber": 7,
+   "raceId": "202650100207",
+   "title": "JRA認定アッパート",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-04",
+   "track": "園田",
+   "raceNumber": 3,
+   "raceId": "202650090403",
+   "title": "2歳未勝利一",
+   "surface": "ダート",
+   "distance": 1230,
+   "timeSeconds": 81.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-29",
+   "track": "園田",
+   "raceNumber": 3,
+   "raceId": "202650072903",
+   "title": "NewBeginni(初出)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.6,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017109109",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/10/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー20組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "バルーン賞(3歳)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA交流たんぽぽ賞(重賞)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー3組",
+    "finish": "3",
+    "prize": 2.8
+   },
+   {
+    "date": "2020/01/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "筑紫野賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀若駒賞(OP)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA交流ノカイドウ(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "たんぽぽ賞チャレンジ(2歳)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2019/11/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA認定天山賞(2歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA認定2歳ー1組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー4組",
+    "finish": "1",
+    "prize": 33.0
+   },
+   {
+    "date": "2019/08/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ひまわり賞チャレンジ(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組新馬",
+    "finish": "5",
+    "prize": 4.8
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2020/10/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/11/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/08/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

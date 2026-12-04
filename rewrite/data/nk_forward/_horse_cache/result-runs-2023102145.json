@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023102145",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-10-17",
+   "track": "京都",
+   "raceNumber": 12,
+   "raceId": "202608040612",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 80.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-04",
+   "track": "京都",
+   "raceNumber": 7,
+   "raceId": "202608040207",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 69.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-12",
+   "track": "小倉",
+   "raceNumber": 1,
+   "raceId": "202610020601",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 68.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-28",
+   "track": "小倉",
+   "raceNumber": 1,
+   "raceId": "202610020201",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 69.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-24",
+   "track": "京都",
+   "raceNumber": 6,
+   "raceId": "202608010806",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 83.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-10",
+   "track": "京都",
+   "raceNumber": 3,
+   "raceId": "202608010303",
+   "title": "3歳新馬",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 86.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

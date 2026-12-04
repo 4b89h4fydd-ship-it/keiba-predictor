@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2007102515",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2011/04/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "植竹先輩御卒業記念",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/03/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "4歳2 ロ",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2011/01/27",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "4歳2 ロ",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/01/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "4歳1 イ",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/12/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳3 ロ",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2010/09/25",
+    "venue": "4中山5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/07/31",
+    "venue": "2新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/06/13",
+    "venue": "3東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/02/21",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/01/31",
+    "venue": "1東京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2010/01/10",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2011/04/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2011/03/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

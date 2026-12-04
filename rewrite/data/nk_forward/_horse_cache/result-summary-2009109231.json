@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009109231",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2012/12/11",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/11/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "彩の国黒豚賞",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/10/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "貴・皓5歳おめでとう",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/10/09",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選",
+    "finish": "4",
+    "prize": 14.3
+   },
+   {
+    "date": "2012/09/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "寿美家どんぶりウェル",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/08/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA交流霧島賞(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA交流えびの特別",
+    "finish": "5",
+    "prize": 20.0
+   },
+   {
+    "date": "2012/02/05",
+    "venue": "1小倉8",
+    "circuit": "JRA",
+    "race_name": "あすなろ賞(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/01/29",
+    "venue": "1小倉6",
+    "circuit": "JRA",
+    "race_name": "くすのき賞(500万下)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/12/24",
+    "venue": "5小倉9",
+    "circuit": "JRA",
+    "race_name": "樅の木賞(500万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/12/01",
+    "venue": "荒尾",
+    "circuit": "OVS",
+    "race_name": "たんぽぽ賞(重賞)",
+    "finish": "4",
+    "prize": 42.0
+   },
+   {
+    "date": "2011/11/10",
+    "venue": "荒尾",
+    "circuit": "OVS",
+    "race_name": "ミヤマキリシマ特別",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2011/09/04",
+    "venue": "4小倉12",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/08/27",
+    "venue": "4小倉9",
+    "circuit": "JRA",
+    "race_name": "ひまわり賞(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/08/13",
+    "venue": "4小倉5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/07/30",
+    "venue": "4小倉1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 1,
+  "last_date": "2012/12/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2011/11/10",
+    "circuit": "OVS"
+   }
+  ]
+ }
+}

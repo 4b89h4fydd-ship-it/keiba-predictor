@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013103271",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2016/07/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳10組",
+    "finish": "4",
+    "prize": 1.4
+   },
+   {
+    "date": "2016/06/24",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "金シャチけいばジョッ(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ハッピーフォーエバー(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2016/04/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/07/08",
+  "graded": [],
+  "win_races": []
+ }
+}

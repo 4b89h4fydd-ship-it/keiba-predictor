@@ -1,0 +1,89 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015100258",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2019/12/15",
+    "venue": "5中山6",
+    "circuit": "JRA",
+    "race_name": "ディセンバーS(L)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/27",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/15",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "2",
+    "prize": 5110.6
+   },
+   {
+    "date": "2018/03/04",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "報知杯弥生賞(GII)",
+    "finish": "4",
+    "prize": 810.0
+   },
+   {
+    "date": "2017/12/28",
+    "venue": "5中山9",
+    "circuit": "JRA",
+    "race_name": "ホープフルS(GI)",
+    "finish": "4",
+    "prize": 1100.0
+   },
+   {
+    "date": "2017/09/24",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "芙蓉S(OP)",
+    "finish": "1",
+    "prize": 1617.5
+   },
+   {
+    "date": "2017/09/03",
+    "venue": "2新潟12",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/12/15",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "皐月賞",
+    "grade": "G1",
+    "prize": 5110.6,
+    "date": "2018/04/15",
+    "race_name": "皐月賞(GI)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2017/09/24",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2017/09/03",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

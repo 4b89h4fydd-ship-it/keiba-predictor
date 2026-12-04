@@ -1,0 +1,651 @@
+{
+ "summary": {
+  "race_id": "jra-2026-12-05-阪神-03",
+  "id": "jra-2026-12-05-阪神-03",
+  "date": "2026-12-05",
+  "circuit": "中央",
+  "track": "阪神",
+  "race_no": 3,
+  "raceNumber": 3,
+  "title": "2歳未勝利",
+  "start_time": "10:50",
+  "startTime": "10:50",
+  "distance": 1800,
+  "surface": "ダート",
+  "condition": null,
+  "weather": null
+ },
+ "detail": {
+  "id": "jra-2026-12-05-阪神-03",
+  "date": "2026-12-05",
+  "circuit": "中央",
+  "track": "阪神",
+  "raceNumber": 3,
+  "title": "2歳未勝利",
+  "distance": 1800,
+  "surface": "ダート",
+  "condition": null,
+  "weather": null,
+  "startTime": "10:50",
+  "horses": [
+   {
+    "horseNumber": 1,
+    "frameNumber": 1,
+    "name": "オメガマサヤ",
+    "id": "2024105905",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "岩田望",
+    "carriedWeight": 56.0,
+    "trainer": null,
+    "recentRaces": [
+     {
+      "date": "2026-09-27",
+      "track": "阪神",
+      "raceNumber": 6,
+      "raceId": "202609040906",
+      "title": "2歳新馬",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 116.7,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-09-27",
+      "track": "阪神",
+      "raceNumber": 6,
+      "raceId": "202609040906",
+      "title": "2歳新馬",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 116.7,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 2,
+    "frameNumber": 2,
+    "name": "ジュンヴァグネル",
+    "id": "2024107194",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "Cデムーロ",
+    "carriedWeight": 56.0,
+    "trainer": null,
+    "recentRaces": [
+     {
+      "date": "2026-10-04",
+      "track": "京都",
+      "raceNumber": 1,
+      "raceId": "202608040201",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 114.4,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-12",
+      "track": "阪神",
+      "raceNumber": 3,
+      "raceId": "202609040303",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 118.5,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-08-29",
+      "track": "中京",
+      "raceNumber": 2,
+      "raceId": "202607030302",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 116.3,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-06-14",
+      "track": "阪神",
+      "raceNumber": 5,
+      "raceId": "202609030405",
+      "title": "2歳新馬",
+      "surface": "芝",
+      "distance": 1800,
+      "timeSeconds": 110.8,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-10-04",
+      "track": "京都",
+      "raceNumber": 1,
+      "raceId": "202608040201",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 114.4,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-12",
+      "track": "阪神",
+      "raceNumber": 3,
+      "raceId": "202609040303",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 118.5,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-08-29",
+      "track": "中京",
+      "raceNumber": 2,
+      "raceId": "202607030302",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 116.3,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-06-14",
+      "track": "阪神",
+      "raceNumber": 5,
+      "raceId": "202609030405",
+      "title": "2歳新馬",
+      "surface": "芝",
+      "distance": 1800,
+      "timeSeconds": 110.8,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 3,
+    "frameNumber": 3,
+    "name": "ソダンキュラ",
+    "id": "2024105342",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "松若",
+    "carriedWeight": 56.0,
+    "trainer": null,
+    "recentRaces": [
+     {
+      "date": "2026-11-15",
+      "track": "京都",
+      "raceNumber": 5,
+      "raceId": "202608050405",
+      "title": "2歳新馬",
+      "surface": "芝",
+      "distance": 1600,
+      "timeSeconds": 97.7,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-15",
+      "track": "京都",
+      "raceNumber": 5,
+      "raceId": "202608050405",
+      "title": "2歳新馬",
+      "surface": "芝",
+      "distance": 1600,
+      "timeSeconds": 97.7,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 4,
+    "frameNumber": 4,
+    "name": "ボビーザグレート",
+    "id": "2024103740",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "菱田",
+    "carriedWeight": 56.0,
+    "trainer": null,
+    "recentRaces": [
+     {
+      "date": "2026-11-14",
+      "track": "京都",
+      "raceNumber": 2,
+      "raceId": "202608050302",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 115.5,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-19",
+      "track": "阪神",
+      "raceNumber": 1,
+      "raceId": "202609040501",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 116.6,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-08-29",
+      "track": "中京",
+      "raceNumber": 2,
+      "raceId": "202607030302",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 115.8,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-07-05",
+      "track": "小倉",
+      "raceNumber": 6,
+      "raceId": "202610020406",
+      "title": "2歳新馬",
+      "surface": "ダート",
+      "distance": 1700,
+      "timeSeconds": 106.9,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-14",
+      "track": "京都",
+      "raceNumber": 2,
+      "raceId": "202608050302",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 115.5,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-19",
+      "track": "阪神",
+      "raceNumber": 1,
+      "raceId": "202609040501",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 116.6,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-08-29",
+      "track": "中京",
+      "raceNumber": 2,
+      "raceId": "202607030302",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 115.8,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-07-05",
+      "track": "小倉",
+      "raceNumber": 6,
+      "raceId": "202610020406",
+      "title": "2歳新馬",
+      "surface": "ダート",
+      "distance": 1700,
+      "timeSeconds": 106.9,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 5,
+    "frameNumber": 5,
+    "name": "イグニアスロック",
+    "id": "2024106244",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "☆田山",
+    "carriedWeight": 55.0,
+    "trainer": null,
+    "recentRaces": [
+     {
+      "date": "2026-09-27",
+      "track": "阪神",
+      "raceNumber": 6,
+      "raceId": "202609040906",
+      "title": "2歳新馬",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 117.5,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-09-27",
+      "track": "阪神",
+      "raceNumber": 6,
+      "raceId": "202609040906",
+      "title": "2歳新馬",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 117.5,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 6,
+    "frameNumber": 6,
+    "name": "アワジシマ",
+    "id": "2024105326",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "飛田愛",
+    "carriedWeight": 56.0,
+    "trainer": null,
+    "recentRaces": [
+     {
+      "date": "2026-11-21",
+      "track": "京都",
+      "raceNumber": 2,
+      "raceId": "202608050502",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 118.8,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-12",
+      "track": "阪神",
+      "raceNumber": 3,
+      "raceId": "202609040303",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 118.4,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-08-22",
+      "track": "中京",
+      "raceNumber": 2,
+      "raceId": "202607030102",
+      "title": "2歳新馬",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 120.1,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-21",
+      "track": "京都",
+      "raceNumber": 2,
+      "raceId": "202608050502",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 118.8,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-12",
+      "track": "阪神",
+      "raceNumber": 3,
+      "raceId": "202609040303",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 118.4,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-08-22",
+      "track": "中京",
+      "raceNumber": 2,
+      "raceId": "202607030102",
+      "title": "2歳新馬",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 120.1,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 7,
+    "frameNumber": 7,
+    "name": "ゴールドシューター",
+    "id": "2024103680",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "坂井",
+    "carriedWeight": 56.0,
+    "trainer": null,
+    "recentRaces": [
+     {
+      "date": "2026-11-14",
+      "track": "福島",
+      "raceNumber": 1,
+      "raceId": "202603030301",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1700,
+      "timeSeconds": 107.3,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-12",
+      "track": "阪神",
+      "raceNumber": 3,
+      "raceId": "202609040303",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 117.9,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-08-29",
+      "track": "中京",
+      "raceNumber": 2,
+      "raceId": "202607030302",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 117.0,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-08-16",
+      "track": "中京",
+      "raceNumber": 3,
+      "raceId": "202607020803",
+      "title": "2歳新馬",
+      "surface": "芝",
+      "distance": 1600,
+      "timeSeconds": 97.3,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-14",
+      "track": "福島",
+      "raceNumber": 1,
+      "raceId": "202603030301",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1700,
+      "timeSeconds": 107.3,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-09-12",
+      "track": "阪神",
+      "raceNumber": 3,
+      "raceId": "202609040303",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 117.9,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-08-29",
+      "track": "中京",
+      "raceNumber": 2,
+      "raceId": "202607030302",
+      "title": "2歳未勝利",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 117.0,
+      "finish": null,
+      "condition": null
+     },
+     {
+      "date": "2026-08-16",
+      "track": "中京",
+      "raceNumber": 3,
+      "raceId": "202607020803",
+      "title": "2歳新馬",
+      "surface": "芝",
+      "distance": 1600,
+      "timeSeconds": 97.3,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 8,
+    "frameNumber": 8,
+    "name": "ベイビープレミア",
+    "id": "2024101703",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "吉村",
+    "carriedWeight": 56.0,
+    "trainer": null,
+    "recentRaces": [
+     {
+      "date": "2026-11-07",
+      "track": "京都",
+      "raceNumber": 6,
+      "raceId": "202608050106",
+      "title": "2歳新馬",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 117.4,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-07",
+      "track": "京都",
+      "raceNumber": 6,
+      "raceId": "202608050106",
+      "title": "2歳新馬",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 117.4,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   },
+   {
+    "horseNumber": 9,
+    "frameNumber": 8,
+    "name": "シニスターカイザー",
+    "id": "2024102081",
+    "sex": "牡",
+    "age": 2,
+    "jockey": "松山",
+    "carriedWeight": 56.0,
+    "trainer": null,
+    "recentRaces": [
+     {
+      "date": "2026-11-07",
+      "track": "京都",
+      "raceNumber": 6,
+      "raceId": "202608050106",
+      "title": "2歳新馬",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 116.5,
+      "finish": null,
+      "condition": null
+     }
+    ],
+    "allPastRuns": [
+     {
+      "date": "2026-11-07",
+      "track": "京都",
+      "raceNumber": 6,
+      "raceId": "202608050106",
+      "title": "2歳新馬",
+      "surface": "ダート",
+      "distance": 1800,
+      "timeSeconds": 116.5,
+      "finish": null,
+      "condition": null
+     }
+    ]
+   }
+  ],
+  "source": "netkeiba_direct_collect (db.netkeiba result pages)",
+  "netkeibaRaceId": "202609050103"
+ },
+ "debutHorses": []
+}

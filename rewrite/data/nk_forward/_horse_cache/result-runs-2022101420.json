@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2022101420",
+ "as_of": "2026-12-05",
+ "value": [
+  {
+   "date": "2026-10-04",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202605040211",
+   "title": "毎日王冠(GII)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 105.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-16",
+   "track": "中京",
+   "raceNumber": 7,
+   "raceId": "202607020807",
+   "title": "中京記念(GIII)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 91.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-05",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202505040211",
+   "title": "毎日王冠(GII)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 104.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-06-01",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202505021211",
+   "title": "東京優駿(GI)",
+   "surface": "芝",
+   "distance": 2400,
+   "timeSeconds": 144.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-04-20",
+   "track": "中山",
+   "raceNumber": 11,
+   "raceId": "202506030811",
+   "title": "皐月賞(GI)",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 117.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-02-09",
+   "track": "京都",
+   "raceNumber": 11,
+   "raceId": "202508010411",
+   "title": "きさらぎ賞(GIII)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 107.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2024-11-16",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202405050511",
+   "title": "東京スポーツ杯2歳S(GII)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 106.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2024-09-22",
+   "track": "中京",
+   "raceNumber": 5,
+   "raceId": "202407030705",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 124.3,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022105402",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/15",
+    "venue": "5京都4",
+    "circuit": "JRA",
+    "race_name": "エリザベス女王杯(GI)",
+    "finish": "2",
+    "prize": 6109.2
+   },
+   {
+    "date": "2026/10/11",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "アイルランドT(GII)",
+    "finish": "1",
+    "prize": 5614.8
+   },
+   {
+    "date": "2026/05/17",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "ヴィクトリアマイル(GI)",
+    "finish": "2",
+    "prize": 6108.0
+   },
+   {
+    "date": "2026/04/11",
+    "venue": "2阪神5",
+    "circuit": "JRA",
+    "race_name": "サンスポ杯阪神牝馬S(GII)",
+    "finish": "2",
+    "prize": 2220.0
+   },
+   {
+    "date": "2025/10/19",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "秋華賞(GI)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/14",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "関西TVローズS(GII)",
+    "finish": "1",
+    "prize": 5330.2
+   },
+   {
+    "date": "2025/05/25",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "優駿牝馬(GI)",
+    "finish": "1",
+    "prize": 18096.1
+   },
+   {
+    "date": "2025/04/27",
+    "venue": "2東京2",
+    "circuit": "JRA",
+    "race_name": "サンスポ賞フローラS(GII)",
+    "finish": "1",
+    "prize": 5326.0
+   },
+   {
+    "date": "2025/02/10",
+    "venue": "1京都3",
+    "circuit": "JRA",
+    "race_name": "エルフィンS(L)",
+    "finish": "4",
+    "prize": 300.0
+   },
+   {
+    "date": "2024/10/26",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "アルテミスS(GIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/11",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/15",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "エリザベス女王杯",
+    "grade": "G1",
+    "prize": 6109.2,
+    "date": "2026/11/15",
+    "race_name": "エリザベス女王杯(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "アイルランドT",
+    "grade": "G2",
+    "prize": 5614.8,
+    "date": "2026/10/11",
+    "race_name": "アイルランドT(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "ヴィクトリアマイル",
+    "grade": "G1",
+    "prize": 6108.0,
+    "date": "2026/05/17",
+    "race_name": "ヴィクトリアマイル(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "サンスポ杯阪神牝馬S",
+    "grade": "G2",
+    "prize": 2220.0,
+    "date": "2026/04/11",
+    "race_name": "サンスポ杯阪神牝馬S(GII)"
+   },
+   {
+    "finish": 1,
+    "name": "関西TVローズS",
+    "grade": "G2",
+    "prize": 5330.2,
+    "date": "2025/09/14",
+    "race_name": "関西TVローズS(GII)"
+   },
+   {
+    "finish": 1,
+    "name": "優駿牝馬",
+    "grade": "G1",
+    "prize": 18096.1,
+    "date": "2025/05/25",
+    "race_name": "優駿牝馬(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "サンスポ賞フローラS",
+    "grade": "G2",
+    "prize": 5326.0,
+    "date": "2025/04/27",
+    "race_name": "サンスポ賞フローラS(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/10/11",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/09/14",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/05/25",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/04/27",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/08/11",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

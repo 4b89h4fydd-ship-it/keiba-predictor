@@ -1,0 +1,2496 @@
+{
+ "date": "2026-12-05",
+ "material": "odds forecast",
+ "note": "予想オッズ＋実オッズ（取得時点）",
+ "races": {
+  "202606050101": {
+   "horses": {
+    "1": {
+     "finalWin": 51.5,
+     "placeLow": 2.2,
+     "placeHigh": 4.1
+    },
+    "2": {
+     "finalWin": 47.8,
+     "placeLow": 4.9,
+     "placeHigh": 9.8
+    },
+    "3": {
+     "finalWin": 21.6,
+     "placeLow": 2.5,
+     "placeHigh": 4.7
+    },
+    "4": {
+     "finalWin": 95.6,
+     "placeLow": 11.9,
+     "placeHigh": 24.5
+    },
+    "5": {
+     "finalWin": 14.8,
+     "placeLow": 3.8,
+     "placeHigh": 7.6
+    },
+    "6": {
+     "finalWin": 25.7,
+     "placeLow": 2.0,
+     "placeHigh": 3.6
+    },
+    "7": {
+     "finalWin": 1.4,
+     "placeLow": 1.1,
+     "placeHigh": 1.2
+    },
+    "8": {
+     "finalWin": 15.5,
+     "placeLow": 5.3,
+     "placeHigh": 10.5
+    },
+    "9": {
+     "finalWin": 7.0,
+     "placeLow": 1.4,
+     "placeHigh": 2.1
+    },
+    "10": {
+     "finalWin": 14.5,
+     "placeLow": 1.8,
+     "placeHigh": 3.2
+    },
+    "11": {
+     "finalWin": 111.6,
+     "placeLow": 9.3,
+     "placeHigh": 19.0
+    },
+    "12": {
+     "finalWin": 37.2,
+     "placeLow": 4.9,
+     "placeHigh": 9.8
+    },
+    "13": {
+     "finalWin": 44.6,
+     "placeLow": 16.8,
+     "placeHigh": 34.7
+    }
+   }
+  },
+  "202606050102": {
+   "horses": {
+    "1": {
+     "finalWin": 19.3,
+     "placeLow": 4.2,
+     "placeHigh": 8.0
+    },
+    "2": {
+     "finalWin": 34.2,
+     "placeLow": 12.5,
+     "placeHigh": 24.2
+    },
+    "3": {
+     "finalWin": 999.9,
+     "placeLow": 20.5,
+     "placeHigh": 39.9
+    },
+    "4": {
+     "finalWin": 21.1,
+     "placeLow": 1.7,
+     "placeHigh": 3.0
+    },
+    "5": {
+     "finalWin": 16.4,
+     "placeLow": 2.5,
+     "placeHigh": 4.5
+    },
+    "6": {
+     "finalWin": 63.5,
+     "placeLow": 6.5,
+     "placeHigh": 12.5
+    },
+    "7": {
+     "finalWin": 11.7,
+     "placeLow": 2.2,
+     "placeHigh": 3.9
+    },
+    "8": {
+     "finalWin": 2.5,
+     "placeLow": 1.1,
+     "placeHigh": 1.3
+    },
+    "9": {
+     "finalWin": 10.3,
+     "placeLow": 7.2,
+     "placeHigh": 13.8
+    },
+    "10": {
+     "finalWin": 6.3,
+     "placeLow": 1.4,
+     "placeHigh": 2.2
+    },
+    "11": {
+     "finalWin": 3.1,
+     "placeLow": 1.2,
+     "placeHigh": 1.8
+    }
+   }
+  },
+  "202606050103": {
+   "horses": {
+    "1": {
+     "finalWin": 180.8,
+     "placeLow": 16.9,
+     "placeHigh": 25.1
+    },
+    "2": {
+     "finalWin": 6.3,
+     "placeLow": 3.8,
+     "placeHigh": 5.4
+    },
+    "3": {
+     "finalWin": 5.0,
+     "placeLow": 1.5,
+     "placeHigh": 1.8
+    },
+    "4": {
+     "finalWin": 25.8,
+     "placeLow": 4.0,
+     "placeHigh": 5.8
+    },
+    "5": {
+     "finalWin": 11.6,
+     "placeLow": 1.7,
+     "placeHigh": 2.4
+    },
+    "6": {
+     "finalWin": 15.0,
+     "placeLow": 2.7,
+     "placeHigh": 3.8
+    },
+    "7": {
+     "finalWin": 72.3,
+     "placeLow": 16.9,
+     "placeHigh": 25.1
+    },
+    "8": {
+     "finalWin": 27.8,
+     "placeLow": 5.3,
+     "placeHigh": 7.7
+    },
+    "9": {
+     "finalWin": 2.7,
+     "placeLow": 3.3,
+     "placeHigh": 4.7
+    },
+    "10": {
+     "finalWin": 14.4,
+     "placeLow": 1.6,
+     "placeHigh": 2.2
+    },
+    "11": {
+     "finalWin": 45.2,
+     "placeLow": 8.7,
+     "placeHigh": 12.8
+    },
+    "12": {
+     "finalWin": 20.0,
+     "placeLow": 6.3,
+     "placeHigh": 9.3
+    },
+    "13": {
+     "finalWin": 27.8,
+     "placeLow": 3.8,
+     "placeHigh": 5.4
+    },
+    "14": {
+     "finalWin": 19.0,
+     "placeLow": 3.5,
+     "placeHigh": 5.0
+    },
+    "15": {
+     "finalWin": 361.6,
+     "placeLow": 27.8,
+     "placeHigh": 41.3
+    },
+    "16": {
+     "finalWin": 19.0,
+     "placeLow": 4.2,
+     "placeHigh": 6.1
+    }
+   }
+  },
+  "202606050104": {
+   "horses": {
+    "1": {
+     "finalWin": 16.0,
+     "placeLow": 3.2,
+     "placeHigh": 4.8
+    },
+    "2": {
+     "finalWin": 18.1,
+     "placeLow": 2.1,
+     "placeHigh": 3.1
+    },
+    "3": {
+     "finalWin": 72.4,
+     "placeLow": 6.6,
+     "placeHigh": 10.3
+    },
+    "4": {
+     "finalWin": 1.8,
+     "placeLow": 1.5,
+     "placeHigh": 2.1
+    },
+    "5": {
+     "finalWin": 72.4,
+     "placeLow": 5.3,
+     "placeHigh": 8.2
+    },
+    "6": {
+     "finalWin": 8.0,
+     "placeLow": 1.5,
+     "placeHigh": 2.0
+    },
+    "7": {
+     "finalWin": 9.3,
+     "placeLow": 4.8,
+     "placeHigh": 7.4
+    },
+    "8": {
+     "finalWin": 26.3,
+     "placeLow": 6.6,
+     "placeHigh": 10.3
+    },
+    "9": {
+     "finalWin": 4.5,
+     "placeLow": 1.2,
+     "placeHigh": 1.5
+    },
+    "10": {
+     "finalWin": 20.6,
+     "placeLow": 4.1,
+     "placeHigh": 6.2
+    },
+    "11": {
+     "finalWin": 32.1,
+     "placeLow": 1.8,
+     "placeHigh": 2.6
+    }
+   }
+  },
+  "202606050105": {
+   "horses": {
+    "1": {
+     "finalWin": 29.1,
+     "placeLow": 7.7,
+     "placeHigh": 10.7
+    },
+    "2": {
+     "finalWin": 61.9,
+     "placeLow": 2.9,
+     "placeHigh": 4.0
+    },
+    "3": {
+     "finalWin": 19.8,
+     "placeLow": 3.2,
+     "placeHigh": 4.5
+    },
+    "4": {
+     "finalWin": 4.4,
+     "placeLow": 1.4,
+     "placeHigh": 1.7
+    },
+    "5": {
+     "finalWin": 99.0,
+     "placeLow": 6.7,
+     "placeHigh": 9.3
+    },
+    "6": {
+     "finalWin": 4.5,
+     "placeLow": 1.7,
+     "placeHigh": 2.3
+    },
+    "7": {
+     "finalWin": 17.6,
+     "placeLow": 1.6,
+     "placeHigh": 2.2
+    },
+    "8": {
+     "finalWin": 23.5,
+     "placeLow": 2.9,
+     "placeHigh": 4.0
+    },
+    "9": {
+     "finalWin": 1.9,
+     "placeLow": 1.8,
+     "placeHigh": 2.5
+    },
+    "10": {
+     "finalWin": 12.0,
+     "placeLow": 1.9,
+     "placeHigh": 2.5
+    }
+   }
+  },
+  "202606050106": {
+   "horses": {
+    "1": {
+     "finalWin": 104.0,
+     "placeLow": 4.4,
+     "placeHigh": 8.5
+    },
+    "2": {
+     "finalWin": 52.0,
+     "placeLow": 6.7,
+     "placeHigh": 13.1
+    },
+    "3": {
+     "finalWin": 52.0,
+     "placeLow": 3.6,
+     "placeHigh": 6.9
+    },
+    "4": {
+     "finalWin": 7.2,
+     "placeLow": 1.2,
+     "placeHigh": 1.5
+    },
+    "5": {
+     "finalWin": 9.1,
+     "placeLow": 2.0,
+     "placeHigh": 3.7
+    },
+    "6": {
+     "finalWin": 2.1,
+     "placeLow": 1.8,
+     "placeHigh": 3.3
+    },
+    "7": {
+     "finalWin": 34.6,
+     "placeLow": 2.7,
+     "placeHigh": 5.0
+    },
+    "8": {
+     "finalWin": 9.1,
+     "placeLow": 1.1,
+     "placeHigh": 1.4
+    },
+    "9": {
+     "finalWin": 22.2,
+     "placeLow": 5.7,
+     "placeHigh": 11.0
+    },
+    "10": {
+     "finalWin": 13.0,
+     "placeLow": 4.0,
+     "placeHigh": 7.6
+    },
+    "11": {
+     "finalWin": 22.2,
+     "placeLow": 4.0,
+     "placeHigh": 7.6
+    },
+    "12": {
+     "finalWin": 5.3,
+     "placeLow": 2.9,
+     "placeHigh": 5.4
+    }
+   }
+  },
+  "202606050107": {
+   "horses": {
+    "1": {
+     "finalWin": 29.1,
+     "placeLow": 9.5,
+     "placeHigh": 14.4
+    },
+    "2": {
+     "finalWin": 53.4,
+     "placeLow": 13.1,
+     "placeHigh": 20.0
+    },
+    "3": {
+     "finalWin": 17.8,
+     "placeLow": 2.0,
+     "placeHigh": 2.8
+    },
+    "4": {
+     "finalWin": 6.5,
+     "placeLow": 3.0,
+     "placeHigh": 4.4
+    },
+    "5": {
+     "finalWin": 40.1,
+     "placeLow": 8.4,
+     "placeHigh": 12.7
+    },
+    "6": {
+     "finalWin": 11.8,
+     "placeLow": 6.8,
+     "placeHigh": 10.2
+    },
+    "7": {
+     "finalWin": 8.6,
+     "placeLow": 2.3,
+     "placeHigh": 3.3
+    },
+    "8": {
+     "finalWin": 5.7,
+     "placeLow": 2.1,
+     "placeHigh": 3.0
+    },
+    "9": {
+     "finalWin": 45.8,
+     "placeLow": 11.0,
+     "placeHigh": 16.8
+    },
+    "10": {
+     "finalWin": 2.7,
+     "placeLow": 1.3,
+     "placeHigh": 1.5
+    },
+    "11": {
+     "finalWin": 35.6,
+     "placeLow": 4.0,
+     "placeHigh": 5.9
+    },
+    "12": {
+     "finalWin": 40.1,
+     "placeLow": 9.5,
+     "placeHigh": 14.4
+    },
+    "13": {
+     "finalWin": 16.8,
+     "placeLow": 3.0,
+     "placeHigh": 4.4
+    },
+    "14": {
+     "finalWin": 40.1,
+     "placeLow": 4.2,
+     "placeHigh": 6.2
+    },
+    "15": {
+     "finalWin": 16.8,
+     "placeLow": 2.5,
+     "placeHigh": 3.6
+    },
+    "16": {
+     "finalWin": 80.2,
+     "placeLow": 21.5,
+     "placeHigh": 32.8
+    }
+   }
+  },
+  "202606050108": {
+   "horses": {
+    "1": {
+     "finalWin": 8.5,
+     "placeLow": 3.0,
+     "placeHigh": 5.5
+    },
+    "2": {
+     "finalWin": 19.2,
+     "placeLow": 1.7,
+     "placeHigh": 3.0
+    },
+    "3": {
+     "finalWin": 32.8,
+     "placeLow": 5.7,
+     "placeHigh": 11.0
+    },
+    "4": {
+     "finalWin": 50.4,
+     "placeLow": 3.6,
+     "placeHigh": 6.9
+    },
+    "5": {
+     "finalWin": 7.7,
+     "placeLow": 3.0,
+     "placeHigh": 5.5
+    },
+    "6": {
+     "finalWin": 32.8,
+     "placeLow": 1.4,
+     "placeHigh": 2.1
+    },
+    "7": {
+     "finalWin": 4.6,
+     "placeLow": 1.1,
+     "placeHigh": 1.2
+    },
+    "8": {
+     "finalWin": 31.2,
+     "placeLow": 3.6,
+     "placeHigh": 6.9
+    },
+    "9": {
+     "finalWin": 109.3,
+     "placeLow": 5.7,
+     "placeHigh": 11.0
+    },
+    "10": {
+     "finalWin": 21.1,
+     "placeLow": 2.1,
+     "placeHigh": 3.8
+    },
+    "11": {
+     "finalWin": 28.5,
+     "placeLow": 5.0,
+     "placeHigh": 9.6
+    },
+    "12": {
+     "finalWin": 1.9,
+     "placeLow": 4.8,
+     "placeHigh": 9.2
+    },
+    "13": {
+     "finalWin": 164.0,
+     "placeLow": 21.3,
+     "placeHigh": 41.7
+    }
+   }
+  },
+  "202606050109": {
+   "horses": {
+    "1": {
+     "finalWin": 23.2,
+     "placeLow": 2.6,
+     "placeHigh": 4.8
+    },
+    "2": {
+     "finalWin": 8.9,
+     "placeLow": 1.7,
+     "placeHigh": 3.1
+    },
+    "3": {
+     "finalWin": 8.1,
+     "placeLow": 1.7,
+     "placeHigh": 3.0
+    },
+    "4": {
+     "finalWin": 12.1,
+     "placeLow": 3.8,
+     "placeHigh": 7.3
+    },
+    "5": {
+     "finalWin": 53.4,
+     "placeLow": 5.6,
+     "placeHigh": 10.8
+    },
+    "6": {
+     "finalWin": 2.4,
+     "placeLow": 1.1,
+     "placeHigh": 1.3
+    },
+    "7": {
+     "finalWin": 13.9,
+     "placeLow": 1.2,
+     "placeHigh": 1.6
+    },
+    "8": {
+     "finalWin": 3.9,
+     "placeLow": 2.9,
+     "placeHigh": 5.5
+    },
+    "9": {
+     "finalWin": 7.3,
+     "placeLow": 1.8,
+     "placeHigh": 3.2
+    }
+   }
+  },
+  "202606050110": {
+   "horses": {
+    "1": {
+     "finalWin": 1.9,
+     "placeLow": 1.1,
+     "placeHigh": 1.2
+    },
+    "2": {
+     "finalWin": 76.6,
+     "placeLow": 2.7,
+     "placeHigh": 4.6
+    },
+    "3": {
+     "finalWin": 53.0,
+     "placeLow": 3.6,
+     "placeHigh": 6.3
+    },
+    "4": {
+     "finalWin": 1.8,
+     "placeLow": 1.6,
+     "placeHigh": 2.5
+    },
+    "5": {
+     "finalWin": 68.9,
+     "placeLow": 2.9,
+     "placeHigh": 5.0
+    },
+    "6": {
+     "finalWin": 114.9,
+     "placeLow": 4.5,
+     "placeHigh": 7.9
+    },
+    "7": {
+     "finalWin": 98.5,
+     "placeLow": 6.8,
+     "placeHigh": 12.0
+    },
+    "8": {
+     "finalWin": 12.5,
+     "placeLow": 2.4,
+     "placeHigh": 4.0
+    },
+    "9": {
+     "finalWin": 172.4,
+     "placeLow": 4.9,
+     "placeHigh": 8.6
+    },
+    "10": {
+     "finalWin": 38.3,
+     "placeLow": 1.6,
+     "placeHigh": 2.5
+    },
+    "11": {
+     "finalWin": 49.2,
+     "placeLow": 2.6,
+     "placeHigh": 4.4
+    }
+   }
+  },
+  "202606050111": {
+   "horses": {
+    "1": {
+     "finalWin": 14.6,
+     "placeLow": 2.6,
+     "placeHigh": 4.6
+    },
+    "2": {
+     "finalWin": 204.6,
+     "placeLow": 9.6,
+     "placeHigh": 17.9
+    },
+    "3": {
+     "finalWin": 6.6,
+     "placeLow": 2.1,
+     "placeHigh": 3.5
+    },
+    "4": {
+     "finalWin": 71.7,
+     "placeLow": 4.7,
+     "placeHigh": 8.6
+    },
+    "5": {
+     "finalWin": 139.8,
+     "placeLow": 7.6,
+     "placeHigh": 14.2
+    },
+    "6": {
+     "finalWin": 79.9,
+     "placeLow": 6.4,
+     "placeHigh": 11.9
+    },
+    "7": {
+     "finalWin": 158.3,
+     "placeLow": 11.5,
+     "placeHigh": 21.4
+    },
+    "8": {
+     "finalWin": 22.4,
+     "placeLow": 3.3,
+     "placeHigh": 5.9
+    },
+    "9": {
+     "finalWin": 11.3,
+     "placeLow": 1.2,
+     "placeHigh": 1.4
+    },
+    "10": {
+     "finalWin": 48.5,
+     "placeLow": 4.2,
+     "placeHigh": 7.7
+    },
+    "11": {
+     "finalWin": 2.2,
+     "placeLow": 2.3,
+     "placeHigh": 4.0
+    },
+    "12": {
+     "finalWin": 31.4,
+     "placeLow": 3.6,
+     "placeHigh": 6.5
+    },
+    "13": {
+     "finalWin": 3.6,
+     "placeLow": 1.3,
+     "placeHigh": 1.7
+    },
+    "14": {
+     "finalWin": 14.7,
+     "placeLow": 3.3,
+     "placeHigh": 5.8
+    },
+    "15": {
+     "finalWin": 199.8,
+     "placeLow": 14.6,
+     "placeHigh": 27.3
+    }
+   }
+  },
+  "202606050112": {
+   "horses": {
+    "1": {
+     "finalWin": 11.4,
+     "placeLow": 2.0,
+     "placeHigh": 5.7
+    },
+    "2": {
+     "finalWin": 15.8,
+     "placeLow": 6.7,
+     "placeHigh": 21.2
+    },
+    "3": {
+     "finalWin": 3.8,
+     "placeLow": 1.1,
+     "placeHigh": 1.1
+    },
+    "4": {
+     "finalWin": 3.2,
+     "placeLow": 1.7,
+     "placeHigh": 4.3
+    },
+    "5": {
+     "finalWin": 98.4,
+     "placeLow": 13.4,
+     "placeHigh": 43.5
+    },
+    "6": {
+     "finalWin": 82.0,
+     "placeLow": 16.0,
+     "placeHigh": 52.1
+    },
+    "7": {
+     "finalWin": 11.4,
+     "placeLow": 4.4,
+     "placeHigh": 13.4
+    },
+    "8": {
+     "finalWin": 10.6,
+     "placeLow": 1.9,
+     "placeHigh": 5.1
+    },
+    "9": {
+     "finalWin": 23.4,
+     "placeLow": 6.0,
+     "placeHigh": 18.9
+    },
+    "10": {
+     "finalWin": 123.0,
+     "placeLow": 12.4,
+     "placeHigh": 40.2
+    },
+    "11": {
+     "finalWin": 25.8,
+     "placeLow": 7.9,
+     "placeHigh": 25.1
+    },
+    "12": {
+     "finalWin": 82.0,
+     "placeLow": 11.6,
+     "placeHigh": 37.4
+    },
+    "13": {
+     "finalWin": 98.4,
+     "placeLow": 9.6,
+     "placeHigh": 30.9
+    },
+    "14": {
+     "finalWin": 18.2,
+     "placeLow": 6.4,
+     "placeHigh": 20.4
+    },
+    "15": {
+     "finalWin": 21.3,
+     "placeLow": 2.2,
+     "placeHigh": 6.2
+    },
+    "16": {
+     "finalWin": 8.9,
+     "placeLow": 2.5,
+     "placeHigh": 7.4
+    }
+   }
+  },
+  "202607040101": {
+   "horses": {
+    "1": {
+     "finalWin": 20.4,
+     "placeLow": 3.4,
+     "placeHigh": 4.8
+    },
+    "2": {
+     "finalWin": 14.0,
+     "placeLow": 8.6,
+     "placeHigh": 12.7
+    },
+    "3": {
+     "finalWin": 40.8,
+     "placeLow": 4.0,
+     "placeHigh": 5.7
+    },
+    "4": {
+     "finalWin": 8.1,
+     "placeLow": 3.5,
+     "placeHigh": 5.0
+    },
+    "5": {
+     "finalWin": 126.3,
+     "placeLow": 12.3,
+     "placeHigh": 18.0
+    },
+    "6": {
+     "finalWin": 28.9,
+     "placeLow": 2.2,
+     "placeHigh": 3.1
+    },
+    "7": {
+     "finalWin": 30.2,
+     "placeLow": 3.2,
+     "placeHigh": 4.6
+    },
+    "8": {
+     "finalWin": 15.4,
+     "placeLow": 3.2,
+     "placeHigh": 4.6
+    },
+    "9": {
+     "finalWin": 55.5,
+     "placeLow": 8.3,
+     "placeHigh": 12.2
+    },
+    "10": {
+     "finalWin": 37.5,
+     "placeLow": 2.3,
+     "placeHigh": 3.2
+    },
+    "11": {
+     "finalWin": 1.7,
+     "placeLow": 1.3,
+     "placeHigh": 1.5
+    },
+    "12": {
+     "finalWin": 21.3,
+     "placeLow": 4.5,
+     "placeHigh": 6.5
+    },
+    "13": {
+     "finalWin": 81.7,
+     "placeLow": 8.6,
+     "placeHigh": 12.7
+    },
+    "14": {
+     "finalWin": 28.3,
+     "placeLow": 4.1,
+     "placeHigh": 5.9
+    },
+    "15": {
+     "finalWin": 6.9,
+     "placeLow": 2.4,
+     "placeHigh": 3.4
+    }
+   }
+  },
+  "202607040102": {
+   "horses": {
+    "1": {
+     "finalWin": 16.8,
+     "placeLow": 6.9,
+     "placeHigh": 13.6
+    },
+    "2": {
+     "finalWin": 7.5,
+     "placeLow": 2.7,
+     "placeHigh": 5.0
+    },
+    "3": {
+     "finalWin": 71.4,
+     "placeLow": 4.3,
+     "placeHigh": 8.2
+    },
+    "4": {
+     "finalWin": 20.4,
+     "placeLow": 1.1,
+     "placeHigh": 1.2
+    },
+    "5": {
+     "finalWin": 25.9,
+     "placeLow": 3.6,
+     "placeHigh": 6.7
+    },
+    "6": {
+     "finalWin": 9.8,
+     "placeLow": 3.3,
+     "placeHigh": 6.2
+    },
+    "7": {
+     "finalWin": 57.1,
+     "placeLow": 7.7,
+     "placeHigh": 15.0
+    },
+    "8": {
+     "finalWin": 12.9,
+     "placeLow": 4.3,
+     "placeHigh": 8.2
+    },
+    "9": {
+     "finalWin": 95.2,
+     "placeLow": 13.4,
+     "placeHigh": 26.4
+    },
+    "10": {
+     "finalWin": 95.2,
+     "placeLow": 8.6,
+     "placeHigh": 16.8
+    },
+    "11": {
+     "finalWin": 9.2,
+     "placeLow": 3.1,
+     "placeHigh": 5.7
+    },
+    "12": {
+     "finalWin": 3.3,
+     "placeLow": 1.3,
+     "placeHigh": 2.0
+    },
+    "13": {
+     "finalWin": 3.1,
+     "placeLow": 1.6,
+     "placeHigh": 2.7
+    },
+    "14": {
+     "finalWin": 95.2,
+     "placeLow": 4.1,
+     "placeHigh": 7.7
+    }
+   }
+  },
+  "202607040103": {
+   "horses": {
+    "1": {
+     "finalWin": 8.2,
+     "placeLow": 6.2,
+     "placeHigh": 8.4
+    },
+    "2": {
+     "finalWin": 6.4,
+     "placeLow": 2.2,
+     "placeHigh": 2.8
+    },
+    "3": {
+     "finalWin": 24.2,
+     "placeLow": 6.2,
+     "placeHigh": 8.4
+    },
+    "4": {
+     "finalWin": 90.8,
+     "placeLow": 7.4,
+     "placeHigh": 10.1
+    },
+    "5": {
+     "finalWin": 72.6,
+     "placeLow": 14.4,
+     "placeHigh": 19.6
+    },
+    "6": {
+     "finalWin": 3.3,
+     "placeLow": 6.2,
+     "placeHigh": 8.4
+    },
+    "7": {
+     "finalWin": 30.2,
+     "placeLow": 10.2,
+     "placeHigh": 14.0
+    },
+    "8": {
+     "finalWin": 13.9,
+     "placeLow": 1.8,
+     "placeHigh": 2.4
+    },
+    "9": {
+     "finalWin": 60.5,
+     "placeLow": 10.2,
+     "placeHigh": 14.0
+    },
+    "10": {
+     "finalWin": 24.2,
+     "placeLow": 4.9,
+     "placeHigh": 6.6
+    },
+    "11": {
+     "finalWin": 9.8,
+     "placeLow": 1.8,
+     "placeHigh": 2.3
+    },
+    "12": {
+     "finalWin": 12.9,
+     "placeLow": 2.2,
+     "placeHigh": 2.8
+    },
+    "13": {
+     "finalWin": 45.4,
+     "placeLow": 5.1,
+     "placeHigh": 6.9
+    },
+    "14": {
+     "finalWin": 5.5,
+     "placeLow": 1.7,
+     "placeHigh": 2.2
+    },
+    "15": {
+     "finalWin": 72.6,
+     "placeLow": 16.7,
+     "placeHigh": 22.8
+    },
+    "16": {
+     "finalWin": 17.2,
+     "placeLow": 3.1,
+     "placeHigh": 4.1
+    }
+   }
+  },
+  "202607040104": {
+   "horses": {
+    "1": {
+     "finalWin": 23.9,
+     "placeLow": 3.1,
+     "placeHigh": 4.4
+    },
+    "2": {
+     "finalWin": 6.7,
+     "placeLow": 1.5,
+     "placeHigh": 1.9
+    },
+    "3": {
+     "finalWin": 57.3,
+     "placeLow": 6.4,
+     "placeHigh": 9.2
+    },
+    "4": {
+     "finalWin": 24.9,
+     "placeLow": 5.7,
+     "placeHigh": 8.2
+    },
+    "5": {
+     "finalWin": 7.8,
+     "placeLow": 3.1,
+     "placeHigh": 4.4
+    },
+    "6": {
+     "finalWin": 40.9,
+     "placeLow": 6.4,
+     "placeHigh": 9.2
+    },
+    "7": {
+     "finalWin": 2.6,
+     "placeLow": 1.4,
+     "placeHigh": 1.8
+    },
+    "8": {
+     "finalWin": 13.0,
+     "placeLow": 2.6,
+     "placeHigh": 3.6
+    },
+    "9": {
+     "finalWin": 24.9,
+     "placeLow": 6.4,
+     "placeHigh": 9.2
+    },
+    "10": {
+     "finalWin": 19.7,
+     "placeLow": 2.7,
+     "placeHigh": 3.8
+    },
+    "11": {
+     "finalWin": 4.1,
+     "placeLow": 1.7,
+     "placeHigh": 2.3
+    },
+    "12": {
+     "finalWin": 14.7,
+     "placeLow": 2.4,
+     "placeHigh": 3.3
+    }
+   }
+  },
+  "202607040105": {
+   "horses": {
+    "1": {
+     "finalWin": 9.9,
+     "placeLow": 11.7,
+     "placeHigh": 14.7
+    },
+    "2": {
+     "finalWin": 44.5,
+     "placeLow": 4.4,
+     "placeHigh": 5.5
+    },
+    "3": {
+     "finalWin": 148.5,
+     "placeLow": 20.1,
+     "placeHigh": 25.2
+    },
+    "4": {
+     "finalWin": 20.2,
+     "placeLow": 2.7,
+     "placeHigh": 3.3
+    },
+    "5": {
+     "finalWin": 12.7,
+     "placeLow": 2.4,
+     "placeHigh": 2.9
+    },
+    "6": {
+     "finalWin": 7.9,
+     "placeLow": 2.1,
+     "placeHigh": 2.6
+    },
+    "7": {
+     "finalWin": 15.9,
+     "placeLow": 9.2,
+     "placeHigh": 11.6
+    },
+    "8": {
+     "finalWin": 7.9,
+     "placeLow": 2.3,
+     "placeHigh": 2.8
+    },
+    "9": {
+     "finalWin": 74.2,
+     "placeLow": 6.5,
+     "placeHigh": 8.2
+    },
+    "10": {
+     "finalWin": 27.8,
+     "placeLow": 5.4,
+     "placeHigh": 6.7
+    },
+    "11": {
+     "finalWin": 55.7,
+     "placeLow": 6.5,
+     "placeHigh": 8.2
+    },
+    "12": {
+     "finalWin": 40.5,
+     "placeLow": 7.0,
+     "placeHigh": 8.8
+    },
+    "13": {
+     "finalWin": 44.5,
+     "placeLow": 6.5,
+     "placeHigh": 8.2
+    },
+    "14": {
+     "finalWin": 63.6,
+     "placeLow": 6.1,
+     "placeHigh": 7.6
+    },
+    "15": {
+     "finalWin": 2.2,
+     "placeLow": 2.3,
+     "placeHigh": 2.8
+    },
+    "16": {
+     "finalWin": 29.7,
+     "placeLow": 6.1,
+     "placeHigh": 7.6
+    },
+    "17": {
+     "finalWin": 27.8,
+     "placeLow": 3.0,
+     "placeHigh": 3.7
+    },
+    "18": {
+     "finalWin": 34.2,
+     "placeLow": 10.3,
+     "placeHigh": 13.0
+    }
+   }
+  },
+  "202607040106": {
+   "horses": {
+    "1": {
+     "finalWin": 2.8,
+     "placeLow": 1.1,
+     "placeHigh": 1.5
+    },
+    "2": {
+     "finalWin": 3.8,
+     "placeLow": 1.1,
+     "placeHigh": 1.4
+    },
+    "3": {
+     "finalWin": 10.3,
+     "placeLow": 11.3,
+     "placeHigh": 23.8
+    },
+    "4": {
+     "finalWin": 23.1,
+     "placeLow": 8.0,
+     "placeHigh": 16.7
+    },
+    "5": {
+     "finalWin": 12.0,
+     "placeLow": 2.7,
+     "placeHigh": 5.3
+    },
+    "6": {
+     "finalWin": 26.3,
+     "placeLow": 4.2,
+     "placeHigh": 8.6
+    },
+    "7": {
+     "finalWin": 30.4,
+     "placeLow": 4.6,
+     "placeHigh": 9.3
+    },
+    "8": {
+     "finalWin": 15.2,
+     "placeLow": 2.1,
+     "placeHigh": 3.9
+    },
+    "9": {
+     "finalWin": 38.6,
+     "placeLow": 3.5,
+     "placeHigh": 7.1
+    },
+    "10": {
+     "finalWin": 9.3,
+     "placeLow": 1.8,
+     "placeHigh": 3.4
+    },
+    "11": {
+     "finalWin": 115.8,
+     "placeLow": 11.3,
+     "placeHigh": 23.8
+    },
+    "12": {
+     "finalWin": 48.2,
+     "placeLow": 6.2,
+     "placeHigh": 12.9
+    },
+    "13": {
+     "finalWin": 13.1,
+     "placeLow": 3.3,
+     "placeHigh": 6.5
+    },
+    "14": {
+     "finalWin": 22.2,
+     "placeLow": 4.7,
+     "placeHigh": 9.7
+    }
+   }
+  },
+  "202607040107": {
+   "horses": {
+    "1": {
+     "finalWin": 11.3,
+     "placeLow": 5.7,
+     "placeHigh": 8.0
+    },
+    "2": {
+     "finalWin": 14.9,
+     "placeLow": 3.4,
+     "placeHigh": 4.7
+    },
+    "3": {
+     "finalWin": 14.4,
+     "placeLow": 3.9,
+     "placeHigh": 5.3
+    },
+    "4": {
+     "finalWin": 20.8,
+     "placeLow": 9.0,
+     "placeHigh": 12.6
+    },
+    "5": {
+     "finalWin": 8.5,
+     "placeLow": 1.8,
+     "placeHigh": 2.4
+    },
+    "6": {
+     "finalWin": 3.9,
+     "placeLow": 2.9,
+     "placeHigh": 4.0
+    },
+    "7": {
+     "finalWin": 24.9,
+     "placeLow": 6.7,
+     "placeHigh": 9.3
+    },
+    "8": {
+     "finalWin": 93.6,
+     "placeLow": 68.5,
+     "placeHigh": 95.4
+    },
+    "9": {
+     "finalWin": 5.3,
+     "placeLow": 1.8,
+     "placeHigh": 2.3
+    },
+    "10": {
+     "finalWin": 74.8,
+     "placeLow": 8.0,
+     "placeHigh": 11.3
+    },
+    "11": {
+     "finalWin": 31.2,
+     "placeLow": 4.1,
+     "placeHigh": 5.6
+    },
+    "12": {
+     "finalWin": 26.7,
+     "placeLow": 4.3,
+     "placeHigh": 5.9
+    },
+    "13": {
+     "finalWin": 6.2,
+     "placeLow": 1.8,
+     "placeHigh": 2.3
+    },
+    "14": {
+     "finalWin": 7.8,
+     "placeLow": 1.6,
+     "placeHigh": 2.0
+    }
+   }
+  },
+  "202607040108": {
+   "horses": {
+    "1": {
+     "finalWin": 12.0,
+     "placeLow": 4.7,
+     "placeHigh": 6.3
+    },
+    "2": {
+     "finalWin": 11.5,
+     "placeLow": 1.8,
+     "placeHigh": 2.2
+    },
+    "3": {
+     "finalWin": 19.8,
+     "placeLow": 4.1,
+     "placeHigh": 5.5
+    },
+    "4": {
+     "finalWin": 61.6,
+     "placeLow": 22.3,
+     "placeHigh": 30.2
+    },
+    "5": {
+     "finalWin": 138.6,
+     "placeLow": 15.0,
+     "placeHigh": 20.4
+    },
+    "6": {
+     "finalWin": 39.6,
+     "placeLow": 4.2,
+     "placeHigh": 5.6
+    },
+    "7": {
+     "finalWin": 25.2,
+     "placeLow": 3.0,
+     "placeHigh": 4.0
+    },
+    "8": {
+     "finalWin": 15.8,
+     "placeLow": 3.5,
+     "placeHigh": 4.6
+    },
+    "9": {
+     "finalWin": 32.6,
+     "placeLow": 6.2,
+     "placeHigh": 8.3
+    },
+    "10": {
+     "finalWin": 25.2,
+     "placeLow": 2.8,
+     "placeHigh": 3.6
+    },
+    "11": {
+     "finalWin": 79.2,
+     "placeLow": 12.4,
+     "placeHigh": 16.8
+    },
+    "12": {
+     "finalWin": 15.8,
+     "placeLow": 7.0,
+     "placeHigh": 9.4
+    },
+    "13": {
+     "finalWin": 14.2,
+     "placeLow": 2.1,
+     "placeHigh": 2.6
+    },
+    "14": {
+     "finalWin": 999.9,
+     "placeLow": 44.0,
+     "placeHigh": 59.7
+    },
+    "15": {
+     "finalWin": 8.1,
+     "placeLow": 2.5,
+     "placeHigh": 3.2
+    },
+    "16": {
+     "finalWin": 14.9,
+     "placeLow": 4.0,
+     "placeHigh": 5.3
+    },
+    "17": {
+     "finalWin": 2.4,
+     "placeLow": 6.7,
+     "placeHigh": 9.0
+    },
+    "18": {
+     "finalWin": 15.4,
+     "placeLow": 3.7,
+     "placeHigh": 4.9
+    }
+   }
+  },
+  "202607040109": {
+   "horses": {
+    "1": {
+     "finalWin": 49.7,
+     "placeLow": 2.6,
+     "placeHigh": 3.7
+    },
+    "2": {
+     "finalWin": 122.7,
+     "placeLow": 3.0,
+     "placeHigh": 4.3
+    },
+    "3": {
+     "finalWin": 10.2,
+     "placeLow": 1.7,
+     "placeHigh": 2.4
+    },
+    "4": {
+     "finalWin": 1.4,
+     "placeLow": 2.0,
+     "placeHigh": 2.7
+    },
+    "5": {
+     "finalWin": 48.4,
+     "placeLow": 1.5,
+     "placeHigh": 2.1
+    },
+    "6": {
+     "finalWin": 108.2,
+     "placeLow": 2.6,
+     "placeHigh": 3.7
+    },
+    "7": {
+     "finalWin": 19.5,
+     "placeLow": 1.4,
+     "placeHigh": 1.8
+    },
+    "8": {
+     "finalWin": 2.8,
+     "placeLow": 1.2,
+     "placeHigh": 1.4
+    }
+   }
+  },
+  "202607040110": {
+   "horses": {
+    "1": {
+     "finalWin": 22.0,
+     "placeLow": 3.0,
+     "placeHigh": 4.6
+    },
+    "2": {
+     "finalWin": 183.4,
+     "placeLow": 19.3,
+     "placeHigh": 31.2
+    },
+    "3": {
+     "finalWin": 50.0,
+     "placeLow": 5.0,
+     "placeHigh": 7.9
+    },
+    "4": {
+     "finalWin": 34.4,
+     "placeLow": 19.3,
+     "placeHigh": 31.2
+    },
+    "5": {
+     "finalWin": 17.2,
+     "placeLow": 6.8,
+     "placeHigh": 10.7
+    },
+    "6": {
+     "finalWin": 12.2,
+     "placeLow": 2.2,
+     "placeHigh": 3.3
+    },
+    "7": {
+     "finalWin": 18.9,
+     "placeLow": 3.2,
+     "placeHigh": 5.0
+    },
+    "8": {
+     "finalWin": 9.1,
+     "placeLow": 2.9,
+     "placeHigh": 4.4
+    },
+    "9": {
+     "finalWin": 137.6,
+     "placeLow": 22.5,
+     "placeHigh": 36.2
+    },
+    "10": {
+     "finalWin": 36.6,
+     "placeLow": 4.1,
+     "placeHigh": 6.3
+    },
+    "11": {
+     "finalWin": 15.7,
+     "placeLow": 3.1,
+     "placeHigh": 4.7
+    },
+    "12": {
+     "finalWin": 5.6,
+     "placeLow": 1.6,
+     "placeHigh": 2.2
+    },
+    "13": {
+     "finalWin": 68.8,
+     "placeLow": 9.3,
+     "placeHigh": 14.8
+    },
+    "14": {
+     "finalWin": 2.5,
+     "placeLow": 1.3,
+     "placeHigh": 1.6
+    },
+    "15": {
+     "finalWin": 30.5,
+     "placeLow": 6.8,
+     "placeHigh": 10.7
+    },
+    "16": {
+     "finalWin": 7.8,
+     "placeLow": 2.3,
+     "placeHigh": 3.5
+    }
+   }
+  },
+  "202607040111": {
+   "horses": {
+    "1": {
+     "finalWin": 17.1,
+     "placeLow": 3.0,
+     "placeHigh": 4.2
+    },
+    "2": {
+     "finalWin": 7.2,
+     "placeLow": 2.4,
+     "placeHigh": 3.3
+    },
+    "3": {
+     "finalWin": 120.0,
+     "placeLow": 11.1,
+     "placeHigh": 16.3
+    },
+    "4": {
+     "finalWin": 12.0,
+     "placeLow": 2.0,
+     "placeHigh": 2.8
+    },
+    "5": {
+     "finalWin": 9.1,
+     "placeLow": 3.9,
+     "placeHigh": 5.6
+    },
+    "6": {
+     "finalWin": 16.3,
+     "placeLow": 2.8,
+     "placeHigh": 3.9
+    },
+    "7": {
+     "finalWin": 30.8,
+     "placeLow": 28.9,
+     "placeHigh": 42.1
+    },
+    "8": {
+     "finalWin": 4.3,
+     "placeLow": 1.5,
+     "placeHigh": 1.8
+    },
+    "9": {
+     "finalWin": 5.2,
+     "placeLow": 1.7,
+     "placeHigh": 2.2
+    },
+    "10": {
+     "finalWin": 10.5,
+     "placeLow": 3.1,
+     "placeHigh": 4.5
+    },
+    "11": {
+     "finalWin": 56.8,
+     "placeLow": 7.6,
+     "placeHigh": 11.1
+    },
+    "12": {
+     "finalWin": 4.3,
+     "placeLow": 1.7,
+     "placeHigh": 2.4
+    }
+   }
+  },
+  "202607040112": {
+   "horses": {
+    "1": {
+     "finalWin": 4.6,
+     "placeLow": 7.9,
+     "placeHigh": 10.9
+    },
+    "2": {
+     "finalWin": 54.1,
+     "placeLow": 16.4,
+     "placeHigh": 22.8
+    },
+    "3": {
+     "finalWin": 12.7,
+     "placeLow": 2.1,
+     "placeHigh": 2.7
+    },
+    "4": {
+     "finalWin": 8.3,
+     "placeLow": 2.7,
+     "placeHigh": 3.5
+    },
+    "5": {
+     "finalWin": 649.6,
+     "placeLow": 37.6,
+     "placeHigh": 52.2
+    },
+    "6": {
+     "finalWin": 46.4,
+     "placeLow": 9.1,
+     "placeHigh": 12.5
+    },
+    "7": {
+     "finalWin": 14.1,
+     "placeLow": 9.1,
+     "placeHigh": 12.5
+    },
+    "8": {
+     "finalWin": 43.3,
+     "placeLow": 9.1,
+     "placeHigh": 12.5
+    },
+    "9": {
+     "finalWin": 34.1,
+     "placeLow": 1.8,
+     "placeHigh": 2.3
+    },
+    "10": {
+     "finalWin": 19.1,
+     "placeLow": 2.6,
+     "placeHigh": 3.5
+    },
+    "11": {
+     "finalWin": 11.2,
+     "placeLow": 2.5,
+     "placeHigh": 3.4
+    },
+    "12": {
+     "finalWin": 38.2,
+     "placeLow": 5.1,
+     "placeHigh": 7.0
+    },
+    "13": {
+     "finalWin": 59.0,
+     "placeLow": 6.1,
+     "placeHigh": 8.3
+    },
+    "14": {
+     "finalWin": 49.9,
+     "placeLow": 28.4,
+     "placeHigh": 39.4
+    },
+    "15": {
+     "finalWin": 4.1,
+     "placeLow": 1.8,
+     "placeHigh": 2.3
+    },
+    "16": {
+     "finalWin": 19.1,
+     "placeLow": 2.5,
+     "placeHigh": 3.3
+    },
+    "17": {
+     "finalWin": 10.6,
+     "placeLow": 16.4,
+     "placeHigh": 22.8
+    },
+    "18": {
+     "finalWin": 12.7,
+     "placeLow": 7.5,
+     "placeHigh": 10.3
+    }
+   }
+  },
+  "202609050101": {
+   "horses": {
+    "1": {
+     "finalWin": 16.3,
+     "placeLow": 1.4,
+     "placeHigh": 8.2
+    },
+    "2": {
+     "finalWin": 7.7,
+     "placeLow": 1.5,
+     "placeHigh": 9.8
+    },
+    "3": {
+     "finalWin": 366.7,
+     "placeLow": 10.8,
+     "placeHigh": 91.3
+    },
+    "4": {
+     "finalWin": 11.2,
+     "placeLow": 1.8,
+     "placeHigh": 12.1
+    },
+    "5": {
+     "finalWin": 38.2,
+     "placeLow": 3.1,
+     "placeHigh": 23.2
+    },
+    "6": {
+     "finalWin": 152.8,
+     "placeLow": 9.9,
+     "placeHigh": 83.1
+    },
+    "7": {
+     "finalWin": 6.4,
+     "placeLow": 2.0,
+     "placeHigh": 13.9
+    },
+    "8": {
+     "finalWin": 20.3,
+     "placeLow": 2.8,
+     "placeHigh": 20.5
+    },
+    "9": {
+     "finalWin": 101.8,
+     "placeLow": 9.1,
+     "placeHigh": 76.2
+    },
+    "10": {
+     "finalWin": 1.4,
+     "placeLow": 1.0,
+     "placeHigh": 1.0
+    },
+    "11": {
+     "finalWin": 83.3,
+     "placeLow": 4.7,
+     "placeHigh": 37.6
+    }
+   }
+  },
+  "202609050102": {
+   "horses": {
+    "1": {
+     "finalWin": 13.3,
+     "placeLow": 1.5,
+     "placeHigh": 1.8
+    },
+    "2": {
+     "finalWin": 2.5,
+     "placeLow": 2.2,
+     "placeHigh": 3.1
+    },
+    "3": {
+     "finalWin": 19.2,
+     "placeLow": 2.2,
+     "placeHigh": 3.0
+    },
+    "4": {
+     "finalWin": 52.6,
+     "placeLow": 26.8,
+     "placeHigh": 38.9
+    },
+    "5": {
+     "finalWin": 65.8,
+     "placeLow": 7.8,
+     "placeHigh": 11.3
+    },
+    "6": {
+     "finalWin": 37.6,
+     "placeLow": 2.2,
+     "placeHigh": 3.0
+    },
+    "7": {
+     "finalWin": 49.3,
+     "placeLow": 10.6,
+     "placeHigh": 15.4
+    },
+    "8": {
+     "finalWin": 30.3,
+     "placeLow": 9.3,
+     "placeHigh": 13.5
+    },
+    "9": {
+     "finalWin": 32.9,
+     "placeLow": 6.5,
+     "placeHigh": 9.3
+    },
+    "10": {
+     "finalWin": 112.8,
+     "placeLow": 5.8,
+     "placeHigh": 8.3
+    },
+    "11": {
+     "finalWin": 71.7,
+     "placeLow": 4.9,
+     "placeHigh": 7.0
+    },
+    "12": {
+     "finalWin": 16.1,
+     "placeLow": 2.6,
+     "placeHigh": 3.7
+    },
+    "13": {
+     "finalWin": 2.7,
+     "placeLow": 1.8,
+     "placeHigh": 2.4
+    },
+    "14": {
+     "finalWin": 7.1,
+     "placeLow": 2.2,
+     "placeHigh": 3.1
+    }
+   }
+  },
+  "202609050103": {
+   "horses": {
+    "1": {
+     "finalWin": 7.2,
+     "placeLow": 2.6,
+     "placeHigh": 4.6
+    },
+    "2": {
+     "finalWin": 3.7,
+     "placeLow": 1.1,
+     "placeHigh": 1.1
+    },
+    "3": {
+     "finalWin": 25.2,
+     "placeLow": 3.4,
+     "placeHigh": 6.2
+    },
+    "4": {
+     "finalWin": 21.4,
+     "placeLow": 1.9,
+     "placeHigh": 3.2
+    },
+    "5": {
+     "finalWin": 13.8,
+     "placeLow": 1.6,
+     "placeHigh": 2.6
+    },
+    "6": {
+     "finalWin": 18.6,
+     "placeLow": 3.2,
+     "placeHigh": 5.9
+    },
+    "7": {
+     "finalWin": 4.0,
+     "placeLow": 1.7,
+     "placeHigh": 2.9
+    },
+    "8": {
+     "finalWin": 47.7,
+     "placeLow": 3.9,
+     "placeHigh": 7.2
+    },
+    "9": {
+     "finalWin": 2.7,
+     "placeLow": 1.9,
+     "placeHigh": 3.3
+    }
+   }
+  },
+  "202609050104": {
+   "horses": {
+    "1": {
+     "finalWin": 2.9,
+     "placeLow": 1.3,
+     "placeHigh": 4.4
+    },
+    "2": {
+     "finalWin": 2.4,
+     "placeLow": 1.1,
+     "placeHigh": 1.1
+    },
+    "3": {
+     "finalWin": 92.6,
+     "placeLow": 3.6,
+     "placeHigh": 16.0
+    },
+    "4": {
+     "finalWin": 9.9,
+     "placeLow": 1.7,
+     "placeHigh": 6.4
+    },
+    "5": {
+     "finalWin": 3.9,
+     "placeLow": 1.2,
+     "placeHigh": 3.6
+    },
+    "6": {
+     "finalWin": 15.8,
+     "placeLow": 1.5,
+     "placeHigh": 5.6
+    },
+    "7": {
+     "finalWin": 30.8,
+     "placeLow": 7.7,
+     "placeHigh": 36.4
+    },
+    "8": {
+     "finalWin": 20.5,
+     "placeLow": 7.7,
+     "placeHigh": 36.4
+    }
+   }
+  },
+  "202609050105": {
+   "horses": {
+    "1": {
+     "finalWin": 8.2,
+     "placeLow": 2.7,
+     "placeHigh": 13.6
+    },
+    "2": {
+     "finalWin": 36.4,
+     "placeLow": 2.4,
+     "placeHigh": 11.9
+    },
+    "3": {
+     "finalWin": 9.4,
+     "placeLow": 1.5,
+     "placeHigh": 6.3
+    },
+    "4": {
+     "finalWin": 4.3,
+     "placeLow": 1.2,
+     "placeHigh": 3.9
+    },
+    "5": {
+     "finalWin": 4.0,
+     "placeLow": 1.1,
+     "placeHigh": 1.1
+    },
+    "6": {
+     "finalWin": 2.1,
+     "placeLow": 2.0,
+     "placeHigh": 9.3
+    },
+    "7": {
+     "finalWin": 28.2,
+     "placeLow": 2.1,
+     "placeHigh": 10.3
+    },
+    "8": {
+     "finalWin": 48.6,
+     "placeLow": 2.6,
+     "placeHigh": 13.1
+    }
+   }
+  },
+  "202609050106": {
+   "horses": {
+    "1": {
+     "finalWin": 4.5,
+     "placeLow": 1.5,
+     "placeHigh": 2.2
+    },
+    "2": {
+     "finalWin": 11.2,
+     "placeLow": 1.8,
+     "placeHigh": 2.6
+    },
+    "3": {
+     "finalWin": 11.2,
+     "placeLow": 2.7,
+     "placeHigh": 4.0
+    },
+    "4": {
+     "finalWin": 6.6,
+     "placeLow": 5.2,
+     "placeHigh": 7.7
+    },
+    "5": {
+     "finalWin": 17.2,
+     "placeLow": 2.5,
+     "placeHigh": 3.8
+    },
+    "6": {
+     "finalWin": 5.7,
+     "placeLow": 1.3,
+     "placeHigh": 1.6
+    },
+    "7": {
+     "finalWin": 5.4,
+     "placeLow": 2.5,
+     "placeHigh": 3.8
+    },
+    "8": {
+     "finalWin": 4.1,
+     "placeLow": 1.3,
+     "placeHigh": 1.6
+    },
+    "9": {
+     "finalWin": 20.4,
+     "placeLow": 3.0,
+     "placeHigh": 4.5
+    }
+   }
+  },
+  "202609050107": {
+   "horses": {
+    "1": {
+     "finalWin": 93.7,
+     "placeLow": 8.7,
+     "placeHigh": 25.8
+    },
+    "2": {
+     "finalWin": 39.0,
+     "placeLow": 5.6,
+     "placeHigh": 16.4
+    },
+    "3": {
+     "finalWin": 12.0,
+     "placeLow": 2.1,
+     "placeHigh": 5.4
+    },
+    "4": {
+     "finalWin": 3.3,
+     "placeLow": 1.3,
+     "placeHigh": 2.8
+    },
+    "5": {
+     "finalWin": 31.2,
+     "placeLow": 5.6,
+     "placeHigh": 16.4
+    },
+    "6": {
+     "finalWin": 12.3,
+     "placeLow": 3.9,
+     "placeHigh": 11.1
+    },
+    "7": {
+     "finalWin": 6.2,
+     "placeLow": 2.2,
+     "placeHigh": 5.7
+    },
+    "8": {
+     "finalWin": 29.3,
+     "placeLow": 3.8,
+     "placeHigh": 10.7
+    },
+    "9": {
+     "finalWin": 93.7,
+     "placeLow": 21.0,
+     "placeHigh": 63.4
+    },
+    "10": {
+     "finalWin": 31.2,
+     "placeLow": 2.3,
+     "placeHigh": 6.3
+    },
+    "11": {
+     "finalWin": 11.7,
+     "placeLow": 1.7,
+     "placeHigh": 4.3
+    },
+    "12": {
+     "finalWin": 2.5,
+     "placeLow": 1.1,
+     "placeHigh": 1.1
+    }
+   }
+  },
+  "202609050108": {
+   "horses": {
+    "1": {
+     "finalWin": 10.4,
+     "placeLow": 2.7,
+     "placeHigh": 3.4
+    },
+    "2": {
+     "finalWin": 6.5,
+     "placeLow": 1.4,
+     "placeHigh": 1.7
+    },
+    "3": {
+     "finalWin": 2.1,
+     "placeLow": 1.6,
+     "placeHigh": 1.9
+    },
+    "4": {
+     "finalWin": 48.4,
+     "placeLow": 5.5,
+     "placeHigh": 7.2
+    },
+    "5": {
+     "finalWin": 19.7,
+     "placeLow": 2.5,
+     "placeHigh": 3.3
+    },
+    "6": {
+     "finalWin": 21.0,
+     "placeLow": 4.7,
+     "placeHigh": 6.2
+    },
+    "7": {
+     "finalWin": 2.4,
+     "placeLow": 3.1,
+     "placeHigh": 4.0
+    }
+   }
+  },
+  "202609050109": {
+   "horses": {
+    "1": {
+     "finalWin": 1.8,
+     "placeLow": 2.2,
+     "placeHigh": 3.5
+    },
+    "2": {
+     "finalWin": 19.3,
+     "placeLow": 2.4,
+     "placeHigh": 3.7
+    },
+    "3": {
+     "finalWin": 143.0,
+     "placeLow": 9.5,
+     "placeHigh": 15.9
+    },
+    "4": {
+     "finalWin": 31.0,
+     "placeLow": 6.7,
+     "placeHigh": 11.2
+    },
+    "5": {
+     "finalWin": 178.8,
+     "placeLow": 7.7,
+     "placeHigh": 12.8
+    },
+    "6": {
+     "finalWin": 8.7,
+     "placeLow": 1.6,
+     "placeHigh": 2.1
+    },
+    "7": {
+     "finalWin": 143.0,
+     "placeLow": 13.6,
+     "placeHigh": 22.8
+    },
+    "8": {
+     "finalWin": 17.0,
+     "placeLow": 2.7,
+     "placeHigh": 4.3
+    },
+    "9": {
+     "finalWin": 42.0,
+     "placeLow": 5.8,
+     "placeHigh": 9.6
+    },
+    "10": {
+     "finalWin": 102.1,
+     "placeLow": 9.0,
+     "placeHigh": 15.0
+    },
+    "11": {
+     "finalWin": 10.6,
+     "placeLow": 2.6,
+     "placeHigh": 4.1
+    },
+    "12": {
+     "finalWin": 10.8,
+     "placeLow": 3.8,
+     "placeHigh": 6.1
+    },
+    "13": {
+     "finalWin": 34.0,
+     "placeLow": 4.5,
+     "placeHigh": 7.3
+    },
+    "14": {
+     "finalWin": 13.2,
+     "placeLow": 3.9,
+     "placeHigh": 6.4
+    },
+    "15": {
+     "finalWin": 119.2,
+     "placeLow": 10.8,
+     "placeHigh": 18.1
+    },
+    "16": {
+     "finalWin": 10.5,
+     "placeLow": 1.2,
+     "placeHigh": 1.4
+    }
+   }
+  },
+  "202609050110": {
+   "horses": {
+    "1": {
+     "finalWin": 12.2,
+     "placeLow": 1.8,
+     "placeHigh": 2.6
+    },
+    "2": {
+     "finalWin": 7.0,
+     "placeLow": 3.6,
+     "placeHigh": 5.5
+    },
+    "3": {
+     "finalWin": 42.5,
+     "placeLow": 11.6,
+     "placeHigh": 18.2
+    },
+    "4": {
+     "finalWin": 46.9,
+     "placeLow": 15.0,
+     "placeHigh": 23.5
+    },
+    "5": {
+     "finalWin": 178.5,
+     "placeLow": 63.5,
+     "placeHigh": 99.5
+    },
+    "6": {
+     "finalWin": 2.2,
+     "placeLow": 1.7,
+     "placeHigh": 2.4
+    },
+    "7": {
+     "finalWin": 27.0,
+     "placeLow": 12.3,
+     "placeHigh": 19.3
+    },
+    "8": {
+     "finalWin": 18.2,
+     "placeLow": 2.9,
+     "placeHigh": 4.3
+    },
+    "9": {
+     "finalWin": 4.1,
+     "placeLow": 1.3,
+     "placeHigh": 1.6
+    },
+    "10": {
+     "finalWin": 111.6,
+     "placeLow": 11.6,
+     "placeHigh": 18.2
+    },
+    "11": {
+     "finalWin": 42.5,
+     "placeLow": 6.8,
+     "placeHigh": 10.5
+    },
+    "12": {
+     "finalWin": 37.2,
+     "placeLow": 3.9,
+     "placeHigh": 5.9
+    },
+    "13": {
+     "finalWin": 38.8,
+     "placeLow": 2.0,
+     "placeHigh": 2.9
+    },
+    "14": {
+     "finalWin": 20.2,
+     "placeLow": 2.4,
+     "placeHigh": 3.6
+    },
+    "15": {
+     "finalWin": 15.6,
+     "placeLow": 3.8,
+     "placeHigh": 5.8
+    }
+   }
+  },
+  "202609050111": {
+   "horses": {
+    "1": {
+     "finalWin": 6.5,
+     "placeLow": 1.9,
+     "placeHigh": 2.5
+    },
+    "2": {
+     "finalWin": 79.8,
+     "placeLow": 17.3,
+     "placeHigh": 24.6
+    },
+    "3": {
+     "finalWin": 50.0,
+     "placeLow": 6.5,
+     "placeHigh": 9.1
+    },
+    "4": {
+     "finalWin": 21.8,
+     "placeLow": 4.1,
+     "placeHigh": 5.7
+    },
+    "5": {
+     "finalWin": 10.1,
+     "placeLow": 3.9,
+     "placeHigh": 5.4
+    },
+    "6": {
+     "finalWin": 21.5,
+     "placeLow": 3.1,
+     "placeHigh": 4.3
+    },
+    "7": {
+     "finalWin": 34.9,
+     "placeLow": 9.4,
+     "placeHigh": 13.2
+    },
+    "8": {
+     "finalWin": 88.0,
+     "placeLow": 25.6,
+     "placeHigh": 36.5
+    },
+    "9": {
+     "finalWin": 8.8,
+     "placeLow": 2.0,
+     "placeHigh": 2.7
+    },
+    "10": {
+     "finalWin": 117.8,
+     "placeLow": 15.1,
+     "placeHigh": 21.5
+    },
+    "11": {
+     "finalWin": 8.4,
+     "placeLow": 3.3,
+     "placeHigh": 4.6
+    },
+    "12": {
+     "finalWin": 255.4,
+     "placeLow": 28.5,
+     "placeHigh": 40.8
+    },
+    "13": {
+     "finalWin": 3.7,
+     "placeLow": 3.4,
+     "placeHigh": 4.7
+    },
+    "14": {
+     "finalWin": 8.3,
+     "placeLow": 1.6,
+     "placeHigh": 1.9
+    },
+    "15": {
+     "finalWin": 7.0,
+     "placeLow": 2.6,
+     "placeHigh": 3.5
+    },
+    "16": {
+     "finalWin": 112.6,
+     "placeLow": 20.3,
+     "placeHigh": 29.0
+    },
+    "17": {
+     "finalWin": 29.3,
+     "placeLow": 3.5,
+     "placeHigh": 4.8
+    },
+    "18": {
+     "finalWin": 48.1,
+     "placeLow": 9.3,
+     "placeHigh": 13.2
+    }
+   }
+  },
+  "202609050112": {
+   "horses": {
+    "1": {
+     "finalWin": 16.0,
+     "placeLow": 4.9,
+     "placeHigh": 7.3
+    },
+    "2": {
+     "finalWin": 4.4,
+     "placeLow": 1.4,
+     "placeHigh": 1.8
+    },
+    "3": {
+     "finalWin": 8.6,
+     "placeLow": 1.4,
+     "placeHigh": 1.9
+    },
+    "4": {
+     "finalWin": 29.1,
+     "placeLow": 5.7,
+     "placeHigh": 8.4
+    },
+    "5": {
+     "finalWin": 27.4,
+     "placeLow": 3.5,
+     "placeHigh": 5.1
+    },
+    "6": {
+     "finalWin": 8.3,
+     "placeLow": 4.7,
+     "placeHigh": 7.0
+    },
+    "7": {
+     "finalWin": 6.2,
+     "placeLow": 2.3,
+     "placeHigh": 3.3
+    },
+    "8": {
+     "finalWin": 6.0,
+     "placeLow": 3.5,
+     "placeHigh": 5.1
+    },
+    "9": {
+     "finalWin": 4.8,
+     "placeLow": 1.6,
+     "placeHigh": 2.2
+    },
+    "10": {
+     "finalWin": 466.4,
+     "placeLow": 10.8,
+     "placeHigh": 16.2
+    },
+    "11": {
+     "finalWin": 42.4,
+     "placeLow": 8.2,
+     "placeHigh": 12.3
+    },
+    "12": {
+     "finalWin": 46.6,
+     "placeLow": 6.7,
+     "placeHigh": 10.0
+    },
+    "13": {
+     "finalWin": 16.0,
+     "placeLow": 2.9,
+     "placeHigh": 4.2
+    },
+    "14": {
+     "finalWin": 77.7,
+     "placeLow": 5.7,
+     "placeHigh": 8.4
+    }
+   }
+  }
+ }
+}

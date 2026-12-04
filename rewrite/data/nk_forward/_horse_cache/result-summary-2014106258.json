@@ -1,0 +1,120 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014106258",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2018/09/24",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "小栗セカンドステージ(C)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(C)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(C)",
+    "finish": "5",
+    "prize": 1.2
+   },
+   {
+    "date": "2018/07/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C14組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "祝☆かおりん&ゆーこ(C)",
+    "finish": "3",
+    "prize": 2.8
+   },
+   {
+    "date": "2018/03/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "星拓飛&翼兄弟誕生記(C)",
+    "finish": "3",
+    "prize": 2.0
+   },
+   {
+    "date": "2018/03/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C18組",
+    "finish": "4",
+    "prize": 1.2
+   },
+   {
+    "date": "2018/02/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C13組",
+    "finish": "4",
+    "prize": 1.3
+   },
+   {
+    "date": "2018/01/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C25組",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2018/01/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "第2回・北区に集いし(C)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "あーはちゃんピオンシ(C)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C25組",
+    "finish": "1",
+    "prize": 20.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2018/09/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/01/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/12/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

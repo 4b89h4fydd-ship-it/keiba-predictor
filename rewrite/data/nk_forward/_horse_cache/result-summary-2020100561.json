@@ -1,0 +1,128 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100561",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2024/01/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "777Real3周年(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー11組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "オッズパーク2023(C2)",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2023/12/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー12組",
+    "finish": "5",
+    "prize": 2.8
+   },
+   {
+    "date": "2023/11/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー13組",
+    "finish": "3",
+    "prize": 6.3
+   },
+   {
+    "date": "2023/10/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー15組",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2023/10/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ほとめきナイター賞(C2)",
+    "finish": "3",
+    "prize": 6.3
+   },
+   {
+    "date": "2023/09/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "FUJI引退馬応援グ(3歳)",
+    "finish": "4",
+    "prize": 4.8
+   },
+   {
+    "date": "2023/09/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "白露賞(3歳)",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2023/08/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2023さがしがコラ(3歳)",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2023/07/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー7組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/07/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー8組",
+    "finish": "5",
+    "prize": 3.2
+   },
+   {
+    "date": "2023/06/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "1",
+    "prize": 40.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2024/01/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/07/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/06/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

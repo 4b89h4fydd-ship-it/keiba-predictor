@@ -1,0 +1,216 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014102630",
+ "as_of": "2026-12-05",
+ "value": {
+  "races": [
+   {
+    "date": "2020/06/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "南風賞競走(B1B2)",
+    "finish": "1",
+    "prize": 370.0
+   },
+   {
+    "date": "2020/06/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ハナキオー賞競走(B2)",
+    "finish": "1",
+    "prize": 340.0
+   },
+   {
+    "date": "2020/05/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B2二 三",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2020/04/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "麗春賞(B2)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2020/04/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "卯月賞競走(B2B3)",
+    "finish": "4",
+    "prize": 51.0
+   },
+   {
+    "date": "2020/03/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "花嵐賞競走(B3)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2018/05/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ケンタウルス賞競走(A2)",
+    "finish": "3",
+    "prize": 132.5
+   },
+   {
+    "date": "2018/03/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "花嵐賞(B2)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2017/11/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "カペラ賞競走(B3)",
+    "finish": "2",
+    "prize": 112.0
+   },
+   {
+    "date": "2017/10/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "池月・磨墨賞競走(C1二)",
+    "finish": "1",
+    "prize": 240.0
+   },
+   {
+    "date": "2017/10/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1七 八九(C1八)",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2017/09/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 400万",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2017/07/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 270万",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2016/12/10",
+    "venue": "5中山3",
+    "circuit": "JRA",
+    "race_name": "2歳500万下",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道2歳優駿(JpnIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サンライズカップ〔H(重賞)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2016/08/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヤングチャレンジカッ(OP)(2歳)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2016/08/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2016/07/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 12,
+  "ovs_wins": 0,
+  "last_date": "2020/06/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/06/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/06/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/05/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/04/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/03/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/03/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/10/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/10/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/09/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/07/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/08/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/08/03",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}
