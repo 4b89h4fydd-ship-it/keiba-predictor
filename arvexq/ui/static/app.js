@@ -1525,12 +1525,17 @@
      as api-static/odds-timeline/<raceId>.json by
      scripts/arvexq_odds_timeline_static.mjs.  The forecast itself
      stays odds-free; nothing here feeds a mark or a probability.
-     Each row: horse number (frame colour) / name / latest win odds /
-     latest popularity rank / a sparkline of the win odds across the
-     recorded points (log scale) with the first -> last odds under it
-     / the popularity rank movement first -> last.  Rows are ordered
-     by the latest popularity rank.  A race with no recorded points
-     yet simply has no file and shows the empty message. */
+     Layout (revised 2026-12-04, user screenshot report "みきれてる
+     はやく"): four columns — horse number (frame colour) / one wide
+     cell carrying the full horse name, the sparkline of the win odds
+     across the recorded points (log scale), the first -> last odds
+     and the popularity rank movement, each on its own line / latest
+     win odds / latest popularity rank.  The name and movement lines
+     wrap instead of truncating: the racecard .hname/.hsub ellipsis
+     is overridden inline for this page only, so nothing is cut off
+     on a phone-width screen.  Rows are ordered by the latest
+     popularity rank.  A race with no recorded points yet simply has
+     no file and shows the empty message. */
   function oddsTrendSparkline(values) {
     var present = [];
     values.forEach(function (v, i) {
@@ -1594,38 +1599,55 @@
           return ra - rb || a.row.number - b.row.number;
         });
         var table = el('table', 'racecard');
+        var colgroup = document.createElement('colgroup');
+        ['col-number', 'col-name', 'col-winprob', 'col-top3prob'].forEach(function (c) {
+          var col = document.createElement('col');
+          col.className = c;
+          colgroup.appendChild(col);
+        });
+        table.appendChild(colgroup);
         var thead = el('thead');
         var htr = el('tr');
         htr.appendChild(el('th', 'number', '馬番'));
-        htr.appendChild(el('th', 'name', '馬名'));
+        htr.appendChild(el('th', 'name', '馬名・推移'));
         htr.appendChild(el('th', 'winprob', '単勝'));
         htr.appendChild(el('th', 'top3prob', '人気'));
-        htr.appendChild(el('th', 'name', '推移'));
         thead.appendChild(htr);
         table.appendChild(thead);
         var tbody = el('tbody');
+        /* Lines on this page wrap in full: the racecard .hname/.hsub
+           rules ellipsise, which cut off horse names and the movement
+           text on phone-width screens (2026-12-04 screenshot report). */
+        var wrapLine = function (cls, text) {
+          var node = el('div', cls, text);
+          node.style.whiteSpace = 'normal';
+          node.style.overflow = 'visible';
+          node.style.textOverflow = 'clip';
+          return node;
+        };
         rows.forEach(function (item) {
           var row = item.row;
           var tr = el('tr');
           var waku = row.frame >= 1 && row.frame <= 8 ? ' waku' + row.frame : '';
           tr.appendChild(el('td', 'number' + waku, row.number));
-          var nameTd = el('td', 'name');
-          nameTd.appendChild(el('div', 'hname', row.name));
-          if (scratched[row.number]) nameTd.appendChild(el('div', 'hsub', '取消'));
-          tr.appendChild(nameTd);
-          tr.appendChild(el('td', 'winprob', item.odds != null ? item.odds.toFixed(1) : ''));
-          tr.appendChild(el('td', 'top3prob', item.rankLast != null ? String(item.rankLast) : ''));
-          var trendTd = el('td', 'name');
+          var mainTd = el('td', 'name');
+          mainTd.appendChild(wrapLine('hname', row.name));
+          if (scratched[row.number]) mainTd.appendChild(el('div', 'hsub', '取消'));
           var spark = el('div');
           spark.innerHTML = oddsTrendSparkline(item.series);
-          trendTd.appendChild(spark);
+          mainTd.appendChild(spark);
           var seen = item.series.filter(function (v) { return v != null; });
           if (seen.length) {
-            var move = seen[0].toFixed(1) + ' → ' + seen[seen.length - 1].toFixed(1);
-            if (item.rankFirst != null && item.rankLast != null) move += '　人気 ' + item.rankFirst + ' → ' + item.rankLast;
-            trendTd.appendChild(el('div', 'hsub', move));
+            mainTd.appendChild(wrapLine('hsub',
+              seen[0].toFixed(1) + ' → ' + seen[seen.length - 1].toFixed(1)));
+            if (item.rankFirst != null && item.rankLast != null) {
+              mainTd.appendChild(wrapLine('hsub',
+                '人気 ' + item.rankFirst + ' → ' + item.rankLast));
+            }
           }
-          tr.appendChild(trendTd);
+          tr.appendChild(mainTd);
+          tr.appendChild(el('td', 'winprob', item.odds != null ? item.odds.toFixed(1) : ''));
+          tr.appendChild(el('td', 'top3prob', item.rankLast != null ? String(item.rankLast) : ''));
           tbody.appendChild(tr);
         });
         table.appendChild(tbody);
