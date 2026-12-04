@@ -14,14 +14,25 @@ Probability basis (user spec 2026-12-04):
     user specified:  P(a first, b second) = p_a * p_b^0.75 / S_a,
     where S_a = sum of p^0.75 over every runner except a.
 
-Corrections (validated conditions only):
-  * Late money: a runner whose implied probability has risen by at
-    least LATE_MONEY_RATIO between a reference snapshot and the
-    current odds is boosted by LATE_MONEY_BOOST (x1.19, the factor
-    from the user's own verification) and the race is renormalised.
-    The correction fires only when a real reference snapshot exists
-    for the race (see load_movements); with no movement data nothing
-    is applied -- no condition is ever invented.
+Corrections (user spec, updated 2026-12-04): the engine is used
+only for conditions where its misreading of the odds has been
+verified.  Information everyone can see and the market has long
+priced in (prize money, class moves, last-race finishes, jockey
+changes) is NEVER a correction -- verification showed real/expected
+~= 1.0 there.  Two candidates exist and both are still being
+tracked, NOT passed:
+
+  A. Late money (人気が2つ以上上昇した馬): verified real/expected
+     x1.19.
+  B. Layoff >= 60 days with body weight up >= 10 kg: verified
+     real/expected x1.55.
+
+Neither is applied today: the plans are odds-only.  Judgment is
+2026-12-20; a candidate that passes is enabled in
+CORRECTION_REGISTRY below and then applied at HALF its verified
+factor (1 + (factor - 1) / 2), per the user's rule.  Until a
+candidate is explicitly enabled there, apply_* functions return
+the base probabilities unchanged.
 
 Allocation (user spec):
   * Greedy by marginal gain: starting from one pick per leg, the
@@ -60,7 +71,28 @@ BUDGET_YEN = 5000
 MAX_PER_LEG = 6
 
 LATE_MONEY_RATIO = 1.25   # implied probability must rise >= 25%
-LATE_MONEY_BOOST = 1.19   # validated factor (user verification)
+
+# Correction registry (2026-12-04, user order): candidates under
+# tracking.  "enabled" stays False until the 2026-12-20 judgment
+# passes the candidate; the applied factor is then half the
+# verified one (see applied_factor).  Do not enable by hand ahead
+# of the judgment.
+CORRECTION_REGISTRY = {
+    "late_money": {"verified_factor": 1.19, "enabled": False,
+                   "judgment": "2026-12-20"},
+    "layoff_weight": {"verified_factor": 1.55, "enabled": False,
+                      "judgment": "2026-12-20"},
+}
+
+
+def applied_factor(name: str):
+    """The factor a correction applies with, or None when the
+    correction is not enabled: half the verified factor's lift
+    (user rule for passed candidates)."""
+    entry = CORRECTION_REGISTRY.get(name) or {}
+    if not entry.get("enabled"):
+        return None
+    return 1.0 + (float(entry["verified_factor"]) - 1.0) / 2.0
 
 
 def market_probabilities(win_odds: dict) -> dict:
@@ -116,14 +148,17 @@ def late_money_movements(ref_odds: dict, now_odds: dict) -> dict:
 
 
 def apply_late_money_boost(probs: dict, movements: dict) -> tuple:
-    """Boost the moved runners by LATE_MONEY_BOOST and renormalise.
-    Returns (new_probs, [numbers boosted])."""
-    if not movements:
+    """Boost the moved runners and renormalise.  Returns
+    (new_probs, [numbers boosted]).  The correction is NOT enabled
+    (see CORRECTION_REGISTRY): until the 2026-12-20 judgment passes
+    it, this returns the base probabilities unchanged."""
+    factor = applied_factor("late_money")
+    if factor is None or not movements:
         return dict(probs), []
     boosted = [n for n in movements if n in probs]
     if not boosted:
         return dict(probs), []
-    out = {n: p * (LATE_MONEY_BOOST if n in boosted else 1.0)
+    out = {n: p * (factor if n in boosted else 1.0)
            for n, p in probs.items()}
     total = sum(out.values())
     if total <= 0:
