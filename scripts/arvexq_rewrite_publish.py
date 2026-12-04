@@ -409,8 +409,12 @@ ODDSFREE_JRA_CUTOVER_DATE = "2026-11-30"
 # exactly; only its assignment inside a band follows the
 # hybrid order. A race without a complete real market is
 # issued on the materials-only vector, unchanged.
+# The cutover was set to 2026-12-05 when the stage landed and
+# was brought forward to 2026-12-04 by user order on the day
+# itself, so the still-unrun races of 2026-12-04 convert
+# through the upgrade path below.
 ODDS_MARKS_VERSION = "odds-marks-v1"
-ODDS_MARKS_CUTOVER_DATE = "2026-12-05"
+ODDS_MARKS_CUTOVER_DATE = "2026-12-04"
 ODDS_MARKS_BAND_RATIO = 1.15
 
 
@@ -3669,7 +3673,7 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 meta["rewritePublish"].get("abilityLane") or V9B_LANE),
             "note": ("one-time odds-marks adoption "
                      "(user instruction 2026-12-04, effective "
-                     "2026-12-05): this race was first published "
+                     "2026-12-04): this race was first published "
                      "before the complete real market reached "
                      "the payload, so it stood on the "
                      "materials-only vector; the forecast is "
