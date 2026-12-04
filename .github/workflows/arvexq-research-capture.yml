@@ -148,12 +148,61 @@ jobs:
             done
             echo "publish_timeline: could not publish; retrying at the next commit"
           }
+          publish_late_bets() {
+            # Build the app's late-bet (直前版) statics from the same
+            # captures and publish them from inside this loop, for the
+            # same reason as publish_timeline: this cadence is the only
+            # one that follows the band commits (the 10-minute band is
+            # what the late version is judged on, so it must be built
+            # here, minutes after that band lands).  A failure here
+            # must never disturb the capture loop.
+            git -c rebase.autoStash=true pull -q --rebase origin main || true
+            if ! node scripts/arvexq_late_bet.mjs \
+              --research-dir rewrite/data/research \
+              --packs-dir arvexq/ui/static/api-static/race \
+              --out-dir arvexq/ui/static/api-static/late-bet \
+              --ledger-dir rewrite/data/research/late_bet \
+              --date "$DATE"; then
+              echo "publish_late_bets: generation failed; retrying at the next commit"
+              return 0
+            fi
+            git add arvexq/ui/static/api-static/late-bet rewrite/data/research/late_bet || true
+            if git diff --cached --quiet; then
+              return 0
+            fi
+            git commit -q -m "data: late bet static"
+            for t in 1 2 3 4 5; do
+              if git push -q origin HEAD:main; then
+                gh workflow run arvexq-pages.yml --ref main || true
+                return 0
+              fi
+              git fetch origin main
+              if ! git -c rebase.autoStash=true pull --rebase origin main; then
+                git rebase --abort || true
+                git reset --hard origin/main
+                if ! node scripts/arvexq_late_bet.mjs \
+                  --research-dir rewrite/data/research \
+                  --packs-dir arvexq/ui/static/api-static/race \
+                  --out-dir arvexq/ui/static/api-static/late-bet \
+                  --ledger-dir rewrite/data/research/late_bet \
+                  --date "$DATE"; then
+                  return 0
+                fi
+                git add arvexq/ui/static/api-static/late-bet rewrite/data/research/late_bet || true
+                if git diff --cached --quiet; then
+                  return 0
+                fi
+                git commit -q -m "data: late bet static"
+              fi
+            done
+            echo "publish_late_bets: could not publish; retrying at the next commit"
+          }
           START=$(date +%s); i=0
           while [ "$(TZ=Asia/Tokyo date +%H%M)" -lt 2135 ]; do
             node scripts/arvexq_research_odds_bands.mjs --date "$DATE" \
               --manifest-dir dist-live-relay || true
             i=$((i+1))
-            if [ $((i % 5)) -eq 0 ]; then commit_bands; publish_timeline; fi
+            if [ $((i % 5)) -eq 0 ]; then commit_bands; publish_timeline; publish_late_bets; fi
             if [ $(( $(date +%s) - START )) -gt 19800 ]; then
               gh workflow run arvexq-research-capture.yml --ref main -f job=odds || true
               break
@@ -162,6 +211,7 @@ jobs:
           done
           commit_bands
           publish_timeline
+          publish_late_bets
 
   combo-checkpoints:
     if: >-
