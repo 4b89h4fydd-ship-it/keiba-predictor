@@ -959,17 +959,19 @@
     }).catch(function () { return null; });
   }
 
-  /* WIN5 bets: the published plan itself — the win5 file's
-     "plan", built by scripts/arvexq_build_jushoshiki.py from the
-     candidate pools (model win probabilities only), exactly what
-     the X post carries.  The app builds no plan of its own here
-     (2026-12-03, user order: the screen used to rebuild the plan
-     with live market figures folded in, so it could disagree with
-     the X post).  The screen is the bets only, in the form the
-     user specified the same day: per leg a WIN number and the race
-     name, the picked numbers dotted on one line, then each number
-     with the reason it was picked (the reasons are written into
-     the plan by the builder, from the published figures only). */
+  /* WIN5 bets: the published plans themselves — the win5 file's
+     "plan" (本線版) and, when present, "plans.highPayout" (高配当版),
+     built by scripts/arvexq_build_jushoshiki.py from the candidate
+     pools (2026-12-04: on the normalised market probabilities),
+     exactly what the X post carries.  The app builds no plan of its
+     own here (2026-12-03, user order: the screen used to rebuild
+     the plan with live market figures folded in, so it could
+     disagree with the X post).  The screen is the bets only, in
+     the form the user specified the same day: per leg a WIN number
+     and the race name, the picked numbers dotted on one line, then
+     each number with the reason it was picked (the reasons are
+     written into the plan by the builder, from the published
+     figures only). */
   function renderWin5Bets() {
     fetchJson(staticWin5Url(todayJst())).then(function (body) {
       var races = body && Array.isArray(body.races) ? body.races : [];
@@ -982,24 +984,31 @@
       var byId = {};
       races.forEach(function (r) { byId[String(r.raceId)] = r; });
       var box = el('section', 'bets');
-      plan.legs.forEach(function (leg, i) {
-        var race = byId[String(leg.raceId)] || {};
-        var picks = Array.isArray(leg.picks) ? leg.picks : [];
-        var sub = String(race.track || '') + String(race.raceNumber) + 'R';
-        var head = 'WIN' + (i + 1) + '　' + (race.title ? String(race.title) + '（' + sub + '）' : sub)
-          + '（' + picks.length + '点）';
-        box.appendChild(el('h3', 'bets-title', head));
-        var nums = el('p', null);
-        nums.appendChild(el('span', 'bets-combo',
-          picks.map(function (p) { return String(p.number); }).join('.')));
-        box.appendChild(nums);
-        picks.forEach(function (p) {
-          box.appendChild(el('div', 'pick-main', String(p.number)));
-          if (p.reason) box.appendChild(el('div', 'jushoshiki-reason', String(p.reason)));
+      function renderPlan(p, label) {
+        if (label) box.appendChild(el('h3', 'bets-title', label));
+        p.legs.forEach(function (leg, i) {
+          var race = byId[String(leg.raceId)] || {};
+          var picks = Array.isArray(leg.picks) ? leg.picks : [];
+          var sub = String(race.track || '') + String(race.raceNumber) + 'R';
+          var head = 'WIN' + (i + 1) + '　' + (race.title ? String(race.title) + '（' + sub + '）' : sub)
+            + '（' + picks.length + '点）';
+          box.appendChild(el('h3', 'bets-title', head));
+          var nums = el('p', null);
+          nums.appendChild(el('span', 'bets-combo',
+            picks.map(function (pk) { return String(pk.number); }).join('.')));
+          box.appendChild(nums);
+          picks.forEach(function (pk) {
+            box.appendChild(el('div', 'pick-main', String(pk.number)));
+            if (pk.reason) box.appendChild(el('div', 'jushoshiki-reason', String(pk.reason)));
+          });
         });
-      });
-      box.appendChild(el('p', 'bets-sum',
-        '合計 ' + plan.points + '点（' + (plan.points * 100).toLocaleString('ja-JP') + '円）'));
+        var unit = Number(p.unitYen) || 100;
+        box.appendChild(el('p', 'bets-sum',
+          '合計 ' + p.points + '点（' + (p.points * unit).toLocaleString('ja-JP') + '円）'));
+      }
+      var two = body.plans && body.plans.highPayout && Array.isArray(body.plans.highPayout.legs);
+      renderPlan(plan, two ? '本線版' : null);
+      if (two) renderPlan(body.plans.highPayout, '高配当版');
       app.appendChild(box);
     }).catch(function () {
       betShell('#/win5', '← WIN5', 'WIN5　買い目');
@@ -1022,30 +1031,51 @@
       var races = body && Array.isArray(body.races) ? body.races : [];
       betShell('#/triple', '← トリプル馬単', 'トリプル馬単　買い目');
       if (races.length !== 3) { app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし')); return; }
-      var points = 1;
       var box = el('section', 'bets');
-      var list = el('ul', 'bets-list');
-      races.forEach(function (race, i) {
-        var picks = Array.isArray(race.selected) ? race.selected : [];
-        points *= Math.max(1, picks.length);
-        var li = el('li', 'bets-row');
-        li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目（' + picks.length + '点）'));
-        var cells = el('span', 'bets-combos');
-        cells.appendChild(el('span', 'bets-leg', String(race.track || '') + String(race.raceNumber) + 'R'));
-        var groups = [], byAxis = {};
-        picks.forEach(function (x) {
-          var a = Number(x.firstNumber);
-          if (!byAxis[a]) { byAxis[a] = { axis: a, seconds: [] }; groups.push(byAxis[a]); }
-          byAxis[a].seconds.push(Number(x.secondNumber));
+      function renderLegs(legsPairs, label) {
+        if (label) box.appendChild(el('h3', 'bets-title', label));
+        var points = 1;
+        var list = el('ul', 'bets-list');
+        races.forEach(function (race, i) {
+          var picks = legsPairs[i] || [];
+          points *= Math.max(1, picks.length);
+          var li = el('li', 'bets-row');
+          li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目（' + picks.length + '点）'));
+          var cells = el('span', 'bets-combos');
+          cells.appendChild(el('span', 'bets-leg', String(race.track || '') + String(race.raceNumber) + 'R'));
+          var groups = [], byAxis = {};
+          picks.forEach(function (x) {
+            var a = Number(x.firstNumber);
+            if (!byAxis[a]) { byAxis[a] = { axis: a, seconds: [] }; groups.push(byAxis[a]); }
+            byAxis[a].seconds.push(Number(x.secondNumber));
+          });
+          groups.forEach(function (g) {
+            cells.appendChild(el('span', 'bets-combo', g.axis + '-' + g.seconds.join('.')));
+          });
+          li.appendChild(cells);
+          list.appendChild(li);
         });
-        groups.forEach(function (g) {
-          cells.appendChild(el('span', 'bets-combo', g.axis + '-' + g.seconds.join('.')));
-        });
-        li.appendChild(cells);
-        list.appendChild(li);
-      });
-      box.appendChild(list);
-      box.appendChild(el('p', 'bets-sum', '合計 ' + points + '点（' + (points * 100).toLocaleString('ja-JP') + '円）'));
+        box.appendChild(list);
+        return points;
+      }
+      var plans = body && body.plans ? body.plans : null;
+      if (plans && plans.honsen && Array.isArray(plans.honsen.legs)) {
+        var unit = Number(plans.honsen.unitYen) || 100;
+        var two = plans.highPayout && Array.isArray(plans.highPayout.legs);
+        var pts = renderLegs(plans.honsen.legs.map(function (leg) { return leg.pairs || []; }),
+          two ? '本線版' : null);
+        box.appendChild(el('p', 'bets-sum', '合計 ' + pts + '点（' + (pts * unit).toLocaleString('ja-JP') + '円）'));
+        if (two) {
+          var unit2 = Number(plans.highPayout.unitYen) || unit;
+          var pts2 = renderLegs(plans.highPayout.legs.map(function (leg) { return leg.pairs || []; }), '高配当版');
+          box.appendChild(el('p', 'bets-sum', '合計 ' + pts2 + '点（' + (pts2 * unit2).toLocaleString('ja-JP') + '円）'));
+        }
+      } else {
+        var points = renderLegs(races.map(function (race) {
+          return Array.isArray(race.selected) ? race.selected : [];
+        }), null);
+        box.appendChild(el('p', 'bets-sum', '合計 ' + points + '点（' + (points * 100).toLocaleString('ja-JP') + '円）'));
+      }
       app.appendChild(box);
     }).catch(function () {
       betShell('#/triple', '← トリプル馬単', 'トリプル馬単　買い目');

@@ -1,0 +1,381 @@
+"""Shared bet-plan logic for WIN5 and トリプル馬単 (2026-12-04 rework,
+user order: the engine's win probabilities lose to the market, so the
+plans are rebuilt on the market itself).
+
+Probability basis (user spec 2026-12-04):
+  * Each race's base probabilities are the win odds available at
+    generation time, turned into implied probabilities (1/odds) and
+    normalised to sum to 1 -- the bookmaker's takeout is removed by
+    the normalisation.  (In the backtest the packs carry the final
+    odds, so the same code prices the closing market there.)
+  * The engine's win probabilities are NOT blended in.  They are used
+    only through validated correction conditions (below).
+  * Exacta (馬単) probabilities use the discounted Harville form the
+    user specified:  P(a first, b second) = p_a * p_b^0.75 / S_a,
+    where S_a = sum of p^0.75 over every runner except a.
+
+Corrections (user spec, updated 2026-12-04): the engine is used
+only for conditions where its misreading of the odds has been
+verified.  Information everyone can see and the market has long
+priced in (prize money, class moves, last-race finishes, jockey
+changes) is NEVER a correction -- verification showed real/expected
+~= 1.0 there.  Two candidates exist and both are still being
+tracked, NOT passed:
+
+  A. Late money (人気が2つ以上上昇した馬): verified real/expected
+     x1.19.
+  B. Layoff >= 60 days with body weight up >= 10 kg: verified
+     real/expected x1.55.
+
+Neither is applied today: the plans are odds-only.  Judgment is
+2026-12-20; a candidate that passes is enabled in
+CORRECTION_REGISTRY below and then applied at HALF its verified
+factor (1 + (factor - 1) / 2), per the user's rule.  Until a
+candidate is explicitly enabled there, apply_* functions return
+the base probabilities unchanged.
+
+Allocation (user spec):
+  * Greedy by marginal gain: starting from one pick per leg, the
+    next pick always goes to the leg where (hit-probability gain /
+    point gain) is largest.  Points are the product of the per-leg
+    pick counts; adding a pick to a leg of k picks multiplies the
+    total by (k+1)/k.
+  * Per-leg picks are capped at MAX_PER_LEG (6).  The plan total is
+    hard-capped: WIN5 50 points at 100 yen (5,000 yen), triple 100
+    points at 50 yen (5,000 yen).  build_*_plans raises ValueError
+    if a finished plan ever exceeds its cap -- an over-cap plan is
+    never published.
+
+Two versions per product (user spec):
+  * "honsen" (本線版): the greedy plan on the base probabilities.
+  * "highPayout" (高配当版): the same allocation after removing the
+    firmest piece of every leg -- for WIN5 each leg's market
+    favourite, for the triple each leg's most likely exacta pair --
+    so no all-favourite combination remains.
+
+The naive baseline used by the nightly report ("オッズ上位を同じ
+点数で買った場合") is plain_allocation(): top picks by market
+probability, counts widened thinnest-leg-first (the pre-2026-12-04
+triple rule) up to the same total points.
+"""
+from __future__ import annotations
+
+import json
+import os
+
+WIN5_CAP_POINTS = 50
+WIN5_UNIT_YEN = 100
+TRIPLE_CAP_POINTS = 100
+TRIPLE_UNIT_YEN = 50
+BUDGET_YEN = 5000
+MAX_PER_LEG = 6
+
+LATE_MONEY_RATIO = 1.25   # implied probability must rise >= 25%
+
+# Correction registry (2026-12-04, user order): candidates under
+# tracking.  "enabled" stays False until the 2026-12-20 judgment
+# passes the candidate; the applied factor is then half the
+# verified one (see applied_factor).  Do not enable by hand ahead
+# of the judgment.
+CORRECTION_REGISTRY = {
+    "late_money": {"verified_factor": 1.19, "enabled": False,
+                   "judgment": "2026-12-20"},
+    "layoff_weight": {"verified_factor": 1.55, "enabled": False,
+                      "judgment": "2026-12-20"},
+}
+
+
+def applied_factor(name: str):
+    """The factor a correction applies with, or None when the
+    correction is not enabled: half the verified factor's lift
+    (user rule for passed candidates)."""
+    entry = CORRECTION_REGISTRY.get(name) or {}
+    if not entry.get("enabled"):
+        return None
+    return 1.0 + (float(entry["verified_factor"]) - 1.0) / 2.0
+
+
+def market_probabilities(win_odds: dict) -> dict:
+    """Normalised implied probabilities from win odds.
+
+    win_odds: {horse_number: odds}.  Runners without a usable odd
+    (> 1.0) are dropped.  Returns {} when nothing is usable."""
+    inv = {}
+    for number, odds in (win_odds or {}).items():
+        try:
+            o = float(odds)
+        except (TypeError, ValueError):
+            continue
+        if o > 1.0:
+            inv[int(number)] = 1.0 / o
+    total = sum(inv.values())
+    if total <= 0:
+        return {}
+    return {n: v / total for n, v in inv.items()}
+
+
+def exacta_pairs(probs: dict) -> list:
+    """All (probability, first, second) exacta pairs, best first.
+
+    P(a, b) = p_a * p_b^0.75 / sum_{c != a} p_c^0.75  (user spec)."""
+    out = []
+    for a, pa in probs.items():
+        if pa <= 0:
+            continue
+        s = sum(pb ** 0.75 for c, pb in probs.items() if c != a)
+        if s <= 0:
+            continue
+        for b, pb in probs.items():
+            if b == a or pb <= 0:
+                continue
+            out.append((pa * pb ** 0.75 / s, a, b))
+    out.sort(key=lambda x: (-x[0], x[1], x[2]))
+    return out
+
+
+def late_money_movements(ref_odds: dict, now_odds: dict) -> dict:
+    """Runners whose implied probability rose >= LATE_MONEY_RATIO
+    between the reference snapshot and now.  Returns
+    {number: ratio} for the boosted runners only."""
+    ref = market_probabilities(ref_odds)
+    now = market_probabilities(now_odds)
+    out = {}
+    for n, p_now in now.items():
+        p_ref = ref.get(n)
+        if p_ref and p_ref > 0 and p_now / p_ref >= LATE_MONEY_RATIO:
+            out[n] = p_now / p_ref
+    return out
+
+
+def apply_late_money_boost(probs: dict, movements: dict) -> tuple:
+    """Boost the moved runners and renormalise.  Returns
+    (new_probs, [numbers boosted]).  The correction is NOT enabled
+    (see CORRECTION_REGISTRY): until the 2026-12-20 judgment passes
+    it, this returns the base probabilities unchanged."""
+    factor = applied_factor("late_money")
+    if factor is None or not movements:
+        return dict(probs), []
+    boosted = [n for n in movements if n in probs]
+    if not boosted:
+        return dict(probs), []
+    out = {n: p * (factor if n in boosted else 1.0)
+           for n, p in probs.items()}
+    total = sum(out.values())
+    if total <= 0:
+        return dict(probs), []
+    return {n: p / total for n, p in out.items()}, boosted
+
+
+def load_movements(root: str, date: str, race_id: str, now_odds: dict) -> dict:
+    """Movement data for one race from the research odds-band
+    capture (rewrite/data/research/odds_bands/<date>.jsonl): the
+    earliest snapshot of the race is the reference, the pack odds
+    are 'now'.  Returns {} when no snapshot exists (the normal case
+    at morning generation time) -- the correction then stays off."""
+    path = os.path.join(root, "rewrite", "data", "research",
+                        "odds_bands", f"{date}.jsonl")
+    try:
+        lines = open(path, encoding="utf-8").read().splitlines()
+    except OSError:
+        return {}
+    ref = None
+    for line in lines:
+        try:
+            row = json.loads(line)
+        except ValueError:
+            continue
+        if row.get("race") == race_id and isinstance(row.get("win"), dict):
+            ref = {int(k): v for k, v in row["win"].items()}
+            break
+    if not ref:
+        return {}
+    return late_money_movements(ref, now_odds)
+
+
+def _prefix_sums(pool: list) -> list:
+    out, s = [], 0.0
+    for p in pool:
+        s += p
+        out.append(s)
+    return out
+
+
+def greedy_counts(pools: list, cap: int, max_per_leg: int = MAX_PER_LEG) -> list:
+    """Per-leg pick counts by marginal (hit gain / point gain).
+
+    pools: per-leg item probabilities, best first.  Every leg starts
+    at one pick; the next pick goes to the leg with the largest
+    (hit-probability gain / point gain); ties go to the larger hit
+    gain, then the earlier leg.  Never exceeds cap points."""
+    legs = [list(p) for p in pools]
+    counts = [1 if p else 0 for p in legs]
+    if any(c == 0 for c in counts):
+        return counts
+    pref = [_prefix_sums(p) for p in legs]
+
+    def points(cs):
+        t = 1
+        for c in cs:
+            t *= max(1, c)
+        return t
+
+    def hit(cs):
+        h = 1.0
+        for i, c in enumerate(cs):
+            h *= pref[i][c - 1] if c else 0.0
+        return h
+
+    while True:
+        cur_points, cur_hit = points(counts), hit(counts)
+        best = None
+        best_key = None
+        for i, pool in enumerate(legs):
+            k = counts[i]
+            if k >= min(max_per_leg, len(pool)):
+                continue
+            trial = counts[:]
+            trial[i] += 1
+            new_points = points(trial)
+            if new_points > cap:
+                continue
+            d_points = new_points - cur_points
+            d_hit = hit(trial) - cur_hit
+            if d_points <= 0 or d_hit <= 0:
+                continue
+            key = (d_hit / d_points, d_hit, -i)
+            if best_key is None or key > best_key:
+                best_key, best = key, i
+        if best is None:
+            return counts
+        counts[best] += 1
+
+
+def plain_counts(pools: list, target_points: int,
+                 max_per_leg: int = MAX_PER_LEG) -> list:
+    """The naive baseline allocation: counts widened thinnest-leg
+    first (ties: the leg whose next item is most likely) until the
+    total reaches target_points (never above it)."""
+    counts = [1 if p else 0 for p in pools]
+    if any(c == 0 for c in counts):
+        return counts
+
+    def points(cs):
+        t = 1
+        for c in cs:
+            t *= max(1, c)
+        return t
+
+    while points(counts) < target_points:
+        best = None
+        best_key = None
+        for i, pool in enumerate(pools):
+            if counts[i] >= min(max_per_leg, len(pool)):
+                continue
+            trial = counts[:]
+            trial[i] += 1
+            if points(trial) > target_points:
+                continue
+            key = (counts[i], -pool[counts[i]], i)
+            if best_key is None or key < best_key:
+                best_key, best = key, i
+        if best is None:
+            break
+        counts[best] += 1
+    return counts
+
+
+def plan_totals(counts: list, unit_yen: int) -> tuple:
+    points = 1
+    for c in counts:
+        points *= max(1, c)
+    return points, points * unit_yen
+
+
+def hit_probability(pools: list, counts: list) -> float:
+    h = 1.0
+    for pool, c in zip(pools, counts):
+        if not c:
+            return 0.0
+        h *= sum(pool[:c])
+    return h
+
+
+def build_win5_plans(leg_probs: list, movements: list = None) -> dict:
+    """leg_probs: per-leg {number: base probability}.  movements:
+    per-leg movement dicts (optional).  Returns
+    {"honsen": plan, "highPayout": plan}; a plan is
+    {"counts": [...], "points": n, "amount": yen,
+     "hitProbability": p, "corrected": [numbers]}."""
+    plans = {}
+    corrected_all = []
+    probs = []
+    for i, leg in enumerate(leg_probs):
+        mv = (movements or [{}] * len(leg_probs))[i]
+        adj, boosted = apply_late_money_boost(leg, mv)
+        probs.append(adj)
+        corrected_all.extend(boosted)
+    pools = [sorted(p.values(), reverse=True) for p in probs]
+    counts = greedy_counts(pools, WIN5_CAP_POINTS)
+    points, amount = plan_totals(counts, WIN5_UNIT_YEN)
+    if points > WIN5_CAP_POINTS or amount > BUDGET_YEN:
+        raise ValueError(f"WIN5 plan over cap: {points} points")
+    plans["honsen"] = {
+        "counts": counts, "points": points, "amount": amount,
+        "unitYen": WIN5_UNIT_YEN,
+        "hitProbability": hit_probability(pools, counts),
+        "corrected": sorted(set(corrected_all)),
+    }
+    # 高配当版: drop each leg's market favourite, then re-allocate.
+    pools_hp = []
+    for p in probs:
+        rest = sorted(p.values(), reverse=True)[1:]
+        pools_hp.append(rest)
+    if all(pools_hp):
+        counts_hp = greedy_counts(pools_hp, WIN5_CAP_POINTS)
+        points_hp, amount_hp = plan_totals(counts_hp, WIN5_UNIT_YEN)
+        if points_hp > WIN5_CAP_POINTS or amount_hp > BUDGET_YEN:
+            raise ValueError(f"WIN5 highPayout plan over cap: {points_hp}")
+        plans["highPayout"] = {
+            "counts": counts_hp, "points": points_hp, "amount": amount_hp,
+            "unitYen": WIN5_UNIT_YEN,
+            "hitProbability": hit_probability(pools_hp, counts_hp),
+            "corrected": sorted(set(corrected_all)),
+        }
+    return plans
+
+
+def build_triple_plans(leg_probs: list, movements: list = None) -> dict:
+    """leg_probs: per-leg {number: base probability} for the three
+    races.  Plans carry per-leg pair counts; the pair lists
+    themselves are exacta_pairs() of the (corrected) probabilities."""
+    plans = {}
+    corrected_all = []
+    pair_lists = []
+    for i, leg in enumerate(leg_probs):
+        mv = (movements or [{}] * len(leg_probs))[i]
+        adj, boosted = apply_late_money_boost(leg, mv)
+        corrected_all.extend(boosted)
+        pair_lists.append([p for p, _, _ in exacta_pairs(adj)])
+    counts = greedy_counts(pair_lists, TRIPLE_CAP_POINTS)
+    points, amount = plan_totals(counts, TRIPLE_UNIT_YEN)
+    if points > TRIPLE_CAP_POINTS or amount > BUDGET_YEN:
+        raise ValueError(f"triple plan over cap: {points} points")
+    plans["honsen"] = {
+        "counts": counts, "points": points, "amount": amount,
+        "unitYen": TRIPLE_UNIT_YEN,
+        "hitProbability": hit_probability(pair_lists, counts),
+        "corrected": sorted(set(corrected_all)),
+    }
+    pools_hp = [pl[1:] for pl in pair_lists]
+    if all(pools_hp):
+        counts_hp = greedy_counts(pools_hp, TRIPLE_CAP_POINTS)
+        points_hp, amount_hp = plan_totals(counts_hp, TRIPLE_UNIT_YEN)
+        if points_hp > TRIPLE_CAP_POINTS or amount_hp > BUDGET_YEN:
+            raise ValueError(f"triple highPayout plan over cap: {points_hp}")
+        plans["highPayout"] = {
+            "counts": counts_hp, "points": points_hp, "amount": amount_hp,
+            "unitYen": TRIPLE_UNIT_YEN,
+            "hitProbability": hit_probability(pools_hp, counts_hp),
+            "corrected": sorted(set(corrected_all)),
+        }
+    return plans
