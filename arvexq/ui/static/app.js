@@ -1095,7 +1095,27 @@
      pace pattern. The ゴール column (added 2026-12-04, user order:
      「展開予想で、ゴールはこうなる、みたいなんないの？」) is the
      projected finishing order under the chosen pattern, from the
-     engine's goal ratio in pace.py mirrored below. The 展開 tag shows the pattern probabilities and the
+     engine's goal ratio in pace.py mirrored below.
+     Follow-up (2026-12-04, user report: 「展開と印あってない」,
+     and the follow-up order to put the pace on the same base as
+     the marks): strength in this panel is now one thing only --
+     the race's issued win probabilities (unifiedForecast.diagnosis
+     -- the full-field vector the marks are dealt from; the market
+     vector on odds-based races). The historical finish ratio is
+     no longer blended in as a strength proxy at the straight or
+     the goal (it survives only inside the closing tendency, a
+     style trait). The goal is movement from the straight: the
+     closing tendency plays out scaled by the pattern, the issued
+     strength enters as a bounded drift toward the
+     strength-implied position, and the stage's total movement is
+     capped by the pattern's fluidity, so the order still comes
+     out of the formation flow: a closer cannot top a slow pattern
+     from the back, and a front runner that has already collapsed
+     by the last corner cannot reappear at the goal.
+     The table's rows are sorted by the selected pattern's goal
+     order (same day, user order), so the projected winner of the
+     pattern being viewed sits on top.
+     The 展開 tag shows the pattern probabilities and the
      most likely pattern's formation straight away: the user asked
      for exactly the expanded view without pressing a button first
      (2026-12-03 follow-up), so the 「各展開確率表示」 toggle is
@@ -1176,12 +1196,30 @@
       .sort(function (a, b) { var d = keyFn(profs[a]) - keyFn(profs[b]); return d || a - b; });
   }
 
+  /* Bounded pull toward the strength-implied position (pace.py
+     _drift). Zero when the pack carries no issued vector for the
+     runner: the pace then makes no strength claim of its own. */
+  function tkDrift(p, base, weight, cap) {
+    if (p.strength == null) return 0;
+    var d = weight * (p.strength - base);
+    if (d > cap) return cap;
+    if (d < -cap) return -cap;
+    return d;
+  }
+
   /* The engine's per-scenario final-straight ratio (pace.py
-     straight_ratio): the early stages do not move between
-     scenarios in the engine model, only the straight does. */
+     straight_ratio): the 4C position carried into the straight,
+     adjusted by the pattern's flow (a crowded front is punished
+     in a fast pattern, a lone front runner is let alone in a
+     slow one, proven closers begin their move), plus the first
+     bounded pull of the issued strength. The historical finish
+     ratio used to be blended in here as a strength proxy; it is
+     no longer one -- strength in this panel is the issued vector
+     only, and the finish ratio survives only inside the closing
+     tendency, a style trait. */
   function tkStraightRatio(p, scenario, frontCount, pressure) {
-    if (p.c4 == null || p.fin == null) return null;
-    var base = 0.6 * p.c4 + 0.4 * p.fin;
+    if (p.c4 == null) return null;
+    var base = p.c4;
     var isFront = p.start != null && p.start <= TK_FRONT_RATIO;
     var closing = p.closing || 0;
     if (scenario === 'fast') {
@@ -1191,29 +1229,61 @@
       if (isFront && frontCount <= 1) base -= 0.06;
       if (closing > 0.05) base += 0.05;
     }
-    return base;
+    return base + tkDrift(p, base, 0.25, 0.06);
+  }
+
+  /* Strength-implied position ratios from the race's issued win
+     probabilities (unifiedForecast.diagnosis -- the full-field
+     vector the marks are dealt from), under the Plackett-Luce
+     reading: E[rank] = 1 + sum_j p_j / (p_i + p_j), in the same
+     position/field units as the style ratios. Runners missing
+     from the vector get no entry: no strength is invented for
+     them. Mirrors strength_ratios in pace.py. */
+  function tkStrengthRatios(detail) {
+    var diag = ((detail.unifiedForecast || {}).diagnosis) || [];
+    var probs = {};
+    diag.forEach(function (d) {
+      if (d && typeof d.winProbability === 'number' && d.winProbability >= 0)
+        probs[Number(d.horseNumber)] = d.winProbability;
+    });
+    var nums = Object.keys(probs).map(Number);
+    var out = {};
+    if (nums.length < 2) return out;
+    nums.forEach(function (n) {
+      var e = 1;
+      nums.forEach(function (m) {
+        if (m === n) return;
+        var den = probs[n] + probs[m];
+        e += den > 0 ? probs[m] / den : 0.5;
+      });
+      out[n] = e / nums.length;
+    });
+    return out;
   }
 
   /* The engine's per-scenario goal ratio (pace.py goal_ratio):
-     the projected position at the finish. The historical finish
-     ratio outweighs the 4C position and the scenario adjustments
-     are stronger than the straight's, so a fast pattern drops the
-     front further back and brings proven closers forward, while
-     a slow pattern lets a lone front runner hold on. */
+     the projected position at the finish, reached as movement
+     from the straight. The closing tendency plays out, scaled by
+     the pattern (a fast pattern gives closers more to run at, a
+     slow pattern leaves them out of reach), and the runner's
+     issued strength enters as a bounded drift toward its
+     strength-implied position: a stronger runner holds or
+     improves over the last stage, a weaker one slips. The
+     stage's total movement is then capped by the pattern's
+     fluidity (fast reshuffles most, slow least), so no runner
+     arrives at the goal without the formation positions to be
+     there. */
   function tkGoalRatio(p, scenario, frontCount, pressure) {
-    if (p.c4 == null || p.fin == null) return null;
-    var base = 0.35 * p.c4 + 0.65 * p.fin;
-    var isFront = p.start != null && p.start <= TK_FRONT_RATIO;
+    var base = tkStraightRatio(p, scenario, frontCount, pressure);
+    if (base == null) return null;
     var closing = p.closing || 0;
-    if (scenario === 'fast') {
-      if (isFront) base += 0.16 * pressure * 2;
-      if (closing > 0.05) base -= 0.13;
-      else if (closing < -0.05) base += 0.06;
-    } else if (scenario === 'slow') {
-      if (isFront && frontCount <= 1) base -= 0.10;
-      if (closing > 0.05) base += 0.09;
-    }
-    return base;
+    var factor = scenario === 'fast' ? 1.25 : scenario === 'slow' ? 0.55 : 1.0;
+    var delta = -0.6 * closing * factor + tkDrift(p, base, 0.35, 0.10);
+    var caps = scenario === 'fast' ? [0.20, 0.15]
+      : scenario === 'slow' ? [0.09, 0.08] : [0.15, 0.12];
+    if (delta < -caps[0]) delta = -caps[0];
+    else if (delta > caps[1]) delta = caps[1];
+    return base + delta;
   }
 
   function tkModel(detail) {
@@ -1223,6 +1293,12 @@
       if (!h || h.scratched) return;
       profs[Number(h.horseNumber)] = tkProfile(h);
       names[Number(h.horseNumber)] = h.name || '';
+    });
+    /* Issued strength per runner, consumed only by the goal
+       stage's bounded drift (tkGoalRatio). */
+    var strengths = tkStrengthRatios(detail);
+    Object.keys(profs).forEach(function (n) {
+      profs[n].strength = strengths[n] != null ? strengths[n] : null;
     });
     var known = Object.keys(profs).map(Number).filter(function (n) { return profs[n].start != null; });
     var front = known.filter(function (n) { return profs[n].start <= TK_FRONT_RATIO; });
@@ -1308,7 +1384,17 @@
     thead.appendChild(htr);
     table.appendChild(thead);
     var tbody = el('tbody');
+    /* Rows follow the selected pattern's goal order (2026-12-04,
+       user order): the pattern's projected winner on top, the
+       rest in goal order; switching the pattern re-sorts the
+       table. Runners the goal stage cannot place (no last-corner
+       or finish evidence) keep their start order after the
+       placed ones, and the no-evidence rows stay at the bottom. */
+    var rowOrder = ord.goal.slice();
     ord.start.forEach(function (n) {
+      if (rowOrder.indexOf(n) === -1) rowOrder.push(n);
+    });
+    rowOrder.forEach(function (n) {
       var tr = el('tr');
       tr.appendChild(el('td', 'tk-no', String(n)));
       tr.appendChild(el('td', 'tk-style', model.styles[n]));
