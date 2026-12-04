@@ -124,7 +124,18 @@ runner is issued on the market-implied vector instead: the
 ranking is the win-odds order, the materials model only
 reorders runners inside a narrow odds band, and the
 publication is stamped preparedMeta.rewritePublish.oddsMarks
-(see _market_marks_rebuild). A race without a complete real
+(see _market_marks_rebuild). The stamp also preserves the
+materials-only vector the stage replaced
+(oddsMarks.engineProbabilities: every runner's win and top-3
+probability exactly as the lane issued them), so the bet-plan
+comparison that justified the stage — run on only 89 races
+(2026-12-02..04, NAR) before it went live — keeps accumulating
+evidence: the nightly odds-marks shadow
+(scripts/arvexq_odds_marks_shadow.py) rebuilds the plan the
+engine vector would have issued and scores both plans against
+the settled payouts, in rewrite/data/odds_marks_shadow/.
+Recording only: the preserved vector never feeds back into
+marks, tickets or the plan of any publication. A race without a complete real
 market keeps the materials-only vector exactly as before —
 the market never moves a partial field. The debut lane
 already stands on the market and is untouched by the stage. A NAR or
@@ -2552,7 +2563,19 @@ def _market_marks_rebuild(forecast, old: dict, race_date: str):
             "bandRatio": ODDS_MARKS_BAND_RATIO,
             "oddsSource": old.get("oddsSource"),
             "oddsUpdatedAt": old.get("oddsUpdatedAt"),
-            "runners": len(order)}
+            "runners": len(order),
+            # The materials-only vector this stage replaces,
+            # preserved verbatim (same rounding as the issued
+            # win/top3 dicts in build_publish_detail) so the
+            # nightly odds-marks shadow can rebuild the plan the
+            # engine would have issued and score it against the
+            # issued plan. Recording only — nothing downstream
+            # reads this back into a publication.
+            "engineProbabilities": [
+                {"horseNumber": r.number,
+                 "winProbability": round(r.p_win or 0.0, 6),
+                 "top3Probability": round(r.p_top3 or 0.0, 6)}
+                for r in sorted(runners, key=lambda r: r.number)]}
     return new_forecast, info
 
 
@@ -3500,7 +3523,10 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
         # market the vector stood on — source and update time
         # exactly as the payload carried them — so a reader can
         # tell a market-based publication from a materials-only
-        # one without re-deriving anything.
+        # one without re-deriving anything. It also preserves
+        # the materials-only vector the stage replaced
+        # (engineProbabilities), the nightly odds-marks
+        # shadow's counterfactual input; recording only.
         meta["rewritePublish"]["oddsMarks"] = {
             "version": odds_marks_info.get("version"),
             "applied": True,
@@ -3508,7 +3534,9 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
             "bandRatio": odds_marks_info.get("bandRatio"),
             "oddsSource": odds_marks_info.get("oddsSource"),
             "oddsUpdatedAt": odds_marks_info.get("oddsUpdatedAt"),
-            "runners": odds_marks_info.get("runners")}
+            "runners": odds_marks_info.get("runners"),
+            "engineProbabilities": odds_marks_info.get(
+                "engineProbabilities")}
     if segment == "nar":
         # Ticket pool4-axis2 (NAR only, 2026-11-12): this
         # publication's trifecta was built with the P4A2 formation
