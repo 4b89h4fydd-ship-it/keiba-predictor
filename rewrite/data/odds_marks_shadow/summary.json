@@ -1,0 +1,27 @@
+{
+ "version": "odds-marks-shadow-v1",
+ "cutoverDate": "2026-12-05",
+ "updatedAt": "2026-12-04T16:00:05.144499+09:00",
+ "races": 0,
+ "dates": [],
+ "issued": {
+  "cost": 0,
+  "return": 0,
+  "roi": null,
+  "byKind": {}
+ },
+ "counterfactual": {
+  "cost": 0,
+  "return": 0,
+  "roi": null,
+  "byKind": {}
+ },
+ "top1Winner": {
+  "issued": 0,
+  "engine": 0
+ },
+ "top3WinnerContainment": {
+  "issued": 0,
+  "engine": 0
+ }
+}

@@ -1,0 +1,60 @@
+name: arvexq-odds-marks-shadow
+
+# Odds-marks shadow ledger (2026-12-05, user order). Every night,
+# after the day's results are in, scripts/arvexq_odds_marks_shadow.py
+# takes each settled race published on the market-implied vector
+# (the odds-marks stage, applied stamp in the pack), rebuilds the
+# plan the preserved engine vector would have issued, and scores
+# both plans against the settled payouts. Appends
+# rewrite/data/odds_marks_shadow/rows.jsonl and rebuilds
+# summary.json, so the bet-plan comparison behind the odds-marks
+# decision (89 races at adoption) keeps accumulating live
+# evidence. Shadow only: production marks, probabilities, packs
+# and plans are never touched, and a failure here fails only
+# this workflow.
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 01:12 JST, after result ingest and the ensemble shadow (00:32).
+    - cron: "12 16 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-odds-marks-shadow
+  cancel-in-progress: false
+
+jobs:
+  shadow:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Update odds-marks shadow ledger and commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git checkout -q -B odds-marks-shadow origin/main
+            python scripts/arvexq_odds_marks_shadow.py
+            git add rewrite/data/odds_marks_shadow
+            if git diff --cached --quiet; then
+              echo "ODDS_MARKS_SHADOW_UNCHANGED"
+              exit 0
+            fi
+            git commit -q -m "data: odds-marks shadow ledger"
+            if git push -q origin HEAD:main; then
+              echo "ODDS_MARKS_SHADOW_PUBLISHED"
+              exit 0
+            fi
+            echo "::warning::push race (attempt $attempt); retrying on latest main"
+            sleep $((attempt * 5))
+          done
+          echo "::error::odds-marks shadow ledger could not be pushed"
+          exit 1

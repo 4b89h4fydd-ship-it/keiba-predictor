@@ -14,7 +14,10 @@ tests pin, on synthetic forecasts:
 * forecast (predicted) odds never qualify a race,
 * a partial market never qualifies a race (the materials
   vector is kept),
-* the stamp info records the market source and update time.
+* the stamp info records the market source and update time,
+* the replaced materials vector is preserved in the stamp
+  info (engineProbabilities) for the nightly odds-marks
+  shadow's counterfactual plan.
 """
 from __future__ import annotations
 
@@ -106,6 +109,25 @@ class OddsMarksStageTests(unittest.TestCase):
             fc, _old({1: 30.0, 2: 2.0, 3: 2.2, 4: 25.0, 5: 6.0}),
             "2026-12-05")
         self.assertIsNone(out)
+
+    def test_engine_probabilities_preserved_in_info(self):
+        # The stamp must carry the materials-only vector the
+        # stage replaced, verbatim per runner, so the nightly
+        # odds-marks shadow can rebuild the plan the engine
+        # would have issued (its counterfactual input).
+        probs = {1: 0.30, 2: 0.10, 3: 0.25, 4: 0.05, 5: 0.20, 6: 0.10}
+        fc = _forecast(probs)
+        _, info = _market_marks_rebuild(
+            fc, _old({1: 8.0, 2: 2.0, 3: 3.5, 4: 20.0, 5: 5.0, 6: 12.0}),
+            "2026-12-05")
+        eng = {e["horseNumber"]: e
+               for e in info["engineProbabilities"]}
+        self.assertEqual(sorted(eng), sorted(probs))
+        for n, p in probs.items():
+            self.assertAlmostEqual(eng[n]["winProbability"], p,
+                                   places=6)
+            self.assertAlmostEqual(eng[n]["top3Probability"], p,
+                                   places=6)
 
 
 if __name__ == "__main__":
