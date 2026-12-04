@@ -112,7 +112,22 @@ exceptions that moved races between its stages (lane / blend
 fresh-blend upgrades). What issues a probability now is
 exactly: the materials-only lanes (oddsfree-nar-v2 /
 oddsfree-jra-v2, over the ability scaffolding), the debut
-lane for all-first-starter races, and nothing else. A NAR or
+lane for all-first-starter races, and nothing else.
+
+Odds-marks stage (2026-12-05, user order): the 2026-12-04
+verification of the 2026-12-02..04 publications measured the
+materials-only marks trailing the morning market (◎ win rate
+39.3% for the issued marks vs 47.6% for the win-odds order on
+the 84 fully covered races), so from the 2026-12-05 issuance a
+race whose payload carries a real win odd for every active
+runner is issued on the market-implied vector instead: the
+ranking is the win-odds order, the materials model only
+reorders runners inside a narrow odds band, and the
+publication is stamped preparedMeta.rewritePublish.oddsMarks
+(see _market_marks_rebuild). A race without a complete real
+market keeps the materials-only vector exactly as before —
+the market never moves a partial field. The debut lane
+already stands on the market and is untouched by the stage. A NAR or
 JRA flat race the materials lane does not apply to is not
 published (the no-fallback rule above), and a jumps race is
 not published either — the exclusion that used to be a
@@ -351,6 +366,20 @@ ODDSFREE_NAR_CUTOVER_DATE = "2026-11-30"
 # scripts/arvexq_oddsfree_jra_build.py). Debut races keep their
 # dedicated lane and jumps races stay excluded, as before.
 ODDSFREE_JRA_CUTOVER_DATE = "2026-11-30"
+# Odds-marks stage (2026-12-05, user order — see the module
+# docstring): on the full-build path, a NAR or JRA flat race
+# dated on/after the cutover whose payload carries a real win
+# odd (never a forecast odd) for every active runner is issued
+# on the market-implied vector: win-odds order as the ranking,
+# with the materials model's own order deciding only inside a
+# band whose far edge is within ODDS_MARKS_BAND_RATIO of the
+# band's shortest odds. The market's probability mass is kept
+# exactly; only its assignment inside a band follows the
+# hybrid order. A race without a complete real market is
+# issued on the materials-only vector, unchanged.
+ODDS_MARKS_VERSION = "odds-marks-v1"
+ODDS_MARKS_CUTOVER_DATE = "2026-12-05"
+ODDS_MARKS_BAND_RATIO = 1.15
 
 
 def _oddsfree_coverage_text(coverage) -> str:
@@ -2320,6 +2349,96 @@ def _build_mass_feature_archive(old: dict):
                       "error": f"{type(exc).__name__}: {exc}"}
 
 
+def _market_marks_rebuild(forecast, old: dict, race_date: str):
+    """Odds-marks stage: rebuild the forecast on the market vector.
+
+    Returns (new_forecast, info) when the payload's own card rows
+    carry a real win odd (> 1.0, never a row flagged oddsForecast)
+    for every runner of the materials-lane forecast; otherwise
+    None and the caller keeps the materials-only forecast. The
+    ranking is the win-odds order; inside a band whose far edge
+    is within ODDS_MARKS_BAND_RATIO of the band's shortest odds,
+    the materials model's win probabilities decide the order.
+    The market's probability mass is kept exactly — the sorted
+    market probabilities are assigned along the hybrid order —
+    so the issued marginals stay the market's, and marks,
+    tickets and the bet plan below all derive from this one
+    vector, exactly as they derive from the materials vector
+    when the stage does not apply.
+    """
+    from rewrite.analysis.forecast import (
+        RaceForecast as _MmRaceForecast,
+        RunnerForecast as _MmRunnerForecast,
+        _assign_marks as _mm_assign_marks)
+    from rewrite.safety.probability import (
+        distribution as _mm_distribution,
+        marginals as _mm_marginals)
+    odds: dict[int, float] = {}
+    for h in old.get("horses") or []:
+        if not isinstance(h, dict) or _is_inactive(h):
+            continue
+        num = h.get("horseNumber")
+        val = h.get("winOdds")
+        if not isinstance(num, int) or isinstance(num, bool):
+            continue
+        if h.get("oddsForecast"):
+            continue
+        if isinstance(val, (int, float)) and not isinstance(val, bool) \
+                and float(val) > 1.0:
+            odds[num] = float(val)
+    runners = list(forecast.runners)
+    if len(runners) < 3 or len(odds) < 3:
+        return None
+    if any(r.number not in odds for r in runners):
+        return None
+    inv = {n: 1.0 / odds[n] for n in (r.number for r in runners)}
+    total = sum(inv.values())
+    if total <= 0:
+        return None
+    market = {n: v / total for n, v in inv.items()}
+    engine = {r.number: (r.p_win or 0.0) for r in runners}
+    by_odds = sorted(market, key=lambda n: (odds[n], n))
+    order: list[int] = []
+    i = 0
+    while i < len(by_odds):
+        j = i
+        while j + 1 < len(by_odds) and \
+                odds[by_odds[j + 1]] / odds[by_odds[i]] \
+                <= ODDS_MARKS_BAND_RATIO:
+            j += 1
+        band = by_odds[i:j + 1]
+        band.sort(key=lambda n: (-engine.get(n, 0.0), odds[n], n))
+        order.extend(band)
+        i = j + 1
+    mass = sorted(market.values(), reverse=True)
+    strength = {n: mass[k] for k, n in enumerate(order)}
+    pl = _mm_marginals(_mm_distribution(
+        dict(strength), discount=_place_discount(race_date)))
+    marks = _mm_assign_marks(order, pl)
+    new_forecast = _MmRaceForecast(
+        forecast.race_id, forecast.beta, forecast.probability_status,
+        tuple(
+            _MmRunnerForecast(
+                number=r.number, name=r.name,
+                ability_score=r.ability_score,
+                strength=round(strength[r.number], 6),
+                pace_adjustment=r.pace_adjustment,
+                pace_reasons=r.pace_reasons,
+                p_win=round(pl[r.number][0], 4),
+                p_top2=round(pl[r.number][1], 4),
+                p_top3=round(pl[r.number][2], 4),
+                mark=marks.get(r.number, ""),
+                status=r.status)
+            for r in runners),
+        "ok")
+    info = {"applied": True, "version": ODDS_MARKS_VERSION,
+            "bandRatio": ODDS_MARKS_BAND_RATIO,
+            "oddsSource": old.get("oddsSource"),
+            "oddsUpdatedAt": old.get("oddsUpdatedAt"),
+            "runners": len(order)}
+    return new_forecast, info
+
+
 def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                          day_races: list | None = None):
     """Return (new_detail, receipt) or (None, reason) when not publishable.
@@ -2812,6 +2931,21 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                       f"odds-free rebuild did not land the "
                       f"materials-only lane; keeping the frozen "
                       f"forecast")
+    # Odds-marks stage (2026-12-05, user order — see the module
+    # docstring and _market_marks_rebuild): on the full-build
+    # path only (surgical upgrades returned earlier keep the
+    # stored vector, as they always have), a race with a
+    # complete real market is re-based on the market-implied
+    # vector before tickets, the master shadow and the payload
+    # are built, so every part of the publication derives from
+    # the same ranking. A race without a complete real market
+    # keeps the materials-only vector.
+    odds_marks_info: dict = {"applied": False}
+    if segment in ("nar", "jra_flat") \
+            and race_date >= ODDS_MARKS_CUTOVER_DATE:
+        _mm = _market_marks_rebuild(forecast, old, race_date)
+        if _mm is not None:
+            forecast, odds_marks_info = _mm
     # Trifecta R24 (adopted 2026-11-08 by user order after the
     # screen on the graded 194 production races: B ROI 0.7230 ->
     # R24 0.9055): formation B's mark-order skeleton with the win
@@ -3207,6 +3341,23 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 _ofj_stamp["trainFingerprint"] = \
                     oddsfree_jra_info["train_fingerprint"]
         meta["rewritePublish"]["oddsfreeJra"] = _ofj_stamp
+    if odds_marks_info.get("applied"):
+        # Odds-marks stage (2026-12-05): this publication's
+        # probabilities ARE the market-implied vector (win-odds
+        # order; the materials model only reordered runners
+        # inside the stamped odds band). The stamp records the
+        # market the vector stood on — source and update time
+        # exactly as the payload carried them — so a reader can
+        # tell a market-based publication from a materials-only
+        # one without re-deriving anything.
+        meta["rewritePublish"]["oddsMarks"] = {
+            "version": odds_marks_info.get("version"),
+            "applied": True,
+            "base": "win-odds-market",
+            "bandRatio": odds_marks_info.get("bandRatio"),
+            "oddsSource": odds_marks_info.get("oddsSource"),
+            "oddsUpdatedAt": odds_marks_info.get("oddsUpdatedAt"),
+            "runners": odds_marks_info.get("runners")}
     if segment == "nar":
         # Ticket pool4-axis2 (NAR only, 2026-11-12): this
         # publication's trifecta was built with the P4A2 formation
