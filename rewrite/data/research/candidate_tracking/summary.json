@@ -1,0 +1,88 @@
+{
+ "version": "arvexq-candidate-tracking-v1",
+ "trackingStart": "2026-12-04",
+ "windows": {
+  "first": [
+   "2026-12-04",
+   "2026-12-11"
+  ],
+  "second": [
+   "2026-12-12",
+   "2026-12-20"
+  ]
+ },
+ "judgment": "pass = win/place ROI around or above 1.0 in BOTH windows (interim 2026-12-09, final 2026-12-20)",
+ "candidates": {
+  "A": {
+   "overall": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   },
+   "firstWindow": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   },
+   "secondWindow": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   }
+  },
+  "B": {
+   "overall": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   },
+   "firstWindow": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   },
+   "secondWindow": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   }
+  }
+ },
+ "coverage": {
+  "2026-12-04": {
+   "kind": "coverage",
+   "date": "2026-12-04",
+   "racesTotal": 36,
+   "racesWithResult": 0,
+   "racesWithBaseline": 0,
+   "qualifiersA": 0,
+   "qualifiersB": 0,
+   "generatedAt": "2026-12-04T10:59:24.564956+09:00"
+  }
+ },
+ "updatedAt": "2026-12-04T10:59:26.221511+09:00"
+}
