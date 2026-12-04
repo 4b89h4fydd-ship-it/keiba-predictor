@@ -12,11 +12,16 @@ on:
         description: "YYYY-MM-DD (default: today JST)"
         required: false
   schedule:
-    # 08:41 JST (before the 09:13 morning posts) / 09:41 / 11:41 / 13:41.
+    # 06:41 / 07:11 JST (before the morning posts) / 11:41 / 13:41 /
+    # 15:41 (last-resort insurance: on 2026-12-04 both early slots were
+    # dropped by the GitHub scheduler and the day's plan nearly missed
+    # its X post; the publisher's :56 catch-up runs pick up whichever
+    # slot produced the file).
     - cron: "41 21 * * *"
     - cron: "11 22 * * *"
     - cron: "41 2 * * *"
     - cron: "41 4 * * *"
+    - cron: "41 6 * * *"
 
 permissions:
   contents: write
@@ -69,3 +74,22 @@ jobs:
           done
           echo "::error::triple file could not be pushed"
           exit 1
+      - name: Verify the day's triple file exists
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+        run: |
+          DATE="${INPUT_DATE:-$(TZ=Asia/Tokyo date +%F)}"
+          python3 - "$DATE" <<'PY'
+          import importlib.util, os, sys
+          date = sys.argv[1]
+          spec = importlib.util.spec_from_file_location("arvexq_auto_triple", "scripts/arvexq_auto_triple.py")
+          mod = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(mod)
+          target = mod.targets(date)
+          path = os.path.join("arvexq/ui/static/api-static/triple-umantan", date + ".json")
+          present = os.path.exists(path)
+          print("TRIPLE_CHECK " + date + ": target=" + (target[0] if target else "none") + " file=" + ("present" if present else "absent"))
+          if target and not present:
+              print("::error::TRIPLE_MISSING " + date + ": " + target[0] + " has 3+ published races but " + path + " was not produced")
+              sys.exit(1)
+          PY
