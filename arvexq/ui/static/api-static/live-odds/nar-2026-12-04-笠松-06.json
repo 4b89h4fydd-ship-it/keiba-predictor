@@ -4,15 +4,15 @@
  "odds": [
   {
    "horse_no": 1,
-   "win_odds": 84.8,
-   "popularity": 8,
+   "win_odds": 107.2,
+   "popularity": 10,
    "scratched": false,
    "horse_status": "",
    "oddsSource": "NAR公式"
   },
   {
    "horse_no": 2,
-   "win_odds": 6,
+   "win_odds": 5.9,
    "popularity": 2,
    "scratched": false,
    "horse_status": "",
@@ -20,15 +20,15 @@
   },
   {
    "horse_no": 3,
-   "win_odds": 84.8,
-   "popularity": 8,
+   "win_odds": 80.4,
+   "popularity": 9,
    "scratched": false,
    "horse_status": "",
    "oddsSource": "NAR公式"
   },
   {
    "horse_no": 4,
-   "win_odds": 9.7,
+   "win_odds": 11.4,
    "popularity": 3,
    "scratched": false,
    "horse_status": "",
@@ -36,23 +36,23 @@
   },
   {
    "horse_no": 5,
-   "win_odds": 50.8,
-   "popularity": 7,
-   "scratched": false,
-   "horse_status": "",
-   "oddsSource": "NAR公式"
-  },
-  {
-   "horse_no": 6,
-   "win_odds": 84.8,
+   "win_odds": 64.3,
    "popularity": 8,
    "scratched": false,
    "horse_status": "",
    "oddsSource": "NAR公式"
   },
   {
+   "horse_no": 6,
+   "win_odds": 35.7,
+   "popularity": 5,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  },
+  {
    "horse_no": 7,
-   "win_odds": 28.2,
+   "win_odds": 22.9,
    "popularity": 4,
    "scratched": false,
    "horse_status": "",
@@ -68,24 +68,24 @@
   },
   {
    "horse_no": 9,
-   "win_odds": 42.4,
-   "popularity": 6,
+   "win_odds": 53.6,
+   "popularity": 7,
    "scratched": false,
    "horse_status": "",
    "oddsSource": "NAR公式"
   },
   {
    "horse_no": 10,
-   "win_odds": 36.3,
-   "popularity": 5,
+   "win_odds": 45.9,
+   "popularity": 6,
    "scratched": false,
    "horse_status": "",
    "oddsSource": "NAR公式"
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-04T03:01:35.631Z",
- "sourcePublishedAt": "2026-12-04T12:01:00+09:00",
+ "oddsUpdatedAt": "2026-12-04T03:16:51.929Z",
+ "sourcePublishedAt": "2026-12-04T12:16:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=23&k_raceDate=2026%2F12%2F04&k_raceNo=6"
 }
