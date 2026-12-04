@@ -123,3 +123,26 @@ keiba.go.jp（地方公式）にも馬具欄はない。そのため当面の行
 - `backfill/nar/`: 地方の学習用に整えた日次データ（現行エンジンの学習材料）
 - `market_rows.jsonl`: 過去オッズ（市場行）
 - `leaderboard.json` / `leaderboard.md`: 方式比較の記録
+
+## horse_news/ — 各馬最新情報の文章（2026-12-05開始予定）
+
+`horse_news/<YYYY-MM-DD>.jsonl`、1行 = 1頭 × 1バンド（中央のみ）。
+netkeiba の各馬コメントページ（race.sp.netkeiba.com/?pid=comment、
+Stable_Comment 表）を、発走30分前と10分前の窓で保存する。前日に保存
+される厩舎コメント（nk_forward の stable-comments）と違い、当日時点の
+文章を残すのが目的。予想には使わない。収集は
+`.github/workflows/arvexq-horse-news.yml`（土日 09:25 / 12:30 JST 開始、
+通過ごとにコミット）→ `scripts/arvexq_horse_news_capture.py`。
+
+- `band` / `targetMins`: 30 / 10、`minsToOff`: 取得時点の残り分
+- `race` / `netkeibaRaceId` / `track` / `raceNumber`
+- `horseNo` / `name` / `text`: コメント本文
+- コメント表が無いレース×バンドは `{"kind": "no-comments"}` 行で記録
+  （取りこぼしと区別するため）
+
+## candidate_tracking/ — 候補 A・B の日次追跡（2026-12-04開始）
+
+オッズの読み違え候補 A（直前に売れた馬）・B（休み明け60日+＆馬体重
++10kg+）の該当馬を毎日記録し、実勝÷期待と単勝・複勝回収率を貯める。
+判定は 12/9 途中経過・12/20 最終。詳細は
+`candidate_tracking/README.md` と `candidate_tracking/exploration-2026-12-04.md`。
