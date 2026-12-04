@@ -75,7 +75,7 @@ MAX_UI_TICKET_ITEMS = 5
 # Engine stage key -> production paceStages key.
 STAGE_KEYS = {
     "start": "start", "corner3": "turn3", "corner4": "turn4",
-    "straight": "straight",
+    "straight": "straight", "goal": "goal",
 }
 MARK_ORDER = ("◎", "○", "▲", "△", "☆", "注", "穴", "伏")
 
@@ -222,7 +222,7 @@ def _lane(runner: Optional[RunnerRecord], field_size: int) -> int:
 def _pace_stages(race: RaceRecord, pace: PaceForecast) -> list[dict]:
     by_number = {r.number: r for r in race.runners}
     stages = []
-    for engine_key in ("start", "corner3", "corner4", "straight"):
+    for engine_key in ("start", "corner3", "corner4", "straight", "goal"):
         order = pace.stages[engine_key].order
         pack = [
             {"no": number, "lane": _lane(by_number.get(number), pace.field_size)}
