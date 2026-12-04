@@ -12,13 +12,23 @@
 //      more places, or win odds shortened by a quarter or more,
 //      between the first recorded point and the 10-minute band) whose
 //      mark is ▲ or lower — or which has no mark — is added as a
-//      wide partner.
+//      wide partner.  Additions are the ONLY change the late version
+//      ever makes, and they are capped (MAX_ADDED_WIDE_POINTS).
 //   2. If the axis (◎) has drifted badly by the 10-minute band, the
-//      late version warns "軸が売られています" and drops the
-//      first-place-fixed structures (3連単 / 馬単 whose every combo
-//      starts with the axis).
+//      late version only warns "軸が売られています" — the plan
+//      itself is NOT changed (no partner is removed, no axis is
+//      swapped, no first-place-fixed structure is dropped).
 //   3. If neither applies, the late version is the morning plan
 //      unchanged, and says so.
+//
+// Why additions only (2026-12-04, user decision after Kasamatsu 5R):
+// in that race the heavily drifted ▲7 finished 3rd while the firm ◎3
+// and the badged ○8 both missed the frame — removal-type changes
+// (dropping partners, cancelling structures) backfire exactly in
+// that shape.  The late version is therefore a reference version
+// (参考版): it may add, it may warn, it never takes away.  Whether
+// the additions actually help is judged from the nightly ledger
+// over several weeks, not assumed.
 //
 // The basis is the 10-minute band ONLY: points after it (5/2-minute
 // bands) never enter the judgement, so the output is stable once
@@ -43,9 +53,14 @@ import path from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {pointFromBandRow, pointFromComboRow, mergePoints} from './arvexq_odds_timeline_static.mjs';
 
-export const LATE_BET_VERSION = 'arvexq-late-bet-v1';
+export const LATE_BET_VERSION = 'arvexq-late-bet-v2';
 export const BASIS_BAND_LABEL = '発走10分前';
 export const DRIFT_THRESHOLD_PCT = 30;
+// Cap on added wide points, so the late version stays the same
+// scale as the morning plan it derives from.  When more horses
+// qualify than the cap allows, the strongest recorded movement
+// (largest odds shortening, then largest popularity gain) wins.
+export const MAX_ADDED_WIDE_POINTS = 3;
 const LOW_MARKS = new Set(['▲', '△', '☆']);
 
 function jstToday() {
@@ -135,7 +150,9 @@ export function buildLateBet(detail, points) {
   const last = basis[basis.length - 1];
   const scratched = new Set((Array.isArray(last.scratched) ? last.scratched : []).map(Number));
 
-  // Badges at the 10-minute band.
+  // Badges at the 10-minute band, with the strength of the recorded
+  // movement kept alongside (the additions cap spends its points on
+  // the strongest signals first).
   const badges = {};
   const horseNums = new Set([
     ...Object.keys(first.win || {}), ...Object.keys(last.win || {}),
@@ -147,12 +164,17 @@ export function buildLateBet(detail, points) {
       .filter((v) => Number.isFinite(v) && v > 0);
     const rankFirst = Number((first.popularity || {})[key]);
     const rankLast = Number((last.popularity || {})[key]);
-    const reasons = buyBadge(
-      seen,
-      Number.isFinite(rankFirst) && rankFirst > 0 ? rankFirst : null,
-      Number.isFinite(rankLast) && rankLast > 0 ? rankLast : null,
-    );
-    if (reasons) badges[key] = {mark: marks[n] || null, reasons};
+    const rf = Number.isFinite(rankFirst) && rankFirst > 0 ? rankFirst : null;
+    const rl = Number.isFinite(rankLast) && rankLast > 0 ? rankLast : null;
+    const reasons = buyBadge(seen, rf, rl);
+    if (reasons) {
+      badges[key] = {
+        mark: marks[n] || null,
+        reasons,
+        oddsRatio: seen.length >= 2 ? Math.round((seen[seen.length - 1] / seen[0]) * 1000) / 1000 : null,
+        popularityGain: rf != null && rl != null ? rf - rl : 0,
+      };
+    }
   }
 
   // Axis drift, first recorded point -> 10-minute band.
@@ -168,31 +190,27 @@ export function buildLateBet(detail, points) {
   const changes = [];
   const warnings = [];
 
-  // Rule 2: axis sold off -> warn and drop first-place-fixed kinds.
+  // Rule 2: axis sold off -> warning only.  The plan is never
+  // reduced: no partner removed, no structure dropped (see the
+  // header note on Kasamatsu 5R, 2026-12-04).
   if (axisWarning) {
-    const warnText = `軸の◎${axis}番が直前に売られています（オッズ ${fmtOdds(axisFirst)}→${fmtOdds(axisLast)}、+${Math.round(driftPct)}%）`;
-    warnings.push(warnText);
-    for (let i = items.length - 1; i >= 0; i -= 1) {
-      const it = items[i];
-      const combos = Array.isArray(it.combos) ? it.combos : [];
-      const firstFixed = (it.kind === '3連単' || it.kind === '馬単')
-        && combos.length > 0 && combos.every((c) => Number(c[0]) === axis);
-      if (firstFixed) {
-        items.splice(i, 1);
-        changes.push({
-          type: 'drop-first-fixed',
-          kind: it.kind,
-          points: combos.length,
-          text: `${it.kind}（${axis}番の1着固定・${combos.length}点）を直前版では外しました — ${warnText}ため`,
-        });
-      }
-    }
+    warnings.push(`軸の◎${axis}番が直前に売られています（オッズ ${fmtOdds(axisFirst)}→${fmtOdds(axisLast)}、+${Math.round(driftPct)}%）。買い目は変えていません`);
   }
 
-  // Rule 1: badged low-mark / unmarked horses join the wide partners.
+  // Rule 1 (the only change ever made): badged low-mark / unmarked
+  // horses join the wide partners, capped at MAX_ADDED_WIDE_POINTS
+  // added points, strongest recorded movement first.
   const addCandidates = Object.keys(badges).map(Number)
     .filter((n) => n !== axis && (badges[String(n)].mark == null || LOW_MARKS.has(badges[String(n)].mark)))
-    .sort((a, b) => a - b);
+    .sort((a, b) => {
+      const ba = badges[String(a)];
+      const bb = badges[String(b)];
+      const ra = ba.oddsRatio == null ? 1 : ba.oddsRatio;
+      const rb = bb.oddsRatio == null ? 1 : bb.oddsRatio;
+      if (ra !== rb) return ra - rb;
+      if (ba.popularityGain !== bb.popularityGain) return bb.popularityGain - ba.popularityGain;
+      return a - b;
+    });
   if (addCandidates.length) {
     let wide = items.find((it) => it.kind === 'ワイド');
     const partners = new Set();
@@ -201,7 +219,9 @@ export function buildLateBet(detail, points) {
         for (const n of c) if (Number(n) !== axis) partners.add(Number(n));
       }
     }
-    const fresh = addCandidates.filter((n) => !partners.has(n));
+    const freshAll = addCandidates.filter((n) => !partners.has(n));
+    const fresh = freshAll.slice(0, MAX_ADDED_WIDE_POINTS);
+    const capped = freshAll.slice(MAX_ADDED_WIDE_POINTS);
     if (fresh.length) {
       if (!wide) {
         wide = {
@@ -225,7 +245,14 @@ export function buildLateBet(detail, points) {
       }
       wide.combos.sort((a, b) => Number(a[1]) - Number(b[1]));
       wide.points = wide.combos.length;
-      wide.addedPartners = fresh;
+      wide.addedPartners = [...fresh].sort((a, b) => a - b);
+    }
+    if (capped.length) {
+      changes.push({
+        type: 'add-cap-note',
+        horses: capped,
+        text: `追加は上限${MAX_ADDED_WIDE_POINTS}点までとしたため、${capped.map((n) => `${n}番`).join('・')}は追加していません（買いバッジは付いていました）`,
+      });
     }
   }
 
