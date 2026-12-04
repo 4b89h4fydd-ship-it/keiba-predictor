@@ -70,7 +70,8 @@ def _score_legs(leg_hits: list) -> tuple[int, int, bool]:
 
 
 def _win5_versions(data: dict) -> list:
-    """(name, unit_yen, points, hit_probability, [pick numbers per leg])"""
+    """(name, unit_yen, points, hit_probability, [pick numbers per
+    leg], [odds stamp per leg])"""
     out = []
     plans = data.get("plans") or {}
     if plans:
@@ -80,9 +81,10 @@ def _win5_versions(data: dict) -> list:
                 continue
             legs = [[int(x["number"]) for x in leg.get("picks") or []]
                     for leg in p.get("legs") or []]
+            stamps = [leg.get("oddsUpdatedAt") for leg in p.get("legs") or []]
             out.append((name, int(p.get("unitYen") or 100),
                         int(p.get("points") or 0),
-                        p.get("hitProbability"), legs))
+                        p.get("hitProbability"), legs, stamps))
         return out
     plan = data.get("plan") or {}
     legs = [[int(x["number"]) for x in leg.get("picks") or []]
@@ -98,12 +100,14 @@ def _win5_versions(data: dict) -> list:
             probs = by_id.get(race["raceId"], {})
             hit_p *= sum(probs.get(int(x["number"]), 0.0)
                          for x in leg.get("picks") or [])
-        out.append(("honsen", 100, int(plan.get("points") or 0), hit_p, legs))
+        stamps = [r.get("oddsUpdatedAt") for r in data.get("races") or []]
+        out.append(("honsen", 100, int(plan.get("points") or 0), hit_p, legs, stamps))
     return out
 
 
 def _triple_versions(data: dict) -> list:
-    """(name, unit_yen, points, hit_probability, [pair tuples per leg])"""
+    """(name, unit_yen, points, hit_probability, [pair tuples per
+    leg], [odds stamp per leg])"""
     out = []
     plans = data.get("plans") or {}
     if plans:
@@ -114,20 +118,23 @@ def _triple_versions(data: dict) -> list:
             legs = [[(int(x["firstNumber"]), int(x["secondNumber"]))
                      for x in leg.get("pairs") or []]
                     for leg in p.get("legs") or []]
+            stamps = [leg.get("oddsUpdatedAt") for leg in p.get("legs") or []]
             out.append((name, int(p.get("unitYen") or 50),
                         int(p.get("points") or 0),
-                        p.get("hitProbability"), legs))
+                        p.get("hitProbability"), legs, stamps))
         return out
     legs = []
     hit_p = 1.0
     points = 1
+    stamps = []
     for race in data.get("races") or []:
         sel = race.get("selected") or []
         legs.append([(int(x["firstNumber"]), int(x["secondNumber"])) for x in sel])
         hit_p *= sum(float(x.get("prob") or 0) for x in sel)
         points *= max(1, len(sel))
+        stamps.append(race.get("oddsUpdatedAt"))
     if legs:
-        out.append(("honsen", 100, points, hit_p, legs))
+        out.append(("honsen", 100, points, hit_p, legs, stamps))
     return out
 
 
@@ -201,7 +208,7 @@ def build_rows() -> tuple[list, list, list]:
                 skipped.append({"date": date, "product": product,
                                 "reason": "no published plan"})
                 continue
-            for name, unit, points, hit_p, legs in versions:
+            for name, unit, points, hit_p, legs, stamps in versions:
                 if is_win5:
                     leg_hits = [results[i][0] in legs[i] for i in range(len(legs))]
                 else:
@@ -214,6 +221,11 @@ def build_rows() -> tuple[list, list, list]:
                                        if hit_p is not None else None),
                     "legsHit": legs_hit, "legsSurvived": survived,
                     "fullHit": full,
+                    # Which odds snapshot the plan rested on, per
+                    # leg, as stamped in the published file (the
+                    # pack's capture time -- generation runs before
+                    # the closing odds exist).
+                    "oddsUpdatedAt": stamps,
                 })
                 if name != "honsen":
                     continue
@@ -229,6 +241,9 @@ def build_rows() -> tuple[list, list, list]:
                     "hitProbability": None,
                     "legsHit": b_hit, "legsSurvived": b_surv,
                     "fullHit": b_full,
+                    # The baseline is recomputed from the packs'
+                    # odds as they stand at report time.
+                    "oddsUpdatedAt": [det.get("oddsUpdatedAt") for det in details],
                 })
     return rows, pending, skipped
 
