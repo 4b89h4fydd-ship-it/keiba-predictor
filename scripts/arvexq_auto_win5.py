@@ -4,10 +4,14 @@
 Target races come from netkeiba's WIN5 page (対象レース: five links to
 shutuba.html?race_id=..., with "<venue><n>R" in the link text and the date
 in the page). The races must already be published here (static packs).
-Selections per race, from the published win probabilities (no odds):
-the top three runners.  Reasons state only the published figures and
-name the runner with its number (2026-12-03, user order: reasons carry
-馬番+馬名).
+Selections per race: the top three runners on the plan basis
+(2026-12-04 rework -- the normalised market probabilities from the
+pack's win odds; the engine's published win probabilities only when
+a race's pack carries no full odds).  Reasons state the figures the
+runners were picked on and name the runner with its number
+(2026-12-03, user order: reasons carry 馬番+馬名).  The bet plans
+themselves (本線版 / 高配当版) are built by
+arvexq_build_jushoshiki.py from the same basis.
 
   python scripts/arvexq_auto_win5.py [--date YYYY-MM-DD] [--html saved.html]
 Without --date, builds whatever date the page shows.
@@ -83,12 +87,21 @@ def main() -> int:
         cands = [c for c in race.get("candidates") or [] if c.get("winProbability")]
         if not cands:
             continue
-        top = cands[:3]
-        selected[race["raceId"]] = [{
-            "number": c["number"],
-            "reason": (f"{c['number']}番{c['name']}。勝率推定{_pct(c['winProbability'])}で、このレース{i + 1}番手の評価。" if i else
-                       f"{c['number']}番{c['name']}。勝率推定{_pct(c['winProbability'])}で、このレースの1番手。"),
-        } for i, c in enumerate(top)]
+        if all(c.get("marketProbability") is not None for c in cands):
+            ranked = sorted(cands, key=lambda c: (-c["marketProbability"], c["number"]))
+            top = ranked[:3]
+            selected[race["raceId"]] = [{
+                "number": c["number"],
+                "reason": (f"{c['number']}番{c['name']}。単勝{c['winOdds']}倍・市場確率{_pct(c['marketProbability'])}で、"
+                           f"このレースの市場{i + 1}番手。"),
+            } for i, c in enumerate(top)]
+        else:
+            top = cands[:3]
+            selected[race["raceId"]] = [{
+                "number": c["number"],
+                "reason": (f"{c['number']}番{c['name']}。勝率推定{_pct(c['winProbability'])}で、このレース{i + 1}番手の評価。" if i else
+                           f"{c['number']}番{c['name']}。勝率推定{_pct(c['winProbability'])}で、このレースの1番手。"),
+            } for i, c in enumerate(top)]
     if not selected:
         print(json.dumps({"win5": None, "date": date, "reason": "no forecast probabilities"}, ensure_ascii=False))
         return 0
@@ -97,7 +110,12 @@ def main() -> int:
         sel = f.name
     subprocess.run(build + ["--selected", sel], check=True)
     os.unlink(sel)
-    print(json.dumps({"win5": date, "races": ids}, ensure_ascii=False))
+    data = json.load(open(os.path.join(API, "win5", f"{date}.json"), encoding="utf-8"))
+    plans = {
+        name: {"points": p.get("points"), "amount": p.get("amount")}
+        for name, p in (data.get("plans") or {}).items()
+    }
+    print(json.dumps({"win5": date, "races": ids, "plans": plans}, ensure_ascii=False))
     return 0
 
 
