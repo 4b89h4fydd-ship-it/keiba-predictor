@@ -149,6 +149,27 @@ hash of the record it scored, and a differing current hash
 qualifies the race for exactly one re-issue on the new
 record.
 
+Odds-marks upgrade (2026-12-05, user order): the odds-marks
+stage above runs only on the full-build path, so a race first
+published by an early cycle whose odds fetch came back
+incomplete froze on the materials vector even when the
+complete market reached the payload in a later pre-post
+cycle. The 2026-12-04 coverage measurement (259 morning
+packs, 2026-11-29..12-04) found 25 races with no market at
+all in the pack and 8 more partial; the no-market misses
+concentrated in Kanazawa / Mizusawa / Kochi / Saga, whose
+netkeiba markets populate race by race through the morning
+(the same build that stamped 06:46 on their covered races
+came back empty for the rest). A frozen publication that
+does not yet carry the applied oddsMarks stamp re-issues
+exactly once through the full build when the payload now
+carries a complete real market (see
+_odds_marks_upgrade_info); the re-issue is stamped as a
+revision of kind "odds-marks-upgrade", and a rebuild that
+does not land the stage keeps the frozen forecast, exactly
+as the odds-free upgrade keeps it when its lane does not
+apply.
+
 Supply visibility (2026-11-12): the deferral deadline is also the
 hole the 2026-11-12 incident fell through — the extras export had
 stopped the night before, so at 06:00 every one of the day's 48
@@ -1475,6 +1496,102 @@ def _oddsfree_upgrade_info(old: dict, now: datetime) -> dict | None:
             "trainChanged": train_changed}
 
 
+def _odds_marks_upgrade_info(old: dict, now: datetime) -> dict | None:
+    """Facts for the one-time odds-marks re-issue of a frozen race.
+
+    A stored forecast qualifies only when ALL of these hold:
+
+    - the race date is on/after ODDS_MARKS_CUTOVER_DATE and the
+      race is a NAR race or a JRA race whose family is flat
+      (banei / jumps / debut races keep their standing
+      treatment, exactly as in _oddsfree_upgrade_info);
+    - its publication does NOT already carry an applied
+      oddsMarks stamp (preparedMeta.rewritePublish.oddsMarks
+      with applied true): a publication already standing on a
+      market is never re-based on a later market — the stamped
+      market is what was said before the off, and this upgrade
+      exists only to give a materials-only publication the
+      complete market it missed at first publication;
+    - the payload's card rows NOW carry a real win odd
+      (> 1.0, never a row flagged oddsForecast) for every
+      active runner — the same completeness test the stage
+      itself applies to the rebuilt forecast, so a qualifying
+      race is one the rebuild will actually re-base (the
+      caller still keeps the frozen forecast when the stage
+      does not land; see the guard in build_publish_detail);
+    - the race is not about to start (the shared
+      ODDSFREE_UPGRADE_MIN_LEAD guard: a published forecast is
+      the record of what was said before the off) and carries
+      no result yet.
+
+    Why this exists (2026-12-04 measurement, see the module
+    docstring): the odds-marks stage runs only on the
+    full-build path, so a race first published by an early
+    cycle whose odds fetch came back incomplete froze on the
+    materials vector even though the complete market reached
+    the payload in a later pre-post cycle — on 2026-11-29,
+    11 of the 44 NAR races at Kanazawa / Mizusawa / Kochi /
+    Saga had no market in the 07:04 pack while their sibling
+    races in the same build carried one stamped 06:46. This
+    re-issue is that later cycle's one chance to stand the
+    race on the market before the off. The exactly-once
+    property is structural: the re-issued publication carries
+    the applied oddsMarks stamp, so the race never qualifies
+    again. Anything unreadable does not qualify; the caller
+    keeps the frozen forecast (fail-closed).
+    """
+    from arvexq.prediction.unified_product import race_family
+
+    race_date = str(old.get("date") or "")
+    race_id = str(old.get("id") or "")
+    if not race_id or not race_date:
+        return None
+    if race_date < ODDS_MARKS_CUTOVER_DATE:
+        return None
+    if not (race_id.startswith("nar-")
+            or race_id.startswith("jra-")):
+        return None
+    if race_family(old) in ("banei", "jumps", "debut"):
+        return None
+    marker = (old.get("preparedMeta") or {}).get("rewritePublish")
+    if not isinstance(marker, dict):
+        return None
+    stamp = marker.get("oddsMarks")
+    if isinstance(stamp, dict) and stamp.get("applied"):
+        return None
+    # Never re-issue a race that is about to start, running or
+    # run: its published marks are the record of what was said
+    # before the off (the odds-free upgrade's standing guard).
+    post = _post_at(old)
+    if post is not None and post - now < ODDSFREE_UPGRADE_MIN_LEAD:
+        return None
+    if (old.get("result") or {}).get("finishers"):
+        return None
+    odds: dict[int, float] = {}
+    active: list[int] = []
+    for h in old.get("horses") or []:
+        if not isinstance(h, dict) or _is_inactive(h):
+            continue
+        num = h.get("horseNumber")
+        if not isinstance(num, int) or isinstance(num, bool):
+            continue
+        active.append(num)
+        if h.get("oddsForecast"):
+            continue
+        val = h.get("winOdds")
+        if isinstance(val, (int, float)) and not isinstance(val, bool) \
+                and float(val) > 1.0:
+            odds[num] = float(val)
+    if len(active) < 3 or any(n not in odds for n in active):
+        return None
+    return {"publishedAt": marker.get("publishedAt"),
+            "firstPublishedAt": marker.get("firstPublishedAt"),
+            "previousAbilityLane": marker.get("abilityLane"),
+            "reason": "odds-marks-upgrade",
+            "oddsSource": old.get("oddsSource"),
+            "oddsUpdatedAt": old.get("oddsUpdatedAt")}
+
+
 def _place_ev_upgrade_info(old: dict, now: datetime) -> dict | None:
     """Facts for the one-time place-EV upgrade of a frozen v9b race.
 
@@ -2470,7 +2587,10 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
     # never recomputed. A roster change re-issues it (stamped as a
     # revision below); so does the one-time odds-free upgrade of a
     # forecast frozen on a retired lane before the date's materials
-    # records landed (see _oddsfree_upgrade_info). Unreadable
+    # records landed (see _oddsfree_upgrade_info), and the one-time
+    # odds-marks upgrade of a publication that missed the complete
+    # real market at first publication (see
+    # _odds_marks_upgrade_info). Unreadable
     # frozen state fails closed.
     try:
         freeze = _freeze_decision(old)
@@ -2479,12 +2599,17 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                       f"{exc}); not overwriting")
     reissue = None
     oddsfree_upgrade = None
+    odds_marks_upgrade = None
     if freeze is not None:
         if freeze[0] == "frozen":
-            # The one full-rebuild freeze exception left: a
-            # forecast frozen on a retired lane before the date's
+            # The full-rebuild freeze exceptions: a forecast
+            # frozen on a retired lane before the date's
             # materials records landed is re-issued once on the
-            # materials-only lane (see _oddsfree_upgrade_info).
+            # materials-only lane (see _oddsfree_upgrade_info);
+            # a materials-only publication that missed the
+            # complete real market at first publication is
+            # re-issued once on that market when a later cycle's
+            # payload carries it (see _odds_marks_upgrade_info).
             # Every older full-rebuild exception (lane / blend /
             # env-repair / decay / nk-materials / career / guard /
             # fresh-blend) moved a forecast between stages of the
@@ -2498,6 +2623,17 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
             oddsfree_upgrade = _oddsfree_upgrade_info(old, now)
             if oddsfree_upgrade is not None:
                 oddsfree_upgrade["receipt"] = freeze[1]
+            elif (odds_marks_upgrade := _odds_marks_upgrade_info(
+                    old, now)) is not None:
+                # A full rebuild follows, and the odds-marks
+                # stage inside it re-bases the race on the
+                # market the payload carries now; the surgical
+                # upgrades below are subsumed (the rebuild
+                # regenerates every ticket block at the current
+                # formations). The guard behind the stage keeps
+                # the frozen forecast when the stage does not
+                # land.
+                odds_marks_upgrade["receipt"] = freeze[1]
             else:
                 place_ev_upgrade = _place_ev_upgrade_info(old, now)
                 if place_ev_upgrade is None:
@@ -2946,6 +3082,21 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
         _mm = _market_marks_rebuild(forecast, old, race_date)
         if _mm is not None:
             forecast, odds_marks_info = _mm
+    if odds_marks_upgrade is not None \
+            and not odds_marks_info.get("applied"):
+        # The upgrade was attempted but the rebuild did not land
+        # the odds-marks stage (the market the payload carried
+        # at qualification did not cover the rebuilt forecast's
+        # runners): re-issuing now would rewrite a forecast on
+        # sale WITHOUT the one change that justifies it. Keep
+        # the frozen forecast byte-stable; a later cycle can
+        # retry while the qualification holds.
+        return None, (f"frozen: already published ready "
+                      f"(receipt "
+                      f"{str(odds_marks_upgrade['receipt'])[:12]}…); "
+                      f"odds-marks rebuild did not land the "
+                      f"market vector; keeping the frozen "
+                      f"forecast")
     # Trifecta R24 (adopted 2026-11-08 by user order after the
     # screen on the graded 194 production races: B ROI 0.7230 ->
     # R24 0.9055): formation B's mark-order skeleton with the win
@@ -3453,6 +3604,50 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                      "(oddsfree-nar-v2 / oddsfree-jra-v2 — no odds "
                      "in its features) while the race is still "
                      "pre-post"),
+        }
+    if odds_marks_upgrade is not None:
+        # Odds-marks re-issue of a frozen forecast: this race was
+        # first published before the complete real market reached
+        # the payload, so it stood on the materials-only vector;
+        # the rebuild above ran the odds-marks stage and its
+        # probabilities now stand on the market recorded in the
+        # oddsMarks stamp next to this block. Same audit chain as
+        # the other re-issues: the first publication time is
+        # preserved and the previous receipt is recorded. The
+        # exactly-once property is structural: the rebuilt
+        # product carries the applied oddsMarks stamp, so
+        # _odds_marks_upgrade_info never qualifies it again.
+        previous = (old.get("preparedMeta") or {}).get(
+            "rewritePublish") or {}
+        prev_revision = previous.get("revision")
+        prev_count = (prev_revision.get("revisionCount")
+                      if isinstance(prev_revision, dict) else None)
+        meta["rewritePublish"]["firstPublishedAt"] = (
+            odds_marks_upgrade.get("firstPublishedAt")
+            or odds_marks_upgrade.get("publishedAt") or captured)
+        meta["rewritePublish"]["revision"] = {
+            "kind": "odds-marks-upgrade",
+            "reason": "odds-marks-upgrade",
+            "revisedAt": captured,
+            "revisionCount": (prev_count if isinstance(prev_count, int)
+                              else 0) + 1,
+            "previousReceiptSha256": odds_marks_upgrade["receipt"],
+            "previousAbilityLane": (
+                odds_marks_upgrade.get("previousAbilityLane")
+                or V9B_LANE),
+            "oddsSource": odds_marks_upgrade.get("oddsSource"),
+            "oddsUpdatedAt": odds_marks_upgrade.get("oddsUpdatedAt"),
+            "abilityLane": (
+                meta["rewritePublish"].get("abilityLane") or V9B_LANE),
+            "note": ("one-time odds-marks adoption "
+                     "(user instruction 2026-12-04, effective "
+                     "2026-12-05): this race was first published "
+                     "before the complete real market reached "
+                     "the payload, so it stood on the "
+                     "materials-only vector; the forecast is "
+                     "recomputed and re-based on the win-odds "
+                     "market (odds-marks-v1) while the race is "
+                     "still pre-post"),
         }
     new["preparedMeta"] = meta
     return new, unified["receiptSha256"]

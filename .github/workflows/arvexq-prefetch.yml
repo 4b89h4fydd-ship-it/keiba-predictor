@@ -31,6 +31,16 @@ name: ARVEXQ Full Prefetch
     - cron: "30 19 * * *"
     - cron: "30 20 * * *"
     - cron: "0 21 * * *"
+    # JST 06:40: pre-post odds top-up cycle (2026-12-05). The minor
+    # NAR tracks' (Kanazawa / Mizusawa / Kochi / Saga) netkeiba
+    # markets populate race by race through the morning, so a race
+    # first published by an earlier cycle can carry no market even
+    # though a later cycle's payload completes it. This run gives
+    # the publish a final pre-post pass in which the odds-marks
+    # upgrade (arvexq_rewrite_publish._odds_marks_upgrade_info)
+    # re-issues those frozen races on the completed market before
+    # the 07:13 post reads the packs.
+    - cron: "40 21 * * *"
     - cron: "30 22 * * *"
     - cron: "30 23 * * *"
     - cron: "30 2 * * *"
