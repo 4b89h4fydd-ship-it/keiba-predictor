@@ -110,7 +110,12 @@ const layoutBaseline={
   // "全部の点数、金額だして".
   "renderTripleList": "2355e4eb18a0acc2",
   "renderVenues": "eab5773146f73749",
-  "renderRaceList": "52e4a9c5a1ba3905",
+  // Re-pinned 2026-12-04: user-directed next-race highlight — the
+  // venue race list colours the next race still to start (pale
+  // amber row with a green 次のレース chip beside its post time),
+  // picked on the JST clock from the pack's scheduled post time.
+  // User order: "次のレースに色つけて".
+  "renderRaceList": "8ae81999e5fd3205",
   // Re-pinned 2026-12-04: user-directed odds-movement display — the
   // racecard tag row gains an "オッズ推移" chip opening the recorded
   // odds time-series page (#/o/<raceId>). The racecard table itself
