@@ -3,12 +3,29 @@
 Stage mapping from a past run's corner positions (recorded in running
 order): start -> first corner, 3C -> the third-corner entry (index 2
 when four corners are recorded, otherwise the last-but-one), 4C -> last
-corner, straight -> historical finish ratio blended with the 4C
-position and adjusted by the scenario's pace pressure, goal -> the
-projected finishing order under that scenario: the historical finish
-ratio carries more weight than in the straight and the scenario
-adjustments bite harder, so a front-running scenario leaves the front
-runners up and a fast scenario lets proven closers arrive.
+corner, straight -> the 4C position carried into the straight,
+adjusted by the scenario's pace pressure and by a first bounded
+pull of the runner's strength, goal -> the projected finishing
+order under that scenario, reached as movement from the straight:
+the closing tendency plays out, scaled by the scenario (a fast
+pace gives closers more to run at, a slow pace leaves them out of
+reach), and the strength moves the runner inside that last stage
+only, as a bounded drift toward (or away from) its
+strength-implied position, with the stage's total movement capped
+by how fluid the scenario is.
+
+Strength, wherever this forecast uses it, is one thing only: the
+race's issued win-probability vector, when the caller supplies it
+(the market vector on odds-based races, the engine's own issued
+vector otherwise). The historical finish ratio is NOT a strength
+input anywhere here -- it survives only inside the closing
+tendency, which is a style trait (how much ground a runner makes
+up late), not an assessment of how strong it is today. The goal is
+never re-anchored to a strength ranking: the order still comes out
+of the formation flow, so a closer cannot appear at the front of a
+slow scenario without the positions to be there, and a front
+runner that has already collapsed by the last corner cannot
+reappear at the goal.
 
 The forecast is per race and per horse, derived only from that horse's
 own recorded positions — never a shared generic text. Horses without
@@ -23,6 +40,32 @@ from ..data.normalize import RaceRecord, RunnerRecord
 
 STAGES = ("start", "corner3", "corner4", "straight", "goal")
 FRONT_RATIO = 0.35
+
+# Strength in the pace forecast (2026-12-04, user report:
+# 「展開と印あってない」, and the follow-up order to put the pace on
+# the same base as the marks). The goal order used to grade each
+# runner on its own historical finish ratio alone, so on an
+# odds-based race the market's ◎ could sit mid-pack at the goal
+# behind unmarked runners. Now the only strength material is the
+# issued probability vector, and it enters only as movement inside
+# a stage: a bounded drift toward the strength-implied position at
+# the straight, and again -- with the closing tendency playing out
+# alongside -- from the straight to the goal. The goal stage also
+# caps the TOTAL movement a runner can make in that one stage, by
+# scenario: a fast pace reshuffles the field, a slow pace locks
+# the formation in, so in a slow scenario no runner comes from the
+# back of the straight to the front of the goal.
+STRAIGHT_STRENGTH_WEIGHT = 0.25
+STRAIGHT_STRENGTH_DRIFT_CAP = 0.06
+GOAL_CLOSING_WEIGHT = 0.6
+GOAL_CLOSING_FACTORS = {"fast": 1.25, "normal": 1.0, "slow": 0.55}
+GOAL_STRENGTH_WEIGHT = 0.35
+GOAL_STRENGTH_DRIFT_CAP = 0.10
+GOAL_MOVE_CAPS = {  # scenario -> (max forward, max backward) in one stage
+    "fast": (0.20, 0.15),
+    "normal": (0.15, 0.12),
+    "slow": (0.09, 0.08),
+}
 
 
 @dataclass(frozen=True)
@@ -97,7 +140,38 @@ def _order(profiles: list[StyleProfile], key) -> tuple:
     return tuple((p.number, round(key(p), 3)) for p in known)
 
 
-def forecast_pace(race: RaceRecord) -> PaceForecast:
+def strength_ratios(probabilities: dict, numbers) -> dict:
+    """Strength-implied position ratio per runner.
+
+    ``probabilities`` is an issued win-probability vector keyed by
+    runner number. Under the Plackett-Luce reading of that vector,
+    runner i's expected finishing rank is
+    1 + sum_j p_j / (p_i + p_j); dividing by the field size puts it
+    in the same position/field units as the style ratios. Runners
+    missing from the vector (or carrying a negative entry) get no
+    entry: no strength is invented for them.
+    """
+    field = {n: probabilities[n] for n in numbers
+             if probabilities.get(n) is not None
+             and probabilities[n] >= 0}
+    size = len(field)
+    if size < 2:
+        return {}
+    ratios = {}
+    for number, p_i in field.items():
+        expected = 1.0
+        for other, p_j in field.items():
+            if other == number:
+                continue
+            denom = p_i + p_j
+            expected += (p_j / denom) if denom > 0 else 0.5
+        ratios[number] = expected / size
+    return ratios
+
+
+def forecast_pace(race: RaceRecord,
+                  win_probabilities: Optional[dict] = None
+                  ) -> PaceForecast:
     active = list(race.active_runners)
     profiles = [style_profile(r) for r in active]
     known = [p for p in profiles if p.start_ratio is not None]
@@ -111,10 +185,33 @@ def forecast_pace(race: RaceRecord) -> PaceForecast:
     else:
         label = "平均ペース想定"
 
+    strength = (strength_ratios(win_probabilities,
+                                 [r.number for r in active])
+                if win_probabilities else {})
+
+    def _drift(p: StyleProfile, base: float, weight: float,
+               cap: float) -> float:
+        """Bounded pull toward the strength-implied position.
+
+        Zero when no issued vector was supplied: without it this
+        forecast makes no strength claim of its own.
+        """
+        implied = strength.get(p.number)
+        if implied is None:
+            return 0.0
+        return max(-cap, min(cap, weight * (implied - base)))
+
     def straight_ratio(p: StyleProfile, scenario: str) -> Optional[float]:
-        if p.corner4_ratio is None or p.finish_ratio is None:
+        """Position turning for home: the 4C position, adjusted by
+        the scenario's flow (a crowded front is punished in a fast
+        scenario, a lone front runner is let alone in a slow one,
+        proven closers begin their move), plus the first bounded
+        pull of the issued strength. The historical finish ratio
+        used to be blended in here as a strength proxy; it is no
+        longer one (see the module constants note)."""
+        if p.corner4_ratio is None:
             return None
-        base = 0.6 * p.corner4_ratio + 0.4 * p.finish_ratio
+        base = p.corner4_ratio
         is_front = p.start_ratio is not None and p.start_ratio <= FRONT_RATIO
         closing = p.closing_gain or 0.0
         if scenario == "fast":
@@ -127,39 +224,35 @@ def forecast_pace(race: RaceRecord) -> PaceForecast:
                 base -= 0.06
             if closing > 0.05:
                 base += 0.05
-        return base
+        return base + _drift(p, base, STRAIGHT_STRENGTH_WEIGHT,
+                              STRAIGHT_STRENGTH_DRIFT_CAP)
 
     def goal_ratio(p: StyleProfile, scenario: str) -> Optional[float]:
         """Projected finishing position ratio under a scenario.
 
-        The straight stage is where the horse turns for home; the
-        goal is where its closing tendency has fully played out, so
-        the historical finish ratio outweighs the 4C position here
-        and the scenario adjustments are stronger than the
-        straight's: a fast pace collapses the front further and
-        lets proven closers arrive, a slow pace lets a lone front
-        runner hold on and leaves closers out of reach, and a
-        horse that historically fades after the last corner
-        (negative closing gain) drops back in a fast pace.
+        The goal is not placed independently: it is the straight
+        projection plus the movement of the final stage. That
+        movement is the runner's closing tendency (last corner ->
+        finish) playing out, scaled by the scenario -- a fast pace
+        gives closers more to run at and fades the front further,
+        a slow pace leaves closers out of reach -- plus a bounded
+        drift toward the runner's strength-implied position: a
+        stronger runner holds or improves over the last stage, a
+        weaker one slips. The stage's total movement is then
+        capped by the scenario's fluidity, so no runner arrives
+        at the goal without the formation positions to be there.
         """
-        if p.corner4_ratio is None or p.finish_ratio is None:
+        base = straight_ratio(p, scenario)
+        if base is None:
             return None
-        base = 0.35 * p.corner4_ratio + 0.65 * p.finish_ratio
-        is_front = p.start_ratio is not None and p.start_ratio <= FRONT_RATIO
         closing = p.closing_gain or 0.0
-        if scenario == "fast":
-            if is_front:
-                base += 0.16 * pressure * 2
-            if closing > 0.05:
-                base -= 0.13
-            elif closing < -0.05:
-                base += 0.06
-        elif scenario == "slow":
-            if is_front and len(front) <= 1:
-                base -= 0.10
-            if closing > 0.05:
-                base += 0.09
-        return base
+        delta = -GOAL_CLOSING_WEIGHT * closing \
+            * GOAL_CLOSING_FACTORS[scenario]
+        delta += _drift(p, base, GOAL_STRENGTH_WEIGHT,
+                        GOAL_STRENGTH_DRIFT_CAP)
+        forward, backward = GOAL_MOVE_CAPS[scenario]
+        delta = max(-forward, min(backward, delta))
+        return base + delta
 
     stages = {
         "start": StageOrder("start", _order(known, lambda p: p.start_ratio)),
