@@ -1459,18 +1459,17 @@
      on a phone-width screen.  Rows are ordered by the latest
      popularity rank.  A race with no recorded points yet simply has
      no file and shows the empty message.
-     Interpretation (added 2026-12-04, user report "わかりにくい"):
-     the page does the reading, not just the listing.  A summary
-     block above the table names, in words, the horses money is
-     gathering on (win odds shortened by a tenth or more between the
-     first and last recorded points) and the horses whose popularity
-     rank improved, or says plainly that nothing stands out yet.
-     Each row also carries the direction of its own odds as an arrow,
-     a colour and a short word (▼ 買われている / ▲ 見放されている /
-     → ほぼ横ばい, thresholds at a tenth either way), and a horse
-     whose popularity rank improved by two or more gets a 人気上昇
-     badge.  All of it is a reading of the recorded numbers only --
-     no claim about what will win. */
+     The buy mark (2026-12-04, user order): a horse whose recorded
+     movement marks it as one the money gathered on -- popularity
+     rank improved by two or more, or win odds shortened by a
+     quarter or more, between the first and last recorded points --
+     gets a red 買い badge beside its name, with the reason in small
+     type (人気 5→3 / オッズ 8.0→5.6).  A race with no such horse
+     shows no badge; nothing is forced.  Each row also carries the
+     direction of its own odds in words (▼ 買われている /
+     ▲ 見放されている / → ほぼ横ばい, a tenth either way).  All of it
+     is a reading of the recorded numbers only -- no claim about
+     what will win. */
   function oddsTrendSparkline(values) {
     var present = [];
     values.forEach(function (v, i) {
@@ -1505,6 +1504,26 @@
     if (ratio <= 0.9) return { kind: 'bought', arrow: '▼', label: '買われている', color: '#146c2e', ratio: ratio };
     if (ratio >= 1.1) return { kind: 'drifted', arrow: '▲', label: '見放されている', color: '#b3261e', ratio: ratio };
     return { kind: 'flat', arrow: '→', label: 'ほぼ横ばい', color: '#888888', ratio: ratio };
+  }
+
+  /* The buy mark (2026-12-04, user order): the recorded movement
+     that counts as "money gathering on this horse" -- the
+     popularity rank improved by two or more, or the win odds
+     shortened by a quarter or more, between the first and last
+     recorded points.  Returns the small-type reasons to print
+     beside the badge, or null when neither happened.  Needs two
+     recorded points; a single point has no movement to read. */
+  function oddsTrendBuyReasons(seen, rankFirst, rankLast) {
+    if (!seen || seen.length < 2) return null;
+    var reasons = [];
+    if (rankFirst != null && rankLast != null && rankFirst - rankLast >= 2) {
+      reasons.push('人気 ' + rankFirst + '→' + rankLast);
+    }
+    var firstOdds = seen[0], lastOdds = seen[seen.length - 1];
+    if (firstOdds > 0 && lastOdds <= firstOdds * 0.75) {
+      reasons.push('オッズ ' + firstOdds.toFixed(1) + '→' + lastOdds.toFixed(1));
+    }
+    return reasons.length ? reasons : null;
   }
 
   function renderOddsTrend(id) {
@@ -1548,53 +1567,6 @@
           var rb = b.rankLast == null ? 999 : b.rankLast;
           return ra - rb || a.row.number - b.row.number;
         });
-        /* Summary block: the interpretation, in words, above the
-           table (2026-12-04, user report "わかりにくい").  Built from
-           the same first/last recorded points as the rows below:
-           horses whose win odds shortened by a tenth or more, and
-           horses whose popularity rank improved.  At most three of
-           each, strongest move first; the full detail stays in the
-           rows.  When neither happened yet, the block says so
-           plainly instead of dressing up noise. */
-        var bought = [];
-        var risers = [];
-        rows.forEach(function (item) {
-          if (scratched[item.row.number]) return;
-          var seenPts = item.series.filter(function (v) { return v != null; });
-          if (seenPts.length >= 2) {
-            var dir0 = oddsTrendDirection(seenPts[0], seenPts[seenPts.length - 1]);
-            if (dir0 && dir0.kind === 'bought') bought.push({ item: item, dir: dir0, seen: seenPts });
-          }
-          if (item.rankFirst != null && item.rankLast != null && item.rankLast < item.rankFirst) {
-            risers.push({ item: item, gain: item.rankFirst - item.rankLast });
-          }
-        });
-        bought.sort(function (a, b) { return a.dir.ratio - b.dir.ratio || a.item.row.number - b.item.row.number; });
-        risers.sort(function (a, b) { return b.gain - a.gain || a.item.row.number - b.item.row.number; });
-        var summary = el('div');
-        summary.style.border = '1px solid #cfe3d2';
-        summary.style.borderRadius = '8px';
-        summary.style.background = '#f4f9f4';
-        summary.style.padding = '8px 10px';
-        summary.style.margin = '0 0 10px';
-        summary.style.fontSize = '14px';
-        summary.style.lineHeight = '1.5';
-        if (!bought.length && !risers.length) {
-          summary.appendChild(el('div', null, '目立った動きはまだありません'));
-        }
-        if (bought.length) {
-          summary.appendChild(el('div', null, 'お金が集まっている馬：' + bought.slice(0, 3).map(function (b) {
-            return b.item.row.number + '番 ' + b.item.row.name + '（'
-              + b.seen[0].toFixed(1) + ' → ' + b.seen[b.seen.length - 1].toFixed(1) + '）';
-          }).join('、')));
-        }
-        if (risers.length) {
-          summary.appendChild(el('div', null, '人気が上がった馬：' + risers.slice(0, 3).map(function (r) {
-            return r.item.row.number + '番 ' + r.item.row.name + '（'
-              + r.item.rankFirst + '番人気 → ' + r.item.rankLast + '番人気）';
-          }).join('、')));
-        }
-        slot.appendChild(summary);
         var table = el('table', 'racecard');
         var colgroup = document.createElement('colgroup');
         ['col-number', 'col-name', 'col-winprob', 'col-top3prob'].forEach(function (c) {
@@ -1628,12 +1600,41 @@
           var waku = row.frame >= 1 && row.frame <= 8 ? ' waku' + row.frame : '';
           tr.appendChild(el('td', 'number' + waku, row.number));
           var mainTd = el('td', 'name');
-          mainTd.appendChild(wrapLine('hname', row.name));
+          var seen = item.series.filter(function (v) { return v != null; });
+          var nameNode = wrapLine('hname', row.name);
+          /* The buy mark beside the name (2026-12-04, user order):
+             a red 買い badge with the reason in small type, only on
+             the horses whose recorded movement qualifies.  Scratched
+             horses and horses with no movement get nothing. */
+          var buyReasons = scratched[row.number] ? null
+            : oddsTrendBuyReasons(seen, item.rankFirst, item.rankLast);
+          if (buyReasons) {
+            var buyBadge = el('span', null, '買い');
+            buyBadge.style.display = 'inline-block';
+            buyBadge.style.marginLeft = '6px';
+            buyBadge.style.padding = '0 8px';
+            buyBadge.style.fontSize = '12px';
+            buyBadge.style.fontWeight = 'bold';
+            buyBadge.style.lineHeight = '1.7';
+            buyBadge.style.color = '#ffffff';
+            buyBadge.style.background = '#b3261e';
+            buyBadge.style.borderRadius = '6px';
+            buyBadge.style.whiteSpace = 'nowrap';
+            buyBadge.style.verticalAlign = 'middle';
+            nameNode.appendChild(buyBadge);
+            var buyWhy = el('span', null, buyReasons.join('・'));
+            buyWhy.style.marginLeft = '6px';
+            buyWhy.style.fontSize = '11px';
+            buyWhy.style.fontWeight = 'normal';
+            buyWhy.style.color = '#555555';
+            buyWhy.style.whiteSpace = 'normal';
+            nameNode.appendChild(buyWhy);
+          }
+          mainTd.appendChild(nameNode);
           if (scratched[row.number]) mainTd.appendChild(el('div', 'hsub', '取消'));
           var spark = el('div');
           spark.innerHTML = oddsTrendSparkline(item.series);
           mainTd.appendChild(spark);
-          var seen = item.series.filter(function (v) { return v != null; });
           if (seen.length) {
             mainTd.appendChild(wrapLine('hsub',
               seen[0].toFixed(1) + ' → ' + seen[seen.length - 1].toFixed(1)));
@@ -1657,25 +1658,8 @@
               }
             }
             if (item.rankFirst != null && item.rankLast != null) {
-              var popNode = wrapLine('hsub',
-                '人気 ' + item.rankFirst + ' → ' + item.rankLast);
-              /* Factual marker only: the rank improved by two or
-                 more between the first and last recorded points. */
-              if (item.rankFirst - item.rankLast >= 2) {
-                var badge = el('span', null, '人気上昇');
-                badge.style.display = 'inline-block';
-                badge.style.marginLeft = '6px';
-                badge.style.padding = '0 6px';
-                badge.style.fontSize = '11px';
-                badge.style.lineHeight = '1.6';
-                badge.style.color = '#146c2e';
-                badge.style.border = '1px solid #146c2e';
-                badge.style.borderRadius = '8px';
-                badge.style.whiteSpace = 'nowrap';
-                badge.style.verticalAlign = 'middle';
-                popNode.appendChild(badge);
-              }
-              mainTd.appendChild(popNode);
+              mainTd.appendChild(wrapLine('hsub',
+                '人気 ' + item.rankFirst + ' → ' + item.rankLast));
             }
           }
           tr.appendChild(mainTd);
