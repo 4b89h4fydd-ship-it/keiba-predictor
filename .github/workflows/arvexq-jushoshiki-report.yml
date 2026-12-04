@@ -1,0 +1,58 @@
+name: arvexq-jushoshiki-report
+
+# Nightly WIN5 / トリプル馬単 report (2026-12-04, user order). Every
+# night, after the day's results are in, scripts/arvexq_jushoshiki_
+# report.py scores every settled published date: each version
+# (本線版 / 高配当版) and the naive odds-top baseline at the same
+# points -- legs hit, legs survived, full hit, and the plan's
+# pre-race hit probability -- and rebuilds
+# rewrite/data/jushoshiki_report/{rows.jsonl,summary.json}.
+# Report only: generation, packs and posts are never touched, and
+# a failure here fails only this workflow.
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 00:52 JST, after result ingest, the bet shadow and the
+    # ensemble shadow (00:32).
+    - cron: "52 15 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-jushoshiki-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Rebuild the jushoshiki report and commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git checkout -q -B jushoshiki-report origin/main
+            python scripts/arvexq_jushoshiki_report.py
+            git add rewrite/data/jushoshiki_report
+            if git diff --cached --quiet; then
+              echo "JUSHOSHIKI_REPORT_UNCHANGED"
+              exit 0
+            fi
+            git commit -q -m "data: jushoshiki report"
+            if git push -q origin HEAD:main; then
+              echo "JUSHOSHIKI_REPORT_PUBLISHED"
+              exit 0
+            fi
+            echo "::warning::push race (attempt $attempt); retrying on latest main"
+            sleep $((attempt * 5))
+          done
+          echo "::error::jushoshiki report could not be pushed"
+          exit 1
