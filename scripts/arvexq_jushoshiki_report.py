@@ -20,6 +20,13 @@ Outputs (rebuilt in full each run, idempotent):
 Shadow only: nothing here touches generation, packs or posts.
 Dates whose races have not all settled are listed as pending and
 kept out of the aggregates.
+
+What gets scored (2026-12-04 delivery flow): the plans in the
+published file ARE the day's formal bets — the publisher posts
+them once, about 60 minutes before the deadline, and the
+generator freezes the file from that moment on (see the freeze
+guard in arvexq_auto_win5.py / arvexq_auto_triple.py), so the
+rows below score exactly what was posted, never a later rebuild.
 """
 from __future__ import annotations
 
