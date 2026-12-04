@@ -864,10 +864,11 @@
     var names = {};
     (detail.horses || []).forEach(function (h) { if (h) names[Number(h.horseNumber)] = String(h.name || ''); });
     var box = el('section', 'bets');
-    box.appendChild(el('h3', 'bets-title', 'おすすめ買い目（直前版）'));
+    box.appendChild(el('h3', 'bets-title', '直前版（推移と照らし合わせた参考版）'));
     var bandTime = /T(\d{2}:\d{2})/.exec(String((lb.basis || {}).bandAt || ''));
     box.appendChild(el('p', 'bets-note',
-      '発走10分前のオッズ推移と照らし合わせた買い目です' + (bandTime ? '（' + bandTime[1] + ' 時点の記録で判定）' : '')));
+      '正式な買い目は朝のプランです。これは発走10分前のオッズ推移と照らし合わせた参考版で、変更は相手の追加だけです'
+      + (bandTime ? '（' + bandTime[1] + ' 時点の記録で判定）' : '')));
     (Array.isArray(late.warnings) ? late.warnings : []).forEach(function (w) {
       var wp = el('p', 'bets-note', String(w));
       wp.style.color = '#b3261e';
