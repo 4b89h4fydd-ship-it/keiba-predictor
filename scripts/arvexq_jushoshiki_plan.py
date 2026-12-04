@@ -34,6 +34,27 @@ factor (1 + (factor - 1) / 2), per the user's rule.  Until a
 candidate is explicitly enabled there, apply_* functions return
 the base probabilities unchanged.
 
+Announcement rule for corrections (2026-12-04, user order): even
+when a candidate passes and its correction is enabled, the number
+of X posts does NOT grow.  A correction is surfaced only through
+the app's notification -- never as an extra X post, and the
+posted bet texts are not rewritten to advertise it.  The registry
+carries this as each entry's "announce" field so the rule travels
+with the switch itself.
+
+Input-availability guard for corrections (2026-12-04, user
+order): a correction may only use information that is knowable
+when the bets are composed -- the formal bets are posted about
+60 minutes before the deadline and never changed afterwards.
+In particular a correction must NEVER use:
+  * later legs' race-day body weights (not yet announced when
+    the earlier legs are priced), or
+  * last-minute odds movements after the composition time.
+Sole exception: for G1 races, the body weights JRA publishes on
+Thursday after training may stand in for race-day weights.
+Any future correction input must be checked against this guard
+before it is wired in.
+
 Allocation (user spec):
   * Greedy by marginal gain: starting from one pick per leg, the
     next pick always goes to the leg where (hit-probability gain /
@@ -76,13 +97,41 @@ LATE_MONEY_RATIO = 1.25   # implied probability must rise >= 25%
 # tracking.  "enabled" stays False until the 2026-12-20 judgment
 # passes the candidate; the applied factor is then half the
 # verified one (see applied_factor).  Do not enable by hand ahead
-# of the judgment.
+# of the judgment.  "announce" records the user's rule that a
+# passed correction is surfaced ONLY through the app's
+# notification: enabling a correction must never add an X post.
 CORRECTION_REGISTRY = {
     "late_money": {"verified_factor": 1.19, "enabled": False,
-                   "judgment": "2026-12-20"},
+                   "judgment": "2026-12-20",
+                   "announce": "app-notification-only"},
     "layoff_weight": {"verified_factor": 1.55, "enabled": False,
-                      "judgment": "2026-12-20"},
+                      "judgment": "2026-12-20",
+                      "announce": "app-notification-only"},
 }
+
+
+def formal_post_at(date: str, first_start: str, product: str):
+    """When the day's formal bet post goes out (JST): 60 minutes
+    before the product's deadline.  The deadline is the first
+    leg's start minus 5 minutes for WIN5 (its sales close) and
+    the first leg's start for the triple (its first leg's close)
+    -- the same rule the publisher (arvexq-auto-publish's
+    jushoshikiTimes) uses.  Returns a JST datetime, or None when
+    the start time is unusable.  The generator-side freeze guard
+    in arvexq_auto_win5.py / arvexq_auto_triple.py keys off this:
+    once the formal post is due, the published plans no longer
+    change, so what was posted is what the nightly report scores.
+    """
+    import datetime as _dt
+    try:
+        hh, mm = (int(x) for x in str(first_start).strip().split(":"))
+        day = _dt.date.fromisoformat(date)
+    except (TypeError, ValueError):
+        return None
+    jst = _dt.timezone(_dt.timedelta(hours=9))
+    start = _dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=jst)
+    deadline = start - _dt.timedelta(minutes=5 if product == "win5" else 0)
+    return deadline - _dt.timedelta(minutes=60)
 
 
 def applied_factor(name: str):
