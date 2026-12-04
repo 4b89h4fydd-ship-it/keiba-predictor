@@ -88,7 +88,11 @@ function functionBody(name,text=src){
 }
 const layoutBaseline={
   "renderJushoshikiTags": "6f44c0ca97865038",
-  "renderWin5List": "74636900576b53fa",
+  // Re-pinned 2026-12-04: user-directed points/amount display
+  // (the WIN5 list closes with the published plan's total points
+  // and purchase amount, the same total the X post carries).
+  // User order: "全部の点数、金額だして".
+  "renderWin5List": "85ddb7fd15892ccb",
   // Re-pinned 2026-12-03: user-directed triple-umantan bet display
   // (the selected exacta line is horse numbers only, "11-3" form,
   // instead of "11番 <name> → 3番 <name>"; the reason under it keeps
@@ -100,7 +104,11 @@ const layoutBaseline={
   // axis horse ("11-3.5.13" then its reasons, then "3-11" then its
   // reasons). User order: "ここに買い目まとめてその下に説明な"
   // and "買い目タグいらない".
-  "renderTripleList": "80c7ba15a1f87d9a",
+  // Re-pinned 2026-12-04: user-directed points/amount display
+  // (each axis group carries its pair count, and the list closes
+  // with the total points and purchase amount). User order:
+  // "全部の点数、金額だして".
+  "renderTripleList": "2355e4eb18a0acc2",
   "renderVenues": "eab5773146f73749",
   "renderRaceList": "52e4a9c5a1ba3905",
   // Re-pinned 2026-12-04: user-directed odds-movement display — the
