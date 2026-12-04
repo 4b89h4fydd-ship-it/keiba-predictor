@@ -116,12 +116,12 @@ const layoutBaseline={
   // picked on the JST clock from the pack's scheduled post time.
   // User order: "次のレースに色つけて".
   "renderRaceList": "8ae81999e5fd3205",
-  // Re-pinned 2026-12-04: user-directed odds-movement display — the
-  // racecard tag row gains an "オッズ推移" chip opening the recorded
-  // odds time-series page (#/o/<raceId>). The racecard table itself
-  // is unchanged. (The previous pin had already drifted from main
-  // before this change; this pin is the post-change body.)
-  "renderRace": "b9a36747c8c00efa"
+  // Re-pinned 2026-12-04: user-directed removal of the
+  // odds-movement display — the "オッズ推移" chip is removed from
+  // the racecard tag row and the odds-trend page (#/o/<raceId>)
+  // is deleted with it. User order: "推移はいらない。消して".
+  // The racecard table itself is unchanged.
+  "renderRace": "da18e89b249ffe95"
 };
 const baseSource=baselineRef?baseText('arvexq/ui/static/app.js'):null;
 for(const [name,expected] of Object.entries(layoutBaseline))
