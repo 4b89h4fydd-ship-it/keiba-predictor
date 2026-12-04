@@ -58,12 +58,6 @@
   function staticLiveOddsUrl(id) {
     return arvexqBasePath() + 'api-static/live-odds/' + encodeURIComponent(String(id || '')) + '.json';
   }
-  function staticOddsTimelineUrl(id) {
-    return arvexqBasePath() + 'api-static/odds-timeline/' + encodeURIComponent(String(id || '')) + '.json';
-  }
-  function staticLateBetUrl(id) {
-    return arvexqBasePath() + 'api-static/late-bet/' + encodeURIComponent(String(id || '')) + '.json';
-  }
   function staticTripleUrl(date) {
     return arvexqBasePath() + 'api-static/triple-umantan/' + encodeURIComponent(String(date || '')) + '.json';
   }
@@ -849,108 +843,6 @@
     return box;
   }
 
-  /* 直前版の買い目 (2026-12-04, user order): the late version of the
-     morning plan, built by scripts/arvexq_late_bet.mjs from the
-     recorded odds movement up to the 10-minute band and published
-     as api-static/late-bet/<raceId>.json.  This page only displays
-     it — the changes, warnings and additions were all decided by
-     the generator and are printed verbatim, so what the reader
-     sees is exactly what the night scoring scores. */
-  function renderLateBets(detail, lb) {
-    var late = lb.late || {};
-    var bets = Array.isArray(late.items) ? late.items : [];
-    if (!bets.length) return null;
-    var marks = marksByNumber(detail);
-    var names = {};
-    (detail.horses || []).forEach(function (h) { if (h) names[Number(h.horseNumber)] = String(h.name || ''); });
-    var box = el('section', 'bets');
-    box.appendChild(el('h3', 'bets-title', '直前版（推移と照らし合わせた参考版）'));
-    var bandTime = /T(\d{2}:\d{2})/.exec(String((lb.basis || {}).bandAt || ''));
-    box.appendChild(el('p', 'bets-note',
-      '正式な買い目は朝のプランです。これは発走10分前のオッズ推移と照らし合わせた参考版で、変更は相手の追加だけです'
-      + (bandTime ? '（' + bandTime[1] + ' 時点の記録で判定）' : '')));
-    (Array.isArray(late.warnings) ? late.warnings : []).forEach(function (w) {
-      var wp = el('p', 'bets-note', String(w));
-      wp.style.color = '#b3261e';
-      wp.style.fontWeight = 'bold';
-      box.appendChild(wp);
-    });
-    var changes = Array.isArray(late.changes) ? late.changes : [];
-    if (late.unchanged || !changes.length) {
-      box.appendChild(el('p', 'bets-note', '朝のプランからの変更はありません（推移と照らし合わせて変更なし）'));
-    } else {
-      var clist = el('ul', 'bets-list');
-      changes.forEach(function (c) {
-        var li = el('li', 'bets-group-note');
-        li.appendChild(el('p', 'bets-note', '変更：' + String((c && c.text) || '')));
-        clist.appendChild(li);
-      });
-      box.appendChild(clist);
-    }
-    var list = el('ul', 'bets-list');
-    var total = 0;
-    function noteRow(b) {
-      if (b.reason) {
-        var note = el('li', 'bets-group-note');
-        note.appendChild(el('p', 'bets-note', b.reason));
-        list.appendChild(note);
-      }
-      if (Array.isArray(b.addedPartners) && b.addedPartners.length) {
-        var add = el('li', 'bets-group-note');
-        add.appendChild(el('p', 'bets-note',
-          '直前版で相手に追加：' + b.addedPartners.map(function (n) { return String(n) + '番'; }).join('・')));
-        list.appendChild(add);
-      }
-    }
-    bets.forEach(function (b) {
-      var combos = Array.isArray(b.combos) ? b.combos : [];
-      if (!combos.length) return;
-      total += combos.length * 100;
-      var st = betStructure(b.kind, combos, (detail.horses || []).length);
-      if (st) {
-        var sli = el('li', 'bets-row');
-        sli.appendChild(el('span', 'bets-kind', b.kind + '（' + st.label + '）'));
-        var scells = el('span', 'bets-combos');
-        scells.appendChild(el('span', 'bets-combo',
-          st.text + '（' + combos.length + '点・' + (combos.length * 100).toLocaleString('ja-JP') + '円）'));
-        sli.appendChild(scells);
-        list.appendChild(sli);
-        noteRow(b);
-        return;
-      }
-      betGroups(b.kind, combos, marks, names).forEach(function (g, gi) {
-        var li = el('li', 'bets-row');
-        li.appendChild(el('span', 'bets-kind', gi === 0 ? b.kind : ''));
-        var cells = el('span', 'bets-combos');
-        g.lines.forEach(function (ln) {
-          cells.appendChild(el('span', 'bets-combo',
-            ln.text + '（' + ln.combos.length + '点・' + (ln.combos.length * 100).toLocaleString('ja-JP') + '円）'));
-        });
-        li.appendChild(cells);
-        list.appendChild(li);
-        noteRow(b);
-      });
-    });
-    box.appendChild(list);
-    var sum = '合計 ' + (total / 100) + '点（100円ずつで' + total.toLocaleString('ja-JP') + '円）';
-    box.appendChild(el('p', 'bets-sum', sum));
-    return box;
-  }
-
-  /* While a race has a morning plan but no late version yet, the
-     bets page says when the late version will appear — but only
-     before the race starts (after the off it would be a false
-     promise, and races whose 10-minute band was never recorded
-     simply keep the morning plan). */
-  function lateBetPendingNote(detail) {
-    var time = detail.startTime || detail.scheduledStartTime || '';
-    if (!detail.date || !/^\d{2}:\d{2}/.test(String(time))) return null;
-    var post = new Date(String(detail.date) + 'T' + String(time).slice(0, 5) + ':00+09:00');
-    if (isNaN(post.getTime()) || Date.now() >= post.getTime()) return null;
-    return '発走10分前に、オッズ推移と照らし合わせた直前版の買い目が出ます';
-  }
-
-
   /* 買い目タグ (2026-12-01, user spec): the racecard and the WIN5
      list each carry one "買い目" tag that opens a separate bets
      page (#/b/<raceId>, #/win5/bets).  The triple-umantan list
@@ -979,33 +871,15 @@
         String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '') + '　買い目');
       var slot = el('div');
       app.appendChild(slot);
-      var show = function (lb) {
-        slot.textContent = '';
-        /* With a late version, it is the main display and the
-           morning plan stays below it, labelled as the pre-check
-           original (2026-12-04, user order). */
-        if (lb) {
-          var lateBox = renderLateBets(detail, lb);
-          if (lateBox) slot.appendChild(lateBox);
-          slot.appendChild(el('p', 'message', '朝のプラン（発走10分前の照らし合わせ前）'));
-          var morningBox = renderBets(detail);
-          if (morningBox) { slot.appendChild(morningBox); return; }
-          if (lateBox) return;
-          slot.appendChild(el('p', 'message', 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）'));
-          return;
-        }
-        var box = renderBets(detail);
-        if (box) {
-          slot.appendChild(box);
-          var note = lateBetPendingNote(detail);
-          if (note) slot.appendChild(el('p', 'message', note));
-        } else {
-          slot.appendChild(el('p', 'message', 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）'));
-        }
-      };
-      fetchJson(staticLateBetUrl(id)).then(function (lb) {
-        show(lb && lb.late && Array.isArray(lb.late.items) ? lb : null);
-      }).catch(function () { show(null); });
+      /* The morning plan (preRaceBet) is the only bets display
+         (2026-12-04: the late version was removed at the user's
+         order — "推移はいらない。消して"). */
+      var box = renderBets(detail);
+      if (box) {
+        slot.appendChild(box);
+      } else {
+        slot.appendChild(el('p', 'message', 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）'));
+      }
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     fetchJson(staticRaceUrl(id)).then(function (body) {
@@ -1536,9 +1410,6 @@
       var tkChip = el('a', 'bet-chip', '展開');
       tkChip.href = '#/t/' + encodeURIComponent(String(id));
       tags.appendChild(tkChip);
-      var odChip = el('a', 'bet-chip', 'オッズ推移');
-      odChip.href = '#/o/' + encodeURIComponent(String(id));
-      tags.appendChild(odChip);
       app.appendChild(tags);
       var marks = marksByNumber(detail);
       var table = el('table', 'racecard');
@@ -1606,257 +1477,6 @@
     }).catch(function () { renderMessage('レース情報がありません'); });
   }
 
-  /* オッズ推移 page (#/o/<id>), opened from the オッズ推移 tag beside
-     展開 on the racecard (2026-12-04, user order).  A display of the
-     recorded market prices only: the research captures (morning
-     checkpoints and the 30/10/5/2-minute pre-race bands) republished
-     as api-static/odds-timeline/<raceId>.json by
-     scripts/arvexq_odds_timeline_static.mjs.  The forecast itself
-     stays odds-free; nothing here feeds a mark or a probability.
-     Layout (revised 2026-12-04, user screenshot report "みきれてる
-     はやく"): four columns — horse number (frame colour) / one wide
-     cell carrying the full horse name, the sparkline of the win odds
-     across the recorded points (log scale), the first -> last odds
-     and the popularity rank movement, each on its own line / latest
-     win odds / latest popularity rank.  The name and movement lines
-     wrap instead of truncating: the racecard .hname/.hsub ellipsis
-     is overridden inline for this page only, so nothing is cut off
-     on a phone-width screen.  Rows are ordered by the latest
-     popularity rank.  A race with no recorded points yet simply has
-     no file and shows the empty message.
-     The buy mark (2026-12-04, user order): a horse whose recorded
-     movement marks it as one the money gathered on -- popularity
-     rank improved by two or more, or win odds shortened by a
-     quarter or more, between the first and last recorded points --
-     gets a red 買い badge beside its name, with the reason in small
-     type (人気 5→3 / オッズ 8.0→5.6).  A race with no such horse
-     shows no badge; nothing is forced.  Each row also carries the
-     direction of its own odds in words (▼ 買われている /
-     ▲ 見放されている / → ほぼ横ばい, a tenth either way).  All of it
-     is a reading of the recorded numbers only -- no claim about
-     what will win. */
-  function oddsTrendSparkline(values) {
-    var present = [];
-    values.forEach(function (v, i) {
-      if (typeof v === 'number' && isFinite(v) && v > 0) present.push({ v: v, i: i });
-    });
-    if (!present.length) return '';
-    var w = 96, h = 28, pad = 3;
-    var logs = present.map(function (p) { return Math.log(p.v); });
-    var lo = Math.min.apply(null, logs), hi = Math.max.apply(null, logs);
-    var n = values.length;
-    var pts = present.map(function (p) {
-      var x = n === 1 ? w / 2 : pad + (w - 2 * pad) * p.i / (n - 1);
-      var y = hi === lo ? h / 2 : pad + (h - 2 * pad) * (1 - (Math.log(p.v) - lo) / (hi - lo));
-      return x.toFixed(1) + ',' + y.toFixed(1);
-    });
-    var last = pts[pts.length - 1].split(',');
-    return '<svg width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '" aria-hidden="true">'
-      + '<polyline points="' + pts.join(' ') + '" fill="none" stroke="#146c2e" stroke-width="1.5"/>'
-      + '<circle cx="' + last[0] + '" cy="' + last[1] + '" r="2.2" fill="#146c2e"/></svg>';
-  }
-
-  /* Direction of one horse's win odds between the first and last
-     recorded points.  A tenth either way is the line between a real
-     move and noise: at or below 0.90 the price shortened (money
-     gathering), at or above 1.10 it drifted (money leaving), and
-     between them it is essentially flat. */
-  function oddsTrendDirection(firstOdds, lastOdds) {
-    if (typeof firstOdds !== 'number' || typeof lastOdds !== 'number'
-        || !isFinite(firstOdds) || !isFinite(lastOdds)
-        || firstOdds <= 0 || lastOdds <= 0) return null;
-    var ratio = lastOdds / firstOdds;
-    if (ratio <= 0.9) return { kind: 'bought', arrow: '▼', label: '買われている', color: '#146c2e', ratio: ratio };
-    if (ratio >= 1.1) return { kind: 'drifted', arrow: '▲', label: '見放されている', color: '#b3261e', ratio: ratio };
-    return { kind: 'flat', arrow: '→', label: 'ほぼ横ばい', color: '#888888', ratio: ratio };
-  }
-
-  /* The buy mark (2026-12-04, user order): the recorded movement
-     that counts as "money gathering on this horse" -- the
-     popularity rank improved by two or more, or the win odds
-     shortened by a quarter or more, between the first and last
-     recorded points.  Returns the small-type reasons to print
-     beside the badge, or null when neither happened.  Needs two
-     recorded points; a single point has no movement to read. */
-  function oddsTrendBuyReasons(seen, rankFirst, rankLast) {
-    if (!seen || seen.length < 2) return null;
-    var reasons = [];
-    if (rankFirst != null && rankLast != null && rankFirst - rankLast >= 2) {
-      reasons.push('人気 ' + rankFirst + '→' + rankLast);
-    }
-    var firstOdds = seen[0], lastOdds = seen[seen.length - 1];
-    if (firstOdds > 0 && lastOdds <= firstOdds * 0.75) {
-      reasons.push('オッズ ' + firstOdds.toFixed(1) + '→' + lastOdds.toFixed(1));
-    }
-    return reasons.length ? reasons : null;
-  }
-
-  function renderOddsTrend(id) {
-    var done = function (detail) {
-      betShell('#/r/' + encodeURIComponent(String(id)), '← 出走表',
-        String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '') + '　オッズ推移');
-      var slot = el('div');
-      app.appendChild(slot);
-      fetchJson(staticOddsTimelineUrl(id)).then(function (body) {
-        var points = body && Array.isArray(body.points) ? body.points : [];
-        points = points.filter(function (p) { return p && p.win && typeof p.win === 'object'; });
-        if (!points.length) {
-          slot.appendChild(el('p', 'jushoshiki-none', 'オッズ推移はまだありません（記録が始まると表示されます）'));
-          return;
-        }
-        var latest = points[points.length - 1];
-        var first = points[0];
-        var upd = /T(\d{2}:\d{2})/.exec(String(body.updatedAt || latest.at || ''));
-        var meta = el('p', 'course-line',
-          '発走 ' + String(body.postTime || detail.startTime || '') + '　最終更新 ' + (upd ? upd[1] : ''));
-        slot.appendChild(meta);
-        var scratched = {};
-        (Array.isArray(latest.scratched) ? latest.scratched : []).forEach(function (n) { scratched[Number(n)] = true; });
-        /* The published marks, from the same source the racecard
-           uses (unifiedForecast.marks via marksByNumber), so this
-           page can be read against the 買い badges below: a horse
-           carrying both a mark and a badge is visible at a glance
-           (2026-12-04, user order "アプリの印も入れて").  Never
-           recomputed here; horses with no mark stay blank. */
-        var marks = marksByNumber(detail);
-        var rows = raceRows(detail).map(function (row) {
-          var key = String(row.number);
-          var series = points.map(function (p) {
-            var v = Number(p.win[key]);
-            return isFinite(v) && v > 0 ? v : null;
-          });
-          var rankFirst = Number((first.popularity || {})[key]);
-          var rankLast = Number((latest.popularity || {})[key]);
-          return {
-            row: row, series: series,
-            odds: series[series.length - 1],
-            rankFirst: isFinite(rankFirst) && rankFirst > 0 ? rankFirst : null,
-            rankLast: isFinite(rankLast) && rankLast > 0 ? rankLast : null
-          };
-        });
-        rows.sort(function (a, b) {
-          var ra = a.rankLast == null ? 999 : a.rankLast;
-          var rb = b.rankLast == null ? 999 : b.rankLast;
-          return ra - rb || a.row.number - b.row.number;
-        });
-        var table = el('table', 'racecard');
-        var colgroup = document.createElement('colgroup');
-        ['col-number', 'col-mark', 'col-name', 'col-winprob', 'col-top3prob'].forEach(function (c) {
-          var col = document.createElement('col');
-          col.className = c;
-          colgroup.appendChild(col);
-        });
-        table.appendChild(colgroup);
-        var thead = el('thead');
-        var htr = el('tr');
-        htr.appendChild(el('th', 'number', '馬番'));
-        htr.appendChild(el('th', 'mark', '印'));
-        htr.appendChild(el('th', 'name', '馬名・推移'));
-        htr.appendChild(el('th', 'winprob', '単勝'));
-        htr.appendChild(el('th', 'top3prob', '人気'));
-        thead.appendChild(htr);
-        table.appendChild(thead);
-        var tbody = el('tbody');
-        /* Lines on this page wrap in full: the racecard .hname/.hsub
-           rules ellipsise, which cut off horse names and the movement
-           text on phone-width screens (2026-12-04 screenshot report). */
-        var wrapLine = function (cls, text) {
-          var node = el('div', cls, text);
-          node.style.whiteSpace = 'normal';
-          node.style.overflow = 'visible';
-          node.style.textOverflow = 'clip';
-          return node;
-        };
-        rows.forEach(function (item) {
-          var row = item.row;
-          var tr = el('tr');
-          var waku = row.frame >= 1 && row.frame <= 8 ? ' waku' + row.frame : '';
-          tr.appendChild(el('td', 'number' + waku, row.number));
-          tr.appendChild(el('td', 'mark', marks[row.number] || ''));
-          var mainTd = el('td', 'name');
-          var seen = item.series.filter(function (v) { return v != null; });
-          var nameNode = wrapLine('hname', row.name);
-          /* The buy mark beside the name (2026-12-04, user order):
-             a red 買い badge with the reason in small type, only on
-             the horses whose recorded movement qualifies.  Scratched
-             horses and horses with no movement get nothing. */
-          var buyReasons = scratched[row.number] ? null
-            : oddsTrendBuyReasons(seen, item.rankFirst, item.rankLast);
-          if (buyReasons) {
-            var buyBadge = el('span', null, '買い');
-            buyBadge.style.display = 'inline-block';
-            buyBadge.style.marginLeft = '6px';
-            buyBadge.style.padding = '0 8px';
-            buyBadge.style.fontSize = '12px';
-            buyBadge.style.fontWeight = 'bold';
-            buyBadge.style.lineHeight = '1.7';
-            buyBadge.style.color = '#ffffff';
-            buyBadge.style.background = '#b3261e';
-            buyBadge.style.borderRadius = '6px';
-            buyBadge.style.whiteSpace = 'nowrap';
-            buyBadge.style.verticalAlign = 'middle';
-            nameNode.appendChild(buyBadge);
-            var buyWhy = el('span', null, buyReasons.join('・'));
-            buyWhy.style.marginLeft = '6px';
-            buyWhy.style.fontSize = '11px';
-            buyWhy.style.fontWeight = 'normal';
-            buyWhy.style.color = '#555555';
-            buyWhy.style.whiteSpace = 'normal';
-            nameNode.appendChild(buyWhy);
-          }
-          mainTd.appendChild(nameNode);
-          if (scratched[row.number]) mainTd.appendChild(el('div', 'hsub', '取消'));
-          var spark = el('div');
-          spark.innerHTML = oddsTrendSparkline(item.series);
-          mainTd.appendChild(spark);
-          if (seen.length) {
-            mainTd.appendChild(wrapLine('hsub',
-              seen[0].toFixed(1) + ' → ' + seen[seen.length - 1].toFixed(1)));
-            /* The direction of the move, spelled out with an arrow
-               and a colour, so the numbers are not left to speak for
-               themselves (2026-12-04, user report "わかりにくい").
-               Needs two recorded points; a single point has no
-               direction to read. */
-            if (seen.length >= 2) {
-              var dir = oddsTrendDirection(seen[0], seen[seen.length - 1]);
-              if (dir) {
-                var dirNode = el('div', 'hsub');
-                dirNode.style.whiteSpace = 'normal';
-                dirNode.style.overflow = 'visible';
-                dirNode.style.textOverflow = 'clip';
-                var dirSpan = el('span', null, dir.arrow + ' ' + dir.label);
-                dirSpan.style.color = dir.color;
-                dirSpan.style.fontWeight = 'bold';
-                dirNode.appendChild(dirSpan);
-                mainTd.appendChild(dirNode);
-              }
-            }
-            if (item.rankFirst != null && item.rankLast != null) {
-              mainTd.appendChild(wrapLine('hsub',
-                '人気 ' + item.rankFirst + ' → ' + item.rankLast));
-            }
-          }
-          tr.appendChild(mainTd);
-          tr.appendChild(el('td', 'winprob', item.odds != null ? item.odds.toFixed(1) : ''));
-          tr.appendChild(el('td', 'top3prob', item.rankLast != null ? String(item.rankLast) : ''));
-          tbody.appendChild(tr);
-        });
-        table.appendChild(tbody);
-        slot.appendChild(table);
-        slot.appendChild(el('p', 'hsub',
-          '記録時点：' + points.map(function (p) { return String(p.label || ''); }).join(' → ')));
-      }).catch(function () {
-        slot.appendChild(el('p', 'jushoshiki-none', 'オッズ推移はまだありません（記録が始まると表示されます）'));
-      });
-    };
-    if (raceCache[id]) { done(raceCache[id]); return; }
-    fetchJson(staticRaceUrl(id)).then(function (body) {
-      var detail = (body && body.detail) || {};
-      raceCache[id] = detail;
-      done(detail);
-    }).catch(function () { renderMessage('レース情報がありません'); });
-  }
-
   function render() {
     var hash = String(location.hash || '');
     var seg = hash.replace(/^#\/?/, '').split('/').map(function (s) {
@@ -1869,7 +1489,6 @@
     else if (seg[0] === 'triple') renderTripleList();
     else if (seg[0] === 'b' && seg.length >= 2) renderRaceBets(seg.slice(1).join('/'));
     else if (seg[0] === 't' && seg.length >= 2) renderTenkai(seg.slice(1).join('/'));
-    else if (seg[0] === 'o' && seg.length >= 2) renderOddsTrend(seg.slice(1).join('/'));
     else if (seg[0] === 'r' && seg.length >= 2) renderRace(seg.slice(1).join('/'));
     else renderVenues();
   }
