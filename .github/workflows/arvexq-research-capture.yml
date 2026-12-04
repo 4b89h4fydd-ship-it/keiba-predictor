@@ -22,17 +22,14 @@ name: arvexq-research-capture
 # harmless. Before the 6-hour job limit the loop hands over to a fresh
 # dispatch of itself.
 #
-# The odds loop also converts and publishes the app's odds-timeline
-# statics at every band commit (publish_timeline below; the combo job
-# has a matching step). The 2026-12-04 recurrence — the timeline sat
-# frozen at 12:04 JST while band commits kept landing every ~10 min —
-# showed why this must live here: these commits use GITHUB_TOKEN,
-# whose pushes cannot trigger workflows, and a workflow_run chain off
-# capture completions cannot fire while this loop is still running
-# (a long-running job "completes" only at handover). Converting at
-# each commit makes the display follow the data by construction.
-# arvexq-odds-timeline keeps its completion chain and schedule as
-# spare layers only.
+# The captures in this workflow are research-only records.  An
+# earlier design also converted them into the app's odds-timeline
+# statics and the late-bet statics from inside this loop; both app
+# features were removed on 2026-12-04 at the user's order
+# ("推移はいらない。消して"), so nothing here publishes to the app
+# any more.  The capture loop itself is unchanged: the bands and
+# combo checkpoints remain the material for the candidate A/B
+# verification (interim report 2026-12-09, judgement 2026-12-20).
 
 on:
   workflow_dispatch:
@@ -105,104 +102,12 @@ jobs:
               done
             fi
           }
-          publish_timeline() {
-            # Convert the research captures into the app's odds-timeline
-            # statics and publish them from inside this loop (see the
-            # header note: a completion chain cannot fire while this
-            # job runs, and GITHUB_TOKEN pushes trigger nothing).
-            git -c rebase.autoStash=true pull -q --rebase origin main || true
-            if ! node scripts/arvexq_odds_timeline_static.mjs \
-              --research-dir rewrite/data/research \
-              --out-dir arvexq/ui/static/api-static/odds-timeline; then
-              echo "publish_timeline: conversion failed; retrying at the next commit"
-              return 0
-            fi
-            git add arvexq/ui/static/api-static/odds-timeline
-            if git diff --cached --quiet; then
-              return 0
-            fi
-            git commit -q -m "data: odds timeline static"
-            for t in 1 2 3 4 5; do
-              if git push -q origin HEAD:main; then
-                gh workflow run arvexq-pages.yml --ref main || true
-                return 0
-              fi
-              git fetch origin main
-              if ! git -c rebase.autoStash=true pull --rebase origin main; then
-                # Same recovery as arvexq-odds-timeline: a parallel
-                # publish rewrote the same generated files. Restart
-                # from fresh main and regenerate on top of it.
-                git rebase --abort || true
-                git reset --hard origin/main
-                if ! node scripts/arvexq_odds_timeline_static.mjs \
-                  --research-dir rewrite/data/research \
-                  --out-dir arvexq/ui/static/api-static/odds-timeline; then
-                  return 0
-                fi
-                git add arvexq/ui/static/api-static/odds-timeline
-                if git diff --cached --quiet; then
-                  return 0
-                fi
-                git commit -q -m "data: odds timeline static"
-              fi
-            done
-            echo "publish_timeline: could not publish; retrying at the next commit"
-          }
-          publish_late_bets() {
-            # Build the app's late-bet (直前版) statics from the same
-            # captures and publish them from inside this loop, for the
-            # same reason as publish_timeline: this cadence is the only
-            # one that follows the band commits (the 10-minute band is
-            # what the late version is judged on, so it must be built
-            # here, minutes after that band lands).  A failure here
-            # must never disturb the capture loop.
-            git -c rebase.autoStash=true pull -q --rebase origin main || true
-            if ! node scripts/arvexq_late_bet.mjs \
-              --research-dir rewrite/data/research \
-              --packs-dir arvexq/ui/static/api-static/race \
-              --out-dir arvexq/ui/static/api-static/late-bet \
-              --ledger-dir rewrite/data/research/late_bet \
-              --date "$DATE"; then
-              echo "publish_late_bets: generation failed; retrying at the next commit"
-              return 0
-            fi
-            git add arvexq/ui/static/api-static/late-bet rewrite/data/research/late_bet || true
-            if git diff --cached --quiet; then
-              return 0
-            fi
-            git commit -q -m "data: late bet static"
-            for t in 1 2 3 4 5; do
-              if git push -q origin HEAD:main; then
-                gh workflow run arvexq-pages.yml --ref main || true
-                return 0
-              fi
-              git fetch origin main
-              if ! git -c rebase.autoStash=true pull --rebase origin main; then
-                git rebase --abort || true
-                git reset --hard origin/main
-                if ! node scripts/arvexq_late_bet.mjs \
-                  --research-dir rewrite/data/research \
-                  --packs-dir arvexq/ui/static/api-static/race \
-                  --out-dir arvexq/ui/static/api-static/late-bet \
-                  --ledger-dir rewrite/data/research/late_bet \
-                  --date "$DATE"; then
-                  return 0
-                fi
-                git add arvexq/ui/static/api-static/late-bet rewrite/data/research/late_bet || true
-                if git diff --cached --quiet; then
-                  return 0
-                fi
-                git commit -q -m "data: late bet static"
-              fi
-            done
-            echo "publish_late_bets: could not publish; retrying at the next commit"
-          }
           START=$(date +%s); i=0
           while [ "$(TZ=Asia/Tokyo date +%H%M)" -lt 2135 ]; do
             node scripts/arvexq_research_odds_bands.mjs --date "$DATE" \
               --manifest-dir dist-live-relay || true
             i=$((i+1))
-            if [ $((i % 5)) -eq 0 ]; then commit_bands; publish_timeline; publish_late_bets; fi
+            if [ $((i % 5)) -eq 0 ]; then commit_bands; fi
             if [ $(( $(date +%s) - START )) -gt 19800 ]; then
               gh workflow run arvexq-research-capture.yml --ref main -f job=odds || true
               break
@@ -210,8 +115,6 @@ jobs:
             sleep 120
           done
           commit_bands
-          publish_timeline
-          publish_late_bets
 
   combo-checkpoints:
     if: >-
@@ -260,26 +163,6 @@ jobs:
               sleep $((t*3))
             done
           fi
-      - name: Publish odds timeline from the fresh combo data
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git config user.name "ARVEXQ Research Bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          node scripts/arvexq_odds_timeline_static.mjs \
-            --research-dir rewrite/data/research \
-            --out-dir arvexq/ui/static/api-static/odds-timeline
-          git add arvexq/ui/static/api-static/odds-timeline
-          if ! git diff --cached --quiet; then
-            git commit -q -m "data: odds timeline static"
-            for t in 1 2 3 4 5; do
-              git -c rebase.autoStash=true pull -q --rebase origin main && git push -q origin HEAD:main && break
-              sleep $((t*3))
-            done
-            gh workflow run arvexq-pages.yml --ref main || true
-          fi
-
   materials:
     if: >-
       (github.event_name == 'workflow_dispatch' && (inputs.job == 'all' || inputs.job == 'materials')) ||
