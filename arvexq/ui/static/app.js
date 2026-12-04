@@ -1090,9 +1090,12 @@
     }).join('｜');
   }
 
-  /* 展開予想 (2026-12-03 rework, user order): four-stage formation
-     (スタート -> 3コーナー -> 4コーナー -> ラスト) for each pace
-     pattern. The 展開 tag shows the pattern probabilities and the
+  /* 展開予想 (2026-12-03 rework, user order): five-stage formation
+     (スタート -> 3コーナー -> 4コーナー -> ラスト -> ゴール) for each
+     pace pattern. The ゴール column (added 2026-12-04, user order:
+     「展開予想で、ゴールはこうなる、みたいなんないの？」) is the
+     projected finishing order under the chosen pattern, from the
+     engine's goal ratio in pace.py mirrored below. The 展開 tag shows the pattern probabilities and the
      most likely pattern's formation straight away: the user asked
      for exactly the expanded view without pressing a button first
      (2026-12-03 follow-up), so the 「各展開確率表示」 toggle is
@@ -1116,7 +1119,7 @@
      the engine's normalize does, so a past run from an aborted
      race no longer places its horse at the front. */
   var TK_FRONT_RATIO = 0.35;
-  var TK_STAGES = ['start', 'turn3', 'turn4', 'straight'];
+  var TK_STAGES = ['start', 'turn3', 'turn4', 'straight', 'goal'];
   var TK_SCENARIOS = [
     { key: 'slow', label: 'スロー', sub: '前が残る' },
     { key: 'normal', label: 'ミドル', sub: '標準的な流れ' },
@@ -1191,6 +1194,28 @@
     return base;
   }
 
+  /* The engine's per-scenario goal ratio (pace.py goal_ratio):
+     the projected position at the finish. The historical finish
+     ratio outweighs the 4C position and the scenario adjustments
+     are stronger than the straight's, so a fast pattern drops the
+     front further back and brings proven closers forward, while
+     a slow pattern lets a lone front runner hold on. */
+  function tkGoalRatio(p, scenario, frontCount, pressure) {
+    if (p.c4 == null || p.fin == null) return null;
+    var base = 0.35 * p.c4 + 0.65 * p.fin;
+    var isFront = p.start != null && p.start <= TK_FRONT_RATIO;
+    var closing = p.closing || 0;
+    if (scenario === 'fast') {
+      if (isFront) base += 0.16 * pressure * 2;
+      if (closing > 0.05) base -= 0.13;
+      else if (closing < -0.05) base += 0.06;
+    } else if (scenario === 'slow') {
+      if (isFront && frontCount <= 1) base -= 0.10;
+      if (closing > 0.05) base += 0.09;
+    }
+    return base;
+  }
+
   function tkModel(detail) {
     var profs = {};
     var names = {};
@@ -1208,7 +1233,8 @@
         start: tkOrder(profs, function (p) { return p.start; }),
         turn3: tkOrder(profs, function (p) { return p.c3; }),
         turn4: tkOrder(profs, function (p) { return p.c4; }),
-        straight: tkOrder(profs, function (p) { return tkStraightRatio(p, sc, front.length, pressure); })
+        straight: tkOrder(profs, function (p) { return tkStraightRatio(p, sc, front.length, pressure); }),
+        goal: tkOrder(profs, function (p) { return tkGoalRatio(p, sc, front.length, pressure); })
       };
     });
     var styles = {};
@@ -1276,7 +1302,7 @@
     var table = el('table', 'tk-table');
     var thead = el('thead');
     var htr = el('tr');
-    ['馬', '脚質', 'スタート', '3角', '4角', 'ラスト', '見立て'].forEach(function (t) {
+    ['馬', '脚質', 'スタート', '3角', '4角', 'ラスト', 'ゴール', '見立て'].forEach(function (t) {
       htr.appendChild(el('th', '', t));
     });
     thead.appendChild(htr);
@@ -1304,7 +1330,7 @@
         }
         tr.appendChild(td);
       });
-      tr.appendChild(el('td', 'tk-verdict', tkVerdict(model.styles[n], pos.straight[n])));
+      tr.appendChild(el('td', 'tk-verdict', tkVerdict(model.styles[n], pos.goal[n])));
       tbody.appendChild(tr);
     });
     /* Runners without corner evidence are not placed, but they
@@ -1376,7 +1402,7 @@
       panel.appendChild(tabs);
       panel.appendChild(tkStageTable(model, current));
       panel.appendChild(el('p', 'tk-note',
-        '数字は各時点の想定順位。矢印は前の時点からの動き（⇈大きく前進／↑前進／→変わらず／↓後退／⇊大きく後退）'));
+        '数字は各時点の想定順位。ゴールはその展開での着順の想定。矢印は前の時点からの動き（⇈大きく前進／↑前進／→変わらず／↓後退／⇊大きく後退）'));
     }
     drawPanel();
     return box;
