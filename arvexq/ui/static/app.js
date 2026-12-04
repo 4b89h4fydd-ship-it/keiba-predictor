@@ -401,6 +401,15 @@
         list.appendChild(li);
       });
       app.appendChild(list);
+      /* The list closes with the published plan's total points
+         and purchase amount (2026-12-04, user order "全部の点数、
+         金額だして") — the same total the X post and the bets
+         screen carry.  A file without a plan shows no total. */
+      var plan = body && body.plan;
+      if (plan && plan.points) {
+        app.appendChild(el('p', 'bets-sum',
+          '合計 ' + plan.points + '点（' + (plan.points * 100).toLocaleString('ja-JP') + '円）'));
+      }
     }).catch(function () {
       jushoshikiShell('WIN5');
       app.appendChild(el('p', 'jushoshiki-none', 'WIN5：本日対象なし'));
@@ -442,12 +451,21 @@
         });
         groups.forEach(function (g) {
           li.appendChild(jushoshikiSelected(
-            g.axis + '-' + g.seconds.join('.'),
+            g.axis + '-' + g.seconds.join('.') + '（' + g.seconds.length + '点）',
             g.reasons.length ? g.reasons.join('') : null));
         });
         list.appendChild(li);
       });
       app.appendChild(list);
+      /* Every group carries its pair count, and the list closes
+         with the total points and purchase amount (2026-12-04,
+         user order "全部の点数、金額だして") — the same total the
+         X post and the bets screen carry. */
+      var totalPoints = races.reduce(function (n, r) {
+        return n * Math.max(1, (Array.isArray(r.selected) ? r.selected.length : 0));
+      }, 1);
+      app.appendChild(el('p', 'bets-sum',
+        '合計 ' + totalPoints + '点（' + (totalPoints * 100).toLocaleString('ja-JP') + '円）'));
     }).catch(function () {
       jushoshikiShell('トリプル馬単');
       app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし'));
@@ -744,12 +762,17 @@
       var combos = Array.isArray(b.combos) ? b.combos : [];
       if (!combos.length) return;
       total += combos.length * 100;
+      /* Every kind and axis group carries its points and purchase
+         amount (2026-12-04, user order "全部の点数、金額だして");
+         the total line below already had both.  Purchase money
+         only — no payout or hit display on this screen. */
       var st = betStructure(b.kind, combos, (detail.horses || []).length);
       if (st) {
         var sli = el('li', 'bets-row');
         sli.appendChild(el('span', 'bets-kind', b.kind + '（' + st.label + '）'));
         var scells = el('span', 'bets-combos');
-        scells.appendChild(el('span', 'bets-combo', st.text));
+        scells.appendChild(el('span', 'bets-combo',
+          st.text + '（' + combos.length + '点・' + (combos.length * 100).toLocaleString('ja-JP') + '円）'));
         sli.appendChild(scells);
         list.appendChild(sli);
         noteRow(b);
@@ -760,7 +783,8 @@
         li.appendChild(el('span', 'bets-kind', gi === 0 ? b.kind : ''));
         var cells = el('span', 'bets-combos');
         g.lines.forEach(function (ln) {
-          cells.appendChild(el('span', 'bets-combo', ln.text));
+          cells.appendChild(el('span', 'bets-combo',
+            ln.text + '（' + ln.combos.length + '点・' + (ln.combos.length * 100).toLocaleString('ja-JP') + '円）'));
         });
         li.appendChild(cells);
         list.appendChild(li);
@@ -962,7 +986,8 @@
         var race = byId[String(leg.raceId)] || {};
         var picks = Array.isArray(leg.picks) ? leg.picks : [];
         var sub = String(race.track || '') + String(race.raceNumber) + 'R';
-        var head = 'WIN' + (i + 1) + '　' + (race.title ? String(race.title) + '（' + sub + '）' : sub);
+        var head = 'WIN' + (i + 1) + '　' + (race.title ? String(race.title) + '（' + sub + '）' : sub)
+          + '（' + picks.length + '点）';
         box.appendChild(el('h3', 'bets-title', head));
         var nums = el('p', null);
         nums.appendChild(el('span', 'bets-combo',
@@ -1004,7 +1029,7 @@
         var picks = Array.isArray(race.selected) ? race.selected : [];
         points *= Math.max(1, picks.length);
         var li = el('li', 'bets-row');
-        li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目'));
+        li.appendChild(el('span', 'bets-kind', (i + 1) + 'R目（' + picks.length + '点）'));
         var cells = el('span', 'bets-combos');
         cells.appendChild(el('span', 'bets-leg', String(race.track || '') + String(race.raceNumber) + 'R'));
         var groups = [], byAxis = {};
