@@ -1,5 +1,5 @@
 {
- "version": "arvexq-late-bet-v1",
+ "version": "arvexq-late-bet-v2",
  "raceId": "nar-2026-12-04-笠松-01",
  "date": "2026-12-04",
  "track": "笠松",
@@ -16,14 +16,18 @@
    "mark": "○",
    "reasons": [
     "人気 4→2"
-   ]
+   ],
+   "oddsRatio": 2.635,
+   "popularityGain": 2
   },
   "3": {
    "mark": "◎",
    "reasons": [
     "人気 4→1",
     "オッズ 10.4→1.0"
-   ]
+   ],
+   "oddsRatio": 0.096,
+   "popularityGain": 3
   }
  },
  "axis": {

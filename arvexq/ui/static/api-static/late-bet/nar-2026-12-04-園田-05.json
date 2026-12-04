@@ -1,5 +1,5 @@
 {
- "version": "arvexq-late-bet-v1",
+ "version": "arvexq-late-bet-v2",
  "raceId": "nar-2026-12-04-園田-05",
  "date": "2026-12-04",
  "track": "園田",
@@ -16,13 +16,17 @@
    "mark": null,
    "reasons": [
     "オッズ 14.3→7.7"
-   ]
+   ],
+   "oddsRatio": 0.538,
+   "popularityGain": 1
   },
   "10": {
    "mark": null,
    "reasons": [
     "人気 9→6"
-   ]
+   ],
+   "oddsRatio": 0.78,
+   "popularityGain": 3
   }
  },
  "axis": {

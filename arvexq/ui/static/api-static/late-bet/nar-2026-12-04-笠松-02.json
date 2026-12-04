@@ -1,5 +1,5 @@
 {
- "version": "arvexq-late-bet-v1",
+ "version": "arvexq-late-bet-v2",
  "raceId": "nar-2026-12-04-笠松-02",
  "date": "2026-12-04",
  "track": "笠松",
@@ -16,26 +16,34 @@
    "mark": "☆",
    "reasons": [
     "オッズ 44.4→21.0"
-   ]
+   ],
+   "oddsRatio": 0.473,
+   "popularityGain": 1
   },
   "6": {
    "mark": "▲",
    "reasons": [
     "オッズ 8.5→6.2"
-   ]
+   ],
+   "oddsRatio": 0.729,
+   "popularityGain": 0
   },
   "7": {
    "mark": "◎",
    "reasons": [
     "人気 4→2",
     "オッズ 9.2→4.1"
-   ]
+   ],
+   "oddsRatio": 0.446,
+   "popularityGain": 2
   },
   "10": {
    "mark": null,
    "reasons": [
     "オッズ 111.2→29.2"
-   ]
+   ],
+   "oddsRatio": 0.263,
+   "popularityGain": 1
   }
  },
  "axis": {
@@ -119,15 +127,15 @@
   "changes": [
    {
     "type": "add-wide-partner",
-    "horse": 5,
-    "mark": "☆",
-    "text": "ワイドの相手に5番（☆）を追加 — 発走10分前にかけて買われています（オッズ 44.4→21.0）"
-   },
-   {
-    "type": "add-wide-partner",
     "horse": 10,
     "mark": null,
     "text": "ワイドの相手に10番（無印）を追加 — 発走10分前にかけて買われています（オッズ 111.2→29.2）"
+   },
+   {
+    "type": "add-wide-partner",
+    "horse": 5,
+    "mark": "☆",
+    "text": "ワイドの相手に5番（☆）を追加 — 発走10分前にかけて買われています（オッズ 44.4→21.0）"
    }
   ],
   "warnings": [],
