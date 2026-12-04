@@ -91,7 +91,24 @@ jobs:
               break
             fi
             git fetch origin main
-            git -c rebase.autoStash=true pull --rebase origin main
+            if ! git -c rebase.autoStash=true pull --rebase origin main; then
+              # Rebase conflict (2026-12-04: a parallel timeline commit
+              # rewrote the same files and the old loop never recovered,
+              # leaving the tree mid-rebase).  Restart from fresh main
+              # and regenerate on top of it instead.
+              git rebase --abort || true
+              git reset --hard origin/main
+              node scripts/arvexq_odds_timeline_static.mjs \
+                --research-dir rewrite/data/research \
+                --out-dir arvexq/ui/static/api-static/odds-timeline
+              git add arvexq/ui/static/api-static/odds-timeline
+              if git diff --cached --quiet; then
+                done_push=1
+                break
+              fi
+              git commit -m "data: odds timeline static"
+              continue
+            fi
             git add arvexq/ui/static/api-static/odds-timeline
             if git diff --cached --quiet && git diff origin/main --quiet -- arvexq/ui/static/api-static/odds-timeline; then
               done_push=1
