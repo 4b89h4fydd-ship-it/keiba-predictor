@@ -1,0 +1,73 @@
+name: arvexq-horse-news
+
+# Research only (2026-12-04, user order item 5): on JRA race days,
+# snapshot each horse's netkeiba latest-information text (stable
+# comment page) at T-30 and T-10 minutes before the off into
+# rewrite/data/research/horse_news/<date>.jsonl. Never fed into
+# prediction; stored so it can be tested weeks later with the same
+# "add it to the odds" method. Isolated from production flows.
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "対象日 YYYY-MM-DD（空欄なら当日 JST）"
+        required: false
+        type: string
+  schedule:
+    - cron: "25 0 * * 6,0"   # Sat/Sun 09:25 JST
+    - cron: "30 3 * * 6,0"   # Sat/Sun 12:30 JST (second start)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-horse-news
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q beautifulsoup4
+      - name: Poll comment pages at T-30/T-10 and commit each pass
+        env:
+          TARGET_DATE: ${{ inputs.date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          publish() {
+            git add rewrite/data/research/horse_news
+            if git diff --cached --quiet; then
+              return 0
+            fi
+            git commit -q -m "data: horse news capture"
+            for attempt in 1 2 3 4 5; do
+              if git push -q origin HEAD:main; then
+                return 0
+              fi
+              echo "::warning::push race (attempt $attempt); rebasing"
+              git pull -q --rebase origin main || git rebase --abort
+              sleep $((attempt * 5))
+            done
+            echo "::warning::horse news could not be pushed this pass"
+          }
+          while true; do
+            if [ -n "$TARGET_DATE" ]; then
+              python scripts/arvexq_horse_news_capture.py --date "$TARGET_DATE" --once || echo "::warning::capture pass failed"
+            else
+              python scripts/arvexq_horse_news_capture.py --once || echo "::warning::capture pass failed"
+            fi
+            publish
+            now=$(TZ=Asia/Tokyo date +%H%M)
+            if [ "$now" -ge 1740 ]; then
+              echo "HORSE_NEWS_DONE"
+              break
+            fi
+            sleep 240
+          done
