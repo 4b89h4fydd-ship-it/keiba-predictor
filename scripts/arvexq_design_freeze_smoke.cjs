@@ -103,7 +103,12 @@ const layoutBaseline={
   "renderTripleList": "80c7ba15a1f87d9a",
   "renderVenues": "eab5773146f73749",
   "renderRaceList": "52e4a9c5a1ba3905",
-  "renderRace": "fa95d452706c6cd4"
+  // Re-pinned 2026-12-04: user-directed odds-movement display — the
+  // racecard tag row gains an "オッズ推移" chip opening the recorded
+  // odds time-series page (#/o/<raceId>). The racecard table itself
+  // is unchanged. (The previous pin had already drifted from main
+  // before this change; this pin is the post-change body.)
+  "renderRace": "b9a36747c8c00efa"
 };
 const baseSource=baselineRef?baseText('arvexq/ui/static/app.js'):null;
 for(const [name,expected] of Object.entries(layoutBaseline))
@@ -112,3 +117,4 @@ for(const legacy of ['savedRevisionOriginalHtml','savedRevisionDiagnosisPanel','
   assert(!src.includes('function '+legacy+'('),'retired publication function resurrected: '+legacy);
 assert(!src.includes('p.savedForecastRevision?'),'retired revision fallback resurrected');
 console.log('ARVEXQ_DESIGN_UNCHANGED_AND_LEGACY_VIEWS_REMOVED_PASS');
+
