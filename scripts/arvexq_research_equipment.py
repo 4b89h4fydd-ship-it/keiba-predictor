@@ -152,10 +152,43 @@ def _parse_page(html: str, diag: dict, host_kind: str):
     return out
 
 
+GEAR_TERMS = ("ブリンカー", "メンコ", "シャドーロール", "チークピーセス", "バンテージ")
+
+
+def _comment_gear(date: str) -> dict[tuple[str, int], list[str]]:
+    """Stable comments mentioning gear, per (race_id, horseNo).
+
+    The entry table does not expose equipment (verified 2026-12-04),
+    but the collected stable comments (JRA only; NAR has no comment
+    pages) sometimes mention it — e.g. 片ブリンカーの効果. A mention
+    is recorded verbatim as a research signal; it is NOT proof of
+    today's equipment (the comment may describe the previous race).
+    """
+    out: dict[tuple[str, int], list[str]] = {}
+    for circuit in ("jra", "nar"):
+        path = os.path.join(FORWARD, date, circuit, "stable-comments.json")
+        try:
+            with open(path, encoding="utf-8") as fh:
+                data = json.load(fh)
+        except (OSError, ValueError):
+            continue
+        for race_id, race in (data.get("races") or {}).items():
+            for no, horse in ((race or {}).get("horses") or {}).items():
+                comment = (horse or {}).get("comment") or ""
+                terms = sorted({t for t in GEAR_TERMS if t in comment})
+                if terms:
+                    try:
+                        out[(race_id, int(no))] = terms
+                    except ValueError:
+                        continue
+    return out
+
+
 def capture(date: str, delay: float) -> int:
     import netkeiba_direct_collect as nk
 
     races = _race_ids(date)
+    comment_gear = _comment_gear(date)
     out_dir = os.path.join(RESEARCH, "equipment")
     os.makedirs(out_dir, exist_ok=True)
     out_path = os.path.join(out_dir, f"{date}.jsonl")
@@ -215,12 +248,16 @@ def capture(date: str, delay: float) -> int:
                 diag["horses"] += 1
                 diag["blinkerHorses"] += 1 if blinker else 0
                 diag["menkoHorses"] += 1 if menko else 0
+                mentions = comment_gear.get((race_id, no), [])
+                if mentions:
+                    diag["commentGearHorses"] = diag.get("commentGearHorses", 0) + 1
                 fh.write(json.dumps({
                     "version": "arvexq-research-equipment-v1",
                     "date": date, "circuit": circuit, "race": race_id,
                     "horseNo": no,
                     "name": (roster.get(str(no)) or {}).get("name"),
                     "blinker": blinker, "menko": menko, "markers": markers,
+                    "commentGear": mentions,
                 }, ensure_ascii=False, separators=(",", ":")) + "\n")
             time.sleep(delay)
     with open(os.path.join(out_dir, f"{date}.diag.json"), "w", encoding="utf-8") as fh:
