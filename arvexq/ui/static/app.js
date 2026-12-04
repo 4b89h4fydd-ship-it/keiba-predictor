@@ -58,6 +58,9 @@
   function staticLiveOddsUrl(id) {
     return arvexqBasePath() + 'api-static/live-odds/' + encodeURIComponent(String(id || '')) + '.json';
   }
+  function staticOddsTimelineUrl(id) {
+    return arvexqBasePath() + 'api-static/odds-timeline/' + encodeURIComponent(String(id || '')) + '.json';
+  }
   function staticTripleUrl(date) {
     return arvexqBasePath() + 'api-static/triple-umantan/' + encodeURIComponent(String(date || '')) + '.json';
   }
@@ -1420,6 +1423,9 @@
       var tkChip = el('a', 'bet-chip', '展開');
       tkChip.href = '#/t/' + encodeURIComponent(String(id));
       tags.appendChild(tkChip);
+      var odChip = el('a', 'bet-chip', 'オッズ推移');
+      odChip.href = '#/o/' + encodeURIComponent(String(id));
+      tags.appendChild(odChip);
       app.appendChild(tags);
       var marks = marksByNumber(detail);
       var table = el('table', 'racecard');
@@ -1487,6 +1493,132 @@
     }).catch(function () { renderMessage('レース情報がありません'); });
   }
 
+  /* オッズ推移 page (#/o/<id>), opened from the オッズ推移 tag beside
+     展開 on the racecard (2026-12-04, user order).  A display of the
+     recorded market prices only: the research captures (morning
+     checkpoints and the 30/10/5/2-minute pre-race bands) republished
+     as api-static/odds-timeline/<raceId>.json by
+     scripts/arvexq_odds_timeline_static.mjs.  The forecast itself
+     stays odds-free; nothing here feeds a mark or a probability.
+     Each row: horse number (frame colour) / name / latest win odds /
+     latest popularity rank / a sparkline of the win odds across the
+     recorded points (log scale) with the first -> last odds under it
+     / the popularity rank movement first -> last.  Rows are ordered
+     by the latest popularity rank.  A race with no recorded points
+     yet simply has no file and shows the empty message. */
+  function oddsTrendSparkline(values) {
+    var present = [];
+    values.forEach(function (v, i) {
+      if (typeof v === 'number' && isFinite(v) && v > 0) present.push({ v: v, i: i });
+    });
+    if (!present.length) return '';
+    var w = 96, h = 28, pad = 3;
+    var logs = present.map(function (p) { return Math.log(p.v); });
+    var lo = Math.min.apply(null, logs), hi = Math.max.apply(null, logs);
+    var n = values.length;
+    var pts = present.map(function (p) {
+      var x = n === 1 ? w / 2 : pad + (w - 2 * pad) * p.i / (n - 1);
+      var y = hi === lo ? h / 2 : pad + (h - 2 * pad) * (1 - (Math.log(p.v) - lo) / (hi - lo));
+      return x.toFixed(1) + ',' + y.toFixed(1);
+    });
+    var last = pts[pts.length - 1].split(',');
+    return '<svg width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '" aria-hidden="true">'
+      + '<polyline points="' + pts.join(' ') + '" fill="none" stroke="#146c2e" stroke-width="1.5"/>'
+      + '<circle cx="' + last[0] + '" cy="' + last[1] + '" r="2.2" fill="#146c2e"/></svg>';
+  }
+
+  function renderOddsTrend(id) {
+    var done = function (detail) {
+      betShell('#/r/' + encodeURIComponent(String(id)), '← 出走表',
+        String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '') + '　オッズ推移');
+      var slot = el('div');
+      app.appendChild(slot);
+      fetchJson(staticOddsTimelineUrl(id)).then(function (body) {
+        var points = body && Array.isArray(body.points) ? body.points : [];
+        points = points.filter(function (p) { return p && p.win && typeof p.win === 'object'; });
+        if (!points.length) {
+          slot.appendChild(el('p', 'jushoshiki-none', 'オッズ推移はまだありません（記録が始まると表示されます）'));
+          return;
+        }
+        var latest = points[points.length - 1];
+        var first = points[0];
+        var upd = /T(\d{2}:\d{2})/.exec(String(body.updatedAt || latest.at || ''));
+        var meta = el('p', 'course-line',
+          '発走 ' + String(body.postTime || detail.startTime || '') + '　最終更新 ' + (upd ? upd[1] : ''));
+        slot.appendChild(meta);
+        var scratched = {};
+        (Array.isArray(latest.scratched) ? latest.scratched : []).forEach(function (n) { scratched[Number(n)] = true; });
+        var rows = raceRows(detail).map(function (row) {
+          var key = String(row.number);
+          var series = points.map(function (p) {
+            var v = Number(p.win[key]);
+            return isFinite(v) && v > 0 ? v : null;
+          });
+          var rankFirst = Number((first.popularity || {})[key]);
+          var rankLast = Number((latest.popularity || {})[key]);
+          return {
+            row: row, series: series,
+            odds: series[series.length - 1],
+            rankFirst: isFinite(rankFirst) && rankFirst > 0 ? rankFirst : null,
+            rankLast: isFinite(rankLast) && rankLast > 0 ? rankLast : null
+          };
+        });
+        rows.sort(function (a, b) {
+          var ra = a.rankLast == null ? 999 : a.rankLast;
+          var rb = b.rankLast == null ? 999 : b.rankLast;
+          return ra - rb || a.row.number - b.row.number;
+        });
+        var table = el('table', 'racecard');
+        var thead = el('thead');
+        var htr = el('tr');
+        htr.appendChild(el('th', 'number', '馬番'));
+        htr.appendChild(el('th', 'name', '馬名'));
+        htr.appendChild(el('th', 'winprob', '単勝'));
+        htr.appendChild(el('th', 'top3prob', '人気'));
+        htr.appendChild(el('th', 'name', '推移'));
+        thead.appendChild(htr);
+        table.appendChild(thead);
+        var tbody = el('tbody');
+        rows.forEach(function (item) {
+          var row = item.row;
+          var tr = el('tr');
+          var waku = row.frame >= 1 && row.frame <= 8 ? ' waku' + row.frame : '';
+          tr.appendChild(el('td', 'number' + waku, row.number));
+          var nameTd = el('td', 'name');
+          nameTd.appendChild(el('div', 'hname', row.name));
+          if (scratched[row.number]) nameTd.appendChild(el('div', 'hsub', '取消'));
+          tr.appendChild(nameTd);
+          tr.appendChild(el('td', 'winprob', item.odds != null ? item.odds.toFixed(1) : ''));
+          tr.appendChild(el('td', 'top3prob', item.rankLast != null ? String(item.rankLast) : ''));
+          var trendTd = el('td', 'name');
+          var spark = el('div');
+          spark.innerHTML = oddsTrendSparkline(item.series);
+          trendTd.appendChild(spark);
+          var seen = item.series.filter(function (v) { return v != null; });
+          if (seen.length) {
+            var move = seen[0].toFixed(1) + ' → ' + seen[seen.length - 1].toFixed(1);
+            if (item.rankFirst != null && item.rankLast != null) move += '　人気 ' + item.rankFirst + ' → ' + item.rankLast;
+            trendTd.appendChild(el('div', 'hsub', move));
+          }
+          tr.appendChild(trendTd);
+          tbody.appendChild(tr);
+        });
+        table.appendChild(tbody);
+        slot.appendChild(table);
+        slot.appendChild(el('p', 'hsub',
+          '記録時点：' + points.map(function (p) { return String(p.label || ''); }).join(' → ')));
+      }).catch(function () {
+        slot.appendChild(el('p', 'jushoshiki-none', 'オッズ推移はまだありません（記録が始まると表示されます）'));
+      });
+    };
+    if (raceCache[id]) { done(raceCache[id]); return; }
+    fetchJson(staticRaceUrl(id)).then(function (body) {
+      var detail = (body && body.detail) || {};
+      raceCache[id] = detail;
+      done(detail);
+    }).catch(function () { renderMessage('レース情報がありません'); });
+  }
+
   function render() {
     var hash = String(location.hash || '');
     var seg = hash.replace(/^#\/?/, '').split('/').map(function (s) {
@@ -1499,6 +1631,7 @@
     else if (seg[0] === 'triple') renderTripleList();
     else if (seg[0] === 'b' && seg.length >= 2) renderRaceBets(seg.slice(1).join('/'));
     else if (seg[0] === 't' && seg.length >= 2) renderTenkai(seg.slice(1).join('/'));
+    else if (seg[0] === 'o' && seg.length >= 2) renderOddsTrend(seg.slice(1).join('/'));
     else if (seg[0] === 'r' && seg.length >= 2) renderRace(seg.slice(1).join('/'));
     else renderVenues();
   }
