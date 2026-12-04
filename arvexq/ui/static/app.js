@@ -580,8 +580,10 @@
   }
 
 
-  /* おすすめ買い目 (2026-12-01): the pack's recommendedBets on the
-     race's bets page. Each kind's combinations are grouped by their
+  /* おすすめ買い目 (2026-12-01): the pack's fixed plan (preRaceBet)
+     on the race's bets page — the same plan the X post carries,
+     shown exactly as published (2026-12-04, user order). Each
+     kind's combinations are grouped by their
      axis horse (2026-12-03, user order: the regular bets get the
      triple-umantan grouping), one group per row with the kind's
      reason — the publisher's own text, the verified return, not a
@@ -743,8 +745,14 @@
   }
 
   function renderBets(detail) {
-    var bets = Array.isArray(detail.recommendedBets) ? detail.recommendedBets : [];
-    if (detail.predictionStatus !== 'ready' || !bets.length) return null;
+    /* The publisher's fixed plan only (2026-12-04, user order):
+       the items of preRaceBet, exactly as published — the same
+       plan the X post carries. The app never rebuilds a plan of
+       its own on this page; a race with no fixed plan gets no
+       bets box (the page then says so, honestly). */
+    var plan = detail.preRaceBet || {};
+    var bets = Array.isArray(plan.items) ? plan.items : [];
+    if (!bets.length) return null;
     var marks = marksByNumber(detail);
     var names = {};
     (detail.horses || []).forEach(function (h) { if (h) names[Number(h.horseNumber)] = String(h.name || ''); });
@@ -820,95 +828,6 @@
   }
 
 
-  /* Odds-aware probabilities (2026-12-01, user decision "おすすめで"):
-     the marks and the racecard 勝率 / 3着内率 stay odds-free (one
-     consistent own view), while the bets page uses
-     q ∝ p_model^a · p_market^b (Benter's second stage) once live odds
-     exist. a, b come from api-static/blend.json, fitted on settled
-     races; a negative model weight is treated as 0. */
-  var blendCache = null;
-  function loadBlend() {
-    if (blendCache) return Promise.resolve(blendCache);
-    return fetchJson(arvexqBasePath() + 'api-static/blend.json').then(function (b) {
-      blendCache = b || {}; return blendCache;
-    }).catch(function () { blendCache = {}; return blendCache; });
-  }
-  function modelWinProbs(detail) {
-    var out = {};
-    raceRows(detail).forEach(function (row) {
-      var v = Number(row.winProb);
-      if (v > 0) out[Number(row.number)] = v;
-    });
-    return out;
-  }
-  function oddsAware(detail) {
-    var id = String(detail.id || '');
-    var seg = id.indexOf('nar-') === 0 ? 'nar' : 'jra';
-    return Promise.all([loadMarket(id), loadBlend()]).then(function (res) {
-      var mk = res[0], bl = ((res[1] || {}).segments || {})[seg];
-      var p = modelWinProbs(detail);
-      if (!mk || !bl || !Object.keys(p).length) return null;
-      var a = Math.max(0, Number(bl.a) || 0), b = Number(bl.b) || 1;
-      var z = {}, mx = -1e18;
-      Object.keys(p).forEach(function (n) {
-        if (!(mk[n] > 0)) return;
-        z[n] = a * Math.log(Math.max(p[n], 1e-6)) + b * Math.log(mk[n]);
-        if (z[n] > mx) mx = z[n];
-      });
-      var tot = 0, q = {};
-      Object.keys(z).forEach(function (n) { q[n] = Math.exp(z[n] - mx); tot += q[n]; });
-      if (!(tot > 0)) return null;
-      Object.keys(q).forEach(function (n) { q[n] /= tot; });
-      return q;
-    });
-  }
-  /* Bets from the odds-aware order: 複勝◎ + ワイド◎-○ / ◎-▲ (walk-forward
-     on payouts, 2026-11-22..30: NAR 84%, JRA 89%; not yet above 100%). */
-  /* P(top 3) of each horse from win probabilities, discounted Harville
-     (2nd ∝ p^0.75, 3rd ∝ p^0.65; plain Harville overrated favourites for
-     2nd/3rd on 4,794 NAR races, 2026-12-02). */
-  var L2 = 0.75, L3 = 0.65;
-  function harvilleTop3(q) {
-    var ns = Object.keys(q).map(Number), out = {};
-    ns.forEach(function (i) { out[i] = q[i]; });
-    ns.forEach(function (a) {
-      var s2 = 0;
-      ns.forEach(function (k) { if (k !== a) s2 += Math.pow(q[k], L2); });
-      if (!(s2 > 0)) return;
-      ns.forEach(function (b) {
-        if (b === a) return;
-        var pab = q[a] * Math.pow(q[b], L2) / s2;
-        out[b] += pab;
-        var s3 = 0;
-        ns.forEach(function (k) { if (k !== a && k !== b) s3 += Math.pow(q[k], L3); });
-        if (!(s3 > 0)) return;
-        ns.forEach(function (c) {
-          if (c === a || c === b) return;
-          out[c] += pab * Math.pow(q[c], L3) / s3;
-        });
-      });
-    });
-    ns.forEach(function (i) { out[i] = Math.min(1, out[i]); });
-    return out;
-  }
-  function oddsAwareBets(q) {
-    var o = Object.keys(q).map(Number).sort(function (x, y) { return q[y] - q[x]; });
-    if (o.length < 3) return null;
-    var reason = '倍率も加味した勝率の上位から：複勝1点＋ワイド2点（過去の払戻での検証は地方約84%・中央約89%。100%超えは未確認）';
-    var plan = [
-      { kind: '複勝', combos: [[o[0]]], points: 1, reason: reason },
-      { kind: 'ワイド', combos: [[o[0], o[1]], [o[0], o[2]]], points: 2, reason: reason }
-    ];
-    // たまに3連単: ◎ clearly above the rest (2026-12-02 user order)
-    if (o.length >= 6 && q[o[0]] >= 0.35 && q[o[0]] - q[o[1]] >= 0.15) {
-      var rest = [o[1], o[2], o[3]], combos = [];
-      rest.forEach(function (x) { rest.forEach(function (y) { if (x !== y) combos.push([o[0], x, y]); }); });
-      plan.push({ kind: '3連単', combos: combos, points: combos.length,
-        reason: '◎が抜けているレースだけ、たまに3連単（◎1着固定→○▲△の6点。配当の夢枠で、回収率は複勝・ワイドより低めです）' });
-    }
-    return plan;
-  }
-
   function renderRaceBets(id) {
     var done = function (detail) {
       betShell('#/r/' + encodeURIComponent(String(id)), '← 出走表',
@@ -922,15 +841,6 @@
         else slot.appendChild(el('p', 'message', 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）'));
       };
       show(detail);
-      if (detail.predictionStatus === 'ready') {
-        oddsAware(detail).then(function (q) {
-          var bets = q && oddsAwareBets(q);
-          if (!bets) return;
-          var d2 = {}; Object.keys(detail).forEach(function (k) { d2[k] = detail[k]; });
-          d2.recommendedBets = bets;
-          show(d2);
-        });
-      }
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     fetchJson(staticRaceUrl(id)).then(function (body) {
@@ -941,23 +851,6 @@
   }
 
   function pct1(x) { return (Math.round(x * 1000) / 10).toFixed(1) + '%'; }
-
-  /* Market win probabilities of a race from the live odds file
-     (normalised 1/odds), or null when no odds are published yet. */
-  function loadMarket(raceId) {
-    return fetchJson(staticLiveOddsUrl(raceId)).then(function (body) {
-      var rows = body && Array.isArray(body.odds) ? body.odds : [];
-      var inv = {}, tot = 0;
-      rows.forEach(function (o) {
-        var od = Number(o.win_odds);
-        if (o.scratched || !(od > 1)) return;
-        inv[Number(o.horse_no)] = 1 / od; tot += 1 / od;
-      });
-      if (!(tot > 0)) return null;
-      Object.keys(inv).forEach(function (k) { inv[k] /= tot; });
-      return inv;
-    }).catch(function () { return null; });
-  }
 
   /* WIN5 bets: the published plans themselves — the win5 file's
      "plan" (本線版) and, when present, "plans.highPayout" (高配当版),
@@ -1721,7 +1614,6 @@
     btn.addEventListener('click', function () {
       dayCache = null;
       raceCache = {};
-      blendCache = null;
       btn.textContent = '更新中…';
       btn.disabled = true;
       render();
