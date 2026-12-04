@@ -1,0 +1,42 @@
+{
+ "versions": {
+  "triple:honsen": {
+   "days": 3,
+   "fullHits": 0,
+   "legsHit": 0,
+   "legs": 9,
+   "legsSurvived": 0,
+   "totalPoints": 64,
+   "totalAmount": 6400,
+   "meanHitProbability": 0.004275
+  },
+  "triple:baseline": {
+   "days": 3,
+   "fullHits": 0,
+   "legsHit": 3,
+   "legs": 9,
+   "legsSurvived": 1,
+   "totalPoints": 64,
+   "totalAmount": 6400,
+   "meanHitProbability": null
+  }
+ },
+ "pending": [
+  {
+   "date": "2026-12-04",
+   "product": "triple"
+  }
+ ],
+ "skipped": [
+  {
+   "date": "2026-11-29",
+   "product": "win5",
+   "reason": "no published plan"
+  },
+  {
+   "date": "2026-11-30",
+   "product": "win5",
+   "reason": "no published plan"
+  }
+ ]
+}
