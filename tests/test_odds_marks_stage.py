@@ -1,0 +1,112 @@
+"""Unit tests for the odds-marks stage (odds-marks-v1, 2026-12-05).
+
+The stage (scripts/arvexq_rewrite_publish._market_marks_rebuild)
+re-bases a materials-lane forecast on the market-implied vector
+when the payload carries a real win odd for every runner. These
+tests pin, on synthetic forecasts:
+
+* the ranking is the win-odds order (◎ goes to the market's
+  first choice even when the model disagrees),
+* inside an odds band (far edge within the band ratio of the
+  band's shortest odds) the model's own order decides,
+* the market's probability mass is preserved exactly — only
+  its assignment inside a band follows the hybrid order,
+* forecast (predicted) odds never qualify a race,
+* a partial market never qualifies a race (the materials
+  vector is kept),
+* the stamp info records the market source and update time.
+"""
+from __future__ import annotations
+
+import unittest
+
+from rewrite.analysis.forecast import RaceForecast, RunnerForecast
+from scripts.arvexq_rewrite_publish import _market_marks_rebuild
+
+
+def _forecast(probs: dict[int, float]) -> RaceForecast:
+    runners = tuple(
+        RunnerForecast(
+            number=n, name=f"H{n}", ability_score=None, strength=p,
+            pace_adjustment=1.0, pace_reasons=(), p_win=p, p_top2=p,
+            p_top3=p, mark="", status="ok")
+        for n, p in probs.items())
+    return RaceForecast("test-race", 1.0, "uncalibrated", runners, "ok")
+
+
+def _old(odds: dict[int, float], forecast_odds: bool = False) -> dict:
+    return {
+        "horses": [
+            {"horseNumber": n, "winOdds": o, "oddsForecast": forecast_odds}
+            for n, o in odds.items()],
+        "oddsSource": "netkeiba実オッズ",
+        "oddsUpdatedAt": "06:42:45",
+    }
+
+
+class OddsMarksStageTests(unittest.TestCase):
+    def test_ranking_follows_market_not_model(self):
+        fc = _forecast({1: 0.30, 2: 0.10, 3: 0.25, 4: 0.05, 5: 0.20, 6: 0.10})
+        out = _market_marks_rebuild(
+            fc, _old({1: 8.0, 2: 2.0, 3: 3.5, 4: 20.0, 5: 5.0, 6: 12.0}),
+            "2026-12-05")
+        self.assertIsNotNone(out)
+        new_forecast, info = out
+        marks = {r.number: r.mark for r in new_forecast.runners if r.mark}
+        self.assertEqual(
+            marks, {2: "◎", 3: "○", 5: "▲", 1: "△", 6: "☆"})
+        self.assertTrue(info["applied"])
+        self.assertEqual(info["oddsSource"], "netkeiba実オッズ")
+        self.assertEqual(info["oddsUpdatedAt"], "06:42:45")
+
+    def test_market_probability_mass_is_preserved(self):
+        odds = {1: 8.0, 2: 2.0, 3: 3.5, 4: 20.0, 5: 5.0, 6: 12.0}
+        fc = _forecast({n: 0.1 for n in odds})
+        new_forecast, _ = _market_marks_rebuild(fc, _old(odds), "2026-12-05")
+        inv = {n: 1.0 / o for n, o in odds.items()}
+        total = sum(inv.values())
+        market = sorted((v / total for v in inv.values()), reverse=True)
+        issued = sorted((r.strength for r in new_forecast.runners),
+                        reverse=True)
+        for expected, got in zip(market, issued):
+            self.assertAlmostEqual(expected, got, places=5)
+
+    def test_band_reorders_by_model(self):
+        # 2.0 and 2.2 are inside one band (ratio 1.10 <= 1.15):
+        # the model's preferred runner takes the higher mark.
+        fc = _forecast({1: 0.05, 2: 0.20, 3: 0.40, 4: 0.05, 5: 0.20, 6: 0.10})
+        new_forecast, _ = _market_marks_rebuild(
+            fc, _old({1: 30.0, 2: 2.0, 3: 2.2, 4: 25.0, 5: 6.0, 6: 10.0}),
+            "2026-12-05")
+        marks = {r.number: r.mark for r in new_forecast.runners if r.mark}
+        self.assertEqual(marks[3], "◎")
+        self.assertEqual(marks[2], "○")
+
+    def test_outside_band_market_order_stands(self):
+        # 2.0 vs 2.4: ratio 1.20 > 1.15, so the model's
+        # preference cannot move the higher-odds runner up.
+        fc = _forecast({1: 0.05, 2: 0.20, 3: 0.40, 4: 0.05, 5: 0.20, 6: 0.10})
+        new_forecast, _ = _market_marks_rebuild(
+            fc, _old({1: 30.0, 2: 2.0, 3: 2.4, 4: 25.0, 5: 6.0, 6: 10.0}),
+            "2026-12-05")
+        marks = {r.number: r.mark for r in new_forecast.runners if r.mark}
+        self.assertEqual(marks[2], "◎")
+        self.assertEqual(marks[3], "○")
+
+    def test_forecast_odds_never_qualify(self):
+        fc = _forecast({n: 0.1 for n in range(1, 7)})
+        out = _market_marks_rebuild(
+            fc, _old({n: 3.0 for n in range(1, 7)}, forecast_odds=True),
+            "2026-12-05")
+        self.assertIsNone(out)
+
+    def test_partial_market_never_qualifies(self):
+        fc = _forecast({n: 0.1 for n in range(1, 7)})
+        out = _market_marks_rebuild(
+            fc, _old({1: 30.0, 2: 2.0, 3: 2.2, 4: 25.0, 5: 6.0}),
+            "2026-12-05")
+        self.assertIsNone(out)
+
+
+if __name__ == "__main__":
+    unittest.main()
