@@ -23,10 +23,17 @@ name: ARVEXQ Odds Timeline Static
 # dropped bare 5-minute schedules — see arvexq-research-capture,
 # which is why that workflow uses a self-perpetuating loop instead).
 # The timeline sat stale from 10:14 JST while captures kept landing.
-# Primary trigger is now the research-capture completion chain
-# (workflow_run), which fires regardless of token type; the */5
-# schedule stays only as a spare layer, and this job dispatches the
-# Pages deploy explicitly when anything changed.
+# The research-capture completion chain (workflow_run) fixed that
+# only until the chain itself went silent: it fires when a capture
+# run completes, but the capture odds job is one long-running loop
+# that completes only at handover — on 2026-12-04 the timeline froze
+# again at 12:04 JST for ~30 min while band commits kept landing
+# every ~10 min. Primary publishing therefore now lives inside
+# arvexq-research-capture itself (publish_timeline at every band
+# commit, plus a step in the combo job). This workflow remains as a
+# spare layer — completion chain, */5 schedule, manual dispatch —
+# with the same idempotent conversion and robust publish loop, and
+# dispatches the Pages deploy explicitly when anything changed.
 
 "on":
   workflow_dispatch:
