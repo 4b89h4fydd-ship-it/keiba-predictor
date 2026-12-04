@@ -86,7 +86,8 @@ class Engine:
             return None
         if race_id not in self._cache:
             forecast = forecast_race(race, beta=SERVE_BETA)
-            pace = forecast_pace(race)
+            pace = forecast_pace(race, win_probabilities={
+                r.number: r.p_win for r in forecast.runners})
             win_odds = {
                 r.number: r.win_odds.value
                 for r in race.runners
