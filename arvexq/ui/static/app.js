@@ -1547,6 +1547,13 @@
         slot.appendChild(meta);
         var scratched = {};
         (Array.isArray(latest.scratched) ? latest.scratched : []).forEach(function (n) { scratched[Number(n)] = true; });
+        /* The published marks, from the same source the racecard
+           uses (unifiedForecast.marks via marksByNumber), so this
+           page can be read against the 買い badges below: a horse
+           carrying both a mark and a badge is visible at a glance
+           (2026-12-04, user order "アプリの印も入れて").  Never
+           recomputed here; horses with no mark stay blank. */
+        var marks = marksByNumber(detail);
         var rows = raceRows(detail).map(function (row) {
           var key = String(row.number);
           var series = points.map(function (p) {
@@ -1569,7 +1576,7 @@
         });
         var table = el('table', 'racecard');
         var colgroup = document.createElement('colgroup');
-        ['col-number', 'col-name', 'col-winprob', 'col-top3prob'].forEach(function (c) {
+        ['col-number', 'col-mark', 'col-name', 'col-winprob', 'col-top3prob'].forEach(function (c) {
           var col = document.createElement('col');
           col.className = c;
           colgroup.appendChild(col);
@@ -1578,6 +1585,7 @@
         var thead = el('thead');
         var htr = el('tr');
         htr.appendChild(el('th', 'number', '馬番'));
+        htr.appendChild(el('th', 'mark', '印'));
         htr.appendChild(el('th', 'name', '馬名・推移'));
         htr.appendChild(el('th', 'winprob', '単勝'));
         htr.appendChild(el('th', 'top3prob', '人気'));
@@ -1599,6 +1607,7 @@
           var tr = el('tr');
           var waku = row.frame >= 1 && row.frame <= 8 ? ' waku' + row.frame : '';
           tr.appendChild(el('td', 'number' + waku, row.number));
+          tr.appendChild(el('td', 'mark', marks[row.number] || ''));
           var mainTd = el('td', 'name');
           var seen = item.series.filter(function (v) { return v != null; });
           var nameNode = wrapLine('hname', row.name);
