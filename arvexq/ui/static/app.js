@@ -61,6 +61,9 @@
   function staticOddsTimelineUrl(id) {
     return arvexqBasePath() + 'api-static/odds-timeline/' + encodeURIComponent(String(id || '')) + '.json';
   }
+  function staticLateBetUrl(id) {
+    return arvexqBasePath() + 'api-static/late-bet/' + encodeURIComponent(String(id || '')) + '.json';
+  }
   function staticTripleUrl(date) {
     return arvexqBasePath() + 'api-static/triple-umantan/' + encodeURIComponent(String(date || '')) + '.json';
   }
@@ -846,6 +849,106 @@
     return box;
   }
 
+  /* 直前版の買い目 (2026-12-04, user order): the late version of the
+     morning plan, built by scripts/arvexq_late_bet.mjs from the
+     recorded odds movement up to the 10-minute band and published
+     as api-static/late-bet/<raceId>.json.  This page only displays
+     it — the changes, warnings and additions were all decided by
+     the generator and are printed verbatim, so what the reader
+     sees is exactly what the night scoring scores. */
+  function renderLateBets(detail, lb) {
+    var late = lb.late || {};
+    var bets = Array.isArray(late.items) ? late.items : [];
+    if (!bets.length) return null;
+    var marks = marksByNumber(detail);
+    var names = {};
+    (detail.horses || []).forEach(function (h) { if (h) names[Number(h.horseNumber)] = String(h.name || ''); });
+    var box = el('section', 'bets');
+    box.appendChild(el('h3', 'bets-title', 'おすすめ買い目（直前版）'));
+    var bandTime = /T(\d{2}:\d{2})/.exec(String((lb.basis || {}).bandAt || ''));
+    box.appendChild(el('p', 'bets-note',
+      '発走10分前のオッズ推移と照らし合わせた買い目です' + (bandTime ? '（' + bandTime[1] + ' 時点の記録で判定）' : '')));
+    (Array.isArray(late.warnings) ? late.warnings : []).forEach(function (w) {
+      var wp = el('p', 'bets-note', String(w));
+      wp.style.color = '#b3261e';
+      wp.style.fontWeight = 'bold';
+      box.appendChild(wp);
+    });
+    var changes = Array.isArray(late.changes) ? late.changes : [];
+    if (late.unchanged || !changes.length) {
+      box.appendChild(el('p', 'bets-note', '朝のプランからの変更はありません（推移と照らし合わせて変更なし）'));
+    } else {
+      var clist = el('ul', 'bets-list');
+      changes.forEach(function (c) {
+        var li = el('li', 'bets-group-note');
+        li.appendChild(el('p', 'bets-note', '変更：' + String((c && c.text) || '')));
+        clist.appendChild(li);
+      });
+      box.appendChild(clist);
+    }
+    var list = el('ul', 'bets-list');
+    var total = 0;
+    function noteRow(b) {
+      if (b.reason) {
+        var note = el('li', 'bets-group-note');
+        note.appendChild(el('p', 'bets-note', b.reason));
+        list.appendChild(note);
+      }
+      if (Array.isArray(b.addedPartners) && b.addedPartners.length) {
+        var add = el('li', 'bets-group-note');
+        add.appendChild(el('p', 'bets-note',
+          '直前版で相手に追加：' + b.addedPartners.map(function (n) { return String(n) + '番'; }).join('・')));
+        list.appendChild(add);
+      }
+    }
+    bets.forEach(function (b) {
+      var combos = Array.isArray(b.combos) ? b.combos : [];
+      if (!combos.length) return;
+      total += combos.length * 100;
+      var st = betStructure(b.kind, combos, (detail.horses || []).length);
+      if (st) {
+        var sli = el('li', 'bets-row');
+        sli.appendChild(el('span', 'bets-kind', b.kind + '（' + st.label + '）'));
+        var scells = el('span', 'bets-combos');
+        scells.appendChild(el('span', 'bets-combo',
+          st.text + '（' + combos.length + '点・' + (combos.length * 100).toLocaleString('ja-JP') + '円）'));
+        sli.appendChild(scells);
+        list.appendChild(sli);
+        noteRow(b);
+        return;
+      }
+      betGroups(b.kind, combos, marks, names).forEach(function (g, gi) {
+        var li = el('li', 'bets-row');
+        li.appendChild(el('span', 'bets-kind', gi === 0 ? b.kind : ''));
+        var cells = el('span', 'bets-combos');
+        g.lines.forEach(function (ln) {
+          cells.appendChild(el('span', 'bets-combo',
+            ln.text + '（' + ln.combos.length + '点・' + (ln.combos.length * 100).toLocaleString('ja-JP') + '円）'));
+        });
+        li.appendChild(cells);
+        list.appendChild(li);
+        noteRow(b);
+      });
+    });
+    box.appendChild(list);
+    var sum = '合計 ' + (total / 100) + '点（100円ずつで' + total.toLocaleString('ja-JP') + '円）';
+    box.appendChild(el('p', 'bets-sum', sum));
+    return box;
+  }
+
+  /* While a race has a morning plan but no late version yet, the
+     bets page says when the late version will appear — but only
+     before the race starts (after the off it would be a false
+     promise, and races whose 10-minute band was never recorded
+     simply keep the morning plan). */
+  function lateBetPendingNote(detail) {
+    var time = detail.startTime || detail.scheduledStartTime || '';
+    if (!detail.date || !/^\d{2}:\d{2}/.test(String(time))) return null;
+    var post = new Date(String(detail.date) + 'T' + String(time).slice(0, 5) + ':00+09:00');
+    if (isNaN(post.getTime()) || Date.now() >= post.getTime()) return null;
+    return '発走10分前に、オッズ推移と照らし合わせた直前版の買い目が出ます';
+  }
+
 
   /* 買い目タグ (2026-12-01, user spec): the racecard and the WIN5
      list each carry one "買い目" tag that opens a separate bets
@@ -875,13 +978,33 @@
         String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '') + '　買い目');
       var slot = el('div');
       app.appendChild(slot);
-      var show = function (d) {
+      var show = function (lb) {
         slot.textContent = '';
-        var box = renderBets(d);
-        if (box) slot.appendChild(box);
-        else slot.appendChild(el('p', 'message', 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）'));
+        /* With a late version, it is the main display and the
+           morning plan stays below it, labelled as the pre-check
+           original (2026-12-04, user order). */
+        if (lb) {
+          var lateBox = renderLateBets(detail, lb);
+          if (lateBox) slot.appendChild(lateBox);
+          slot.appendChild(el('p', 'message', '朝のプラン（発走10分前の照らし合わせ前）'));
+          var morningBox = renderBets(detail);
+          if (morningBox) { slot.appendChild(morningBox); return; }
+          if (lateBox) return;
+          slot.appendChild(el('p', 'message', 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）'));
+          return;
+        }
+        var box = renderBets(detail);
+        if (box) {
+          slot.appendChild(box);
+          var note = lateBetPendingNote(detail);
+          if (note) slot.appendChild(el('p', 'message', note));
+        } else {
+          slot.appendChild(el('p', 'message', 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）'));
+        }
       };
-      show(detail);
+      fetchJson(staticLateBetUrl(id)).then(function (lb) {
+        show(lb && lb.late && Array.isArray(lb.late.items) ? lb : null);
+      }).catch(function () { show(null); });
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     fetchJson(staticRaceUrl(id)).then(function (body) {
