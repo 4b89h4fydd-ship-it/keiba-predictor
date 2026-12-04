@@ -65,17 +65,31 @@ change means (a substitute for the regular jockey, or a booking
 the stable made to win).
 
 The WIN5 file also carries a "plan": the bet plan itself, computed
-here from the candidate pools (model win probabilities only, no
-market figures) -- each leg starts from its most likely winner,
-then horses are added where the model hit chance rises most per
-extra point, within WIN5_POINT_CAP points.  The app and the X post
+here from the candidate pools -- each leg starts from its most
+likely winner, then horses are added where the hit chance rises
+most per extra point, within the point cap.  The app and the X post
 both render this plan as published; neither rebuilds its own (the
 app used to rebuild it from live odds, so the screen and the post
 could disagree -- 2026-12-03, user order).  Each pick carries the
 reason it was picked: the review step's reason when the runner is
 one of the race's "selected" entries, otherwise a plain statement
-of its published win probability and its rank in the pool.  No
-figure is invented here either.
+of the figure it was picked on and its rank.  No figure is invented
+here either.
+
+Bet-plan basis (2026-12-04 rework, user order): the engine's win
+probabilities lose to the market in the user's own verification
+(11/21--12/4), so both products' plans are now built on the market
+-- each race's win odds in the pack, normalised to implied
+probabilities with the takeout removed -- with the shared logic in
+scripts/arvexq_jushoshiki_plan.py (greedy allocation by marginal
+hit gain per point; two versions, 本線版 and 高配当版; hard caps:
+WIN5 50 points at 100 yen, triple-umantan 100 points at 50 yen,
+each 5,000 yen at most).  The candidate pool still carries the
+engine's published win probability, and now also the pack's win
+odds and the normalised market probability beside it.  A race
+whose pack carries no usable odds falls back to the engine
+probabilities for that race, and the plan records the fallback in
+its "basis" -- the figures are never silently mixed.
 
 Either product may be omitted; only the requested files are written.
 """
@@ -83,12 +97,14 @@ from __future__ import annotations
 
 import argparse
 import json
-import math
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import arvexq_jushoshiki_plan as planmod
+
 VERSION = "arvexq-jushoshiki-v1"
-WIN5_POINT_CAP = 50
+WIN5_POINT_CAP = planmod.WIN5_CAP_POINTS
 TRIPLE_VENUES = ("大井", "川崎", "船橋", "浦和", "門別")
 MARK_SYMBOLS = ("◎", "○", "▲", "△", "☆")
 
@@ -178,6 +194,21 @@ def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict,
         if horse.get("scratched"):
             scratched.add(number)
 
+    # Win odds per runner, from the pack's horse list (the odds the
+    # pack itself publishes; oddsUpdatedAt in the pack says when
+    # they were captured).
+    win_odds: dict[int, float] = {}
+    for horse in detail.get("horses") or []:
+        if not isinstance(horse, dict):
+            continue
+        try:
+            number = int(horse.get("horseNumber"))
+        except (TypeError, ValueError):
+            continue
+        o = horse.get("winOdds")
+        if isinstance(o, (int, float)) and not isinstance(o, bool) and o > 1.0:
+            win_odds[number] = float(o)
+
     forecast = detail.get("unifiedForecast") or {}
     horses = []
     for diag in forecast.get("diagnosis") or []:
@@ -201,6 +232,17 @@ def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict,
     if len(horses) < 2:
         raise _fail(f"{race_id}: only {len(horses)} runners with win probabilities")
     horses.sort(key=lambda h: (-h["winProbability"], h["number"]))
+    # Market probabilities for the runners that carry odds,
+    # normalised over those runners (takeout removed).  A runner
+    # without odds gets no marketProbability key.
+    market = planmod.market_probabilities(
+        {h["number"]: win_odds[h["number"]] for h in horses if h["number"] in win_odds}
+    )
+    for h in horses:
+        if h["number"] in win_odds:
+            h["winOdds"] = win_odds[h["number"]]
+        if h["number"] in market:
+            h["marketProbability"] = round(market[h["number"]], 6)
     marks_by_name = _marks_by_name(detail, race_id, names) if kind == "win5" else {}
     entry = {
         "raceId": str(detail.get("id") or race_id),
@@ -210,20 +252,59 @@ def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict,
         "startTime": str(detail.get("startTime") or detail.get("scheduledStartTime") or ""),
         "candidates": horses,
     }
+    # Which odds the plan basis rests on (2026-12-04, user order):
+    # generation runs before the closing odds exist, so the pack's
+    # latest captured odds are used and their capture stamp is
+    # carried into the file (and from there into the nightly
+    # report) -- never silently presented as closing odds.
+    for key in ("oddsUpdatedAt", "oddsSource", "oddsType"):
+        if detail.get(key) not in (None, ""):
+            entry[key] = detail[key]
     if kind == "win5":
-        top = horses[0]
+        # The 本命 line follows the plan basis (2026-12-04): the
+        # market's top runner when every runner carries a market
+        # probability, otherwise the pool's engine top, as before.
+        if len(market) == len(horses):
+            top = max(horses, key=lambda h: (market[h["number"]], -h["number"]))
+        else:
+            top = horses[0]
         honsen = {"number": top["number"], "name": top["name"]}
         mark = marks_by_name.get(top["name"])
         if mark:
             honsen["mark"] = mark
         honsen["winProbability"] = top["winProbability"]
+        if top.get("marketProbability") is not None:
+            honsen["marketProbability"] = top["marketProbability"]
         entry["honsen"] = honsen
     entry["selected"] = []
     return entry, marks_by_name
 
 
+def _leg_base_probs(race: dict, date: str | None) -> tuple[dict, str, list]:
+    """One race's base probabilities for the plans, on the
+    2026-12-04 basis: the normalised market probabilities when
+    every candidate carries one, otherwise the engine's published
+    win probabilities (recorded as an engine fallback -- the two
+    are never mixed inside one race).  Validated corrections
+    (late money, when a reference snapshot exists) are applied on
+    top.  Returns (probabilities by number, basis, boosted
+    numbers)."""
+    cands = race.get("candidates") or []
+    if cands and all(c.get("marketProbability") is not None for c in cands):
+        base = {int(c["number"]): float(c["marketProbability"]) for c in cands}
+        # No correction is applied (2026-12-04, user order): both
+        # candidates (late money / layoff+weight) are still under
+        # tracking and unjudged until 2026-12-20, so the plans are
+        # odds-only.  The gated machinery lives in
+        # arvexq_jushoshiki_plan.CORRECTION_REGISTRY.
+        return base, "market", []
+    base = {int(c["number"]): float(c.get("winProbability") or 0) for c in cands}
+    return base, "engine-fallback", []
+
+
 def _apply_selected(
-    races: list[dict], selected_map: dict, kind: str, marks_by_id: dict | None = None
+    races: list[dict], selected_map: dict, kind: str, marks_by_id: dict | None = None,
+    date: str | None = None
 ) -> set:
     """Merge review-step selections into the built races.
 
@@ -269,20 +350,22 @@ def _apply_selected(
                     raise _fail(f"--selected exacta {entry!r} is not in the pool for {race_id}")
                 if first["number"] == second["number"]:
                     raise _fail(f"--selected exacta for {race_id} has first == second")
-                denom = 1.0 - first["winProbability"]
-                if denom <= 0:
-                    raise _fail(f"--selected exacta for {race_id} cannot be priced (p_first >= 1)")
+                # Exacta probability on the plan basis (2026-12-04):
+                # the shared discounted-Harville formula over the
+                # race's base probabilities (market, or the engine
+                # fallback when the pack carries no full odds).
+                base, _basis, _corr = _leg_base_probs(race, date)
+                pair_probs = {(a, b): p for p, a, b in planmod.exacta_pairs(base)}
+                p = pair_probs.get((first["number"], second["number"]))
+                if p is None:
+                    raise _fail(f"--selected exacta for {race_id} cannot be priced")
                 merged.append(
                     {
                         "firstNumber": first["number"],
                         "firstName": first["name"],
                         "secondNumber": second["number"],
                         "secondName": second["name"],
-                        # discounted Harville, 2nd ∝ p^0.75 (2026-12-02)
-                        "prob": round(first["winProbability"] * second["winProbability"] ** 0.75
-                                      / max(sum((c.get("winProbability") or 0) ** 0.75
-                                                for c in race.get("candidates") or []
-                                                if c.get("number") != first["number"]), 1e-12), 6),
+                        "prob": round(p, 6),
                         "reason": reason,
                     }
                 )
@@ -294,91 +377,180 @@ def _pct(x: float) -> str:
     return f"{x * 100:.1f}%"
 
 
-def _win5_plan(races: list[dict], marks_by_id: dict) -> dict:
-    """The published WIN5 bet plan, from the candidate pools only.
+def _plan_meta(plans_raw: dict, bases: list, boosted_by_race: list) -> dict:
+    """Shared plan metadata: the probability basis (any leg on the
+    engine fallback marks the whole plan) and the corrections that
+    actually fired, per race."""
+    basis = "market" if all(b == "market" for _, b, _ in bases) else "engine-fallback"
+    corrections = [
+        {"raceId": race_id, "numbers": boosted}
+        for (race_id, _, _), boosted in zip(bases, boosted_by_race)
+        if boosted
+    ]
+    meta = {"basis": basis}
+    if corrections:
+        meta["corrections"] = corrections
+    return meta
 
-    Each leg starts from its most likely winner; horses are then
-    added one at a time where the model hit chance rises most per
-    extra point, among runners with win probability >= 5%, while
-    the combination total stays within WIN5_POINT_CAP points
-    (50 points = 5,000 yen at 100 yen a point).  This is the one
-    plan: the app and the X post render it as written here.
-    """
-    legs = []
+
+def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
+    """The published WIN5 bet plans (2026-12-04 basis): 本線版 and
+    高配当版, built by the shared allocator on each race's base
+    probabilities (market; engine fallback per race when the pack
+    has no full odds).  "plan" in the file stays the 本線版, so
+    existing readers keep working."""
+    bases = []
+    leg_probs = []
+    movements = []
     for race in races:
-        pool = [
-            {"number": int(c["number"]), "name": str(c.get("name") or ""),
-             "p": float(c.get("winProbability") or 0)}
-            for c in race.get("candidates") or []
-        ]
-        pool = [x for x in pool if x["p"] > 0]
-        pool.sort(key=lambda x: (-x["p"], x["number"]))
-        start = pool[0] if pool else None
-        rest = [x for x in pool if x is not start and x["p"] >= 0.05]
-        legs.append({"race": race, "pool": pool,
-                     "chosen": [start] if start else [], "rest": rest})
+        probs, basis, boosted = _leg_base_probs(race, date)
+        bases.append((race["raceId"], basis, boosted))
+        leg_probs.append(probs)
+        # No correction is enabled (2026-12-04); the shared
+        # builder receives no movements.
+        movements.append({})
+    raw = planmod.build_win5_plans(
+        [{n: (float(c.get("marketProbability")) if basis == "market"
+              else float(c.get("winProbability") or 0))
+          for n, c in ((int(c["number"]), c) for c in race.get("candidates") or [])}
+         for race, (_, basis, _) in zip(races, bases)],
+        movements)
+    meta = _plan_meta(raw, bases, [b for _, _, b in bases])
 
-    def points() -> int:
-        n = 1
-        for leg in legs:
-            n *= max(1, len(leg["chosen"]))
-        return n
-
-    def sump(arr: list[dict]) -> float:
-        return sum(x["p"] for x in arr)
-
-    while True:
-        best = None
-        best_ratio = 0.0
-        for leg in legs:
-            if not leg["rest"]:
-                continue
-            k = len(leg["chosen"])
-            if points() / k * (k + 1) > WIN5_POINT_CAP:
-                continue
-            a = sump(leg["chosen"])
-            b = a + leg["rest"][0]["p"]
-            if not a > 0:
-                continue
-            ratio = math.log(b / a) / math.log((k + 1) / k)
-            if ratio > best_ratio:
-                best_ratio, best = ratio, leg
-        if best is None:
-            break
-        best["chosen"].append(best["rest"].pop(0))
-
-    out_legs = []
-    for leg in legs:
-        race = leg["race"]
-        rank = {x["number"]: i + 1 for i, x in enumerate(leg["pool"])}
-        selected_reasons = {
-            int(s["number"]): str(s["reason"])
-            for s in race.get("selected") or []
-            if isinstance(s, dict) and s.get("number") is not None and s.get("reason")
-        }
-        marks_by_name = marks_by_id.get(race["raceId"], {})
-        picks = []
-        for x in leg["chosen"]:
-            r = rank[x["number"]]
-            reason = selected_reasons.get(x["number"])
-            if not reason:
-                if r == 1:
-                    reason = f"勝率推定{_pct(x['p'])}で、このレースの1番手。"
-                else:
-                    reason = f"勝率推定{_pct(x['p'])}で、このレースの{r}番手の評価。"
-            pick = {
-                "number": x["number"],
-                "name": x["name"],
-                "winProbability": x["p"],
-                "rank": r,
+    def render(raw_plan: dict, drop_top: bool) -> dict:
+        out_legs = []
+        for race, probs, count in zip(races, leg_probs, raw_plan["counts"]):
+            by_number = {int(c["number"]): c for c in race.get("candidates") or []}
+            order = sorted(probs.items(), key=lambda kv: (-kv[1], kv[0]))
+            rank = {n: i + 1 for i, (n, _) in enumerate(order)}
+            if drop_top:
+                order = order[1:]
+            selected_reasons = {
+                int(s["number"]): str(s["reason"])
+                for s in race.get("selected") or []
+                if isinstance(s, dict) and s.get("number") is not None and s.get("reason")
             }
-            mark = marks_by_name.get(x["name"])
-            if mark:
-                pick["mark"] = mark
-            pick["reason"] = reason
-            picks.append(pick)
-        out_legs.append({"raceId": race["raceId"], "picks": picks})
-    return {"points": points(), "legs": out_legs}
+            marks_by_name = marks_by_id.get(race["raceId"], {})
+            picks = []
+            for n, p in order[:count]:
+                c = by_number[n]
+                reason = selected_reasons.get(n)
+                if not reason:
+                    if basis_of(bases, race) == "market":
+                        odds_txt = f"・単勝{c['winOdds']}倍" if c.get("winOdds") else ""
+                        reason = (f"市場確率{_pct(p)}{odds_txt}で、"
+                                  f"このレースの市場{rank[n]}番手。")
+                    else:
+                        reason = (f"勝率推定{_pct(float(c.get('winProbability') or 0))}で、"
+                                  f"このレースの{rank[n]}番手の評価。")
+                pick = {
+                    "number": n,
+                    "name": str(c.get("name") or ""),
+                    "winProbability": float(c.get("winProbability") or 0),
+                    "marketProbability": round(p, 6),
+                    "rank": rank[n],
+                }
+                if c.get("winOdds") is not None:
+                    pick["winOdds"] = c["winOdds"]
+                mark = marks_by_name.get(str(c.get("name") or ""))
+                if mark:
+                    pick["mark"] = mark
+                pick["reason"] = reason
+                picks.append(pick)
+            leg_out = {"raceId": race["raceId"], "picks": picks}
+            for key in ("oddsUpdatedAt", "oddsSource", "oddsType"):
+                if race.get(key) not in (None, ""):
+                    leg_out[key] = race[key]
+            out_legs.append(leg_out)
+        plan = {
+            "points": raw_plan["points"],
+            "amount": raw_plan["amount"],
+            "unitYen": raw_plan["unitYen"],
+            "hitProbability": round(raw_plan["hitProbability"], 6),
+            "legs": out_legs,
+        }
+        plan.update(meta)
+        return plan
+
+    def basis_of(bases_list, race):
+        for race_id, basis, _ in bases_list:
+            if race_id == race["raceId"]:
+                return basis
+        return "engine-fallback"
+
+    plans = {"honsen": render(raw["honsen"], drop_top=False)}
+    if "highPayout" in raw:
+        plans["highPayout"] = render(raw["highPayout"], drop_top=True)
+    return plans
+
+
+def _triple_plans(races: list[dict], date: str) -> dict:
+    """The published triple-umantan bet plans (2026-12-04 basis):
+    本線版 and 高配当版 over the shared exacta allocator.  The
+    races' "selected" pairs stay the 本線版's pairs (the review
+    step's file contract is unchanged); the plans add the totals,
+    the unit price (50 yen) and the second version."""
+    bases = []
+    leg_probs = []
+    movements = []
+    for race in races:
+        probs, basis, boosted = _leg_base_probs(race, date)
+        bases.append((race["raceId"], basis, boosted))
+        leg_probs.append(probs)
+        movements.append({})
+    raw = planmod.build_triple_plans(
+        [{n: (float(c.get("marketProbability")) if basis == "market"
+              else float(c.get("winProbability") or 0))
+          for n, c in ((int(c["number"]), c) for c in race.get("candidates") or [])}
+         for race, (_, basis, _) in zip(races, bases)],
+        movements)
+    meta = _plan_meta(raw, bases, [b for _, _, b in bases])
+
+    def render(raw_plan: dict, drop_top: bool) -> dict:
+        out_legs = []
+        for race, probs in zip(races, leg_probs):
+            by_number = {int(c["number"]): c for c in race.get("candidates") or []}
+            pair_list = planmod.exacta_pairs(probs)
+            if drop_top:
+                pair_list = pair_list[1:]
+            count = raw_plan["counts"][len(out_legs)]
+            selected_reasons = {
+                (int(s["firstNumber"]), int(s["secondNumber"])): str(s["reason"])
+                for s in race.get("selected") or []
+                if isinstance(s, dict) and s.get("reason")
+            }
+            pairs = []
+            for p, a, b in pair_list[:count]:
+                reason = selected_reasons.get((a, b))
+                if not reason:
+                    reason = f"1着→2着の推定{_pct(p)}（オッズ換算）の組み合わせ。"
+                pairs.append({
+                    "firstNumber": a,
+                    "firstName": str(by_number[a].get("name") or ""),
+                    "secondNumber": b,
+                    "secondName": str(by_number[b].get("name") or ""),
+                    "prob": round(p, 6),
+                    "reason": reason,
+                })
+            leg_out = {"raceId": race["raceId"], "pairs": pairs}
+            for key in ("oddsUpdatedAt", "oddsSource", "oddsType"):
+                if race.get(key) not in (None, ""):
+                    leg_out[key] = race[key]
+            out_legs.append(leg_out)
+        plan = {
+            "points": raw_plan["points"],
+            "amount": raw_plan["amount"],
+            "unitYen": raw_plan["unitYen"],
+            "hitProbability": round(raw_plan["hitProbability"], 6),
+            "legs": out_legs,
+        }
+        plan.update(meta)
+        return plan
+
+    plans = {"honsen": render(raw["honsen"], drop_top=False)}
+    if "highPayout" in raw:
+        plans["highPayout"] = render(raw["highPayout"], drop_top=True)
+    return plans
 
 
 def _build(
@@ -431,13 +603,20 @@ def main(argv: list[str] | None = None) -> int:
         if any(not rid.startswith("jra-") for rid in win5_ids):
             raise _fail("WIN5 race ids must all be JRA (jra-...)")
         races, marks_by_id = _build(date, win5_ids, args.packs_dir, "win5")
-        consumed_selected |= _apply_selected(races, selected_map, "win5", marks_by_id)
+        consumed_selected |= _apply_selected(races, selected_map, "win5", marks_by_id, date)
+        plans = _win5_plans(races, marks_by_id, date)
+        for name, plan in plans.items():
+            if plan["points"] > planmod.WIN5_CAP_POINTS or plan["amount"] > planmod.BUDGET_YEN:
+                raise _fail(
+                    f"WIN5 {name} plan over the hard cap: "
+                    f"{plan['points']} points / {plan['amount']} yen")
         out = {
             "version": VERSION,
             "kind": "win5",
             "date": date,
             "races": races,
-            "plan": _win5_plan(races, marks_by_id),
+            "plan": plans["honsen"],
+            "plans": plans,
         }
         target = args.out_dir / "win5" / f"{date}.json"
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -456,13 +635,20 @@ def main(argv: list[str] | None = None) -> int:
         if any(not rid.startswith("nar-") for rid in triple_ids):
             raise _fail("triple-umantan race ids must all be NAR (nar-...)")
         races, _marks = _build(date, triple_ids, args.packs_dir, "triple-umantan")
-        consumed_selected |= _apply_selected(races, selected_map, "triple-umantan")
+        consumed_selected |= _apply_selected(races, selected_map, "triple-umantan", date=date)
+        plans = _triple_plans(races, date)
+        for name, plan in plans.items():
+            if plan["points"] > planmod.TRIPLE_CAP_POINTS or plan["amount"] > planmod.BUDGET_YEN:
+                raise _fail(
+                    f"triple-umantan {name} plan over the hard cap: "
+                    f"{plan['points']} points / {plan['amount']} yen")
         out = {
             "version": VERSION,
             "kind": "triple-umantan",
             "date": date,
             "venue": args.triple_venue,
             "races": races,
+            "plans": plans,
         }
         target = args.out_dir / "triple-umantan" / f"{date}.json"
         target.parent.mkdir(parents=True, exist_ok=True)
