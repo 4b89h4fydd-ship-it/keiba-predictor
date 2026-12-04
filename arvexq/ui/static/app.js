@@ -519,6 +519,32 @@
         return String(r.circuit || '') === circuit && String(r.track || '') === track;
       });
       races.sort(function (a, b) { return Number(a.raceNumber) - Number(b.raceNumber); });
+      /* Next race at this venue (2026-12-04, user order "次の
+         レースに色つけて"): the earliest race whose post time is
+         still ahead of now.  Now is read on the JST clock (the
+         same Asia/Tokyo basis as todayJst and the packs), so the
+         device timezone cannot skew the pick.  The row gets a pale
+         amber ground and a green 次のレース chip beside its post
+         time, so the venue's next start reads at a glance.  Once
+         every race has started there is no next race and nothing
+         is coloured.  Inline styles follow the odds-trend page's
+         precedent, so styles.css stays untouched. */
+      var nowParts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'Asia/Tokyo', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+      }).formatToParts(new Date());
+      var nowH = 0, nowM = 0;
+      nowParts.forEach(function (p) {
+        if (p.type === 'hour') nowH = Number(p.value);
+        if (p.type === 'minute') nowM = Number(p.value);
+      });
+      var nowMin = nowH * 60 + nowM;
+      var nextRace = null, nextMin = Infinity;
+      races.forEach(function (r) {
+        var m = /^(\d{1,2}):(\d{2})/.exec(String(r.scheduledStartTime || r.startTime || ''));
+        if (!m) return;
+        var mins = Number(m[1]) * 60 + Number(m[2]);
+        if (mins > nowMin && mins < nextMin) { nextMin = mins; nextRace = r; }
+      });
       app.textContent = '';
       var back = el('a', 'back', '← 会場一覧');
       back.href = '#/';
@@ -529,7 +555,22 @@
         var a = el('a');
         a.href = '#/r/' + encodeURIComponent(String(r.id || ''));
         a.appendChild(el('span', 'pick-main', String(r.raceNumber) + 'R ' + String(r.title || '')));
-        a.appendChild(el('span', 'pick-sub', String(r.startTime || '')));
+        var sub = el('span', 'pick-sub');
+        if (r === nextRace) {
+          a.style.background = '#fff3cd';
+          var chip = el('span', null, '次のレース');
+          chip.style.display = 'inline-block';
+          chip.style.background = '#2e7d32';
+          chip.style.color = '#ffffff';
+          chip.style.fontWeight = '700';
+          chip.style.fontSize = '11px';
+          chip.style.borderRadius = '10px';
+          chip.style.padding = '1px 8px';
+          chip.style.marginRight = '6px';
+          sub.appendChild(chip);
+        }
+        sub.appendChild(document.createTextNode(String(r.startTime || '')));
+        a.appendChild(sub);
         var li = el('li');
         li.appendChild(a);
         list.appendChild(li);
