@@ -1,5 +1,5 @@
 {
- "version": "arvexq-late-bet-v1",
+ "version": "arvexq-late-bet-v2",
  "raceId": "nar-2026-12-04-園田-04",
  "date": "2026-12-04",
  "track": "園田",
@@ -16,26 +16,34 @@
    "mark": null,
    "reasons": [
     "オッズ 336.0→118.0"
-   ]
+   ],
+   "oddsRatio": 0.351,
+   "popularityGain": 0
   },
   "5": {
    "mark": "△",
    "reasons": [
     "オッズ 6.2→3.4"
-   ]
+   ],
+   "oddsRatio": 0.548,
+   "popularityGain": 0
   },
   "6": {
    "mark": null,
    "reasons": [
     "人気 9→7"
-   ]
+   ],
+   "oddsRatio": 0.798,
+   "popularityGain": 2
   },
   "9": {
    "mark": null,
    "reasons": [
     "人気 6→4",
     "オッズ 28.0→15.2"
-   ]
+   ],
+   "oddsRatio": 0.543,
+   "popularityGain": 2
   }
  },
  "axis": {
@@ -146,19 +154,14 @@
      ],
      [
       10,
-      6
-     ],
-     [
-      10,
       9
      ]
     ],
-    "points": 6,
+    "points": 5,
     "reason": "◎を軸に複勝とワイド2点（過去233Rの検証で回収率約76%・的中率65%。100%超えは未確認）",
     "addedPartners": [
      1,
      5,
-     6,
      9
     ]
    },
@@ -209,21 +212,22 @@
    },
    {
     "type": "add-wide-partner",
+    "horse": 9,
+    "mark": null,
+    "text": "ワイドの相手に9番（無印）を追加 — 発走10分前にかけて買われています（人気 6→4・オッズ 28.0→15.2）"
+   },
+   {
+    "type": "add-wide-partner",
     "horse": 5,
     "mark": "△",
     "text": "ワイドの相手に5番（△）を追加 — 発走10分前にかけて買われています（オッズ 6.2→3.4）"
    },
    {
-    "type": "add-wide-partner",
-    "horse": 6,
-    "mark": null,
-    "text": "ワイドの相手に6番（無印）を追加 — 発走10分前にかけて買われています（人気 9→7）"
-   },
-   {
-    "type": "add-wide-partner",
-    "horse": 9,
-    "mark": null,
-    "text": "ワイドの相手に9番（無印）を追加 — 発走10分前にかけて買われています（人気 6→4・オッズ 28.0→15.2）"
+    "type": "add-cap-note",
+    "horses": [
+     6
+    ],
+    "text": "追加は上限3点までとしたため、6番は追加していません（買いバッジは付いていました）"
    }
   ],
   "warnings": [],
