@@ -81,6 +81,7 @@ a.jushoshiki-chip-win5:active{background:#d3ecd9}
 a.jushoshiki-chip-triple{border-color:#e05f00;background:#fdf0e2;color:#8f3d00}
 a.jushoshiki-chip-triple:active{background:#fbe3c8}
 .jushoshiki-sel{padding:0 4px 10px}
+.jushoshiki-sel-high{opacity:.55}
 .jushoshiki-reason{color:#444444;font-size:13px;line-height:1.5;margin-top:1px}
 p.jushoshiki-none{color:#666666;padding:8px 0;margin:0}
 /* Forecast mark beside a WIN5 runner's name, in the racecard
