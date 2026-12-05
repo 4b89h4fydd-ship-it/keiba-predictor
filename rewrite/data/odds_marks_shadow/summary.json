@@ -1,27 +1,73 @@
 {
  "version": "odds-marks-shadow-v1",
  "cutoverDate": "2026-12-05",
- "updatedAt": "2026-12-04T16:00:05.144499+09:00",
- "races": 0,
- "dates": [],
+ "updatedAt": "2026-12-06T07:42:28.744988+09:00",
+ "races": 49,
+ "dates": [
+  "2026-12-05"
+ ],
  "issued": {
-  "cost": 0,
-  "return": 0,
-  "roi": null,
-  "byKind": {}
+  "cost": 21300,
+  "return": 12950,
+  "roi": 0.608,
+  "byKind": {
+   "複勝": {
+    "bets": 49,
+    "hits": 35,
+    "cost": 4900,
+    "return": 4880,
+    "roi": 0.9959
+   },
+   "ワイド": {
+    "bets": 98,
+    "hits": 27,
+    "cost": 9800,
+    "return": 8070,
+    "roi": 0.8235
+   },
+   "3連単": {
+    "bets": 66,
+    "hits": 0,
+    "cost": 6600,
+    "return": 0,
+    "roi": 0.0
+   }
+  }
  },
  "counterfactual": {
-  "cost": 0,
-  "return": 0,
-  "roi": null,
-  "byKind": {}
+  "cost": 23100,
+  "return": 17610,
+  "roi": 0.7623,
+  "byKind": {
+   "複勝": {
+    "bets": 49,
+    "hits": 31,
+    "cost": 4900,
+    "return": 5090,
+    "roi": 1.0388
+   },
+   "ワイド": {
+    "bets": 98,
+    "hits": 27,
+    "cost": 9800,
+    "return": 12520,
+    "roi": 1.2776
+   },
+   "3連単": {
+    "bets": 84,
+    "hits": 0,
+    "cost": 8400,
+    "return": 0,
+    "roi": 0.0
+   }
+  }
  },
  "top1Winner": {
-  "issued": 0,
-  "engine": 0
+  "issued": 17,
+  "engine": 11
  },
  "top3WinnerContainment": {
-  "issued": 0,
-  "engine": 0
+  "issued": 32,
+  "engine": 25
  }
 }
