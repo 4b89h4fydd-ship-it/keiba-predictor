@@ -1,5 +1,35 @@
 {
  "versions": {
+  "win5:honsen": {
+   "days": 1,
+   "fullHits": 0,
+   "legsHit": 4,
+   "legs": 5,
+   "legsSurvived": 3,
+   "totalPoints": 48,
+   "totalAmount": 4800,
+   "meanHitProbability": 0.020259
+  },
+  "win5:baseline": {
+   "days": 1,
+   "fullHits": 0,
+   "legsHit": 3,
+   "legs": 5,
+   "legsSurvived": 3,
+   "totalPoints": 48,
+   "totalAmount": 4800,
+   "meanHitProbability": null
+  },
+  "win5:highPayout": {
+   "days": 1,
+   "fullHits": 0,
+   "legsHit": 1,
+   "legs": 5,
+   "legsSurvived": 0,
+   "totalPoints": 45,
+   "totalAmount": 4500,
+   "meanHitProbability": 0.003244
+  },
   "triple:honsen": {
    "days": 4,
    "fullHits": 0,
