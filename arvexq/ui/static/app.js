@@ -22,24 +22,23 @@
    list fed by api-static/win5/<date>.json and
    api-static/triple-umantan/<date>.json (built by
    scripts/arvexq_build_jushoshiki.py from the same packs).
-   Each list shows the races plus, under each race, the runners
-   the published plan itself carries.  On the WIN5 list those are
-   the main-line plan's picks in the plan's own order, and nothing
-   else (2026-12-05, user order: the list used to merge the race's
-   "honsen" top runner with the curated "selected" runners and
-   could show horses the plan does not buy; the high-payout plan
-   is no longer displayed anywhere either — showing two versions
-   confused readers, so the display is the main-line plan only).
-   A WIN5 file without plans falls back to that older
-   forecast-based merge.  The triple
-   list groups the main-line plan's pairs by axis horse (the
-   file's "selected" pairs are that plan's pairs; when the file
-   carries "plans" the list reads the plan itself).  On the
-   WIN5 list, a runner that carries a forecast mark shows it
-   beside its name (the data file's "mark", from the race pack's
-   predictionMarks); the triple list shows no marks.  Picking a
-   race in the list opens the normal racecard above via
-   #/r/<raceId>.
+   Each list shows the races plus, under each race, the whole
+   candidate pool the published plans were narrowed from: the
+   main-line plan's horses merged with the horses only the
+   high-payout plan carries, ordered by market rank — the order
+   of likely winners (2026-12-05, user order "来そうな順").
+   A horse the narrowed plan itself buys reads normally; a
+   pool-only horse is dimmed.  The bets pages (#/win5/bets,
+   #/triple/bets) show the narrowed plan only.  A WIN5 file
+   without plans falls back to the older forecast-based merge
+   (the race's "honsen" top runner merged with the curated
+   "selected" runners), and a triple file without plans falls
+   back to grouping the per-race "selected" pairs by axis horse.
+   On the WIN5 list, a runner that carries a forecast mark shows
+   it beside its name (the data file's "mark", from the race
+   pack's predictionMarks); the triple list shows no marks.
+   Picking a race in the list opens the normal racecard above
+   via #/r/<raceId>.
    A missing data file simply means the product is not on sale
    that day. */
 (function () {
@@ -226,15 +225,19 @@
      list -> the normal racecard (#/r/<raceId>).  The target races
      are fixed by the data files (built from the published JRA /
      NAR designations); the client never guesses them.  Under each
-     race the WIN5 list shows the published plan's own picks: the
-     main-line plan's picks in the plan's order, and nothing else
-     (2026-12-05, user order — see win5PlanRunners).  A WIN5 file without plans falls back to
+     race the lists show the whole candidate pool the published
+     plans were narrowed from (2026-12-05, user order — see
+     win5PlanRunners and triplePoolHorses): the main-line plan's
+     horses merged with the horses only the high-payout plan
+     carries, in market-rank order; a horse the narrowed plan
+     itself buys reads normally, a pool-only horse is dimmed.
+     A WIN5 file without plans falls back to
      the forecast's own runners: the data file's "selected"
      runners (horses the review judged able to win although their
      win probability is low, each with its reason) merged with
      each race's top win-probability runner (the data file's
-     "honsen").  The triple list groups the main-line plan's
-     pairs by axis horse.  On the WIN5 list, a runner that
+     "honsen").  A triple file without plans falls back to
+     grouping the per-race "selected" pairs by axis horse.  On the WIN5 list, a runner that
      carries a forecast mark (the data file's "mark") shows it
      beside its name; the triple list shows no marks.
      A data file that does not exist means the product is not on
@@ -273,8 +276,8 @@
     return a;
   }
 
-  function jushoshikiSelBox(mainNode, reason) {
-    var box = el('div', 'jushoshiki-sel');
+  function jushoshikiSelBox(mainNode, reason, extraClass) {
+    var box = el('div', 'jushoshiki-sel' + (extraClass ? ' ' + extraClass : ''));
     box.appendChild(mainNode);
     if (reason) box.appendChild(el('div', 'jushoshiki-reason', String(reason)));
     return box;
@@ -385,42 +388,69 @@
   }
 
   /* The runners listed under one WIN5 race when the file
-     carries the published plans: the main-line plan's picks for
-     the race, in the plan's own order — and only those.  The
-     high-payout plan is not shown (2026-12-05, user order
-     "分けんでええよ、ようわからん": it drops each leg's solid
-     horse, so on a one-horse leg it becomes a wholly different
-     set and the two lists read as unrelated).  Earlier the same
-     day the list had shown the forecast-based merge (win5Runners),
-     so it could present horses the published plan does not buy
-     as if they were the picks — 阪神11R listed 13・15・1 although
-     the main-line plan buys 13 alone.  Returns null when the
-     file carries no usable plan, so the caller falls back to
-     win5Runners. */
+     carries the published plans: the whole candidate pool the
+     plans were narrowed from — the main-line plan's picks merged
+     with the picks only the high-payout plan carries (2026-12-05,
+     user order "アプリは絞る前のやつ出してよ、全部入れたやつ").
+     The rows are ordered by market rank (the picks' "rank",
+     falling back to "marketProbability") — the order of likely
+     winners (same-day user order "来そうな順"), not by plan
+     order.  A row the narrowed (main-line) plan itself buys
+     carries poolOnly=false and reads normally; a pool-only row
+     carries poolOnly=true and the caller dims it.  The narrowed
+     plan alone is what the bets page (#/win5/bets) shows.
+     Returns null when the file carries no usable plan, so the
+     caller falls back to win5Runners. */
   function win5PlanRunners(race, body) {
     var plans = body && body.plans ? body.plans : null;
     var honsen = plans && plans.honsen && Array.isArray(plans.honsen.legs) ? plans.honsen
       : (body && body.plan && Array.isArray(body.plan.legs) ? body.plan : null);
     if (!honsen) return null;
-    var hLeg = null;
-    for (var i = 0; i < honsen.legs.length; i++) {
-      if (String(honsen.legs[i].raceId) === String(race.raceId)) { hLeg = honsen.legs[i]; break; }
+    function legOf(plan) {
+      if (!plan || !Array.isArray(plan.legs)) return null;
+      for (var i = 0; i < plan.legs.length; i++) {
+        if (String(plan.legs[i].raceId) === String(race.raceId)) return plan.legs[i];
+      }
+      return null;
     }
+    var hLeg = legOf(honsen);
     if (!hLeg) return null;
+    var hpLeg = plans && plans.highPayout ? legOf(plans.highPayout) : null;
     var rows = [];
-    var seen = {};
-    (Array.isArray(hLeg.picks) ? hLeg.picks : []).forEach(function (pk) {
+    var byNumber = {};
+    function add(pk, poolOnly) {
       if (!pk || pk.number == null) return;
       var key = String(pk.number);
-      if (seen[key]) return;
-      seen[key] = true;
-      rows.push({
+      if (byNumber[key]) {
+        if (!poolOnly) byNumber[key].poolOnly = false;
+        return;
+      }
+      var row = {
         number: pk.number,
         name: String(pk.name || ''),
         mark: pk.mark ? String(pk.mark) : '',
         winProbability: typeof pk.winProbability === 'number' ? pk.winProbability : null,
-        reason: pk.reason ? String(pk.reason) : null
-      });
+        marketProbability: typeof pk.marketProbability === 'number' ? pk.marketProbability : null,
+        rank: typeof pk.rank === 'number' ? pk.rank : null,
+        reason: pk.reason ? String(pk.reason) : null,
+        poolOnly: !!poolOnly,
+        seq: rows.length
+      };
+      byNumber[key] = row;
+      rows.push(row);
+    }
+    (Array.isArray(hLeg.picks) ? hLeg.picks : []).forEach(function (pk) { add(pk, false); });
+    if (hpLeg) {
+      (Array.isArray(hpLeg.picks) ? hpLeg.picks : []).forEach(function (pk) { add(pk, true); });
+    }
+    rows.sort(function (a, b) {
+      var ra = a.rank == null ? Infinity : a.rank;
+      var rb = b.rank == null ? Infinity : b.rank;
+      if (ra !== rb) return ra - rb;
+      var ma = a.marketProbability == null ? -1 : a.marketProbability;
+      var mb = b.marketProbability == null ? -1 : b.marketProbability;
+      if (mb !== ma) return mb - ma;
+      return a.seq - b.seq;
     });
     return rows;
   }
@@ -444,7 +474,8 @@
           var pct = formatProb(r.winProbability);
           li.appendChild(jushoshikiSelBox(
             jushoshikiRunnerMain(r.number, r.name, r.mark,
-              pct ? ' ' + pct : ''), r.reason));
+              pct ? ' ' + pct : ''), r.reason,
+            r.poolOnly ? 'jushoshiki-sel-high' : null));
         });
         list.appendChild(li);
       });
@@ -464,6 +495,81 @@
     });
   }
 
+  /* The horses listed under one triple-umantan race when the
+     file carries the published plans: the whole candidate pool
+     for the leg — every horse that appears in the main-line
+     plan's pairs, merged with the horses only the high-payout
+     plan's pairs carry (2026-12-05, user order: the list shows
+     the pool before narrowing, as the WIN5 list does).  The
+     pairs themselves live on the bets page (#/triple/bets).
+     The order is the order of likely winners: each horse's
+     market probability in that race, taken from the race's
+     candidate list (the same figures the plans were built
+     from; a candidate without a market figure falls back to
+     its win probability, and a horse with neither keeps its
+     first-appearance order at the end).  A horse the narrowed
+     (main-line) plan carries reads normally (poolOnly=false);
+     a pool-only horse is dimmed by the caller.  Returns null
+     when the file carries no usable plan, so the caller falls
+     back to the pair grouping. */
+  function triplePoolHorses(race, body) {
+    var plans = body && body.plans ? body.plans : null;
+    var honsen = plans && plans.honsen && Array.isArray(plans.honsen.legs)
+      ? plans.honsen : null;
+    if (!honsen) return null;
+    function legOf(plan) {
+      if (!plan || !Array.isArray(plan.legs)) return null;
+      for (var i = 0; i < plan.legs.length; i++) {
+        if (String(plan.legs[i].raceId) === String(race.raceId)) return plan.legs[i];
+      }
+      return null;
+    }
+    var hLeg = legOf(honsen);
+    if (!hLeg) return null;
+    var hpLeg = legOf(plans.highPayout);
+    var probByNumber = {};
+    (Array.isArray(race.candidates) ? race.candidates : []).forEach(function (c) {
+      if (!c || c.number == null) return;
+      var p = typeof c.marketProbability === 'number' ? c.marketProbability
+        : (typeof c.winProbability === 'number' ? c.winProbability : null);
+      if (p != null) probByNumber[String(c.number)] = p;
+    });
+    var rows = [];
+    var byNumber = {};
+    function add(number, poolOnly) {
+      if (number == null) return;
+      var key = String(number);
+      if (byNumber[key]) {
+        if (!poolOnly) byNumber[key].poolOnly = false;
+        return;
+      }
+      var row = {
+        number: number,
+        poolOnly: !!poolOnly,
+        marketProbability: probByNumber[key] != null ? probByNumber[key] : null,
+        seq: rows.length
+      };
+      byNumber[key] = row;
+      rows.push(row);
+    }
+    function addPairs(pairs, poolOnly) {
+      (Array.isArray(pairs) ? pairs : []).forEach(function (pr) {
+        if (!pr) return;
+        add(pr.firstNumber, poolOnly);
+        add(pr.secondNumber, poolOnly);
+      });
+    }
+    addPairs(hLeg.pairs, false);
+    if (hpLeg) addPairs(hpLeg.pairs, true);
+    rows.sort(function (a, b) {
+      var ma = a.marketProbability == null ? -1 : a.marketProbability;
+      var mb = b.marketProbability == null ? -1 : b.marketProbability;
+      if (mb !== ma) return mb - ma;
+      return a.seq - b.seq;
+    });
+    return rows;
+  }
+
   function renderTripleList() {
     fetchJson(staticTripleUrl(todayJst())).then(function (body) {
       var races = body && Array.isArray(body.races) ? body.races : [];
@@ -473,12 +579,12 @@
         return;
       }
       jushoshikiShell('トリプル馬単（' + String(body.venue) + '）');
-      /* When the file carries the published plans, the pairs
-         below are the main-line plan's own legs (2026-12-05:
-         the file's per-race "selected" pairs are the same pairs,
-         but reading the plan itself keeps the list on the
-         published figures, as the WIN5 list now does).  Files
-         without plans fall back to the per-race "selected". */
+      /* When the file carries the published plans, each race
+         below shows the leg's whole candidate pool (see
+         triplePoolHorses): the numbers the plans were narrowed
+         from, in market order, pool-only numbers dimmed.  Files
+         without plans fall back to grouping the per-race
+         "selected" pairs by axis horse, as before. */
       var tPlans = body && body.plans ? body.plans : null;
       var tHonsen = tPlans && tPlans.honsen && Array.isArray(tPlans.honsen.legs)
         ? tPlans.honsen : null;
@@ -496,31 +602,45 @@
       races.forEach(function (race) {
         var li = el('li');
         li.appendChild(jushoshikiRaceLink(race));
-        /* The bets and their reasons live on this list screen,
-           grouped by axis horse (2026-12-03, user order: no
-           separate bets-page tag, and one pair per line was hard
-           to read).  The grouping is the published plan's own,
-           the same grouping the X post and the bets screen use:
-           pairs sharing a first horse become one line,
-           "axis-second.second.second" (11-3.5.13), a reversed
-           pair forms its own group, and group / opponent order
-           keeps the plan's priority order.  A group's reason is
-           its pairs' reasons joined, so every figure and ground
-           stays in the plan's own words; the bet lines themselves
-           are horse numbers only, and the reasons keep number +
-           name. */
-        var groups = [], byAxis = {};
-        pairsOf(race).forEach(function (s) {
-          var a = Number(s.firstNumber);
-          if (!byAxis[a]) { byAxis[a] = { axis: a, seconds: [], reasons: [] }; groups.push(byAxis[a]); }
-          byAxis[a].seconds.push(Number(s.secondNumber));
-          if (s.reason) byAxis[a].reasons.push(String(s.reason));
-        });
-        groups.forEach(function (g) {
-          li.appendChild(jushoshikiSelected(
-            g.axis + '-' + g.seconds.join('.') + '（' + g.seconds.length + '点）',
-            g.reasons.length ? g.reasons.join('') : null));
-        });
+        var pool = triplePoolHorses(race, body);
+        if (pool) {
+          /* The candidate pool on one line: numbers dotted in
+             market order, a pool-only number dimmed.  The pairs
+             the narrowed plan buys are on the bets page. */
+          var main = el('div', 'pick-main');
+          pool.forEach(function (h, idx) {
+            if (idx) main.appendChild(el('span', null, '・'));
+            main.appendChild(el('span',
+              h.poolOnly ? 'jushoshiki-sel-high' : null, String(h.number)));
+          });
+          li.appendChild(jushoshikiSelBox(main, null));
+        } else {
+          /* The bets and their reasons live on this list screen,
+             grouped by axis horse (2026-12-03, user order: no
+             separate bets-page tag, and one pair per line was hard
+             to read).  The grouping is the published plan's own,
+             the same grouping the X post and the bets screen use:
+             pairs sharing a first horse become one line,
+             "axis-second.second.second" (11-3.5.13), a reversed
+             pair forms its own group, and group / opponent order
+             keeps the plan's priority order.  A group's reason is
+             its pairs' reasons joined, so every figure and ground
+             stays in the plan's own words; the bet lines themselves
+             are horse numbers only, and the reasons keep number +
+             name. */
+          var groups = [], byAxis = {};
+          pairsOf(race).forEach(function (s) {
+            var a = Number(s.firstNumber);
+            if (!byAxis[a]) { byAxis[a] = { axis: a, seconds: [], reasons: [] }; groups.push(byAxis[a]); }
+            byAxis[a].seconds.push(Number(s.secondNumber));
+            if (s.reason) byAxis[a].reasons.push(String(s.reason));
+          });
+          groups.forEach(function (g) {
+            li.appendChild(jushoshikiSelected(
+              g.axis + '-' + g.seconds.join('.') + '（' + g.seconds.length + '点）',
+              g.reasons.length ? g.reasons.join('') : null));
+          });
+        }
         list.appendChild(li);
       });
       app.appendChild(list);
@@ -977,9 +1097,10 @@
      scripts/arvexq_build_jushoshiki.py from the candidate
      pools (2026-12-04: on the normalised market probabilities),
      exactly what the X post carries.  The high-payout plan in
-     "plans.highPayout" is not displayed (2026-12-05, user order:
-     two versions on screen confused readers — see
-     win5PlanRunners).  The app builds no plan of its own here
+     "plans.highPayout" is not displayed as a plan here (2026-12-05,
+     user order: two versions on screen confused readers); its
+     horses appear only as dimmed pool members on the list screen
+     — see win5PlanRunners.  The app builds no plan of its own here
      (2026-12-03, user order: the screen used to rebuild the plan
      with live market figures folded in, so it could disagree
      with the X post).  The screen is the bets only, in the form
