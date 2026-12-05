@@ -3246,9 +3246,9 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
     # would carry no strength material while the marks beside it
     # follow the final issued vector. Recompute the pace here, at
     # its one consumer, with the final forecast's win probabilities:
-    # the goal order then comes out of the formation flow with the
-    # issued strength moving runners inside the last stage only
-    # (see forecast_pace in rewrite/analysis/pace.py).
+    # the goal order is then the final issued vector re-weighted
+    # by each scenario's formation projection (the anchored goal;
+    # see forecast_pace in rewrite/analysis/pace.py).
     pace = forecast_pace(race, win_probabilities={
         r.number: r.p_win for r in forecast.runners})
     payload = race_payload(
