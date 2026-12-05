@@ -63,6 +63,49 @@ unmeasured factor is not invented. Venue, weather and distance
 are not inputs: weather acts on the race only through the
 recorded condition, and the large venue differences in the same
 measurement are course-shape base rates, not a going effect.
+
+The style profile itself is a weighted read of the runner's own
+past runs (2026-12-05 rework, user orders: 「脚質プロファイル
+を作り替えて」 and 「中央、地方は別々で考えろよ」 -- the profile
+used to be the plain mean of every recorded run, turf and dirt
+mixed, however old). Each run is weighted by recency (a
+per-circuit decay per run back from the most recent), by surface
+match (a run on today's surface counts a per-circuit factor
+times as much, but only when the runner has at least
+PROFILE_SAME_SURFACE_MIN_RUNS same-surface runs with corner
+evidence -- below that the emphasis falls back to all runs, the
+staged fallback), and by distance proximity (exp(-|distance
+gap| / a per-circuit scale)). The weights were set per circuit
+by ablation on the 2026-12-02..05 packs (153 races,
+check_pace_flow yardstick, current anchored formula), because
+the engine's lanes are per-circuit and the two populations do
+not share one optimum:
+
+- JRA （中央， 31 races): decay 0.8, surface x2.0, scale 500m.
+  Mean stage correlation 0.445 -> 0.467, mean position error
+  2.97 -> 2.91 heads. Recency alone gave +0.02; surface and
+  distance alone were flat, and every weighted variant sat
+  inside one noise band (n=29 with corner evidence), so the
+  mildest full combination at the top of the band was adopted.
+- NAR （地方， 122 races): decay 0.75, surface x1.0 (no
+  emphasis), scale 350m. Mean stage correlation 0.488 ->
+  0.537, error 2.41 -> 2.26 heads. Recency is the driver
+  (+0.045) and distance adds a little; the surface factor
+  graded neutral-to-negative on top (NAR records are
+  surface-homogeneous, so it has almost nothing to bind to)
+  and is neutral in this lane -- the mechanism and its gate
+  stay, the factor is 1.0.
+
+Overall the mean stage correlation moved 0.479 -> 0.523 and
+the mean error 2.52 -> 2.39 heads (per stage 0.518/0.460/
+0.431/0.508 -> 0.567/0.516/0.497/0.512). The goal/marks
+consistency on the same packs is preserved: the
+modal-scenario goal winner differs from the ◎ in 8 of 153
+races before and 7 after (JRA 1 -> 2, both an exact tie and a
+1.04x near-tie in issued probability; NAR 7 -> 5), the ◎'s
+mean goal rank is 1.05 both ways and it is never worse than
+3rd (one 1.10x near-tie). No weight is invented for a runner
+without runs: unknown stays unknown.
 """
 from __future__ import annotations
 
@@ -123,6 +166,42 @@ GOAL_CLOSING_FACTORS = {"fast": 1.25, "normal": 1.0, "slow": 0.55}
 GOING_CLOSING_FACTORS_DIRT = {"良": 1.00, "稍重": 0.96, "重": 0.89,
                               "不良": 0.84}
 GOAL_STYLE_TILT = 0.5
+# Style-profile run weights (2026-12-05 rework; see the module
+# docstring for the per-circuit ablation). A run's weight is
+# recency_decay ** (runs back from the most recent), multiplied
+# by same_surface_factor when the run was on today's surface --
+# the emphasis applies only when the runner has at least
+# PROFILE_SAME_SURFACE_MIN_RUNS same-surface runs with corner
+# evidence, otherwise every run counts alike (the staged
+# fallback) -- and by exp(-|distance gap| / distance_scale_m)
+# when both distances are recorded. The parameter sets are per
+# circuit, like the engine's prediction lanes: JRA keeps a
+# surface emphasis (turf/dirt careers genuinely split there);
+# NAR's factor is 1.0 because the emphasis measured
+# neutral-to-negative on its surface-homogeneous records.
+@dataclass(frozen=True)
+class ProfileWeights:
+    recency_decay: float
+    same_surface_factor: float
+    distance_scale_m: float
+
+
+PROFILE_WEIGHTS_JRA = ProfileWeights(recency_decay=0.8,
+                                     same_surface_factor=2.0,
+                                     distance_scale_m=500.0)
+PROFILE_WEIGHTS_NAR = ProfileWeights(recency_decay=0.75,
+                                     same_surface_factor=1.0,
+                                     distance_scale_m=350.0)
+PROFILE_SAME_SURFACE_MIN_RUNS = 2
+
+
+def profile_weights_for_circuit(circuit) -> ProfileWeights:
+    """The profile weights for a race's circuit: JRA and NAR
+    were designed and measured separately (2026-12-05 user
+    order), anything else takes the NAR lane."""
+    value = getattr(circuit, "value", circuit)
+    return PROFILE_WEIGHTS_JRA if value == "中央" \
+        else PROFILE_WEIGHTS_NAR
 GOAL_MOVE_CAPS = {  # scenario -> (max forward, max backward) in one stage
     "fast": (0.20, 0.15),
     "normal": (0.15, 0.12),
@@ -142,37 +221,89 @@ class StyleProfile:
     basis_runs: int
 
 
-def _mean(values: list[float]) -> Optional[float]:
-    return sum(values) / len(values) if values else None
+def _weighted_mean(pairs: list) -> Optional[float]:
+    num = 0.0
+    den = 0.0
+    for value, weight in pairs:
+        num += value * weight
+        den += weight
+    return num / den if den > 0 else None
 
 
-def style_profile(runner: RunnerRecord) -> StyleProfile:
+def style_profile(runner: RunnerRecord, *, surface=None,
+                  distance=None,
+                  weights: ProfileWeights = PROFILE_WEIGHTS_NAR
+                  ) -> StyleProfile:
+    """The runner's style profile: a weighted read of its own
+    past runs, newest first (normalize keeps them date-descending;
+    the sort here makes the order a property of this function,
+    not of the caller).
+
+    ``surface`` / ``distance`` are today's race conditions and
+    ``weights`` the circuit's parameter set, when the caller
+    knows them: runs on today's surface and near today's
+    distance weigh more (see PROFILE_WEIGHTS_* for the design
+    and its measurement). Without conditions the profile is the
+    recency-weighted read alone. A runner with no usable run
+    keeps every ratio None -- unknown stays unknown, and
+    basis_runs still counts the runs that carried start
+    evidence, exactly as the unweighted profile did.
+    """
+    runs = sorted(runner.past_runs, key=lambda r: r.date,
+                  reverse=True)
+    usable = []
+    for run in runs:
+        field = run.field_size.value
+        if not isinstance(field, (int, float)) or field < 2:
+            continue
+        usable.append(run)
+    same_surface = sum(
+        1 for run in usable
+        if run.corner_positions and surface is not None
+        and run.surface.present and run.surface.value == surface)
+    surface_factor = (weights.same_surface_factor
+                      if same_surface >= PROFILE_SAME_SURFACE_MIN_RUNS
+                      else 1.0)
+
+    def _weight(index: int, run) -> float:
+        w = weights.recency_decay ** index
+        if surface_factor != 1.0 and run.surface.present \
+                and run.surface.value == surface:
+            w *= surface_factor
+        run_distance = run.distance.value if run.distance.present \
+            else None
+        if isinstance(run_distance, (int, float)) \
+                and isinstance(distance, (int, float)):
+            w *= math.exp(-abs(run_distance - distance)
+                          / weights.distance_scale_m)
+        return w
+
     starts, c3s, c4s, finishes, closings = [], [], [], [], []
-    for run in runner.past_runs:
+    for index, run in enumerate(usable):
         field = run.field_size.value
         finish = run.finish.value
         corners = run.corner_positions
-        if not isinstance(field, (int, float)) or field < 2:
-            continue
+        w = _weight(index, run)
         if corners:
-            starts.append(corners[0] / field)
+            starts.append((corners[0] / field, w))
             if len(corners) >= 3:
-                c3s.append(corners[2] / field)
+                c3s.append((corners[2] / field, w))
             elif len(corners) == 2:
-                c3s.append(corners[1] / field)
-            c4s.append(corners[-1] / field)
+                c3s.append((corners[1] / field, w))
+            c4s.append((corners[-1] / field, w))
             if isinstance(finish, (int, float)):
-                closings.append(corners[-1] / field - finish / field)
+                closings.append(
+                    (corners[-1] / field - finish / field, w))
         if isinstance(finish, (int, float)):
-            finishes.append(finish / field)
+            finishes.append((finish / field, w))
     return StyleProfile(
         number=runner.number,
         name=runner.name.value if runner.name.present else None,
-        start_ratio=_mean(starts),
-        corner3_ratio=_mean(c3s),
-        corner4_ratio=_mean(c4s),
-        finish_ratio=_mean(finishes),
-        closing_gain=_mean(closings),
+        start_ratio=_weighted_mean(starts),
+        corner3_ratio=_weighted_mean(c3s),
+        corner4_ratio=_weighted_mean(c4s),
+        finish_ratio=_weighted_mean(finishes),
+        closing_gain=_weighted_mean(closings),
         basis_runs=len(starts),
     )
 
@@ -250,7 +381,13 @@ def forecast_pace(race: RaceRecord,
                   win_probabilities: Optional[dict] = None
                   ) -> PaceForecast:
     active = list(race.active_runners)
-    profiles = [style_profile(r) for r in active]
+    weights = profile_weights_for_circuit(race.circuit)
+    profiles = [style_profile(
+        r,
+        surface=race.surface.value if race.surface.present else None,
+        distance=race.distance.value if race.distance.present
+        else None,
+        weights=weights) for r in active]
     known = [p for p in profiles if p.start_ratio is not None]
     unknown = tuple(p.number for p in profiles if p.start_ratio is None)
     front = tuple(p.number for p in known if p.start_ratio <= FRONT_RATIO)
