@@ -14,116 +14,116 @@
      "number": 6,
      "name": "メイショウバルク",
      "winProbability": 0.215,
-     "winOdds": 3.7,
-     "marketProbability": 0.215046
+     "winOdds": 3.5,
+     "marketProbability": 0.227014
     },
     {
      "number": 9,
      "name": "ユウトザレン",
      "winProbability": 0.1768,
-     "winOdds": 4.5,
-     "marketProbability": 0.176816
+     "winOdds": 4.2,
+     "marketProbability": 0.189178
     },
     {
      "number": 2,
      "name": "ローズカリス",
      "winProbability": 0.0947,
-     "winOdds": 8.4,
-     "marketProbability": 0.094723
+     "winOdds": 10.5,
+     "marketProbability": 0.075671
     },
     {
      "number": 13,
      "name": "ライジン",
      "winProbability": 0.0788,
-     "winOdds": 11.6,
-     "marketProbability": 0.068592
+     "winOdds": 15.5,
+     "marketProbability": 0.051261
     },
     {
      "number": 8,
      "name": "ハリーケーン",
      "winProbability": 0.0686,
-     "winOdds": 10.1,
-     "marketProbability": 0.078779
+     "winOdds": 10.8,
+     "marketProbability": 0.073569
     },
     {
      "number": 14,
      "name": "クロナ",
      "winProbability": 0.0669,
-     "winOdds": 13.3,
-     "marketProbability": 0.059825
+     "winOdds": 13.4,
+     "marketProbability": 0.059295
     },
     {
      "number": 1,
      "name": "テーオーグレーザー",
      "winProbability": 0.0598,
-     "winOdds": 11.9,
-     "marketProbability": 0.066863
+     "winOdds": 9.4,
+     "marketProbability": 0.084527
     },
     {
      "number": 12,
      "name": "ミルテンベルク",
      "winProbability": 0.0494,
-     "winOdds": 16.1,
-     "marketProbability": 0.049421
+     "winOdds": 16.3,
+     "marketProbability": 0.048745
     },
     {
      "number": 15,
      "name": "スペシャルナンバー",
      "winProbability": 0.045,
-     "winOdds": 17.7,
-     "marketProbability": 0.044953
+     "winOdds": 16.5,
+     "marketProbability": 0.048155
     },
     {
      "number": 11,
      "name": "キタノソワレ",
      "winProbability": 0.0363,
-     "winOdds": 21.9,
-     "marketProbability": 0.036332
+     "winOdds": 25.3,
+     "marketProbability": 0.031405
     },
     {
      "number": 3,
      "name": "タカネノハナコサン",
      "winProbability": 0.0343,
-     "winOdds": 23.2,
-     "marketProbability": 0.034296
+     "winOdds": 18.1,
+     "marketProbability": 0.043898
     },
     {
      "number": 4,
      "name": "ナスノカンゲツ",
      "winProbability": 0.0255,
-     "winOdds": 31.2,
-     "marketProbability": 0.025502
+     "winOdds": 48.3,
+     "marketProbability": 0.01645
     },
     {
      "number": 7,
      "name": "ワークソング",
      "winProbability": 0.0221,
-     "winOdds": 36.0,
-     "marketProbability": 0.022102
+     "winOdds": 30.9,
+     "marketProbability": 0.025714
     },
     {
      "number": 10,
      "name": "ランウインディ",
      "winProbability": 0.0172,
-     "winOdds": 46.3,
-     "marketProbability": 0.017185
+     "winOdds": 49.2,
+     "marketProbability": 0.016149
     },
     {
      "number": 5,
      "name": "クアトロジャック",
      "winProbability": 0.0096,
-     "winOdds": 83.2,
-     "marketProbability": 0.009563
+     "winOdds": 88.6,
+     "marketProbability": 0.008968
     }
    ],
-   "oddsUpdatedAt": "06:33:14",
+   "oddsUpdatedAt": "10:59:39",
    "oddsSource": "netkeiba",
    "honsen": {
     "number": 6,
     "name": "メイショウバルク",
     "mark": "◎",
     "winProbability": 0.215,
-    "marketProbability": 0.215046
+    "marketProbability": 0.227014
    },
    "selected": [
     {
@@ -131,21 +131,20 @@
      "name": "メイショウバルク",
      "mark": "◎",
      "winProb": 0.215,
-     "reason": "6番メイショウバルク。単勝3.7倍・市場確率21.5%で、このレースの市場1番手。"
+     "reason": "6番メイショウバルク。単勝3.5倍・市場確率22.7%で、このレースの市場1番手。"
     },
     {
      "number": 9,
      "name": "ユウトザレン",
      "mark": "○",
      "winProb": 0.1768,
-     "reason": "9番ユウトザレン。単勝4.5倍・市場確率17.7%で、このレースの市場2番手。"
+     "reason": "9番ユウトザレン。単勝4.2倍・市場確率18.9%で、このレースの市場2番手。"
     },
     {
-     "number": 2,
-     "name": "ローズカリス",
-     "mark": "▲",
-     "winProb": 0.0947,
-     "reason": "2番ローズカリス。単勝8.4倍・市場確率9.5%で、このレースの市場3番手。"
+     "number": 1,
+     "name": "テーオーグレーザー",
+     "winProb": 0.0598,
+     "reason": "1番テーオーグレーザー。単勝9.4倍・市場確率8.5%で、このレースの市場3番手。"
     }
    ]
   },
@@ -278,110 +277,109 @@
      "number": 9,
      "name": "ビップディラン",
      "winProbability": 0.1757,
-     "winOdds": 4.6,
-     "marketProbability": 0.17569
+     "winOdds": 5.7,
+     "marketProbability": 0.140686
     },
     {
      "number": 8,
      "name": "グローリーリンク",
      "winProbability": 0.1616,
-     "winOdds": 5.0,
-     "marketProbability": 0.161634
+     "winOdds": 3.8,
+     "marketProbability": 0.211029
     },
     {
      "number": 4,
      "name": "アンドゥーリル",
      "winProbability": 0.1418,
-     "winOdds": 5.7,
-     "marketProbability": 0.141785
+     "winOdds": 8.0,
+     "marketProbability": 0.100239
     },
     {
      "number": 5,
      "name": "ヴォーカライズ",
      "winProbability": 0.1107,
-     "winOdds": 7.3,
-     "marketProbability": 0.110708
+     "winOdds": 8.1,
+     "marketProbability": 0.099001
     },
     {
      "number": 2,
      "name": "テラメリタ",
      "winProbability": 0.1078,
-     "winOdds": 7.5,
-     "marketProbability": 0.107756
+     "winOdds": 8.5,
+     "marketProbability": 0.094342
     },
     {
      "number": 1,
      "name": "アウフヘーベン",
      "winProbability": 0.0974,
-     "winOdds": 8.3,
-     "marketProbability": 0.09737
+     "winOdds": 7.6,
+     "marketProbability": 0.105515
     },
     {
      "number": 10,
      "name": "コムユンプリュム",
      "winProbability": 0.049,
-     "winOdds": 16.5,
-     "marketProbability": 0.04898
+     "winOdds": 8.2,
+     "marketProbability": 0.097794
     },
     {
      "number": 3,
      "name": "キングメーカー",
      "winProbability": 0.0467,
-     "winOdds": 17.3,
-     "marketProbability": 0.046715
+     "winOdds": 20.5,
+     "marketProbability": 0.039118
     },
     {
      "number": 12,
      "name": "ウォーターガーベラ",
      "winProbability": 0.0459,
-     "winOdds": 17.6,
-     "marketProbability": 0.045919
+     "winOdds": 19.0,
+     "marketProbability": 0.042206
     },
     {
      "number": 11,
      "name": "リゾートアイランド",
      "winProbability": 0.035,
-     "winOdds": 23.1,
-     "marketProbability": 0.034986
+     "winOdds": 24.6,
+     "marketProbability": 0.032598
     },
     {
      "number": 6,
      "name": "ネーヴェフレスカ",
      "winProbability": 0.0285,
-     "winOdds": 28.4,
-     "marketProbability": 0.028457
+     "winOdds": 21.4,
+     "marketProbability": 0.037472
     }
    ],
-   "oddsUpdatedAt": "14:53:45",
+   "oddsUpdatedAt": "11:36:30",
    "oddsSource": "JRA公式",
    "honsen": {
-    "number": 9,
-    "name": "ビップディラン",
-    "mark": "◎",
-    "winProbability": 0.1757,
-    "marketProbability": 0.17569
+    "number": 8,
+    "name": "グローリーリンク",
+    "mark": "○",
+    "winProbability": 0.1616,
+    "marketProbability": 0.211029
    },
    "selected": [
-    {
-     "number": 9,
-     "name": "ビップディラン",
-     "mark": "◎",
-     "winProb": 0.1757,
-     "reason": "9番ビップディラン。単勝4.6倍・市場確率17.6%で、このレースの市場1番手。"
-    },
     {
      "number": 8,
      "name": "グローリーリンク",
      "mark": "○",
      "winProb": 0.1616,
-     "reason": "8番グローリーリンク。単勝5.0倍・市場確率16.2%で、このレースの市場2番手。"
+     "reason": "8番グローリーリンク。単勝3.8倍・市場確率21.1%で、このレースの市場1番手。"
     },
     {
-     "number": 4,
-     "name": "アンドゥーリル",
-     "mark": "▲",
-     "winProb": 0.1418,
-     "reason": "4番アンドゥーリル。単勝5.7倍・市場確率14.2%で、このレースの市場3番手。"
+     "number": 9,
+     "name": "ビップディラン",
+     "mark": "◎",
+     "winProb": 0.1757,
+     "reason": "9番ビップディラン。単勝5.7倍・市場確率14.1%で、このレースの市場2番手。"
+    },
+    {
+     "number": 1,
+     "name": "アウフヘーベン",
+     "winProb": 0.0974,
+     "reason": "1番アウフヘーベン。単勝7.6倍・市場確率10.6%で、このレースの市場3番手。"
     }
    ]
   },
@@ -396,137 +394,137 @@
      "number": 15,
      "name": "サトノシャイニング",
      "winProbability": 0.2279,
-     "winOdds": 3.6,
-     "marketProbability": 0.221554
+     "winOdds": 6.4,
+     "marketProbability": 0.124348
     },
     {
      "number": 13,
      "name": "ゾロアストロ",
      "winProbability": 0.2216,
-     "winOdds": 3.5,
-     "marketProbability": 0.227884
+     "winOdds": 3.7,
+     "marketProbability": 0.215089
     },
     {
      "number": 11,
      "name": "ガイアメンテ",
      "winProbability": 0.0896,
-     "winOdds": 8.9,
-     "marketProbability": 0.089617
+     "winOdds": 12.3,
+     "marketProbability": 0.064702
     },
     {
      "number": 5,
      "name": "レディネス",
      "winProbability": 0.0725,
-     "winOdds": 11.0,
-     "marketProbability": 0.072509
+     "winOdds": 9.1,
+     "marketProbability": 0.087454
     },
     {
      "number": 9,
      "name": "デビットバローズ",
      "winProbability": 0.0618,
-     "winOdds": 13.8,
-     "marketProbability": 0.057797
+     "winOdds": 9.5,
+     "marketProbability": 0.083771
     },
     {
      "number": 14,
      "name": "ロードデルレイ",
      "winProbability": 0.0578,
-     "winOdds": 12.9,
-     "marketProbability": 0.061829
+     "winOdds": 7.5,
+     "marketProbability": 0.106111
     },
     {
      "number": 1,
      "name": "ホウオウビスケッツ",
      "winProbability": 0.0532,
-     "winOdds": 15.0,
-     "marketProbability": 0.053173
+     "winOdds": 7.0,
+     "marketProbability": 0.11369
     },
     {
      "number": 3,
      "name": "ファーヴェント",
      "winProbability": 0.0458,
-     "winOdds": 17.4,
-     "marketProbability": 0.045839
+     "winOdds": 28.2,
+     "marketProbability": 0.028221
     },
     {
      "number": 7,
      "name": "キープカルム",
      "winProbability": 0.0326,
-     "winOdds": 24.5,
-     "marketProbability": 0.032555
+     "winOdds": 29.2,
+     "marketProbability": 0.027254
     },
     {
      "number": 4,
      "name": "メイショウハチコウ",
      "winProbability": 0.0318,
-     "winOdds": 25.1,
-     "marketProbability": 0.031777
+     "winOdds": 24.4,
+     "marketProbability": 0.032616
     },
     {
      "number": 2,
      "name": "センツブラッド",
      "winProbability": 0.0234,
-     "winOdds": 35.8,
-     "marketProbability": 0.022279
+     "winOdds": 47.3,
+     "marketProbability": 0.016825
     },
     {
      "number": 18,
      "name": "サフィラ",
      "winProbability": 0.0223,
-     "winOdds": 34.1,
-     "marketProbability": 0.02339
+     "winOdds": 51.3,
+     "marketProbability": 0.015513
     },
     {
      "number": 6,
      "name": "レガーロデルシエロ",
      "winProbability": 0.019,
-     "winOdds": 44.0,
-     "marketProbability": 0.018127
+     "winOdds": 18.1,
+     "marketProbability": 0.043968
     },
     {
      "number": 17,
      "name": "ゴンバデカーブース",
      "winProbability": 0.0181,
-     "winOdds": 41.9,
-     "marketProbability": 0.019036
+     "winOdds": 45.4,
+     "marketProbability": 0.017529
     },
     {
      "number": 10,
      "name": "ヤマニンブークリエ",
      "winProbability": 0.0072,
-     "winOdds": 110.6,
-     "marketProbability": 0.007212
+     "winOdds": 95.8,
+     "marketProbability": 0.008307
     },
     {
      "number": 8,
      "name": "ブエナオンダ",
      "winProbability": 0.0055,
-     "winOdds": 153.5,
-     "marketProbability": 0.005196
+     "winOdds": 119.7,
+     "marketProbability": 0.006649
     },
     {
      "number": 12,
      "name": "ロングラン",
      "winProbability": 0.0052,
-     "winOdds": 143.9,
-     "marketProbability": 0.005543
+     "winOdds": 194.0,
+     "marketProbability": 0.004102
     },
     {
      "number": 16,
      "name": "ショウナンマグマ",
      "winProbability": 0.0047,
-     "winOdds": 170.3,
-     "marketProbability": 0.004683
+     "winOdds": 206.7,
+     "marketProbability": 0.00385
     }
    ],
-   "oddsUpdatedAt": "15:54:00",
+   "oddsUpdatedAt": "11:36:45",
    "oddsSource": "JRA公式",
    "honsen": {
     "number": 13,
     "name": "ゾロアストロ",
     "mark": "○",
     "winProbability": 0.2216,
-    "marketProbability": 0.227884
+    "marketProbability": 0.215089
    },
    "selected": [
     {
@@ -534,21 +532,20 @@
      "name": "ゾロアストロ",
      "mark": "○",
      "winProb": 0.2216,
-     "reason": "13番ゾロアストロ。単勝3.5倍・市場確率22.8%で、このレースの市場1番手。"
+     "reason": "13番ゾロアストロ。単勝3.7倍・市場確率21.5%で、このレースの市場1番手。"
     },
     {
      "number": 15,
      "name": "サトノシャイニング",
      "mark": "◎",
      "winProb": 0.2279,
-     "reason": "15番サトノシャイニング。単勝3.6倍・市場確率22.2%で、このレースの市場2番手。"
+     "reason": "15番サトノシャイニング。単勝6.4倍・市場確率12.4%で、このレースの市場2番手。"
     },
     {
-     "number": 11,
-     "name": "ガイアメンテ",
-     "mark": "▲",
-     "winProb": 0.0896,
-     "reason": "11番ガイアメンテ。単勝8.9倍・市場確率9.0%で、このレースの市場3番手。"
+     "number": 1,
+     "name": "ホウオウビスケッツ",
+     "winProb": 0.0532,
+     "reason": "1番ホウオウビスケッツ。単勝7.0倍・市場確率11.4%で、このレースの市場3番手。"
     }
    ]
   },
@@ -563,116 +560,116 @@
      "number": 13,
      "name": "ホーエリート",
      "winProbability": 0.2411,
-     "winOdds": 3.3,
-     "marketProbability": 0.241093
+     "winOdds": 3.6,
+     "marketProbability": 0.220759
     },
     {
      "number": 3,
      "name": "ミラージュナイト",
      "winProbability": 0.1501,
-     "winOdds": 5.3,
-     "marketProbability": 0.150115
+     "winOdds": 5.2,
+     "marketProbability": 0.152833
     },
     {
      "number": 9,
      "name": "ローシャムパーク",
      "winProbability": 0.1263,
-     "winOdds": 6.7,
-     "marketProbability": 0.118747
+     "winOdds": 6.3,
+     "marketProbability": 0.126148
     },
     {
      "number": 11,
      "name": "コーチェラバレー",
      "winProbability": 0.1187,
-     "winOdds": 6.3,
-     "marketProbability": 0.126287
+     "winOdds": 6.8,
+     "marketProbability": 0.116872
     },
     {
      "number": 12,
      "name": "パンジャ",
      "winProbability": 0.0686,
-     "winOdds": 11.6,
-     "marketProbability": 0.068587
+     "winOdds": 13.8,
+     "marketProbability": 0.057589
     },
     {
      "number": 1,
      "name": "ゴールデンスナップ",
      "winProbability": 0.068,
-     "winOdds": 11.7,
-     "marketProbability": 0.068001
+     "winOdds": 10.5,
+     "marketProbability": 0.075689
     },
     {
      "number": 14,
      "name": "ショウナンラプンタ",
      "winProbability": 0.0581,
-     "winOdds": 13.9,
-     "marketProbability": 0.057238
+     "winOdds": 12.8,
+     "marketProbability": 0.062088
     },
     {
      "number": 8,
      "name": "チャックネイト",
      "winProbability": 0.0572,
-     "winOdds": 13.7,
-     "marketProbability": 0.058074
+     "winOdds": 11.2,
+     "marketProbability": 0.070958
     },
     {
      "number": 10,
      "name": "ブレイヴロッカー",
      "winProbability": 0.0354,
-     "winOdds": 22.5,
-     "marketProbability": 0.03536
+     "winOdds": 26.4,
+     "marketProbability": 0.030103
     },
     {
      "number": 4,
      "name": "マイネルカンパーナ",
      "winProbability": 0.0303,
-     "winOdds": 26.3,
-     "marketProbability": 0.030251
+     "winOdds": 22.2,
+     "marketProbability": 0.035799
     },
     {
      "number": 6,
      "name": "ヴェルミセル",
      "winProbability": 0.017,
-     "winOdds": 46.9,
-     "marketProbability": 0.016964
+     "winOdds": 43.4,
+     "marketProbability": 0.018312
     },
     {
      "number": 5,
      "name": "メリオーレム",
      "winProbability": 0.0093,
-     "winOdds": 85.9,
-     "marketProbability": 0.009262
+     "winOdds": 74.8,
+     "marketProbability": 0.010625
     },
     {
      "number": 7,
      "name": "メイショウブレゲ",
      "winProbability": 0.0084,
-     "winOdds": 95.0,
-     "marketProbability": 0.008375
+     "winOdds": 98.5,
+     "marketProbability": 0.008068
     },
     {
      "number": 2,
      "name": "シルブロン",
      "winProbability": 0.0069,
-     "winOdds": 114.8,
-     "marketProbability": 0.00693
+     "winOdds": 98.8,
+     "marketProbability": 0.008044
     },
     {
      "number": 15,
      "name": "コスモブッドレア",
      "winProbability": 0.0047,
-     "winOdds": 168.7,
-     "marketProbability": 0.004716
+     "winOdds": 130.0,
+     "marketProbability": 0.006113
     }
    ],
-   "oddsUpdatedAt": "06:34:00",
+   "oddsUpdatedAt": "11:36:45",
    "oddsSource": "JRA公式",
    "honsen": {
     "number": 13,
     "name": "ホーエリート",
     "mark": "◎",
     "winProbability": 0.2411,
-    "marketProbability": 0.241093
+    "marketProbability": 0.220759
    },
    "selected": [
     {
@@ -680,21 +677,21 @@
      "name": "ホーエリート",
      "mark": "◎",
      "winProb": 0.2411,
-     "reason": "13番ホーエリート。単勝3.3倍・市場確率24.1%で、このレースの市場1番手。"
+     "reason": "13番ホーエリート。単勝3.6倍・市場確率22.1%で、このレースの市場1番手。"
     },
     {
      "number": 3,
      "name": "ミラージュナイト",
      "mark": "○",
      "winProb": 0.1501,
-     "reason": "3番ミラージュナイト。単勝5.3倍・市場確率15.0%で、このレースの市場2番手。"
+     "reason": "3番ミラージュナイト。単勝5.2倍・市場確率15.3%で、このレースの市場2番手。"
     },
     {
-     "number": 11,
-     "name": "コーチェラバレー",
-     "mark": "△",
-     "winProb": 0.1187,
-     "reason": "11番コーチェラバレー。単勝6.3倍・市場確率12.6%で、このレースの市場3番手。"
+     "number": 9,
+     "name": "ローシャムパーク",
+     "mark": "▲",
+     "winProb": 0.1263,
+     "reason": "9番ローシャムパーク。単勝6.3倍・市場確率12.6%で、このレースの市場3番手。"
     }
    ]
   }
@@ -703,7 +700,7 @@
   "points": 48,
   "amount": 4800,
   "unitYen": 100,
-  "hitProbability": 0.024111,
+  "hitProbability": 0.018028,
   "legs": [
    {
     "raceId": "jra-2026-12-05-阪神-10",
@@ -712,24 +709,24 @@
       "number": 6,
       "name": "メイショウバルク",
       "winProbability": 0.215,
-      "marketProbability": 0.215046,
+      "marketProbability": 0.227014,
       "rank": 1,
-      "winOdds": 3.7,
+      "winOdds": 3.5,
       "mark": "◎",
-      "reason": "6番メイショウバルク。単勝3.7倍・市場確率21.5%で、このレースの市場1番手。"
+      "reason": "6番メイショウバルク。単勝3.5倍・市場確率22.7%で、このレースの市場1番手。"
      },
      {
       "number": 9,
       "name": "ユウトザレン",
       "winProbability": 0.1768,
-      "marketProbability": 0.176816,
+      "marketProbability": 0.189178,
       "rank": 2,
-      "winOdds": 4.5,
+      "winOdds": 4.2,
       "mark": "○",
-      "reason": "9番ユウトザレン。単勝4.5倍・市場確率17.7%で、このレースの市場2番手。"
+      "reason": "9番ユウトザレン。単勝4.2倍・市場確率18.9%で、このレースの市場2番手。"
      }
     ],
-    "oddsUpdatedAt": "06:33:14",
+    "oddsUpdatedAt": "10:59:39",
     "oddsSource": "netkeiba"
    },
    {
@@ -763,66 +760,36 @@
     "raceId": "jra-2026-12-05-中京-11",
     "picks": [
      {
-      "number": 9,
-      "name": "ビップディラン",
-      "winProbability": 0.1757,
-      "marketProbability": 0.17569,
-      "rank": 1,
-      "winOdds": 4.6,
-      "mark": "◎",
-      "reason": "9番ビップディラン。単勝4.6倍・市場確率17.6%で、このレースの市場1番手。"
-     },
-     {
       "number": 8,
       "name": "グローリーリンク",
       "winProbability": 0.1616,
-      "marketProbability": 0.161634,
-      "rank": 2,
-      "winOdds": 5.0,
+      "marketProbability": 0.211029,
+      "rank": 1,
+      "winOdds": 3.8,
       "mark": "○",
-      "reason": "8番グローリーリンク。単勝5.0倍・市場確率16.2%で、このレースの市場2番手。"
+      "reason": "8番グローリーリンク。単勝3.8倍・市場確率21.1%で、このレースの市場1番手。"
      },
      {
-      "number": 4,
-      "name": "アンドゥーリル",
-      "winProbability": 0.1418,
-      "marketProbability": 0.141785,
-      "rank": 3,
+      "number": 9,
+      "name": "ビップディラン",
+      "winProbability": 0.1757,
+      "marketProbability": 0.140686,
+      "rank": 2,
       "winOdds": 5.7,
-      "mark": "▲",
-      "reason": "4番アンドゥーリル。単勝5.7倍・市場確率14.2%で、このレースの市場3番手。"
-     },
-     {
-      "number": 5,
-      "name": "ヴォーカライズ",
-      "winProbability": 0.1107,
-      "marketProbability": 0.110708,
-      "rank": 4,
-      "winOdds": 7.3,
-      "mark": "△",
-      "reason": "市場確率11.1%・単勝7.3倍で、このレースの市場4番手。"
-     },
-     {
-      "number": 2,
-      "name": "テラメリタ",
-      "winProbability": 0.1078,
-      "marketProbability": 0.107756,
-      "rank": 5,
-      "winOdds": 7.5,
-      "mark": "☆",
-      "reason": "市場確率10.8%・単勝7.5倍で、このレースの市場5番手。"
+      "mark": "◎",
+      "reason": "9番ビップディラン。単勝5.7倍・市場確率14.1%で、このレースの市場2番手。"
      },
      {
       "number": 1,
       "name": "アウフヘーベン",
       "winProbability": 0.0974,
-      "marketProbability": 0.09737,
-      "rank": 6,
-      "winOdds": 8.3,
-      "reason": "市場確率9.7%・単勝8.3倍で、このレースの市場6番手。"
+      "marketProbability": 0.105515,
+      "rank": 3,
+      "winOdds": 7.6,
+      "reason": "1番アウフヘーベン。単勝7.6倍・市場確率10.6%で、このレースの市場3番手。"
      }
     ],
-    "oddsUpdatedAt": "14:53:45",
+    "oddsUpdatedAt": "11:36:30",
     "oddsSource": "JRA公式"
    },
    {
@@ -832,24 +799,14 @@
       "number": 13,
       "name": "ゾロアストロ",
       "winProbability": 0.2216,
-      "marketProbability": 0.227884,
+      "marketProbability": 0.215089,
       "rank": 1,
-      "winOdds": 3.5,
+      "winOdds": 3.7,
       "mark": "○",
-      "reason": "13番ゾロアストロ。単勝3.5倍・市場確率22.8%で、このレースの市場1番手。"
-     },
-     {
-      "number": 15,
-      "name": "サトノシャイニング",
-      "winProbability": 0.2279,
-      "marketProbability": 0.221554,
-      "rank": 2,
-      "winOdds": 3.6,
-      "mark": "◎",
-      "reason": "15番サトノシャイニング。単勝3.6倍・市場確率22.2%で、このレースの市場2番手。"
+      "reason": "13番ゾロアストロ。単勝3.7倍・市場確率21.5%で、このレースの市場1番手。"
      }
     ],
-    "oddsUpdatedAt": "15:54:00",
+    "oddsUpdatedAt": "11:36:45",
     "oddsSource": "JRA公式"
    },
    {
@@ -859,14 +816,44 @@
       "number": 13,
       "name": "ホーエリート",
       "winProbability": 0.2411,
-      "marketProbability": 0.241093,
+      "marketProbability": 0.220759,
       "rank": 1,
-      "winOdds": 3.3,
+      "winOdds": 3.6,
       "mark": "◎",
-      "reason": "13番ホーエリート。単勝3.3倍・市場確率24.1%で、このレースの市場1番手。"
+      "reason": "13番ホーエリート。単勝3.6倍・市場確率22.1%で、このレースの市場1番手。"
+     },
+     {
+      "number": 3,
+      "name": "ミラージュナイト",
+      "winProbability": 0.1501,
+      "marketProbability": 0.152833,
+      "rank": 2,
+      "winOdds": 5.2,
+      "mark": "○",
+      "reason": "3番ミラージュナイト。単勝5.2倍・市場確率15.3%で、このレースの市場2番手。"
+     },
+     {
+      "number": 9,
+      "name": "ローシャムパーク",
+      "winProbability": 0.1263,
+      "marketProbability": 0.126148,
+      "rank": 3,
+      "winOdds": 6.3,
+      "mark": "▲",
+      "reason": "9番ローシャムパーク。単勝6.3倍・市場確率12.6%で、このレースの市場3番手。"
+     },
+     {
+      "number": 11,
+      "name": "コーチェラバレー",
+      "winProbability": 0.1187,
+      "marketProbability": 0.116872,
+      "rank": 4,
+      "winOdds": 6.8,
+      "mark": "△",
+      "reason": "市場確率11.7%・単勝6.8倍で、このレースの市場4番手。"
      }
     ],
-    "oddsUpdatedAt": "06:34:00",
+    "oddsUpdatedAt": "11:36:45",
     "oddsSource": "JRA公式"
    }
   ],
@@ -877,7 +864,7 @@
    "points": 48,
    "amount": 4800,
    "unitYen": 100,
-   "hitProbability": 0.024111,
+   "hitProbability": 0.018028,
    "legs": [
     {
      "raceId": "jra-2026-12-05-阪神-10",
@@ -886,24 +873,24 @@
        "number": 6,
        "name": "メイショウバルク",
        "winProbability": 0.215,
-       "marketProbability": 0.215046,
+       "marketProbability": 0.227014,
        "rank": 1,
-       "winOdds": 3.7,
+       "winOdds": 3.5,
        "mark": "◎",
-       "reason": "6番メイショウバルク。単勝3.7倍・市場確率21.5%で、このレースの市場1番手。"
+       "reason": "6番メイショウバルク。単勝3.5倍・市場確率22.7%で、このレースの市場1番手。"
       },
       {
        "number": 9,
        "name": "ユウトザレン",
        "winProbability": 0.1768,
-       "marketProbability": 0.176816,
+       "marketProbability": 0.189178,
        "rank": 2,
-       "winOdds": 4.5,
+       "winOdds": 4.2,
        "mark": "○",
-       "reason": "9番ユウトザレン。単勝4.5倍・市場確率17.7%で、このレースの市場2番手。"
+       "reason": "9番ユウトザレン。単勝4.2倍・市場確率18.9%で、このレースの市場2番手。"
       }
      ],
-     "oddsUpdatedAt": "06:33:14",
+     "oddsUpdatedAt": "10:59:39",
      "oddsSource": "netkeiba"
     },
     {
@@ -937,66 +924,36 @@
      "raceId": "jra-2026-12-05-中京-11",
      "picks": [
       {
-       "number": 9,
-       "name": "ビップディラン",
-       "winProbability": 0.1757,
-       "marketProbability": 0.17569,
-       "rank": 1,
-       "winOdds": 4.6,
-       "mark": "◎",
-       "reason": "9番ビップディラン。単勝4.6倍・市場確率17.6%で、このレースの市場1番手。"
-      },
-      {
        "number": 8,
        "name": "グローリーリンク",
        "winProbability": 0.1616,
-       "marketProbability": 0.161634,
-       "rank": 2,
-       "winOdds": 5.0,
+       "marketProbability": 0.211029,
+       "rank": 1,
+       "winOdds": 3.8,
        "mark": "○",
-       "reason": "8番グローリーリンク。単勝5.0倍・市場確率16.2%で、このレースの市場2番手。"
+       "reason": "8番グローリーリンク。単勝3.8倍・市場確率21.1%で、このレースの市場1番手。"
       },
       {
-       "number": 4,
-       "name": "アンドゥーリル",
-       "winProbability": 0.1418,
-       "marketProbability": 0.141785,
-       "rank": 3,
+       "number": 9,
+       "name": "ビップディラン",
+       "winProbability": 0.1757,
+       "marketProbability": 0.140686,
+       "rank": 2,
        "winOdds": 5.7,
-       "mark": "▲",
-       "reason": "4番アンドゥーリル。単勝5.7倍・市場確率14.2%で、このレースの市場3番手。"
-      },
-      {
-       "number": 5,
-       "name": "ヴォーカライズ",
-       "winProbability": 0.1107,
-       "marketProbability": 0.110708,
-       "rank": 4,
-       "winOdds": 7.3,
-       "mark": "△",
-       "reason": "市場確率11.1%・単勝7.3倍で、このレースの市場4番手。"
-      },
-      {
-       "number": 2,
-       "name": "テラメリタ",
-       "winProbability": 0.1078,
-       "marketProbability": 0.107756,
-       "rank": 5,
-       "winOdds": 7.5,
-       "mark": "☆",
-       "reason": "市場確率10.8%・単勝7.5倍で、このレースの市場5番手。"
+       "mark": "◎",
+       "reason": "9番ビップディラン。単勝5.7倍・市場確率14.1%で、このレースの市場2番手。"
       },
       {
        "number": 1,
        "name": "アウフヘーベン",
        "winProbability": 0.0974,
-       "marketProbability": 0.09737,
-       "rank": 6,
-       "winOdds": 8.3,
-       "reason": "市場確率9.7%・単勝8.3倍で、このレースの市場6番手。"
+       "marketProbability": 0.105515,
+       "rank": 3,
+       "winOdds": 7.6,
+       "reason": "1番アウフヘーベン。単勝7.6倍・市場確率10.6%で、このレースの市場3番手。"
       }
      ],
-     "oddsUpdatedAt": "14:53:45",
+     "oddsUpdatedAt": "11:36:30",
      "oddsSource": "JRA公式"
     },
     {
@@ -1006,24 +963,14 @@
        "number": 13,
        "name": "ゾロアストロ",
        "winProbability": 0.2216,
-       "marketProbability": 0.227884,
+       "marketProbability": 0.215089,
        "rank": 1,
-       "winOdds": 3.5,
+       "winOdds": 3.7,
        "mark": "○",
-       "reason": "13番ゾロアストロ。単勝3.5倍・市場確率22.8%で、このレースの市場1番手。"
-      },
-      {
-       "number": 15,
-       "name": "サトノシャイニング",
-       "winProbability": 0.2279,
-       "marketProbability": 0.221554,
-       "rank": 2,
-       "winOdds": 3.6,
-       "mark": "◎",
-       "reason": "15番サトノシャイニング。単勝3.6倍・市場確率22.2%で、このレースの市場2番手。"
+       "reason": "13番ゾロアストロ。単勝3.7倍・市場確率21.5%で、このレースの市場1番手。"
       }
      ],
-     "oddsUpdatedAt": "15:54:00",
+     "oddsUpdatedAt": "11:36:45",
      "oddsSource": "JRA公式"
     },
     {
@@ -1033,14 +980,44 @@
        "number": 13,
        "name": "ホーエリート",
        "winProbability": 0.2411,
-       "marketProbability": 0.241093,
+       "marketProbability": 0.220759,
        "rank": 1,
-       "winOdds": 3.3,
+       "winOdds": 3.6,
        "mark": "◎",
-       "reason": "13番ホーエリート。単勝3.3倍・市場確率24.1%で、このレースの市場1番手。"
+       "reason": "13番ホーエリート。単勝3.6倍・市場確率22.1%で、このレースの市場1番手。"
+      },
+      {
+       "number": 3,
+       "name": "ミラージュナイト",
+       "winProbability": 0.1501,
+       "marketProbability": 0.152833,
+       "rank": 2,
+       "winOdds": 5.2,
+       "mark": "○",
+       "reason": "3番ミラージュナイト。単勝5.2倍・市場確率15.3%で、このレースの市場2番手。"
+      },
+      {
+       "number": 9,
+       "name": "ローシャムパーク",
+       "winProbability": 0.1263,
+       "marketProbability": 0.126148,
+       "rank": 3,
+       "winOdds": 6.3,
+       "mark": "▲",
+       "reason": "9番ローシャムパーク。単勝6.3倍・市場確率12.6%で、このレースの市場3番手。"
+      },
+      {
+       "number": 11,
+       "name": "コーチェラバレー",
+       "winProbability": 0.1187,
+       "marketProbability": 0.116872,
+       "rank": 4,
+       "winOdds": 6.8,
+       "mark": "△",
+       "reason": "市場確率11.7%・単勝6.8倍で、このレースの市場4番手。"
       }
      ],
-     "oddsUpdatedAt": "06:34:00",
+     "oddsUpdatedAt": "11:36:45",
      "oddsSource": "JRA公式"
     }
    ],
@@ -1050,7 +1027,7 @@
    "points": 45,
    "amount": 4500,
    "unitYen": 100,
-   "hitProbability": 0.005604,
+   "hitProbability": 0.003945,
    "legs": [
     {
      "raceId": "jra-2026-12-05-阪神-10",
@@ -1059,34 +1036,14 @@
        "number": 9,
        "name": "ユウトザレン",
        "winProbability": 0.1768,
-       "marketProbability": 0.176816,
+       "marketProbability": 0.189178,
        "rank": 2,
-       "winOdds": 4.5,
+       "winOdds": 4.2,
        "mark": "○",
-       "reason": "9番ユウトザレン。単勝4.5倍・市場確率17.7%で、このレースの市場2番手。"
-      },
-      {
-       "number": 2,
-       "name": "ローズカリス",
-       "winProbability": 0.0947,
-       "marketProbability": 0.094723,
-       "rank": 3,
-       "winOdds": 8.4,
-       "mark": "▲",
-       "reason": "2番ローズカリス。単勝8.4倍・市場確率9.5%で、このレースの市場3番手。"
-      },
-      {
-       "number": 8,
-       "name": "ハリーケーン",
-       "winProbability": 0.0686,
-       "marketProbability": 0.078779,
-       "rank": 4,
-       "winOdds": 10.1,
-       "mark": "☆",
-       "reason": "市場確率7.9%・単勝10.1倍で、このレースの市場4番手。"
+       "reason": "9番ユウトザレン。単勝4.2倍・市場確率18.9%で、このレースの市場2番手。"
       }
      ],
-     "oddsUpdatedAt": "06:33:14",
+     "oddsUpdatedAt": "10:59:39",
      "oddsSource": "netkeiba"
     },
     {
@@ -1110,56 +1067,36 @@
      "raceId": "jra-2026-12-05-中京-11",
      "picks": [
       {
-       "number": 8,
-       "name": "グローリーリンク",
-       "winProbability": 0.1616,
-       "marketProbability": 0.161634,
+       "number": 9,
+       "name": "ビップディラン",
+       "winProbability": 0.1757,
+       "marketProbability": 0.140686,
        "rank": 2,
-       "winOdds": 5.0,
-       "mark": "○",
-       "reason": "8番グローリーリンク。単勝5.0倍・市場確率16.2%で、このレースの市場2番手。"
-      },
-      {
-       "number": 4,
-       "name": "アンドゥーリル",
-       "winProbability": 0.1418,
-       "marketProbability": 0.141785,
-       "rank": 3,
        "winOdds": 5.7,
-       "mark": "▲",
-       "reason": "4番アンドゥーリル。単勝5.7倍・市場確率14.2%で、このレースの市場3番手。"
-      },
-      {
-       "number": 5,
-       "name": "ヴォーカライズ",
-       "winProbability": 0.1107,
-       "marketProbability": 0.110708,
-       "rank": 4,
-       "winOdds": 7.3,
-       "mark": "△",
-       "reason": "市場確率11.1%・単勝7.3倍で、このレースの市場4番手。"
-      },
-      {
-       "number": 2,
-       "name": "テラメリタ",
-       "winProbability": 0.1078,
-       "marketProbability": 0.107756,
-       "rank": 5,
-       "winOdds": 7.5,
-       "mark": "☆",
-       "reason": "市場確率10.8%・単勝7.5倍で、このレースの市場5番手。"
+       "mark": "◎",
+       "reason": "9番ビップディラン。単勝5.7倍・市場確率14.1%で、このレースの市場2番手。"
       },
       {
        "number": 1,
        "name": "アウフヘーベン",
        "winProbability": 0.0974,
-       "marketProbability": 0.09737,
-       "rank": 6,
-       "winOdds": 8.3,
-       "reason": "市場確率9.7%・単勝8.3倍で、このレースの市場6番手。"
+       "marketProbability": 0.105515,
+       "rank": 3,
+       "winOdds": 7.6,
+       "reason": "1番アウフヘーベン。単勝7.6倍・市場確率10.6%で、このレースの市場3番手。"
+      },
+      {
+       "number": 4,
+       "name": "アンドゥーリル",
+       "winProbability": 0.1418,
+       "marketProbability": 0.100239,
+       "rank": 4,
+       "winOdds": 8.0,
+       "mark": "▲",
+       "reason": "市場確率10.0%・単勝8.0倍で、このレースの市場4番手。"
       }
      ],
-     "oddsUpdatedAt": "14:53:45",
+     "oddsUpdatedAt": "11:36:30",
      "oddsSource": "JRA公式"
     },
     {
@@ -1169,14 +1106,52 @@
        "number": 15,
        "name": "サトノシャイニング",
        "winProbability": 0.2279,
-       "marketProbability": 0.221554,
+       "marketProbability": 0.124348,
        "rank": 2,
-       "winOdds": 3.6,
+       "winOdds": 6.4,
        "mark": "◎",
-       "reason": "15番サトノシャイニング。単勝3.6倍・市場確率22.2%で、このレースの市場2番手。"
+       "reason": "15番サトノシャイニング。単勝6.4倍・市場確率12.4%で、このレースの市場2番手。"
+      },
+      {
+       "number": 1,
+       "name": "ホウオウビスケッツ",
+       "winProbability": 0.0532,
+       "marketProbability": 0.11369,
+       "rank": 3,
+       "winOdds": 7.0,
+       "reason": "1番ホウオウビスケッツ。単勝7.0倍・市場確率11.4%で、このレースの市場3番手。"
+      },
+      {
+       "number": 14,
+       "name": "ロードデルレイ",
+       "winProbability": 0.0578,
+       "marketProbability": 0.106111,
+       "rank": 4,
+       "winOdds": 7.5,
+       "reason": "市場確率10.6%・単勝7.5倍で、このレースの市場4番手。"
+      },
+      {
+       "number": 5,
+       "name": "レディネス",
+       "winProbability": 0.0725,
+       "marketProbability": 0.087454,
+       "rank": 5,
+       "winOdds": 9.1,
+       "mark": "△",
+       "reason": "市場確率8.7%・単勝9.1倍で、このレースの市場5番手。"
+      },
+      {
+       "number": 9,
+       "name": "デビットバローズ",
+       "winProbability": 0.0618,
+       "marketProbability": 0.083771,
+       "rank": 6,
+       "winOdds": 9.5,
+       "mark": "☆",
+       "reason": "市場確率8.4%・単勝9.5倍で、このレースの市場6番手。"
       }
      ],
-     "oddsUpdatedAt": "15:54:00",
+     "oddsUpdatedAt": "11:36:45",
      "oddsSource": "JRA公式"
     },
     {
@@ -1186,34 +1161,34 @@
        "number": 3,
        "name": "ミラージュナイト",
        "winProbability": 0.1501,
-       "marketProbability": 0.150115,
+       "marketProbability": 0.152833,
        "rank": 2,
-       "winOdds": 5.3,
+       "winOdds": 5.2,
        "mark": "○",
-       "reason": "3番ミラージュナイト。単勝5.3倍・市場確率15.0%で、このレースの市場2番手。"
-      },
-      {
-       "number": 11,
-       "name": "コーチェラバレー",
-       "winProbability": 0.1187,
-       "marketProbability": 0.126287,
-       "rank": 3,
-       "winOdds": 6.3,
-       "mark": "△",
-       "reason": "11番コーチェラバレー。単勝6.3倍・市場確率12.6%で、このレースの市場3番手。"
+       "reason": "3番ミラージュナイト。単勝5.2倍・市場確率15.3%で、このレースの市場2番手。"
       },
       {
        "number": 9,
        "name": "ローシャムパーク",
        "winProbability": 0.1263,
-       "marketProbability": 0.118747,
-       "rank": 4,
-       "winOdds": 6.7,
+       "marketProbability": 0.126148,
+       "rank": 3,
+       "winOdds": 6.3,
        "mark": "▲",
-       "reason": "市場確率11.9%・単勝6.7倍で、このレースの市場4番手。"
+       "reason": "9番ローシャムパーク。単勝6.3倍・市場確率12.6%で、このレースの市場3番手。"
+      },
+      {
+       "number": 11,
+       "name": "コーチェラバレー",
+       "winProbability": 0.1187,
+       "marketProbability": 0.116872,
+       "rank": 4,
+       "winOdds": 6.8,
+       "mark": "△",
+       "reason": "市場確率11.7%・単勝6.8倍で、このレースの市場4番手。"
       }
      ],
-     "oddsUpdatedAt": "06:34:00",
+     "oddsUpdatedAt": "11:36:45",
      "oddsSource": "JRA公式"
     }
    ],
