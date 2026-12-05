@@ -4,9 +4,9 @@
  "odds": [
   {
    "horse_no": 1,
-   "win_odds": 22.4,
-   "place_odds_min": 1.7,
-   "place_odds_max": 25.4,
+   "win_odds": 21.9,
+   "place_odds_min": 1.8,
+   "place_odds_max": 24.4,
    "popularity": 3,
    "scratched": false,
    "horse_status": "",
@@ -24,9 +24,9 @@
   },
   {
    "horse_no": 3,
-   "win_odds": 40.8,
-   "place_odds_min": 1.8,
-   "place_odds_max": 27.6,
+   "win_odds": 40.4,
+   "place_odds_min": 1.9,
+   "place_odds_max": 26.4,
    "popularity": 4,
    "scratched": false,
    "horse_status": "",
@@ -34,8 +34,8 @@
   },
   {
    "horse_no": 4,
-   "win_odds": 161.9,
-   "place_odds_min": 6.6,
+   "win_odds": 137.6,
+   "place_odds_min": 6.2,
    "place_odds_max": 99.9,
    "popularity": 7,
    "scratched": false,
@@ -44,9 +44,9 @@
   },
   {
    "horse_no": 5,
-   "win_odds": 94.1,
-   "place_odds_min": 1.8,
-   "place_odds_max": 27.6,
+   "win_odds": 86,
+   "place_odds_min": 1.9,
+   "place_odds_max": 26.6,
    "popularity": 5,
    "scratched": false,
    "horse_status": "",
@@ -54,7 +54,7 @@
   },
   {
    "horse_no": 6,
-   "win_odds": 8.1,
+   "win_odds": 7.7,
    "place_odds_min": 1,
    "place_odds_max": 7.1,
    "popularity": 2,
@@ -64,9 +64,9 @@
   },
   {
    "horse_no": 7,
-   "win_odds": 155.7,
+   "win_odds": 111.5,
    "place_odds_min": 2,
-   "place_odds_max": 31.2,
+   "place_odds_max": 28.3,
    "popularity": 6,
    "scratched": false,
    "horse_status": "",
@@ -74,9 +74,9 @@
   },
   {
    "horse_no": 8,
-   "win_odds": 176,
+   "win_odds": 158.7,
    "place_odds_min": 2,
-   "place_odds_max": 29.7,
+   "place_odds_max": 28.9,
    "popularity": 8,
    "scratched": false,
    "horse_status": "",
@@ -84,8 +84,8 @@
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-05T10:16:34.086Z",
- "sourcePublishedAt": "2026-12-05T19:16:00+09:00",
+ "oddsUpdatedAt": "2026-12-05T10:31:56.470Z",
+ "sourcePublishedAt": "2026-12-05T19:31:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=32&k_raceDate=2026%2F12%2F05&k_raceNo=11"
 }
