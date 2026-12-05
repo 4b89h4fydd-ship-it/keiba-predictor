@@ -1,5 +1,5 @@
 {
- "version": "arvexq-candidate-tracking-v1",
+ "version": "arvexq-candidate-tracking-v2",
  "trackingStart": "2026-12-04",
  "windows": {
   "first": [
@@ -12,8 +12,87 @@
   ]
  },
  "judgment": "pass = win/place ROI around or above 1.0 in BOTH windows (interim 2026-12-09, final 2026-12-20)",
+ "candidateC": {
+  "trackingStart": "2026-12-06",
+  "circuit": "地方 (NAR only)",
+  "windows": {
+   "first": [
+    "2026-12-06",
+    "2026-12-13"
+   ],
+   "second": [
+    "2026-12-14",
+    "2026-12-20"
+   ]
+  },
+  "definition": {
+   "C1": "days since last start >= 49 AND body-weight change >= +6 kg",
+   "C2": ">= 2 previous starts within 45 days",
+   "C3": "previous start on 芝 -> today on ダート",
+   "C": "union of C1/C2/C3 (elements listed on each row)"
+  },
+  "judgment": "final 2026-12-20 only (NOT in the 2026-12-09 interim check: no material yet). Same pass conditions as A/B applied to C's own halves, judged on the user-flow trial verification numbers plus forward tracking from 2026-12-06."
+ },
  "candidates": {
   "A": {
+   "overall": {
+    "n": 47,
+    "wins": 3,
+    "expectedWins": 2.752,
+    "oe": 1.09,
+    "oeRaw": 0.855,
+    "winROI": 0.502,
+    "placeROI": 1.14
+   },
+   "firstWindow": {
+    "n": 47,
+    "wins": 3,
+    "expectedWins": 2.752,
+    "oe": 1.09,
+    "oeRaw": 0.855,
+    "winROI": 0.502,
+    "placeROI": 1.14
+   },
+   "secondWindow": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   }
+  },
+  "B": {
+   "overall": {
+    "n": 17,
+    "wins": 2,
+    "expectedWins": 0.896,
+    "oe": 2.231,
+    "oeRaw": 1.771,
+    "winROI": 0.276,
+    "placeROI": 0.476
+   },
+   "firstWindow": {
+    "n": 17,
+    "wins": 2,
+    "expectedWins": 0.896,
+    "oe": 2.231,
+    "oeRaw": 1.771,
+    "winROI": 0.276,
+    "placeROI": 0.476
+   },
+   "secondWindow": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   }
+  },
+  "C": {
    "overall": {
     "n": 0,
     "wins": 0,
@@ -42,7 +121,65 @@
     "placeROI": null
    }
   },
-  "B": {
+  "C1": {
+   "overall": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   },
+   "firstWindow": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   },
+   "secondWindow": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   }
+  },
+  "C2": {
+   "overall": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   },
+   "firstWindow": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   },
+   "secondWindow": {
+    "n": 0,
+    "wins": 0,
+    "expectedWins": 0.0,
+    "oe": null,
+    "oeRaw": null,
+    "winROI": null,
+    "placeROI": null
+   }
+  },
+  "C3": {
    "overall": {
     "n": 0,
     "wins": 0,
@@ -87,12 +224,17 @@
    "kind": "coverage",
    "date": "2026-12-05",
    "racesTotal": 60,
-   "racesWithResult": 0,
-   "racesWithBaseline": 0,
-   "qualifiersA": 0,
-   "qualifiersB": 0,
-   "generatedAt": "2026-12-05T07:37:06.295244+09:00"
+   "racesWithResult": 60,
+   "racesWithBaseline": 31,
+   "qualifiersA": 47,
+   "qualifiersB": 17,
+   "qualifiersC": 0,
+   "qualifiersC1": 0,
+   "qualifiersC2": 0,
+   "qualifiersC3": 0,
+   "racesNar": 24,
+   "generatedAt": "2026-12-06T01:07:36.738002+09:00"
   }
  },
- "updatedAt": "2026-12-05T07:37:09.192044+09:00"
+ "updatedAt": "2026-12-06T01:07:44.492705+09:00"
 }
