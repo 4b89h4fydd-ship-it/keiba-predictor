@@ -1,40 +1,335 @@
 {
-  "version": "pace-scenario-model-v1",
-  "labelVersion": "pace-label-v2",
-  "strength": 0.71,
-  "priorFloor": 0.01,
-  "features": ["n_front", "front_share", "field_size", "max_f", "f2",
-               "gap12", "top3_sum", "sd_f"],
-  "standardization": {
-    "n_front": {"mu": 2.3540118470651588, "sd": 1.7511089819101247},
-    "front_share": {"mu": 0.21564497863770885, "sd": 0.14874447137571278},
-    "field_size": {"mu": 10.94647280560043, "sd": 2.186520535008617},
-    "max_f": {"mu": 0.7630128043724789, "sd": 0.09646588216051546},
-    "f2": {"mu": 0.6804889572924798, "sd": 0.10521954621111354},
-    "gap12": {"mu": 0.08252384707999903, "sd": 0.07076480260351664},
-    "top3_sum": {"mu": 2.0595668288886637, "sd": 0.2863791828408334},
-    "sd_f": {"mu": 0.18307131179739888, "sd": 0.036804850447225826}
+ "version": "pace-scenario-model-v2",
+ "labelVersion": "pace-label-v2",
+ "priorFloor": 0.01,
+ "segments": {
+  "nar-dirt": {
+   "features": [
+    "n_front",
+    "front_share",
+    "field_size",
+    "max_f",
+    "f2",
+    "gap12",
+    "top3_sum",
+    "sd_f"
+   ],
+   "standardization": {
+    "n_front": {
+     "mu": 2.3540118470651588,
+     "sd": 1.7511089819101247
+    },
+    "front_share": {
+     "mu": 0.21564497863770885,
+     "sd": 0.14874447137571278
+    },
+    "field_size": {
+     "mu": 10.94647280560043,
+     "sd": 2.186520535008617
+    },
+    "max_f": {
+     "mu": 0.7630128043724789,
+     "sd": 0.09646588216051546
+    },
+    "f2": {
+     "mu": 0.6804889572924798,
+     "sd": 0.10521954621111354
+    },
+    "gap12": {
+     "mu": 0.08252384707999903,
+     "sd": 0.07076480260351664
+    },
+    "top3_sum": {
+     "mu": 2.0595668288886637,
+     "sd": 0.2863791828408334
+    },
+    "sd_f": {
+     "mu": 0.18307131179739888,
+     "sd": 0.036804850447225826
+    }
+   },
+   "coefficients": {
+    "n_front": {
+     "slow": 0.2104,
+     "fast": -0.1081
+    },
+    "front_share": {
+     "slow": -0.2667,
+     "fast": 0.1913
+    },
+    "field_size": {
+     "slow": -0.3066,
+     "fast": 0.035
+    },
+    "max_f": {
+     "slow": -0.0987,
+     "fast": -0.13
+    },
+    "f2": {
+     "slow": -0.0916,
+     "fast": -0.1505
+    },
+    "gap12": {
+     "slow": 0.0018,
+     "fast": 0.0466
+    },
+    "top3_sum": {
+     "slow": -0.0616,
+     "fast": 0.4831
+    },
+    "sd_f": {
+     "slow": 0.1686,
+     "fast": -0.0685
+    }
+   },
+   "strength": 0.71,
+   "priorFloor": 0.01,
+   "eligibility": {
+    "minKnownRunners": 3,
+    "minKnownShare": 0.6,
+    "minRunsPerHorse": 2,
+    "maxRunsPerHorse": 8,
+    "frontRatio": 0.35
+   },
+   "profileMode": "mixed"
   },
-  "coefficients": {
-    "n_front": {"slow": 0.2104, "fast": -0.1081},
-    "front_share": {"slow": -0.2667, "fast": 0.1913},
-    "field_size": {"slow": -0.3066, "fast": 0.035},
-    "max_f": {"slow": -0.0987, "fast": -0.13},
-    "f2": {"slow": -0.0916, "fast": -0.1505},
-    "gap12": {"slow": 0.0018, "fast": 0.0466},
-    "top3_sum": {"slow": -0.0616, "fast": 0.4831},
-    "sd_f": {"slow": 0.1686, "fast": -0.0685}
+  "jra-dirt": {
+   "features": [
+    "n_front",
+    "front_share",
+    "field_size",
+    "max_f",
+    "f2",
+    "gap12",
+    "top3_sum",
+    "sd_f"
+   ],
+   "standardization": {
+    "n_front": {
+     "mu": 3.92988606485539,
+     "sd": 2.110113139838032
+    },
+    "front_share": {
+     "mu": 0.31814830777363645,
+     "sd": 0.1606814613325241
+    },
+    "field_size": {
+     "mu": 14.267309377738826,
+     "sd": 2.131412454987895
+    },
+    "max_f": {
+     "mu": 0.8254399063652382,
+     "sd": 0.07631416918858219
+    },
+    "f2": {
+     "mu": 0.7582133418372385,
+     "sd": 0.08905456794319198
+    },
+    "gap12": {
+     "mu": 0.06722656452799967,
+     "sd": 0.058797441824640376
+    },
+    "top3_sum": {
+     "mu": 2.2849529954227825,
+     "sd": 0.24247491531510784
+    },
+    "sd_f": {
+     "mu": 0.1967215163035212,
+     "sd": 0.03639361918297126
+    }
+   },
+   "coefficients": {
+    "n_front": {
+     "slow": 0.0475,
+     "fast": -0.3274
+    },
+    "front_share": {
+     "slow": -0.188,
+     "fast": 0.3552
+    },
+    "field_size": {
+     "slow": -0.2254,
+     "fast": 0.2358
+    },
+    "max_f": {
+     "slow": 0.0071,
+     "fast": -0.1112
+    },
+    "f2": {
+     "slow": -0.0443,
+     "fast": -0.0897
+    },
+    "gap12": {
+     "slow": 0.0764,
+     "fast": -0.0085
+    },
+    "top3_sum": {
+     "slow": 0.0326,
+     "fast": 0.2813
+    },
+    "sd_f": {
+     "slow": -0.074,
+     "fast": -0.0367
+    }
+   },
+   "strength": 1.05,
+   "priorFloor": 0.01,
+   "eligibility": {
+    "minKnownRunners": 3,
+    "minKnownShare": 0.6,
+    "minRunsPerHorse": 2,
+    "maxRunsPerHorse": 8,
+    "frontRatio": 0.35
+   },
+   "profileMode": "surface-split"
   },
-  "eligibility": {"minKnownRunners": 3, "minKnownShare": 0.6,
-                  "minRunsPerHorse": 2, "maxRunsPerHorse": 8,
-                  "frontRatio": 0.35},
-  "provenance": {
-    "fittedOn": "Full results archive (35,187 races, 2025-01..2026-11) labelled under pace-label-v2 with the frozen par table; field features computed walk-forward from each entrant's own prior runs. Prior = standing pace_scenario_history frequencies, identical to production.",
-    "trainPeriod": ["2025-10-01", "2026-05-31"], "trainRaces": 9285,
-    "validationPeriod": ["2026-06-01", "2026-08-31"], "validationRaces": 3163,
-    "testPeriod": ["2026-09-01", "2026-11-29"], "testRaces": 2935,
-    "testFrequencyOnly": {"brier": 0.63927, "logloss": 1.05868, "acc": 0.4371},
-    "testModel": {"brier": 0.62779, "logloss": 1.04096, "acc": 0.4457},
-    "selection": "Feature groups added one at a time on the validation period (kept: counts + front-strength distribution; dropped: structure, gate, distance-band, jockey, quality). Strength scanned in 0.01 steps on validation; 0.71 minimised the 1%-bin calibration error among near-best log-loss values. No segment gate was needed (no validation segment regressed)."
+  "jra-turf": {
+   "features": [
+    "n_front",
+    "front_share",
+    "field_size",
+    "max_f",
+    "f2",
+    "gap12",
+    "top3_sum",
+    "sd_f"
+   ],
+   "standardization": {
+    "n_front": {
+     "mu": 3.2237076648841354,
+     "sd": 1.9646722513844757
+    },
+    "front_share": {
+     "mu": 0.27416083699309557,
+     "sd": 0.1520800959952687
+    },
+    "field_size": {
+     "mu": 13.63458110516934,
+     "sd": 3.2807136757162425
+    },
+    "max_f": {
+     "mu": 0.8101064009354488,
+     "sd": 0.09135135736354533
+    },
+    "f2": {
+     "mu": 0.7314209775807112,
+     "sd": 0.10080530437040729
+    },
+    "gap12": {
+     "mu": 0.0786854233547376,
+     "sd": 0.06785605076493299
+    },
+    "top3_sum": {
+     "mu": 2.2080660965697345,
+     "sd": 0.27441536817722917
+    },
+    "sd_f": {
+     "mu": 0.18877685881650053,
+     "sd": 0.03930386158501916
+    }
+   },
+   "coefficients": {
+    "n_front": {
+     "slow": -0.0428,
+     "fast": -0.0031
+    },
+    "front_share": {
+     "slow": 0.0018,
+     "fast": 0.2715
+    },
+    "field_size": {
+     "slow": -0.3739,
+     "fast": 0.3045
+    },
+    "max_f": {
+     "slow": -0.079,
+     "fast": 0.1235
+    },
+    "f2": {
+     "slow": -0.1255,
+     "fast": 0.1153
+    },
+    "gap12": {
+     "slow": 0.0801,
+     "fast": -0.0051
+    },
+    "top3_sum": {
+     "slow": 0.0858,
+     "fast": -0.4001
+    },
+    "sd_f": {
+     "slow": 0.0562,
+     "fast": 0.0739
+    }
+   },
+   "strength": 1.16,
+   "priorFloor": 0.01,
+   "eligibility": {
+    "minKnownRunners": 3,
+    "minKnownShare": 0.6,
+    "minRunsPerHorse": 2,
+    "maxRunsPerHorse": 8,
+    "frontRatio": 0.35
+   },
+   "profileMode": "surface-split"
   }
+ },
+ "provenance": {
+  "fittedOn": "Full results archive (35,187 races, 2025-01..2026-11) labelled under pace-label-v2; turf par estimated with the frozen method (design period <= 2026-11-17) and added to the par table, dirt entries unchanged. Priors are walk-forward frequencies over the same label DB, mirroring the backfilled standing history.",
+  "trainPeriod": [
+   "2025-06-01",
+   "2026-05-31"
+  ],
+  "validationPeriod": [
+   "2026-06-01",
+   "2026-08-31"
+  ],
+  "testPeriod": [
+   "2026-09-01",
+   "2026-11-29"
+  ],
+  "segments": {
+   "nar-dirt": "pace-scenario-model-v1 parameters, carried over unchanged (mixed-surface profiles, strength 0.71).",
+   "jra-dirt": {
+    "profileMode": "surface-split",
+    "strength": 1.05,
+    "trainRaces": 1141,
+    "validationRaces": 277,
+    "testRaces": 179,
+    "testFrequencyOnly": {
+     "brier": 0.59834,
+     "logloss": 0.98631,
+     "acc": 0.514,
+     "n": 179
+    },
+    "testModel": {
+     "brier": 0.59314,
+     "logloss": 0.97821,
+     "acc": 0.5307,
+     "n": 179
+    }
+   },
+   "jra-turf": {
+    "profileMode": "surface-split",
+    "strength": 1.16,
+    "trainRaces": 1122,
+    "validationRaces": 312,
+    "testRaces": 171,
+    "testFrequencyOnly": {
+     "brier": 0.66728,
+     "logloss": 1.0988,
+     "acc": 0.3626,
+     "n": 171
+    },
+    "testModel": {
+     "brier": 0.64163,
+     "logloss": 1.0501,
+     "acc": 0.4561,
+     "n": 171
+    }
+   }
+  },
+  "selection": "Per-segment fits (multinomial logit correction on the measured frequency, L2 as in v1). Strength scanned in 0.01 steps on the validation period; where the 1%-bin calibration error was measurable it governed the choice inside the near-best log-loss window (v1 rule), otherwise the log-loss argmin was used (JRA validation n ~ 300 makes 1%-bin ECE unmeasurable). A segment's correction ships only if it beat the raw frequency on validation (log-loss -0.0005, Brier guard +0.0005) and improved the untouched test period. nar-turf has no segment: the correction never applies there.",
+  "diagnosis": "v1 failed JRA twice over: the standing history held only 92 JRA rows, so JRA frequencies fell back to the NAR-dominated surface pool, and the coefficients were fitted on that same NAR-heavy corpus (dirt only -- turf had no par, hence no labels, no frequencies, no correction at all). v2 backfills the history with archive-derived JRA rows (6,080 races), extends the par table to turf, and fits JRA its own coefficients on surface-split profiles."
+ }
 }
