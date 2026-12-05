@@ -1,0 +1,64 @@
+name: arvexq-horse-sex-age
+
+# Research-only daily capture (2026-12-05, user order): every runner's
+# sex (牡 / 牝 / セン) and age, snapshotted from the day's race-details
+# files the production collector already writes (nk_forward), into
+# rewrite/data/research/horse_sex_age/<date>.jsonl. The historical
+# results archive carries no sex field, so the "first start after
+# gelding" hypothesis can only be tested on data accumulated from
+# today on; diffing the same horse's sex across days is what makes a
+# 牡 -> セン change identifiable later. The script only reads files
+# already in the repo (no new scraping) and skips races already in
+# the day's file, so both passes are safe. Nothing here feeds the
+# prediction engine, the app or the posts, and a failure here never
+# blocks production flows.
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "対象日 YYYY-MM-DD（空欄なら当日 JST）"
+        required: false
+        type: string
+  schedule:
+    - cron: "5 22 * * *"   # 07:05 JST, after the morning prefetch freeze
+    - cron: "5 13 * * *"   # 22:05 JST evening pass (late-collected races)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-horse-sex-age
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Resolve target date
+        id: target
+        run: |
+          DATE="${{ inputs.date }}"
+          if [ -z "$DATE" ]; then DATE=$(TZ=Asia/Tokyo date +%F); fi
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          echo "horse sex/age target date: $DATE"
+      - name: Capture horse sex/age
+        run: python scripts/arvexq_research_horse_sex_age.py --date "${{ steps.target.outputs.date }}"
+      - name: Commit horse sex/age
+        if: always()
+        run: |
+          git config user.name "ARVEXQ Research Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rewrite/data/research/horse_sex_age || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "data: research horse sex/age ${{ steps.target.outputs.date }}"
+            for t in 1 2 3 4 5; do
+              git -c rebase.autoStash=true pull -q --rebase origin main && git push -q origin HEAD:main && break
+              sleep $((t*3))
+            done
+          fi
