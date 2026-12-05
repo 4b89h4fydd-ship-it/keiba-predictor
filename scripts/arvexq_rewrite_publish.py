@@ -230,7 +230,8 @@ sys.path.insert(0, str(ROOT))
 from rewrite.analysis.forecast import (  # noqa: E402
     forecast_debut_market, forecast_race)
 from rewrite.analysis.lane_config import LANE_BETA, LANE_WEIGHTS  # noqa: E402
-from rewrite.analysis.pace import forecast_pace  # noqa: E402
+from rewrite.analysis.pace import (  # noqa: E402
+    forecast_pace, load_jockey_stats)
 from rewrite.analysis.shadow_v8 import WEIGHTS as V8_WEIGHTS  # noqa: E402
 from rewrite.analysis.shadow_v8 import (  # noqa: E402
     NAR_EVIDENCE_DECAY_K, forecast_race_v8)
@@ -581,6 +582,22 @@ SCENARIO_HISTORY_PATH = (ROOT / "rewrite" / "data"
                          / "pace_scenario_history.jsonl")
 SCENARIO_MODEL_PATH = (ROOT / "rewrite" / "data"
                        / "pace_scenario_model.json")
+# Frozen jockey early-position table for the pace stage
+# adjustments (2026-12-06 pace rework; see
+# rewrite/analysis/pace.py). Loaded once per run; a missing or
+# malformed file leaves the stage orders on the raw profile,
+# exactly as before the table existed.
+JOCKEY_STATS_PATH = (ROOT / "rewrite" / "data"
+                     / "pace_jockey_stats.json")
+_jockey_stats_cache: dict = {"loaded": False, "stats": None}
+
+
+def _pace_jockey_stats():
+    if not _jockey_stats_cache["loaded"]:
+        _jockey_stats_cache["loaded"] = True
+        _jockey_stats_cache["stats"] = load_jockey_stats(
+            JOCKEY_STATS_PATH)
+    return _jockey_stats_cache["stats"]
 
 
 
@@ -3271,13 +3288,35 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
     # by each scenario's formation projection (the anchored goal;
     # see forecast_pace in rewrite/analysis/pace.py).
     pace = forecast_pace(race, win_probabilities={
-        r.number: r.p_win for r in forecast.runners})
+        r.number: r.p_win for r in forecast.runners},
+        jockey_stats=_pace_jockey_stats())
     payload = race_payload(
         race, forecast, pace, tickets,
         provenance={"captured_at": captured, "snapshot_sha256": None},
         calibrated_probabilities=PROBABILITIES_CALIBRATED,
         scenario_frequency=scenario_frequency)
     built = payload["detail"]
+    # Jockey early-position residuals for the app's pace mirror
+    # (2026-12-06 pace rework): the paceStages above were
+    # computed with the frozen stats table, and the app
+    # recomputes the same stage orders from the horses' own
+    # rows, so each horse carries its rider's (residual sum,
+    # rides) for the mirror to apply the identical shift. A
+    # rider missing from the table carries null, and the mirror
+    # then applies no rider term -- the same rule the generator
+    # follows. Written here, beside the first-corner injection
+    # below, because api_shape has no slot for it.
+    _jockey_stats = _pace_jockey_stats() or {}
+    _runners_by_number = {r.number: r for r in race.runners}
+    for _horse in built["horses"]:
+        _runner = _runners_by_number.get(_horse.get("horseNumber"))
+        _jockey_name = (
+            _runner.jockey.value
+            if _runner is not None and _runner.jockey.present
+            else None)
+        _entry = _jockey_stats.get(_jockey_name) if _jockey_name \
+            else None
+        _horse["paceJockeyResid"] = list(_entry) if _entry else None
     # api_shape's pace block has no injection point for the
     # first-corner value (race_payload takes no such argument and
     # _pace_block hardcodes null), so the verified value is
