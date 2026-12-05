@@ -1390,6 +1390,28 @@
     nar: { decay: 0.75, surfaceFactor: 1.0, distanceScale: 350 }
   };
   var TK_PROFILE_SAME_SURFACE_MIN_RUNS = 2;
+  /* Early-stage order adjustments (pace.py STAGE_ADJUSTMENTS_*,
+     2026-12-06 rework): the start / turn3 / turn4 orders read
+     the profile ratios shifted by delta = jockeyLambda *
+     residSum / (rides + SHRINK) + drawCoef *
+     ((number - 1) / (field - 1) - 0.5). The rider term comes from the frozen jockey
+     early-position table the pack embeds per horse as
+     paceJockeyResid ([residual sum, rides]); a horse without
+     an entry gets no rider term. Per circuit, like the
+     profile weights: JRA lambda 1.0 with no draw term (its
+     sign was unstable across windows), NAR lambda 1.0 and
+     draw -0.04. The front set, the style labels, the
+     formation and the goal keep the raw profile, so the
+     goal/marks consistency is untouched. Measured on the
+     results archive (confirmation windows 2026-03..08 and
+     2026-09..11): composite stage correlation NAR 0.569 ->
+     0.577 / 0.563 -> 0.572, JRA 0.500 -> 0.503 / 0.496 ->
+     0.501. */
+  var TK_STAGE_ADJUSTMENTS = {
+    jra: { jockeyLambda: 1.0, drawCoef: 0 },
+    nar: { jockeyLambda: 1.0, drawCoef: -0.04 }
+  };
+  var TK_JOCKEY_RESID_SHRINK = 20;
   var TK_STAGES = ['start', 'turn3', 'turn4', 'straight', 'goal'];
   var TK_SCENARIOS = [
     { key: 'slow', label: 'スロー', sub: '前が残る' },
@@ -1644,12 +1666,14 @@
   function tkModel(detail) {
     var profs = {};
     var names = {};
+    var resids = {};
     (detail.horses || []).forEach(function (h) {
       if (!h || h.scratched) return;
       var prof = tkProfile(h, detail);
       prof.number = Number(h.horseNumber);
       profs[Number(h.horseNumber)] = prof;
       names[Number(h.horseNumber)] = h.name || '';
+      resids[Number(h.horseNumber)] = h.paceJockeyResid || null;
     });
     /* Issued strength per runner, consumed by the goal stage's
        anchor (tkAnchoredGoalRatios). */
@@ -1669,6 +1693,26 @@
           profs[n].closing = profs[n].closing * closingScale;
       });
     }
+    /* Early-stage shifts (see TK_STAGE_ADJUSTMENTS): one shift
+       per runner, persisting across the start / turn3 / turn4
+       orders. Computed here, where the rider table entry and
+       the field size are both known; the raw profile values
+       stay in place for everything else. */
+    var stageParams = (detail && detail.circuit === '中央')
+      ? TK_STAGE_ADJUSTMENTS.jra : TK_STAGE_ADJUSTMENTS.nar;
+    var fieldCount = Object.keys(profs).length;
+    Object.keys(profs).forEach(function (n) {
+      var p = profs[n], delta = 0;
+      var resid = resids[n];
+      if (resid && typeof resid[0] === 'number'
+          && typeof resid[1] === 'number' && resid[1] > 0)
+        delta += stageParams.jockeyLambda * resid[0]
+          / (resid[1] + TK_JOCKEY_RESID_SHRINK);
+      if (stageParams.drawCoef && fieldCount >= 2)
+        delta += stageParams.drawCoef
+          * ((p.number - 1) / (fieldCount - 1) - 0.5);
+      p.stageDelta = delta;
+    });
     var known = Object.keys(profs).map(Number).filter(function (n) { return profs[n].start != null; });
     var front = known.filter(function (n) { return profs[n].start <= TK_FRONT_RATIO; });
     var pressure = known.length ? front.length / known.length : 0;
@@ -1684,9 +1728,9 @@
     var orders = {};
     ['normal', 'fast', 'slow'].forEach(function (sc) {
       orders[sc] = {
-        start: tkOrder(profs, function (p) { return p.start; }),
-        turn3: tkOrder(profs, function (p) { return p.c3; }),
-        turn4: tkOrder(profs, function (p) { return p.c4; }),
+        start: tkOrder(profs, function (p) { return p.start == null ? null : p.start + (p.stageDelta || 0); }),
+        turn3: tkOrder(profs, function (p) { return p.c3 == null ? null : p.c3 + (p.stageDelta || 0); }),
+        turn4: tkOrder(profs, function (p) { return p.c4 == null ? null : p.c4 + (p.stageDelta || 0); }),
         straight: tkOrder(profs, function (p) { return tkStraightRatio(p, sc, front.length, pressure); }),
         goal: tkOrder(profs, function (p) {
           var anchored = goalRatios[sc];
