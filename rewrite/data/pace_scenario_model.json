@@ -1,0 +1,40 @@
+{
+  "version": "pace-scenario-model-v1",
+  "labelVersion": "pace-label-v2",
+  "strength": 0.71,
+  "priorFloor": 0.01,
+  "features": ["n_front", "front_share", "field_size", "max_f", "f2",
+               "gap12", "top3_sum", "sd_f"],
+  "standardization": {
+    "n_front": {"mu": 2.3540118470651588, "sd": 1.7511089819101247},
+    "front_share": {"mu": 0.21564497863770885, "sd": 0.14874447137571278},
+    "field_size": {"mu": 10.94647280560043, "sd": 2.186520535008617},
+    "max_f": {"mu": 0.7630128043724789, "sd": 0.09646588216051546},
+    "f2": {"mu": 0.6804889572924798, "sd": 0.10521954621111354},
+    "gap12": {"mu": 0.08252384707999903, "sd": 0.07076480260351664},
+    "top3_sum": {"mu": 2.0595668288886637, "sd": 0.2863791828408334},
+    "sd_f": {"mu": 0.18307131179739888, "sd": 0.036804850447225826}
+  },
+  "coefficients": {
+    "n_front": {"slow": 0.2104, "fast": -0.1081},
+    "front_share": {"slow": -0.2667, "fast": 0.1913},
+    "field_size": {"slow": -0.3066, "fast": 0.035},
+    "max_f": {"slow": -0.0987, "fast": -0.13},
+    "f2": {"slow": -0.0916, "fast": -0.1505},
+    "gap12": {"slow": 0.0018, "fast": 0.0466},
+    "top3_sum": {"slow": -0.0616, "fast": 0.4831},
+    "sd_f": {"slow": 0.1686, "fast": -0.0685}
+  },
+  "eligibility": {"minKnownRunners": 3, "minKnownShare": 0.6,
+                  "minRunsPerHorse": 2, "maxRunsPerHorse": 8,
+                  "frontRatio": 0.35},
+  "provenance": {
+    "fittedOn": "Full results archive (35,187 races, 2025-01..2026-11) labelled under pace-label-v2 with the frozen par table; field features computed walk-forward from each entrant's own prior runs. Prior = standing pace_scenario_history frequencies, identical to production.",
+    "trainPeriod": ["2025-10-01", "2026-05-31"], "trainRaces": 9285,
+    "validationPeriod": ["2026-06-01", "2026-08-31"], "validationRaces": 3163,
+    "testPeriod": ["2026-09-01", "2026-11-29"], "testRaces": 2935,
+    "testFrequencyOnly": {"brier": 0.63927, "logloss": 1.05868, "acc": 0.4371},
+    "testModel": {"brier": 0.62779, "logloss": 1.04096, "acc": 0.4457},
+    "selection": "Feature groups added one at a time on the validation period (kept: counts + front-strength distribution; dropped: structure, gate, distance-band, jockey, quality). Strength scanned in 0.01 steps on validation; 0.71 minimised the 1%-bin calibration error among near-best log-loss values. No segment gate was needed (no validation segment regressed)."
+  }
+}

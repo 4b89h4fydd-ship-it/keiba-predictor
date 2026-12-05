@@ -100,6 +100,7 @@ def _scenario_block(scenario_frequency: Optional[dict]) -> dict:
         "scenarioFrequencySample": scenario_frequency.get("sample"),
         "scenarioFrequencyScope": scenario_frequency.get("scope"),
         "scenarioLabelVersion": scenario_frequency.get("labelVersion"),
+        "scenarioModelVersion": scenario_frequency.get("modelVersion"),
     }
 
 

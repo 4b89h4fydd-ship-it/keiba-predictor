@@ -579,6 +579,8 @@ COURSE_GEOMETRY_PATH = ROOT / "rewrite" / "data" / "course_geometry.json"
 # and its consequence in the pace text).
 SCENARIO_HISTORY_PATH = (ROOT / "rewrite" / "data"
                          / "pace_scenario_history.jsonl")
+SCENARIO_MODEL_PATH = (ROOT / "rewrite" / "data"
+                       / "pace_scenario_model.json")
 
 
 
@@ -1235,7 +1237,8 @@ def _attach_course_geometry(old: dict) -> bool:
     return True
 
 
-def _scenario_frequency_for_race(old: dict) -> dict | None:
+def _scenario_frequency_for_race(old: dict,
+                                 race=None) -> dict | None:
     """Measured pace-scenario frequency for this race's profile.
 
     Reads the standing history file fresh (like the course
@@ -1244,6 +1247,15 @@ def _scenario_frequency_for_race(old: dict) -> dict | None:
     this race, so the frequency is walk-forward by construction.
     Returns None when the profile has too little measured history
     at every scope; the caller then publishes the race unmeasured.
+
+    When the normalized race is available, the measured frequency
+    is then adjusted for today's field composition by the frozen
+    pace-scenario model (rewrite/analysis/pace_scenario_model.py,
+    parameters in rewrite/data/pace_scenario_model.json) — the
+    study behind it beat the raw frequency out-of-sample on Brier
+    and log loss (2026-12-05). The adjustment is best-effort in the
+    shadow sense: any failure, a label-version mismatch, or a field
+    too thin to profile leaves the measured frequency untouched.
     """
     try:
         distance = int(old.get("distance"))
@@ -1258,12 +1270,21 @@ def _scenario_frequency_for_race(old: dict) -> dict | None:
         # be established; publish unmeasured rather than risk
         # leaking a same-day-or-later label into the frequency.
         return None
-    return scenario_frequency_for(
+    frequency = scenario_frequency_for(
         history,
         track=str(old.get("track") or ""),
         surface=str(old.get("surface") or ""),
         distance=distance,
         before_date=before_date)
+    if frequency is None or race is None:
+        return frequency
+    try:
+        from rewrite.analysis.pace_scenario_model import (
+            adjust_scenario_frequency, load_model_params)
+        params = load_model_params(SCENARIO_MODEL_PATH)
+        return adjust_scenario_frequency(frequency, race, params)
+    except Exception:
+        return frequency
 
 
 # Result statuses that read as final for the same-day bias
@@ -3162,7 +3183,7 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
     # profile (empirical, from realized labels dated before this
     # race). Shared by the master sidecar and the published pace
     # block so both always carry the same measured distribution.
-    scenario_frequency = _scenario_frequency_for_race(old)
+    scenario_frequency = _scenario_frequency_for_race(old, race)
     # Evaluate the user's 18-factor master specification on the EXACT same
     # pre-off race and incumbent forecast. Shadow output is advisory only:
     # production v9b marks, R24 tickets, receipts, and frozen history remain
