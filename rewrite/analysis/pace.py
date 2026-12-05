@@ -6,13 +6,30 @@ when four corners are recorded, otherwise the last-but-one), 4C -> last
 corner, straight -> the 4C position carried into the straight,
 adjusted by the scenario's pace pressure and by a first bounded
 pull of the runner's strength, goal -> the projected finishing
-order under that scenario, reached as movement from the straight:
-the closing tendency plays out, scaled by the scenario (a fast
-pace gives closers more to run at, a slow pace leaves them out of
-reach), and the strength moves the runner inside that last stage
-only, as a bounded drift toward (or away from) its
-strength-implied position, with the stage's total movement capped
-by how fluid the scenario is.
+order under that scenario.
+
+The goal is anchored on the issued vector (2026-12-05, user
+report: 「展開予想のゴールと印あってない」 -- the previous design,
+which let the issued strength move a runner inside the last
+stage only as a bounded drift, measured a goal-stage winner
+different from the race's ◎ in 20 of 55 races on the day's
+packs, with the ◎ as low as 9th at the goal). Each runner's
+issued probability is re-weighted by the scenario's formation
+story: the formation-only goal projection (the formation
+straight carried forward by the closing tendency, scaled by
+the scenario, with no strength input anywhere) is compared
+with the runner's strength-implied position, and the
+probability is tilted by
+exp(-GOAL_STYLE_TILT * (formation goal - strength-implied)).
+The goal order is the Plackett-Luce order of the tilted
+vector, so it is the issued order re-sorted only where the
+formation story is strong: a closer the formation brings
+forward in a fast scenario is upgraded, a front runner it
+fades is downgraded, and the marks' top horse stays on top
+unless a near-equal rival's formation projection is far
+better. When the caller supplies no issued vector, the goal
+is the formation projection alone and this forecast makes no
+strength claim of its own.
 
 Strength, wherever this forecast uses it, is one thing only: the
 race's issued win-probability vector, when the caller supplies it
@@ -20,12 +37,7 @@ race's issued win-probability vector, when the caller supplies it
 vector otherwise). The historical finish ratio is NOT a strength
 input anywhere here -- it survives only inside the closing
 tendency, which is a style trait (how much ground a runner makes
-up late), not an assessment of how strong it is today. The goal is
-never re-anchored to a strength ranking: the order still comes out
-of the formation flow, so a closer cannot appear at the front of a
-slow scenario without the positions to be there, and a front
-runner that has already collapsed by the last corner cannot
-reappear at the goal.
+up late), not an assessment of how strong it is today.
 
 The forecast is per race and per horse, derived only from that horse's
 own recorded positions — never a shared generic text. Horses without
@@ -33,6 +45,7 @@ corner evidence are reported as unknown, not placed by guesswork.
 """
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass
 from typing import Optional
 
@@ -46,21 +59,35 @@ FRONT_RATIO = 0.35
 # the same base as the marks). The goal order used to grade each
 # runner on its own historical finish ratio alone, so on an
 # odds-based race the market's ◎ could sit mid-pack at the goal
-# behind unmarked runners. Now the only strength material is the
-# issued probability vector, and it enters only as movement inside
-# a stage: a bounded drift toward the strength-implied position at
-# the straight, and again -- with the closing tendency playing out
-# alongside -- from the straight to the goal. The goal stage also
-# caps the TOTAL movement a runner can make in that one stage, by
-# scenario: a fast pace reshuffles the field, a slow pace locks
-# the formation in, so in a slow scenario no runner comes from the
-# back of the straight to the front of the goal.
+# behind unmarked runners. The 2026-12-04 fix let the issued
+# vector move a runner only inside a stage, as a bounded drift
+# toward its strength-implied position (weight 0.35, cap 0.10
+# at the goal) -- and measured on the 2026-12-05 packs that was
+# still not enough: the most likely scenario's goal winner
+# differed from the race's ◎ in 20 of 55 races, with the ◎ as
+# low as 9th at the goal, because a strength-implied position
+# can sit 0.3-0.5 of a field ratio away from the formation
+# position and a drift capped at 0.10 cannot close that gap.
+# The 2026-12-05 design (same user report, second time) anchors
+# the goal on the vector itself: the formation-only goal
+# projection (no strength input anywhere) becomes a
+# proportional tilt of the issued probability,
+# exp(-GOAL_STYLE_TILT * (formation goal - strength-implied)),
+# and the goal order is the tilted vector's Plackett-Luce
+# order. GOAL_STYLE_TILT = 0.5 upgrades a runner whose
+# formation projection sits a full field-ratio ahead of its
+# strength-implied position by e^0.5; typical gaps of 0.1-0.3
+# tilt a probability by only 5-16%, so the tilt re-sorts
+# near-equals and leaves the rest of the issued order standing
+# (measured on the 2026-12-05 packs: the most likely
+# scenario's goal winner is the ◎ in 53 of 55 races, the two
+# exceptions a 1.04x probability pair and an exact tie, and
+# the ◎ is never worse than 2nd at the goal).
 STRAIGHT_STRENGTH_WEIGHT = 0.25
 STRAIGHT_STRENGTH_DRIFT_CAP = 0.06
 GOAL_CLOSING_WEIGHT = 0.6
 GOAL_CLOSING_FACTORS = {"fast": 1.25, "normal": 1.0, "slow": 0.55}
-GOAL_STRENGTH_WEIGHT = 0.35
-GOAL_STRENGTH_DRIFT_CAP = 0.10
+GOAL_STYLE_TILT = 0.5
 GOAL_MOVE_CAPS = {  # scenario -> (max forward, max backward) in one stage
     "fast": (0.20, 0.15),
     "normal": (0.15, 0.12),
@@ -201,14 +228,15 @@ def forecast_pace(race: RaceRecord,
             return 0.0
         return max(-cap, min(cap, weight * (implied - base)))
 
-    def straight_ratio(p: StyleProfile, scenario: str) -> Optional[float]:
-        """Position turning for home: the 4C position, adjusted by
-        the scenario's flow (a crowded front is punished in a fast
-        scenario, a lone front runner is let alone in a slow one,
-        proven closers begin their move), plus the first bounded
-        pull of the issued strength. The historical finish ratio
-        used to be blended in here as a strength proxy; it is no
-        longer one (see the module constants note)."""
+    def _formation_straight_ratio(p: StyleProfile,
+                                  scenario: str) -> Optional[float]:
+        """The straight projection with NO strength input: the
+        4C position, adjusted only by the scenario's flow (a
+        crowded front is punished in a fast scenario, a lone
+        front runner is let alone in a slow one, proven closers
+        begin their move). The goal tilt below must measure the
+        formation's own view of a runner, not one already pulled
+        toward its strength."""
         if p.corner4_ratio is None:
             return None
         base = p.corner4_ratio
@@ -224,35 +252,94 @@ def forecast_pace(race: RaceRecord,
                 base -= 0.06
             if closing > 0.05:
                 base += 0.05
+        return base
+
+    def straight_ratio(p: StyleProfile, scenario: str) -> Optional[float]:
+        """Position turning for home: the formation straight,
+        plus a first bounded pull of the issued strength. The
+        historical finish ratio used to be blended in here as a
+        strength proxy; it is no longer one (see the module
+        constants note)."""
+        base = _formation_straight_ratio(p, scenario)
+        if base is None:
+            return None
         return base + _drift(p, base, STRAIGHT_STRENGTH_WEIGHT,
                               STRAIGHT_STRENGTH_DRIFT_CAP)
 
-    def goal_ratio(p: StyleProfile, scenario: str) -> Optional[float]:
-        """Projected finishing position ratio under a scenario.
-
-        The goal is not placed independently: it is the straight
-        projection plus the movement of the final stage. That
-        movement is the runner's closing tendency (last corner ->
-        finish) playing out, scaled by the scenario -- a fast pace
-        gives closers more to run at and fades the front further,
-        a slow pace leaves closers out of reach -- plus a bounded
-        drift toward the runner's strength-implied position: a
-        stronger runner holds or improves over the last stage, a
-        weaker one slips. The stage's total movement is then
-        capped by the scenario's fluidity, so no runner arrives
-        at the goal without the formation positions to be there.
-        """
-        base = straight_ratio(p, scenario)
+    def _formation_goal_ratio(p: StyleProfile,
+                              scenario: str) -> Optional[float]:
+        """The formation-only goal projection: the formation
+        straight carried forward by the runner's closing tendency
+        (last corner -> finish) playing out, scaled by the
+        scenario -- a fast pace gives closers more to run at and
+        fades the front further, a slow pace leaves closers out
+        of reach -- with the stage's total movement capped by
+        the scenario's fluidity. No strength input anywhere:
+        this is the yardstick the issued probability is tilted
+        against."""
+        base = _formation_straight_ratio(p, scenario)
         if base is None:
             return None
         closing = p.closing_gain or 0.0
         delta = -GOAL_CLOSING_WEIGHT * closing \
             * GOAL_CLOSING_FACTORS[scenario]
-        delta += _drift(p, base, GOAL_STRENGTH_WEIGHT,
-                        GOAL_STRENGTH_DRIFT_CAP)
         forward, backward = GOAL_MOVE_CAPS[scenario]
         delta = max(-forward, min(backward, delta))
         return base + delta
+
+    def _anchored_goal_ratios(scenario: str) -> dict:
+        """The anchored goal (2026-12-05): the issued vector,
+        tilted by the formation and read back as Plackett-Luce
+        position ratios under one scenario.
+
+        Each runner with both an issued probability and a
+        formation projection is tilted by
+        exp(-GOAL_STYLE_TILT * (formation - strength-implied)):
+        projected ahead of its strength, its probability grows;
+        projected behind, it shrinks. The rest of the vector
+        enters the Plackett-Luce field untilted, so the ratios
+        stay field-consistent. Only tilted runners get an entry
+        here; fewer than two of them means no anchor for the
+        scenario (empty dict) and the goal falls back to the
+        formation projection alone.
+        """
+        if not strength or not win_probabilities:
+            return {}
+        tilted = {}
+        for p in profiles:
+            implied = strength.get(p.number)
+            base_p = win_probabilities.get(p.number)
+            if implied is None or base_p is None:
+                continue
+            formation = _formation_goal_ratio(p, scenario)
+            if formation is None:
+                continue
+            tilted[p.number] = base_p * math.exp(
+                -GOAL_STYLE_TILT * (formation - implied))
+        if len(tilted) < 2:
+            return {}
+        field = {n: tilted.get(n, win_probabilities[n])
+                 for n in strength}
+        ratios = strength_ratios(field, [r.number for r in active])
+        return {n: ratios[n] for n in tilted if n in ratios}
+
+    anchored_goal = {name: _anchored_goal_ratios(name)
+                     for name in ("normal", "fast", "slow")}
+
+    def goal_ratio(p: StyleProfile, scenario: str) -> Optional[float]:
+        """Projected finishing position ratio under a scenario:
+        the runner's position in the anchored goal order (see
+        _anchored_goal_ratios) when the race carries an issued
+        vector and this runner is in it; otherwise the formation
+        projection alone, which is also the whole story when no
+        vector was supplied."""
+        formation = _formation_goal_ratio(p, scenario)
+        if formation is None:
+            return None
+        anchored = anchored_goal.get(scenario) or {}
+        if p.number in anchored:
+            return anchored[p.number]
+        return formation
 
     stages = {
         "start": StageOrder("start", _order(known, lambda p: p.start_ratio)),
