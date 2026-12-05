@@ -106,9 +106,60 @@ races before and 7 after (JRA 1 -> 2, both an exact tie and a
 mean goal rank is 1.05 both ways and it is never worse than
 3rd (one 1.10x near-tie). No weight is invented for a runner
 without runs: unknown stays unknown.
+
+The early stage orders carry one more measured layer
+(2026-12-06 rework, user report: 「展開予想が甘すぎるし
+ちゃんとして」). Measured on the full results archive
+(31,744 races, 2025-01..2026-11; parameters fit on
+2025-09..2026-02 and confirmed on the two untouched windows
+2026-03..08 and 2026-09..11, with the check_pace_flow
+yardstick of per-stage correlation / position error against
+the actual passing orders), the start / corner3 / corner4
+orders read the profile ratios shifted by a per-runner delta
+with two production-computable parts:
+
+- the rider's early-position tendency: the walk-forward mean
+  of (the horse's actual first-corner ratio minus its own
+  prior baseline) over the rider's past rides, carried in the
+  frozen table rewrite/data/pace_jockey_stats.json and shrunk
+  as sum / (rides + 20), times a per-circuit lambda of 1.0.
+  A rider who habitually takes position moves the horse
+  forward by the same shift at all three early stages (the
+  shift persisting whole measured better than any decay).
+- NAR only: a small post-position term,
+  -0.04 * ((number - 1) / (field - 1) - 0.5) -- outside posts
+  measured slightly forward there. JRA's draw term changed
+  sign across windows and is not applied.
+
+The shift touches ONLY the three early stage orders: the
+front set, the pace label and pressure, the scenario
+formation and the anchored goal all keep reading the raw
+profile, so the goal stage -- and with it the goal/marks
+consistency -- is bit-identical before and after. Measured
+effect on the confirmation windows (four-stage composite
+correlation / position error): NAR 0.569 -> 0.577 and
+0.563 -> 0.572, error 2.09 -> 2.07 and 2.16 -> 2.13;
+JRA 0.500 -> 0.503 and 0.496 -> 0.501, error 3.01 -> 3.00
+and 2.98 -> 2.97.
+
+One stronger measured component is deliberately NOT wired:
+the pace context of a horse's past fields (the rivals'
+ex-ante early speed in the races it ran) improved NAR
+further on the same windows (composite 0.589 / 0.586), but
+a past run as recorded here does not identify the rivals,
+so the value is not computable from the data this forecast
+is given; it stays a research result until a per-past-race
+field-strength table exists. In the same measurement pass,
+same-day (meeting) bias and venue closing scales graded to
+zero weight and chained stage-to-stage projections were
+flat, so none of them is applied either. Turf going stays
+unscaled for the reason given above: the JRA archive
+records carry no condition field, so no turf factor could
+be measured.
 """
 from __future__ import annotations
 
+import json
 import math
 from dataclasses import dataclass
 from typing import Optional
@@ -202,6 +253,58 @@ def profile_weights_for_circuit(circuit) -> ProfileWeights:
     value = getattr(circuit, "value", circuit)
     return PROFILE_WEIGHTS_JRA if value == "中央" \
         else PROFILE_WEIGHTS_NAR
+
+
+# Early-stage order adjustments (2026-12-06 rework; see the
+# module docstring for the measurement). The start / corner3 /
+# corner4 orders read the profile ratios shifted by
+#     delta = jockey_lambda * resid_sum / (rides + SHRINK)
+#             + draw_coef * ((number - 1) / (field - 1) - 0.5)
+# where the rider term comes from the frozen stats table the
+# caller passes in. No table (or a rider missing from it)
+# means no rider term; with neither term the orders are the
+# raw profile's, exactly as before. The formation, the front
+# set, the label and the goal never read the shifted ratios.
+@dataclass(frozen=True)
+class StageAdjustments:
+    jockey_lambda: float
+    draw_coef: float
+
+
+STAGE_ADJUSTMENTS_JRA = StageAdjustments(jockey_lambda=1.0,
+                                         draw_coef=0.0)
+STAGE_ADJUSTMENTS_NAR = StageAdjustments(jockey_lambda=1.0,
+                                         draw_coef=-0.04)
+JOCKEY_RESID_SHRINK = 20.0
+
+
+def stage_adjustments_for_circuit(circuit) -> StageAdjustments:
+    """Per-circuit stage-adjustment parameters, designed and
+    measured separately like the profile weights: JRA's draw
+    term was sign-unstable across windows, so only NAR
+    carries one."""
+    value = getattr(circuit, "value", circuit)
+    return STAGE_ADJUSTMENTS_JRA if value == "中央" \
+        else STAGE_ADJUSTMENTS_NAR
+
+
+def load_jockey_stats(path) -> Optional[dict]:
+    """The frozen jockey early-position table
+    ({name: (residual_sum, rides)}) built by
+    scripts/arvexq_pace_jockey_build.py. Any problem --
+    missing file, malformed JSON, malformed rows -- returns
+    None, and the caller publishes without the rider term
+    rather than failing over a display-only statistic."""
+    try:
+        with open(path, encoding="utf-8") as fh:
+            doc = json.load(fh)
+        out = {}
+        for name, pair in doc["jockeys"].items():
+            resid_sum, rides = pair
+            out[str(name)] = (float(resid_sum), int(rides))
+        return out
+    except Exception:
+        return None
 GOAL_MOVE_CAPS = {  # scenario -> (max forward, max backward) in one stage
     "fast": (0.20, 0.15),
     "normal": (0.15, 0.12),
@@ -378,7 +481,8 @@ def _going_closing_scale(race: RaceRecord) -> float:
 
 
 def forecast_pace(race: RaceRecord,
-                  win_probabilities: Optional[dict] = None
+                  win_probabilities: Optional[dict] = None,
+                  jockey_stats: Optional[dict] = None
                   ) -> PaceForecast:
     active = list(race.active_runners)
     weights = profile_weights_for_circuit(race.circuit)
@@ -390,6 +494,35 @@ def forecast_pace(race: RaceRecord,
         weights=weights) for r in active]
     known = [p for p in profiles if p.start_ratio is not None]
     unknown = tuple(p.number for p in profiles if p.start_ratio is None)
+
+    # Early-stage shifts (2026-12-06; see STAGE_ADJUSTMENTS_*):
+    # the rider's shrunk early-position residual plus, in the
+    # NAR lane, the post-position term. Applied to the start /
+    # corner3 / corner4 stage orders only, as one shift that
+    # persists across the three stages.
+    adjustments = stage_adjustments_for_circuit(race.circuit)
+    field_count = len(active)
+
+    def _stage_delta(runner, profile: StyleProfile) -> float:
+        delta = 0.0
+        if jockey_stats:
+            jockey = runner.jockey.value if runner.jockey.present \
+                else None
+            entry = jockey_stats.get(jockey) if jockey else None
+            if entry is not None and entry[1] > 0:
+                delta += adjustments.jockey_lambda * entry[0] \
+                    / (entry[1] + JOCKEY_RESID_SHRINK)
+        if adjustments.draw_coef and field_count >= 2:
+            delta += adjustments.draw_coef \
+                * ((profile.number - 1) / (field_count - 1) - 0.5)
+        return delta
+
+    deltas = {r.number: _stage_delta(r, p)
+              for r, p in zip(active, profiles)}
+
+    def _shifted(value: Optional[float], number: int
+                 ) -> Optional[float]:
+        return None if value is None else value + deltas[number]
     front = tuple(p.number for p in known if p.start_ratio <= FRONT_RATIO)
     pressure = len(front) / len(known) if known else 0.0
     if len(front) >= 3:
@@ -538,9 +671,12 @@ def forecast_pace(race: RaceRecord,
         return formation
 
     stages = {
-        "start": StageOrder("start", _order(known, lambda p: p.start_ratio)),
-        "corner3": StageOrder("corner3", _order(known, lambda p: p.corner3_ratio)),
-        "corner4": StageOrder("corner4", _order(known, lambda p: p.corner4_ratio)),
+        "start": StageOrder("start", _order(
+            known, lambda p: _shifted(p.start_ratio, p.number))),
+        "corner3": StageOrder("corner3", _order(
+            known, lambda p: _shifted(p.corner3_ratio, p.number))),
+        "corner4": StageOrder("corner4", _order(
+            known, lambda p: _shifted(p.corner4_ratio, p.number))),
         "straight": StageOrder(
             "straight", _order(known, lambda p: straight_ratio(p, "normal"))
         ),
