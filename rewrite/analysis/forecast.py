@@ -46,7 +46,8 @@ from typing import Optional
 from ..data.normalize import RaceRecord
 from ..safety.probability import distribution, marginals
 from .ability import AbilityResult, analyze_race
-from .pace import PaceForecast, forecast_pace, style_profile
+from .pace import (PaceForecast, forecast_pace,
+                   profile_weights_for_circuit, style_profile)
 
 DEFAULT_BETA = 4.0
 # Every starter can win. A runner the ability layer could not score
@@ -87,7 +88,15 @@ class RaceForecast:
 
 def _pace_adjustments(race: RaceRecord, pace: PaceForecast) -> dict[int, tuple[float, tuple]]:
     adjustments: dict[int, tuple[float, tuple]] = {}
-    profiles = {p.number: p for p in (style_profile(r) for r in race.active_runners)}
+    profiles = {p.number: p for p in (
+        style_profile(
+            r,
+            surface=race.surface.value if race.surface.present
+            else None,
+            distance=race.distance.value if race.distance.present
+            else None,
+            weights=profile_weights_for_circuit(race.circuit))
+        for r in race.active_runners)}
     front = set(pace.front_runners)
     crowded = len(front) >= 3
     lone = len(front) == 1
