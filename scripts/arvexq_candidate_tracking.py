@@ -12,6 +12,26 @@ and the 2026-12-20 final judgment (pass = win/place ROI around or above
      0900 -> 1200, else the earliest odds band snapshot).
   B. Layoff + weight gain: >= 60 days since the previous start AND
      body-weight change vs the previous start >= +10 kg.
+  C. (added 2026-12-06, user approval) NAR-only composite of the
+     rotation ("yari/yurazu") signals that measured real in the
+     2026-12-06 user-flow trial (~/workspace/user-flow-trial), using
+     the trial's exact NAR definitions. Three elements, recorded
+     separately AND as the union composite "C":
+       C1. "Tataki" group: >= 49 days since the previous start AND
+           body-weight change >= +6 kg (the trial found this group
+           wins MORE than usual in NAR, win rate 15.1% vs 8.2%).
+       C2. Over-raced: >= 2 previous starts within the last 45 days
+           (the trial's dense >= 2 flag; negative direction).
+       C3. Surface switch turf -> dirt vs the previous start (the
+           trial's surfSwitch, in NAR effectively a JRA->NAR
+           transfer proxy; positive direction). The raw previous /
+           current surfaces and the any-switch flag are stored on
+           every C row so subsets can be rebuilt at judgment time.
+     C is tracked forward only, from 2026-12-06, and is judged on
+     2026-12-20 together with A/B (same pass conditions, applied to
+     C's own halves 12-06..12-13 / 12-14..12-20), using both the
+     trial's verification numbers and the forward tracking. C is
+     NOT part of the 2026-12-09 interim check (no material yet).
 
 Inputs (all read-only):
   - Static API day pack + race details (results, final odds/popularity,
@@ -45,6 +65,15 @@ API_BASE = "https://4b89h4fydd-ship-it.github.io/keiba-predictor/api-static"
 TRACKING_START = "2026-12-04"
 WINDOW_FIRST = ("2026-12-04", "2026-12-11")
 WINDOW_SECOND = ("2026-12-12", "2026-12-20")
+
+# Candidate C (NAR only, forward tracking from 2026-12-06).
+C_TRACKING_START = "2026-12-06"
+C_WINDOW_FIRST = ("2026-12-06", "2026-12-13")
+C_WINDOW_SECOND = ("2026-12-14", "2026-12-20")
+C1_MIN_DAYS_SINCE = 49      # trial NAR tataki threshold (rest)
+C1_MIN_WEIGHT_CHANGE = 6    # trial NAR tataki threshold (kg gained)
+C2_WINDOW_DAYS = 45         # trial dense window
+C2_MIN_STARTS = 2           # trial dense >= 2 flag
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RESEARCH = os.path.join(REPO_ROOT, "rewrite", "data", "research")
@@ -104,6 +133,8 @@ def track_date(date: str):
         "kind": "coverage", "date": date, "racesTotal": len(races),
         "racesWithResult": 0, "racesWithBaseline": 0,
         "qualifiersA": 0, "qualifiersB": 0,
+        "qualifiersC": 0, "qualifiersC1": 0, "qualifiersC2": 0,
+        "qualifiersC3": 0, "racesNar": 0,
         "generatedAt": dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).isoformat(),
     }
     target = dt.date.fromisoformat(date)
@@ -121,6 +152,8 @@ def track_date(date: str):
         if not finishers:
             continue
         coverage["racesWithResult"] += 1
+        if race.get("circuit") == "地方":
+            coverage["racesNar"] += 1
         payouts = result.get("payouts") or []
         field_size = len(finishers)
         place_cut = 3 if field_size >= 8 else 2
@@ -172,14 +205,20 @@ def track_date(date: str):
             change = f.get("bodyWeightChange")
             horse = horses.get(num) or {}
             past_dates = []
+            prev_surface = None
+            latest_past = None
             for run in horse.get("allPastRuns") or []:
                 dstr = (run or {}).get("date")
                 if dstr:
                     try:
-                        past_dates.append(dt.date.fromisoformat(dstr))
+                        dprev = dt.date.fromisoformat(dstr)
                     except ValueError:
-                        pass
-            past_dates = [d for d in past_dates if d < target]
+                        continue
+                    if dprev < target:
+                        past_dates.append(dprev)
+                        if latest_past is None or dprev > latest_past:
+                            latest_past = dprev
+                            prev_surface = (run or {}).get("surface")
             days_since = (target - max(past_dates)).days if past_dates else None
             if days_since is not None and days_since >= 60 \
                     and change is not None and change >= 10:
@@ -191,6 +230,49 @@ def track_date(date: str):
                 })
                 rows.append(row)
                 coverage["qualifiersB"] += 1
+            # Candidate C (NAR only, forward from C_TRACKING_START):
+            # rotation composite. Each element gets its own row and
+            # the union gets a "C" row, so the 2026-12-20 judgment can
+            # tell which elements survived.
+            if date >= C_TRACKING_START and race.get("circuit") == "地方":
+                starts_45 = sum(1 for d in past_dates
+                                if (target - d).days <= C2_WINDOW_DAYS)
+                surface_today = race.get("surface")
+                surf_switch_any = (
+                    prev_surface is not None and surface_today is not None
+                    and prev_surface != surface_today)
+                elements = []
+                if days_since is not None \
+                        and days_since >= C1_MIN_DAYS_SINCE \
+                        and change is not None \
+                        and change >= C1_MIN_WEIGHT_CHANGE:
+                    elements.append("C1")
+                if starts_45 >= C2_MIN_STARTS:
+                    elements.append("C2")
+                if prev_surface == "芝" and surface_today == "ダート":
+                    elements.append("C3")
+                if elements:
+                    evidence = {
+                        "daysSinceLast": days_since,
+                        "bodyWeightChange": change,
+                        "bodyWeight": f.get("bodyWeight"),
+                        "startsInPrior45Days": starts_45,
+                        "prevSurface": prev_surface,
+                        "surface": surface_today,
+                        "surfSwitchAny": surf_switch_any,
+                    }
+                    for el in elements:
+                        row = dict(common)
+                        row.update({"kind": "qualifier", "candidate": el})
+                        row.update(evidence)
+                        rows.append(row)
+                        coverage[f"qualifiers{el}"] += 1
+                    row = dict(common)
+                    row.update({"kind": "qualifier", "candidate": "C",
+                                "elements": elements})
+                    row.update(evidence)
+                    rows.append(row)
+                    coverage["qualifiersC"] += 1
     return coverage, rows
 
 
@@ -215,13 +297,21 @@ def aggregate(rows):
     def in_window(r, window):
         return window[0] <= r["date"] <= window[1]
 
+    cand_windows = {
+        "A": (WINDOW_FIRST, WINDOW_SECOND),
+        "B": (WINDOW_FIRST, WINDOW_SECOND),
+        "C": (C_WINDOW_FIRST, C_WINDOW_SECOND),
+        "C1": (C_WINDOW_FIRST, C_WINDOW_SECOND),
+        "C2": (C_WINDOW_FIRST, C_WINDOW_SECOND),
+        "C3": (C_WINDOW_FIRST, C_WINDOW_SECOND),
+    }
     out = {}
-    for cand in ("A", "B"):
+    for cand, (w_first, w_second) in cand_windows.items():
         sub = [r for r in rows if r["candidate"] == cand]
         out[cand] = {
             "overall": agg(sub),
-            "firstWindow": agg([r for r in sub if in_window(r, WINDOW_FIRST)]),
-            "secondWindow": agg([r for r in sub if in_window(r, WINDOW_SECOND)]),
+            "firstWindow": agg([r for r in sub if in_window(r, w_first)]),
+            "secondWindow": agg([r for r in sub if in_window(r, w_second)]),
         }
     return out
 
@@ -242,11 +332,30 @@ def rebuild_summary():
                 elif row.get("kind") == "coverage":
                     coverage[date] = row
     summary = {
-        "version": "arvexq-candidate-tracking-v1",
+        "version": "arvexq-candidate-tracking-v2",
         "trackingStart": TRACKING_START,
         "windows": {"first": list(WINDOW_FIRST), "second": list(WINDOW_SECOND)},
         "judgment": "pass = win/place ROI around or above 1.0 in BOTH windows "
                     "(interim 2026-12-09, final 2026-12-20)",
+        "candidateC": {
+            "trackingStart": C_TRACKING_START,
+            "circuit": "地方 (NAR only)",
+            "windows": {"first": list(C_WINDOW_FIRST),
+                        "second": list(C_WINDOW_SECOND)},
+            "definition": {
+                "C1": f"days since last start >= {C1_MIN_DAYS_SINCE} AND "
+                      f"body-weight change >= +{C1_MIN_WEIGHT_CHANGE} kg",
+                "C2": f">= {C2_MIN_STARTS} previous starts within "
+                      f"{C2_WINDOW_DAYS} days",
+                "C3": "previous start on 芝 -> today on ダート",
+                "C": "union of C1/C2/C3 (elements listed on each row)",
+            },
+            "judgment": "final 2026-12-20 only (NOT in the 2026-12-09 "
+                        "interim check: no material yet). Same pass "
+                        "conditions as A/B applied to C's own halves, "
+                        "judged on the user-flow trial verification "
+                        "numbers plus forward tracking from 2026-12-06.",
+        },
         "candidates": aggregate(all_rows),
         "coverage": coverage,
         "updatedAt": dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).isoformat(),
