@@ -52,7 +52,14 @@ def main() -> int:
             odds = {str(o["horse_no"]): o.get("win_odds") for o in body.get("odds") or [] if o.get("win_odds")}
             if not odds:
                 continue
-            fh.write(json.dumps({"race": rid, "t": now.isoformat(timespec="seconds"), "minsToOff": round(mins, 1), "win": odds},
+            # Place (複勝) odds ride along in the same live-odds body as
+            # [min, max] per horse (added 2026-12-05 for the win/place
+            # divergence study); null when no runner carried them.
+            place = {str(o["horse_no"]): [o["place_odds_min"], o["place_odds_max"]]
+                     for o in body.get("odds") or []
+                     if o.get("place_odds_min") and o.get("place_odds_max")}
+            fh.write(json.dumps({"race": rid, "t": now.isoformat(timespec="seconds"), "minsToOff": round(mins, 1), "win": odds,
+                                 "place": place or None},
                                 ensure_ascii=False, separators=(",", ":")) + "\n")
             n += 1
     print(json.dumps({"date": a.date, "snapshots": n}))
