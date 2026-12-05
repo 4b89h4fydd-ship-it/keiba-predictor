@@ -1,0 +1,64 @@
+name: arvexq-kichiuma-index
+
+# Research-only daily capture (2026-12-05, user order): the Kichiuma
+# speed index for regional racing (kichiuma-chiho.net, free web
+# newspaper) — an objective ability index published for every NAR
+# track that we do not use yet. Saved every day into
+# rewrite/data/research/kichiuma_index/<date>.jsonl so it can be
+# tested later with the usual split-half method. The index is
+# computed from past runs and does not move during the day, so a
+# morning pass and an evening pass are enough; the script skips
+# races already present in the day's file. Nothing here feeds the
+# prediction engine, the app or the posts, and a failure here never
+# blocks production flows.
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "対象日 YYYY-MM-DD（空欄なら当日 JST）"
+        required: false
+        type: string
+  schedule:
+    - cron: "35 23 * * *"  # 08:35 JST
+    - cron: "35 8 * * *"   # 17:35 JST evening pass (late papers / night meetings)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-kichiuma-index
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q beautifulsoup4
+      - name: Resolve target date
+        id: target
+        run: |
+          DATE="${{ inputs.date }}"
+          if [ -z "$DATE" ]; then DATE=$(TZ=Asia/Tokyo date +%F); fi
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          echo "kichiuma index target date: $DATE"
+      - name: Capture Kichiuma speed index
+        run: python scripts/arvexq_research_kichiuma_index.py --date "${{ steps.target.outputs.date }}"
+      - name: Commit kichiuma index
+        if: always()
+        run: |
+          git config user.name "ARVEXQ Research Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rewrite/data/research/kichiuma_index || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "data: research kichiuma index ${{ steps.target.outputs.date }}"
+            for t in 1 2 3 4 5; do
+              git -c rebase.autoStash=true pull -q --rebase origin main && git push -q origin HEAD:main && break
+              sleep $((t*3))
+            done
+          fi
