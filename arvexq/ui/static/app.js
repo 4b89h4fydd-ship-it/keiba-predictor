@@ -22,16 +22,21 @@
    list fed by api-static/win5/<date>.json and
    api-static/triple-umantan/<date>.json (built by
    scripts/arvexq_build_jushoshiki.py from the same packs).
-   Each list shows the races plus, under each race, the runners a
-   review picked out as able to win despite a low win probability
-   (data-file "selected" entries with their reasons; never a
-   mechanical top-N).  On the WIN5 list, each race's top
-   win-probability runner (the data file's "honsen", taken from
-   its candidate pool) is merged into that same per-race list:
-   one list per race, ordered by win probability, with no
-   separate main-line section or combination line.  On the WIN5 list,
-   a runner that carries a forecast mark shows it beside its
-   name (the data file's "mark", from the race pack's
+   Each list shows the races plus, under each race, the runners
+   the published plan itself carries.  On the WIN5 list those are
+   the main-line plan's picks in the plan's own order, then any
+   runner the high-payout plan adds for the race, flagged as a
+   high-payout-only pick and dimmed, so a horse the main-line
+   plan leaves out never reads as a main-line pick (2026-12-05,
+   user order: the list used to merge the race's "honsen" top
+   runner with the curated "selected" runners and could show
+   horses the plan does not buy).  A WIN5 file without plans
+   falls back to that older forecast-based merge.  The triple
+   list groups the main-line plan's pairs by axis horse (the
+   file's "selected" pairs are that plan's pairs; when the file
+   carries "plans" the list reads the plan itself).  On the
+   WIN5 list, a runner that carries a forecast mark shows it
+   beside its name (the data file's "mark", from the race pack's
    predictionMarks); the triple list shows no marks.  Picking a
    race in the list opens the normal racecard above via
    #/r/<raceId>.
@@ -221,15 +226,19 @@
      list -> the normal racecard (#/r/<raceId>).  The target races
      are fixed by the data files (built from the published JRA /
      NAR designations); the client never guesses them.  Under each
-     race the list shows the data file's "selected" runners:
-     horses the review judged able to win although their win
-     probability is low, each with its reason.  The WIN5 list
-     merges each race's top win-probability runner (the data
-     file's "honsen") into that same per-race list, ordered by
-     win probability, with no separate main-line section; the
-     triple list is "selected" only.  On the WIN5 list, a runner
-     that carries a forecast mark (the data file's "mark") shows
-     it beside its name; the triple list shows no marks.
+     race the WIN5 list shows the published plan's own picks: the
+     main-line plan's picks in the plan's order, then any runner
+     only the high-payout plan buys, flagged and dimmed as a
+     high-payout-only pick (2026-12-05, user order — see
+     win5PlanRunners).  A WIN5 file without plans falls back to
+     the forecast's own runners: the data file's "selected"
+     runners (horses the review judged able to win although their
+     win probability is low, each with its reason) merged with
+     each race's top win-probability runner (the data file's
+     "honsen").  The triple list groups the main-line plan's
+     pairs by axis horse.  On the WIN5 list, a runner that
+     carries a forecast mark (the data file's "mark") shows it
+     beside its name; the triple list shows no marks.
      A data file that does not exist means the product is not on
      sale today, which is a normal state, not an error. */
   function renderJushoshikiTags() {
@@ -321,8 +330,10 @@
     return best;
   }
 
-  /* The runners listed under one WIN5 race: the race's top
-     runner (win5Honsen) merged with the curated "selected"
+  /* The runners listed under one WIN5 race in a file that
+     carries no published plan (the fallback; when a plan is
+     present win5PlanRunners below supplies the rows instead):
+     the race's top runner (win5Honsen) merged with the curated "selected"
      runners into a single list ordered by win probability
      (highest first; ties by horse number).  A runner that is
      both the top runner and a curated pick appears once, with
@@ -375,6 +386,58 @@
     return rows;
   }
 
+  /* The runners listed under one WIN5 race when the file
+     carries the published plans: the main-line plan's picks for
+     the race, in the plan's own order, then any runner the
+     high-payout plan adds for the same race, flagged highOnly
+     so the list can label and dim it as a high-payout-only pick.
+     (2026-12-05, user order: the list used to show the
+     forecast-based merge above, so it could present horses the
+     published plan does not buy as if they were the picks —
+     阪神11R listed 13・15・1 although the main-line plan buys
+     13 alone and 15・1・14 belong to the high-payout plan.)
+     Returns null when the file carries no usable plan, so the
+     caller falls back to win5Runners. */
+  function win5PlanRunners(race, body) {
+    var plans = body && body.plans ? body.plans : null;
+    var honsen = plans && plans.honsen && Array.isArray(plans.honsen.legs) ? plans.honsen
+      : (body && body.plan && Array.isArray(body.plan.legs) ? body.plan : null);
+    if (!honsen) return null;
+    var high = plans && plans.highPayout && Array.isArray(plans.highPayout.legs)
+      ? plans.highPayout : null;
+    function legOf(p) {
+      if (!p) return null;
+      for (var i = 0; i < p.legs.length; i++) {
+        if (String(p.legs[i].raceId) === String(race.raceId)) return p.legs[i];
+      }
+      return null;
+    }
+    var hLeg = legOf(honsen);
+    if (!hLeg) return null;
+    var rows = [];
+    var seen = {};
+    function add(pk, highOnly) {
+      if (!pk || pk.number == null) return;
+      var key = String(pk.number);
+      if (seen[key]) return;
+      seen[key] = true;
+      rows.push({
+        number: pk.number,
+        name: String(pk.name || ''),
+        mark: pk.mark ? String(pk.mark) : '',
+        winProbability: typeof pk.winProbability === 'number' ? pk.winProbability : null,
+        reason: pk.reason ? String(pk.reason) : null,
+        highOnly: highOnly
+      });
+    }
+    (Array.isArray(hLeg.picks) ? hLeg.picks : []).forEach(function (pk) { add(pk, false); });
+    var gLeg = legOf(high);
+    if (gLeg && Array.isArray(gLeg.picks)) {
+      gLeg.picks.forEach(function (pk) { add(pk, true); });
+    }
+    return rows;
+  }
+
   function renderWin5List() {
     fetchJson(staticWin5Url(todayJst())).then(function (body) {
       var races = body && Array.isArray(body.races) ? body.races : [];
@@ -389,11 +452,14 @@
       races.forEach(function (race) {
         var li = el('li');
         li.appendChild(jushoshikiRaceLink(race));
-        win5Runners(race).forEach(function (r) {
+        var rows = win5PlanRunners(race, body) || win5Runners(race);
+        rows.forEach(function (r) {
           var pct = formatProb(r.winProbability);
-          li.appendChild(jushoshikiSelBox(
-            jushoshikiRunnerMain(r.number, r.name, r.mark,
-              pct ? ' ' + pct : ''), r.reason));
+          var suffix = (pct ? ' ' + pct : '') + (r.highOnly ? '（高配当版のみ）' : '');
+          var box = jushoshikiSelBox(
+            jushoshikiRunnerMain(r.number, r.name, r.mark, suffix), r.reason);
+          if (r.highOnly) box.className += ' jushoshiki-sel-high';
+          li.appendChild(box);
         });
         list.appendChild(li);
       });
@@ -422,6 +488,25 @@
         return;
       }
       jushoshikiShell('トリプル馬単（' + String(body.venue) + '）');
+      /* When the file carries the published plans, the pairs
+         below are the main-line plan's own legs (2026-12-05:
+         the file's per-race "selected" pairs are the same pairs,
+         but reading the plan itself keeps the list on the
+         published figures, as the WIN5 list now does).  Files
+         without plans fall back to the per-race "selected". */
+      var tPlans = body && body.plans ? body.plans : null;
+      var tHonsen = tPlans && tPlans.honsen && Array.isArray(tPlans.honsen.legs)
+        ? tPlans.honsen : null;
+      var planPairsById = {};
+      if (tHonsen) {
+        tHonsen.legs.forEach(function (leg) {
+          planPairsById[String(leg.raceId)] = Array.isArray(leg.pairs) ? leg.pairs : [];
+        });
+      }
+      function pairsOf(race) {
+        var p = planPairsById[String(race.raceId)];
+        return p || (Array.isArray(race.selected) ? race.selected : []);
+      }
       var list = el('ul', 'pick-list');
       races.forEach(function (race) {
         var li = el('li');
@@ -440,7 +525,7 @@
            are horse numbers only, and the reasons keep number +
            name. */
         var groups = [], byAxis = {};
-        (Array.isArray(race.selected) ? race.selected : []).forEach(function (s) {
+        pairsOf(race).forEach(function (s) {
           var a = Number(s.firstNumber);
           if (!byAxis[a]) { byAxis[a] = { axis: a, seconds: [], reasons: [] }; groups.push(byAxis[a]); }
           byAxis[a].seconds.push(Number(s.secondNumber));
@@ -457,12 +542,23 @@
       /* Every group carries its pair count, and the list closes
          with the total points and purchase amount (2026-12-04,
          user order "全部の点数、金額だして") — the same total the
-         X post and the bets screen carry. */
-      var totalPoints = races.reduce(function (n, r) {
-        return n * Math.max(1, (Array.isArray(r.selected) ? r.selected.length : 0));
-      }, 1);
-      app.appendChild(el('p', 'bets-sum',
-        '合計 ' + totalPoints + '点（' + (totalPoints * 100).toLocaleString('ja-JP') + '円）'));
+         X post and the bets screen carry.  When the file carries
+         the main-line plan, the total is the plan's own points
+         and amount (its unit price is not always 100 yen);
+         otherwise it is counted from the per-race pairs at
+         100 yen a point, as before. */
+      if (tHonsen && tHonsen.points) {
+        var tUnit = Number(tHonsen.unitYen) || 100;
+        var tAmount = Number(tHonsen.amount) || tHonsen.points * tUnit;
+        app.appendChild(el('p', 'bets-sum',
+          '合計 ' + tHonsen.points + '点（' + tAmount.toLocaleString('ja-JP') + '円）'));
+      } else {
+        var totalPoints = races.reduce(function (n, r) {
+          return n * Math.max(1, pairsOf(r).length);
+        }, 1);
+        app.appendChild(el('p', 'bets-sum',
+          '合計 ' + totalPoints + '点（' + (totalPoints * 100).toLocaleString('ja-JP') + '円）'));
+      }
     }).catch(function () {
       jushoshikiShell('トリプル馬単');
       app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし'));
