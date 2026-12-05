@@ -1,0 +1,36 @@
+{
+ "version": "arvexq-research-equipment-diag-v1",
+ "date": "2026-12-06",
+ "racesPlanned": 59,
+ "racesParsed": 59,
+ "racesNoTable": 0,
+ "horses": 703,
+ "blinkerHorses": 0,
+ "menkoHorses": 1,
+ "headersSeen": {
+  "pc:枠 | 馬 番 | 印 | 馬名 | 性齢 | 斤量 | 騎手 | 厩舎 | 馬体重 (増減) | 更新 | 人気 | お気に入り馬 | 馬メモ 切替 | マスター レース別馬メモ 切替": 36,
+  "sp:馬番 | チェック | 馬名 年齢 騎手 斤量 | あと 5 回 | 馬体重 (増減)": 36,
+  "pc:枠 | 馬 番 | 印 | 馬名 | 性齢 | 斤量 | 騎手 | 厩舎 | 馬体重 (増減) | 予想 オッズ | 人気 | お気に入り馬 | 馬メモ 切替 | マスター レース別馬メモ 切替": 22,
+  "sp:馬番 | チェック | 馬名 年齢 騎手 斤量 | 予想 オッズ | 馬体重 (増減)": 21,
+  "pc:枠 | 馬 番 | 印 | 馬名 | 性齢 | 斤量 | 騎手 | 厩舎 | 馬体重 (増減) | オッズ | 人気 | お気に入り馬 | 馬メモ 切替 | マスター レース別馬メモ 切替": 1,
+  "sp:馬番 | チェック | 馬名 年齢 騎手 斤量 | オッズ 人気 | 馬体重 (増減)": 1
+ },
+ "patternsFired": {
+  "text-menko": 1,
+  "title-menko": 1
+ },
+ "errors": [],
+ "sampleRows": [
+  "<tr class=\"HorseList\" id=\"tr_16\">\n<td class=\"Waku1 Txt_C\"><span>1</span></td>\n<td class=\"Umaban1 Txt_C\">1</td>\n<td class=\"CheckMark Horse_Select\">\n<select class=\"makeMeFancy_16\" id=\"mark_16\" name=\"16\" style=\"display: none;\">\n<option data-html-text=\"--\" value=\"1_0\">--</option><option data-html-text=\"◎\" value=\"1_1\">◎</option><option data-html-text=\"◯\" value=\"1_2\">◯</option><option data-html-text=\"▲\" value=\"1_3\">▲</option><option data-html-text=\"△\" value=\"1_4\">△</option><option data-html-text=\"☆\" value=\"1_5\">☆</option><option data-html-text=\"&amp;#10003\" value=\"1_98\">&amp;#10003</option><option data-html-text=\"消\" value=\"1_99\">消</option>\n</select>\n</td>\n<td class=\"HorseInfo\">\n<div>\n<div>\n<span class=\"HorseName\"><a href=\"https://db.netkeiba.com/horse/2024103006\" target=\"_blank\" title=\"モーモーワン\">モーモーワン<img alt=\"\" class=\"disp_none Favorite\" id=\"myhorse_2024103006\" src=\"https://cdnv2.netkeiba.com/img.race/common/img/icon/icon_horse.png?2019073001\" width=\"18\"/></a></span>\n<img class=\"disp_none horsebookmark myhorse_2024103006\" id=\"myhorse1_2024103006\" onmouseout=\"this.src='https://cdnv2.netkeiba.com/img.race/common/img/icon/horse_favorite_icon_pc.png'\" onmouseover=\"this.src='https://cdnv2.netkeiba.com/img.race/common/img/icon/horse_favorite_icon_pc.png'\" src=\"https://cdnv2.netkeiba.com/img.race/common/img/icon/horse_favorite_icon_pc.png\" width=\"20\"/>\n</div>\n</div>\n</td>\n<td class=\"Barei Txt_C\">牡2</td>\n<td class=\"Txt_C\">55.0</td>\n<td class=\"Jockey\">\n<a href=\"https://db.netkeiba.com/jocke",
+  "<tr class=\"HorseList\" id=\"tr_17\">\n<td class=\"Waku1 Txt_C\"><span>1</span></td>\n<td class=\"Umaban1 Txt_C\">2</td>\n<td class=\"CheckMark Horse_Select\">\n<select class=\"makeMeFancy_17\" id=\"mark_17\" name=\"17\" style=\"display: none;\">\n<option data-html-text=\"--\" value=\"2_0\">--</option><option data-html-text=\"◎\" value=\"2_1\">◎</option><option data-html-text=\"◯\" value=\"2_2\">◯</option><option data-html-text=\"▲\" value=\"2_3\">▲</option><option data-html-text=\"△\" value=\"2_4\">△</option><option data-html-text=\"☆\" value=\"2_5\">☆</option><option data-html-text=\"&amp;#10003\" value=\"2_98\">&amp;#10003</option><option data-html-text=\"消\" value=\"2_99\">消</option>\n</select>\n</td>\n<td class=\"HorseInfo\">\n<div>\n<div>\n<span class=\"HorseName\"><a href=\"https://db.netkeiba.com/horse/2024105119\" target=\"_blank\" title=\"リオンパリス\">リオンパリス<img alt=\"\" class=\"disp_none Favorite\" id=\"myhorse_2024105119\" src=\"https://cdnv2.netkeiba.com/img.race/common/img/icon/icon_horse.png?2019073001\" width=\"18\"/></a></span>\n<img class=\"disp_none horsebookmark myhorse_2024105119\" id=\"myhorse1_2024105119\" onmouseout=\"this.src='https://cdnv2.netkeiba.com/img.race/common/img/icon/horse_favorite_icon_pc.png'\" onmouseover=\"this.src='https://cdnv2.netkeiba.com/img.race/common/img/icon/horse_favorite_icon_pc.png'\" src=\"https://cdnv2.netkeiba.com/img.race/common/img/icon/horse_favorite_icon_pc.png\" width=\"20\"/>\n</div>\n</div>\n</td>\n<td class=\"Barei Txt_C\">牡2</td>\n<td class=\"Txt_C\">56.0</td>\n<td class=\"Jockey\">\n<a href=\"https://db.netkeiba.com/jocke",
+  "<tr class=\"HorseList\" id=\"tr_8\">\n<td class=\"Waku2 Txt_C\"><span>2</span></td>\n<td class=\"Umaban2 Txt_C\">3</td>\n<td class=\"CheckMark Horse_Select\">\n<select class=\"makeMeFancy_8\" id=\"mark_8\" name=\"8\" style=\"display: none;\">\n<option data-html-text=\"--\" value=\"3_0\">--</option><option data-html-text=\"◎\" value=\"3_1\">◎</option><option data-html-text=\"◯\" value=\"3_2\">◯</option><option data-html-text=\"▲\" value=\"3_3\">▲</option><option data-html-text=\"△\" value=\"3_4\">△</option><option data-html-text=\"☆\" value=\"3_5\">☆</option><option data-html-text=\"&amp;#10003\" value=\"3_98\">&amp;#10003</option><option data-html-text=\"消\" value=\"3_99\">消</option>\n</select>\n</td>\n<td class=\"HorseInfo\">\n<div>\n<div>\n<span class=\"HorseName\"><a href=\"https://db.netkeiba.com/horse/2024102849\" target=\"_blank\" title=\"アーバーバイティ\">アーバーバイティ<img alt=\"\" class=\"disp_none Favorite\" id=\"myhorse_2024102849\" src=\"https://cdnv2.netkeiba.com/img.race/common/img/icon/icon_horse.png?2019073001\" width=\"18\"/></a></span>\n<img class=\"disp_none horsebookmark myhorse_2024102849\" id=\"myhorse1_2024102849\" onmouseout=\"this.src='https://cdnv2.netkeiba.com/img.race/common/img/icon/horse_favorite_icon_pc.png'\" onmouseover=\"this.src='https://cdnv2.netkeiba.com/img.race/common/img/icon/horse_favorite_icon_pc.png'\" src=\"https://cdnv2.netkeiba.com/img.race/common/img/icon/horse_favorite_icon_pc.png\" width=\"20\"/>\n</div>\n</div>\n</td>\n<td class=\"Barei Txt_C\">牡2</td>\n<td class=\"Txt_C\">56.0</td>\n<td class=\"Jockey\">\n<a href=\"https://db.netkeiba.com/jocke"
+ ],
+ "iconClasses": {
+  "Icon_Note": 693,
+  "Icon_HorseMark": 524,
+  "Icon_MaruChi": 40,
+  "Icon_MaruGai": 34,
+  "Icon_kakuChi": 450
+ },
+ "commentGearHorses": 2
+}
