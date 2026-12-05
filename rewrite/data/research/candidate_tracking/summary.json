@@ -36,22 +36,22 @@
  "candidates": {
   "A": {
    "overall": {
-    "n": 47,
-    "wins": 3,
-    "expectedWins": 2.752,
-    "oe": 1.09,
-    "oeRaw": 0.855,
-    "winROI": 0.502,
-    "placeROI": 1.14
+    "n": 91,
+    "wins": 8,
+    "expectedWins": 7.052,
+    "oe": 1.135,
+    "oeRaw": 0.887,
+    "winROI": 0.702,
+    "placeROI": 0.858
    },
    "firstWindow": {
-    "n": 47,
-    "wins": 3,
-    "expectedWins": 2.752,
-    "oe": 1.09,
-    "oeRaw": 0.855,
-    "winROI": 0.502,
-    "placeROI": 1.14
+    "n": 91,
+    "wins": 8,
+    "expectedWins": 7.052,
+    "oe": 1.135,
+    "oeRaw": 0.887,
+    "winROI": 0.702,
+    "placeROI": 0.858
    },
    "secondWindow": {
     "n": 0,
@@ -65,22 +65,22 @@
   },
   "B": {
    "overall": {
-    "n": 17,
-    "wins": 2,
-    "expectedWins": 0.896,
-    "oe": 2.231,
-    "oeRaw": 1.771,
-    "winROI": 0.276,
-    "placeROI": 0.476
+    "n": 24,
+    "wins": 6,
+    "expectedWins": 1.809,
+    "oe": 3.317,
+    "oeRaw": 2.62,
+    "winROI": 1.7,
+    "placeROI": 0.825
    },
    "firstWindow": {
-    "n": 17,
-    "wins": 2,
-    "expectedWins": 0.896,
-    "oe": 2.231,
-    "oeRaw": 1.771,
-    "winROI": 0.276,
-    "placeROI": 0.476
+    "n": 24,
+    "wins": 6,
+    "expectedWins": 1.809,
+    "oe": 3.317,
+    "oeRaw": 2.62,
+    "winROI": 1.7,
+    "placeROI": 0.825
    },
    "secondWindow": {
     "n": 0,
@@ -214,11 +214,16 @@
    "kind": "coverage",
    "date": "2026-12-04",
    "racesTotal": 36,
-   "racesWithResult": 0,
-   "racesWithBaseline": 0,
-   "qualifiersA": 0,
-   "qualifiersB": 0,
-   "generatedAt": "2026-12-04T10:59:24.564956+09:00"
+   "racesWithResult": 36,
+   "racesWithBaseline": 32,
+   "qualifiersA": 44,
+   "qualifiersB": 7,
+   "qualifiersC": 0,
+   "qualifiersC1": 0,
+   "qualifiersC2": 0,
+   "qualifiersC3": 0,
+   "racesNar": 36,
+   "generatedAt": "2026-12-06T01:08:43.722788+09:00"
   },
   "2026-12-05": {
    "kind": "coverage",
@@ -236,5 +241,5 @@
    "generatedAt": "2026-12-06T01:07:36.738002+09:00"
   }
  },
- "updatedAt": "2026-12-06T01:07:44.492705+09:00"
+ "updatedAt": "2026-12-06T01:08:50.477786+09:00"
 }
