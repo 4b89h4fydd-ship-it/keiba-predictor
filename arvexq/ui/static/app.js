@@ -1352,6 +1352,23 @@
      probability by only 5-16%, so the tilt re-sorts near-equals
      and leaves the rest of the issued order standing. */
   var TK_GOAL_STYLE_TILT = 0.5;
+  /* Going scaling of the closing play-out, dirt only (pace.py
+     GOING_CLOSING_FACTORS_DIRT): measured on the full results
+     archive (24,591 NAR dirt races), the ground horses behind
+     at the last corner made up by the finish shrank
+     monotonically as the going worsened -- relative to
+     良 = 1.00: 稍重 0.96 / 重 0.89 / 不良 0.84 -- so the
+     closing tendency is compressed toward zero on wet dirt
+     before it plays out in the straight and the goal. Any
+     other surface, or an unrecorded condition, stays 1.0:
+     turf carried almost no measurable sample in the archive,
+     so no turf factor is invented here. */
+  var TK_GOING_CLOSING_FACTORS_DIRT = { '良': 1.0, '稍重': 0.96, '重': 0.89, '不良': 0.84 };
+  function tkGoingClosingScale(detail) {
+    if (!detail || detail.surface !== 'ダート') return 1.0;
+    var f = TK_GOING_CLOSING_FACTORS_DIRT[detail.condition];
+    return typeof f === 'number' ? f : 1.0;
+  }
   var TK_STAGES = ['start', 'turn3', 'turn4', 'straight', 'goal'];
   var TK_SCENARIOS = [
     { key: 'slow', label: 'スロー', sub: '前が残る' },
@@ -1575,6 +1592,18 @@
     Object.keys(profs).forEach(function (n) {
       profs[n].strength = strengths[n] != null ? strengths[n] : null;
     });
+    /* Going (pace.py's closing scale): on wet dirt the closing
+       tendency plays out compressed, so each profile's closing
+       is scaled by the race's factor before any stage reads it.
+       The style label never reads closing, so this changes only
+       the straight/goal play-out, exactly as in the engine. */
+    var closingScale = tkGoingClosingScale(detail);
+    if (closingScale !== 1.0) {
+      Object.keys(profs).forEach(function (n) {
+        if (profs[n].closing != null)
+          profs[n].closing = profs[n].closing * closingScale;
+      });
+    }
     var known = Object.keys(profs).map(Number).filter(function (n) { return profs[n].start != null; });
     var front = known.filter(function (n) { return profs[n].start <= TK_FRONT_RATIO; });
     var pressure = known.length ? front.length / known.length : 0;
