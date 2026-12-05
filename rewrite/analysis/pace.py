@@ -42,6 +42,27 @@ up late), not an assessment of how strong it is today.
 The forecast is per race and per horse, derived only from that horse's
 own recorded positions — never a shared generic text. Horses without
 corner evidence are reported as unknown, not placed by guesswork.
+
+Going (track condition) enters in exactly one place: how far the
+closing tendency plays out on dirt. Measured on the full results
+archive (24,591 NAR dirt races, 2025-01..2026-11), the ground a
+horse behind at the last corner (position ratio > 0.50) actually
+made up by the finish shrank monotonically as the going worsened --
+mean gain ratio 0.0811 (良) / 0.0777 (稍重) / 0.0723 (重) / 0.0679
+(不良) -- and winners came from the front group correspondingly
+more often (front-hold winner share 79.4% -> 84.8%), while early
+position retention barely moved. So on wet dirt the formation's
+late movement is compressed: the closing tendency (a gain or a
+fade) is scaled toward zero by GOING_CLOSING_FACTORS_DIRT before
+it plays out in the straight and the goal yardstick. The goal
+anchor itself is untouched -- the issued vector is still the only
+strength, tilted against a going-aware formation. Turf is left
+unscaled: the local archive carries almost no turf races with a
+recorded condition, so no turf factor was measured, and an
+unmeasured factor is not invented. Venue, weather and distance
+are not inputs: weather acts on the race only through the
+recorded condition, and the large venue differences in the same
+measurement are course-shape base rates, not a going effect.
 """
 from __future__ import annotations
 
@@ -87,6 +108,20 @@ STRAIGHT_STRENGTH_WEIGHT = 0.25
 STRAIGHT_STRENGTH_DRIFT_CAP = 0.06
 GOAL_CLOSING_WEIGHT = 0.6
 GOAL_CLOSING_FACTORS = {"fast": 1.25, "normal": 1.0, "slow": 0.55}
+# Going scaling of the closing play-out, dirt only (2026-12-05,
+# user report: 「馬場とか含めて考えてもか？」). Measured on the
+# full results archive (24,591 NAR dirt races with a recorded
+# condition and corner positions, 2025-01..2026-11): the mean
+# ground made up after the last corner by horses behind at that
+# corner (ratio > 0.50), relative to 良 = 1.00, was 稍重 0.96 /
+# 重 0.89 / 不良 0.84 (absolute mean gain ratios 0.0811 / 0.0777 /
+# 0.0723 / 0.0679), monotone in the going, and the front-hold
+# winner share rose 79.4% -> 84.8% across the same span. A race
+# whose surface is not dirt, or whose condition is unrecorded,
+# gets 1.0: turf carried almost no measurable sample in the
+# archive, so no turf factor exists here.
+GOING_CLOSING_FACTORS_DIRT = {"良": 1.00, "稍重": 0.96, "重": 0.89,
+                              "不良": 0.84}
 GOAL_STYLE_TILT = 0.5
 GOAL_MOVE_CAPS = {  # scenario -> (max forward, max backward) in one stage
     "fast": (0.20, 0.15),
@@ -196,6 +231,21 @@ def strength_ratios(probabilities: dict, numbers) -> dict:
     return ratios
 
 
+def _going_closing_scale(race: RaceRecord) -> float:
+    """How far the closing tendency plays out under today's going.
+
+    Dirt only, from the race's recorded condition (see
+    GOING_CLOSING_FACTORS_DIRT for the measurement). Any other
+    surface, or an unrecorded condition, returns 1.0 -- unmeasured
+    stays unscaled, never guessed.
+    """
+    surface = race.surface.value if race.surface.present else None
+    if surface != "ダート":
+        return 1.0
+    condition = race.condition.value if race.condition.present else None
+    return GOING_CLOSING_FACTORS_DIRT.get(condition, 1.0)
+
+
 def forecast_pace(race: RaceRecord,
                   win_probabilities: Optional[dict] = None
                   ) -> PaceForecast:
@@ -215,6 +265,15 @@ def forecast_pace(race: RaceRecord,
     strength = (strength_ratios(win_probabilities,
                                  [r.number for r in active])
                 if win_probabilities else {})
+
+    closing_scale = _going_closing_scale(race)
+
+    def _closing(p: StyleProfile) -> float:
+        """The runner's closing tendency as it plays out under
+        today's going: the raw trait (last corner -> finish, from
+        its own past runs on every going) compressed toward zero
+        on wet dirt, where measured late movement shrinks."""
+        return (p.closing_gain or 0.0) * closing_scale
 
     def _drift(p: StyleProfile, base: float, weight: float,
                cap: float) -> float:
@@ -241,7 +300,7 @@ def forecast_pace(race: RaceRecord,
             return None
         base = p.corner4_ratio
         is_front = p.start_ratio is not None and p.start_ratio <= FRONT_RATIO
-        closing = p.closing_gain or 0.0
+        closing = _closing(p)
         if scenario == "fast":
             if is_front:
                 base += 0.10 * pressure * 2
@@ -280,7 +339,7 @@ def forecast_pace(race: RaceRecord,
         base = _formation_straight_ratio(p, scenario)
         if base is None:
             return None
-        closing = p.closing_gain or 0.0
+        closing = _closing(p)
         delta = -GOAL_CLOSING_WEIGHT * closing \
             * GOAL_CLOSING_FACTORS[scenario]
         forward, backward = GOAL_MOVE_CAPS[scenario]
