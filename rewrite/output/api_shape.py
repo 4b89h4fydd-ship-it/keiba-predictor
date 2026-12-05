@@ -276,18 +276,30 @@ def _scenario_text(race: RaceRecord, pace: PaceForecast,
                    honmei_number: Optional[int]) -> str:
     """Probability -> consequence sentences for the pace text.
 
-    Every number is the measured historical frequency (with its
-    sample size and scope named); the consequence follows the most
-    frequent scenario, and the honmei remark only restates which
-    side of that scenario the marked horse's own profile puts it
-    on. Nothing is claimed beyond those two grounded facts.
+    Every number is grounded in the measured historical frequency
+    (with its sample size and scope named); when the field-composition
+    model (pace_scenario_model) has adjusted the probabilities, the
+    sentence says so instead of presenting the adjusted numbers as
+    the raw past record. The consequence follows the most frequent
+    scenario, and the honmei remark only restates which side of that
+    scenario the marked horse's own profile puts it on. Nothing is
+    claimed beyond those grounded facts.
     """
     pct = _scenario_percentages(frequency)
     top = max(("fast", "normal", "slow"),
               key=lambda n: (frequency[n], n))
-    text = (
-        f"同条件（{_scenario_scope_jp(race, frequency)}）の"
-        f"過去{frequency.get('sample')}レースの実績では、ペースは"
+    if frequency.get("modelVersion"):
+        lead = (
+            f"同条件（{_scenario_scope_jp(race, frequency)}）の"
+            f"過去{frequency.get('sample')}レースの実績に、今回の"
+            f"出走馬の先行構成を加味した見立てでは、ペースは"
+        )
+    else:
+        lead = (
+            f"同条件（{_scenario_scope_jp(race, frequency)}）の"
+            f"過去{frequency.get('sample')}レースの実績では、ペースは"
+        )
+    text = lead + (
         f"ハイ{pct['fast']}%・ミドル{pct['normal']}%・"
         f"スロー{pct['slow']}%。"
         f"{_SCENARIO_CONSEQUENCE[top]}。"
@@ -356,6 +368,9 @@ def _pace_block(race: RaceRecord, pace: PaceForecast,
             else None),
         "scenarioLabelVersion": (
             scenario_frequency.get("labelVersion") if scenario_frequency
+            else None),
+        "scenarioModelVersion": (
+            scenario_frequency.get("modelVersion") if scenario_frequency
             else None),
         "firstCornerMetersOfficial": None,
         "text": text,
