@@ -1302,14 +1302,22 @@
      vector on odds-based races). The historical finish ratio is
      no longer blended in as a strength proxy at the straight or
      the goal (it survives only inside the closing tendency, a
-     style trait). The goal is movement from the straight: the
-     closing tendency plays out scaled by the pattern, the issued
-     strength enters as a bounded drift toward the
-     strength-implied position, and the stage's total movement is
-     capped by the pattern's fluidity, so the order still comes
-     out of the formation flow: a closer cannot top a slow pattern
-     from the back, and a front runner that has already collapsed
-     by the last corner cannot reappear at the goal.
+     style trait).
+     Follow-up (2026-12-05, same user report again): the goal's
+     bounded drift toward the strength-implied position was not
+     enough -- the pattern's projected winner differed from the
+     race's ◎ in 20 of 55 races on the day's packs, with the ◎
+     as low as 9th at the goal. The goal is now anchored on the
+     issued vector itself (pace.py's anchored goal, mirrored
+     below): each runner's probability is tilted by how far its
+     formation-only goal projection (no strength input) sits
+     from its strength-implied position, and the goal order is
+     the Plackett-Luce order of the tilted vector -- the issued
+     order re-sorted only where the formation story is strong,
+     so the pattern still moves closers up in a fast flow and
+     holds the front in a slow one, while the ◎ stays on top
+     unless a near-equal rival's formation projection is far
+     better.
      The table's rows are sorted by the selected pattern's goal
      order (same day, user order), so the projected winner of the
      pattern being viewed sits on top.
@@ -1337,6 +1345,13 @@
      the engine's normalize does, so a past run from an aborted
      race no longer places its horse at the front. */
   var TK_FRONT_RATIO = 0.35;
+  /* The goal tilt (pace.py GOAL_STYLE_TILT): a runner whose
+     formation-only goal projection sits a full field-ratio ahead
+     of its strength-implied position gets its issued probability
+     multiplied by e^0.5; typical gaps of 0.1-0.3 tilt a
+     probability by only 5-16%, so the tilt re-sorts near-equals
+     and leaves the rest of the issued order standing. */
+  var TK_GOAL_STYLE_TILT = 0.5;
   var TK_STAGES = ['start', 'turn3', 'turn4', 'straight', 'goal'];
   var TK_SCENARIOS = [
     { key: 'slow', label: 'スロー', sub: '前が残る' },
@@ -1430,20 +1445,25 @@
     return base + tkDrift(p, base, 0.25, 0.06);
   }
 
-  /* Strength-implied position ratios from the race's issued win
-     probabilities (unifiedForecast.diagnosis -- the full-field
-     vector the marks are dealt from), under the Plackett-Luce
-     reading: E[rank] = 1 + sum_j p_j / (p_i + p_j), in the same
-     position/field units as the style ratios. Runners missing
-     from the vector get no entry: no strength is invented for
-     them. Mirrors strength_ratios in pace.py. */
-  function tkStrengthRatios(detail) {
+  /* The race's issued win probabilities, keyed by horse number
+     (unifiedForecast.diagnosis -- the full-field vector the
+     marks are dealt from). Runners missing from the vector get
+     no entry: no strength is invented for them. */
+  function tkIssuedProbabilities(detail) {
     var diag = ((detail.unifiedForecast || {}).diagnosis) || [];
     var probs = {};
     diag.forEach(function (d) {
       if (d && typeof d.winProbability === 'number' && d.winProbability >= 0)
         probs[Number(d.horseNumber)] = d.winProbability;
     });
+    return probs;
+  }
+
+  /* Plackett-Luce expected-rank ratios for a probability map:
+     E[rank] = 1 + sum_j p_j / (p_i + p_j), in the same
+     position/field units as the style ratios. Mirrors
+     strength_ratios in pace.py. */
+  function tkPlRanks(probs) {
     var nums = Object.keys(probs).map(Number);
     var out = {};
     if (nums.length < 2) return out;
@@ -1459,18 +1479,26 @@
     return out;
   }
 
-  /* The engine's per-scenario goal ratio (pace.py goal_ratio):
-     the projected position at the finish, reached as movement
-     from the straight. The closing tendency plays out, scaled by
-     the pattern (a fast pattern gives closers more to run at, a
+  /* Strength-implied position ratios from the race's issued
+     win probabilities, under the Plackett-Luce reading. */
+  function tkStrengthRatios(detail) {
+    return tkPlRanks(tkIssuedProbabilities(detail));
+  }
+
+  /* The engine's formation goal ratio with the strength drift
+     still inside (pace.py's pre-anchor goal_ratio): the
+     projected position at the finish, reached as movement from
+     the straight. The closing tendency plays out, scaled by the
+     pattern (a fast pattern gives closers more to run at, a
      slow pattern leaves them out of reach), and the runner's
      issued strength enters as a bounded drift toward its
      strength-implied position: a stronger runner holds or
      improves over the last stage, a weaker one slips. The
      stage's total movement is then capped by the pattern's
-     fluidity (fast reshuffles most, slow least), so no runner
-     arrives at the goal without the formation positions to be
-     there. */
+     fluidity (fast reshuffles most, slow least). The panel no
+     longer orders the goal by this directly; it survives as
+     the formation yardstick, read through tkStyleGoalRatio
+     with the strength switched off. */
   function tkGoalRatio(p, scenario, frontCount, pressure) {
     var base = tkStraightRatio(p, scenario, frontCount, pressure);
     if (base == null) return null;
@@ -1484,16 +1512,65 @@
     return base + delta;
   }
 
+  /* The formation-only goal projection (pace.py
+     _formation_goal_ratio): tkGoalRatio read with the runner's
+     strength switched off, so no strength input reaches it --
+     the formation's own view of where this runner finishes
+     under the pattern. */
+  function tkStyleGoalRatio(p, scenario, frontCount, pressure) {
+    var q = {};
+    Object.keys(p).forEach(function (k) { q[k] = p[k]; });
+    q.strength = null;
+    return tkGoalRatio(q, scenario, frontCount, pressure);
+  }
+
+  /* The anchored goal (pace.py _anchored_goal_ratios): the
+     issued probabilities tilted by the formation projection,
+     read back as Plackett-Luce position ratios for one pattern.
+     A runner the formation projects ahead of its
+     strength-implied position is upgraded by
+     exp(-TK_GOAL_STYLE_TILT * gap), one projected behind is
+     downgraded; the rest of the vector enters the
+     Plackett-Luce field untilted, so the ratios stay
+     field-consistent. Only tilted runners get an entry;
+     fewer than two of them returns null, and the goal falls
+     back to the formation projection alone. */
+  function tkAnchoredGoalRatios(detail, profs, frontCount, pressure, scenario) {
+    var probs = tkIssuedProbabilities(detail);
+    var tilted = {}, count = 0;
+    Object.keys(profs).forEach(function (n) {
+      var p = profs[n];
+      if (p.strength == null || probs[n] == null) return;
+      var style = tkStyleGoalRatio(p, scenario, frontCount, pressure);
+      if (style == null) return;
+      tilted[n] = probs[n] * Math.exp(-TK_GOAL_STYLE_TILT * (style - p.strength));
+      count++;
+    });
+    if (count < 2) return null;
+    var field = {};
+    Object.keys(probs).forEach(function (n) {
+      field[n] = tilted[n] != null ? tilted[n] : probs[n];
+    });
+    var ranks = tkPlRanks(field);
+    var out = {};
+    Object.keys(tilted).forEach(function (n) {
+      if (ranks[n] != null) out[n] = ranks[n];
+    });
+    return out;
+  }
+
   function tkModel(detail) {
     var profs = {};
     var names = {};
     (detail.horses || []).forEach(function (h) {
       if (!h || h.scratched) return;
-      profs[Number(h.horseNumber)] = tkProfile(h);
+      var prof = tkProfile(h);
+      prof.number = Number(h.horseNumber);
+      profs[Number(h.horseNumber)] = prof;
       names[Number(h.horseNumber)] = h.name || '';
     });
-    /* Issued strength per runner, consumed only by the goal
-       stage's bounded drift (tkGoalRatio). */
+    /* Issued strength per runner, consumed by the goal stage's
+       anchor (tkAnchoredGoalRatios). */
     var strengths = tkStrengthRatios(detail);
     Object.keys(profs).forEach(function (n) {
       profs[n].strength = strengths[n] != null ? strengths[n] : null;
@@ -1501,6 +1578,15 @@
     var known = Object.keys(profs).map(Number).filter(function (n) { return profs[n].start != null; });
     var front = known.filter(function (n) { return profs[n].start <= TK_FRONT_RATIO; });
     var pressure = known.length ? front.length / known.length : 0;
+    /* The goal is ordered by the anchored ratios: the issued
+       vector tilted by the pattern's formation projection.
+       Runners the anchor does not cover (no issued probability,
+       or no anchor for the pattern) keep the formation
+       projection alone. */
+    var goalRatios = {};
+    ['normal', 'fast', 'slow'].forEach(function (sc) {
+      goalRatios[sc] = tkAnchoredGoalRatios(detail, profs, front.length, pressure, sc);
+    });
     var orders = {};
     ['normal', 'fast', 'slow'].forEach(function (sc) {
       orders[sc] = {
@@ -1508,7 +1594,11 @@
         turn3: tkOrder(profs, function (p) { return p.c3; }),
         turn4: tkOrder(profs, function (p) { return p.c4; }),
         straight: tkOrder(profs, function (p) { return tkStraightRatio(p, sc, front.length, pressure); }),
-        goal: tkOrder(profs, function (p) { return tkGoalRatio(p, sc, front.length, pressure); })
+        goal: tkOrder(profs, function (p) {
+          var anchored = goalRatios[sc];
+          if (anchored && anchored[p.number] != null) return anchored[p.number];
+          return tkStyleGoalRatio(p, sc, front.length, pressure);
+        })
       };
     });
     var styles = {};
