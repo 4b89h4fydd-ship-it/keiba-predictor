@@ -12,7 +12,14 @@ export function narRows(html,source){
     const scratch=/取消|除外|欠場/.test(cells[3]);
     const odds=/^\d+(?:\.\d+)?$/.test(cells[3])?Number(cells[3]):null;
     if(!scratch&&!(odds>0))continue;
-    rows.push({horse_no:no,win_odds:scratch?null:odds,popularity:null,
+    // Place (複勝) odds share the same TanFuku table: cells[4] carries the
+    // lower bound with a trailing dash ("2.4-"), cells[5] the upper bound.
+    const placeLoMatch=/^(\d+(?:\.\d+)?)\s*-$/.exec(cells[4]||'');
+    const placeLo=placeLoMatch?Number(placeLoMatch[1]):null;
+    const placeHi=/^\d+(?:\.\d+)?$/.test(cells[5]||'')?Number(cells[5]):null;
+    const placeOk=!scratch&&placeLo>0&&placeHi>=placeLo;
+    rows.push({horse_no:no,win_odds:scratch?null:odds,
+      place_odds_min:placeOk?placeLo:null,place_odds_max:placeOk?placeHi:null,popularity:null,
       scratched:scratch,horse_status:scratch?'出走取消':'',oddsSource:'NAR公式'});
   }
   // Deterministic market rank from the very same official win odds, with ties.
@@ -23,11 +30,20 @@ export function narRows(html,source){
 export function centralRows(body,source){
   const values=body&&body.data&&body.data.odds&&body.data.odds['1'];
   if(!values||typeof values!=='object')throw Error('central win odds absent');
+  // Place (複勝) odds ride in the very same API response under odds['2']
+  // as [lower, upper] per runner; absent or malformed -> null, never invented.
+  const placeValues=body&&body.data&&body.data.odds&&body.data.odds['2'];
   const known=new Set(source.horses.map(h=>h.horseNumber)),rows=[];
   for(const [key,value] of Object.entries(values)){
     const no=Number(key);if(!known.has(no)||!Array.isArray(value))throw Error('central runner mismatch');
     const odds=/^\d+(?:\.\d+)?$/.test(String(value[0]))?Number(value[0]):null,pop=Number(value[2]);
-    if(odds>0)rows.push({horse_no:no,win_odds:odds,popularity:Number.isInteger(pop)&&pop>0?pop:null,oddsSource:'netkeiba実オッズ'});
+    const pv=placeValues&&typeof placeValues==='object'&&Array.isArray(placeValues[key])?placeValues[key]:null;
+    const placeLo=pv&&/^\d+(?:\.\d+)?$/.test(String(pv[0]))?Number(pv[0]):null;
+    const placeHi=pv&&/^\d+(?:\.\d+)?$/.test(String(pv[1]))?Number(pv[1]):null;
+    const placeOk=placeLo>0&&placeHi>=placeLo;
+    if(odds>0)rows.push({horse_no:no,win_odds:odds,
+      place_odds_min:placeOk?placeLo:null,place_odds_max:placeOk?placeHi:null,
+      popularity:Number.isInteger(pop)&&pop>0?pop:null,oddsSource:'netkeiba実オッズ'});
   }
   return rows;
 }
