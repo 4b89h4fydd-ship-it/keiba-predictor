@@ -1369,6 +1369,27 @@
     var f = TK_GOING_CLOSING_FACTORS_DIRT[detail.condition];
     return typeof f === 'number' ? f : 1.0;
   }
+  /* Style-profile run weights (pace.py PROFILE_*): each past run
+     weighs DECAY ** (runs back from the most recent), times
+     SAME_SURFACE_FACTOR when the run was on today's surface --
+     the emphasis applies only when the runner has at least
+     SAME_SURFACE_MIN_RUNS same-surface runs with corner evidence,
+     otherwise every run counts alike (the staged fallback) --
+     times exp(-|distance gap| / DISTANCE_SCALE_M) when both
+     distances are recorded. The parameter sets are per circuit,
+     designed and measured separately like the engine's lanes
+     (2026-12-05): JRA decay 0.8 / surface x2.0 / scale 500m
+     (stage correlation 0.445 -> 0.467), NAR decay 0.75 /
+     surface x1.0 (no emphasis -- it measured neutral-to-
+     negative on NAR's surface-homogeneous records) / scale
+     350m (0.488 -> 0.537). Overall 0.479 -> 0.523 against the
+     actual passing orders on the 2026-12-02..05 packs,
+     goal/marks consistency preserved. */
+  var TK_PROFILE_WEIGHTS = {
+    jra: { decay: 0.8, surfaceFactor: 2.0, distanceScale: 500 },
+    nar: { decay: 0.75, surfaceFactor: 1.0, distanceScale: 350 }
+  };
+  var TK_PROFILE_SAME_SURFACE_MIN_RUNS = 2;
   var TK_STAGES = ['start', 'turn3', 'turn4', 'straight', 'goal'];
   var TK_SCENARIOS = [
     { key: 'slow', label: 'スロー', sub: '前が残る' },
@@ -1376,36 +1397,71 @@
     { key: 'fast', label: 'ハイ', sub: '先行勢が競り合う' }
   ];
 
-  function tkProfile(horse) {
+  function tkProfile(horse, detail) {
     var runs = (horse.allPastRuns && horse.allPastRuns.length ? horse.allPastRuns : horse.recentRaces) || [];
-    var starts = [], c3s = [], c4s = [], fins = [], clos = [], lead = 0;
+    var entries = [];
     runs.forEach(function (x) {
       if (!x) return;
-      var f = x.fieldSize, fin = x.finish;
+      var f = x.fieldSize;
+      if (!(f > 1)) return;
       /* Corner entries can be null (an aborted race records
          [null, null, null]); the engine's normalize drops
          non-integer entries before indexing, so mirror that here.
          Reading a null as position 0 would place a horse with no
          evidence at the front (2026-11-30 Oi 2R, horse 9). */
       var cp = (x.cornerPositions || []).filter(function (v) { return typeof v === 'number'; });
-      if (!(f > 1)) return;
-      if (cp.length) {
-        starts.push(cp[0] / f);
-        if (cp[0] === 1) lead++;
-        if (cp.length >= 3) c3s.push(cp[2] / f);
-        else if (cp.length === 2) c3s.push(cp[1] / f);
-        c4s.push(cp[cp.length - 1] / f);
-        if (typeof fin === 'number') clos.push(cp[cp.length - 1] / f - fin / f);
-      }
-      if (typeof fin === 'number') fins.push(fin / f);
+      entries.push({ x: x, cp: cp });
     });
-    var mean = function (a) {
-      return a.length ? a.reduce(function (s, v) { return s + v; }, 0) / a.length : null;
+    /* Newest first, as the engine's normalize orders them; runs
+       without a recorded date sort last, in their given order. */
+    entries.sort(function (a, b) {
+      var da = a.x.date || '', db = b.x.date || '';
+      return da < db ? 1 : (da > db ? -1 : 0);
+    });
+    var todaySurface = detail ? detail.surface : null;
+    var todayDistance = detail ? detail.distance : null;
+    var weights = (detail && detail.circuit === '中央')
+      ? TK_PROFILE_WEIGHTS.jra : TK_PROFILE_WEIGHTS.nar;
+    var sameSurface = 0;
+    entries.forEach(function (e) {
+      if (e.cp.length && todaySurface && e.x.surface === todaySurface) sameSurface++;
+    });
+    var surfaceFactor = sameSurface >= TK_PROFILE_SAME_SURFACE_MIN_RUNS
+      ? weights.surfaceFactor : 1.0;
+    function runWeight(e, i) {
+      var w = Math.pow(weights.decay, i);
+      if (surfaceFactor !== 1.0 && todaySurface && e.x.surface === todaySurface)
+        w *= surfaceFactor;
+      if (typeof e.x.distance === 'number' && typeof todayDistance === 'number')
+        w *= Math.exp(-Math.abs(e.x.distance - todayDistance) / weights.distanceScale);
+      return w;
+    }
+    var starts = [], c3s = [], c4s = [], fins = [], clos = [];
+    var leadW = 0, startW = 0, basis = 0;
+    entries.forEach(function (e, i) {
+      var x = e.x, f = x.fieldSize, fin = x.finish, cp = e.cp, w = runWeight(e, i);
+      if (cp.length) {
+        basis++;
+        starts.push([cp[0] / f, w]);
+        if (cp[0] === 1) leadW += w;
+        startW += w;
+        if (cp.length >= 3) c3s.push([cp[2] / f, w]);
+        else if (cp.length === 2) c3s.push([cp[1] / f, w]);
+        c4s.push([cp[cp.length - 1] / f, w]);
+        if (typeof fin === 'number') clos.push([cp[cp.length - 1] / f - fin / f, w]);
+      }
+      if (typeof fin === 'number') fins.push([fin / f, w]);
+    });
+    var wmean = function (a) {
+      if (!a.length) return null;
+      var num = 0, den = 0;
+      a.forEach(function (p) { num += p[0] * p[1]; den += p[1]; });
+      return den > 0 ? num / den : null;
     };
     return {
-      start: mean(starts), c3: mean(c3s), c4: mean(c4s), fin: mean(fins),
-      closing: mean(clos), ledStartRate: starts.length ? lead / starts.length : null,
-      basis: starts.length
+      start: wmean(starts), c3: wmean(c3s), c4: wmean(c4s), fin: wmean(fins),
+      closing: wmean(clos), ledStartRate: startW > 0 ? leadW / startW : null,
+      basis: basis
     };
   }
 
@@ -1468,9 +1524,18 @@
      no entry: no strength is invented for them. */
   function tkIssuedProbabilities(detail) {
     var diag = ((detail.unifiedForecast || {}).diagnosis) || [];
+    /* Scratched runners keep a diagnosis row but are not in the
+       field: the engine's strength_ratios is keyed by the active
+       runners only, so a scratched probability must not dilute
+       the Plackett-Luce field here either. */
+    var scratched = {};
+    (detail.horses || []).forEach(function (h) {
+      if (h && h.scratched) scratched[Number(h.horseNumber)] = true;
+    });
     var probs = {};
     diag.forEach(function (d) {
-      if (d && typeof d.winProbability === 'number' && d.winProbability >= 0)
+      if (d && typeof d.winProbability === 'number' && d.winProbability >= 0
+          && !scratched[Number(d.horseNumber)])
         probs[Number(d.horseNumber)] = d.winProbability;
     });
     return probs;
@@ -1581,7 +1646,7 @@
     var names = {};
     (detail.horses || []).forEach(function (h) {
       if (!h || h.scratched) return;
-      var prof = tkProfile(h);
+      var prof = tkProfile(h, detail);
       prof.number = Number(h.horseNumber);
       profs[Number(h.horseNumber)] = prof;
       names[Number(h.horseNumber)] = h.name || '';
