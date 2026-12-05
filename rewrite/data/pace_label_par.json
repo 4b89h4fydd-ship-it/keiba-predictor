@@ -71,6 +71,61 @@
    "median": -1.6,
    "spread": 2.0841,
    "n": 37
+  },
+  "芝|1200": {
+   "median": -1.2,
+   "spread": 1.1861,
+   "n": 544
+  },
+  "芝|1400": {
+   "median": -0.3,
+   "spread": 1.4919,
+   "n": 318
+  },
+  "芝|1500": {
+   "median": -0.1,
+   "spread": 1.2849,
+   "n": 37
+  },
+  "芝|1600": {
+   "median": 0.48,
+   "spread": 1.5197,
+   "n": 586
+  },
+  "芝|1700": {
+   "median": -0.1818,
+   "spread": 1.3074,
+   "n": 23
+  },
+  "芝|1800": {
+   "median": 0.85,
+   "spread": 1.5197,
+   "n": 573
+  },
+  "芝|2000": {
+   "median": 0.725,
+   "spread": 1.6467,
+   "n": 656
+  },
+  "芝|2200": {
+   "median": 0.8031,
+   "spread": 1.7652,
+   "n": 130
+  },
+  "芝|2400": {
+   "median": 1.55,
+   "spread": 1.6062,
+   "n": 127
+  },
+  "芝|2500": {
+   "median": 0.6842,
+   "spread": 2.4151,
+   "n": 22
+  },
+  "芝|2600": {
+   "median": 0.495,
+   "spread": 1.6902,
+   "n": 74
   }
  },
  "conditionShifts": {
@@ -82,7 +137,13 @@
    "ダート|1600": -0.28
   },
   "surfaces": {
-   "ダート": -0.28
+   "ダート": -0.28,
+   "芝": 0.0
   }
+ },
+ "turfExtension": {
+  "date": "2026-12-05",
+  "note": "Turf (芝) coverage added under the unchanged pace-label-v2 definition (same statistic, same robust par method, same design period end 2026-11-17), estimated from the full results archive because the snapshot corpus behind the dirt table held no labelled turf races. Dirt entries and dirt condition shifts are byte-identical to the previous table. Turf condition shifts are set to 0.0: the results archive carries no going (condition) field for JRA races, so a turf shift cannot be estimated; with the shift at 0.0, archive-derived and pack-derived turf labels use the identical computation.",
+  "designRacesTurf": 3090
  }
 }
