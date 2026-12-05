@@ -175,6 +175,16 @@ def parse_race_page(html: str) -> dict | None:
                 pending_mark = ""
         if len(values) < 3:
             continue
+        # The page renders each past run as a full cell plus a
+        # header-only fragment cell (venue/distance/going, no index).
+        # Drop the fragment when it duplicates the run before it.
+        deduped: list[dict] = []
+        for entry in history:
+            if ("sp" not in entry and deduped
+                    and all(entry.get(k) == deduped[-1].get(k)
+                            for k in ("venue", "distance", "going"))):
+                continue
+            deduped.append(entry)
         horses.append({
             "no": int(cells[0]),
             "name": name,
@@ -184,7 +194,7 @@ def parse_race_page(html: str) -> dict | None:
             "spAvg": values[1][1],
             "spMaxMark": values[2][0],
             "spMax": values[2][1],
-            "history": history,
+            "history": deduped,
         })
     if not horses:
         return None
