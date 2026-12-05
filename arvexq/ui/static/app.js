@@ -24,14 +24,14 @@
    scripts/arvexq_build_jushoshiki.py from the same packs).
    Each list shows the races plus, under each race, the runners
    the published plan itself carries.  On the WIN5 list those are
-   the main-line plan's picks in the plan's own order, then any
-   runner the high-payout plan adds for the race, flagged as a
-   high-payout-only pick and dimmed, so a horse the main-line
-   plan leaves out never reads as a main-line pick (2026-12-05,
-   user order: the list used to merge the race's "honsen" top
-   runner with the curated "selected" runners and could show
-   horses the plan does not buy).  A WIN5 file without plans
-   falls back to that older forecast-based merge.  The triple
+   the main-line plan's picks in the plan's own order, and nothing
+   else (2026-12-05, user order: the list used to merge the race's
+   "honsen" top runner with the curated "selected" runners and
+   could show horses the plan does not buy; the high-payout plan
+   is no longer displayed anywhere either — showing two versions
+   confused readers, so the display is the main-line plan only).
+   A WIN5 file without plans falls back to that older
+   forecast-based merge.  The triple
    list groups the main-line plan's pairs by axis horse (the
    file's "selected" pairs are that plan's pairs; when the file
    carries "plans" the list reads the plan itself).  On the
@@ -227,10 +227,8 @@
      are fixed by the data files (built from the published JRA /
      NAR designations); the client never guesses them.  Under each
      race the WIN5 list shows the published plan's own picks: the
-     main-line plan's picks in the plan's order, then any runner
-     only the high-payout plan buys, flagged and dimmed as a
-     high-payout-only pick (2026-12-05, user order — see
-     win5PlanRunners).  A WIN5 file without plans falls back to
+     main-line plan's picks in the plan's order, and nothing else
+     (2026-12-05, user order — see win5PlanRunners).  A WIN5 file without plans falls back to
      the forecast's own runners: the data file's "selected"
      runners (horses the review judged able to win although their
      win probability is low, each with its reason) merged with
@@ -388,35 +386,30 @@
 
   /* The runners listed under one WIN5 race when the file
      carries the published plans: the main-line plan's picks for
-     the race, in the plan's own order, then any runner the
-     high-payout plan adds for the same race, flagged highOnly
-     so the list can label and dim it as a high-payout-only pick.
-     (2026-12-05, user order: the list used to show the
-     forecast-based merge above, so it could present horses the
-     published plan does not buy as if they were the picks —
-     阪神11R listed 13・15・1 although the main-line plan buys
-     13 alone and 15・1・14 belong to the high-payout plan.)
-     Returns null when the file carries no usable plan, so the
-     caller falls back to win5Runners. */
+     the race, in the plan's own order — and only those.  The
+     high-payout plan is not shown (2026-12-05, user order
+     "分けんでええよ、ようわからん": it drops each leg's solid
+     horse, so on a one-horse leg it becomes a wholly different
+     set and the two lists read as unrelated).  Earlier the same
+     day the list had shown the forecast-based merge (win5Runners),
+     so it could present horses the published plan does not buy
+     as if they were the picks — 阪神11R listed 13・15・1 although
+     the main-line plan buys 13 alone.  Returns null when the
+     file carries no usable plan, so the caller falls back to
+     win5Runners. */
   function win5PlanRunners(race, body) {
     var plans = body && body.plans ? body.plans : null;
     var honsen = plans && plans.honsen && Array.isArray(plans.honsen.legs) ? plans.honsen
       : (body && body.plan && Array.isArray(body.plan.legs) ? body.plan : null);
     if (!honsen) return null;
-    var high = plans && plans.highPayout && Array.isArray(plans.highPayout.legs)
-      ? plans.highPayout : null;
-    function legOf(p) {
-      if (!p) return null;
-      for (var i = 0; i < p.legs.length; i++) {
-        if (String(p.legs[i].raceId) === String(race.raceId)) return p.legs[i];
-      }
-      return null;
+    var hLeg = null;
+    for (var i = 0; i < honsen.legs.length; i++) {
+      if (String(honsen.legs[i].raceId) === String(race.raceId)) { hLeg = honsen.legs[i]; break; }
     }
-    var hLeg = legOf(honsen);
     if (!hLeg) return null;
     var rows = [];
     var seen = {};
-    function add(pk, highOnly) {
+    (Array.isArray(hLeg.picks) ? hLeg.picks : []).forEach(function (pk) {
       if (!pk || pk.number == null) return;
       var key = String(pk.number);
       if (seen[key]) return;
@@ -426,15 +419,9 @@
         name: String(pk.name || ''),
         mark: pk.mark ? String(pk.mark) : '',
         winProbability: typeof pk.winProbability === 'number' ? pk.winProbability : null,
-        reason: pk.reason ? String(pk.reason) : null,
-        highOnly: highOnly
+        reason: pk.reason ? String(pk.reason) : null
       });
-    }
-    (Array.isArray(hLeg.picks) ? hLeg.picks : []).forEach(function (pk) { add(pk, false); });
-    var gLeg = legOf(high);
-    if (gLeg && Array.isArray(gLeg.picks)) {
-      gLeg.picks.forEach(function (pk) { add(pk, true); });
-    }
+    });
     return rows;
   }
 
@@ -455,11 +442,9 @@
         var rows = win5PlanRunners(race, body) || win5Runners(race);
         rows.forEach(function (r) {
           var pct = formatProb(r.winProbability);
-          var suffix = (pct ? ' ' + pct : '') + (r.highOnly ? '（高配当版のみ）' : '');
-          var box = jushoshikiSelBox(
-            jushoshikiRunnerMain(r.number, r.name, r.mark, suffix), r.reason);
-          if (r.highOnly) box.className += ' jushoshiki-sel-high';
-          li.appendChild(box);
+          li.appendChild(jushoshikiSelBox(
+            jushoshikiRunnerMain(r.number, r.name, r.mark,
+              pct ? ' ' + pct : ''), r.reason));
         });
         list.appendChild(li);
       });
@@ -987,16 +972,19 @@
 
   function pct1(x) { return (Math.round(x * 1000) / 10).toFixed(1) + '%'; }
 
-  /* WIN5 bets: the published plans themselves — the win5 file's
-     "plan" (本線版) and, when present, "plans.highPayout" (高配当版),
-     built by scripts/arvexq_build_jushoshiki.py from the candidate
+  /* WIN5 bets: the published plan itself — the win5 file's
+     "plan" (the main-line plan), built by
+     scripts/arvexq_build_jushoshiki.py from the candidate
      pools (2026-12-04: on the normalised market probabilities),
-     exactly what the X post carries.  The app builds no plan of its
-     own here (2026-12-03, user order: the screen used to rebuild
-     the plan with live market figures folded in, so it could
-     disagree with the X post).  The screen is the bets only, in
-     the form the user specified the same day: per leg a WIN number
-     and the race name, the picked numbers dotted on one line, then
+     exactly what the X post carries.  The high-payout plan in
+     "plans.highPayout" is not displayed (2026-12-05, user order:
+     two versions on screen confused readers — see
+     win5PlanRunners).  The app builds no plan of its own here
+     (2026-12-03, user order: the screen used to rebuild the plan
+     with live market figures folded in, so it could disagree
+     with the X post).  The screen is the bets only, in the form
+     the user specified the same day: per leg a WIN number and
+     the race name, the picked numbers dotted on one line, then
      each number with the reason it was picked (the reasons are
      written into the plan by the builder, from the published
      figures only). */
@@ -1034,9 +1022,7 @@
         box.appendChild(el('p', 'bets-sum',
           '合計 ' + p.points + '点（' + (p.points * unit).toLocaleString('ja-JP') + '円）'));
       }
-      var two = body.plans && body.plans.highPayout && Array.isArray(body.plans.highPayout.legs);
-      renderPlan(plan, two ? '本線版' : null);
-      if (two) renderPlan(body.plans.highPayout, '高配当版');
+      renderPlan(plan, null);
       app.appendChild(box);
     }).catch(function () {
       betShell('#/win5', '← WIN5', 'WIN5　買い目');
@@ -1088,16 +1074,11 @@
       }
       var plans = body && body.plans ? body.plans : null;
       if (plans && plans.honsen && Array.isArray(plans.honsen.legs)) {
+        /* The main-line plan only (2026-12-05, user order: the
+           high-payout plan is not displayed — see renderWin5Bets). */
         var unit = Number(plans.honsen.unitYen) || 100;
-        var two = plans.highPayout && Array.isArray(plans.highPayout.legs);
-        var pts = renderLegs(plans.honsen.legs.map(function (leg) { return leg.pairs || []; }),
-          two ? '本線版' : null);
+        var pts = renderLegs(plans.honsen.legs.map(function (leg) { return leg.pairs || []; }), null);
         box.appendChild(el('p', 'bets-sum', '合計 ' + pts + '点（' + (pts * unit).toLocaleString('ja-JP') + '円）'));
-        if (two) {
-          var unit2 = Number(plans.highPayout.unitYen) || unit;
-          var pts2 = renderLegs(plans.highPayout.legs.map(function (leg) { return leg.pairs || []; }), '高配当版');
-          box.appendChild(el('p', 'bets-sum', '合計 ' + pts2 + '点（' + (pts2 * unit2).toLocaleString('ja-JP') + '円）'));
-        }
       } else {
         var points = renderLegs(races.map(function (race) {
           return Array.isArray(race.selected) ? race.selected : [];
