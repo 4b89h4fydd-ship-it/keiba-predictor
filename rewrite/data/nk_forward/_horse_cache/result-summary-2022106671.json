@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106671",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北広島市制30周年記(C3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2六",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2五 六",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2025/09/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ティータイムレディー(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "5",
+    "prize": 18.0
+   },
+   {
+    "date": "2025/04/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2024/10/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "3",
+    "prize": 100.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/10/07",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/04/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

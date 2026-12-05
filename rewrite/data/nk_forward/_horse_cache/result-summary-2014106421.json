@@ -1,0 +1,52 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014106421",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2017/08/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2017/08/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JAびらとりニシパの(C4)",
+    "finish": "2",
+    "prize": 4.0
+   },
+   {
+    "date": "2017/07/16",
+    "venue": "3中京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/20",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2017/08/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/08/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

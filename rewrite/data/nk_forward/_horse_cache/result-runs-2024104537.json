@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024104537",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-08",
+   "track": "佐賀",
+   "raceNumber": 6,
+   "raceId": "202655110806",
+   "title": "JRA認定カペラ賞(重賞)",
+   "surface": "ダート",
+   "distance": 1750,
+   "timeSeconds": 119.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-12",
+   "track": "佐賀",
+   "raceNumber": 5,
+   "raceId": "202655101205",
+   "title": "JRA重賞級認定ネク(重賞)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 91.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-20",
+   "track": "佐賀",
+   "raceNumber": 1,
+   "raceId": "202655092001",
+   "title": "デネブ特別(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-24",
+   "track": "佐賀",
+   "raceNumber": 1,
+   "raceId": "202655052401",
+   "title": "スーパーホープフルデ(2歳)",
+   "surface": "ダート",
+   "distance": 900,
+   "timeSeconds": 55.2,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

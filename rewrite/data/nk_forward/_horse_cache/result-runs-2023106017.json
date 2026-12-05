@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023106017",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-21",
+   "track": "高知",
+   "raceNumber": 2,
+   "raceId": "202654112102",
+   "title": "C3ー12",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 95.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-08",
+   "track": "高知",
+   "raceNumber": 5,
+   "raceId": "202654110805",
+   "title": "C3ー16",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 85.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-25",
+   "track": "高知",
+   "raceNumber": 1,
+   "raceId": "202654102501",
+   "title": "C3ー18",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-16",
+   "track": "中京",
+   "raceNumber": 5,
+   "raceId": "202607020805",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 86.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-17",
+   "track": "京都",
+   "raceNumber": 2,
+   "raceId": "202608030802",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 86.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-11",
+   "track": "名古屋",
+   "raceNumber": 10,
+   "raceId": "202648031110",
+   "title": "名古屋CCオレンジ賞(3歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": null,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-12",
+   "track": "京都",
+   "raceNumber": 2,
+   "raceId": "202608010502",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 118.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-12-27",
+   "track": "阪神",
+   "raceNumber": 6,
+   "raceId": "202509050706",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 117.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

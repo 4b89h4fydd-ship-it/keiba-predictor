@@ -1,0 +1,248 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009100583",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2016/10/29",
+    "venue": "3新潟5",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2016/10/02",
+    "venue": "4阪神8",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "5",
+    "prize": 75.0
+   },
+   {
+    "date": "2016/09/03",
+    "venue": "2小倉11",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "3",
+    "prize": 190.0
+   },
+   {
+    "date": "2016/08/07",
+    "venue": "2小倉4",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "3",
+    "prize": 190.0
+   },
+   {
+    "date": "2016/02/27",
+    "venue": "1阪神1",
+    "circuit": "JRA",
+    "race_name": "丹波特別(1000万下)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/31",
+    "venue": "2京都2",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/06",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1000万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/07",
+    "venue": "5京都1",
+    "circuit": "JRA",
+    "race_name": "近江特別(1000万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/06/27",
+    "venue": "3阪神7",
+    "circuit": "JRA",
+    "race_name": "京橋特別(1000万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/24",
+    "venue": "1京都8",
+    "circuit": "JRA",
+    "race_name": "花見小路特別(1000万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/05",
+    "venue": "1京都2",
+    "circuit": "JRA",
+    "race_name": "北大路特別(1000万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/13",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1000万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/19",
+    "venue": "2函館5",
+    "circuit": "JRA",
+    "race_name": "松前特別(1000万下)",
+    "finish": "5",
+    "prize": 147.0
+   },
+   {
+    "date": "2014/06/29",
+    "venue": "1函館6",
+    "circuit": "JRA",
+    "race_name": "洞爺湖特別(1000万下)",
+    "finish": "5",
+    "prize": 147.0
+   },
+   {
+    "date": "2014/06/14",
+    "venue": "1函館1",
+    "circuit": "JRA",
+    "race_name": "HTB杯(1000万下)",
+    "finish": "3",
+    "prize": 374.3
+   },
+   {
+    "date": "2014/05/18",
+    "venue": "1新潟6",
+    "circuit": "JRA",
+    "race_name": "赤倉特別(1000万下)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/22",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "須磨特別(1000万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/22",
+    "venue": "1小倉5",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "1",
+    "prize": 670.0
+   },
+   {
+    "date": "2014/02/08",
+    "venue": "1小倉1",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "3",
+    "prize": 170.0
+   },
+   {
+    "date": "2013/12/15",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "5",
+    "prize": 72.0
+   },
+   {
+    "date": "2013/12/07",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "2",
+    "prize": 290.0
+   },
+   {
+    "date": "2013/10/19",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "2",
+    "prize": 270.0
+   },
+   {
+    "date": "2013/10/05",
+    "venue": "3新潟1",
+    "circuit": "JRA",
+    "race_name": "菅名岳特別(500万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/11/10",
+    "venue": "3福島3",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/10/28",
+    "venue": "4新潟6",
+    "circuit": "JRA",
+    "race_name": "雨飾山特別(500万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/04/21",
+    "venue": "3京都1",
+    "circuit": "JRA",
+    "race_name": "ムーニーバレーRC賞(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/03/31",
+    "venue": "3中山3",
+    "circuit": "JRA",
+    "race_name": "山吹賞(500万下)",
+    "finish": "5",
+    "prize": 95.0
+   },
+   {
+    "date": "2012/03/18",
+    "venue": "1阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "1",
+    "prize": 600.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/10/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/02/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2012/03/18",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

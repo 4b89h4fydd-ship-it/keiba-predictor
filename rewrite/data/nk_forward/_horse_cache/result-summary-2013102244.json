@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013102244",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2016/05/15",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 165.0
+   },
+   {
+    "date": "2016/04/23",
+    "venue": "2東京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/02/27",
+    "venue": "2中山1",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/26",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/29",
+    "venue": "5東京9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2015/11/01",
+    "venue": "4東京9",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/05/15",
+  "graded": [],
+  "win_races": []
+ }
+}

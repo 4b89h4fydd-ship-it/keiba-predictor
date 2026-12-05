@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019104994",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2021/08/21",
+    "venue": "4小倉3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/07",
+    "venue": "3新潟5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/08/21",
+  "graded": [],
+  "win_races": []
+ }
+}

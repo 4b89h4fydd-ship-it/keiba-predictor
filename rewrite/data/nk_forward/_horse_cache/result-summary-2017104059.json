@@ -1,0 +1,160 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017104059",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2021/11/13",
+    "venue": "2福島3",
+    "circuit": "JRA",
+    "race_name": "会津特別(2勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/22",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "手稲山特別(2勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/31",
+    "venue": "1函館9",
+    "circuit": "JRA",
+    "race_name": "美利河特別(2勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/27",
+    "venue": "1札幌6",
+    "circuit": "JRA",
+    "race_name": "HBC賞(2勝クラス)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/12",
+    "venue": "1札幌1",
+    "circuit": "JRA",
+    "race_name": "大倉山特別(2勝クラス)",
+    "finish": "2",
+    "prize": 609.8
+   },
+   {
+    "date": "2021/01/16",
+    "venue": "1小倉1",
+    "circuit": "JRA",
+    "race_name": "小郡特別(2勝クラス)",
+    "finish": "2",
+    "prize": 611.6
+   },
+   {
+    "date": "2020/09/27",
+    "venue": "2中京7",
+    "circuit": "JRA",
+    "race_name": "知立特別(2勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/06",
+    "venue": "2札幌8",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 760.0
+   },
+   {
+    "date": "2020/07/25",
+    "venue": "1札幌1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/20",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "2",
+    "prize": 300.0
+   },
+   {
+    "date": "2020/06/14",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "3",
+    "prize": 190.0
+   },
+   {
+    "date": "2020/05/02",
+    "venue": "1福島7",
+    "circuit": "JRA",
+    "race_name": "しゃくなげ賞(1勝クラス)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/15",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "アネモネS(L)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/15",
+    "venue": "1東京5",
+    "circuit": "JRA",
+    "race_name": "デイリー杯クイーンC(GIII)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/11",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "朱竹賞(1勝クラス)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/30",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2019/06/08",
+    "venue": "3東京3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/11/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/09/06",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/06/30",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

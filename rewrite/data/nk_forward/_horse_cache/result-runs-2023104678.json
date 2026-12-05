@@ -1,0 +1,91 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023104678",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-10-25",
+   "track": "新潟",
+   "raceNumber": 9,
+   "raceId": "202604040409",
+   "title": "柏崎特別(1勝クラス)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 97.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-27",
+   "track": "阪神",
+   "raceNumber": 8,
+   "raceId": "202609040908",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 107.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-16",
+   "track": "札幌",
+   "raceNumber": 3,
+   "raceId": "202601010803",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 107.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-18",
+   "track": "函館",
+   "raceNumber": 9,
+   "raceId": "202602011109",
+   "title": "湯浜特別(1勝クラス)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 107.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-26",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202605020211",
+   "title": "サンスポ賞フローラS(GII)",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 120.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-28",
+   "track": "中山",
+   "raceNumber": 9,
+   "raceId": "202606020109",
+   "title": "水仙賞(1勝クラス)",
+   "surface": "芝",
+   "distance": 2200,
+   "timeSeconds": 135.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-05",
+   "track": "京都",
+   "raceNumber": 5,
+   "raceId": "202508030205",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 108.8,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

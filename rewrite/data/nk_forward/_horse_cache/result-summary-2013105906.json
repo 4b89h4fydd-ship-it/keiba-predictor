@@ -1,0 +1,117 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105906",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2016/09/18",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "関西TVローズS(GII)",
+    "finish": "1",
+    "prize": 5309.2
+   },
+   {
+    "date": "2016/05/22",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "優駿牝馬(GI)",
+    "finish": "1",
+    "prize": 12679.6
+   },
+   {
+    "date": "2016/04/10",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "2",
+    "prize": 4464.2
+   },
+   {
+    "date": "2016/03/05",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "チューリップ賞(GIII)",
+    "finish": "1",
+    "prize": 3558.8
+   },
+   {
+    "date": "2016/01/17",
+    "venue": "1京都6",
+    "circuit": "JRA",
+    "race_name": "紅梅S(OP)",
+    "finish": "1",
+    "prize": 1930.8
+   },
+   {
+    "date": "2015/10/10",
+    "venue": "4京都1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/09/18",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "関西TVローズS",
+    "grade": "G2",
+    "prize": 5309.2,
+    "date": "2016/09/18",
+    "race_name": "関西TVローズS(GII)"
+   },
+   {
+    "finish": 1,
+    "name": "優駿牝馬",
+    "grade": "G1",
+    "prize": 12679.6,
+    "date": "2016/05/22",
+    "race_name": "優駿牝馬(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "桜花賞",
+    "grade": "G1",
+    "prize": 4464.2,
+    "date": "2016/04/10",
+    "race_name": "桜花賞(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "チューリップ賞",
+    "grade": "G3",
+    "prize": 3558.8,
+    "date": "2016/03/05",
+    "race_name": "チューリップ賞(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2016/09/18",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/05/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/03/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/01/17",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2015/10/10",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

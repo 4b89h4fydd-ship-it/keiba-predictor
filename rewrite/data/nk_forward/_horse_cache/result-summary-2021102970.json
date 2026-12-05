@@ -1,0 +1,212 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021102970",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北の未来を解き放て。(A4)",
+    "finish": "2",
+    "prize": 22.4
+   },
+   {
+    "date": "2026/10/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "カエデ特別(A4)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/10/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ススキ特別(A3)",
+    "finish": "2",
+    "prize": 25.2
+   },
+   {
+    "date": "2026/09/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サートゥルナーリア・(B3)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/09/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "風かおる優駿桜国しん(B3)",
+    "finish": "2",
+    "prize": 18.2
+   },
+   {
+    "date": "2026/08/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "一般社団法人東京馬主(B3)",
+    "finish": "2",
+    "prize": 18.2
+   },
+   {
+    "date": "2026/06/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アドマイヤマーズ・プ(B3)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/05/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(B3)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2026/05/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "平取町すずらん鑑賞会(B3)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2026/04/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(C3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(C3)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "しべつ牛乳特別(C3)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2 選抜牝馬",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2五 六七(C2六)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2024/10/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "夢と誇りあるふるさと(3歳)",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2024/08/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインサマー特別(3歳)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2024/07/21",
+    "venue": "2福島8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/13",
+    "venue": "3中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/17",
+    "venue": "1中京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/03",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 55.0
+   },
+   {
+    "date": "2024/02/11",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "4",
+    "prize": 93.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 7,
+  "ovs_wins": 0,
+  "last_date": "2026/11/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/09/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/11/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/10/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

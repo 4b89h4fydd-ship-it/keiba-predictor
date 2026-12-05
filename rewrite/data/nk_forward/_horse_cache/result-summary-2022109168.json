@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022109168",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2024/07/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "九州産スーパーホープ(2歳)",
+    "finish": "3",
+    "prize": 46.8
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/07/14",
+  "graded": [],
+  "win_races": []
+ }
+}

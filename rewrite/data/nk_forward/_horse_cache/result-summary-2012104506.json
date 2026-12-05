@@ -1,0 +1,52 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012104506",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2015/07/11",
+    "venue": "2函館1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "3",
+    "prize": 190.0
+   },
+   {
+    "date": "2015/06/20",
+    "venue": "1函館1",
+    "circuit": "JRA",
+    "race_name": "遊楽部特別(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/06",
+    "venue": "2札幌5",
+    "circuit": "JRA",
+    "race_name": "札幌2歳S(GIII)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/06",
+    "venue": "2函館2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2015/07/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/07/06",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

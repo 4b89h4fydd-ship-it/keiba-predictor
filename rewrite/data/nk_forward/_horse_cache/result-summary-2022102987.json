@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102987",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "大福山特別(A2B1)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "鶴ヶ城S(3勝クラス)",
+    "finish": "5",
+    "prize": 187.0
+   },
+   {
+    "date": "2026/04/18",
+    "venue": "3中山7",
+    "circuit": "JRA",
+    "race_name": "下総S(3勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/04",
+    "venue": "1中山1",
+    "circuit": "JRA",
+    "race_name": "招福S(3勝クラス)",
+    "finish": "3",
+    "prize": 473.3
+   },
+   {
+    "date": "2025/06/22",
+    "venue": "1函館4",
+    "circuit": "JRA",
+    "race_name": "檜山特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1581.5
+   },
+   {
+    "date": "2025/05/03",
+    "venue": "1新潟1",
+    "circuit": "JRA",
+    "race_name": "わらび賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1143.6
+   },
+   {
+    "date": "2024/11/23",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "カトレアS(OP)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/14",
+    "venue": "4中山3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/05/03",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/09/14",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

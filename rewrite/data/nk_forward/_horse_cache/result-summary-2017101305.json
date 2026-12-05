@@ -1,0 +1,188 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017101305",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/07/30",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/07",
+    "venue": "1新潟1",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/29",
+    "venue": "1小倉5",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/18",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/26",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "初空月賞(C1)",
+    "finish": "1",
+    "prize": 32.0
+   },
+   {
+    "date": "2021/01/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "寒茜賞(C1)",
+    "finish": "1",
+    "prize": 32.0
+   },
+   {
+    "date": "2020/12/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "クリスマスキャロル賞(C1)",
+    "finish": "3",
+    "prize": 5.1
+   },
+   {
+    "date": "2020/12/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー8組",
+    "finish": "2",
+    "prize": 9.6
+   },
+   {
+    "date": "2020/11/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ほとめきナイター最終(C2)",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2020/11/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ほとめきナイター最終(C2)",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2020/10/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー6組",
+    "finish": "3",
+    "prize": 4.8
+   },
+   {
+    "date": "2020/10/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ほとめきナイター最終(C2)",
+    "finish": "4",
+    "prize": 2.4
+   },
+   {
+    "date": "2020/09/06",
+    "venue": "2札幌8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/30",
+    "venue": "3新潟6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 51.0
+   },
+   {
+    "date": "2020/08/16",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 51.0
+   },
+   {
+    "date": "2020/08/08",
+    "venue": "2新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2020/05/24",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/15",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/13",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/07/30",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/01/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/01/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/11/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

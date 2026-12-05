@@ -1,0 +1,72 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104242",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/10/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走ウィナ(OP)(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "浦河町ふるさと納税大(OP)(2歳)",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2025/08/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フルールカップ〔H3(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/06/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "推しウマ探せ!おひさ(2歳)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2025/06/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "3",
+    "prize": 52.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2025/10/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/07/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

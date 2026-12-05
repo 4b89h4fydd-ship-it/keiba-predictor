@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024101306",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "1",
+    "prize": 95.0
+   },
+   {
+    "date": "2026/11/15",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "南部駒賞(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/18",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ネクストスター盛岡(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/04",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "若駒賞(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/06",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ビギナーズC(重賞)",
+    "finish": "4",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/07/27",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "1",
+    "prize": 85.0
+   },
+   {
+    "date": "2026/07/13",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "2",
+    "prize": 29.8
+   },
+   {
+    "date": "2026/06/14",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

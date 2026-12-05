@@ -1,0 +1,189 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2008104913",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2013/06/30",
+    "venue": "1函館6",
+    "circuit": "JRA",
+    "race_name": "登別特別(1000万下)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/11/04",
+    "venue": "5京都2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1000万下",
+    "finish": "4",
+    "prize": 150.0
+   },
+   {
+    "date": "2012/10/20",
+    "venue": "4京都6",
+    "circuit": "JRA",
+    "race_name": "壬生特別(1000万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/08/25",
+    "venue": "2札幌3",
+    "circuit": "JRA",
+    "race_name": "HBC賞(1000万下)",
+    "finish": "4",
+    "prize": 210.0
+   },
+   {
+    "date": "2012/07/15",
+    "venue": "2函館6",
+    "circuit": "JRA",
+    "race_name": "立待岬特別(1000万下)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/06/23",
+    "venue": "1函館5",
+    "circuit": "JRA",
+    "race_name": "STV杯(1000万下)",
+    "finish": "4",
+    "prize": 210.0
+   },
+   {
+    "date": "2012/06/10",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "UHB杯(1000万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/05/12",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "彦根S(1600万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/03/10",
+    "venue": "1阪神5",
+    "circuit": "JRA",
+    "race_name": "うずしおS(1600万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/02/25",
+    "venue": "2中山1",
+    "circuit": "JRA",
+    "race_name": "アクアマリンS(1600万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/02/04",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "斑鳩S(1600万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/09/03",
+    "venue": "4小倉11",
+    "circuit": "JRA",
+    "race_name": "北九州短距離S(1600万下)",
+    "finish": "2",
+    "prize": 716.0
+   },
+   {
+    "date": "2011/08/20",
+    "venue": "4新潟3",
+    "circuit": "JRA",
+    "race_name": "長岡S(1600万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/07/23",
+    "venue": "4京都7",
+    "circuit": "JRA",
+    "race_name": "彦根S(1600万下)",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2011/05/14",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "葵S(OP)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/04/10",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/03/21",
+    "venue": "1阪神5",
+    "circuit": "JRA",
+    "race_name": "フィリーズレビュー(GII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/08/08",
+    "venue": "2函館8",
+    "circuit": "JRA",
+    "race_name": "函館2歳S(GIII)",
+    "finish": "2",
+    "prize": 1313.0
+   },
+   {
+    "date": "2010/07/24",
+    "venue": "2函館3",
+    "circuit": "JRA",
+    "race_name": "ラベンダー賞(OP)",
+    "finish": "2",
+    "prize": 646.4
+   },
+   {
+    "date": "2010/06/19",
+    "venue": "3阪神1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2013/06/30",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "函館2歳S",
+    "grade": "G3",
+    "prize": 1313.0,
+    "date": "2010/08/08",
+    "race_name": "函館2歳S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2010/06/19",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

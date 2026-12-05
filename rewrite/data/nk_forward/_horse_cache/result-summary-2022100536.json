@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2022100536",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-06",
  "value": {
   "races": [
+   {
+    "date": "2026/12/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "しながわ水族館35周(C2四)",
+    "finish": "2",
+    "prize": 68.0
+   },
    {
     "date": "2026/10/29",
     "venue": "大井",
@@ -72,7 +80,7 @@
   "jra_wins": 0,
   "nar_wins": 2,
   "ovs_wins": 0,
-  "last_date": "2026/10/29",
+  "last_date": "2026/12/04",
   "graded": [],
   "win_races": [
    {

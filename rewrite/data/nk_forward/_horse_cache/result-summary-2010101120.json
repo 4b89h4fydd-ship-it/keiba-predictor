@@ -1,0 +1,111 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010101120",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2014/10/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "優駿浪漫街道日高本線",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "赤岩青厳峡賞",
+    "finish": "5",
+    "prize": 0.8
+   },
+   {
+    "date": "2014/07/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "4",
+    "prize": 1.6
+   },
+   {
+    "date": "2014/07/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー8",
+    "finish": "3",
+    "prize": 2.4
+   },
+   {
+    "date": "2014/07/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー8",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー6",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "C4 ー5",
+    "finish": "3",
+    "prize": 2.4
+   },
+   {
+    "date": "2013/11/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/01",
+    "venue": "2新潟12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2014/10/23",
+  "graded": [],
+  "win_races": []
+ }
+}

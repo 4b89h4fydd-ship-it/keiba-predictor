@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019102881",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/07/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/01",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "あじめ峡特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/30",
+    "venue": "2阪神11",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/20",
+    "venue": "1阪神12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/07/28",
+  "graded": [],
+  "win_races": []
+ }
+}

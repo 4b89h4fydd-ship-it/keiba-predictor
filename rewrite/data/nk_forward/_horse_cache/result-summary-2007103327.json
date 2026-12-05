@@ -1,0 +1,220 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2007103327",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2012/08/25",
+    "venue": "2札幌3",
+    "circuit": "JRA",
+    "race_name": "HBC賞(1000万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/15",
+    "venue": "2函館6",
+    "circuit": "JRA",
+    "race_name": "立待岬特別(1000万下)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/08",
+    "venue": "2函館4",
+    "circuit": "JRA",
+    "race_name": "道新スポーツ杯(1000万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/03/04",
+    "venue": "1中京2",
+    "circuit": "JRA",
+    "race_name": "パノラマビューC(1000万下)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/12/10",
+    "venue": "5小倉5",
+    "circuit": "JRA",
+    "race_name": "耶馬渓特別(1000万下)",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/10/15",
+    "venue": "5新潟1",
+    "circuit": "JRA",
+    "race_name": "雷光特別(1000万下)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/08/27",
+    "venue": "4小倉9",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 740.0
+   },
+   {
+    "date": "2011/07/31",
+    "venue": "3新潟6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "5",
+    "prize": 74.0
+   },
+   {
+    "date": "2011/05/15",
+    "venue": "1新潟8",
+    "circuit": "JRA",
+    "race_name": "邁進特別(1000万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/03/26",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "吉野ケ里特別(1000万下)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/02/05",
+    "venue": "1小倉5",
+    "circuit": "JRA",
+    "race_name": "紫川特別(1000万下)",
+    "finish": "5",
+    "prize": 137.0
+   },
+   {
+    "date": "2010/11/20",
+    "venue": "3福島9",
+    "circuit": "JRA",
+    "race_name": "五色沼特別(1000万下)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/10/23",
+    "venue": "3福島1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 710.0
+   },
+   {
+    "date": "2010/08/28",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2010/08/14",
+    "venue": "3新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2010/07/10",
+    "venue": "2福島7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/05/22",
+    "venue": "1新潟7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/04/19",
+    "venue": "1福島3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/02/14",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2010/01/31",
+    "venue": "2京都2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2009/12/19",
+    "venue": "4中京3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2009/11/15",
+    "venue": "3福島8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2009/10/31",
+    "venue": "3福島3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2009/08/08",
+    "venue": "2新潟7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2012/08/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2011/08/27",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2010/10/23",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2010/08/14",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

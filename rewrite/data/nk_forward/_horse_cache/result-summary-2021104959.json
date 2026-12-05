@@ -1,0 +1,192 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021104959",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/03/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "KYUSHUDREA(B)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "UMATENA賞(B)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "KYUSHUDREA(B)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ミモザ賞(B)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道塩田宿特選(C1)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2025/01/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道鳴瀬宿特選(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "風花賞(C1)",
+    "finish": "5",
+    "prize": 3.4
+   },
+   {
+    "date": "2024/12/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道北方宿特選(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道小田宿特選(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAアリーナ賞(C1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "秋風賞(C1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/09/01",
+    "venue": "3新潟8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 55.0
+   },
+   {
+    "date": "2024/07/14",
+    "venue": "1函館12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/23",
+    "venue": "1函館6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 83.0
+   },
+   {
+    "date": "2024/06/15",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/13",
+    "venue": "3中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/25",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/09",
+    "venue": "5中山3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/11",
+    "venue": "3福島3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 83.0
+   },
+   {
+    "date": "2023/10/21",
+    "venue": "4新潟3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2023/09/30",
+    "venue": "4中山8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 290.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2025/03/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/01/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/10/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

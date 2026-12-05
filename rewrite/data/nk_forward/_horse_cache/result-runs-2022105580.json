@@ -1,0 +1,91 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2022105580",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-15",
+   "track": "京都",
+   "raceNumber": 12,
+   "raceId": "202608050412",
+   "title": "ドンカスターC(3勝クラス)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 108.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-22",
+   "track": "東京",
+   "raceNumber": 10,
+   "raceId": "202605010810",
+   "title": "JCベストレース記念(3勝クラス)",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 119.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-01",
+   "track": "京都",
+   "raceNumber": 10,
+   "raceId": "202608020210",
+   "title": "八坂S(3勝クラス)",
+   "surface": "芝",
+   "distance": 2200,
+   "timeSeconds": 134.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-26",
+   "track": "京都",
+   "raceNumber": 11,
+   "raceId": "202508030911",
+   "title": "菊花賞(GI)",
+   "surface": "芝",
+   "distance": 3000,
+   "timeSeconds": 185.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-09-21",
+   "track": "阪神",
+   "raceNumber": 11,
+   "raceId": "202509040711",
+   "title": "神戸新聞杯(GII)",
+   "surface": "芝",
+   "distance": 2400,
+   "timeSeconds": 146.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-06-01",
+   "track": "京都",
+   "raceNumber": 11,
+   "raceId": "202508021211",
+   "title": "白百合S(L)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 105.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-05-10",
+   "track": "京都",
+   "raceNumber": 5,
+   "raceId": "202508020505",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 108.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022105110",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/05/25",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "優駿牝馬(GI)",
+    "finish": "2",
+    "prize": 6884.6
+   },
+   {
+    "date": "2025/04/13",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "2",
+    "prize": 6422.6
+   },
+   {
+    "date": "2024/12/08",
+    "venue": "7京都4",
+    "circuit": "JRA",
+    "race_name": "阪神ジュベナイルF(GI)",
+    "finish": "1",
+    "prize": 6627.4
+   },
+   {
+    "date": "2024/08/31",
+    "venue": "2札幌7",
+    "circuit": "JRA",
+    "race_name": "札幌2歳S(GIII)",
+    "finish": "2",
+    "prize": 1212.6
+   },
+   {
+    "date": "2024/08/04",
+    "venue": "1札幌6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/05/25",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "優駿牝馬",
+    "grade": "G1",
+    "prize": 6884.6,
+    "date": "2025/05/25",
+    "race_name": "優駿牝馬(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "桜花賞",
+    "grade": "G1",
+    "prize": 6422.6,
+    "date": "2025/04/13",
+    "race_name": "桜花賞(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "阪神ジュベナイルF",
+    "grade": "G1",
+    "prize": 6627.4,
+    "date": "2024/12/08",
+    "race_name": "阪神ジュベナイルF(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "札幌2歳S",
+    "grade": "G3",
+    "prize": 1212.6,
+    "date": "2024/08/31",
+    "race_name": "札幌2歳S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2024/12/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/08/04",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

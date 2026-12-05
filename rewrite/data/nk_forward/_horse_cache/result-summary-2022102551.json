@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102551",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/08/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/12",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/11",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/08/21",
+  "graded": [],
+  "win_races": []
+ }
+}

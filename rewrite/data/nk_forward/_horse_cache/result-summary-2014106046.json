@@ -1,0 +1,261 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014106046",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2019/12/22",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "有馬記念(GI)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/17",
+    "venue": "5京都6",
+    "circuit": "JRA",
+    "race_name": "マイルチャンピオンS(GI)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/27",
+    "venue": "4東京9",
+    "circuit": "JRA",
+    "race_name": "天皇賞(秋)(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/23",
+    "venue": "3阪神8",
+    "circuit": "JRA",
+    "race_name": "宝塚記念(GI)",
+    "finish": "4",
+    "prize": 2300.0
+   },
+   {
+    "date": "2019/03/31",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "大阪杯(GI)",
+    "finish": "1",
+    "prize": 12298.2
+   },
+   {
+    "date": "2019/03/10",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "金鯱賞(GII)",
+    "finish": "5",
+    "prize": 620.0
+   },
+   {
+    "date": "2018/11/18",
+    "venue": "5京都6",
+    "circuit": "JRA",
+    "race_name": "マイルチャンピオンS(GI)",
+    "finish": "3",
+    "prize": 2854.0
+   },
+   {
+    "date": "2018/10/28",
+    "venue": "4東京9",
+    "circuit": "JRA",
+    "race_name": "天皇賞(秋)(GI)",
+    "finish": "4",
+    "prize": 2300.0
+   },
+   {
+    "date": "2018/09/23",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "産経賞オールカマー(GII)",
+    "finish": "2",
+    "prize": 2724.4
+   },
+   {
+    "date": "2018/04/29",
+    "venue": "シャティン",
+    "circuit": "OVS",
+    "race_name": "QE2世C(GI)",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/01",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "大阪杯(GI)",
+    "finish": "3",
+    "prize": 3048.6
+   },
+   {
+    "date": "2018/02/11",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "京都記念(GII)",
+    "finish": "2",
+    "prize": 2520.0
+   },
+   {
+    "date": "2017/10/22",
+    "venue": "4京都7",
+    "circuit": "JRA",
+    "race_name": "菊花賞(GI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/18",
+    "venue": "4中山5",
+    "circuit": "JRA",
+    "race_name": "朝日セントライト記念(GII)",
+    "finish": "2",
+    "prize": 2231.6
+   },
+   {
+    "date": "2017/05/28",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "5",
+    "prize": 2000.0
+   },
+   {
+    "date": "2017/04/16",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "1",
+    "prize": 12708.3
+   },
+   {
+    "date": "2017/03/25",
+    "venue": "2阪神1",
+    "circuit": "JRA",
+    "race_name": "毎日杯(GIII)",
+    "finish": "1",
+    "prize": 3830.8
+   },
+   {
+    "date": "2017/01/08",
+    "venue": "1京都3",
+    "circuit": "JRA",
+    "race_name": "日刊スポシンザン記念(GIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/23",
+    "venue": "5阪神7",
+    "circuit": "JRA",
+    "race_name": "千両賞(500万下)",
+    "finish": "1",
+    "prize": 1034.3
+   },
+   {
+    "date": "2016/10/29",
+    "venue": "4京都8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/12/22",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "大阪杯",
+    "grade": "G1",
+    "prize": 12298.2,
+    "date": "2019/03/31",
+    "race_name": "大阪杯(GI)"
+   },
+   {
+    "finish": 3,
+    "name": "マイルチャンピオンS",
+    "grade": "G1",
+    "prize": 2854.0,
+    "date": "2018/11/18",
+    "race_name": "マイルチャンピオンS(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "産経賞オールカマー",
+    "grade": "G2",
+    "prize": 2724.4,
+    "date": "2018/09/23",
+    "race_name": "産経賞オールカマー(GII)"
+   },
+   {
+    "finish": 3,
+    "name": "大阪杯",
+    "grade": "G1",
+    "prize": 3048.6,
+    "date": "2018/04/01",
+    "race_name": "大阪杯(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "京都記念",
+    "grade": "G2",
+    "prize": 2520.0,
+    "date": "2018/02/11",
+    "race_name": "京都記念(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "朝日セントライト記念",
+    "grade": "G2",
+    "prize": 2231.6,
+    "date": "2017/09/18",
+    "race_name": "朝日セントライト記念(GII)"
+   },
+   {
+    "finish": 1,
+    "name": "皐月賞",
+    "grade": "G1",
+    "prize": 12708.3,
+    "date": "2017/04/16",
+    "race_name": "皐月賞(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "毎日杯",
+    "grade": "G3",
+    "prize": 3830.8,
+    "date": "2017/03/25",
+    "race_name": "毎日杯(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2019/03/31",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2017/04/16",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2017/03/25",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/12/23",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/10/29",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

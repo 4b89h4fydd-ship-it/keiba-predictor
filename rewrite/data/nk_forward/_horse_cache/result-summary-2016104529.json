@@ -1,0 +1,229 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104529",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/02/20",
+    "venue": "2小倉4",
+    "circuit": "JRA",
+    "race_name": "小倉大賞典(GIII)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/06",
+    "venue": "1東京4",
+    "circuit": "JRA",
+    "race_name": "東京新聞杯(GIII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/05",
+    "venue": "1中京1",
+    "circuit": "JRA",
+    "race_name": "スポニチ賞京都金杯(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/27",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "キャピタルS(L)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/10",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "毎日王冠(GII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/15",
+    "venue": "4小倉2",
+    "circuit": "JRA",
+    "race_name": "小倉記念(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/13",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "エプソムC(GIII)",
+    "finish": "4",
+    "prize": 620.0
+   },
+   {
+    "date": "2021/01/17",
+    "venue": "1中京6",
+    "circuit": "JRA",
+    "race_name": "日経新春杯(GII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/12",
+    "venue": "3中京3",
+    "circuit": "JRA",
+    "race_name": "中日新聞杯(GIII)",
+    "finish": "3",
+    "prize": 1009.2
+   },
+   {
+    "date": "2020/02/23",
+    "venue": "1小倉12",
+    "circuit": "JRA",
+    "race_name": "小倉大賞典(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/22",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "有馬記念(GI)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/20",
+    "venue": "4京都7",
+    "circuit": "JRA",
+    "race_name": "菊花賞(GI)",
+    "finish": "3",
+    "prize": 3386.1
+   },
+   {
+    "date": "2019/09/22",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "神戸新聞杯(GII)",
+    "finish": "2",
+    "prize": 2217.2
+   },
+   {
+    "date": "2019/05/26",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "3",
+    "prize": 5361.1
+   },
+   {
+    "date": "2019/04/14",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "2",
+    "prize": 5057.6
+   },
+   {
+    "date": "2019/03/16",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "若葉S(L)",
+    "finish": "1",
+    "prize": 2023.1
+   },
+   {
+    "date": "2019/01/19",
+    "venue": "1京都6",
+    "circuit": "JRA",
+    "race_name": "若駒S(L)",
+    "finish": "1",
+    "prize": 2017.5
+   },
+   {
+    "date": "2018/11/17",
+    "venue": "5東京5",
+    "circuit": "JRA",
+    "race_name": "東京スポーツ杯2歳S(GIII)",
+    "finish": "4",
+    "prize": 500.0
+   },
+   {
+    "date": "2018/09/15",
+    "venue": "4阪神3",
+    "circuit": "JRA",
+    "race_name": "野路菊S(OP)",
+    "finish": "2",
+    "prize": 644.2
+   },
+   {
+    "date": "2018/08/05",
+    "venue": "2小倉4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/02/20",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "中日新聞杯",
+    "grade": "G3",
+    "prize": 1009.2,
+    "date": "2020/12/12",
+    "race_name": "中日新聞杯(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "菊花賞",
+    "grade": "G1",
+    "prize": 3386.1,
+    "date": "2019/10/20",
+    "race_name": "菊花賞(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "神戸新聞杯",
+    "grade": "G2",
+    "prize": 2217.2,
+    "date": "2019/09/22",
+    "race_name": "神戸新聞杯(GII)"
+   },
+   {
+    "finish": 3,
+    "name": "東京優駿",
+    "grade": "G1",
+    "prize": 5361.1,
+    "date": "2019/05/26",
+    "race_name": "東京優駿(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "皐月賞",
+    "grade": "G1",
+    "prize": 5057.6,
+    "date": "2019/04/14",
+    "race_name": "皐月賞(GI)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2019/03/16",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/01/19",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/08/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

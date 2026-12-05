@@ -1,0 +1,261 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021105615",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "日本テレビ盃(JpnII)",
+    "finish": "1",
+    "prize": 4000.0
+   },
+   {
+    "date": "2026/07/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "帝王賞競走(JpnI)",
+    "finish": "1",
+    "prize": 8000.0
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "かしわ記念(JpnI)",
+    "finish": "2",
+    "prize": 2800.0
+   },
+   {
+    "date": "2025/12/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京大賞典競走(GI)",
+    "finish": "2",
+    "prize": 3500.0
+   },
+   {
+    "date": "2025/11/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "JBCクラシック(JpnI)",
+    "finish": "1",
+    "prize": 10000.0
+   },
+   {
+    "date": "2025/07/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "帝王賞競走(JpnI)",
+    "finish": "1",
+    "prize": 8000.0
+   },
+   {
+    "date": "2025/04/19",
+    "venue": "2阪神7",
+    "circuit": "JRA",
+    "race_name": "アンタレスS(GIII)",
+    "finish": "1",
+    "prize": 3846.2
+   },
+   {
+    "date": "2025/02/23",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "フェブラリーS(GI)",
+    "finish": "3",
+    "prize": 3051.0
+   },
+   {
+    "date": "2024/12/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋大賞典(JpnIII)",
+    "finish": "1",
+    "prize": 3000.0
+   },
+   {
+    "date": "2024/10/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジャパンダートクラシ(JpnI)",
+    "finish": "2",
+    "prize": 2450.0
+   },
+   {
+    "date": "2024/08/04",
+    "venue": "2新潟4",
+    "circuit": "JRA",
+    "race_name": "レパードS(GIII)",
+    "finish": "1",
+    "prize": 3753.2
+   },
+   {
+    "date": "2024/04/27",
+    "venue": "3京都3",
+    "circuit": "JRA",
+    "race_name": "ユニコーンS(GIII)",
+    "finish": "3",
+    "prize": 938.3
+   },
+   {
+    "date": "2023/12/10",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "2歳1勝クラス",
+    "finish": "1",
+    "prize": 780.0
+   },
+   {
+    "date": "2023/10/15",
+    "venue": "4東京5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2026/09/30",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "日本テレビ盃",
+    "grade": "G2",
+    "prize": 4000.0,
+    "date": "2026/09/30",
+    "race_name": "日本テレビ盃(JpnII)"
+   },
+   {
+    "finish": 1,
+    "name": "帝王賞競走",
+    "grade": "G1",
+    "prize": 8000.0,
+    "date": "2026/07/01",
+    "race_name": "帝王賞競走(JpnI)"
+   },
+   {
+    "finish": 2,
+    "name": "かしわ記念",
+    "grade": "G1",
+    "prize": 2800.0,
+    "date": "2026/05/05",
+    "race_name": "かしわ記念(JpnI)"
+   },
+   {
+    "finish": 2,
+    "name": "東京大賞典競走",
+    "grade": "G1",
+    "prize": 3500.0,
+    "date": "2025/12/29",
+    "race_name": "東京大賞典競走(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "JBCクラシック",
+    "grade": "G1",
+    "prize": 10000.0,
+    "date": "2025/11/03",
+    "race_name": "JBCクラシック(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "帝王賞競走",
+    "grade": "G1",
+    "prize": 8000.0,
+    "date": "2025/07/02",
+    "race_name": "帝王賞競走(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "アンタレスS",
+    "grade": "G3",
+    "prize": 3846.2,
+    "date": "2025/04/19",
+    "race_name": "アンタレスS(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "フェブラリーS",
+    "grade": "G1",
+    "prize": 3051.0,
+    "date": "2025/02/23",
+    "race_name": "フェブラリーS(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "名古屋大賞典",
+    "grade": "G3",
+    "prize": 3000.0,
+    "date": "2024/12/19",
+    "race_name": "名古屋大賞典(JpnIII)"
+   },
+   {
+    "finish": 2,
+    "name": "ジャパンダートクラシ",
+    "grade": "G1",
+    "prize": 2450.0,
+    "date": "2024/10/02",
+    "race_name": "ジャパンダートクラシ(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "レパードS",
+    "grade": "G3",
+    "prize": 3753.2,
+    "date": "2024/08/04",
+    "race_name": "レパードS(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "ユニコーンS",
+    "grade": "G3",
+    "prize": 938.3,
+    "date": "2024/04/27",
+    "race_name": "ユニコーンS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/09/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/04/19",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/12/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/12/10",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/10/15",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

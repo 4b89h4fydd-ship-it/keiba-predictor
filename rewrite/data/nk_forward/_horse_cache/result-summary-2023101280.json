@@ -1,0 +1,120 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023101280",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー12",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/07",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー12",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "大噛がるるデビュー4(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "好きです笠松競馬(3歳)",
+    "finish": "4",
+    "prize": 6.7
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳2組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "大井宿特別(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "大衆居酒屋ようちゃん(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/06/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "祝!アラサー理華子生(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/05/03",
+    "venue": "1新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/25",
+    "venue": "1福島5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/28",
+    "venue": "2中山1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/14",
+    "venue": "1東京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

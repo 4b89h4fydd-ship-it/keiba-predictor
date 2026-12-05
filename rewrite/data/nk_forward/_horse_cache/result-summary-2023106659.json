@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106659",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/26",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー2",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/09/12",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー3",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ファイナルレース(3歳)",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/07/05",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー3",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/06/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー4",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/06/07",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー5",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/02/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "よさぶん2026特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/20",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー3",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/12/29",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 24.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/09/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024101631",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫ジュベナイルカッ(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利二",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利一",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/31",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/09",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "NewBeginni(初出)",
+    "finish": "4",
+    "prize": 52.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/16",
+  "graded": [],
+  "win_races": []
+ }
+}

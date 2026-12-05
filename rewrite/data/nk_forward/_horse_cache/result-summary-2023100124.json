@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100124",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジャパンダートクラシ(JpnI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マイルグランプリトラ(A2)",
+    "finish": "5",
+    "prize": 62.0
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "黒潮盃競走(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "優駿スプリント競走(重賞)",
+    "finish": "3",
+    "prize": 520.0
+   },
+   {
+    "date": "2026/06/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京ダービー競走(JpnI)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "羽田盃競走(JpnI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ネクストスター東日本(重賞)",
+    "finish": "2",
+    "prize": 525.0
+   },
+   {
+    "date": "2026/02/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "雲取賞競走(JpnIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "白鳥特別競走(2歳)",
+    "finish": "1",
+    "prize": 480.0
+   },
+   {
+    "date": "2025/12/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジェムストーン賞競走(重賞)",
+    "finish": "2",
+    "prize": 455.0
+   },
+   {
+    "date": "2025/11/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ハイセイコー記念競走(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "雷鳥特別競走(2歳)",
+    "finish": "1",
+    "prize": 480.0
+   },
+   {
+    "date": "2025/10/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "とき特別競走(2歳)",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/08/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フレッシュスター特別(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "1",
+    "prize": 450.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/10/07",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/12/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

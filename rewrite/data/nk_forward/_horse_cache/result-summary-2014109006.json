@@ -1,0 +1,212 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014109006",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2017/12/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C18組",
+    "finish": "4",
+    "prize": 1.2
+   },
+   {
+    "date": "2017/12/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C16組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C17組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C10組",
+    "finish": "5",
+    "prize": 0.8
+   },
+   {
+    "date": "2017/11/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳12組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳11組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳10組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳9組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/07",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳9組",
+    "finish": "3",
+    "prize": 2.5
+   },
+   {
+    "date": "2017/08/24",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳8組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳8組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳8組",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2017/07/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳8組",
+    "finish": "5",
+    "prize": 1.0
+   },
+   {
+    "date": "2017/07/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳8組",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2017/06/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳8組",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2017/06/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳8組",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2017/05/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳11組",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2017/04/30",
+    "venue": "1新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/21",
+    "venue": "1中京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/24",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/08",
+    "venue": "4京都1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/02",
+    "venue": "4阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/03",
+    "venue": "2小倉11",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/11",
+    "venue": "3阪神3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2017/12/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/05/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

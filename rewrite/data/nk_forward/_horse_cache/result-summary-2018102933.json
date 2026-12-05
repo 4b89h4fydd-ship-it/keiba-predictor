@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018102933",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/04/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "卯月特別(B1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "桜吹雪特別(B1B2)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2023/03/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "桜月特別(B1B2)",
+    "finish": "3",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/01/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "初富士賞競走(B1B2)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "暮来月特別(B2)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2022/11/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "神楽月特別(B2)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2022/11/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "紅葉賞競走(B2)",
+    "finish": "4",
+    "prize": 40.5
+   },
+   {
+    "date": "2022/09/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "曼珠沙華特別(B2)",
+    "finish": "5",
+    "prize": 27.0
+   },
+   {
+    "date": "2022/07/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "月下美人特別(B2)",
+    "finish": "5",
+    "prize": 27.0
+   },
+   {
+    "date": "2022/06/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "湘南ひらつか七夕まつ(B2)",
+    "finish": "4",
+    "prize": 40.5
+   },
+   {
+    "date": "2022/05/31",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "JCSファイナルステ(B3)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2021/12/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "師走特別(B3)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2021/11/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "神楽月特別(B3C1)",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2021/10/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "新規登録キャンペーン(B3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "秋晴特別(C1)",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2021/08/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "黒潮盃競走(重賞)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ルビー特別(B3)",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2021/06/02",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインダッシュ特別(3歳)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2021/05/13",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2021/04/02",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "1",
+    "prize": 120.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 7,
+  "ovs_wins": 0,
+  "last_date": "2023/04/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/12/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/11/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/05/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/09/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/06/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/05/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/04/02",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

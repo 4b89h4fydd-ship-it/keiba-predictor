@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104382",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2020/05/30",
+    "venue": "3京都11",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "2",
+    "prize": 300.0
+   },
+   {
+    "date": "2020/05/10",
+    "venue": "3京都6",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "2",
+    "prize": 300.0
+   },
+   {
+    "date": "2019/10/26",
+    "venue": "4京都8",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/14",
+    "venue": "2阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2018/12/08",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "エリカ賞(500万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/04",
+    "venue": "5京都2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/05/30",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/11/04",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

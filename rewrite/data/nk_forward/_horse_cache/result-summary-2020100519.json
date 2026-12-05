@@ -1,0 +1,220 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100519",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/01/10",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "スピーディキック引退(B2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "クリスマスイブ特別(B2B3)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2024/09/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "紅葉月特別(B2B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "文月特別(B2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "円良田湖特別(B2B3)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2024/05/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "綾瀬の弥生時代を知ろ(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "雛芥子特別(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "桜月特別(B3)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2024/02/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "魚座特別(B3)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2024/02/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "氷瀑特別(B3)",
+    "finish": "4",
+    "prize": 36.0
+   },
+   {
+    "date": "2024/01/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "寒梅特別(C1)",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2023/12/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "晩冬特別(C1)",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2023/12/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "45thホワイトクリ(C1C2)",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2023/11/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "向寒特別(C2)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2023/10/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイムチャレン(C2)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2023/08/26",
+    "venue": "3小倉5",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/29",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/27",
+    "venue": "1京都11",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/13",
+    "venue": "1京都7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 83.0
+   },
+   {
+    "date": "2023/04/30",
+    "venue": "1京都4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/15",
+    "venue": "1福島3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 140.0
+   },
+   {
+    "date": "2023/02/05",
+    "venue": "1小倉8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/29",
+    "venue": "1小倉6",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "5",
+    "prize": 62.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2025/01/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/12/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/06/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/12/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/11/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

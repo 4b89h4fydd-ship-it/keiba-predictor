@@ -1,0 +1,136 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2008104397",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2015/06/14",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "三宮特別(1000万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/05",
+    "venue": "1京都2",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/21",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "クリスマスキャロル賞(1000万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/18",
+    "venue": "4京都4",
+    "circuit": "JRA",
+    "race_name": "3歳以上1000万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/21",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳以上1000万下",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/26",
+    "venue": "3京都1",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/22",
+    "venue": "1小倉5",
+    "circuit": "JRA",
+    "race_name": "和布刈特別(1000万下)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/25",
+    "venue": "1京都8",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/17",
+    "venue": "1阪神8",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/15",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "香取特別(1000万下)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/10/14",
+    "venue": "4新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 670.0
+   },
+   {
+    "date": "2011/09/18",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 450.0
+   },
+   {
+    "date": "2011/08/21",
+    "venue": "1札幌4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/07/10",
+    "venue": "1函館8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2015/06/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2012/10/14",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2011/09/18",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

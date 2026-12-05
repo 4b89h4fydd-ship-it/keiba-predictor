@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020105790",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/04/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "春暖賞(3歳)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ほとめきナイター賞(3歳)",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2023/03/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー6組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "てげうめっちゃが!宮(3歳)",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2023/02/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "1",
+    "prize": 37.0
+   },
+   {
+    "date": "2023/02/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "2",
+    "prize": 11.8
+   },
+   {
+    "date": "2023/01/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀競馬移転開設50(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/20",
+    "venue": "5東京6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/29",
+    "venue": "4東京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/04/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/02/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

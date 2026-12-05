@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104186",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/06/11",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/25",
+    "venue": "3中山1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/06/11",
+  "graded": [],
+  "win_races": []
+ }
+}

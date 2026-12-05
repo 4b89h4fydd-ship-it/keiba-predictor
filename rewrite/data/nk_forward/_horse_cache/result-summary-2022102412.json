@@ -1,0 +1,176 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102412",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "3",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/09/23",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/09/14",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/09/07",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/08/31",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/08/24",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/08/18",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "2",
+    "prize": 17.5
+   },
+   {
+    "date": "2026/07/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "祝☆裕太1歳おめでと(C)",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/06/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "めろんぱん誕生日記念(C)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "屋形船特別(C)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "和田健志31歳生誕記(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/03/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "春嵐特別(C)",
+    "finish": "3",
+    "prize": 15.0
+   },
+   {
+    "date": "2026/03/04",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "祝!皆大好きひなちゃ(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/02/04",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "春雪特別(C)",
+    "finish": "3",
+    "prize": 12.5
+   },
+   {
+    "date": "2026/01/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "カサオク・サンクス賞(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/06/01",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 8,
+  "ovs_wins": 0,
+  "last_date": "2026/10/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/09/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/09/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/08/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/08/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

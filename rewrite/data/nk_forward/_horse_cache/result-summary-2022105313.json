@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022105313",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2026/08/31",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2四組",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2026/08/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2四組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/23",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1六組",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2026/06/09",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1四組",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2三組",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/04/06",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2六組",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/01/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C216 17",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C215 16",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/01",
+    "venue": "2京都12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2025/05/10",
+    "venue": "2京都5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/10/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/05/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/06",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

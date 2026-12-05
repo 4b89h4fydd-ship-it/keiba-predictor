@@ -1,0 +1,140 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018101418",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/02/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2六 七八(C2七)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2三 四",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!淡路の玉ねぎ発(C2)",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2023/01/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイムチャレン(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "よみラン☆ジュエルミ(C1)",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2022/08/10",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "元気いっぱい南区ヒマ(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1五",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "春陽特別(C1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "プレーステール特別(3歳)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2021/02/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2021/02/04",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2021/01/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 五組以下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "2",
+    "prize": 87.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2023/02/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/03/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/02/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/02/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102906",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2019/10/20",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/31",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2八組",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/19",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C1四組",
+    "finish": "3",
+    "prize": 4.9
+   },
+   {
+    "date": "2019/08/10",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C1二組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/22",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C1二組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/07",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C1二組",
+    "finish": "3",
+    "prize": 4.9
+   },
+   {
+    "date": "2019/06/25",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C1三組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/03",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C1二組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/20",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C1一組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/15",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2019/03/03",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/01",
+    "venue": "5中山1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/13",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2019/10/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/04/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103024",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/08",
+    "venue": "3福島2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/04",
+    "venue": "1函館7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 580.0
+   },
+   {
+    "date": "2026/06/20",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 87.0
+   },
+   {
+    "date": "2026/04/19",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 240.0
+   },
+   {
+    "date": "2026/04/05",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 240.0
+   },
+   {
+    "date": "2026/03/15",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 150.0
+   },
+   {
+    "date": "2026/01/31",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/07/04",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024108146",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー3",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/15",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー4",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/01",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー4",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/20",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "カシオペア特別(2歳)",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/09/05",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "徳島県ミルクとすだち(2歳)",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "アクイラ特別(2歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/19",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 24.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/28",
+  "graded": [],
+  "win_races": []
+ }
+}

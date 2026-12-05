@@ -1,0 +1,101 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023101134",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジャパンダートクラシ(JpnI)",
+    "finish": "5",
+    "prize": 400.0
+   },
+   {
+    "date": "2026/08/09",
+    "venue": "2新潟6",
+    "circuit": "JRA",
+    "race_name": "レパードS(GIII)",
+    "finish": "2",
+    "prize": 1512.2
+   },
+   {
+    "date": "2026/03/28",
+    "venue": "メイダン",
+    "circuit": "OVS",
+    "race_name": "UAEダービー(GII)",
+    "finish": "3",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "全日本2歳優駿【国際(JpnI)",
+    "finish": "1",
+    "prize": 4200.0
+   },
+   {
+    "date": "2025/11/02",
+    "venue": "3京都11",
+    "circuit": "JRA",
+    "race_name": "もちの木賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1144.3
+   },
+   {
+    "date": "2025/10/05",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 750.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/10/07",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "レパードS",
+    "grade": "G3",
+    "prize": 1512.2,
+    "date": "2026/08/09",
+    "race_name": "レパードS(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "UAEダービー",
+    "grade": "G2",
+    "prize": 0.0,
+    "date": "2026/03/28",
+    "race_name": "UAEダービー(GII)"
+   },
+   {
+    "finish": 1,
+    "name": "全日本2歳優駿",
+    "grade": "G1",
+    "prize": 4200.0,
+    "date": "2025/12/17",
+    "race_name": "全日本2歳優駿【国際(JpnI)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/12/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/02",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/10/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019100488",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/07/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "奥能登地震被災地復興(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C14",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ポルックススプリント(C2)",
+    "finish": "4",
+    "prize": 19.5
+   },
+   {
+    "date": "2022/09/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ヤングジョッキーズT(3歳)",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2022/08/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 選抜馬",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2022/03/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳三 四",
+    "finish": "2",
+    "prize": 72.0
+   },
+   {
+    "date": "2022/01/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2021/09/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "4",
+    "prize": 28.5
+   },
+   {
+    "date": "2021/05/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スズランデビュー(2歳)",
+    "finish": "2",
+    "prize": 108.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/07/09",
+  "graded": [],
+  "win_races": []
+ }
+}

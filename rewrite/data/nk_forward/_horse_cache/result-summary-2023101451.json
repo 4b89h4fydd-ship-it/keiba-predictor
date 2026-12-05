@@ -1,0 +1,47 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023101451",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/07/26",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/06",
+    "venue": "3東京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナイスハルター特別(3歳未格)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2026/01/24",
+    "venue": "1中山8",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/07/26",
+  "graded": [],
+  "win_races": []
+ }
+}

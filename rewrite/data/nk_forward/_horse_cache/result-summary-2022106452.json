@@ -1,0 +1,260 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106452",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "アポロ特別(A)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "十日夜特別(A)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "深秋大空特別(A)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "初紅葉特別(A)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "九月尽大空特別(A)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "待宵特別(A)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋CCヴェスタ賞(A)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "はくちょう座特別(B)",
+    "finish": "2",
+    "prize": 35.0
+   },
+   {
+    "date": "2026/07/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B4組",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/06/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "風待月特別(A)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/06/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "嘉祥特別(A)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/06/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "五月雨特別(A)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "こどもの日特別(A)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "蒲公英特別(B3)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2026/04/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "昇竜特別(B3三)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハナズオウ特別(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "野島崎特別(B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "笑門来福賞(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和×大井クライマッ(B3)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2025/12/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ネリネスプリント(B3)",
+    "finish": "5",
+    "prize": 27.0
+   },
+   {
+    "date": "2025/11/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ジーニアススプリント(B3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "新鮮野菜とBBQなら(B3)",
+    "finish": "5",
+    "prize": 27.0
+   },
+   {
+    "date": "2025/08/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ユウガオスプリント(B3)",
+    "finish": "4",
+    "prize": 40.5
+   },
+   {
+    "date": "2025/07/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "伏姫スプリント(B3)",
+    "finish": "5",
+    "prize": 27.0
+   },
+   {
+    "date": "2024/11/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ローレル賞(重賞)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "デビュタント賞(2歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2024/09/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フューチュリティスプ(2歳)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2024/08/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "1",
+    "prize": 260.0
+   },
+   {
+    "date": "2024/07/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リアトリスデビュー(2歳)",
+    "finish": "2",
+    "prize": 164.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/07/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/10/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

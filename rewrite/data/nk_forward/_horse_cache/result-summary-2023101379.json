@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023101379",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/22",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "徳島県阿波尾鶏特別(C3)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー20",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/25",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー18",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/11",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー20",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー8",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/20",
+    "venue": "3阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/31",
+    "venue": "3京都12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "17",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/22",
+  "graded": [],
+  "win_races": []
+ }
+}

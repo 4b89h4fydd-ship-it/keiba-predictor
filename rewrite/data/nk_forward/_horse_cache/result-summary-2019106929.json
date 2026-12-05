@@ -1,0 +1,121 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106929",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2024/12/28",
+    "venue": "7京都9",
+    "circuit": "JRA",
+    "race_name": "ベテルギウスS(L)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/03",
+    "venue": "6京都2",
+    "circuit": "JRA",
+    "race_name": "みやこS(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/12",
+    "venue": "5京都3",
+    "circuit": "JRA",
+    "race_name": "大阪スポーツ杯(OP)",
+    "finish": "1",
+    "prize": 2237.1
+   },
+   {
+    "date": "2024/08/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ブリーダーズゴールド(JpnIII)",
+    "finish": "2",
+    "prize": 1085.0
+   },
+   {
+    "date": "2024/05/04",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "平城京S(OP)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/03",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "総武S(OP)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/14",
+    "venue": "1小倉2",
+    "circuit": "JRA",
+    "race_name": "門司S(OP)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/26",
+    "venue": "3中山1",
+    "circuit": "JRA",
+    "race_name": "伏竜S(OP)",
+    "finish": "1",
+    "prize": 1817.5
+   },
+   {
+    "date": "2021/12/28",
+    "venue": "6阪神9",
+    "circuit": "JRA",
+    "race_name": "2歳1勝クラス",
+    "finish": "1",
+    "prize": 730.0
+   },
+   {
+    "date": "2021/10/17",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/12/28",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "ブリーダーズゴールド",
+    "grade": "G3",
+    "prize": 1085.0,
+    "date": "2024/08/27",
+    "race_name": "ブリーダーズゴールド(JpnIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2024/10/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/03/26",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/12/28",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/10/17",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

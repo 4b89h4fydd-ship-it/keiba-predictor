@@ -1,0 +1,129 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023107043",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジャパンダートクラシ(JpnI)",
+    "finish": "1",
+    "prize": 8000.0
+   },
+   {
+    "date": "2026/06/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京ダービー競走(JpnI)",
+    "finish": "2",
+    "prize": 3500.0
+   },
+   {
+    "date": "2026/05/02",
+    "venue": "3京都3",
+    "circuit": "JRA",
+    "race_name": "ユニコーンS(GIII)",
+    "finish": "1",
+    "prize": 3744.8
+   },
+   {
+    "date": "2026/04/05",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 820.0
+   },
+   {
+    "date": "2026/01/31",
+    "venue": "2京都1",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "2",
+    "prize": 330.0
+   },
+   {
+    "date": "2026/01/10",
+    "venue": "1京都3",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "2",
+    "prize": 330.0
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "2歳1勝クラス",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/10/18",
+    "venue": "3京都6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 560.0
+   },
+   {
+    "date": "2025/07/12",
+    "venue": "1函館9",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/10/07",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "ジャパンダートクラシ",
+    "grade": "G1",
+    "prize": 8000.0,
+    "date": "2026/10/07",
+    "race_name": "ジャパンダートクラシ(JpnI)"
+   },
+   {
+    "finish": 2,
+    "name": "東京ダービー競走",
+    "grade": "G1",
+    "prize": 3500.0,
+    "date": "2026/06/10",
+    "race_name": "東京ダービー競走(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "ユニコーンS",
+    "grade": "G3",
+    "prize": 3744.8,
+    "date": "2026/05/02",
+    "race_name": "ユニコーンS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/10/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/02",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/04/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/10/18",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024103730",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ブライト特別(2歳)",
+    "finish": "2",
+    "prize": 35.0
+   },
+   {
+    "date": "2026/09/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "セレクトゴールド第1(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ルミナス特別(2歳)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/07/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳2組",
+    "finish": "2",
+    "prize": 26.3
+   },
+   {
+    "date": "2026/07/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ゴールデンデビュー名(2歳)",
+    "finish": "4",
+    "prize": 30.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/09/15",
+  "graded": [],
+  "win_races": []
+ }
+}

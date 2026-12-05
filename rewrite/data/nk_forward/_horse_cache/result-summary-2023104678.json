@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104678",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/25",
+    "venue": "4新潟4",
+    "circuit": "JRA",
+    "race_name": "柏崎特別(1勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/27",
+    "venue": "4阪神9",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "2",
+    "prize": 330.0
+   },
+   {
+    "date": "2026/08/16",
+    "venue": "1札幌8",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/07/18",
+    "venue": "1函館11",
+    "circuit": "JRA",
+    "race_name": "湯浜特別(1勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/26",
+    "venue": "2東京2",
+    "circuit": "JRA",
+    "race_name": "サンスポ賞フローラS(GII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/28",
+    "venue": "2中山1",
+    "circuit": "JRA",
+    "race_name": "水仙賞(1勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/05",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 750.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/10/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106228",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/07",
+    "venue": "5東京1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/10/18",
+    "venue": "4京都7",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/15",
+    "venue": "2中京7",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/25",
+    "venue": "2中京1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/04/26",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/19",
+    "venue": "2阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登千里浜賞(3歳)",
+    "finish": "1",
+    "prize": 85.0
+   },
+   {
+    "date": "2025/12/13",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/19",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 140.0
+   },
+   {
+    "date": "2025/09/28",
+    "venue": "4阪神9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/15",
+    "venue": "4阪神5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/07",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/03/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

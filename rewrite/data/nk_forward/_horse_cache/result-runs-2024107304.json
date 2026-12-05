@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024107304",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-14",
+   "track": "高知",
+   "raceNumber": 4,
+   "raceId": "202654111404",
+   "title": "JRA認定土佐寒蘭特(2歳)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 110.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-01",
+   "track": "高知",
+   "raceNumber": 2,
+   "raceId": "202654110102",
+   "title": "2歳ー5",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 87.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-18",
+   "track": "高知",
+   "raceNumber": 1,
+   "raceId": "202654101801",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 88.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

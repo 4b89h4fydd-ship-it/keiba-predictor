@@ -1,0 +1,129 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015100641",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2018/05/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京プリンセス賞競走(重賞)",
+    "finish": "1",
+    "prize": 2000.0
+   },
+   {
+    "date": "2018/03/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "桜花賞(重賞)",
+    "finish": "3",
+    "prize": 400.0
+   },
+   {
+    "date": "2018/02/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ユングフラウ賞(重賞)",
+    "finish": "2",
+    "prize": 420.0
+   },
+   {
+    "date": "2017/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京2歳優駿牝馬競走(重賞)",
+    "finish": "1",
+    "prize": 2000.0
+   },
+   {
+    "date": "2017/11/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ローレル賞(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "エーデルワイス賞(JpnIII)",
+    "finish": "2",
+    "prize": 400.0
+   },
+   {
+    "date": "2017/08/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "リリーカップ〔H3〕(重賞)",
+    "finish": "2",
+    "prize": 50.0
+   },
+   {
+    "date": "2017/08/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フルールカップ〔H3(重賞)",
+    "finish": "3",
+    "prize": 37.5
+   },
+   {
+    "date": "2017/07/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ルビー特別(OP)(2歳)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2017/06/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2017/05/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "4",
+    "prize": 15.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2018/05/10",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "エーデルワイス賞",
+    "grade": "G3",
+    "prize": 400.0,
+    "date": "2017/10/12",
+    "race_name": "エーデルワイス賞(JpnIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2018/05/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/12/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/07/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/06/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

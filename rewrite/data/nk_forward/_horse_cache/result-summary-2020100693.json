@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2020100693",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-06",
  "value": {
   "races": [
+   {
+    "date": "2026/12/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "アルファ賞C3",
+    "finish": "1",
+    "prize": 60.0
+   },
    {
     "date": "2026/11/18",
     "venue": "園田",
@@ -518,11 +526,15 @@
    }
   ],
   "jra_wins": 0,
-  "nar_wins": 6,
+  "nar_wins": 7,
   "ovs_wins": 0,
-  "last_date": "2026/11/18",
+  "last_date": "2026/12/04",
   "graded": [],
   "win_races": [
+   {
+    "date": "2026/12/04",
+    "circuit": "NAR"
+   },
    {
     "date": "2025/04/24",
     "circuit": "NAR"

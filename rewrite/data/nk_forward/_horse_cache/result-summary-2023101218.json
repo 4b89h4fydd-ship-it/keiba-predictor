@@ -1,0 +1,128 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023101218",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北の未来を解き放て。(A4)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/10/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "カエデ特別(A4)",
+    "finish": "2",
+    "prize": 22.4
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(A3)",
+    "finish": "2",
+    "prize": 25.2
+   },
+   {
+    "date": "2026/09/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ふるさと日高応援特別(A2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "スイレン特別(B3)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2026/07/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "星雲賞〔H3〕(重賞)",
+    "finish": "3",
+    "prize": 105.0
+   },
+   {
+    "date": "2026/06/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオ門別ス(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北斗盃〔H3〕(重賞)",
+    "finish": "5",
+    "prize": 35.0
+   },
+   {
+    "date": "2025/11/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(OP)(2歳)",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2025/10/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走ウィナ(OP)(2歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2025/10/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "浦河町ふるさと納税大(OP)(2歳)",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2025/06/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/08/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

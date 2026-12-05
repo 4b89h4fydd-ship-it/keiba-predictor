@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017104906",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2020/08/15",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "西部日刊スポーツ杯(2勝クラス)",
+    "finish": "2",
+    "prize": 606.4
+   },
+   {
+    "date": "2020/05/02",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "テレビ東京杯青葉賞(GII)",
+    "finish": "4",
+    "prize": 810.0
+   },
+   {
+    "date": "2020/03/01",
+    "venue": "1阪神2",
+    "circuit": "JRA",
+    "race_name": "すみれS(L)",
+    "finish": "4",
+    "prize": 300.0
+   },
+   {
+    "date": "2020/02/01",
+    "venue": "2京都1",
+    "circuit": "JRA",
+    "race_name": "梅花賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1032.4
+   },
+   {
+    "date": "2019/12/28",
+    "venue": "5中山9",
+    "circuit": "JRA",
+    "race_name": "ホープフルS(GI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/10",
+    "venue": "5京都4",
+    "circuit": "JRA",
+    "race_name": "黄菊賞(1勝クラス)",
+    "finish": "4",
+    "prize": 150.0
+   },
+   {
+    "date": "2019/10/13",
+    "venue": "4京都4",
+    "circuit": "JRA",
+    "race_name": "紫菊賞(1勝クラス)",
+    "finish": "2",
+    "prize": 404.2
+   },
+   {
+    "date": "2019/08/03",
+    "venue": "2小倉3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2019/07/07",
+    "venue": "3中京4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/08/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/02/01",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/08/03",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

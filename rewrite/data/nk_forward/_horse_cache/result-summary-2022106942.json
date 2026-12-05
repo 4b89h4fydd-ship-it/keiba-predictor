@@ -1,0 +1,173 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106942",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/14",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "武蔵野S(GIII)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/26",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "東海S(GIII)",
+    "finish": "3",
+    "prize": 957.0
+   },
+   {
+    "date": "2026/05/23",
+    "venue": "2東京9",
+    "circuit": "JRA",
+    "race_name": "欅S(OP)",
+    "finish": "1",
+    "prize": 2237.1
+   },
+   {
+    "date": "2026/04/26",
+    "venue": "2東京2",
+    "circuit": "JRA",
+    "race_name": "オアシスS(L)",
+    "finish": "1",
+    "prize": 2437.1
+   },
+   {
+    "date": "2026/02/15",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "バレンタインS(OP)",
+    "finish": "2",
+    "prize": 889.6
+   },
+   {
+    "date": "2025/12/21",
+    "venue": "5中京6",
+    "circuit": "JRA",
+    "race_name": "コールドムーンS(OP)",
+    "finish": "2",
+    "prize": 889.8
+   },
+   {
+    "date": "2025/10/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジャパンダートクラシ(JpnI)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/10",
+    "venue": "2新潟6",
+    "circuit": "JRA",
+    "race_name": "レパードS(GIII)",
+    "finish": "1",
+    "prize": 3754.6
+   },
+   {
+    "date": "2025/06/22",
+    "venue": "3阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/05",
+    "venue": "メイダン",
+    "circuit": "OVS",
+    "race_name": "UAEダービー(GII)",
+    "finish": "3",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/23",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "ヒヤシンスS(L)",
+    "finish": "3",
+    "prize": 483.4
+   },
+   {
+    "date": "2025/01/06",
+    "venue": "1中京2",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2024/11/03",
+    "venue": "6京都2",
+    "circuit": "JRA",
+    "race_name": "もちの木賞(1勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/12",
+    "venue": "5京都3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/14",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "東海S",
+    "grade": "G3",
+    "prize": 957.0,
+    "date": "2026/07/26",
+    "race_name": "東海S(GIII)"
+   },
+   {
+    "finish": 1,
+    "name": "レパードS",
+    "grade": "G3",
+    "prize": 3754.6,
+    "date": "2025/08/10",
+    "race_name": "レパードS(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "UAEダービー",
+    "grade": "G2",
+    "prize": 0.0,
+    "date": "2025/04/05",
+    "race_name": "UAEダービー(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/05/23",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/04/26",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/08/10",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/01/06",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/10/12",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

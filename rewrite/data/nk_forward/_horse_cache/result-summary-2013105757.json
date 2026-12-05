@@ -1,0 +1,52 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105757",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2016/12/18",
+    "venue": "4中京6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/01",
+    "venue": "2東京4",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/26",
+    "venue": "4阪神6",
+    "circuit": "JRA",
+    "race_name": "ききょうS(OP)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/05",
+    "venue": "2新潟11",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/12/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/09/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "kind": "ped",
+ "horse_id": "2022110151",
+ "as_of": "2026-12-06",
+ "value": {
+  "sire": "Frosted",
+  "sireSire": "Tapit",
+  "sireSireSire": "Pulpit",
+  "sireSireDam": "Tap Your Heels",
+  "sireDam": "Fast Cookie",
+  "sireDamSire": "Deputy Minister",
+  "sireDamDam": "Fleet Lady",
+  "dam": "Miss Malibu",
+  "damSire": "Into Mischief",
+  "damSireSire": "Harlan's Holiday",
+  "damSireDam": "Leslie's Lady",
+  "damDam": "Malibu Pier",
+  "damDamSire": "Malibu Moon",
+  "damDamDam": "Blue Moon",
+  "dam_id": "000a01ff70",
+  "sire_id": "000a012b42"
+ }
+}

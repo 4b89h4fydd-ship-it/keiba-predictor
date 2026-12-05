@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017110034",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/01/29",
+    "venue": "1小倉5",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/05",
+    "venue": "6中京2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2021/04/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1九 十",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2021/03/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2020/08/08",
+    "venue": "2新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/26",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2020/06/27",
+    "venue": "3東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 77.0
+   },
+   {
+    "date": "2020/04/12",
+    "venue": "3中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/26",
+    "venue": "1中山9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 51.0
+   },
+   {
+    "date": "2019/11/03",
+    "venue": "5東京2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/01/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/06/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/04/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/03/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

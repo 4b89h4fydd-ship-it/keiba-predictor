@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021104407",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/03/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1二",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2025/02/19",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C1二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/21",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2024/12/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2024/11/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "3",
+    "prize": 14.0
+   },
+   {
+    "date": "2024/10/27",
+    "venue": "5京都8",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/14",
+    "venue": "4新潟4",
+    "circuit": "JRA",
+    "race_name": "稲光特別(1勝クラス)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/10",
+    "venue": "2中京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/24",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 290.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/03/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/01/02",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

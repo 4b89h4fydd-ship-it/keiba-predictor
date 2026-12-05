@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010104965",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2014/03/16",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "小牧特別(1000万下)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/22",
+    "venue": "2京都7",
+    "circuit": "JRA",
+    "race_name": "稲荷特別(1000万下)",
+    "finish": "2",
+    "prize": 596.8
+   },
+   {
+    "date": "2014/02/02",
+    "venue": "2京都2",
+    "circuit": "JRA",
+    "race_name": "春日特別(1000万下)",
+    "finish": "2",
+    "prize": 597.6
+   },
+   {
+    "date": "2014/01/19",
+    "venue": "1中京2",
+    "circuit": "JRA",
+    "race_name": "熱田特別(500万下)",
+    "finish": "1",
+    "prize": 930.4
+   },
+   {
+    "date": "2013/11/16",
+    "venue": "3福島5",
+    "circuit": "JRA",
+    "race_name": "小峰城特別(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/01",
+    "venue": "2小倉12",
+    "circuit": "JRA",
+    "race_name": "若戸大橋特別(500万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/04",
+    "venue": "2小倉4",
+    "circuit": "JRA",
+    "race_name": "足立山特別(500万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/13",
+    "venue": "3中京5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2013/03/23",
+    "venue": "2中京5",
+    "circuit": "JRA",
+    "race_name": "大寒桜賞(500万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/02",
+    "venue": "1小倉7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2013/02/10",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "4",
+    "prize": 90.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2014/03/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/01/19",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2013/03/02",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

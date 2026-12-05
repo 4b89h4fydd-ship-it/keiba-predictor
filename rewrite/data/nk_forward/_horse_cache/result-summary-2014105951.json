@@ -1,0 +1,168 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014105951",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2020/02/15",
+    "venue": "1東京5",
+    "circuit": "JRA",
+    "race_name": "雲雀S(3勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/10",
+    "venue": "5東京4",
+    "circuit": "JRA",
+    "race_name": "奥多摩S(3勝クラス)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/15",
+    "venue": "4東京3",
+    "circuit": "JRA",
+    "race_name": "白秋S(3勝クラス)",
+    "finish": "5",
+    "prize": 182.0
+   },
+   {
+    "date": "2019/02/10",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "初音S(1600万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/13",
+    "venue": "1京都4",
+    "circuit": "JRA",
+    "race_name": "新春S(1600万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/16",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "元町S(1600万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/10",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "マーメイドS(GIII)",
+    "finish": "5",
+    "prize": 360.0
+   },
+   {
+    "date": "2018/04/07",
+    "venue": "2阪神5",
+    "circuit": "JRA",
+    "race_name": "サンスポ杯阪神牝馬S(GII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/11",
+    "venue": "1東京5",
+    "circuit": "JRA",
+    "race_name": "初音S(1600万下)",
+    "finish": "1",
+    "prize": 1855.7
+   },
+   {
+    "date": "2018/01/13",
+    "venue": "1京都4",
+    "circuit": "JRA",
+    "race_name": "新春S(1600万下)",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2017/10/15",
+    "venue": "4京都5",
+    "circuit": "JRA",
+    "race_name": "秋華賞(GI)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/17",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "関西TVローズS(GII)",
+    "finish": "4",
+    "prize": 780.0
+   },
+   {
+    "date": "2017/07/09",
+    "venue": "3中京4",
+    "circuit": "JRA",
+    "race_name": "有松特別(1000万下)",
+    "finish": "1",
+    "prize": 1525.9
+   },
+   {
+    "date": "2017/05/20",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "1",
+    "prize": 720.0
+   },
+   {
+    "date": "2017/03/04",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "チューリップ賞(GIII)",
+    "finish": "4",
+    "prize": 530.0
+   },
+   {
+    "date": "2017/02/04",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "エルフィンS(OP)",
+    "finish": "3",
+    "prize": 483.5
+   },
+   {
+    "date": "2016/11/26",
+    "venue": "5京都7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/02/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/02/11",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2017/07/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2017/05/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/11/26",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

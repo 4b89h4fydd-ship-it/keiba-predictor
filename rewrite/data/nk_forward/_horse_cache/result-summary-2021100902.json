@@ -1,0 +1,111 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021100902",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2024/06/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "熊谷宿賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイムチャレン(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2024/02/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/09",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "5",
+    "prize": 18.0
+   },
+   {
+    "date": "2023/12/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳五",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四 選抜馬ア",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2023/06/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "5",
+    "prize": 32.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/06/19",
+  "graded": [],
+  "win_races": []
+ }
+}

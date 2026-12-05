@@ -1,0 +1,109 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023107008",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/27",
+    "venue": "4中山9",
+    "circuit": "JRA",
+    "race_name": "スプリンターズS(GI)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/09",
+    "venue": "1札幌6",
+    "circuit": "JRA",
+    "race_name": "UHB賞(OP)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/27",
+    "venue": "1函館5",
+    "circuit": "JRA",
+    "race_name": "青函S(OP)",
+    "finish": "1",
+    "prize": 2330.1
+   },
+   {
+    "date": "2026/04/12",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/11",
+    "venue": "1中山4",
+    "circuit": "JRA",
+    "race_name": "フェアリーS(GIII)",
+    "finish": "1",
+    "prize": 3856.7
+   },
+   {
+    "date": "2025/11/01",
+    "venue": "3京都10",
+    "circuit": "JRA",
+    "race_name": "KBSファンタジーS(GIII)",
+    "finish": "4",
+    "prize": 440.0
+   },
+   {
+    "date": "2025/07/20",
+    "venue": "1函館12",
+    "circuit": "JRA",
+    "race_name": "函館2歳S(GIII)",
+    "finish": "2",
+    "prize": 1212.6
+   },
+   {
+    "date": "2025/06/21",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 750.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/09/27",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "フェアリーS",
+    "grade": "G3",
+    "prize": 3856.7,
+    "date": "2026/01/11",
+    "race_name": "フェアリーS(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "函館2歳S",
+    "grade": "G3",
+    "prize": 1212.6,
+    "date": "2025/07/20",
+    "race_name": "函館2歳S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/06/27",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/01/11",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/06/21",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

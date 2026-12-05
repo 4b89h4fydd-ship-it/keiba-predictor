@@ -1,0 +1,109 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103418",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/14",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "奥多摩S(3勝クラス)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/06",
+    "venue": "4中山2",
+    "circuit": "JRA",
+    "race_name": "セプテンバーS(3勝クラス)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/10",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "NHKマイルC(GI)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/21",
+    "venue": "1中京3",
+    "circuit": "JRA",
+    "race_name": "中スポ賞ファルコンS(GIII)",
+    "finish": "3",
+    "prize": 1008.8
+   },
+   {
+    "date": "2026/01/31",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "クロッカスS(L)",
+    "finish": "3",
+    "prize": 534.6
+   },
+   {
+    "date": "2025/11/08",
+    "venue": "5東京1",
+    "circuit": "JRA",
+    "race_name": "京王杯2歳S(GII)",
+    "finish": "2",
+    "prize": 1516.0
+   },
+   {
+    "date": "2025/09/14",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 560.0
+   },
+   {
+    "date": "2025/06/28",
+    "venue": "2福島1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2025/06/14",
+    "venue": "3東京3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 75.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/14",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "中スポ賞ファルコンS",
+    "grade": "G3",
+    "prize": 1008.8,
+    "date": "2026/03/21",
+    "race_name": "中スポ賞ファルコンS(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "京王杯2歳S",
+    "grade": "G2",
+    "prize": 1516.0,
+    "date": "2025/11/08",
+    "race_name": "京王杯2歳S(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/09/14",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

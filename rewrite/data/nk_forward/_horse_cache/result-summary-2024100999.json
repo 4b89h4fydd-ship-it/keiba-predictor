@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024100999",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/14",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "JRA認定土佐寒蘭特(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/25",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ネクストスター高知(重賞)",
+    "finish": "4",
+    "prize": 200.0
+   },
+   {
+    "date": "2026/10/03",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "JRA認定潮菊特別(2歳)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ラケルタ特別(2歳)",
+    "finish": "3",
+    "prize": 36.0
+   },
+   {
+    "date": "2026/09/05",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "徳島県ミルクとすだち(2歳)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "アクイラ特別(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/19",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "キグナス特別(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/07",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 24.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/05",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

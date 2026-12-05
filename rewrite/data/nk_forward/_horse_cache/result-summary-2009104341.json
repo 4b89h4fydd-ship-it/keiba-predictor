@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009104341",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2015/01/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "今日は一日船橋デー",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2五 六七",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2一 特選",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "門松特別",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2013/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "森信勝さん還暦おめで",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2013/12/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "まかべまお記念LOV",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/11/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "神奈川台場特別",
+    "finish": "2",
+    "prize": 51.0
+   },
+   {
+    "date": "2013/10/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "沖秀一41才お誕生日",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "湘南平特別",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/06/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "3",
+    "prize": 19.8
+   },
+   {
+    "date": "2013/05/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "行田「忍城」賞",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2013/05/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2013千葉サラブレ",
+    "finish": "3",
+    "prize": 19.8
+   },
+   {
+    "date": "2013/04/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2四 五六",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2013/03/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2五 六",
+    "finish": "4",
+    "prize": 13.0
+   },
+   {
+    "date": "2013/02/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2五",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/01/29",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2六 七八",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2013/01/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2五 六",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2三 四",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2012/05/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2012/04/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "3",
+    "prize": 21.6
+   },
+   {
+    "date": "2011/10/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2015/01/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/01/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/12/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/04/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2012/05/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2011/10/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

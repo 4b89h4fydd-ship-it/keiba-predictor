@@ -1,0 +1,518 @@
+{
+ "date": "2026-12-06",
+ "material": "nk_judgements",
+ "source": "race.sp.netkeiba.com/barometer/score.html (signed-in direct fetch)",
+ "races": {
+  "202606050201": {
+   "horses": {
+    "1": {
+     "nkFormDev": 51.0
+    },
+    "2": {
+     "nkFormDev": 52.0
+    },
+    "3": {
+     "nkFormDev": 61.0
+    }
+   }
+  },
+  "202606050202": {
+   "horses": {
+    "1": {
+     "nkFormDev": 50.0
+    },
+    "2": {
+     "nkFormDev": 48.0
+    },
+    "3": {
+     "nkFormDev": 63.0
+    }
+   }
+  },
+  "202606050203": {
+   "horses": {
+    "1": {
+     "nkFormDev": 51.0
+    },
+    "2": {
+     "nkFormDev": 55.0
+    },
+    "3": {
+     "nkFormDev": 62.0
+    }
+   }
+  },
+  "202606050204": {
+   "horses": {
+    "1": {
+     "nkFormDev": 53.0
+    },
+    "2": {
+     "nkFormDev": 56.0
+    },
+    "3": {
+     "nkFormDev": 46.0
+    }
+   }
+  },
+  "202606050205": {
+   "horses": {
+    "1": {
+     "nkFormDev": 60.0
+    },
+    "2": {
+     "nkFormDev": 53.0
+    },
+    "3": {
+     "nkFormDev": 65.0
+    }
+   }
+  },
+  "202606050206": {
+   "horses": {
+    "1": {
+     "nkFormDev": 52.0
+    },
+    "2": {
+     "nkFormDev": 60.0
+    },
+    "3": {
+     "nkFormDev": 53.0
+    }
+   }
+  },
+  "202606050207": {
+   "horses": {
+    "1": {
+     "nkFormDev": 52.0
+    },
+    "2": {
+     "nkFormDev": 53.0
+    },
+    "3": {
+     "nkFormDev": 54.0
+    }
+   }
+  },
+  "202606050208": {
+   "horses": {
+    "1": {
+     "nkFormDev": 60.0
+    },
+    "2": {
+     "nkFormDev": 65.0
+    },
+    "3": {
+     "nkFormDev": 53.0
+    }
+   }
+  },
+  "202606050209": {
+   "horses": {
+    "1": {
+     "nkFormDev": 49.0
+    },
+    "2": {
+     "nkFormDev": 66.0
+    },
+    "3": {
+     "nkFormDev": 55.0
+    }
+   }
+  },
+  "202606050210": {
+   "horses": {
+    "1": {
+     "nkFormDev": 53.0
+    },
+    "2": {
+     "nkFormDev": 53.0
+    },
+    "3": {
+     "nkFormDev": 62.0
+    }
+   }
+  },
+  "202606050211": {
+   "horses": {
+    "1": {
+     "nkFormDev": 74.0
+    },
+    "2": {
+     "nkFormDev": 60.0
+    },
+    "3": {
+     "nkFormDev": 56.0
+    },
+    "4": {
+     "nkFormDev": 71.0
+    },
+    "5": {
+     "nkFormDev": 74.0
+    },
+    "6": {
+     "nkFormDev": 64.0
+    },
+    "7": {
+     "nkFormDev": 55.0
+    },
+    "8": {
+     "nkFormDev": 53.0
+    },
+    "9": {
+     "nkFormDev": 66.0
+    },
+    "10": {
+     "nkFormDev": 66.0
+    },
+    "11": {
+     "nkFormDev": 63.0
+    },
+    "12": {
+     "nkFormDev": 63.0
+    },
+    "13": {
+     "nkFormDev": 58.0
+    },
+    "14": {
+     "nkFormDev": 63.0
+    },
+    "15": {
+     "nkFormDev": 71.0
+    },
+    "16": {
+     "nkFormDev": 69.0
+    }
+   }
+  },
+  "202606050212": {
+   "horses": {
+    "1": {
+     "nkFormDev": 53.0
+    },
+    "2": {
+     "nkFormDev": 62.0
+    },
+    "3": {
+     "nkFormDev": 47.0
+    }
+   }
+  },
+  "202607040201": {
+   "horses": {
+    "1": {
+     "nkFormDev": 53.0
+    },
+    "2": {
+     "nkFormDev": 59.0
+    },
+    "3": {
+     "nkFormDev": 52.0
+    }
+   }
+  },
+  "202607040202": {
+   "horses": {
+    "1": {
+     "nkFormDev": 50.0
+    },
+    "2": {
+     "nkFormDev": 67.0
+    },
+    "3": {
+     "nkFormDev": 55.0
+    }
+   }
+  },
+  "202607040203": {
+   "horses": {
+    "1": {
+     "nkFormDev": 65.0
+    },
+    "2": {
+     "nkFormDev": 57.0
+    },
+    "3": {
+     "nkFormDev": 55.0
+    }
+   }
+  },
+  "202607040204": {
+   "horses": {
+    "1": {
+     "nkFormDev": 57.0
+    },
+    "2": {
+     "nkFormDev": 59.0
+    },
+    "3": {
+     "nkFormDev": 53.0
+    }
+   }
+  },
+  "202607040205": {
+   "horses": {
+    "1": {
+     "nkFormDev": 61.0
+    },
+    "2": {
+     "nkFormDev": 57.0
+    },
+    "3": {
+     "nkFormDev": 54.0
+    }
+   }
+  },
+  "202607040206": {
+   "horses": {
+    "1": {
+     "nkFormDev": 55.0
+    },
+    "2": {
+     "nkFormDev": 58.0
+    },
+    "3": {
+     "nkFormDev": 64.0
+    }
+   }
+  },
+  "202607040207": {
+   "horses": {
+    "1": {
+     "nkFormDev": 63.0
+    },
+    "2": {
+     "nkFormDev": 62.0
+    },
+    "3": {
+     "nkFormDev": 65.0
+    }
+   }
+  },
+  "202607040208": {
+   "horses": {
+    "1": {
+     "nkFormDev": 51.0
+    },
+    "2": {
+     "nkFormDev": 55.0
+    },
+    "3": {
+     "nkFormDev": 62.0
+    }
+   }
+  },
+  "202607040209": {
+   "horses": {
+    "1": {
+     "nkFormDev": 51.0
+    },
+    "2": {
+     "nkFormDev": 61.0
+    },
+    "3": {
+     "nkFormDev": 59.0
+    }
+   }
+  },
+  "202607040210": {
+   "horses": {
+    "1": {
+     "nkFormDev": 58.0
+    },
+    "2": {
+     "nkFormDev": 54.0
+    },
+    "3": {
+     "nkFormDev": 61.0
+    }
+   }
+  },
+  "202607040211": {
+   "horses": {
+    "1": {
+     "nkFormDev": 72.0
+    },
+    "2": {
+     "nkFormDev": 65.0
+    },
+    "3": {
+     "nkFormDev": 63.0
+    }
+   }
+  },
+  "202607040212": {
+   "horses": {
+    "1": {
+     "nkFormDev": 65.0
+    },
+    "2": {
+     "nkFormDev": 60.0
+    },
+    "3": {
+     "nkFormDev": 68.0
+    }
+   }
+  },
+  "202609050201": {
+   "horses": {
+    "1": {
+     "nkFormDev": 55.0
+    },
+    "2": {
+     "nkFormDev": 53.0
+    },
+    "3": {
+     "nkFormDev": 62.0
+    }
+   }
+  },
+  "202609050202": {
+   "horses": {
+    "1": {
+     "nkFormDev": 42.0
+    },
+    "2": {
+     "nkFormDev": 39.0
+    },
+    "3": {
+     "nkFormDev": 46.0
+    }
+   }
+  },
+  "202609050203": {
+   "horses": {
+    "1": {
+     "nkFormDev": 55.0
+    },
+    "2": {
+     "nkFormDev": 46.0
+    },
+    "3": {
+     "nkFormDev": 53.0
+    }
+   }
+  },
+  "202609050204": {
+   "horses": {
+    "1": {
+     "nkFormDev": 54.0
+    },
+    "2": {
+     "nkFormDev": 47.0
+    },
+    "3": {
+     "nkFormDev": 56.0
+    }
+   }
+  },
+  "202609050205": {
+   "horses": {
+    "1": {
+     "nkFormDev": 58.0
+    },
+    "2": {
+     "nkFormDev": 59.0
+    },
+    "3": {
+     "nkFormDev": 62.0
+    }
+   }
+  },
+  "202609050206": {
+   "horses": {
+    "1": {
+     "nkFormDev": 45.0
+    },
+    "2": {
+     "nkFormDev": 49.0
+    },
+    "3": {
+     "nkFormDev": 60.0
+    }
+   }
+  },
+  "202609050207": {
+   "horses": {
+    "1": {
+     "nkFormDev": 46.0
+    },
+    "2": {
+     "nkFormDev": 45.0
+    },
+    "3": {
+     "nkFormDev": 66.0
+    }
+   }
+  },
+  "202609050208": {
+   "horses": {
+    "1": {
+     "nkFormDev": 58.0
+    },
+    "2": {
+     "nkFormDev": 48.0
+    },
+    "3": {
+     "nkFormDev": 57.0
+    }
+   }
+  },
+  "202609050209": {
+   "horses": {
+    "1": {
+     "nkFormDev": 59.0
+    },
+    "2": {
+     "nkFormDev": 69.0
+    },
+    "3": {
+     "nkFormDev": 41.0
+    }
+   }
+  },
+  "202609050210": {
+   "horses": {
+    "1": {
+     "nkFormDev": 49.0
+    },
+    "2": {
+     "nkFormDev": 53.0
+    },
+    "3": {
+     "nkFormDev": 67.0
+    }
+   }
+  },
+  "202609050211": {
+   "horses": {
+    "1": {
+     "nkFormDev": 53.0
+    },
+    "2": {
+     "nkFormDev": 57.0
+    },
+    "3": {
+     "nkFormDev": 51.0
+    }
+   }
+  },
+  "202609050212": {
+   "horses": {
+    "1": {
+     "nkFormDev": 63.0
+    },
+    "2": {
+     "nkFormDev": 67.0
+    },
+    "3": {
+     "nkFormDev": 57.0
+    }
+   }
+  }
+ },
+ "coverage": {
+  "races": 36,
+  "horses": 121
+ }
+}

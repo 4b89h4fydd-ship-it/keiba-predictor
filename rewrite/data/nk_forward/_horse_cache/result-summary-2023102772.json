@@ -1,0 +1,232 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102772",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー6組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー8組",
+    "finish": "2",
+    "prize": 17.5
+   },
+   {
+    "date": "2026/10/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "AIパッカル賞(C1)",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2026/10/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "YJSトライアルラウ(C1)",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2026/09/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "14頭立てレース来週(C1)",
+    "finish": "2",
+    "prize": 17.5
+   },
+   {
+    "date": "2026/08/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー4組",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/07/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA交流サマーカッ(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "清水の滝特別(3歳)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/06/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "スターマイン特別(3歳)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/05/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "鯱の門特別(3歳)",
+    "finish": "2",
+    "prize": 35.0
+   },
+   {
+    "date": "2026/05/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "パッカルくんのおとし(3歳)",
+    "finish": "2",
+    "prize": 17.5
+   },
+   {
+    "date": "2026/04/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー3組",
+    "finish": "2",
+    "prize": 17.5
+   },
+   {
+    "date": "2026/04/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "スプリングスター特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "古伊万里特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー3組",
+    "finish": "3",
+    "prize": 8.1
+   },
+   {
+    "date": "2026/02/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー3組",
+    "finish": "3",
+    "prize": 8.1
+   },
+   {
+    "date": "2026/02/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "七ツ釜特別(3歳)",
+    "finish": "3",
+    "prize": 14.4
+   },
+   {
+    "date": "2026/01/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/01/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー4組",
+    "finish": "5",
+    "prize": 3.6
+   },
+   {
+    "date": "2025/11/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2025/10/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "恋するキッチンカー賞(2歳)",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2025/10/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 10.5
+   },
+   {
+    "date": "2025/09/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2025/09/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2025/08/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "3",
+    "prize": 52.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

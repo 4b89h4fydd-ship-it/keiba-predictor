@@ -1,0 +1,73 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104372",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2019/10/20",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "甲斐路S(3勝クラス)",
+    "finish": "1",
+    "prize": 1843.1
+   },
+   {
+    "date": "2019/05/26",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/14",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/03",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "報知杯弥生賞(GII)",
+    "finish": "2",
+    "prize": 2220.4
+   },
+   {
+    "date": "2018/11/04",
+    "venue": "5東京2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/10/20",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "報知杯弥生賞",
+    "grade": "G2",
+    "prize": 2220.4,
+    "date": "2019/03/03",
+    "race_name": "報知杯弥生賞(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2019/10/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/11/04",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

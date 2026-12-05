@@ -1,0 +1,424 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017106018",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/01/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C1ー2",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2024/04/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "神田川オープン競走(OP)(4上)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "モルガナイト賞競走(A2B1)",
+    "finish": "1",
+    "prize": 620.0
+   },
+   {
+    "date": "2024/03/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "アクアマリン賞競走(A2B1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "オフト汐留賞競走(A2B1)",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2024/01/14",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "ジャニュアリーS(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/03",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "ギャラクシーS(OP)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/19",
+    "venue": "5東京6",
+    "circuit": "JRA",
+    "race_name": "霜月S(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/21",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "オータムリーフS(OP)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/24",
+    "venue": "3阪神7",
+    "circuit": "JRA",
+    "race_name": "天保山S(OP)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/06",
+    "venue": "1新潟3",
+    "circuit": "JRA",
+    "race_name": "越後S(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/09",
+    "venue": "3中山6",
+    "circuit": "JRA",
+    "race_name": "京葉S(L)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/19",
+    "venue": "1阪神4",
+    "circuit": "JRA",
+    "race_name": "大和S(OP)",
+    "finish": "5",
+    "prize": 220.0
+   },
+   {
+    "date": "2023/02/05",
+    "venue": "1中京12",
+    "circuit": "JRA",
+    "race_name": "令月S(OP)",
+    "finish": "3",
+    "prize": 553.5
+   },
+   {
+    "date": "2023/01/07",
+    "venue": "1中京2",
+    "circuit": "JRA",
+    "race_name": "すばるS(L)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/25",
+    "venue": "6阪神8",
+    "circuit": "JRA",
+    "race_name": "りんくうS(OP)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/04",
+    "venue": "6阪神2",
+    "circuit": "JRA",
+    "race_name": "ギャラクシーS(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/05",
+    "venue": "4中京2",
+    "circuit": "JRA",
+    "race_name": "松風月S(OP)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/17",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "京葉S(L)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/13",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "バレンタインS(OP)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/08",
+    "venue": "1中京2",
+    "circuit": "JRA",
+    "race_name": "すばるS(L)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/05",
+    "venue": "6阪神2",
+    "circuit": "JRA",
+    "race_name": "ギャラクシーS(OP)",
+    "finish": "2",
+    "prize": 890.2
+   },
+   {
+    "date": "2021/11/14",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "室町S(OP)",
+    "finish": "4",
+    "prize": 330.0
+   },
+   {
+    "date": "2021/10/31",
+    "venue": "4東京8",
+    "circuit": "JRA",
+    "race_name": "秋嶺S(3勝クラス)",
+    "finish": "1",
+    "prize": 1858.5
+   },
+   {
+    "date": "2021/10/17",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "テレビ静岡賞(3勝クラス)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/12",
+    "venue": "5中京2",
+    "circuit": "JRA",
+    "race_name": "浜松S(3勝クラス)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/18",
+    "venue": "3小倉6",
+    "circuit": "JRA",
+    "race_name": "西部日刊スポーツ杯(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/27",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "花のみちS(3勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/06",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "麦秋S(3勝クラス)",
+    "finish": "3",
+    "prize": 465.1
+   },
+   {
+    "date": "2021/02/20",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "橿原S(3勝クラス)",
+    "finish": "5",
+    "prize": 182.0
+   },
+   {
+    "date": "2021/01/24",
+    "venue": "1中京8",
+    "circuit": "JRA",
+    "race_name": "伊賀S(3勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/16",
+    "venue": "1中京5",
+    "circuit": "JRA",
+    "race_name": "4歳以上3勝クラス",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2020/12/12",
+    "venue": "5中山3",
+    "circuit": "JRA",
+    "race_name": "アクアラインS(3勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/23",
+    "venue": "5阪神7",
+    "circuit": "JRA",
+    "race_name": "姫路S(3勝クラス)",
+    "finish": "2",
+    "prize": 740.8
+   },
+   {
+    "date": "2020/11/01",
+    "venue": "4京都8",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "1",
+    "prize": 1100.0
+   },
+   {
+    "date": "2020/10/11",
+    "venue": "4京都2",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/29",
+    "venue": "3新潟5",
+    "circuit": "JRA",
+    "race_name": "岩室温泉特別(2勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/15",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 760.0
+   },
+   {
+    "date": "2020/08/02",
+    "venue": "2新潟4",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "3",
+    "prize": 190.0
+   },
+   {
+    "date": "2020/07/12",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "3",
+    "prize": 190.0
+   },
+   {
+    "date": "2020/06/14",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/24",
+    "venue": "3京都10",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/26",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/12",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/07",
+    "venue": "2中山3",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/22",
+    "venue": "2京都7",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/28",
+    "venue": "4阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳500万下",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/10",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2025/01/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/01/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/04/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/10/31",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/11/01",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/08/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/08/10",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

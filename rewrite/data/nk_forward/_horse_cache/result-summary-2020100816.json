@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100816",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/01/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ベストレイン特別(3歳未格)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/18",
+    "venue": "6阪神6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/03",
+    "venue": "6中京1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/13",
+    "venue": "5東京4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 52.0
+   },
+   {
+    "date": "2022/10/30",
+    "venue": "4新潟6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/16",
+    "venue": "4新潟2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/01/18",
+  "graded": [],
+  "win_races": []
+ }
+}

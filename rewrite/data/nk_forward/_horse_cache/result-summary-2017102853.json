@@ -1,0 +1,164 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017102853",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2020/09/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C25",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2020/08/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "オリーブ賞(3歳3)",
+    "finish": "2",
+    "prize": 7.8
+   },
+   {
+    "date": "2020/08/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2020/07/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "犀川特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ギラファノコギリ特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "2",
+    "prize": 7.5
+   },
+   {
+    "date": "2020/05/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3",
+    "finish": "2",
+    "prize": 7.5
+   },
+   {
+    "date": "2020/05/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3",
+    "finish": "2",
+    "prize": 7.5
+   },
+   {
+    "date": "2020/05/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3",
+    "finish": "3",
+    "prize": 3.7
+   },
+   {
+    "date": "2019/11/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "寒椿賞(2歳)",
+    "finish": "2",
+    "prize": 10.3
+   },
+   {
+    "date": "2019/11/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "枇杷賞(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "藤袴賞(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ハクサンコザクラ賞(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ホトトギス賞(2歳)",
+    "finish": "5",
+    "prize": 2.7
+   },
+   {
+    "date": "2019/09/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "2",
+    "prize": 10.3
+   },
+   {
+    "date": "2019/08/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "4",
+    "prize": 4.0
+   },
+   {
+    "date": "2019/08/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "5",
+    "prize": 2.7
+   },
+   {
+    "date": "2019/07/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ドリーム2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2020/09/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/09/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022107380",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/12/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C210",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C212",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "志麻さんお誕生日おめ(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C28",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C27 特別編成(C2特別)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "きっと馬くいく☆小春(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "さくらってぃ誕生日お(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C217",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2025/09/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 9",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/05",
+    "venue": "2福島3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/17",
+    "venue": "2東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/06",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/12/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/09/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

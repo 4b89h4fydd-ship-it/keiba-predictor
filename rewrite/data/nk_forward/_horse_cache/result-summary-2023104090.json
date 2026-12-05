@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104090",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スコッチ賞(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "恋するなぎさ灯台賞(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ダイヤモンド特別(3歳)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2026/04/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "頬白賞(3歳)",
+    "finish": "5",
+    "prize": 20.0
+   },
+   {
+    "date": "2026/03/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "マーチフラワー賞(3歳)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2026/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "如月賞(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ブルーバードC(JpnIII)",
+    "finish": "5",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/01/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "初夢賞(3歳)",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2025/12/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シャイニングドリーム(OP)(2歳)",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2025/11/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/11/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

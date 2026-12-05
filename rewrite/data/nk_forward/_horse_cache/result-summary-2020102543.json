@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020102543",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/11/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C2ー2C3",
+    "finish": "5",
+    "prize": 2.8
+   },
+   {
+    "date": "2023/10/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "二風谷観光公園賞(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/09/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2023/09/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2023/08/12",
+    "venue": "3新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/11/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/10/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

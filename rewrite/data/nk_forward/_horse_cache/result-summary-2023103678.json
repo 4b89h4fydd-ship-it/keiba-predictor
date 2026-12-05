@@ -1,0 +1,120 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103678",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/15",
+    "venue": "3福島4",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 820.0
+   },
+   {
+    "date": "2026/10/24",
+    "venue": "4新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "2",
+    "prize": 330.0
+   },
+   {
+    "date": "2026/08/23",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/26",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/24",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/22",
+    "venue": "1中京4",
+    "circuit": "JRA",
+    "race_name": "フローラルウォーク賞(1勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/15",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/12",
+    "venue": "1京都5",
+    "circuit": "JRA",
+    "race_name": "日刊スポシンザン記念(GIII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/06",
+    "venue": "5中京1",
+    "circuit": "JRA",
+    "race_name": "こうやまき賞(1勝クラス)",
+    "finish": "4",
+    "prize": 170.0
+   },
+   {
+    "date": "2025/10/18",
+    "venue": "4新潟1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 560.0
+   },
+   {
+    "date": "2025/08/30",
+    "venue": "4中京3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 56.0
+   },
+   {
+    "date": "2025/07/20",
+    "venue": "2小倉8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/10/18",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

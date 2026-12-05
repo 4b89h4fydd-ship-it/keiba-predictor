@@ -1,0 +1,152 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012102852",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2017/10/29",
+    "venue": "3新潟6",
+    "circuit": "JRA",
+    "race_name": "ルミエールオータムD(OP)",
+    "finish": "3",
+    "prize": 585.6
+   },
+   {
+    "date": "2017/08/26",
+    "venue": "2新潟9",
+    "circuit": "JRA",
+    "race_name": "稲妻S(1600万下)",
+    "finish": "3",
+    "prize": 464.3
+   },
+   {
+    "date": "2017/07/30",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "アイビスサマーD(GIII)",
+    "finish": "5",
+    "prize": 390.0
+   },
+   {
+    "date": "2017/05/06",
+    "venue": "1新潟3",
+    "circuit": "JRA",
+    "race_name": "駿風S(1600万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/26",
+    "venue": "2阪神2",
+    "circuit": "JRA",
+    "race_name": "淀屋橋S(1600万下)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/06",
+    "venue": "3福島2",
+    "circuit": "JRA",
+    "race_name": "みちのくS(1600万下)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/22",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "飛翼特別(1000万下)",
+    "finish": "1",
+    "prize": 1442.7
+   },
+   {
+    "date": "2016/08/27",
+    "venue": "2新潟9",
+    "circuit": "JRA",
+    "race_name": "稲妻S(1600万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/30",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "閃光特別(500万下)",
+    "finish": "1",
+    "prize": 1090.6
+   },
+   {
+    "date": "2016/05/21",
+    "venue": "1新潟7",
+    "circuit": "JRA",
+    "race_name": "大日岳特別(1000万下)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/30",
+    "venue": "1新潟1",
+    "circuit": "JRA",
+    "race_name": "邁進特別(1000万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/17",
+    "venue": "3新潟1",
+    "circuit": "JRA",
+    "race_name": "飛翼特別(1000万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/06",
+    "venue": "2新潟12",
+    "circuit": "JRA",
+    "race_name": "雷光特別(500万下)",
+    "finish": "1",
+    "prize": 1094.8
+   },
+   {
+    "date": "2015/07/05",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 460.0
+   },
+   {
+    "date": "2015/05/16",
+    "venue": "1新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/10/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/10/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/07/30",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2015/09/06",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2015/07/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

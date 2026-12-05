@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024104076",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-18",
+   "track": "園田",
+   "raceNumber": 10,
+   "raceId": "202650111810",
+   "title": "JRA交流水晶山特別",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-27",
+   "track": "阪神",
+   "raceNumber": 3,
+   "raceId": "202609040903",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 118.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-13",
+   "track": "阪神",
+   "raceNumber": 1,
+   "raceId": "202609040401",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-11",
+   "track": "函館",
+   "raceNumber": 1,
+   "raceId": "202602010901",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 61.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-20",
+   "track": "函館",
+   "raceNumber": 6,
+   "raceId": "202602010306",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 62.8,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

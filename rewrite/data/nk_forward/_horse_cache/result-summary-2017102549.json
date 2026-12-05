@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017102549",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2020/04/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 280万",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 選抜牝馬",
+    "finish": "3",
+    "prize": 52.5
+   },
+   {
+    "date": "2019/12/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 選抜牝馬",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 215万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "はくたか特別競走(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 160万",
+    "finish": "3",
+    "prize": 52.5
+   },
+   {
+    "date": "2019/09/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "MXIDOLFEST(2歳)",
+    "finish": "2",
+    "prize": 84.0
+   },
+   {
+    "date": "2019/08/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "4",
+    "prize": 43.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/04/09",
+  "graded": [],
+  "win_races": []
+ }
+}

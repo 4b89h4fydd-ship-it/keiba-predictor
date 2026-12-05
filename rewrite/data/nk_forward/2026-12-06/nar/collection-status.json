@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-06",
+ "circuit": "nar",
+ "collector": "netkeiba_direct_collect",
+ "authentication": {
+  "loginCookiePresentAtCollectionEnd": true,
+  "premiumDataAccess": "confirmed",
+  "premiumDataRaceIds": [
+   "202654120601",
+   "202654120602",
+   "202654120603",
+   "202654120604",
+   "202654120605",
+   "202654120606",
+   "202654120607",
+   "202654120608",
+   "202654120609",
+   "202654120610",
+   "202654120611",
+   "202654120612",
+   "202655120601",
+   "202655120602",
+   "202655120603",
+   "202655120604",
+   "202655120605",
+   "202655120606",
+   "202655120607",
+   "202655120608",
+   "202655120609",
+   "202655120610",
+   "202655120611"
+  ]
+ },
+ "materials": {
+  "race-entries": {
+   "races": 23,
+   "horses": 236
+  },
+  "speed": {
+   "races": 23,
+   "horses": 236
+  },
+  "newspaper": {
+   "races": 23,
+   "horses": 236
+  },
+  "pace": {
+   "races": 23,
+   "horses": 236
+  },
+  "course": {
+   "races": 23,
+   "horses": 0
+  },
+  "odds": {
+   "races": 23,
+   "horses": 223
+  },
+  "judgements": {
+   "races": 0,
+   "horses": 0
+  },
+  "comments": {
+   "races": 0,
+   "horses": 0
+  },
+  "analysis": {
+   "races": 23,
+   "horses": 236
+  },
+  "details": {
+   "races": 23,
+   "horses": 236,
+   "horsesWithRuns": 236,
+   "debutHorses": 0
+  },
+  "profiles": {
+   "horses": 236,
+   "horsesWithSireDam": 236
+  }
+ },
+ "failures": [],
+ "newspaperCp": {
+  "202654120601": {
+   "listed": true,
+   "marks": 4
+  },
+  "202654120602": {
+   "listed": true,
+   "marks": 4
+  },
+  "202654120603": {
+   "listed": true,
+   "marks": 4
+  },
+  "202654120604": {
+   "listed": true,
+   "marks": 4
+  },
+  "202654120605": {
+   "listed": true,
+   "marks": 4
+  },
+  "202654120606": {
+   "listed": true,
+   "marks": 4
+  },
+  "202654120607": {
+   "listed": true,
+   "marks": 4
+  },
+  "202654120608": {
+   "listed": true,
+   "marks": 4
+  },
+  "202654120609": {
+   "listed": true,
+   "marks": 4
+  },
+  "202654120610": {
+   "listed": true,
+   "marks": 4
+  },
+  "202654120611": {
+   "listed": true,
+   "marks": 4
+  },
+  "202654120612": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120601": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120602": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120603": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120604": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120605": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120606": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120607": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120608": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120609": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120610": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120611": {
+   "listed": true,
+   "marks": 4
+  }
+ }
+}

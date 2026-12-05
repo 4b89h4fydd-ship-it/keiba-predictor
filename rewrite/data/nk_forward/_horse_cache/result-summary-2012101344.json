@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012101344",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2015/08/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/06/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳九",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2015/08/05",
+  "graded": [],
+  "win_races": []
+ }
+}

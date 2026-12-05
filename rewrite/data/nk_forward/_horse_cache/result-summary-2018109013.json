@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018109013",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/05/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "DOスカイオンデマン(C3)",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2023/05/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "5",
+    "prize": 2.8
+   },
+   {
+    "date": "2022/11/19",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ファイナルレース(C3)",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2022/11/05",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "♯7119救急特別(C3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/22",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー9",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2022/10/09",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "10・22はOP特別(C3)",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2022/08/21",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/24",
+    "venue": "5新潟6",
+    "circuit": "JRA",
+    "race_name": "柏崎特別(1勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/02",
+    "venue": "5中京8",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/15",
+    "venue": "3中京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 510.0
+   },
+   {
+    "date": "2020/08/29",
+    "venue": "2札幌5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/05/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/05/15",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

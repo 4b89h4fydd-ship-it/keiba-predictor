@@ -1,0 +1,36 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024105308",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/29",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "カトレアS(OP)",
+    "finish": "5",
+    "prize": 170.0
+   },
+   {
+    "date": "2026/10/11",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 780.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/11",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

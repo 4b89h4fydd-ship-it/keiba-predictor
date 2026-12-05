@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015103311",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2021/01/24",
+    "venue": "1中京8",
+    "circuit": "JRA",
+    "race_name": "東海テレビ杯東海S(GII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/12",
+    "venue": "5中山3",
+    "circuit": "JRA",
+    "race_name": "師走S(L)",
+    "finish": "1",
+    "prize": 2333.6
+   },
+   {
+    "date": "2020/07/18",
+    "venue": "4阪神5",
+    "circuit": "JRA",
+    "race_name": "ジュライS(L)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/20",
+    "venue": "1京都7",
+    "circuit": "JRA",
+    "race_name": "舞鶴S(1600万下)",
+    "finish": "1",
+    "prize": 1846.6
+   },
+   {
+    "date": "2018/12/28",
+    "venue": "5中山9",
+    "circuit": "JRA",
+    "race_name": "立志S(1600万下)",
+    "finish": "5",
+    "prize": 182.0
+   },
+   {
+    "date": "2018/08/25",
+    "venue": "2新潟9",
+    "circuit": "JRA",
+    "race_name": "瀬波温泉特別(1000万下)",
+    "finish": "1",
+    "prize": 1533.6
+   },
+   {
+    "date": "2018/03/31",
+    "venue": "メイダン",
+    "circuit": "OVS",
+    "race_name": "UAEダービー(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/18",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "ヒヤシンスS(OP)",
+    "finish": "2",
+    "prize": 730.0
+   },
+   {
+    "date": "2018/01/14",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "京成杯(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/17",
+    "venue": "5中山6",
+    "circuit": "JRA",
+    "race_name": "2歳500万下",
+    "finish": "1",
+    "prize": 720.0
+   },
+   {
+    "date": "2017/10/21",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2017/10/15",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/15",
+    "venue": "2福島5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2017/07/02",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/01/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/12/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/01/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/08/25",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2017/12/17",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2017/10/21",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

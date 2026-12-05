@@ -1,0 +1,88 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2008100949",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2011/07/10",
+    "venue": "4京都4",
+    "circuit": "JRA",
+    "race_name": "比良山特別(1000万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/05/07",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "京都新聞杯(GII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/04/30",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "テレビ東京杯青葉賞(GII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/03/20",
+    "venue": "1阪神8",
+    "circuit": "JRA",
+    "race_name": "若葉S(OP)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/01/08",
+    "venue": "1京都2",
+    "circuit": "JRA",
+    "race_name": "福寿草特別(500万下)",
+    "finish": "1",
+    "prize": 1035.7
+   },
+   {
+    "date": "2010/12/12",
+    "venue": "3小倉4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2010/11/20",
+    "venue": "6京都5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2010/10/30",
+    "venue": "5京都7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2011/07/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2011/01/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2010/12/12",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

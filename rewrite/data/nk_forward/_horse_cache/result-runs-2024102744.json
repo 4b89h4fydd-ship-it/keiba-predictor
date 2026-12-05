@@ -1,0 +1,31 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024102744",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-22",
+   "track": "東京",
+   "raceNumber": 3,
+   "raceId": "202605050503",
+   "title": "2歳未勝利",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 84.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-03",
+   "track": "東京",
+   "raceNumber": 3,
+   "raceId": "202605040103",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 84.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

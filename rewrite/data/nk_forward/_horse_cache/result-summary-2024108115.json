@@ -1,0 +1,44 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024108115",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/08/08",
+    "venue": "2新潟5",
+    "circuit": "JRA",
+    "race_name": "ダリア賞(OP)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/18",
+    "venue": "2小倉7",
+    "circuit": "JRA",
+    "race_name": "ひまわり賞(OP)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "2小倉2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 780.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/08/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/28",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

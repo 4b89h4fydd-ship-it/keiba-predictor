@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012100415",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2016/04/04",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C9組",
+    "finish": "3",
+    "prize": 1.6
+   },
+   {
+    "date": "2016/03/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C12組",
+    "finish": "3",
+    "prize": 1.6
+   },
+   {
+    "date": "2016/03/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C10組",
+    "finish": "4",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/02/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C14組",
+    "finish": "2",
+    "prize": 3.2
+   },
+   {
+    "date": "2016/02/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C14組",
+    "finish": "2",
+    "prize": 3.2
+   },
+   {
+    "date": "2016/01/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C15組",
+    "finish": "4",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C16組",
+    "finish": "4",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C11組",
+    "finish": "4",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C10組",
+    "finish": "3",
+    "prize": 1.6
+   },
+   {
+    "date": "2015/10/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳3組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/17",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳4組",
+    "finish": "1",
+    "prize": 19.5
+   },
+   {
+    "date": "2015/09/01",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "金太の大冒険40周年(3歳)",
+    "finish": "1",
+    "prize": 19.5
+   },
+   {
+    "date": "2015/08/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳6組",
+    "finish": "3",
+    "prize": 2.0
+   },
+   {
+    "date": "2015/07/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳7組",
+    "finish": "2",
+    "prize": 3.9
+   },
+   {
+    "date": "2015/07/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ゆいちゃん新しいお家(3歳)",
+    "finish": "4",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/06/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳9組",
+    "finish": "1",
+    "prize": 19.5
+   },
+   {
+    "date": "2015/05/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳8組",
+    "finish": "4",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/01",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳9組",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/17",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳6組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳6組",
+    "finish": "4",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/02/28",
+    "venue": "1阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/02/08",
+    "venue": "2京都4",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2016/04/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/09/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/09/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/06/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

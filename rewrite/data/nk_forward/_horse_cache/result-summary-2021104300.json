@@ -1,0 +1,111 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021104300",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2024/12/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳4",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳4",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳4",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2024/09/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳9",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳8",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/25",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ガスト賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "リュフトヒエン賞(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "未受賞未出走(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳11",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ニューフェイス賞(未出走)(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/12/09",
+  "graded": [],
+  "win_races": []
+ }
+}

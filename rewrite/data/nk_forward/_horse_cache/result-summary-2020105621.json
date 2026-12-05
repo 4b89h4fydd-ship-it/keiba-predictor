@@ -1,0 +1,325 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020105621",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "JBCクラシック(JpnI)",
+    "finish": "1",
+    "prize": 10000.0
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "白山大賞典(JpnIII)",
+    "finish": "3",
+    "prize": 480.0
+   },
+   {
+    "date": "2026/07/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "帝王賞競走(JpnI)",
+    "finish": "2",
+    "prize": 2800.0
+   },
+   {
+    "date": "2026/05/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "第26回名古屋グラン(JpnII)",
+    "finish": "1",
+    "prize": 4000.0
+   },
+   {
+    "date": "2026/04/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川崎記念(JpnI)",
+    "finish": "3",
+    "prize": 2000.0
+   },
+   {
+    "date": "2025/12/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京大賞典競走(GI)",
+    "finish": "3",
+    "prize": 2000.0
+   },
+   {
+    "date": "2025/12/07",
+    "venue": "5中京2",
+    "circuit": "JRA",
+    "race_name": "チャンピオンズC(GI)",
+    "finish": "5",
+    "prize": 1200.0
+   },
+   {
+    "date": "2025/11/09",
+    "venue": "4京都2",
+    "circuit": "JRA",
+    "race_name": "みやこS(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "帝王賞競走(JpnI)",
+    "finish": "2",
+    "prize": 2800.0
+   },
+   {
+    "date": "2025/05/24",
+    "venue": "2京都9",
+    "circuit": "JRA",
+    "race_name": "平安S(GIII)",
+    "finish": "1",
+    "prize": 3856.7
+   },
+   {
+    "date": "2025/03/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ダイオライト記念(JpnII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋大賞典(JpnIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和記念[指定交流](JpnII)",
+    "finish": "1",
+    "prize": 4000.0
+   },
+   {
+    "date": "2024/11/03",
+    "venue": "6京都2",
+    "circuit": "JRA",
+    "race_name": "みやこS(GIII)",
+    "finish": "2",
+    "prize": 1615.4
+   },
+   {
+    "date": "2024/09/15",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "ラジオ日本賞(OP)",
+    "finish": "1",
+    "prize": 2230.1
+   },
+   {
+    "date": "2024/05/04",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "平城京S(OP)",
+    "finish": "4",
+    "prize": 330.0
+   },
+   {
+    "date": "2024/04/07",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "梅田S(3勝クラス)",
+    "finish": "1",
+    "prize": 1867.3
+   },
+   {
+    "date": "2023/12/23",
+    "venue": "5阪神7",
+    "circuit": "JRA",
+    "race_name": "摩耶S(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/26",
+    "venue": "3京都8",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "1",
+    "prize": 1140.0
+   },
+   {
+    "date": "2023/11/05",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "3歳以上2勝クラス",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/08",
+    "venue": "2阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 780.0
+   },
+   {
+    "date": "2023/03/04",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2023/02/19",
+    "venue": "1阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/12",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 6,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/03",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "JBCクラシック",
+    "grade": "G1",
+    "prize": 10000.0,
+    "date": "2026/11/03",
+    "race_name": "JBCクラシック(JpnI)"
+   },
+   {
+    "finish": 3,
+    "name": "白山大賞典",
+    "grade": "G3",
+    "prize": 480.0,
+    "date": "2026/09/22",
+    "race_name": "白山大賞典(JpnIII)"
+   },
+   {
+    "finish": 2,
+    "name": "帝王賞競走",
+    "grade": "G1",
+    "prize": 2800.0,
+    "date": "2026/07/01",
+    "race_name": "帝王賞競走(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "第26回名古屋グラン",
+    "grade": "G2",
+    "prize": 4000.0,
+    "date": "2026/05/04",
+    "race_name": "第26回名古屋グラン(JpnII)"
+   },
+   {
+    "finish": 3,
+    "name": "川崎記念",
+    "grade": "G1",
+    "prize": 2000.0,
+    "date": "2026/04/08",
+    "race_name": "川崎記念(JpnI)"
+   },
+   {
+    "finish": 3,
+    "name": "東京大賞典競走",
+    "grade": "G1",
+    "prize": 2000.0,
+    "date": "2025/12/29",
+    "race_name": "東京大賞典競走(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "帝王賞競走",
+    "grade": "G1",
+    "prize": 2800.0,
+    "date": "2025/07/02",
+    "race_name": "帝王賞競走(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "平安S",
+    "grade": "G3",
+    "prize": 3856.7,
+    "date": "2025/05/24",
+    "race_name": "平安S(GIII)"
+   },
+   {
+    "finish": 1,
+    "name": "浦和記念[指定交流]",
+    "grade": "G2",
+    "prize": 4000.0,
+    "date": "2024/11/20",
+    "race_name": "浦和記念[指定交流](JpnII)"
+   },
+   {
+    "finish": 2,
+    "name": "みやこS",
+    "grade": "G3",
+    "prize": 1615.4,
+    "date": "2024/11/03",
+    "race_name": "みやこS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/11/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/05/24",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/11/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/09/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/04/07",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/11/26",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/04/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/03/04",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

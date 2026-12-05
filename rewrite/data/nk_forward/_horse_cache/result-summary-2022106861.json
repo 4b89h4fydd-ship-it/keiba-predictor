@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106861",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/12/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "大名草スプリントC1",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2025/11/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ネイビーズアフロ☆来(C1)",
+    "finish": "3",
+    "prize": 27.5
+   },
+   {
+    "date": "2025/11/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2025/08/16",
+    "venue": "1札幌7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインマッチ特別(3歳)",
+    "finish": "4",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/06/21",
+    "venue": "3東京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/06",
+    "venue": "1中山2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 140.0
+   },
+   {
+    "date": "2024/12/14",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 140.0
+   },
+   {
+    "date": "2024/11/09",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/17",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/12/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/11/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,396 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106788",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "4",
+    "prize": 6.8
+   },
+   {
+    "date": "2026/11/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "2",
+    "prize": 15.8
+   },
+   {
+    "date": "2026/10/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベFEVE(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー27組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー16組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー14組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー13組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2026/05/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "4",
+    "prize": 6.8
+   },
+   {
+    "date": "2026/04/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2026/04/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー19組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー19組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー20組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー20組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー21組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー22組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー19組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー21組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー21組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー20組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー21組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー18組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー20組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ハイビスカス賞(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー19組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "的場文男来場記念(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ペンタス賞(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー6組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー6組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー6組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー6組",
+    "finish": "2",
+    "prize": 14.4
+   },
+   {
+    "date": "2025/03/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "4",
+    "prize": 5.2
+   },
+   {
+    "date": "2025/01/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2024/12/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/10",
+    "venue": "3福島4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/13",
+    "venue": "5京都4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/28",
+    "venue": "3中京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/01/06",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105351",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/08/02",
+    "venue": "1札幌4",
+    "circuit": "JRA",
+    "race_name": "ポプラS(3勝クラス)",
+    "finish": "5",
+    "prize": 187.0
+   },
+   {
+    "date": "2026/06/21",
+    "venue": "1函館4",
+    "circuit": "JRA",
+    "race_name": "檜山特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1600.3
+   },
+   {
+    "date": "2026/03/28",
+    "venue": "3中山1",
+    "circuit": "JRA",
+    "race_name": "伏竜S(OP)",
+    "finish": "3",
+    "prize": 483.4
+   },
+   {
+    "date": "2026/03/01",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 820.0
+   },
+   {
+    "date": "2026/01/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ブルーバードC(JpnIII)",
+    "finish": "3",
+    "prize": 480.0
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "2歳1勝クラス",
+    "finish": "5",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/11/02",
+    "venue": "3京都11",
+    "circuit": "JRA",
+    "race_name": "もちの木賞(1勝クラス)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/10",
+    "venue": "1札幌6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 560.0
+   },
+   {
+    "date": "2025/07/26",
+    "venue": "1札幌1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 75.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/08/02",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "ブルーバードC",
+    "grade": "G3",
+    "prize": 480.0,
+    "date": "2026/01/21",
+    "race_name": "ブルーバードC(JpnIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/06/21",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/03/01",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/08/10",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

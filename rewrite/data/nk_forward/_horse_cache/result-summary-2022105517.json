@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022105517",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/12/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C29",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C211",
+    "finish": "4",
+    "prize": 5.1
+   },
+   {
+    "date": "2025/12/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C211",
+    "finish": "4",
+    "prize": 5.1
+   },
+   {
+    "date": "2025/11/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C28",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C214 特別編成(C2特別)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2025/10/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C216",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C217",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/09",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2六組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/26",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2六組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2六組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/25",
+    "venue": "2京都10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/10",
+    "venue": "2京都5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/12/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/11/05",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

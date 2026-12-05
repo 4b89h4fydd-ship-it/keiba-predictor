@@ -1,0 +1,225 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017105649",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/08/06",
+    "venue": "1札幌6",
+    "circuit": "JRA",
+    "race_name": "エルムS(GIII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/26",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "宝塚記念(GI)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/26",
+    "venue": "メイダン",
+    "circuit": "OVS",
+    "race_name": "ドバイシーマクラシッ(GI)",
+    "finish": "3",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/26",
+    "venue": "キングアブドゥル",
+    "circuit": "OVS",
+    "race_name": "ネオムターフC(GIII)",
+    "finish": "1",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/28",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "ジャパンC(GI)",
+    "finish": "2",
+    "prize": 12109.2
+   },
+   {
+    "date": "2021/11/07",
+    "venue": "5東京2",
+    "circuit": "JRA",
+    "race_name": "アルゼンチン共和国杯(GII)",
+    "finish": "1",
+    "prize": 5806.4
+   },
+   {
+    "date": "2021/05/02",
+    "venue": "2阪神12",
+    "circuit": "JRA",
+    "race_name": "天皇賞(春)(GI)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/20",
+    "venue": "1東京7",
+    "circuit": "JRA",
+    "race_name": "ダイヤモンドS(GIII)",
+    "finish": "2",
+    "prize": 1616.2
+   },
+   {
+    "date": "2020/12/27",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "有馬記念(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/08",
+    "venue": "5東京2",
+    "circuit": "JRA",
+    "race_name": "アルゼンチン共和国杯(GII)",
+    "finish": "1",
+    "prize": 5827.4
+   },
+   {
+    "date": "2020/05/02",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "テレビ東京杯青葉賞(GII)",
+    "finish": "1",
+    "prize": 5527.4
+   },
+   {
+    "date": "2020/03/08",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "報知弥生ディープ記念(GII)",
+    "finish": "3",
+    "prize": 1411.2
+   },
+   {
+    "date": "2019/12/28",
+    "venue": "5中山9",
+    "circuit": "JRA",
+    "race_name": "ホープフルS(GI)",
+    "finish": "5",
+    "prize": 700.0
+   },
+   {
+    "date": "2019/09/22",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "芙蓉S(OP)",
+    "finish": "1",
+    "prize": 1612.6
+   },
+   {
+    "date": "2019/07/07",
+    "venue": "2函館2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 1,
+  "last_date": "2023/08/06",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "ドバイシーマクラシッ",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2022/03/26",
+    "race_name": "ドバイシーマクラシッ(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "ネオムターフC",
+    "grade": "G3",
+    "prize": 0.0,
+    "date": "2022/02/26",
+    "race_name": "ネオムターフC(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "ジャパンC",
+    "grade": "G1",
+    "prize": 12109.2,
+    "date": "2021/11/28",
+    "race_name": "ジャパンC(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "アルゼンチン共和国杯",
+    "grade": "G2",
+    "prize": 5806.4,
+    "date": "2021/11/07",
+    "race_name": "アルゼンチン共和国杯(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "ダイヤモンドS",
+    "grade": "G3",
+    "prize": 1616.2,
+    "date": "2021/02/20",
+    "race_name": "ダイヤモンドS(GIII)"
+   },
+   {
+    "finish": 1,
+    "name": "アルゼンチン共和国杯",
+    "grade": "G2",
+    "prize": 5827.4,
+    "date": "2020/11/08",
+    "race_name": "アルゼンチン共和国杯(GII)"
+   },
+   {
+    "finish": 1,
+    "name": "テレビ東京杯青葉賞",
+    "grade": "G2",
+    "prize": 5527.4,
+    "date": "2020/05/02",
+    "race_name": "テレビ東京杯青葉賞(GII)"
+   },
+   {
+    "finish": 3,
+    "name": "報知弥生ディープ記念",
+    "grade": "G2",
+    "prize": 1411.2,
+    "date": "2020/03/08",
+    "race_name": "報知弥生ディープ記念(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2022/02/26",
+    "circuit": "OVS"
+   },
+   {
+    "date": "2021/11/07",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/11/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/05/02",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/09/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/07/07",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022103295",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/07",
+    "venue": "3福島1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "佐藤大介生誕8歳記念(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "カサマツ音頭を踊ろう(C)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/04/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C13組",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/04/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C16組",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/03/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C22組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/01/21",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "粉雪特別(C)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "カサオク・サンクス賞(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/12/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C24組",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2025/05/11",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/13",
+    "venue": "3中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/15",
+    "venue": "1小倉7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/25",
+    "venue": "1小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/03",
+    "venue": "5東京2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/05",
+    "venue": "4新潟1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/07",
+    "venue": "2福島4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/07",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

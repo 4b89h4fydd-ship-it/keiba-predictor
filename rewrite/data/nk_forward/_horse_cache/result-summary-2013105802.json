@@ -1,0 +1,360 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105802",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2020/02/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3九 十",
+    "finish": "5",
+    "prize": 8.8
+   },
+   {
+    "date": "2020/01/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "丸みにこだわれ!バン(C3)",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2019/07/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3二 三",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "慶一郎さん有華里さん(C3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3三 四",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2019/05/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 選抜牝馬",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 選抜馬",
+    "finish": "3",
+    "prize": 22.5
+   },
+   {
+    "date": "2018/10/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "10月13日開催千葉(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "笑顔がいっぱいで賞(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川崎ジャズプレイヤー(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "LittleBrea(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ビール2杯目無料♪ハ(C2)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2018/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬イ",
+    "finish": "4",
+    "prize": 16.5
+   },
+   {
+    "date": "2018/06/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "蛍狩り賞(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2五 六七(C2六)",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2018/05/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "引退馬協会メイショウ(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 選抜馬",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2017/09/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "鉄道で楽しむ!ちばの(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/25",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "映画「じんじん?其の(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬に乗って夏をエンジ(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "秩父龍勢賞(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "チェリー!古稀からも(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "旧吉田茂邸オープン記(C2)",
+    "finish": "2",
+    "prize": 59.5
+   },
+   {
+    "date": "2017/05/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2三 四",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2017/05/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬ア",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "春のスポーツは乗馬か(C2)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2017/04/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "4月6日東洋さん誕生(C2五)",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2017/03/30",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "幸手ハッピーハンド賞(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2九 十",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2017/02/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C211 12",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2九 十",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ありがとう37年!清(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬に乗って良いスター(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/02",
+    "venue": "4阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/28",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/26",
+    "venue": "5阪神7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2015/12/05",
+    "venue": "4中京1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2015/08/23",
+    "venue": "2札幌2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2020/02/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/04/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/03/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

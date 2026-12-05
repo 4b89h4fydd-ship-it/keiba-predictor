@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102165",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/08/02",
+    "venue": "2新潟3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/22",
+    "venue": "3東京6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/08/02",
+  "graded": [],
+  "win_races": []
+ }
+}

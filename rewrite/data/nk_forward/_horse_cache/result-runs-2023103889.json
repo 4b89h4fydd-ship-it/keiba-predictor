@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023103889",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-10-10",
+   "track": "京都",
+   "raceNumber": 10,
+   "raceId": "202608040310",
+   "title": "宇治川特別(2勝クラス)",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 80.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-12-14",
+   "track": "阪神",
+   "raceNumber": 11,
+   "raceId": "202509050411",
+   "title": "阪神ジュベナイルF(GI)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 93.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-30",
+   "track": "京都",
+   "raceNumber": 9,
+   "raceId": "202508040809",
+   "title": "白菊賞(1勝クラス)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 93.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-11",
+   "track": "京都",
+   "raceNumber": 5,
+   "raceId": "202508030305",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 80.2,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

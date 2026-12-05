@@ -1,0 +1,91 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023103024",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-08",
+   "track": "福島",
+   "raceNumber": 3,
+   "raceId": "202603030203",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 106.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-04",
+   "track": "函館",
+   "raceNumber": 3,
+   "raceId": "202602010703",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 106.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-20",
+   "track": "函館",
+   "raceNumber": 2,
+   "raceId": "202602010302",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 107.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-19",
+   "track": "中山",
+   "raceNumber": 1,
+   "raceId": "202606030801",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 114.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-05",
+   "track": "中山",
+   "raceNumber": 1,
+   "raceId": "202606030401",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 114.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-15",
+   "track": "中山",
+   "raceNumber": 4,
+   "raceId": "202606020604",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 115.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-31",
+   "track": "東京",
+   "raceNumber": 1,
+   "raceId": "202605010101",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 88.2,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2022102100",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-06",
  "value": {
   "races": [
+   {
+    "date": "2026/12/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "しながわ防災区民憲章(C2四)",
+    "finish": "8",
+    "prize": 0.0
+   },
    {
     "date": "2026/11/20",
     "venue": "大井",
@@ -104,7 +112,7 @@
   "jra_wins": 0,
   "nar_wins": 2,
   "ovs_wins": 0,
-  "last_date": "2026/11/20",
+  "last_date": "2026/12/04",
   "graded": [],
   "win_races": [
    {

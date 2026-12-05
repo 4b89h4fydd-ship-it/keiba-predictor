@@ -1,0 +1,164 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014103202",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2019/03/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C11・14組(C・)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C17組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C18組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C18組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C17組",
+    "finish": "5",
+    "prize": 1.0
+   },
+   {
+    "date": "2018/12/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "第7回ダイヤモンドブ(C)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C15組",
+    "finish": "4",
+    "prize": 1.3
+   },
+   {
+    "date": "2018/04/22",
+    "venue": "1福島6",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/21",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "日刊スポーツご愛読感(C)",
+    "finish": "1",
+    "prize": 22.0
+   },
+   {
+    "date": "2018/02/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "如月特別(C)",
+    "finish": "1",
+    "prize": 22.0
+   },
+   {
+    "date": "2018/01/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C30組",
+    "finish": "1",
+    "prize": 18.0
+   },
+   {
+    "date": "2017/07/22",
+    "venue": "2福島7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/10",
+    "venue": "3東京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/26",
+    "venue": "2中京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/26",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/13",
+    "venue": "5東京4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/23",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2019/03/07",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/03/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/02/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/01/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

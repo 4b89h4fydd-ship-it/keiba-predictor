@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105425",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/31",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "しだれ桜賞3歳B",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/03/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "京都美山の牛乳ようけ(C1C2)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/03/03",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "桃の節句ひな祭り賞3(C1)",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2026/02/04",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "太市中ダッシュ3歳C(C1C2)",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2026/01/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1C2",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2026/01/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳未勝利一",
+    "finish": "4",
+    "prize": 19.5
+   },
+   {
+    "date": "2025/12/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利二",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2025/08/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "NewBeginni(初出)",
+    "finish": "4",
+    "prize": 37.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/09/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/03/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

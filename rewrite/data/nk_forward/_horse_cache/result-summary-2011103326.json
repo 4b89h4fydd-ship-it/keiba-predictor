@@ -1,0 +1,360 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011103326",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2017/08/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "桔梗特別(B3C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "紅梅特別(B3C1)",
+    "finish": "2",
+    "prize": 60.0
+   },
+   {
+    "date": "2016/11/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "霜月特別(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "千代田区特別競走(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "オパール特別(B3)",
+    "finish": "5",
+    "prize": 20.0
+   },
+   {
+    "date": "2016/08/11",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "甲武信ヶ岳特別(B3C1)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2016/07/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "黄金怪獣「ゴルドン」(C1)",
+    "finish": "3",
+    "prize": 40.0
+   },
+   {
+    "date": "2016/07/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "文月特別(B3C1)",
+    "finish": "3",
+    "prize": 34.0
+   },
+   {
+    "date": "2016/06/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鴫立庵特別(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "夏椿特別(C1)",
+    "finish": "2",
+    "prize": 54.0
+   },
+   {
+    "date": "2016/05/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1二",
+    "finish": "3",
+    "prize": 19.8
+   },
+   {
+    "date": "2016/04/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新緑特別(C1)",
+    "finish": "3",
+    "prize": 30.6
+   },
+   {
+    "date": "2016/01/24",
+    "venue": "1中山8",
+    "circuit": "JRA",
+    "race_name": "東雲賞(1000万下)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/05",
+    "venue": "1中山1",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/12",
+    "venue": "4中京3",
+    "circuit": "JRA",
+    "race_name": "浜名湖特別(1000万下)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/01",
+    "venue": "4東京9",
+    "circuit": "JRA",
+    "race_name": "三峰山特別(1000万下)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/21",
+    "venue": "4中山5",
+    "circuit": "JRA",
+    "race_name": "浦安特別(1000万下)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "よみうりランドプール(C1)",
+    "finish": "2",
+    "prize": 33.0
+   },
+   {
+    "date": "2015/07/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "盛夏特別(C1)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2015/07/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "彦星特別(C1)",
+    "finish": "2",
+    "prize": 60.0
+   },
+   {
+    "date": "2015/06/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "南風特別(C1)",
+    "finish": "3",
+    "prize": 40.0
+   },
+   {
+    "date": "2015/03/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "陽春特別(C1)",
+    "finish": "4",
+    "prize": 23.4
+   },
+   {
+    "date": "2015/01/07",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "七草賞",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2014/12/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "HBA日高軽種馬農業",
+    "finish": "3",
+    "prize": 20.4
+   },
+   {
+    "date": "2014/12/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "「細川紙ユネスコ登録",
+    "finish": "4",
+    "prize": 14.3
+   },
+   {
+    "date": "2014/11/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "向寒特別",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2014/09/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ビクトリア賞",
+    "finish": "3",
+    "prize": 21.6
+   },
+   {
+    "date": "2014/09/11",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2014/08/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2014/07/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳7組",
+    "finish": "1",
+    "prize": 18.0
+   },
+   {
+    "date": "2014/06/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "槍ヶ岳賞",
+    "finish": "1",
+    "prize": 37.0
+   },
+   {
+    "date": "2014/04/27",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/06",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/23",
+    "venue": "1阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/18",
+    "venue": "1京都6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/22",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/27",
+    "venue": "3新潟6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/05",
+    "venue": "3新潟1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/07/21",
+    "venue": "3中京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 8,
+  "ovs_wins": 0,
+  "last_date": "2017/08/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/08/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/07/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/01/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/11/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/09/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/08/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/07/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/06/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

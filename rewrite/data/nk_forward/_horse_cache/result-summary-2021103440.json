@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021103440",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "三河国特別(C)",
+    "finish": "2",
+    "prize": 26.3
+   },
+   {
+    "date": "2026/10/17",
+    "venue": "4東京6",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/18",
+    "venue": "2福島7",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/23",
+    "venue": "2東京9",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/28",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/26",
+    "venue": "2東京1",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ツワブキ特別(C2)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2024/09/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ベロニカ特別(C3)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2024/08/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/08/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "びらとり温泉ゆから十(C4)",
+    "finish": "1",
+    "prize": 40.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/10/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/09/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

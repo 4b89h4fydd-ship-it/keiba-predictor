@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015101051",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2018/12/15",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2十組",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー6",
+    "finish": "3",
+    "prize": 3.8
+   },
+   {
+    "date": "2018/10/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー6",
+    "finish": "3",
+    "prize": 3.8
+   },
+   {
+    "date": "2018/09/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "2",
+    "prize": 5.0
+   },
+   {
+    "date": "2018/07/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "2",
+    "prize": 5.0
+   },
+   {
+    "date": "2018/07/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "4",
+    "prize": 2.5
+   },
+   {
+    "date": "2018/06/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー8",
+    "finish": "3",
+    "prize": 3.8
+   },
+   {
+    "date": "2018/06/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー8",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2018/12/15",
+  "graded": [],
+  "win_races": []
+ }
+}

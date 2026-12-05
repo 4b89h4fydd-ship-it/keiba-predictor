@@ -1,0 +1,236 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022101292",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/08/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "テッポウユリ特別(C4)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(C4)",
+    "finish": "2",
+    "prize": 15.4
+   },
+   {
+    "date": "2026/07/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "リョウブ特別(C4)",
+    "finish": "4",
+    "prize": 7.7
+   },
+   {
+    "date": "2026/06/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道野菜王国にった(C4)",
+    "finish": "2",
+    "prize": 15.4
+   },
+   {
+    "date": "2026/06/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "とみくるマルシェ賞(C4)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "エリダヌス座特選(C2)",
+    "finish": "4",
+    "prize": 5.4
+   },
+   {
+    "date": "2026/03/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "こいぬ座特選(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "コーラル賞(C2)",
+    "finish": "5",
+    "prize": 3.2
+   },
+   {
+    "date": "2026/02/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ふたご座特選(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "うさぎ座特選(C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "オリオン座特選(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー3組",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2025/10/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー4組",
+    "finish": "4",
+    "prize": 4.8
+   },
+   {
+    "date": "2025/09/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー6組",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2025/09/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー7組",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/08/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー13組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/07/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "エル・ランチョ・グラ(3歳)",
+    "finish": "4",
+    "prize": 5.4
+   },
+   {
+    "date": "2025/06/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ペンタス賞(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/06/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー6組",
+    "finish": "3",
+    "prize": 8.1
+   },
+   {
+    "date": "2025/05/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "チャレンジシリーズ(3歳)",
+    "finish": "5",
+    "prize": 3.6
+   },
+   {
+    "date": "2025/05/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー5組",
+    "finish": "3",
+    "prize": 8.1
+   },
+   {
+    "date": "2025/04/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "KYUSHUDREA(3歳)",
+    "finish": "4",
+    "prize": 5.4
+   },
+   {
+    "date": "2025/04/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/03/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "うまかばい!福岡の酪(3歳)",
+    "finish": "5",
+    "prize": 3.4
+   },
+   {
+    "date": "2025/02/16",
+    "venue": "1小倉8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/21",
+    "venue": "7京都7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "16",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/08/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/08/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/04/05",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

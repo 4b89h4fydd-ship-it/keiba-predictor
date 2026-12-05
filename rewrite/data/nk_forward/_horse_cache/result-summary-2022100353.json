@@ -1,0 +1,128 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022100353",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/06/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "宮沢湖特別(C1)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スフィーダ賞(C1)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/05/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "祝!吉川市市制施行3(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2026/04/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1五",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/03/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "スイートピー特別(C1C2)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/02/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "歴史に、夢の蹄跡を賞(C2)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/02/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "芍薬賞(C2)",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/01/07",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2五 六",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2025/12/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "市制施行71周年!東(C2)",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2025/11/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイムチャレン(C2)",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2025/10/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2五 六七(C2六)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "1",
+    "prize": 420.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/06/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/02/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/09/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

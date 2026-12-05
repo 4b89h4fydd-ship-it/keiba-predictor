@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102833",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2019/10/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "光のローズガーデン賞(B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "戸塚記念(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "名水はだの富士見の湯(B3)",
+    "finish": "3",
+    "prize": 60.0
+   },
+   {
+    "date": "2019/08/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "やまなみ五湖「相模湖(B2B3)",
+    "finish": "4",
+    "prize": 39.0
+   },
+   {
+    "date": "2019/07/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "みうらレンタサイクル(B3)",
+    "finish": "4",
+    "prize": 36.0
+   },
+   {
+    "date": "2019/04/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "クラウンC(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "京浜盃競走(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "雲取賞競走(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ハイセイコー記念競走(重賞)",
+    "finish": "3",
+    "prize": 360.0
+   },
+   {
+    "date": "2018/10/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鎌倉記念(重賞)",
+    "finish": "3",
+    "prize": 300.0
+   },
+   {
+    "date": "2018/09/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "若武者賞(2歳)",
+    "finish": "3",
+    "prize": 100.0
+   },
+   {
+    "date": "2018/08/24",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 270.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2019/10/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/08/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

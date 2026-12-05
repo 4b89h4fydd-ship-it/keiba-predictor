@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102233",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ビアパーティーAib(C3)",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2026/11/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "積み重ねた日々を解き(C3)",
+    "finish": "4",
+    "prize": 7.7
+   },
+   {
+    "date": "2026/10/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "5",
+    "prize": 2.8
+   },
+   {
+    "date": "2026/10/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "がんばれ!Aiba浦(C3)",
+    "finish": "5",
+    "prize": 2.8
+   },
+   {
+    "date": "2026/10/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "とままえななつぼし賞(C3)",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2026/09/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "3",
+    "prize": 8.4
+   },
+   {
+    "date": "2026/08/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "祝30周年!SPAT(C3)",
+    "finish": "5",
+    "prize": 2.8
+   },
+   {
+    "date": "2026/08/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヒマワリ特別(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2026/07/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アポイ岳世界ジオパー(C3)",
+    "finish": "2",
+    "prize": 15.4
+   },
+   {
+    "date": "2026/06/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヤマボウシ特別(C3)",
+    "finish": "4",
+    "prize": 7.7
+   },
+   {
+    "date": "2026/06/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/05/17",
+    "venue": "3京都8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

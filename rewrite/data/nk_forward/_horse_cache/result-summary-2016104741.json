@@ -1,0 +1,88 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104741",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2020/04/26",
+    "venue": "2東京2",
+    "circuit": "JRA",
+    "race_name": "石和特別(2勝クラス)",
+    "finish": "5",
+    "prize": 150.0
+   },
+   {
+    "date": "2020/02/23",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "1",
+    "prize": 760.0
+   },
+   {
+    "date": "2019/12/08",
+    "venue": "4中京4",
+    "circuit": "JRA",
+    "race_name": "栄特別(1勝クラス)",
+    "finish": "2",
+    "prize": 431.4
+   },
+   {
+    "date": "2019/10/21",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "3",
+    "prize": 190.0
+   },
+   {
+    "date": "2019/07/14",
+    "venue": "2函館4",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "2",
+    "prize": 300.0
+   },
+   {
+    "date": "2019/04/20",
+    "venue": "2東京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2019/02/16",
+    "venue": "1東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2018/12/08",
+    "venue": "5中山3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/04/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/02/23",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/04/20",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

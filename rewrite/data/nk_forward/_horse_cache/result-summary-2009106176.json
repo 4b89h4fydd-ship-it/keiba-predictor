@@ -1,0 +1,101 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009106176",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2014/05/31",
+    "venue": "2東京11",
+    "circuit": "JRA",
+    "race_name": "4歳以上1000万下",
+    "finish": "1",
+    "prize": 1020.0
+   },
+   {
+    "date": "2014/05/11",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "日吉特別(1000万下)",
+    "finish": "2",
+    "prize": 601.2
+   },
+   {
+    "date": "2014/01/25",
+    "venue": "1京都8",
+    "circuit": "JRA",
+    "race_name": "花見小路特別(1000万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/11",
+    "venue": "1京都3",
+    "circuit": "JRA",
+    "race_name": "逢坂山特別(1000万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/04/15",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/03/04",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "報知杯弥生賞(GII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/12/24",
+    "venue": "6阪神7",
+    "circuit": "JRA",
+    "race_name": "ラジオNIKKEI杯(GIII)",
+    "finish": "1",
+    "prize": 3260.2
+   },
+   {
+    "date": "2011/12/04",
+    "venue": "6阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2014/05/31",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "ラジオNIKKEI杯",
+    "grade": "G3",
+    "prize": 3260.2,
+    "date": "2011/12/24",
+    "race_name": "ラジオNIKKEI杯(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2014/05/31",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2011/12/24",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2011/12/04",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

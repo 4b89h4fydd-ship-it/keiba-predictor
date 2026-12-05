@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014100211",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2017/08/20",
+    "venue": "2小倉8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/29",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登舳倉島賞(3歳)",
+    "finish": "4",
+    "prize": 7.2
+   },
+   {
+    "date": "2017/05/07",
+    "venue": "3京都6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/29",
+    "venue": "3京都3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/08/20",
+  "graded": [],
+  "win_races": []
+ }
+}

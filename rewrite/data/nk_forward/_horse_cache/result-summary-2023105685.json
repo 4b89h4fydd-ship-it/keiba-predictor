@@ -1,0 +1,145 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105685",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/12",
+    "venue": "4京都5",
+    "circuit": "JRA",
+    "race_name": "MBS賞スワンS(GII)",
+    "finish": "1",
+    "prize": 6026.0
+   },
+   {
+    "date": "2026/09/06",
+    "venue": "4阪神2",
+    "circuit": "JRA",
+    "race_name": "産経賞セントウルS(GII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/10",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "NHKマイルC(GI)",
+    "finish": "5",
+    "prize": 1300.0
+   },
+   {
+    "date": "2026/03/21",
+    "venue": "1中京3",
+    "circuit": "JRA",
+    "race_name": "中スポ賞ファルコンS(GIII)",
+    "finish": "1",
+    "prize": 4161.6
+   },
+   {
+    "date": "2025/12/21",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "朝日フューチュリティ(GI)",
+    "finish": "2",
+    "prize": 2829.6
+   },
+   {
+    "date": "2025/11/08",
+    "venue": "5東京1",
+    "circuit": "JRA",
+    "race_name": "京王杯2歳S(GII)",
+    "finish": "1",
+    "prize": 3856.0
+   },
+   {
+    "date": "2025/10/19",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "もみじS(OP)",
+    "finish": "2",
+    "prize": 645.4
+   },
+   {
+    "date": "2025/09/14",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 560.0
+   },
+   {
+    "date": "2025/07/12",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 84.0
+   },
+   {
+    "date": "2025/06/14",
+    "venue": "3阪神3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 190.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/12",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "MBS賞スワンS",
+    "grade": "G2",
+    "prize": 6026.0,
+    "date": "2026/10/12",
+    "race_name": "MBS賞スワンS(GII)"
+   },
+   {
+    "finish": 1,
+    "name": "中スポ賞ファルコンS",
+    "grade": "G3",
+    "prize": 4161.6,
+    "date": "2026/03/21",
+    "race_name": "中スポ賞ファルコンS(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "朝日フューチュリティ",
+    "grade": "G1",
+    "prize": 2829.6,
+    "date": "2025/12/21",
+    "race_name": "朝日フューチュリティ(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "京王杯2歳S",
+    "grade": "G2",
+    "prize": 3856.0,
+    "date": "2025/11/08",
+    "race_name": "京王杯2歳S(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/10/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/03/21",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/11/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/09/14",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

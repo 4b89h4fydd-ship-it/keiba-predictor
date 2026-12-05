@@ -1,0 +1,113 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022105369",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/12",
+    "venue": "4京都5",
+    "circuit": "JRA",
+    "race_name": "MBS賞スワンS(GII)",
+    "finish": "5",
+    "prize": 590.0
+   },
+   {
+    "date": "2026/04/19",
+    "venue": "1福島4",
+    "circuit": "JRA",
+    "race_name": "福島牝馬S(GIII)",
+    "finish": "2",
+    "prize": 1616.8
+   },
+   {
+    "date": "2026/03/15",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "東風S(L)",
+    "finish": "2",
+    "prize": 1110.0
+   },
+   {
+    "date": "2025/12/28",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "2025ファイナルS(3勝クラス)",
+    "finish": "1",
+    "prize": 1874.3
+   },
+   {
+    "date": "2025/10/19",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "甲斐路S(3勝クラス)",
+    "finish": "2",
+    "prize": 752.0
+   },
+   {
+    "date": "2025/07/19",
+    "venue": "1函館11",
+    "circuit": "JRA",
+    "race_name": "かもめ島特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1580.1
+   },
+   {
+    "date": "2025/04/06",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2024/12/01",
+    "venue": "5中山2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2024/11/09",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 290.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/12",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "福島牝馬S",
+    "grade": "G3",
+    "prize": 1616.8,
+    "date": "2026/04/19",
+    "race_name": "福島牝馬S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/12/28",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/07/19",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/04/06",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/12/01",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

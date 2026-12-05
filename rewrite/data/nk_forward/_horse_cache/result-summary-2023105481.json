@@ -1,0 +1,137 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105481",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京盃競走(JpnII)",
+    "finish": "3",
+    "prize": 800.0
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道スプリントカッ(JpnIII)",
+    "finish": "3",
+    "prize": 480.0
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫チャンピオンシッ(JpnII)",
+    "finish": "2",
+    "prize": 2000.0
+   },
+   {
+    "date": "2026/02/14",
+    "venue": "キングアブドゥル",
+    "circuit": "OVS",
+    "race_name": "サウジダービー(GIII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫ジュニアグランプ(JpnII)",
+    "finish": "1",
+    "prize": 3000.0
+   },
+   {
+    "date": "2025/10/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "エーデルワイス賞(JpnIII)",
+    "finish": "2",
+    "prize": 700.0
+   },
+   {
+    "date": "2025/07/20",
+    "venue": "1函館12",
+    "circuit": "JRA",
+    "race_name": "函館2歳S(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/05",
+    "venue": "1函館7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 560.0
+   },
+   {
+    "date": "2025/06/21",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 300.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/10/08",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "東京盃競走",
+    "grade": "G2",
+    "prize": 800.0,
+    "date": "2026/10/08",
+    "race_name": "東京盃競走(JpnII)"
+   },
+   {
+    "finish": 3,
+    "name": "北海道スプリントカッ",
+    "grade": "G3",
+    "prize": 480.0,
+    "date": "2026/08/13",
+    "race_name": "北海道スプリントカッ(JpnIII)"
+   },
+   {
+    "finish": 2,
+    "name": "兵庫チャンピオンシッ",
+    "grade": "G2",
+    "prize": 2000.0,
+    "date": "2026/05/06",
+    "race_name": "兵庫チャンピオンシッ(JpnII)"
+   },
+   {
+    "finish": 1,
+    "name": "兵庫ジュニアグランプ",
+    "grade": "G2",
+    "prize": 3000.0,
+    "date": "2025/11/27",
+    "race_name": "兵庫ジュニアグランプ(JpnII)"
+   },
+   {
+    "finish": 2,
+    "name": "エーデルワイス賞",
+    "grade": "G3",
+    "prize": 700.0,
+    "date": "2025/10/30",
+    "race_name": "エーデルワイス賞(JpnIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/11/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/05",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

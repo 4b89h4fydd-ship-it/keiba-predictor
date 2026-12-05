@@ -1,0 +1,416 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021103622",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "夢見る社会人三年目馬(B1特別)",
+    "finish": "4",
+    "prize": 7.1
+   },
+   {
+    "date": "2026/11/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "お家でネット投票!楽(B1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "お家でネット投票!楽(A2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登波の花賞(B1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "お家でネット投票!楽(A2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢競馬は楽天競馬で(A2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢競馬は楽天競馬で(A2)",
+    "finish": "5",
+    "prize": 9.0
+   },
+   {
+    "date": "2026/07/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ありがとう!葛山晃平(A1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "加賀友禅賞【読売レデ(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢競馬は楽天競馬で(A2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "来週は百万石祭楽しも(A1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "利家盃【百万石賞トラ(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬で馬券を買お(A1)",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2026/04/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬で馬券を買お(A1)",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2026/03/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "スマホで投票!楽天競(A1)",
+    "finish": "3",
+    "prize": 27.0
+   },
+   {
+    "date": "2026/03/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "スマホで投票!楽天競(A1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢競馬は楽天競馬で(A2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬ならポイント(A1)",
+    "finish": "2",
+    "prize": 35.2
+   },
+   {
+    "date": "2025/12/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ポイントで馬券を買お(A2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬ならポイント(A1)",
+    "finish": "4",
+    "prize": 13.2
+   },
+   {
+    "date": "2025/11/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ポイントで馬券を買お(A2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬ならポイント(A1)",
+    "finish": "3",
+    "prize": 17.6
+   },
+   {
+    "date": "2025/09/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬ならポイント(A1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬ならポイント(A1)",
+    "finish": "5",
+    "prize": 20.0
+   },
+   {
+    "date": "2025/07/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢クイーン賞(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬ならポイント(A1)",
+    "finish": "2",
+    "prize": 35.2
+   },
+   {
+    "date": "2025/05/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天ポイントで馬券が(A1)",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2025/05/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天ポイントで馬券が(A1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ポイントで馬券を買お(A2)",
+    "finish": "3",
+    "prize": 14.4
+   },
+   {
+    "date": "2025/03/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ハシルショウグン賞競(B3)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "御組坂賞競走(B3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ゴールデンステッキ賞(B3)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "狸坂賞競走(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "芋洗坂賞競走(B3)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "神明坂賞競走(B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "淡路坂賞競走(B3)",
+    "finish": "3",
+    "prize": 95.0
+   },
+   {
+    "date": "2024/06/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "蛍坂賞競走(B3)",
+    "finish": "2",
+    "prize": 152.0
+   },
+   {
+    "date": "2024/05/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2024/04/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "2",
+    "prize": 72.0
+   },
+   {
+    "date": "2024/04/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マーガレット特別競走(3歳)",
+    "finish": "2",
+    "prize": 104.0
+   },
+   {
+    "date": "2024/03/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "5",
+    "prize": 28.0
+   },
+   {
+    "date": "2024/02/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳四 五六(3歳五)",
+    "finish": "1",
+    "prize": 260.0
+   },
+   {
+    "date": "2024/01/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳六 七",
+    "finish": "4",
+    "prize": 39.0
+   },
+   {
+    "date": "2023/10/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(2歳)",
+    "finish": "5",
+    "prize": 17.5
+   },
+   {
+    "date": "2023/08/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "2",
+    "prize": 33.6
+   },
+   {
+    "date": "2023/08/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2023/07/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "2",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/05/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/05/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/02/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/08/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

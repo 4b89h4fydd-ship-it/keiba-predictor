@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021101798",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/06/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "小暑特別(A)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2025/06/02",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "初夏特別(A)",
+    "finish": "2",
+    "prize": 52.5
+   },
+   {
+    "date": "2025/04/15",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "卯月特別(A)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2024/09/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "1",
+    "prize": 115.0
+   },
+   {
+    "date": "2024/06/02",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳B1",
+    "finish": "1",
+    "prize": 75.0
+   },
+   {
+    "date": "2023/10/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "若駒賞(重賞)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2023/09/18",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "フューチャーステップ(2歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2023/07/18",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "2",
+    "prize": 26.3
+   },
+   {
+    "date": "2023/06/18",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "1",
+    "prize": 170.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 6,
+  "ovs_wins": 0,
+  "last_date": "2025/06/30",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/04/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/09/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/06/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/09/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/06/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

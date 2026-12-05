@@ -1,0 +1,52 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017103934",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2019/11/06",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新鋭特別(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新星特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若竹特別(2歳)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2019/07/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "1",
+    "prize": 290.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2019/11/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/07/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

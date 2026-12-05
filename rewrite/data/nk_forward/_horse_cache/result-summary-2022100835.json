@@ -1,0 +1,152 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022100835",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/09/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "クロユリ賞(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー5組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/07/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "スターライト特別(3歳)",
+    "finish": "5",
+    "prize": 6.4
+   },
+   {
+    "date": "2025/06/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "KYUSHUDREA(3歳)",
+    "finish": "4",
+    "prize": 5.4
+   },
+   {
+    "date": "2025/06/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "スターマイン特別(3歳)",
+    "finish": "3",
+    "prize": 14.4
+   },
+   {
+    "date": "2025/06/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "九州優駿栄城賞(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "鯱の門特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀皐月賞(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "スプリングスター特別(3歳)",
+    "finish": "2",
+    "prize": 25.6
+   },
+   {
+    "date": "2024/12/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "アルデバラン特別(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "フォーマルハウト賞(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2024/09/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "2",
+    "prize": 19.2
+   },
+   {
+    "date": "2024/09/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "九州ジュニアチャンピ(重賞)",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2024/08/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "デネブ特別(2歳)",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2024/07/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ホープフルデビュー2(2歳)",
+    "finish": "2",
+    "prize": 64.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2025/09/07",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/08/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/11/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

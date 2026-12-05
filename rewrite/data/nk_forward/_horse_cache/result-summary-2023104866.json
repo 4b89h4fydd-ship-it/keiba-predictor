@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104866",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "安部温泉結婚するよ杯(C2)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/11/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "私の父もうすぐ誕生日(C2特別)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/10/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C212",
+    "finish": "3",
+    "prize": 7.7
+   },
+   {
+    "date": "2026/10/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "第15回娯楽のグラン(C2)",
+    "finish": "3",
+    "prize": 7.7
+   },
+   {
+    "date": "2026/09/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C216",
+    "finish": "3",
+    "prize": 7.7
+   },
+   {
+    "date": "2026/08/23",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/11",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/26",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/04",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/11",
+    "venue": "1京都4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "5中京4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/11/13",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018105645",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "こどもの日特別(B2)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2022/04/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アンデルセン特別(B2B3)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2022/03/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "三咲特別(B3)",
+    "finish": "3",
+    "prize": 60.0
+   },
+   {
+    "date": "2022/02/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "野島崎特別(B2B3)",
+    "finish": "3",
+    "prize": 67.5
+   },
+   {
+    "date": "2022/01/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "白富士特別(B2B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カレンダー特別(B3)",
+    "finish": "1",
+    "prize": 240.0
+   },
+   {
+    "date": "2021/10/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "楓賞(C1)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2021/09/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1二 三",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2021/09/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2021/08/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!?アカシアハチ(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "花見月特別(3歳)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "椿賞(OP)(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ベストレイン特別(3歳未格)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2021/01/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2020/11/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2020/10/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "2",
+    "prize": 76.0
+   },
+   {
+    "date": "2020/10/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アマリネデビュー(2歳)",
+    "finish": "3",
+    "prize": 67.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2022/05/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/04/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/12/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/10/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/02/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

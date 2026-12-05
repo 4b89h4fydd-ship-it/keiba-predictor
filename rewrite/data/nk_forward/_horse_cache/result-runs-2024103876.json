@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024103876",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-21",
+   "track": "佐賀",
+   "raceNumber": 1,
+   "raceId": "202655112101",
+   "title": "パッカルくんのおとし(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 94.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-09",
+   "track": "佐賀",
+   "raceNumber": 1,
+   "raceId": "202655110901",
+   "title": "2歳ー5組",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 86.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-01",
+   "track": "佐賀",
+   "raceNumber": 1,
+   "raceId": "202655110101",
+   "title": "博多和牛杯(2歳)",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 87.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-26",
+   "track": "中山",
+   "raceNumber": 1,
+   "raceId": "202606040801",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-12",
+   "track": "中山",
+   "raceNumber": 6,
+   "raceId": "202606040306",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 75.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

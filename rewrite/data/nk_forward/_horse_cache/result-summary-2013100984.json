@@ -1,0 +1,304 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013100984",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2019/07/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "中頓別町北緯45度夏(B4)",
+    "finish": "4",
+    "prize": 5.5
+   },
+   {
+    "date": "2019/06/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アヤメ特別(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フリオーソ賞(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ビオラ特別(B3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "カタクリ特別(C1)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2019/04/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "門別温泉とねっこの湯(C1)",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2018/11/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ひいらぎ特別(B4)",
+    "finish": "5",
+    "prize": 2.7
+   },
+   {
+    "date": "2018/10/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "イチョウ特別(B4)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ルシナ特別(B4)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "メランポジューム特別(B3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "十勝軽種馬農協特別(B4)",
+    "finish": "3",
+    "prize": 8.3
+   },
+   {
+    "date": "2018/08/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町商工会特別(B4)",
+    "finish": "2",
+    "prize": 11.0
+   },
+   {
+    "date": "2018/07/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "新ひだか夏まつり特別(B2)",
+    "finish": "2",
+    "prize": 12.0
+   },
+   {
+    "date": "2018/06/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ベニバナ特別(C1)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2018/06/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ジャスミン特別(C1)",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2018/05/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "新冠町サラブレッド銀(C3)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2018/05/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "藤特別(C3)",
+    "finish": "2",
+    "prize": 8.0
+   },
+   {
+    "date": "2018/04/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ジャンボホタテホッキ(C4)",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2017/11/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "カトレア特別(C3)",
+    "finish": "2",
+    "prize": 6.0
+   },
+   {
+    "date": "2017/10/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー3C4",
+    "finish": "3",
+    "prize": 3.0
+   },
+   {
+    "date": "2017/10/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "2",
+    "prize": 4.0
+   },
+   {
+    "date": "2017/07/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "4",
+    "prize": 2.0
+   },
+   {
+    "date": "2017/06/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "「AIRDODP」賞(C4)",
+    "finish": "2",
+    "prize": 4.0
+   },
+   {
+    "date": "2017/05/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2017/05/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "4",
+    "prize": 2.0
+   },
+   {
+    "date": "2016/11/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ひいらぎ特別(C3)",
+    "finish": "5",
+    "prize": 1.5
+   },
+   {
+    "date": "2016/10/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー7",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2016/09/17",
+    "venue": "4中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/28",
+    "venue": "2新潟10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/04",
+    "venue": "3東京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/03/12",
+    "venue": "2中京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/02/07",
+    "venue": "1東京4",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 6,
+  "ovs_wins": 0,
+  "last_date": "2019/07/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/05/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/06/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/05/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/04/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/05/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/10/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

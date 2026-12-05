@@ -1,0 +1,177 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016101492",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2021/04/18",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "京葉S(L)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/16",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "カーバンクルS(OP)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/06",
+    "venue": "5中山2",
+    "circuit": "JRA",
+    "race_name": "ラピスラズリS(L)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/25",
+    "venue": "4新潟6",
+    "circuit": "JRA",
+    "race_name": "ルミエールオータムD(L)",
+    "finish": "5",
+    "prize": 250.0
+   },
+   {
+    "date": "2020/06/21",
+    "venue": "1函館4",
+    "circuit": "JRA",
+    "race_name": "函館スプリントS(GIII)",
+    "finish": "3",
+    "prize": 988.1
+   },
+   {
+    "date": "2020/06/14",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "UHB杯(3勝クラス)",
+    "finish": "1",
+    "prize": 1854.3
+   },
+   {
+    "date": "2020/05/03",
+    "venue": "1福島8",
+    "circuit": "JRA",
+    "race_name": "バーデンバーデンC(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/12",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "大阪ーハンブルクC(3勝クラス)",
+    "finish": "3",
+    "prize": 465.0
+   },
+   {
+    "date": "2020/03/08",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "アクアマリンS(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/15",
+    "venue": "4中京6",
+    "circuit": "JRA",
+    "race_name": "浜松S(3勝クラス)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/03",
+    "venue": "3福島2",
+    "circuit": "JRA",
+    "race_name": "みちのくS(3勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/04",
+    "venue": "1札幌4",
+    "circuit": "JRA",
+    "race_name": "UHB賞(OP)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/20",
+    "venue": "2函館5",
+    "circuit": "JRA",
+    "race_name": "函館日刊スポーツ杯(3勝クラス)",
+    "finish": "2",
+    "prize": 739.8
+   },
+   {
+    "date": "2019/06/30",
+    "venue": "1函館6",
+    "circuit": "JRA",
+    "race_name": "道新スポーツ杯(2勝クラス)",
+    "finish": "1",
+    "prize": 1530.8
+   },
+   {
+    "date": "2019/06/15",
+    "venue": "1函館1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 750.0
+   },
+   {
+    "date": "2018/12/09",
+    "venue": "4中京4",
+    "circuit": "JRA",
+    "race_name": "つわぶき賞(500万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/10",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/04/18",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "函館スプリントS",
+    "grade": "G3",
+    "prize": 988.1,
+    "date": "2020/06/21",
+    "race_name": "函館スプリントS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2020/06/14",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/06/30",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/06/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/11/10",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

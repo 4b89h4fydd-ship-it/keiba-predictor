@@ -1,0 +1,104 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020105285",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2024/10/14",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "白秋S(3勝クラス)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/14",
+    "venue": "4中山3",
+    "circuit": "JRA",
+    "race_name": "初風S(3勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/17",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "関西TVローズS(GII)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/26",
+    "venue": "3新潟5",
+    "circuit": "JRA",
+    "race_name": "長岡S(3勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/07",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "NHKマイルC(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/15",
+    "venue": "2阪神7",
+    "circuit": "JRA",
+    "race_name": "アーリントンC(GIII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/04",
+    "venue": "1中京11",
+    "circuit": "JRA",
+    "race_name": "エルフィンS(L)",
+    "finish": "1",
+    "prize": 2023.1
+   },
+   {
+    "date": "2022/12/10",
+    "venue": "6中京3",
+    "circuit": "JRA",
+    "race_name": "つわぶき賞(1勝クラス)",
+    "finish": "5",
+    "prize": 103.0
+   },
+   {
+    "date": "2022/11/13",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 520.0
+   },
+   {
+    "date": "2022/10/22",
+    "venue": "4阪神6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/10/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/02/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/11/13",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

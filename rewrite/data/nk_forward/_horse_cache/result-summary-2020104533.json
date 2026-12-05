@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104533",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2024/07/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "うらかわ馬フェスタ特(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高地区測量設計協会(B3)",
+    "finish": "4",
+    "prize": 9.1
+   },
+   {
+    "date": "2024/05/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ノーザンホースパーク(B4)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アネモネ賞(C3)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2022/12/11",
+    "venue": "6中京4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 78.0
+   },
+   {
+    "date": "2022/10/08",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/25",
+    "venue": "5中京7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/07/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/04/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

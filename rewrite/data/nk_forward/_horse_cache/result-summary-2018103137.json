@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018103137",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/05/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C18組",
+    "finish": "2",
+    "prize": 11.6
+   },
+   {
+    "date": "2022/05/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C19組",
+    "finish": "3",
+    "prize": 7.0
+   },
+   {
+    "date": "2022/04/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "山崎川特別(C)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C24組",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2021/03/14",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/21",
+    "venue": "5東京5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/05/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/04/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

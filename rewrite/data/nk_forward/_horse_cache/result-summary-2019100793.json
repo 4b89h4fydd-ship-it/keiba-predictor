@@ -1,0 +1,188 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019100793",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/03/14",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/31",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2022/12/12",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "オッズパークAI予想(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "てっちゃんセカンド・(C)",
+    "finish": "5",
+    "prize": 3.2
+   },
+   {
+    "date": "2022/11/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C22組",
+    "finish": "5",
+    "prize": 3.2
+   },
+   {
+    "date": "2022/10/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C21組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "翼斗君ありさ結婚おめ(C)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳8組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "亜希子ありがとう記念(3歳)",
+    "finish": "5",
+    "prize": 3.2
+   },
+   {
+    "date": "2022/06/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "4",
+    "prize": 5.2
+   },
+   {
+    "date": "2022/05/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳13組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2022/05/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳10組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳8組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流摩耶山特別",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/15",
+    "venue": "1小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/18",
+    "venue": "6阪神5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/03/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/05/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

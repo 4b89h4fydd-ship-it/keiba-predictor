@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2006101699",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2010/01/25",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2五 六七",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2010/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2九 十11",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2009/12/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2009/11/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳三 四",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2009/11/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2009/10/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2009/09/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳3組",
+    "finish": "1",
+    "prize": 23.0
+   },
+   {
+    "date": "2009/08/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳5組",
+    "finish": "1",
+    "prize": 23.0
+   },
+   {
+    "date": "2009/08/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳6組",
+    "finish": "1",
+    "prize": 23.0
+   },
+   {
+    "date": "2009/07/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳11組",
+    "finish": "1",
+    "prize": 23.0
+   },
+   {
+    "date": "2009/06/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳10組",
+    "finish": "1",
+    "prize": 23.0
+   },
+   {
+    "date": "2009/06/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "サラ3歳13組",
+    "finish": "2",
+    "prize": 5.9
+   },
+   {
+    "date": "2009/04/25",
+    "venue": "2東京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2009/04/11",
+    "venue": "3中山5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2009/03/22",
+    "venue": "2中山8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2009/02/14",
+    "venue": "2京都5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2009/01/24",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/12/28",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/11/30",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/11/08",
+    "venue": "5東京1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 7,
+  "ovs_wins": 0,
+  "last_date": "2010/01/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2010/01/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2009/11/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2009/09/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2009/08/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2009/08/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2009/07/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2009/06/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

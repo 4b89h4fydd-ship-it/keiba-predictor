@@ -1,0 +1,104 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018102966",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2021/11/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C15組",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2021/11/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C22組",
+    "finish": "3",
+    "prize": 5.8
+   },
+   {
+    "date": "2021/10/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C22組",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2021/08/28",
+    "venue": "2札幌5",
+    "circuit": "JRA",
+    "race_name": "摩周湖特別(2勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/18",
+    "venue": "1福島6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/04",
+    "venue": "1福島2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 77.0
+   },
+   {
+    "date": "2021/04/24",
+    "venue": "1新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/28",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/13",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/17",
+    "venue": "4新潟3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2021/11/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/11/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/10/28",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

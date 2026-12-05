@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105758",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "安部温泉結婚するよ杯(C2)",
+    "finish": "4",
+    "prize": 5.5
+   },
+   {
+    "date": "2026/11/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "春樹と汐織結婚☆愛が(C2特別)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "拓くん&ななみちゃん(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "のがのがタイム48記(C2)",
+    "finish": "4",
+    "prize": 5.5
+   },
+   {
+    "date": "2026/09/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3特編(3歳3)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/08/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 8",
+    "finish": "4",
+    "prize": 5.5
+   },
+   {
+    "date": "2026/08/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "東西回胴連12周年記(3歳)",
+    "finish": "3",
+    "prize": 7.7
+   },
+   {
+    "date": "2026/07/11",
+    "venue": "2福島5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

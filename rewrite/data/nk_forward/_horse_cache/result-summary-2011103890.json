@@ -1,0 +1,261 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011103890",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2016/07/31",
+    "venue": "1札幌2",
+    "circuit": "JRA",
+    "race_name": "クイーンS(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/12",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "マーメイドS(GIII)",
+    "finish": "1",
+    "prize": 3650.4
+   },
+   {
+    "date": "2016/05/15",
+    "venue": "3京都8",
+    "circuit": "JRA",
+    "race_name": "パールS(1600万下)",
+    "finish": "1",
+    "prize": 1844.5
+   },
+   {
+    "date": "2016/03/13",
+    "venue": "1阪神6",
+    "circuit": "JRA",
+    "race_name": "うずしおS(1600万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/02/06",
+    "venue": "1東京3",
+    "circuit": "JRA",
+    "race_name": "初音S(1600万下)",
+    "finish": "2",
+    "prize": 738.6
+   },
+   {
+    "date": "2015/11/15",
+    "venue": "5京都4",
+    "circuit": "JRA",
+    "race_name": "エリザベス女王杯(GI)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/27",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "ムーンライトH(1600万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/13",
+    "venue": "4阪神2",
+    "circuit": "JRA",
+    "race_name": "西宮S(1600万下)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/06/14",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "マーメイドS(GIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/25",
+    "venue": "1福島5",
+    "circuit": "JRA",
+    "race_name": "福島牝馬S(GIII)",
+    "finish": "2",
+    "prize": 1516.2
+   },
+   {
+    "date": "2015/03/29",
+    "venue": "2阪神2",
+    "circuit": "JRA",
+    "race_name": "四国新聞杯(1000万下)",
+    "finish": "1",
+    "prize": 1517.5
+   },
+   {
+    "date": "2015/03/07",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "千里山特別(1000万下)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/19",
+    "venue": "4京都5",
+    "circuit": "JRA",
+    "race_name": "秋華賞(GI)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/21",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "関西TVローズS(GII)",
+    "finish": "3",
+    "prize": 1317.2
+   },
+   {
+    "date": "2014/08/30",
+    "venue": "2小倉9",
+    "circuit": "JRA",
+    "race_name": "西海賞(1000万下)",
+    "finish": "4",
+    "prize": 220.0
+   },
+   {
+    "date": "2014/07/27",
+    "venue": "3中京8",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 730.0
+   },
+   {
+    "date": "2014/04/13",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/08",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "チューリップ賞(GIII)",
+    "finish": "3",
+    "prize": 856.6
+   },
+   {
+    "date": "2014/01/13",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "フェアリーS(GIII)",
+    "finish": "3",
+    "prize": 858.4
+   },
+   {
+    "date": "2013/12/01",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2013/10/27",
+    "venue": "4京都9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2013/08/17",
+    "venue": "2小倉7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2013/06/30",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/07/31",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "マーメイドS",
+    "grade": "G3",
+    "prize": 3650.4,
+    "date": "2016/06/12",
+    "race_name": "マーメイドS(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "福島牝馬S",
+    "grade": "G3",
+    "prize": 1516.2,
+    "date": "2015/04/25",
+    "race_name": "福島牝馬S(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "関西TVローズS",
+    "grade": "G2",
+    "prize": 1317.2,
+    "date": "2014/09/21",
+    "race_name": "関西TVローズS(GII)"
+   },
+   {
+    "finish": 3,
+    "name": "チューリップ賞",
+    "grade": "G3",
+    "prize": 856.6,
+    "date": "2014/03/08",
+    "race_name": "チューリップ賞(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "フェアリーS",
+    "grade": "G3",
+    "prize": 858.4,
+    "date": "2014/01/13",
+    "race_name": "フェアリーS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2016/06/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/05/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2015/03/29",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2014/07/27",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2013/12/01",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

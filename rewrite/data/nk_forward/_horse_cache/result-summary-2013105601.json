@@ -1,0 +1,141 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105601",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2017/04/02",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "船橋市80周年記念(1600万下)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/12",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "雲雀S(1600万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/08",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "サンライズS(1600万下)",
+    "finish": "2",
+    "prize": 739.8
+   },
+   {
+    "date": "2016/12/18",
+    "venue": "5中山6",
+    "circuit": "JRA",
+    "race_name": "南総S(1600万下)",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2016/09/04",
+    "venue": "2新潟12",
+    "circuit": "JRA",
+    "race_name": "飯豊特別(1000万下)",
+    "finish": "1",
+    "prize": 1528.7
+   },
+   {
+    "date": "2016/07/17",
+    "venue": "2福島6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 750.0
+   },
+   {
+    "date": "2016/02/07",
+    "venue": "1東京4",
+    "circuit": "JRA",
+    "race_name": "春菜賞(500万下)",
+    "finish": "3",
+    "prize": 255.0
+   },
+   {
+    "date": "2016/01/11",
+    "venue": "1中山4",
+    "circuit": "JRA",
+    "race_name": "フェアリーS(GIII)",
+    "finish": "3",
+    "prize": 888.2
+   },
+   {
+    "date": "2015/11/14",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2015/10/18",
+    "venue": "4東京5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2015/09/21",
+    "venue": "4中山5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2015/06/20",
+    "venue": "3東京5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2015/06/06",
+    "venue": "3東京1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/04/02",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "フェアリーS",
+    "grade": "G3",
+    "prize": 888.2,
+    "date": "2016/01/11",
+    "race_name": "フェアリーS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2016/09/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/07/17",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2015/11/14",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

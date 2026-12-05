@@ -1,0 +1,337 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019100630",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/18",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "ブラジルC(L)",
+    "finish": "3",
+    "prize": 604.1
+   },
+   {
+    "date": "2026/09/26",
+    "venue": "4阪神8",
+    "circuit": "JRA",
+    "race_name": "シリウスS(GIII)",
+    "finish": "4",
+    "prize": 570.0
+   },
+   {
+    "date": "2026/08/23",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "名古屋城S(OP)",
+    "finish": "4",
+    "prize": 330.0
+   },
+   {
+    "date": "2026/06/13",
+    "venue": "3阪神3",
+    "circuit": "JRA",
+    "race_name": "三宮S(OP)",
+    "finish": "4",
+    "prize": 330.0
+   },
+   {
+    "date": "2026/04/18",
+    "venue": "2阪神7",
+    "circuit": "JRA",
+    "race_name": "アンタレスS(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/29",
+    "venue": "3中山2",
+    "circuit": "JRA",
+    "race_name": "マーチS(GIII)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/28",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "仁川S(L)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/25",
+    "venue": "1京都9",
+    "circuit": "JRA",
+    "race_name": "プロキオンS(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/21",
+    "venue": "5阪神6",
+    "circuit": "JRA",
+    "race_name": "ベテルギウスS(L)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/12",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "太秦S(OP)",
+    "finish": "1",
+    "prize": 2219.6
+   },
+   {
+    "date": "2025/08/30",
+    "venue": "4中京3",
+    "circuit": "JRA",
+    "race_name": "名古屋城S(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/20",
+    "venue": "2小倉8",
+    "circuit": "JRA",
+    "race_name": "小倉記念(GIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/17",
+    "venue": "1新潟5",
+    "circuit": "JRA",
+    "race_name": "新潟大賞典(GIII)",
+    "finish": "3",
+    "prize": 1108.0
+   },
+   {
+    "date": "2024/12/28",
+    "venue": "7京都9",
+    "circuit": "JRA",
+    "race_name": "ベテルギウスS(L)",
+    "finish": "4",
+    "prize": 360.0
+   },
+   {
+    "date": "2024/11/03",
+    "venue": "6京都2",
+    "circuit": "JRA",
+    "race_name": "みやこS(GIII)",
+    "finish": "4",
+    "prize": 600.0
+   },
+   {
+    "date": "2024/09/28",
+    "venue": "3中京8",
+    "circuit": "JRA",
+    "race_name": "シリウスS(GIII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/07",
+    "venue": "3小倉4",
+    "circuit": "JRA",
+    "race_name": "プロキオンS(GIII)",
+    "finish": "4",
+    "prize": 570.0
+   },
+   {
+    "date": "2024/05/18",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "平安S(GIII)",
+    "finish": "2",
+    "prize": 1516.0
+   },
+   {
+    "date": "2024/04/28",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "天皇賞(春)(GI)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/06",
+    "venue": "2阪神5",
+    "circuit": "JRA",
+    "race_name": "大阪ーハンブルクC(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/17",
+    "venue": "1中京4",
+    "circuit": "JRA",
+    "race_name": "名古屋城S(OP)",
+    "finish": "3",
+    "prize": 554.1
+   },
+   {
+    "date": "2024/02/03",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "アルデバランS(OP)",
+    "finish": "2",
+    "prize": 887.8
+   },
+   {
+    "date": "2023/12/28",
+    "venue": "5阪神9",
+    "circuit": "JRA",
+    "race_name": "ベテルギウスS(L)",
+    "finish": "2",
+    "prize": 969.2
+   },
+   {
+    "date": "2023/09/17",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "ラジオ日本賞(OP)",
+    "finish": "3",
+    "prize": 554.8
+   },
+   {
+    "date": "2023/03/26",
+    "venue": "3中山2",
+    "circuit": "JRA",
+    "race_name": "マーチS(GIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/04",
+    "venue": "6中京2",
+    "circuit": "JRA",
+    "race_name": "チャンピオンズC(GI)",
+    "finish": "3",
+    "prize": 3049.2
+   },
+   {
+    "date": "2022/11/06",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "みやこS(GIII)",
+    "finish": "4",
+    "prize": 600.0
+   },
+   {
+    "date": "2022/10/01",
+    "venue": "5中京8",
+    "circuit": "JRA",
+    "race_name": "シリウスS(GIII)",
+    "finish": "2",
+    "prize": 1517.0
+   },
+   {
+    "date": "2022/08/07",
+    "venue": "2新潟4",
+    "circuit": "JRA",
+    "race_name": "レパードS(GIII)",
+    "finish": "3",
+    "prize": 1007.7
+   },
+   {
+    "date": "2022/07/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジャパンダートダービ(JpnI)",
+    "finish": "4",
+    "prize": 600.0
+   },
+   {
+    "date": "2022/05/22",
+    "venue": "3中京6",
+    "circuit": "JRA",
+    "race_name": "鳳雛S(L)",
+    "finish": "1",
+    "prize": 1924.5
+   },
+   {
+    "date": "2022/03/19",
+    "venue": "1阪神11",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 750.0
+   },
+   {
+    "date": "2022/01/10",
+    "venue": "1中京4",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "1",
+    "prize": 600.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/18",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "新潟大賞典",
+    "grade": "G3",
+    "prize": 1108.0,
+    "date": "2025/05/17",
+    "race_name": "新潟大賞典(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "平安S",
+    "grade": "G3",
+    "prize": 1516.0,
+    "date": "2024/05/18",
+    "race_name": "平安S(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "チャンピオンズC",
+    "grade": "G1",
+    "prize": 3049.2,
+    "date": "2022/12/04",
+    "race_name": "チャンピオンズC(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "シリウスS",
+    "grade": "G3",
+    "prize": 1517.0,
+    "date": "2022/10/01",
+    "race_name": "シリウスS(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "レパードS",
+    "grade": "G3",
+    "prize": 1007.7,
+    "date": "2022/08/07",
+    "race_name": "レパードS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/10/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/05/22",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/03/19",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/01/10",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

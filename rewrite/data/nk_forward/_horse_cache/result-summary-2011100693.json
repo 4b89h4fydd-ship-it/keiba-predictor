@@ -1,0 +1,185 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011100693",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2016/07/30",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "1",
+    "prize": 750.0
+   },
+   {
+    "date": "2016/06/26",
+    "venue": "3東京8",
+    "circuit": "JRA",
+    "race_name": "パラダイスS(OP)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/22",
+    "venue": "1新潟8",
+    "circuit": "JRA",
+    "race_name": "韋駄天S(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/13",
+    "venue": "4阪神2",
+    "circuit": "JRA",
+    "race_name": "セントウルS(GII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/09",
+    "venue": "1札幌4",
+    "circuit": "JRA",
+    "race_name": "UHB賞(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/05",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "CBC賞(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/31",
+    "venue": "3京都12",
+    "circuit": "JRA",
+    "race_name": "安土城S(OP)",
+    "finish": "2",
+    "prize": 890.6
+   },
+   {
+    "date": "2015/02/01",
+    "venue": "2京都2",
+    "circuit": "JRA",
+    "race_name": "シルクロードS(GIII)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/04",
+    "venue": "1京都1",
+    "circuit": "JRA",
+    "race_name": "スポニチ賞京都金杯(GIII)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/23",
+    "venue": "5京都6",
+    "circuit": "JRA",
+    "race_name": "マイルチャンピオンS(GI)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/11",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "NHKマイルC(GI)",
+    "finish": "5",
+    "prize": 920.0
+   },
+   {
+    "date": "2014/04/13",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "4",
+    "prize": 1300.0
+   },
+   {
+    "date": "2014/03/16",
+    "venue": "1阪神6",
+    "circuit": "JRA",
+    "race_name": "フィリーズレビュー(GII)",
+    "finish": "5",
+    "prize": 500.0
+   },
+   {
+    "date": "2013/12/08",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "阪神ジュベナイルF(GI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/05",
+    "venue": "4京都1",
+    "circuit": "JRA",
+    "race_name": "デイリー杯2歳S(GII)",
+    "finish": "1",
+    "prize": 3644.1
+   },
+   {
+    "date": "2013/09/01",
+    "venue": "2小倉12",
+    "circuit": "JRA",
+    "race_name": "小倉2歳S(GIII)",
+    "finish": "1",
+    "prize": 3053.2
+   },
+   {
+    "date": "2013/07/27",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/07/30",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "デイリー杯2歳S",
+    "grade": "G2",
+    "prize": 3644.1,
+    "date": "2013/10/05",
+    "race_name": "デイリー杯2歳S(GII)"
+   },
+   {
+    "finish": 1,
+    "name": "小倉2歳S",
+    "grade": "G3",
+    "prize": 3053.2,
+    "date": "2013/09/01",
+    "race_name": "小倉2歳S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2016/07/30",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2013/10/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2013/09/01",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2013/07/27",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

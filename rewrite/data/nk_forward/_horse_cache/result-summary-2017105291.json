@@ -1,0 +1,176 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017105291",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1四 五六 ア(C1五)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2022/03/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!卵はサンサンエ(C2)",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2022/02/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!八丈島レモンジ(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/31",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2一 二三(C2二)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2021/05/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カイヤナイト2200(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フォークソング賞(C1)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ミュージック賞(C1)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!?明日開催池尻(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2021/01/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋生まれの除菌水e(C1)",
+    "finish": "2",
+    "prize": 60.0
+   },
+   {
+    "date": "2021/01/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "18thゴールデンホ(C1C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フォーチュン賞(C2)",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2020/10/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2020/09/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2020/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "大漁勝利!のぞみグラ(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "魅惑のタイフードアジ(3歳)",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2019/12/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋競馬プレゼントキ(2歳)",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2019/11/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ユーカリデビュー(2歳)",
+    "finish": "2",
+    "prize": 108.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2022/04/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/03/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/11/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/10/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/01/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

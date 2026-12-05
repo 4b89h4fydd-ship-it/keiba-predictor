@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014100126",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2017/10/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー11",
+    "finish": "3",
+    "prize": 2.5
+   },
+   {
+    "date": "2017/10/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "梅ちゃん修作爆勝特別(C3)",
+    "finish": "3",
+    "prize": 2.5
+   },
+   {
+    "date": "2017/09/20",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー4",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2017/09/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "佐久間まゆ生誕祭特別(C3)",
+    "finish": "3",
+    "prize": 1.5
+   },
+   {
+    "date": "2017/08/26",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "カヌーで川下り特別(3歳)",
+    "finish": "2",
+    "prize": 5.0
+   },
+   {
+    "date": "2017/08/05",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー1",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2017/07/22",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "エメラルドメロン特別(3歳)",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2017/07/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "土佐あかうし特別(3歳)",
+    "finish": "3",
+    "prize": 2.5
+   },
+   {
+    "date": "2017/06/10",
+    "venue": "3阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/20",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/15",
+    "venue": "4京都4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2016/10/01",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/25",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2017/10/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/08/05",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

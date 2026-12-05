@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021106624",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/12/27",
+    "venue": "5阪神7",
+    "circuit": "JRA",
+    "race_name": "摩耶S(3勝クラス)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/22",
+    "venue": "3阪神6",
+    "circuit": "JRA",
+    "race_name": "姫路S(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/10",
+    "venue": "2京都5",
+    "circuit": "JRA",
+    "race_name": "4歳以上2勝クラス",
+    "finish": "1",
+    "prize": 1140.0
+   },
+   {
+    "date": "2025/03/23",
+    "venue": "1阪神8",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2024/07/06",
+    "venue": "3小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/12/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/05/10",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/03/23",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/07/06",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

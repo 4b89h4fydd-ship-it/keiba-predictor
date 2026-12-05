@@ -1,0 +1,140 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018105359",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/02/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "海神スプリント(B3)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "睦月特別(B3C1)",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2021/12/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ラベンダーダッシュ(C1C2)",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2021/10/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "パキラ賞(C1)",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2021/09/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!八幡平バイオレ(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2021/09/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!サンサンエッグ(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2021/08/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "イエローゴールド特別(3歳)",
+    "finish": "4",
+    "prize": 25.0
+   },
+   {
+    "date": "2021/07/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "西瓜特別(3歳)",
+    "finish": "5",
+    "prize": 20.0
+   },
+   {
+    "date": "2020/12/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋ジュベナイルフィ(2歳)",
+    "finish": "4",
+    "prize": 45.0
+   },
+   {
+    "date": "2020/11/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ローレル賞【地方交流(重賞)",
+    "finish": "5",
+    "prize": 60.0
+   },
+   {
+    "date": "2020/10/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "小町特別(2歳)",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2020/08/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "リリーカップ〔H3〕(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フルールカップ〔H3(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/02/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/09/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/09/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/06/03",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

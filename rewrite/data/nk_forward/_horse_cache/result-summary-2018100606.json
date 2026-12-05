@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2018100606",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-06",
  "value": {
   "races": [
+   {
+    "date": "2026/12/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "勝島王冠競走(重賞)",
+    "finish": "13",
+    "prize": 0.0
+   },
    {
     "date": "2026/10/28",
     "venue": "大井",
@@ -360,7 +368,7 @@
   "jra_wins": 0,
   "nar_wins": 13,
   "ovs_wins": 0,
-  "last_date": "2026/10/28",
+  "last_date": "2026/12/02",
   "graded": [],
   "win_races": [
    {

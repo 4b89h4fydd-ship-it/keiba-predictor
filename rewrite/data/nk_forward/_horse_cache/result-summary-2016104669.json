@@ -1,0 +1,205 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104669",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/03/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "’22ティアラC(A2)",
+    "finish": "3",
+    "prize": 102.0
+   },
+   {
+    "date": "2021/11/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "JBCレディスクラシ(JpnI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "レディスプレリュード(JpnII)",
+    "finish": "5",
+    "prize": 155.0
+   },
+   {
+    "date": "2021/09/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "秋桜(重賞)",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2021/07/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングレディー(JpnIII)",
+    "finish": "3",
+    "prize": 500.0
+   },
+   {
+    "date": "2021/06/02",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "水無月特別(A2)",
+    "finish": "2",
+    "prize": 122.5
+   },
+   {
+    "date": "2021/04/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東風賞競走(B1B2)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2021/03/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "エンプレス杯(JpnII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/27",
+    "venue": "6阪神8",
+    "circuit": "JRA",
+    "race_name": "フォーチュンC(3勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/06",
+    "venue": "3新潟8",
+    "circuit": "JRA",
+    "race_name": "古町S(3勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/04",
+    "venue": "2福島1",
+    "circuit": "JRA",
+    "race_name": "安達太良S(3勝クラス)",
+    "finish": "5",
+    "prize": 182.0
+   },
+   {
+    "date": "2020/05/16",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "4歳以上2勝クラス",
+    "finish": "1",
+    "prize": 1100.0
+   },
+   {
+    "date": "2020/04/11",
+    "venue": "2阪神5",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "1",
+    "prize": 760.0
+   },
+   {
+    "date": "2020/02/16",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "2",
+    "prize": 300.0
+   },
+   {
+    "date": "2020/01/26",
+    "venue": "1小倉4",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/23",
+    "venue": "5京都7",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/03",
+    "venue": "2小倉3",
+    "circuit": "JRA",
+    "race_name": "都井岬特別(1勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/23",
+    "venue": "3中山1",
+    "circuit": "JRA",
+    "race_name": "ミモザ賞(500万下)",
+    "finish": "3",
+    "prize": 253.2
+   },
+   {
+    "date": "2018/12/28",
+    "venue": "5阪神9",
+    "circuit": "JRA",
+    "race_name": "2歳500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/23",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2022/03/16",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "スパーキングレディー",
+    "grade": "G3",
+    "prize": 500.0,
+    "date": "2021/07/08",
+    "race_name": "スパーキングレディー(JpnIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2021/09/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/04/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/05/16",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/04/11",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/09/23",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

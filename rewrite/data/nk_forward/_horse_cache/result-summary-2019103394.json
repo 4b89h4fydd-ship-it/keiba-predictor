@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019103394",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/08/08",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2022/07/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "夏の陣ダッシュ(C1C2)",
+    "finish": "3",
+    "prize": 37.5
+   },
+   {
+    "date": "2022/03/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若草特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインマッチ特別(3歳)",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2022/01/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2022/01/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳三 四",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2021/07/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "4",
+    "prize": 33.0
+   },
+   {
+    "date": "2021/06/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ライラックデビュー(2歳)",
+    "finish": "2",
+    "prize": 108.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/08/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/08/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/01/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/01/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

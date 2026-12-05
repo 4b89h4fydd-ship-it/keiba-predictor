@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017105585",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/05/21",
+    "venue": "2東京9",
+    "circuit": "JRA",
+    "race_name": "メイS(OP)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/06",
+    "venue": "1小倉8",
+    "circuit": "JRA",
+    "race_name": "関門橋S(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/08",
+    "venue": "1札幌5",
+    "circuit": "JRA",
+    "race_name": "札幌日経OP(L)",
+    "finish": "5",
+    "prize": 260.0
+   },
+   {
+    "date": "2020/05/31",
+    "venue": "3京都12",
+    "circuit": "JRA",
+    "race_name": "白百合S(L)",
+    "finish": "1",
+    "prize": 2020.3
+   },
+   {
+    "date": "2020/01/19",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "京成杯(GIII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/07",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "エリカ賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1023.8
+   },
+   {
+    "date": "2019/10/27",
+    "venue": "4京都9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2019/10/06",
+    "venue": "4京都2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/05/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/05/31",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/12/07",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2019/10/27",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

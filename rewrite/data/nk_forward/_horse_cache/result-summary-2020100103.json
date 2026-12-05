@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2020100103",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-06",
  "value": {
   "races": [
+   {
+    "date": "2026/12/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "しながわ魅力発掘賞競(C1三)",
+    "finish": "12",
+    "prize": 0.0
+   },
    {
     "date": "2026/11/20",
     "venue": "大井",
@@ -392,7 +400,7 @@
   "jra_wins": 1,
   "nar_wins": 1,
   "ovs_wins": 0,
-  "last_date": "2026/11/20",
+  "last_date": "2026/12/04",
   "graded": [],
   "win_races": [
    {

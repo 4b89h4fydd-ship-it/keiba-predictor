@@ -1,0 +1,120 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022101280",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/14",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ドレフォン・プレミア(B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "一般社団法人東京馬主(B3)",
+    "finish": "4",
+    "prize": 9.1
+   },
+   {
+    "date": "2026/08/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "スイレン特別(B3)",
+    "finish": "2",
+    "prize": 18.2
+   },
+   {
+    "date": "2026/07/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "新冠町ふるさと納税特(B3)",
+    "finish": "2",
+    "prize": 18.2
+   },
+   {
+    "date": "2026/06/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(B4)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2026/06/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アガパンサス特別(C1)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2026/05/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "カルミア特別(C1)",
+    "finish": "2",
+    "prize": 15.4
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "カーネーション特別(C3)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2026/04/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/07/06",
+    "venue": "2福島4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

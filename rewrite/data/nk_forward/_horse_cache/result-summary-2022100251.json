@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022100251",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/01/07",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若鷹特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新風特別(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "5",
+    "prize": 26.0
+   },
+   {
+    "date": "2024/07/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "1",
+    "prize": 260.0
+   },
+   {
+    "date": "2024/06/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "4",
+    "prize": 63.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/01/07",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/07/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

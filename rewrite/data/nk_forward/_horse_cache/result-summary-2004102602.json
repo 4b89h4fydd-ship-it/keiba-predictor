@@ -1,0 +1,192 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2004102602",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2008/10/05",
+    "venue": "4中山8",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 740.0
+   },
+   {
+    "date": "2008/09/21",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "2",
+    "prize": 300.0
+   },
+   {
+    "date": "2008/07/20",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/05/31",
+    "venue": "3東京3",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "2",
+    "prize": 300.0
+   },
+   {
+    "date": "2008/05/11",
+    "venue": "1新潟4",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2008/04/19",
+    "venue": "1福島3",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "2",
+    "prize": 290.0
+   },
+   {
+    "date": "2008/03/29",
+    "venue": "1中京9",
+    "circuit": "JRA",
+    "race_name": "渥美特別(500万下)",
+    "finish": "2",
+    "prize": 434.4
+   },
+   {
+    "date": "2008/02/09",
+    "venue": "1東京3",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/01/19",
+    "venue": "1小倉1",
+    "circuit": "JRA",
+    "race_name": "背振山特別(500万下)",
+    "finish": "3",
+    "prize": 270.3
+   },
+   {
+    "date": "2007/11/17",
+    "venue": "5東京5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "2",
+    "prize": 300.0
+   },
+   {
+    "date": "2007/10/06",
+    "venue": "4東京1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 740.0
+   },
+   {
+    "date": "2007/07/21",
+    "venue": "2新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2007/07/07",
+    "venue": "2福島7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2007/05/27",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2007/04/29",
+    "venue": "2東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2007/04/15",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2007/03/25",
+    "venue": "3中山2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2007/03/11",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2007/01/07",
+    "venue": "1中山2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2006/12/10",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2006/11/25",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2008/10/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2008/10/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2007/10/06",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100171",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/12/04",
+    "venue": "6中京2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/18",
+    "venue": "5中京4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/12/04",
+  "graded": [],
+  "win_races": []
+ }
+}

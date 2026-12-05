@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020101957",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/12/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1三組",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2023/12/04",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1三組",
+    "finish": "2",
+    "prize": 15.1
+   },
+   {
+    "date": "2023/11/20",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ムーンストーン賞(C1)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "サファイア賞(重賞)",
+    "finish": "2",
+    "prize": 87.5
+   },
+   {
+    "date": "2023/10/03",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2四組",
+    "finish": "2",
+    "prize": 12.3
+   },
+   {
+    "date": "2023/09/02",
+    "venue": "3新潟7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/12",
+    "venue": "3新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 55.0
+   },
+   {
+    "date": "2023/07/29",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 55.0
+   },
+   {
+    "date": "2023/07/08",
+    "venue": "2福島3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/17",
+    "venue": "3東京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/26",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/27",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/13",
+    "venue": "5東京4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/12/30",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/12/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

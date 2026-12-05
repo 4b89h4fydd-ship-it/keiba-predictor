@@ -1,0 +1,240 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011102451",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2015/12/05",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ターコイズ特別(AB1)",
+    "finish": "4",
+    "prize": 4.9
+   },
+   {
+    "date": "2015/11/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "栗駒賞(重賞)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2015/10/25",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "菊花特別(A)",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2015/10/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "神無月特別(A)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/28",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "東京カップけやき賞(A)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/07",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "白露特別(AB1)",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2015/08/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "盛岡舟っこ流し特別(A)",
+    "finish": "4",
+    "prize": 4.9
+   },
+   {
+    "date": "2015/08/03",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "立秋特別(A)",
+    "finish": "3",
+    "prize": 7.0
+   },
+   {
+    "date": "2015/07/19",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "文月特別(A)",
+    "finish": "5",
+    "prize": 2.4
+   },
+   {
+    "date": "2015/04/13",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "卯月特別(A)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2015/03/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "弥生特別(A)",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2015/02/14",
+    "venue": "2京都5",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/31",
+    "venue": "2京都1",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/17",
+    "venue": "1京都6",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/05",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "2",
+    "prize": 290.0
+   },
+   {
+    "date": "2014/03/22",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/08",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/09",
+    "venue": "2京都4",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/06",
+    "venue": "1京都2",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2013/12/23",
+    "venue": "5阪神9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2013/12/08",
+    "venue": "5阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2013/11/09",
+    "venue": "5京都3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/20",
+    "venue": "4京都7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2013/09/29",
+    "venue": "4阪神9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2013/09/07",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/25",
+    "venue": "2小倉10",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/10",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2015/12/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/09/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/12/23",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

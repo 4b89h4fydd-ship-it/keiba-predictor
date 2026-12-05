@@ -1,0 +1,64 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105533",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/08/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "立売堀7ハロンC2一",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2026/08/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2四",
+    "finish": "3",
+    "prize": 17.5
+   },
+   {
+    "date": "2026/07/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3二",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/04/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2一",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/03/10",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "3歳C2二",
+    "finish": "1",
+    "prize": 60.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/08/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/07/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

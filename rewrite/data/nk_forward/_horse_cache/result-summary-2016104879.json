@@ -1,0 +1,208 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016104879",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2020/11/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬杯ポイント貯(A1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "加賀白峰特別(A1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "五郎島金時賞特別(A1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "クロユリ特別(A1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "動橋ぐず焼き特別(A1)",
+    "finish": "5",
+    "prize": 9.6
+   },
+   {
+    "date": "2020/08/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "オーガスト賞(A1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬で金沢けいば(A1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "七夕スプリント特別(A1)",
+    "finish": "5",
+    "prize": 6.4
+   },
+   {
+    "date": "2020/06/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "オヤベエース特別(A1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "報知新聞社杯スーパー(A1下)",
+    "finish": "2",
+    "prize": 33.6
+   },
+   {
+    "date": "2020/05/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ネット投票は楽天競馬(A2)",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2020/05/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬でポイント貯(A1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "楽天競馬でカンタン投(A2)",
+    "finish": "2",
+    "prize": 19.6
+   },
+   {
+    "date": "2020/03/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B2 以下",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "白富士賞競走(B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ひなぎく賞競走(B3二)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "雪晴賞競走(B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/23",
+    "venue": "5京都7",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/22",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/07",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2018/09/08",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2018/08/18",
+    "venue": "2小倉7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2018/06/24",
+    "venue": "3東京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2020/11/08",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/05/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/04/07",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

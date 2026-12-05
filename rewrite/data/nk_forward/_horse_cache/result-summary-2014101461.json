@@ -1,0 +1,444 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014101461",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2021/07/26",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "夢・希望未来へ前進(B1)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/27",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "久慈市山形村短角牛賞(B1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/08",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "撫子特別(A)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "陽光特別(A)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/10",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "牡丹特別(A)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/11",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "陽春特別(A)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/14",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "浅春特別(A)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/11",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "睦月特別(A)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/31",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "歳末特別(A)",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2020/12/21",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "冬至特別(A)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/22",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ブリーダーズ・スタリ(A)",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2020/11/08",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "朝露特別(A)",
+    "finish": "3",
+    "prize": 11.2
+   },
+   {
+    "date": "2020/10/26",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "紅葉特別(A)",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2020/10/11",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "秋冷特別(A)",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2020/09/28",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "野分特別(A)",
+    "finish": "5",
+    "prize": 4.2
+   },
+   {
+    "date": "2020/01/06",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "トウケイニセイ記念(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/16",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "白嶺賞(重賞)",
+    "finish": "5",
+    "prize": 12.5
+   },
+   {
+    "date": "2019/11/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "絆C(重賞)",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2019/11/04",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "霜月特別(A)",
+    "finish": "3",
+    "prize": 11.9
+   },
+   {
+    "date": "2019/10/20",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "金華特別(A)",
+    "finish": "4",
+    "prize": 8.5
+   },
+   {
+    "date": "2019/10/07",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "寒露特別(A)",
+    "finish": "1",
+    "prize": 75.0
+   },
+   {
+    "date": "2019/09/23",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "秋分特別(A)",
+    "finish": "2",
+    "prize": 22.1
+   },
+   {
+    "date": "2019/09/08",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "白露特別(A)",
+    "finish": "4",
+    "prize": 7.5
+   },
+   {
+    "date": "2019/08/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "新涼特別(A)",
+    "finish": "4",
+    "prize": 7.5
+   },
+   {
+    "date": "2019/08/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "盛岡舟っこ流し特別(A)",
+    "finish": "4",
+    "prize": 7.5
+   },
+   {
+    "date": "2019/03/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "桃花特別(A)",
+    "finish": "4",
+    "prize": 8.5
+   },
+   {
+    "date": "2018/12/16",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "冬至特別(A)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/05",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "霜月特別(A)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/08",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "神無月特別(A)",
+    "finish": "1",
+    "prize": 85.0
+   },
+   {
+    "date": "2018/09/24",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "南部杯カウントダウン(A)",
+    "finish": "3",
+    "prize": 11.0
+   },
+   {
+    "date": "2018/08/25",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "いろはす杯新涼特別(A)",
+    "finish": "1",
+    "prize": 75.0
+   },
+   {
+    "date": "2018/08/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "納涼特別(A)",
+    "finish": "4",
+    "prize": 7.7
+   },
+   {
+    "date": "2018/07/29",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "盛夏特別(A)",
+    "finish": "1",
+    "prize": 75.0
+   },
+   {
+    "date": "2018/07/16",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "グリーンチャンネル賞(A)",
+    "finish": "3",
+    "prize": 9.7
+   },
+   {
+    "date": "2018/03/31",
+    "venue": "3中山3",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2018/03/25",
+    "venue": "3中山2",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/14",
+    "venue": "1中京2",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "CAFE403三周年(B1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2017/09/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "南部杯カウントダウン(B1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2017/09/16",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "南部杯カウントダウン(B1)",
+    "finish": "2",
+    "prize": 8.4
+   },
+   {
+    "date": "2017/08/19",
+    "venue": "2新潟7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/05",
+    "venue": "2新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2017/06/17",
+    "venue": "3東京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2017/06/04",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2017/05/13",
+    "venue": "2東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2017/04/29",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2017/03/12",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/19",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2017/02/05",
+    "venue": "1東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2016/10/23",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 7,
+  "ovs_wins": 0,
+  "last_date": "2021/07/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/10/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/10/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/10/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/08/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/07/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/10/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/09/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

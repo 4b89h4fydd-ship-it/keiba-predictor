@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014100992",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2018/10/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "魅力たくさん!丹波市(B1)",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2017/05/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳AB",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2017/04/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "第49回菊水賞(重賞)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2017/03/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳AB",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2017/03/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳AB",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2016/12/31",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "園田ジュニアC(重賞)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2016/12/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2016/09/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "初出走",
+    "finish": "1",
+    "prize": 100.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 8,
+  "ovs_wins": 0,
+  "last_date": "2018/10/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/10/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/05/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/04/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/03/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/03/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/12/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/12/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/09/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

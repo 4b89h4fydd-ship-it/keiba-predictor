@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023105479",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-22",
+   "track": "高知",
+   "raceNumber": 2,
+   "raceId": "202654112202",
+   "title": "徳島県阿波尾鶏特別(C3)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 99.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-12",
+   "track": "高知",
+   "raceNumber": 1,
+   "raceId": "202654041201",
+   "title": "3歳ー7",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": null,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-23",
+   "track": "高知",
+   "raceNumber": 1,
+   "raceId": "202654022301",
+   "title": "3歳ー4",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 99.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-19",
+   "track": "高知",
+   "raceNumber": 1,
+   "raceId": "202554101901",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 89.5,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

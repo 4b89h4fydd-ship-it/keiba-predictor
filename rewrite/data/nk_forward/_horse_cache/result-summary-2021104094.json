@@ -1,0 +1,249 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021104094",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/21",
+    "venue": "3福島5",
+    "circuit": "JRA",
+    "race_name": "福島記念(GIII)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/08",
+    "venue": "5京都2",
+    "circuit": "JRA",
+    "race_name": "みやこS(GIII)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/26",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "関屋記念(GIII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/07",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "安田記念(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/02",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "京王杯スプリングC(GII)",
+    "finish": "5",
+    "prize": 590.0
+   },
+   {
+    "date": "2026/04/04",
+    "venue": "3中山3",
+    "circuit": "JRA",
+    "race_name": "ダービー卿チャレンジ(GIII)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/10",
+    "venue": "1東京4",
+    "circuit": "JRA",
+    "race_name": "東京新聞杯(GIII)",
+    "finish": "5",
+    "prize": 410.0
+   },
+   {
+    "date": "2026/01/04",
+    "venue": "1中山1",
+    "circuit": "JRA",
+    "race_name": "日刊スポ賞中山金杯(GIII)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/22",
+    "venue": "3福島5",
+    "circuit": "JRA",
+    "race_name": "福島記念(GIII)",
+    "finish": "5",
+    "prize": 430.0
+   },
+   {
+    "date": "2025/10/05",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "毎日王冠(GII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/13",
+    "venue": "2福島6",
+    "circuit": "JRA",
+    "race_name": "七夕賞(GIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/17",
+    "venue": "1新潟5",
+    "circuit": "JRA",
+    "race_name": "新潟大賞典(GIII)",
+    "finish": "1",
+    "prize": 4356.0
+   },
+   {
+    "date": "2025/04/13",
+    "venue": "1福島2",
+    "circuit": "JRA",
+    "race_name": "福島民報杯(L)",
+    "finish": "1",
+    "prize": 2833.6
+   },
+   {
+    "date": "2025/03/30",
+    "venue": "2阪神2",
+    "circuit": "JRA",
+    "race_name": "六甲S(L)",
+    "finish": "2",
+    "prize": 1108.0
+   },
+   {
+    "date": "2024/12/07",
+    "venue": "7京都3",
+    "circuit": "JRA",
+    "race_name": "リゲルS(L)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/10",
+    "venue": "3福島4",
+    "circuit": "JRA",
+    "race_name": "福島記念(GIII)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/11",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "小倉記念(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/30",
+    "venue": "2福島2",
+    "circuit": "JRA",
+    "race_name": "ラジオNIKKEI賞(GIII)",
+    "finish": "2",
+    "prize": 1612.2
+   },
+   {
+    "date": "2024/04/14",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "皐月賞(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/03",
+    "venue": "2中山4",
+    "circuit": "JRA",
+    "race_name": "報知弥生ディープ記念(GII)",
+    "finish": "3",
+    "prize": 1411.2
+   },
+   {
+    "date": "2023/12/28",
+    "venue": "5中山9",
+    "circuit": "JRA",
+    "race_name": "ホープフルS(GI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/30",
+    "venue": "4中山8",
+    "circuit": "JRA",
+    "race_name": "芙蓉S(OP)",
+    "finish": "1",
+    "prize": 1619.6
+   },
+   {
+    "date": "2023/08/27",
+    "venue": "3新潟6",
+    "circuit": "JRA",
+    "race_name": "新潟2歳S(GIII)",
+    "finish": "5",
+    "prize": 310.0
+   },
+   {
+    "date": "2023/07/01",
+    "venue": "2福島1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/21",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "新潟大賞典",
+    "grade": "G3",
+    "prize": 4356.0,
+    "date": "2025/05/17",
+    "race_name": "新潟大賞典(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "ラジオNIKKEI賞",
+    "grade": "G3",
+    "prize": 1612.2,
+    "date": "2024/06/30",
+    "race_name": "ラジオNIKKEI賞(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "報知弥生ディープ記念",
+    "grade": "G2",
+    "prize": 1411.2,
+    "date": "2024/03/03",
+    "race_name": "報知弥生ディープ記念(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/05/17",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/04/13",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/09/30",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/07/01",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

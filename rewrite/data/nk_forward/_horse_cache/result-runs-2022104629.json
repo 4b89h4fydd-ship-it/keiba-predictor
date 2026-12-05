@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2022104629",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-09-26",
+   "track": "中山",
+   "raceNumber": 12,
+   "raceId": "202606040812",
+   "title": "3歳以上2勝クラス",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 70.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-05",
+   "track": "福島",
+   "raceNumber": 9,
+   "raceId": "202603020409",
+   "title": "郡山特別(2勝クラス)",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 68.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-11",
+   "track": "福島",
+   "raceNumber": 10,
+   "raceId": "202603010110",
+   "title": "花見山特別(2勝クラス)",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 68.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-17",
+   "track": "中山",
+   "raceNumber": 12,
+   "raceId": "202606010612",
+   "title": "4歳以上2勝クラス",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 68.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-08",
+   "track": "福島",
+   "raceNumber": 7,
+   "raceId": "202503030107",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 68.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-08-30",
+   "track": "新潟",
+   "raceNumber": 9,
+   "raceId": "202504030309",
+   "title": "新発田城特別(1勝クラス)",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 82.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-06-28",
+   "track": "福島",
+   "raceNumber": 8,
+   "raceId": "202503020108",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 68.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-04-19",
+   "track": "福島",
+   "raceNumber": 2,
+   "raceId": "202503010302",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 70.2,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

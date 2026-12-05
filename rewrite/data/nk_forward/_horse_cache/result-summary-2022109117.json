@@ -1,0 +1,103 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022109117",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/10/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー26組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー25組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ハッピーサンシャイン(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー26組",
+    "finish": "4",
+    "prize": 4.8
+   },
+   {
+    "date": "2025/07/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "4",
+    "prize": 5.4
+   },
+   {
+    "date": "2025/05/24",
+    "venue": "1新潟7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA交流たんぽぽ賞(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA交流ノカイドウ(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/20",
+    "venue": "3小倉7",
+    "circuit": "JRA",
+    "race_name": "ひまわり賞(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/07",
+    "venue": "3小倉4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/30",
+    "venue": "3小倉2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/10/11",
+  "graded": [],
+  "win_races": []
+ }
+}

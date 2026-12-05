@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020106326",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2024/08/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢競馬C2プレミア",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2024/08/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "オトメユリ賞(C2以下)",
+    "finish": "3",
+    "prize": 6.5
+   },
+   {
+    "date": "2024/07/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "グロリオーサ賞(C2以下)",
+    "finish": "2",
+    "prize": 13.1
+   },
+   {
+    "date": "2024/03/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "無料ネット新聞うまか(C1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/03/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "祝!!宏夢&杏夏結婚(C2)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/12/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "無料ネット新聞うまか(C2)",
+    "finish": "1",
+    "prize": 40.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2024/08/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/03/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/03/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/12/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

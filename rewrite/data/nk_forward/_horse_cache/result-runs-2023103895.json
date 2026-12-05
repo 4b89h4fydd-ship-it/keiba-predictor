@@ -1,0 +1,91 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023103895",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-05-09",
+   "track": "東京",
+   "raceNumber": 10,
+   "raceId": "202605020510",
+   "title": "青竜S(OP)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 97.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-11",
+   "track": "阪神",
+   "raceNumber": 5,
+   "raceId": "202609020505",
+   "title": "3歳1勝クラス",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 110.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-22",
+   "track": "中京",
+   "raceNumber": 9,
+   "raceId": "202607010409",
+   "title": "フローラルウォーク賞(1勝クラス)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 94.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-14",
+   "track": "京都",
+   "raceNumber": 9,
+   "raceId": "202608020509",
+   "title": "こぶし賞(1勝クラス)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 94.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-24",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202505050611",
+   "title": "東京スポーツ杯2歳S(GII)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 107.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-11",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202505040311",
+   "title": "サウジアラビアRC(GIII)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 94.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-06-07",
+   "track": "阪神",
+   "raceNumber": 5,
+   "raceId": "202509030105",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 96.2,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

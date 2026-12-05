@@ -1,0 +1,180 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016100112",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2021/12/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "年の瀬の運試し!第6(B)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B4組",
+    "finish": "2",
+    "prize": 11.5
+   },
+   {
+    "date": "2021/10/23",
+    "venue": "4阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/15",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流加古川特別",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/08",
+    "venue": "3中京1",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/28",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流由良川特別",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2021/02/06",
+    "venue": "1中京11",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋CCミネルヴァ(A)",
+    "finish": "3",
+    "prize": 12.2
+   },
+   {
+    "date": "2020/11/14",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C3組",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2020/09/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "壱町田湿地特別(C)",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2020/09/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "鳴沢の滝特別(C)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "大千瀬川特別(C)",
+    "finish": "1",
+    "prize": 34.0
+   },
+   {
+    "date": "2020/07/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C16組",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2020/01/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "乙川特別(C)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C18組",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2020/01/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C24組",
+    "finish": "2",
+    "prize": 7.6
+   },
+   {
+    "date": "2019/12/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C26組",
+    "finish": "1",
+    "prize": 27.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2021/12/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/10/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/08/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/07/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/01/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/12/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018100269",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/03/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1三 四五 ウ(C1四)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1四 五六(C1五)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!江戸前千葉飯塚(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1七 八九(C1八)",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2021/11/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1六 七",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2021/10/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "騎手候補生大大大募集(C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ダリア特別(3歳)",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2021/07/24",
+    "venue": "1函館7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/26",
+    "venue": "3東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/08",
+    "venue": "5東京2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/18",
+    "venue": "2函館5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2020/07/04",
+    "venue": "2函館1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2020/06/13",
+    "venue": "1函館1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/03/21",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023102173",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-04-05",
+   "track": "阪神",
+   "raceNumber": 9,
+   "raceId": "202609020409",
+   "title": "バイオレットS(OP)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 83.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-22",
+   "track": "阪神",
+   "raceNumber": 6,
+   "raceId": "202609010206",
+   "title": "3歳1勝クラス",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 84.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-07",
+   "track": "京都",
+   "raceNumber": 6,
+   "raceId": "202608020306",
+   "title": "3歳1勝クラス",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 85.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-02",
+   "track": "京都",
+   "raceNumber": 3,
+   "raceId": "202508031103",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 84.8,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

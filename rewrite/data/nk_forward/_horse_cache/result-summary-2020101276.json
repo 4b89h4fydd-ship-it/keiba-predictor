@@ -1,0 +1,104 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020101276",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/02/22",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "兵庫3歳牝馬特別",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2023/01/26",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "兵庫クイーンセレクシ(重賞)",
+    "finish": "3",
+    "prize": 125.0
+   },
+   {
+    "date": "2022/12/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "フォーマルハウト賞(重賞)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2022/11/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/10/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "3",
+    "prize": 62.5
+   },
+   {
+    "date": "2022/09/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "園田プリンセスC(重賞)",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2022/08/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫ジュベナイルカッ(2歳)",
+    "finish": "3",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/07/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利一",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2022/06/09",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳初出走",
+    "finish": "3",
+    "prize": 75.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2023/02/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/12/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/07/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

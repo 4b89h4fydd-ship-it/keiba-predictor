@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102662",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2019/10/05",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2十三組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ダンディ坂野来場記念(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "Confit賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/30",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2019/04/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 未受賞(未出走)",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2019/04/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳11 未受賞(未出走)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "石崎隆之騎手引退セレ(未出走)(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 未出走(未出走)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/10/05",
+  "graded": [],
+  "win_races": []
+ }
+}

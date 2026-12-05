@@ -1,0 +1,220 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105002",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2017/09/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー6",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/09/03",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー6",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/20",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー10",
+    "finish": "2",
+    "prize": 7.5
+   },
+   {
+    "date": "2017/08/06",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー2",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2017/06/30",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2017/06/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "リミテッド競走C2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "3",
+    "prize": 4.8
+   },
+   {
+    "date": "2017/04/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/05",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "4",
+    "prize": 3.2
+   },
+   {
+    "date": "2017/03/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "4",
+    "prize": 2.8
+   },
+   {
+    "date": "2017/03/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3一",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2017/02/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "4",
+    "prize": 3.6
+   },
+   {
+    "date": "2016/06/09",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "4",
+    "prize": 3.6
+   },
+   {
+    "date": "2016/05/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "金本吉文卒業記念3歳(C1)",
+    "finish": "5",
+    "prize": 2.7
+   },
+   {
+    "date": "2016/04/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "5",
+    "prize": 2.7
+   },
+   {
+    "date": "2016/03/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "2",
+    "prize": 7.5
+   },
+   {
+    "date": "2016/02/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2016/02/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "初出走",
+    "finish": "5",
+    "prize": 4.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2017/09/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/06/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/03/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/02/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022107047",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/01",
+    "venue": "4東京11",
+    "circuit": "JRA",
+    "race_name": "秋嶺S(3勝クラス)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/27",
+    "venue": "4中山9",
+    "circuit": "JRA",
+    "race_name": "外房S(3勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/13",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "初風S(3勝クラス)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/04",
+    "venue": "3中山3",
+    "circuit": "JRA",
+    "race_name": "4歳以上2勝クラス",
+    "finish": "1",
+    "prize": 1190.0
+   },
+   {
+    "date": "2026/03/14",
+    "venue": "1中京1",
+    "circuit": "JRA",
+    "race_name": "中京スポーツ杯(2勝クラス)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/07",
+    "venue": "1小倉5",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/07",
+    "venue": "5中山2",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/22",
+    "venue": "3福島5",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/06",
+    "venue": "2福島4",
+    "circuit": "JRA",
+    "race_name": "さくらんぼ特別(2勝クラス)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/16",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "昇竜S(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "全日本2歳優駿【国際(JpnI)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫ジュニアグランプ(JpnII)",
+    "finish": "2",
+    "prize": 1200.0
+   },
+   {
+    "date": "2024/10/14",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "プラタナス賞(1勝クラス)",
+    "finish": "2",
+    "prize": 435.4
+   },
+   {
+    "date": "2024/09/07",
+    "venue": "4中山1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 720.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/01",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "兵庫ジュニアグランプ",
+    "grade": "G2",
+    "prize": 1200.0,
+    "date": "2024/11/21",
+    "race_name": "兵庫ジュニアグランプ(JpnII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/04/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/09/07",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2024104019",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-06",
  "value": {
   "races": [
+   {
+    "date": "2026/12/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "笠松デビュー馬未勝利(2歳)",
+    "finish": "4",
+    "prize": 9.0
+   },
    {
     "date": "2026/11/20",
     "venue": "笠松",
@@ -24,7 +32,7 @@
   "jra_wins": 0,
   "nar_wins": 0,
   "ovs_wins": 0,
-  "last_date": "2026/11/20",
+  "last_date": "2026/12/02",
   "graded": [],
   "win_races": []
  }

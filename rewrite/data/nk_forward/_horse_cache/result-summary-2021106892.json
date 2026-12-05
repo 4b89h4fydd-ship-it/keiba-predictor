@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021106892",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/11/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "叫べ勝利の雄たけびを(B)",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2025/11/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道小田宿特選(C1)",
+    "finish": "2",
+    "prize": 17.6
+   },
+   {
+    "date": "2025/10/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道牛津宿特選(C1)",
+    "finish": "2",
+    "prize": 17.6
+   },
+   {
+    "date": "2024/12/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "「平和の誓い」賞(C2四)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2024/11/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2五 六七(C2六)",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/10/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "目黒区賞(C2)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2024/05/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳七 八",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "1",
+    "prize": 400.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2025/11/30",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/12/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/10/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/05/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

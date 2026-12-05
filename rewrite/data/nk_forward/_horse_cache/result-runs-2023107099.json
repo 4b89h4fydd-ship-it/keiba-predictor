@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023107099",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-10-28",
+   "track": "園田",
+   "raceNumber": 11,
+   "raceId": "202650102811",
+   "title": "JRA交流武庫川特別",
+   "surface": "ダート",
+   "distance": 1870,
+   "timeSeconds": 128.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-26",
+   "track": "阪神",
+   "raceNumber": 6,
+   "raceId": "202609040806",
+   "title": "3歳以上1勝クラス",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 116.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-25",
+   "track": "高知",
+   "raceNumber": 2,
+   "raceId": "202654022502",
+   "title": "竜頭盃(3歳)",
+   "surface": "ダート",
+   "distance": 1900,
+   "timeSeconds": 126.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-16",
+   "track": "京都",
+   "raceNumber": 4,
+   "raceId": "202508040404",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 115.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

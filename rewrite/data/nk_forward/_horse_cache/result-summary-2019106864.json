@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106864",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/07/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ウーマんチャンス(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ドリームシリーズ(3歳)",
+    "finish": "4",
+    "prize": 4.4
+   },
+   {
+    "date": "2022/05/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀競馬移転開設50(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/30",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ダイヤモンドフラワー(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/25",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/07/16",
+  "graded": [],
+  "win_races": []
+ }
+}

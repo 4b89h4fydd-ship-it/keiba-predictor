@@ -1,0 +1,172 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104753",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/20",
+    "venue": "4阪神6",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/01",
+    "venue": "2中京3",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/27",
+    "venue": "2福島1",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/17",
+    "venue": "1新潟6",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "遠征!ソノ騎手をアイ(C1)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2025/12/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C17",
+    "finish": "2",
+    "prize": 14.4
+   },
+   {
+    "date": "2025/12/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "黒鉄一真結婚おめでと(C1特別)",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2025/11/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "第13回藤田記念(C1)",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/11/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C16",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/10/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C17",
+    "finish": "4",
+    "prize": 5.4
+   },
+   {
+    "date": "2025/10/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢競馬C1プレミア",
+    "finish": "5",
+    "prize": 5.2
+   },
+   {
+    "date": "2025/09/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C17",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2025/09/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "高槻りつ活動7周年記(3歳)",
+    "finish": "1",
+    "prize": 48.0
+   },
+   {
+    "date": "2025/07/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "あなたと私でBLUE(3歳)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2025/07/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 4特編(3歳4)",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2025/06/15",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/03",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/26",
+    "venue": "4東京7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/09/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/09/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

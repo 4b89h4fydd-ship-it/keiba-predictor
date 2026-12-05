@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019105255",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2024/02/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2五 六七(C2六)",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2023/08/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "はくちょう座特別競走(C1C2)",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2023/05/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "こぎつね座特別競走(C1C2)",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2023/04/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1七 八",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2023/01/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2二 三四(C2三)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/12/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2九 十11(C2十)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/11/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2八 九十(C2九)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "文の京賞(3歳)",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2022/09/03",
+    "venue": "4小倉7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2022/02/27",
+    "venue": "1阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2024/02/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/01/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/12/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/10/07",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

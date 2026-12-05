@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2021102034",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-06",
  "value": {
   "races": [
+   {
+    "date": "2026/12/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ブルージルコン賞競走(B1)",
+    "finish": "2",
+    "prize": 200.0
+   },
    {
     "date": "2026/11/20",
     "venue": "大井",
@@ -208,7 +216,7 @@
   "jra_wins": 0,
   "nar_wins": 8,
   "ovs_wins": 0,
-  "last_date": "2026/11/20",
+  "last_date": "2026/12/02",
   "graded": [],
   "win_races": [
    {

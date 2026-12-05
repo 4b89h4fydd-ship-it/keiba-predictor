@@ -1,0 +1,56 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106628",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳六 七",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2026/08/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳四 五",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "汐留川賞(3歳五)",
+    "finish": "3",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/02/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "九品仏川賞(3歳)",
+    "finish": "1",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/09/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

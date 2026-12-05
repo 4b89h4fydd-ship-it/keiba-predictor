@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015102024",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2018/10/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町里平大滝賞(C4)",
+    "finish": "5",
+    "prize": 1.2
+   },
+   {
+    "date": "2018/10/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー6",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2018/08/11",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/10",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/12",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/03",
+    "venue": "1小倉7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/13",
+    "venue": "1京都4",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2018/10/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/10/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

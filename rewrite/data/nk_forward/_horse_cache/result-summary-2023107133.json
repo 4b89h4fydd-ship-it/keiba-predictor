@@ -1,0 +1,36 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023107133",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/03/28",
+    "venue": "3中山1",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "3",
+    "prize": 210.0
+   },
+   {
+    "date": "2026/01/18",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "1",
+    "prize": 650.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/03/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/01/18",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

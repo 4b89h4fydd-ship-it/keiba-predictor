@@ -1,0 +1,128 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018101968",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C4組",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2022/03/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "スプリングアタック(OP)(BC)",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2022/03/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "BigBоss884(C)",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2022/01/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "アザレア特別(C)",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2022/01/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "姫烏頭賞(C)",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/12/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C14組",
+    "finish": "2",
+    "prize": 8.1
+   },
+   {
+    "date": "2021/12/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "オリオン特別(C)",
+    "finish": "3",
+    "prize": 5.3
+   },
+   {
+    "date": "2021/11/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "宮島亮祐生誕記念(C)",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2021/11/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "オオデマリ賞(C)",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2021/10/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C27組",
+    "finish": "1",
+    "prize": 27.0
+   },
+   {
+    "date": "2021/09/09",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流氷ノ山特別",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2021/07/25",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2022/04/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/03/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/01/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/11/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/10/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

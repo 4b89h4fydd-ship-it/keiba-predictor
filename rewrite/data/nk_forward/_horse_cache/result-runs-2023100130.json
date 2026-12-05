@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100130",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-22",
+   "track": "高知",
+   "raceNumber": 3,
+   "raceId": "202654112203",
+   "title": "四国の畜産物特別(C3)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 94.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-08",
+   "track": "中京",
+   "raceNumber": 12,
+   "raceId": "202607020512",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 81.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-11",
+   "track": "小倉",
+   "raceNumber": 6,
+   "raceId": "202610020506",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 68.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-30",
+   "track": "京都",
+   "raceNumber": 3,
+   "raceId": "202608031103",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 80.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-22",
+   "track": "中京",
+   "raceNumber": 5,
+   "raceId": "202607010405",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 95.2,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

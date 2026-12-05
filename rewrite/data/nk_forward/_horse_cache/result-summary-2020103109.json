@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020103109",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2024/05/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ハイペリカム賞(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1三組",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2024/01/29",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "インディ賞(C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "凧揚げ賞(C2)",
+    "finish": "3",
+    "prize": 27.5
+   },
+   {
+    "date": "2023/11/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "公益社団法人栃木県畜(C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "オーガストフラワー賞(3歳C1)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2023/07/23",
+    "venue": "2福島8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/01",
+    "venue": "2福島1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2022/12/24",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/05/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/04/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

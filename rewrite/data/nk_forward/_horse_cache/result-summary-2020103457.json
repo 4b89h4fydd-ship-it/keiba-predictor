@@ -1,0 +1,28 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020103457",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/12/17",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2九組",
+    "finish": "1",
+    "prize": 35.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/12/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/12/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

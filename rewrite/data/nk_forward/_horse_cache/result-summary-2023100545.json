@@ -1,0 +1,81 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100545",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/03",
+    "venue": "4京都1",
+    "circuit": "JRA",
+    "race_name": "オパールS(L)",
+    "finish": "5",
+    "prize": 270.0
+   },
+   {
+    "date": "2026/05/30",
+    "venue": "3京都11",
+    "circuit": "JRA",
+    "race_name": "葵S(GIII)",
+    "finish": "2",
+    "prize": 1616.2
+   },
+   {
+    "date": "2026/02/28",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "マーガレットS(L)",
+    "finish": "2",
+    "prize": 845.6
+   },
+   {
+    "date": "2026/01/12",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "3歳1勝クラス",
+    "finish": "1",
+    "prize": 820.0
+   },
+   {
+    "date": "2025/12/20",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "ひいらぎ賞(1勝クラス)",
+    "finish": "5",
+    "prize": 111.0
+   },
+   {
+    "date": "2025/11/02",
+    "venue": "3京都11",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 750.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/03",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "葵S",
+    "grade": "G3",
+    "prize": 1616.2,
+    "date": "2026/05/30",
+    "race_name": "葵S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/01/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/11/02",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

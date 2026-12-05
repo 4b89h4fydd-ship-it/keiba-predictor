@@ -1,0 +1,277 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021100169",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/08",
+    "venue": "5京都2",
+    "circuit": "JRA",
+    "race_name": "みやこS(GIII)",
+    "finish": "1",
+    "prize": 4056.7
+   },
+   {
+    "date": "2026/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "日本テレビ盃(JpnII)",
+    "finish": "3",
+    "prize": 800.0
+   },
+   {
+    "date": "2026/07/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "帝王賞競走(JpnI)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/23",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "平安S(GIII)",
+    "finish": "1",
+    "prize": 4056.0
+   },
+   {
+    "date": "2026/02/22",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "フェブラリーS(GI)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/25",
+    "venue": "1京都9",
+    "circuit": "JRA",
+    "race_name": "プロキオンS(GII)",
+    "finish": "1",
+    "prize": 5612.0
+   },
+   {
+    "date": "2025/11/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和記念[指定交流](JpnII)",
+    "finish": "2",
+    "prize": 1400.0
+   },
+   {
+    "date": "2025/11/09",
+    "venue": "4京都2",
+    "circuit": "JRA",
+    "race_name": "みやこS(GIII)",
+    "finish": "3",
+    "prize": 1007.6
+   },
+   {
+    "date": "2025/08/09",
+    "venue": "1札幌5",
+    "circuit": "JRA",
+    "race_name": "エルムS(GIII)",
+    "finish": "2",
+    "prize": 1514.4
+   },
+   {
+    "date": "2025/05/24",
+    "venue": "2京都9",
+    "circuit": "JRA",
+    "race_name": "平安S(GIII)",
+    "finish": "2",
+    "prize": 1516.2
+   },
+   {
+    "date": "2025/03/30",
+    "venue": "3中山2",
+    "circuit": "JRA",
+    "race_name": "マーチS(GIII)",
+    "finish": "3",
+    "prize": 957.7
+   },
+   {
+    "date": "2025/03/08",
+    "venue": "2中山3",
+    "circuit": "JRA",
+    "race_name": "上総S(3勝クラス)",
+    "finish": "1",
+    "prize": 1873.6
+   },
+   {
+    "date": "2024/12/07",
+    "venue": "7京都3",
+    "circuit": "JRA",
+    "race_name": "花見小路特別(2勝クラス)",
+    "finish": "1",
+    "prize": 1585.7
+   },
+   {
+    "date": "2024/09/01",
+    "venue": "2札幌8",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2024/08/10",
+    "venue": "2札幌1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2024/07/21",
+    "venue": "1札幌2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 83.0
+   },
+   {
+    "date": "2024/05/26",
+    "venue": "3京都12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/11",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 83.0
+   },
+   {
+    "date": "2024/04/21",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/25",
+    "venue": "2小倉6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 140.0
+   }
+  ],
+  "jra_wins": 7,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/08",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "みやこS",
+    "grade": "G3",
+    "prize": 4056.7,
+    "date": "2026/11/08",
+    "race_name": "みやこS(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "日本テレビ盃",
+    "grade": "G2",
+    "prize": 800.0,
+    "date": "2026/09/30",
+    "race_name": "日本テレビ盃(JpnII)"
+   },
+   {
+    "finish": 1,
+    "name": "平安S",
+    "grade": "G3",
+    "prize": 4056.0,
+    "date": "2026/05/23",
+    "race_name": "平安S(GIII)"
+   },
+   {
+    "finish": 1,
+    "name": "プロキオンS",
+    "grade": "G2",
+    "prize": 5612.0,
+    "date": "2026/01/25",
+    "race_name": "プロキオンS(GII)"
+   },
+   {
+    "finish": 2,
+    "name": "浦和記念[指定交流]",
+    "grade": "G2",
+    "prize": 1400.0,
+    "date": "2025/11/26",
+    "race_name": "浦和記念[指定交流](JpnII)"
+   },
+   {
+    "finish": 3,
+    "name": "みやこS",
+    "grade": "G3",
+    "prize": 1007.6,
+    "date": "2025/11/09",
+    "race_name": "みやこS(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "エルムS",
+    "grade": "G3",
+    "prize": 1514.4,
+    "date": "2025/08/09",
+    "race_name": "エルムS(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "平安S",
+    "grade": "G3",
+    "prize": 1516.2,
+    "date": "2025/05/24",
+    "race_name": "平安S(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "マーチS",
+    "grade": "G3",
+    "prize": 957.7,
+    "date": "2025/03/30",
+    "race_name": "マーチS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/11/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/05/23",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2026/01/25",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2025/03/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/12/07",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/09/01",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/08/10",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

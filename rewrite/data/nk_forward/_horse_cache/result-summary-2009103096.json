@@ -1,0 +1,648 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009103096",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2018/11/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "AIRーG’馬MOR(A2)",
+    "finish": "4",
+    "prize": 8.0
+   },
+   {
+    "date": "2018/10/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "むかわ町長杯復興支援(A2)",
+    "finish": "4",
+    "prize": 8.0
+   },
+   {
+    "date": "2018/08/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "新冠町軽種馬生産振興(A4)",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2018/08/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ハッピーポニーショー(A3)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2018/07/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "浦河町優駿ビレッジア(A3)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2018/07/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ホクレンBB肥料特別(A3)",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2018/06/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "まるごと!エンタメ?(A3)",
+    "finish": "2",
+    "prize": 20.0
+   },
+   {
+    "date": "2017/11/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "オルフェーヴル・プレ(A1)",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2017/09/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "道営スプリント〔H2(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/08/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "エトワール賞〔H3〕(重賞)",
+    "finish": "2",
+    "prize": 50.0
+   },
+   {
+    "date": "2017/08/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "うらうす夏の味覚まつ(A3)",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2017/07/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JAバンクちょリス特(A3)",
+    "finish": "3",
+    "prize": 10.5
+   },
+   {
+    "date": "2017/06/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオ門別ス(重賞)",
+    "finish": "5",
+    "prize": 12.5
+   },
+   {
+    "date": "2017/06/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道スプリントカッ(JpnIII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "つつじ特別(A3)",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2017/04/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "黒ラベルエクストラブ(A4)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北竜ひまわりライス特(A1)",
+    "finish": "4",
+    "prize": 8.0
+   },
+   {
+    "date": "2016/10/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ひろおサンタメール特(A1)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2016/09/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "道営スプリント〔H2(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ブラックタイド・プレ(OP)(一般)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2016/08/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "エトワール賞〔H3〕(重賞)",
+    "finish": "2",
+    "prize": 50.0
+   },
+   {
+    "date": "2016/07/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アルファルド特別(A2)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/06/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオ門別ス(重賞)",
+    "finish": "2",
+    "prize": 50.0
+   },
+   {
+    "date": "2016/05/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ダイワメジャー・プレ(OP)(一般)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/04/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "クロフネ・プレミアム(A1)",
+    "finish": "4",
+    "prize": 8.0
+   },
+   {
+    "date": "2015/11/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ビヤパーティAiba(A1)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2015/10/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ディープインパクト・(A1)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2015/10/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ルシナ特別(A1)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2015/10/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "道営スプリント〔H2(重賞)",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2015/09/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ロードカナロア・プレ(OP)(一般)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "エトワール賞〔H3〕(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アンタレス特別(A2)",
+    "finish": "4",
+    "prize": 8.0
+   },
+   {
+    "date": "2015/07/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アルファルド特別(A2)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2015/06/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "Aiba静内祭特別(A1)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2015/06/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "HOKKAIDO競馬(A1)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2015/05/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "苫電協青年部30周年(A3)",
+    "finish": "2",
+    "prize": 12.0
+   },
+   {
+    "date": "2015/05/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "鈴蘭特別(A3)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2015/04/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "黒ラベルThe北海道(A3)",
+    "finish": "2",
+    "prize": 12.0
+   },
+   {
+    "date": "2014/11/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "浦河ウエリントンファ",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2014/10/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ロードカナロア・プレ",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2014/10/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "すながわスイートロー",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2014/09/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "Aiba静内祭特別",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2014/08/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JA平取町びらとり和",
+    "finish": "2",
+    "prize": 12.0
+   },
+   {
+    "date": "2014/06/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "室蘭白鳥大橋ライトア",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2014/05/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ミランダ特別",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2014/05/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "BTC利用者振興会特",
+    "finish": "2",
+    "prize": 12.0
+   },
+   {
+    "date": "2014/04/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "黒ラベルThe北海道",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2013/11/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "沙流川特別",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2013/10/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町家畜自衛防疫組",
+    "finish": "2",
+    "prize": 12.0
+   },
+   {
+    "date": "2013/10/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "様似町長杯様似アポイ",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2013/09/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アルファルド特別",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2013/08/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオナイタ",
+    "finish": "2",
+    "prize": 8.0
+   },
+   {
+    "date": "2013/08/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アルーダ日高西部特別",
+    "finish": "2",
+    "prize": 12.0
+   },
+   {
+    "date": "2013/07/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "名水の郷きょうごく特",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2013/07/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "スウェプトオーヴァー",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2013/06/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "釧路定置トキシラズ特",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2013/06/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "HOKKAIDO競馬",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2013/05/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2",
+    "finish": "2",
+    "prize": 4.0
+   },
+   {
+    "date": "2013/05/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C2ー2C3",
+    "finish": "3",
+    "prize": 3.0
+   },
+   {
+    "date": "2012/11/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "胆振軽種馬農業協同組",
+    "finish": "3",
+    "prize": 3.0
+   },
+   {
+    "date": "2012/10/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ホテル四季の風賞",
+    "finish": "2",
+    "prize": 4.0
+   },
+   {
+    "date": "2012/10/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C2ー2組",
+    "finish": "5",
+    "prize": 1.0
+   },
+   {
+    "date": "2012/10/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C2ー2組",
+    "finish": "2",
+    "prize": 4.0
+   },
+   {
+    "date": "2012/09/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "豊富町サロベツ湿原・",
+    "finish": "3",
+    "prize": 4.5
+   },
+   {
+    "date": "2012/05/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アルキバ特別",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2012/05/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件 4ー1組",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2012/04/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件 未勝利",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2011/10/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2011/10/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/09/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ",
+    "finish": "5",
+    "prize": 7.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 18,
+  "ovs_wins": 0,
+  "last_date": "2018/11/13",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/07/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/05/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/11/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/06/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/06/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/05/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/10/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/10/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/06/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/04/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/10/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/07/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/07/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/06/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/06/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2012/05/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2012/05/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2012/04/26",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

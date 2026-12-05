@@ -1,0 +1,133 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015104797",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2021/05/30",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "目黒記念(GII)",
+    "finish": "4",
+    "prize": 860.0
+   },
+   {
+    "date": "2021/02/20",
+    "venue": "1東京7",
+    "circuit": "JRA",
+    "race_name": "ダイヤモンドS(GIII)",
+    "finish": "1",
+    "prize": 4156.7
+   },
+   {
+    "date": "2020/12/12",
+    "venue": "3中京3",
+    "circuit": "JRA",
+    "race_name": "中日新聞杯(GIII)",
+    "finish": "5",
+    "prize": 410.0
+   },
+   {
+    "date": "2020/10/11",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "六社S(3勝クラス)",
+    "finish": "1",
+    "prize": 1853.6
+   },
+   {
+    "date": "2020/08/22",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "日本海S(3勝クラス)",
+    "finish": "2",
+    "prize": 740.0
+   },
+   {
+    "date": "2020/06/28",
+    "venue": "3東京8",
+    "circuit": "JRA",
+    "race_name": "江の島S(3勝クラス)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/21",
+    "venue": "4京都7",
+    "circuit": "JRA",
+    "race_name": "菊花賞(GI)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/04",
+    "venue": "2新潟3",
+    "circuit": "JRA",
+    "race_name": "信濃川特別(1000万下)",
+    "finish": "1",
+    "prize": 1527.3
+   },
+   {
+    "date": "2018/05/26",
+    "venue": "2東京11",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "1",
+    "prize": 720.0
+   },
+   {
+    "date": "2018/03/25",
+    "venue": "3中山2",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "3",
+    "prize": 180.0
+   },
+   {
+    "date": "2018/02/12",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "1",
+    "prize": 600.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/05/30",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "ダイヤモンドS",
+    "grade": "G3",
+    "prize": 4156.7,
+    "date": "2021/02/20",
+    "race_name": "ダイヤモンドS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2021/02/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/10/11",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/08/04",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/05/26",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/02/12",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

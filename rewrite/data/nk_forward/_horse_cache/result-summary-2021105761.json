@@ -1,0 +1,176 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021105761",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "かわさきジャズ202(B1B2)",
+    "finish": "4",
+    "prize": 48.0
+   },
+   {
+    "date": "2026/09/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "日高軽種馬農業協同組(B1B2)",
+    "finish": "4",
+    "prize": 48.0
+   },
+   {
+    "date": "2026/06/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "短夜特別(B1B2)",
+    "finish": "4",
+    "prize": 48.0
+   },
+   {
+    "date": "2026/05/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "第39回開成町あじさ(B1B2)",
+    "finish": "4",
+    "prize": 48.0
+   },
+   {
+    "date": "2025/11/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "秦野市市制施行70周(B1B2)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2025/10/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "大磯まつり2025記(B2B3)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2025/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フレンドリーサドル特(B2B3)",
+    "finish": "4",
+    "prize": 60.0
+   },
+   {
+    "date": "2024/12/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ディセンバースター賞(B2B3)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2024/11/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "みどりで、つなげる。(B2B3)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2024/07/24",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "芙蓉(OP)(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "カペラ賞(B2B3)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2024/05/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "不如帰特別(3歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2024/03/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ネクストスター東日本(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "招福特別(3歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2023/11/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "オオカマキリ賞(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2023/10/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鎌倉記念【地方交流】(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 6,
+  "ovs_wins": 0,
+  "last_date": "2026/10/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/11/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/05/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/01/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/11/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/07/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

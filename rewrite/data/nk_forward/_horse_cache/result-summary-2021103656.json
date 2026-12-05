@@ -1,0 +1,132 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021103656",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2024/11/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C14 特別編成(C1特別)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C111",
+    "finish": "2",
+    "prize": 13.4
+   },
+   {
+    "date": "2024/10/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登半島地震復興応援(C1特別)",
+    "finish": "3",
+    "prize": 6.7
+   },
+   {
+    "date": "2024/09/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "第1回カラフルライン(C1)",
+    "finish": "4",
+    "prize": 5.0
+   },
+   {
+    "date": "2024/07/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "野々市じょんから祭り(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "加賀片山津賞(3歳牝馬)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "マミさんとおいしいお(3歳)",
+    "finish": "2",
+    "prize": 15.3
+   },
+   {
+    "date": "2024/05/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "れちくん3周年おめで(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2024/05/12",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "健祥会15周年記念(3歳)",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2024/04/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ルチルクォーツ特別(3歳)",
+    "finish": "3",
+    "prize": 6.5
+   },
+   {
+    "date": "2023/12/23",
+    "venue": "5阪神7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/16",
+    "venue": "5阪神5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/19",
+    "venue": "3京都6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/24",
+    "venue": "3阪神7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 180.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/11/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/05/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

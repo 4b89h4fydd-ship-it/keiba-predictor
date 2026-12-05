@@ -1,0 +1,172 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100333",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/09/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C17",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "有限会社フィックイン(C2)",
+    "finish": "4",
+    "prize": 5.1
+   },
+   {
+    "date": "2025/04/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "今ゲートイン★ゆたみ(B2)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ケイトくんかっこよか(C1)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2024/12/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登半島地震復興応援(B2)",
+    "finish": "2",
+    "prize": 14.4
+   },
+   {
+    "date": "2024/12/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B25",
+    "finish": "5",
+    "prize": 4.5
+   },
+   {
+    "date": "2024/12/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C15",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/11/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "オッズパーク杯(C1)",
+    "finish": "4",
+    "prize": 5.0
+   },
+   {
+    "date": "2024/07/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "GinjoGames(C1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2024/07/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C23 特別編成(C2特別)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/06/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C210",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/06/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C27",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "オッズパーク杯金沢競(C2)",
+    "finish": "3",
+    "prize": 6.8
+   },
+   {
+    "date": "2024/04/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "祝☆るくきち★ハタチ(C2)",
+    "finish": "3",
+    "prize": 6.4
+   },
+   {
+    "date": "2022/11/20",
+    "venue": "3福島6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/06",
+    "venue": "3福島2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 210.0
+   },
+   {
+    "date": "2022/09/17",
+    "venue": "4中山3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2025/09/30",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/03/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/12/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/07/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/07/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/06/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

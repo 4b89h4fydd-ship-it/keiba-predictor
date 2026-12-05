@@ -1,0 +1,28 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104711",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/11/24",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 240.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/11/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/11/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2023102202",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-06",
  "value": {
   "races": [
+   {
+    "date": "2026/12/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "セントポーリア賞B2",
+    "finish": "1",
+    "prize": 140.0
+   },
    {
     "date": "2026/09/04",
     "venue": "園田",
@@ -62,11 +70,15 @@
    }
   ],
   "jra_wins": 0,
-  "nar_wins": 3,
+  "nar_wins": 4,
   "ovs_wins": 0,
-  "last_date": "2026/09/04",
+  "last_date": "2026/12/02",
   "graded": [],
   "win_races": [
+   {
+    "date": "2026/12/02",
+    "circuit": "NAR"
+   },
    {
     "date": "2026/09/04",
     "circuit": "NAR"

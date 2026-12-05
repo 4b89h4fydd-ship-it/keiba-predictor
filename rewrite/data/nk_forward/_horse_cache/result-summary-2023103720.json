@@ -1,0 +1,113 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103720",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/27",
+    "venue": "4阪神9",
+    "circuit": "JRA",
+    "race_name": "堺S(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "不来方賞(JpnII)",
+    "finish": "4",
+    "prize": 600.0
+   },
+   {
+    "date": "2026/06/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京ダービー競走(JpnI)",
+    "finish": "3",
+    "prize": 2000.0
+   },
+   {
+    "date": "2026/04/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "羽田盃競走(JpnI)",
+    "finish": "4",
+    "prize": 600.0
+   },
+   {
+    "date": "2026/02/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "雲取賞競走(JpnIII)",
+    "finish": "1",
+    "prize": 2400.0
+   },
+   {
+    "date": "2026/01/17",
+    "venue": "1京都6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 590.0
+   },
+   {
+    "date": "2026/01/04",
+    "venue": "1京都1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 240.0
+   },
+   {
+    "date": "2025/10/12",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2025/10/04",
+    "venue": "3京都1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 300.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/09/27",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "東京ダービー競走",
+    "grade": "G1",
+    "prize": 2000.0,
+    "date": "2026/06/10",
+    "race_name": "東京ダービー競走(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "雲取賞競走",
+    "grade": "G3",
+    "prize": 2400.0,
+    "date": "2026/02/18",
+    "race_name": "雲取賞競走(JpnIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/02/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/17",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

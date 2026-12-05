@@ -1,0 +1,196 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102623",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/01",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "土佐秋月賞(重賞)",
+    "finish": "3",
+    "prize": 240.0
+   },
+   {
+    "date": "2026/10/10",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "平家平特別(B)",
+    "finish": "2",
+    "prize": 96.0
+   },
+   {
+    "date": "2026/09/26",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "虚空蔵山特別(B)",
+    "finish": "2",
+    "prize": 96.0
+   },
+   {
+    "date": "2026/09/12",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "Bー3",
+    "finish": "2",
+    "prize": 56.0
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "黒潮菊花賞[地方交流(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/14",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "高知優駿(重賞)",
+    "finish": "2",
+    "prize": 640.0
+   },
+   {
+    "date": "2026/05/16",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "山桃特別(3歳)",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/05/03",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "黒潮皐月賞(重賞)",
+    "finish": "2",
+    "prize": 320.0
+   },
+   {
+    "date": "2026/03/22",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ネクストスター西日本(重賞)",
+    "finish": "4",
+    "prize": 180.0
+   },
+   {
+    "date": "2026/03/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "土佐春花賞(重賞)",
+    "finish": "3",
+    "prize": 200.0
+   },
+   {
+    "date": "2026/02/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "土佐有楽特別(3歳)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2026/01/25",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "土佐水木特別(3歳)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2025/12/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "金の鞍賞(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/06",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー10",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2025/11/15",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "JRA認定土佐寒蘭特(2歳)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2025/10/26",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ネクストスター高知(重賞)",
+    "finish": "2",
+    "prize": 400.0
+   },
+   {
+    "date": "2025/10/04",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "JRA認定潮菊特別(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2025/09/13",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "JRA認定堆金菊特別(2歳)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2025/08/03",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ライラ特別(2歳)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2025/07/06",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "キグナス特別(2歳)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2025/06/15",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳新馬壱",
+    "finish": "2",
+    "prize": 96.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/02/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

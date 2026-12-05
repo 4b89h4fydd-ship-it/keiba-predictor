@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019103602",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/03/14",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 2",
+    "finish": "2",
+    "prize": 13.1
+   },
+   {
+    "date": "2021/12/28",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ノースポール賞(2歳以下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ノースポール賞(2歳以下)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "プリムラ賞(2歳以下)",
+    "finish": "3",
+    "prize": 8.8
+   },
+   {
+    "date": "2021/11/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "2",
+    "prize": 17.6
+   },
+   {
+    "date": "2021/10/31",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳3",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2021/09/26",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/06",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/03/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/10/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

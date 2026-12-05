@@ -1,0 +1,121 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102467",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "JBCレディスクラシ(JpnI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "マリーンC(JpnIII)",
+    "finish": "2",
+    "prize": 1050.0
+   },
+   {
+    "date": "2026/07/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングレディー(JpnIII)",
+    "finish": "2",
+    "prize": 1050.0
+   },
+   {
+    "date": "2026/06/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "関東オークス【指定交(JpnII)",
+    "finish": "4",
+    "prize": 350.0
+   },
+   {
+    "date": "2026/03/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "京浜盃競走(JpnII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "全日本2歳優駿【国際(JpnI)",
+    "finish": "2",
+    "prize": 1470.0
+   },
+   {
+    "date": "2025/11/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JBC2歳優駿(JpnIII)",
+    "finish": "1",
+    "prize": 3500.0
+   },
+   {
+    "date": "2025/10/12",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 750.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/03",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "マリーンC",
+    "grade": "G3",
+    "prize": 1050.0,
+    "date": "2026/10/01",
+    "race_name": "マリーンC(JpnIII)"
+   },
+   {
+    "finish": 2,
+    "name": "スパーキングレディー",
+    "grade": "G3",
+    "prize": 1050.0,
+    "date": "2026/07/08",
+    "race_name": "スパーキングレディー(JpnIII)"
+   },
+   {
+    "finish": 2,
+    "name": "全日本2歳優駿",
+    "grade": "G1",
+    "prize": 1470.0,
+    "date": "2025/12/17",
+    "race_name": "全日本2歳優駿【国際(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "JBC2歳優駿",
+    "grade": "G3",
+    "prize": 3500.0,
+    "date": "2025/11/03",
+    "race_name": "JBC2歳優駿(JpnIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/11/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/12",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100797",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-10-17",
+   "track": "新潟",
+   "raceNumber": 11,
+   "raceId": "202604040111",
+   "title": "北陸S(3勝クラス)",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 69.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-19",
+   "track": "福島",
+   "raceNumber": 9,
+   "raceId": "202603020809",
+   "title": "南相馬特別(2勝クラス)",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 68.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-10",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202605020611",
+   "title": "NHKマイルC(GI)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 93.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-21",
+   "track": "中京",
+   "raceNumber": 11,
+   "raceId": "202607010311",
+   "title": "中スポ賞ファルコンS(GIII)",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 80.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-31",
+   "track": "東京",
+   "raceNumber": 10,
+   "raceId": "202605010110",
+   "title": "クロッカスS(L)",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 80.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-12-20",
+   "track": "中京",
+   "raceNumber": 9,
+   "raceId": "202507050509",
+   "title": "報知杯クリスマスRS(OP)",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 69.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-25",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202505040811",
+   "title": "アルテミスS(GIII)",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 94.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-08-09",
+   "track": "新潟",
+   "raceNumber": 8,
+   "raceId": "202504020508",
+   "title": "ダリア賞(OP)",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 81.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-06-29",
+   "track": "福島",
+   "raceNumber": 6,
+   "raceId": "202503020206",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 70.2,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

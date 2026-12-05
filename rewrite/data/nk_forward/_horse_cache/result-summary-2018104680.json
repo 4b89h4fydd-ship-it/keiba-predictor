@@ -1,0 +1,104 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018104680",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/03/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/24",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C1二",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2022/01/26",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/12",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2021/12/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2021/11/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "最後までおトク!楽天(C3)",
+    "finish": "2",
+    "prize": 12.6
+   },
+   {
+    "date": "2021/10/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "うらかわ優駿ビレッジ(C4)",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2021/10/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "松山光プロジェクト賞(C4)",
+    "finish": "2",
+    "prize": 8.4
+   },
+   {
+    "date": "2021/09/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "未来へ駆けろ静内産馬(C4)",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/09/05",
+    "venue": "2札幌8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2022/03/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/01/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/09/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

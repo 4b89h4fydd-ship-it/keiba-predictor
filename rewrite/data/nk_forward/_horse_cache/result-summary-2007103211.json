@@ -1,0 +1,516 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2007103211",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2016/01/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "門松特別(B)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "師走賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "久住山賞(重賞)",
+    "finish": "3",
+    "prize": 5.0
+   },
+   {
+    "date": "2015/11/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "霜月特別(B)",
+    "finish": "5",
+    "prize": 1.5
+   },
+   {
+    "date": "2015/10/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "英彦山賞(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/08/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "新涼賞(重賞)",
+    "finish": "5",
+    "prize": 1.7
+   },
+   {
+    "date": "2015/08/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "里帰りジョッキーズカ(B)",
+    "finish": "2",
+    "prize": 10.4
+   },
+   {
+    "date": "2015/07/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "カンナ賞(重賞)",
+    "finish": "2",
+    "prize": 12.7
+   },
+   {
+    "date": "2015/06/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "向暑特別(B)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2015/06/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "あじさい特別(B)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2015/05/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "若葉特別(B)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2015/04/29",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "福永洋一記念(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/12",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "二十四万石賞(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/03/29",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "行水の池特別(A)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/03/17",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "三方山特別(A)",
+    "finish": "3",
+    "prize": 1.8
+   },
+   {
+    "date": "2015/02/07",
+    "venue": "1東京3",
+    "circuit": "JRA",
+    "race_name": "白嶺S(1600万下)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/11",
+    "venue": "1京都4",
+    "circuit": "JRA",
+    "race_name": "羅生門S(1600万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/27",
+    "venue": "5阪神7",
+    "circuit": "JRA",
+    "race_name": "妙見山S(1600万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/22",
+    "venue": "5東京5",
+    "circuit": "JRA",
+    "race_name": "銀嶺S(1600万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/08",
+    "venue": "5京都1",
+    "circuit": "JRA",
+    "race_name": "渡月橋S(1600万下)",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2014/11/02",
+    "venue": "4東京9",
+    "circuit": "JRA",
+    "race_name": "ウオッカC(1600万下)",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2014/10/12",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "テレビ静岡賞(1600万下)",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2014/06/28",
+    "venue": "3東京7",
+    "circuit": "JRA",
+    "race_name": "夏至S(1600万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/07",
+    "venue": "3東京1",
+    "circuit": "JRA",
+    "race_name": "麦秋S(1600万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/18",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "BSイレブン賞(1600万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/03",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "春光S(1600万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/16",
+    "venue": "1小倉4",
+    "circuit": "JRA",
+    "race_name": "門司S(1600万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/09",
+    "venue": "2京都4",
+    "circuit": "JRA",
+    "race_name": "河原町S(1600万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/27",
+    "venue": "4東京9",
+    "circuit": "JRA",
+    "race_name": "秋嶺S(1600万下)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/24",
+    "venue": "2小倉9",
+    "circuit": "JRA",
+    "race_name": "釜山S(1600万下)",
+    "finish": "5",
+    "prize": 174.0
+   },
+   {
+    "date": "2013/07/27",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "KBC杯(1600万下)",
+    "finish": "4",
+    "prize": 260.0
+   },
+   {
+    "date": "2013/07/13",
+    "venue": "2福島5",
+    "circuit": "JRA",
+    "race_name": "安達太良S(1600万下)",
+    "finish": "5",
+    "prize": 174.0
+   },
+   {
+    "date": "2013/06/08",
+    "venue": "3阪神3",
+    "circuit": "JRA",
+    "race_name": "安芸S(1600万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/28",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "高瀬川S(1600万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/10",
+    "venue": "1小倉2",
+    "circuit": "JRA",
+    "race_name": "北九州市制50周年(1600万下)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/08/25",
+    "venue": "2小倉9",
+    "circuit": "JRA",
+    "race_name": "宮崎S(1600万下)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/14",
+    "venue": "2中京5",
+    "circuit": "JRA",
+    "race_name": "桶狭間S(1600万下)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/04/22",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "上賀茂S(1600万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/02/12",
+    "venue": "1小倉10",
+    "circuit": "JRA",
+    "race_name": "桜島S(1600万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/01/15",
+    "venue": "1小倉2",
+    "circuit": "JRA",
+    "race_name": "門司S(1600万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/01/05",
+    "venue": "1京都1",
+    "circuit": "JRA",
+    "race_name": "初夢S(1600万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/11/05",
+    "venue": "6京都1",
+    "circuit": "JRA",
+    "race_name": "花園S(1600万下)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/07/16",
+    "venue": "2函館1",
+    "circuit": "JRA",
+    "race_name": "駒場特別(1000万下)",
+    "finish": "1",
+    "prize": 1494.5
+   },
+   {
+    "date": "2011/07/09",
+    "venue": "1函館7",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 740.0
+   },
+   {
+    "date": "2011/06/18",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2011/03/27",
+    "venue": "2小倉6",
+    "circuit": "JRA",
+    "race_name": "南九州特別(1000万下)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/12/04",
+    "venue": "5阪神1",
+    "circuit": "JRA",
+    "race_name": "再度山特別(1000万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/09/20",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "オホーツク特別(1000万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/08/15",
+    "venue": "1札幌2",
+    "circuit": "JRA",
+    "race_name": "羊蹄山特別(1000万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/07/10",
+    "venue": "1函館7",
+    "circuit": "JRA",
+    "race_name": "津軽海峡特別(1000万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/06/27",
+    "venue": "1函館4",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 740.0
+   },
+   {
+    "date": "2010/05/08",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/04/18",
+    "venue": "2阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/02/27",
+    "venue": "1阪神1",
+    "circuit": "JRA",
+    "race_name": "アーリントンC(GIII)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/02/14",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "きさらぎ賞(GIII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2009/12/06",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "千両賞(500万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2009/10/31",
+    "venue": "4京都7",
+    "circuit": "JRA",
+    "race_name": "萩S(OP)",
+    "finish": "4",
+    "prize": 240.0
+   },
+   {
+    "date": "2009/10/03",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "芙蓉S(OP)",
+    "finish": "4",
+    "prize": 240.0
+   },
+   {
+    "date": "2009/09/13",
+    "venue": "4阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2016/01/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/06/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/06/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/05/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2011/07/16",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2011/07/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2010/06/27",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2009/09/13",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

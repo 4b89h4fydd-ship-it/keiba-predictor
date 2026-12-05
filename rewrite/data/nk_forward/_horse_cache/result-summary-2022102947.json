@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2022102947",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-06",
  "value": {
   "races": [
+   {
+    "date": "2026/12/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "B7組",
+    "finish": "4",
+    "prize": 6.7
+   },
    {
     "date": "2026/11/20",
     "venue": "笠松",
@@ -304,7 +312,7 @@
   "jra_wins": 0,
   "nar_wins": 2,
   "ovs_wins": 0,
-  "last_date": "2026/11/20",
+  "last_date": "2026/12/03",
   "graded": [],
   "win_races": [
    {

@@ -1,0 +1,103 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010100506",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2014/04/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2ー8",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C28",
+    "finish": "5",
+    "prize": 0.6
+   },
+   {
+    "date": "2014/03/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C2ー7",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C43",
+    "finish": "4",
+    "prize": 1.1
+   },
+   {
+    "date": "2013/12/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C4ー9",
+    "finish": "2",
+    "prize": 3.2
+   },
+   {
+    "date": "2013/12/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C46",
+    "finish": "4",
+    "prize": 1.1
+   },
+   {
+    "date": "2013/11/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C45",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/11/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C45",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流神鍋山特別",
+    "finish": "5",
+    "prize": 3.2
+   },
+   {
+    "date": "2013/07/28",
+    "venue": "2小倉2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/06/02",
+    "venue": "3阪神2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2014/04/27",
+  "graded": [],
+  "win_races": []
+ }
+}

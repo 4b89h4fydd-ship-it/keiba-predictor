@@ -1,0 +1,156 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016105432",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2021/03/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "萌黄賞競走(B1B2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "春花特別(B1B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ベテルギウス特別(B1B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/04",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ホッカイドウ競馬特別(OP)(3歳)",
+    "finish": "1",
+    "prize": 600.0
+   },
+   {
+    "date": "2019/10/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "THEGENFUKE(B1B2)",
+    "finish": "4",
+    "prize": 55.5
+   },
+   {
+    "date": "2019/09/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "戸塚記念(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "芙蓉賞(OP)(3歳)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2019/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "織姫・彦星特別(B2B3)",
+    "finish": "3",
+    "prize": 65.0
+   },
+   {
+    "date": "2019/06/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "若竹賞競走(OP)(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京ダービートライア(OP)(3歳)",
+    "finish": "3",
+    "prize": 85.0
+   },
+   {
+    "date": "2019/04/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "クラウンC(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/08",
+    "venue": "5中山3",
+    "circuit": "JRA",
+    "race_name": "2歳500万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/17",
+    "venue": "5京都5",
+    "circuit": "JRA",
+    "race_name": "もちの木賞(500万下)",
+    "finish": "2",
+    "prize": 406.4
+   },
+   {
+    "date": "2018/10/21",
+    "venue": "4京都7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2018/10/08",
+    "venue": "4東京3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/22",
+    "venue": "4阪神6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2021/03/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/11/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/08/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/10/21",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

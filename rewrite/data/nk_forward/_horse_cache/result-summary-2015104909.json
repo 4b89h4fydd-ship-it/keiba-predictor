@@ -1,0 +1,152 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015104909",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/07/30",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "関越S(OP)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/08",
+    "venue": "1新潟2",
+    "circuit": "JRA",
+    "race_name": "新潟大賞典(GIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/17",
+    "venue": "1福島2",
+    "circuit": "JRA",
+    "race_name": "福島民報杯(L)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/13",
+    "venue": "1阪神2",
+    "circuit": "JRA",
+    "race_name": "京都記念(GII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/16",
+    "venue": "1中京6",
+    "circuit": "JRA",
+    "race_name": "日経新春杯(GII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/20",
+    "venue": "5阪神5",
+    "circuit": "JRA",
+    "race_name": "アンドロメダS(L)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/09",
+    "venue": "2新潟2",
+    "circuit": "JRA",
+    "race_name": "新潟大賞典(GIII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/13",
+    "venue": "1阪神9",
+    "circuit": "JRA",
+    "race_name": "但馬S(3勝クラス)",
+    "finish": "1",
+    "prize": 1843.1
+   },
+   {
+    "date": "2021/01/11",
+    "venue": "1中京4",
+    "circuit": "JRA",
+    "race_name": "寿S(3勝クラス)",
+    "finish": "2",
+    "prize": 740.6
+   },
+   {
+    "date": "2020/11/14",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "岸和田S(3勝クラス)",
+    "finish": "2",
+    "prize": 736.0
+   },
+   {
+    "date": "2018/07/01",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "木曽川特別(1000万下)",
+    "finish": "1",
+    "prize": 1521.7
+   },
+   {
+    "date": "2018/04/28",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "テレビ東京杯青葉賞(GII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/24",
+    "venue": "2中京5",
+    "circuit": "JRA",
+    "race_name": "大寒桜賞(500万下)",
+    "finish": "1",
+    "prize": 1024.5
+   },
+   {
+    "date": "2018/02/04",
+    "venue": "2京都4",
+    "circuit": "JRA",
+    "race_name": "きさらぎ賞(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/24",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/07/30",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/03/13",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/07/01",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/03/24",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2017/12/24",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

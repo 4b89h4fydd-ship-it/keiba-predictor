@@ -1,0 +1,200 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2005101094",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2011/02/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "二和特別",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/08/23",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1三 四",
+    "finish": "3",
+    "prize": 21.6
+   },
+   {
+    "date": "2010/07/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "はくちょう座特別競走",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2010/06/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選",
+    "finish": "3",
+    "prize": 20.4
+   },
+   {
+    "date": "2009/12/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "サンタクロース特別",
+    "finish": "2",
+    "prize": 54.0
+   },
+   {
+    "date": "2009/10/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "11月3日は競馬の祭",
+    "finish": "2",
+    "prize": 39.0
+   },
+   {
+    "date": "2009/09/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "おひつじ座特別競走",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2009/08/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C2二 三",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2009/07/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2二 アイ",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2009/06/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1八 九",
+    "finish": "3",
+    "prize": 26.0
+   },
+   {
+    "date": "2009/05/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "菖蒲月特別",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2009/05/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "豊四季特別",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2009/03/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2二 アイ",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2009/02/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2009/01/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "初春特別",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/12/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1九 十",
+    "finish": "3",
+    "prize": 23.4
+   },
+   {
+    "date": "2008/12/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1四 アイ",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2008/04/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "3",
+    "prize": 19.8
+   },
+   {
+    "date": "2008/01/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "フレッシュドリーム賞",
+    "finish": "4",
+    "prize": 23.4
+   },
+   {
+    "date": "2007/12/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2007/11/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2011/02/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2010/07/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2009/09/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2007/12/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2007/11/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

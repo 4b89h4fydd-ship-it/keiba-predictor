@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023102040",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-08",
+   "track": "高知",
+   "raceNumber": 6,
+   "raceId": "202654110806",
+   "title": "ゴマサバ特別(C3)",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 87.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-24",
+   "track": "高知",
+   "raceNumber": 2,
+   "raceId": "202654102402",
+   "title": "C3ー11",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 95.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-11",
+   "track": "高知",
+   "raceNumber": 11,
+   "raceId": "202654101111",
+   "title": "ファイナルレース(C3)",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 87.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-27",
+   "track": "高知",
+   "raceNumber": 3,
+   "raceId": "202654092703",
+   "title": "3歳ー6",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 86.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-13",
+   "track": "高知",
+   "raceNumber": 3,
+   "raceId": "202654091303",
+   "title": "3歳ー6",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-02",
+   "track": "高知",
+   "raceNumber": 3,
+   "raceId": "202654080203",
+   "title": "3歳ー7",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": null,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-18",
+   "track": "高知",
+   "raceNumber": 1,
+   "raceId": "202654071801",
+   "title": "3歳ー8",
+   "surface": "ダート",
+   "distance": 800,
+   "timeSeconds": 50.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-07",
+   "track": "東京",
+   "raceNumber": 1,
+   "raceId": "202605030201",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

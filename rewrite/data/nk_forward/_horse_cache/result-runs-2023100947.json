@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100947",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-10-12",
+   "track": "京都",
+   "raceNumber": 10,
+   "raceId": "202608040510",
+   "title": "堀川特別(2勝クラス)",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 103.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-12",
+   "track": "阪神",
+   "raceNumber": 8,
+   "raceId": "202609040308",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 105.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-15",
+   "track": "中京",
+   "raceNumber": 8,
+   "raceId": "202607020708",
+   "title": "常滑特別(1勝クラス)",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 118.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-09",
+   "track": "京都",
+   "raceNumber": 11,
+   "raceId": "202608030511",
+   "title": "京都新聞杯(GII)",
+   "surface": "芝",
+   "distance": 2200,
+   "timeSeconds": 130.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-18",
+   "track": "中山",
+   "raceNumber": 11,
+   "raceId": "202606010711",
+   "title": "京成杯(GIII)",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 119.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-11-16",
+   "track": "京都",
+   "raceNumber": 5,
+   "raceId": "202508040405",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 121.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

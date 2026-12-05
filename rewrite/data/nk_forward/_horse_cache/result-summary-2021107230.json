@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021107230",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/09",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "4",
+    "prize": 16.5
+   },
+   {
+    "date": "2026/08/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "4",
+    "prize": 16.5
+   },
+   {
+    "date": "2026/03/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ハナモモ賞B2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/06",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/04/28",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2二組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/03/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2五組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/03/16",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "がんばれ!宮城県の酪(C2)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/09/03",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "大船渡市観光物産協会(3歳C2)",
+    "finish": "2",
+    "prize": 15.8
+   },
+   {
+    "date": "2024/07/27",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/09",
+    "venue": "4京都4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/09/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/04/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/03/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/03/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

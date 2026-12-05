@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105223",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2026/08/15",
+    "venue": "1札幌7",
+    "circuit": "JRA",
+    "race_name": "積丹特別(1勝クラス)",
+    "finish": "2",
+    "prize": 468.4
+   },
+   {
+    "date": "2026/07/18",
+    "venue": "1函館11",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/05/09",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "京都新聞杯(GII)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/04",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "アザレア賞(1勝クラス)",
+    "finish": "2",
+    "prize": 465.4
+   },
+   {
+    "date": "2026/02/21",
+    "venue": "1阪神1",
+    "circuit": "JRA",
+    "race_name": "すみれS(L)",
+    "finish": "2",
+    "prize": 844.2
+   },
+   {
+    "date": "2025/12/27",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "ホープフルS(GI)",
+    "finish": "4",
+    "prize": 1100.0
+   },
+   {
+    "date": "2025/11/16",
+    "venue": "4京都4",
+    "circuit": "JRA",
+    "race_name": "黄菊賞(1勝クラス)",
+    "finish": "2",
+    "prize": 445.0
+   },
+   {
+    "date": "2025/09/06",
+    "venue": "2札幌5",
+    "circuit": "JRA",
+    "race_name": "札幌2歳S(GIII)",
+    "finish": "4",
+    "prize": 470.0
+   },
+   {
+    "date": "2025/07/20",
+    "venue": "1函館12",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 750.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/08/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/07/20",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

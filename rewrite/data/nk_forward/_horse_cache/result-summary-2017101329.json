@@ -1,0 +1,228 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017101329",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2021/12/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1八 九",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1八 九十(C1九)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道えぞまつ特別2(B1)",
+    "finish": "3",
+    "prize": 12.6
+   },
+   {
+    "date": "2021/10/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "あっさぶメークイン特(B1)",
+    "finish": "4",
+    "prize": 8.4
+   },
+   {
+    "date": "2021/09/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヤングジェネレーショ(B2)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2021/08/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "BTC創立30周年記(B4)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2021/08/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "コロナに負けるな!日(B4)",
+    "finish": "4",
+    "prize": 7.7
+   },
+   {
+    "date": "2021/07/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道新聞日高地区販(B4)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "アスチルベ特別(C1)",
+    "finish": "2",
+    "prize": 12.6
+   },
+   {
+    "date": "2021/06/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヒナゲシ特別(C1)",
+    "finish": "3",
+    "prize": 9.5
+   },
+   {
+    "date": "2021/05/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "レブンソウ特別(C1)",
+    "finish": "2",
+    "prize": 12.6
+   },
+   {
+    "date": "2020/12/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C211 12",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2九 十",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道とともに、世界(C1)",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2020/10/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "白樺特別(C2)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2020/09/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ルシナ特別(C3)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2020/09/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "バーベナ特別(C3)",
+    "finish": "3",
+    "prize": 6.8
+   },
+   {
+    "date": "2020/08/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2020/05/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件4ー2",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2020/04/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳条件4ー2",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リバーサイドアイドル(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2019/09/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 10.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 7,
+  "ovs_wins": 0,
+  "last_date": "2021/12/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/09/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/08/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/10/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/09/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/08/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/05/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/11/06",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

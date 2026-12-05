@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2023102850",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-06",
  "value": {
   "races": [
+   {
+    "date": "2026/12/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "しながわデー開催賞(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
    {
     "date": "2026/11/16",
     "venue": "大井",
@@ -112,7 +120,7 @@
   "jra_wins": 0,
   "nar_wins": 0,
   "ovs_wins": 0,
-  "last_date": "2026/11/16",
+  "last_date": "2026/12/04",
   "graded": [],
   "win_races": []
  }

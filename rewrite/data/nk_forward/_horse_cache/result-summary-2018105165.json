@@ -1,0 +1,257 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018105165",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2024/12/22",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "有馬記念(GI)",
+    "finish": "2",
+    "prize": 20097.2
+   },
+   {
+    "date": "2024/11/03",
+    "venue": "デルマー",
+    "circuit": "OVS",
+    "race_name": "BCターフ(GI)",
+    "finish": "3",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/18",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "札幌記念(GII)",
+    "finish": "5",
+    "prize": 700.0
+   },
+   {
+    "date": "2024/03/30",
+    "venue": "メイダン",
+    "circuit": "OVS",
+    "race_name": "ドバイシーマC(GI)",
+    "finish": "2",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/24",
+    "venue": "5中山8",
+    "circuit": "JRA",
+    "race_name": "有馬記念(GI)",
+    "finish": "5",
+    "prize": 5000.0
+   },
+   {
+    "date": "2023/11/04",
+    "venue": "サンタアニタパー",
+    "circuit": "OVS",
+    "race_name": "BCターフ(GI)",
+    "finish": "3",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/20",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "札幌記念(GII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/25",
+    "venue": "メイダン",
+    "circuit": "OVS",
+    "race_name": "ドバイシーマC(GI)",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/27",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "ジャパンC(GI)",
+    "finish": "2",
+    "prize": 16111.6
+   },
+   {
+    "date": "2022/10/30",
+    "venue": "4東京9",
+    "circuit": "JRA",
+    "race_name": "天皇賞(秋)(GI)",
+    "finish": "5",
+    "prize": 2000.0
+   },
+   {
+    "date": "2022/06/15",
+    "venue": "アスコット",
+    "circuit": "OVS",
+    "race_name": "プリンスオブウェール(GI)",
+    "finish": "4",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/26",
+    "venue": "メイダン",
+    "circuit": "OVS",
+    "race_name": "ドバイシーマクラシッ(GI)",
+    "finish": "1",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/28",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "ジャパンC(GI)",
+    "finish": "3",
+    "prize": 7554.6
+   },
+   {
+    "date": "2021/09/26",
+    "venue": "5中京7",
+    "circuit": "JRA",
+    "race_name": "神戸新聞杯(GII)",
+    "finish": "4",
+    "prize": 810.0
+   },
+   {
+    "date": "2021/05/30",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "1",
+    "prize": 22718.8
+   },
+   {
+    "date": "2021/03/27",
+    "venue": "2阪神1",
+    "circuit": "JRA",
+    "race_name": "毎日杯(GIII)",
+    "finish": "1",
+    "prize": 3833.6
+   },
+   {
+    "date": "2021/02/14",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "共同通信杯(GIII)",
+    "finish": "3",
+    "prize": 956.1
+   },
+   {
+    "date": "2020/10/25",
+    "venue": "4京都6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 1,
+  "last_date": "2024/12/22",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "有馬記念",
+    "grade": "G1",
+    "prize": 20097.2,
+    "date": "2024/12/22",
+    "race_name": "有馬記念(GI)"
+   },
+   {
+    "finish": 3,
+    "name": "BCターフ",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2024/11/03",
+    "race_name": "BCターフ(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "ドバイシーマC",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2024/03/30",
+    "race_name": "ドバイシーマC(GI)"
+   },
+   {
+    "finish": 3,
+    "name": "BCターフ",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2023/11/04",
+    "race_name": "BCターフ(GI)"
+   },
+   {
+    "finish": 2,
+    "name": "ジャパンC",
+    "grade": "G1",
+    "prize": 16111.6,
+    "date": "2022/11/27",
+    "race_name": "ジャパンC(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "ドバイシーマクラシッ",
+    "grade": "G1",
+    "prize": 0.0,
+    "date": "2022/03/26",
+    "race_name": "ドバイシーマクラシッ(GI)"
+   },
+   {
+    "finish": 3,
+    "name": "ジャパンC",
+    "grade": "G1",
+    "prize": 7554.6,
+    "date": "2021/11/28",
+    "race_name": "ジャパンC(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "東京優駿",
+    "grade": "G1",
+    "prize": 22718.8,
+    "date": "2021/05/30",
+    "race_name": "東京優駿(GI)"
+   },
+   {
+    "finish": 1,
+    "name": "毎日杯",
+    "grade": "G3",
+    "prize": 3833.6,
+    "date": "2021/03/27",
+    "race_name": "毎日杯(GIII)"
+   },
+   {
+    "finish": 3,
+    "name": "共同通信杯",
+    "grade": "G3",
+    "prize": 956.1,
+    "date": "2021/02/14",
+    "race_name": "共同通信杯(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2022/03/26",
+    "circuit": "OVS"
+   },
+   {
+    "date": "2021/05/30",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/03/27",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/10/25",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

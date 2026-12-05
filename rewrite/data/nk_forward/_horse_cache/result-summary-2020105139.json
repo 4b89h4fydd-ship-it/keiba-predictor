@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020105139",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2023/12/25",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2五組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/11",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "オッズパークマキバオ(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/27",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2五組",
+    "finish": "5",
+    "prize": 2.5
+   },
+   {
+    "date": "2023/11/13",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ところがどっこいの助(C2)",
+    "finish": "4",
+    "prize": 4.6
+   },
+   {
+    "date": "2023/10/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2四組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2三組",
+    "finish": "5",
+    "prize": 2.5
+   },
+   {
+    "date": "2023/10/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "第107期騎手候補生(C2)",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2023/09/25",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2五組",
+    "finish": "5",
+    "prize": 2.8
+   },
+   {
+    "date": "2023/08/20",
+    "venue": "3新潟4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/17",
+    "venue": "3東京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/23",
+    "venue": "1福島6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/26",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/12/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/10/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

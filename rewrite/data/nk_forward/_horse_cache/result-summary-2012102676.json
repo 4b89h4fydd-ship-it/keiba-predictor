@@ -1,0 +1,936 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012102676",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2022/05/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1一",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/28",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "春暖特別C1",
+    "finish": "5",
+    "prize": 11.0
+   },
+   {
+    "date": "2022/03/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "忘れな草賞C1一",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/24",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "たつの赤とんぼ特別B(B2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/03",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "フリージア賞B2一",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/20",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "近江しゃも特別B2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2021/05/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "大阪発刊40周年記念(B1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "惜春特別B1",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2021/04/08",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "春風駘蕩特別B1",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2021/03/24",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "ラジオ関西特別B1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/02",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "ひょうご雪姫ポーク特(B1)",
+    "finish": "3",
+    "prize": 16.8
+   },
+   {
+    "date": "2021/02/17",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "如月特別B1",
+    "finish": "3",
+    "prize": 16.8
+   },
+   {
+    "date": "2021/02/03",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "姫路カシの木特別B1",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2021/01/21",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "姫路和牛特別B1一",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2021初夢賞A2B",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2020/12/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "酒米の王様山田錦杯A(A2B1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "落葉特別A2",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/28",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "霜降特別A2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/09",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "レ・コードなまちにい(A2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "加東の山田錦で乾杯A(A2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "A2",
+    "finish": "5",
+    "prize": 14.4
+   },
+   {
+    "date": "2020/07/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "京都畜産特別A2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "園田FCスプリント(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "新緑特別A2",
+    "finish": "3",
+    "prize": 25.2
+   },
+   {
+    "date": "2020/04/28",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "A2二",
+    "finish": "2",
+    "prize": 50.4
+   },
+   {
+    "date": "2020/04/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "A2二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2020/03/05",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "4",
+    "prize": 10.0
+   },
+   {
+    "date": "2020/02/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "4",
+    "prize": 10.0
+   },
+   {
+    "date": "2020/02/04",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "上郡赤松円心特別B1",
+    "finish": "4",
+    "prize": 10.0
+   },
+   {
+    "date": "2020/01/16",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "太子ひまわり特別B1(B1B2)",
+    "finish": "3",
+    "prize": 14.0
+   },
+   {
+    "date": "2019/12/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "滋賀畜産特別A2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "近江米特別A2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "加古川くつした特別A(A2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "DASHよかわ開設1(A2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "丹波篠山黒豆特別A2",
+    "finish": "2",
+    "prize": 42.0
+   },
+   {
+    "date": "2019/09/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "レ・コードなまちにい(A2)",
+    "finish": "3",
+    "prize": 21.0
+   },
+   {
+    "date": "2019/08/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流藻川特別",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "葉月特別A2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "アグリカップA2",
+    "finish": "3",
+    "prize": 21.0
+   },
+   {
+    "date": "2019/06/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "A2",
+    "finish": "3",
+    "prize": 28.0
+   },
+   {
+    "date": "2019/05/30",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "向暑特別A2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/09",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "新緑特別A2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "春爛漫特別A2",
+    "finish": "3",
+    "prize": 21.0
+   },
+   {
+    "date": "2019/04/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "大好きそのだけいば特(A1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "DASH呉開設4周年(A2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "近畿畜産特別A2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "小野市白雲谷温泉ゆぴ(A2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/30",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "いなぼう特別A2一",
+    "finish": "4",
+    "prize": 13.0
+   },
+   {
+    "date": "2019/01/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "寒風特別A2",
+    "finish": "5",
+    "prize": 10.4
+   },
+   {
+    "date": "2018/12/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "そのだグランドオープ(B1)",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2018/12/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "近江しゃも特別B1一",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2018/11/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "5",
+    "prize": 7.2
+   },
+   {
+    "date": "2018/11/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1二",
+    "finish": "3",
+    "prize": 12.6
+   },
+   {
+    "date": "2018/10/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2018/09/28",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "第7回小牧太カップB(B1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/30",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "5",
+    "prize": 7.2
+   },
+   {
+    "date": "2018/08/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "5",
+    "prize": 7.2
+   },
+   {
+    "date": "2018/08/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "京都畜産特別B1",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "DASH心斉橋葵特別(B1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "5",
+    "prize": 7.2
+   },
+   {
+    "date": "2018/05/17",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "さくらんぼ賞B1",
+    "finish": "2",
+    "prize": 25.2
+   },
+   {
+    "date": "2018/05/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "第10回ちっちゃいお(B1)",
+    "finish": "3",
+    "prize": 12.6
+   },
+   {
+    "date": "2018/04/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "陽春特別B1一",
+    "finish": "5",
+    "prize": 7.2
+   },
+   {
+    "date": "2018/03/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "DASHよかわ特別B(B1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1B2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "おいでんせぇ岡山!も(B1)",
+    "finish": "3",
+    "prize": 12.6
+   },
+   {
+    "date": "2018/02/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "小野市白雲谷温泉ゆぴ(B1)",
+    "finish": "3",
+    "prize": 12.6
+   },
+   {
+    "date": "2018/01/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "シクラメン賞B1",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "エリカ賞B1",
+    "finish": "5",
+    "prize": 5.4
+   },
+   {
+    "date": "2017/12/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫馬事畜産特別B1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/30",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "3",
+    "prize": 10.8
+   },
+   {
+    "date": "2017/11/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "香美町松葉ガニ特別B(B1)",
+    "finish": "4",
+    "prize": 7.2
+   },
+   {
+    "date": "2017/10/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JAグループ兵庫兵庫(B1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "尼崎城できまんねん!(B1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "淡路島たまねぎ特別A(A2)",
+    "finish": "4",
+    "prize": 9.6
+   },
+   {
+    "date": "2017/05/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "神姫バス杯A2",
+    "finish": "2",
+    "prize": 28.8
+   },
+   {
+    "date": "2017/04/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "黄桜かっぱ特別B1",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2017/04/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "DASH心斉橋桜花特(B1)",
+    "finish": "2",
+    "prize": 21.6
+   },
+   {
+    "date": "2017/03/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "2",
+    "prize": 19.2
+   },
+   {
+    "date": "2017/03/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ラジオ関西特別B1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "白梅特別B1",
+    "finish": "5",
+    "prize": 4.8
+   },
+   {
+    "date": "2017/02/09",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "5",
+    "prize": 4.8
+   },
+   {
+    "date": "2017/01/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "3",
+    "prize": 9.6
+   },
+   {
+    "date": "2017/01/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "きんかん賞B1",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/12",
+    "venue": "3福島3",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/01",
+    "venue": "1新潟2",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/03/29",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アクアマリンスター賞(B2B3)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/02/28",
+    "venue": "1小倉6",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/31",
+    "venue": "1中京6",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/01/16",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/12",
+    "venue": "4中京3",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/29",
+    "venue": "5東京9",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/10",
+    "venue": "4東京1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/06/20",
+    "venue": "3東京5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/06/06",
+    "venue": "3東京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 460.0
+   },
+   {
+    "date": "2015/05/24",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2015/05/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナイスステッキ特別(3歳)",
+    "finish": "3",
+    "prize": 40.0
+   },
+   {
+    "date": "2015/03/15",
+    "venue": "2中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/02/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインシャイン特別",
+    "finish": "5",
+    "prize": 20.0
+   },
+   {
+    "date": "2015/01/12",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/24",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/12",
+    "venue": "2函館3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/21",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/05/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/03/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/12/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/04/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/06/06",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

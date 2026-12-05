@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016100145",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2019/06/11",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "はまなす賞(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/04",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "4",
+    "prize": 5.0
+   },
+   {
+    "date": "2019/04/20",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳B1",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "桃の花賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "1",
+    "prize": 130.0
+   },
+   {
+    "date": "2019/01/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四 五",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "笠松競馬愛馬会蹄鉄グ(2歳)",
+    "finish": "2",
+    "prize": 56.0
+   },
+   {
+    "date": "2018/10/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2018/10/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 10.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2019/06/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/02/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/10/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

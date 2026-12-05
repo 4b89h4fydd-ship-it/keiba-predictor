@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021101664",
+ "as_of": "2026-12-06",
+ "value": {
+  "races": [
+   {
+    "date": "2025/04/15",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C215",
+    "finish": "5",
+    "prize": 4.3
+   },
+   {
+    "date": "2025/03/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C215",
+    "finish": "4",
+    "prize": 5.1
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/04/15",
+  "graded": [],
+  "win_races": []
+ }
+}

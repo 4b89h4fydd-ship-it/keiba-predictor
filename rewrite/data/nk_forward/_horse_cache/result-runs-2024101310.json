@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024101310",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-05",
+   "track": "笠松",
+   "raceNumber": 12,
+   "raceId": "202647110512",
+   "title": "ラブミーチャン記念(重賞)",
+   "surface": "ダート",
+   "distance": 1580,
+   "timeSeconds": 104.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-17",
+   "track": "高知",
+   "raceNumber": 1,
+   "raceId": "202654101701",
+   "title": "愛媛県いしづち特別(2歳)",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": null,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-04",
+   "track": "高知",
+   "raceNumber": 3,
+   "raceId": "202654100403",
+   "title": "2歳ー3",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 86.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-06",
+   "track": "高知",
+   "raceNumber": 2,
+   "raceId": "202654090602",
+   "title": "えひめ道後特別(2歳)",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 88.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-26",
+   "track": "高知",
+   "raceNumber": 1,
+   "raceId": "202654072601",
+   "title": "2歳新馬弐",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 88.6,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

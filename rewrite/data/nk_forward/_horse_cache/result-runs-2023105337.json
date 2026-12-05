@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023105337",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-11-22",
+   "track": "京都",
+   "raceNumber": 7,
+   "raceId": "202608050607",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 2400,
+   "timeSeconds": 144.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-19",
+   "track": "阪神",
+   "raceNumber": 7,
+   "raceId": "202609040507",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 2400,
+   "timeSeconds": 148.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-03",
+   "track": "東京",
+   "raceNumber": 11,
+   "raceId": "202605020411",
+   "title": "プリンシパルS(L)",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 120.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-29",
+   "track": "中京",
+   "raceNumber": 8,
+   "raceId": "202607010608",
+   "title": "大寒桜賞(1勝クラス)",
+   "surface": "芝",
+   "distance": 2200,
+   "timeSeconds": 134.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-24",
+   "track": "小倉",
+   "raceNumber": 6,
+   "raceId": "202610010106",
+   "title": "3歳新馬",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 120.1,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

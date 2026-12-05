@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023101451",
+ "as_of": "2026-12-06",
+ "value": [
+  {
+   "date": "2026-07-26",
+   "track": "新潟",
+   "raceNumber": 10,
+   "raceId": "202604020210",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 115.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-06",
+   "track": "東京",
+   "raceNumber": 6,
+   "raceId": "202605030106",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 101.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-02",
+   "track": "船橋",
+   "raceNumber": 6,
+   "raceId": "202643040206",
+   "title": "ナイスハルター特別(3歳未格)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 106.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-24",
+   "track": "中山",
+   "raceNumber": 3,
+   "raceId": "202606010803",
+   "title": "3歳新馬",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 80.1,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}
