@@ -1088,12 +1088,14 @@
 
   /* A fourPillar-style ticket plan as a titled box: the plan
      type, its combinations in the axis-group form, and the
-     builder's note.  Used for the おすすめ plan (the pooled
-     marks plan in detail.recommended). */
+     builder's note.  The label is empty for the オリジナル plan
+     and 'おすすめ' for the pooled plan — the bets carry no
+     市場 / オリジナル label (user order, 2026-12-06). */
   function ticketPlanBox(plan, label) {
     if (!plan || !plan.type) return null;
     var planBox = el('div', 'fp-plan');
-    planBox.appendChild(el('div', 'fp-plan-title', label + 'の買い目：' + String(plan.type || '')));
+    planBox.appendChild(el('div', 'fp-plan-title',
+      (label ? label + 'の買い目：' : '買い目：') + String(plan.type || '')));
     var comboText = '';
     if (plan.type === '3連複流し' && plan.axis && plan.partners) {
       comboText = '軸 ' + plan.axis.join('') + ' → 相手 ' + plan.partners.join('・') + '（' + (plan.combos || []).length + '点）';
@@ -1107,19 +1109,30 @@
     return planBox;
   }
 
-  /* The bets display (2026-12-06, user orders, final form): one
-     kind only — おすすめ, the plan pooled from both forecasts'
-     marks, built into the pack as detail.recommended.  The user
-     first asked for a 市場 / オリジナル / おすすめ switcher and
-     then cancelled it the same day: no per-forecast bet views.
-     A race whose pack carries no recommended block (no
-     fourPillar — new-horse races and the like) falls back to
-     the published market plan, the only bets it has.  The app
-     never builds a plan itself. */
-  function betsDisplay(detail) {
-    if (detail.recommended && detail.recommended.ticketPlan)
-      return ticketPlanBox(detail.recommended.ticketPlan, 'おすすめ');
-    return renderBets(detail);
+  /* The bets display (2026-12-06, user orders, final form): the
+     bets are divided into the three kinds — the published
+     market plan (preRaceBet), the オリジナル plan (fourPillar
+     step 7) and the おすすめ plan (pooled from both forecasts'
+     marks, detail.recommended) — shown as three sections in
+     that order.  No 市場 / オリジナル label is attached to a
+     bet section (the user's own correction: divide them, but
+     those two tags are not wanted); the おすすめ name is used
+     as-is.  A section appears only when the pack carries that
+     plan, and the app never builds a plan itself. */
+  function betsSections(detail) {
+    var wrap = el('div', 'bet-sections');
+    var any = false;
+    var market = renderBets(detail);
+    if (market) { wrap.appendChild(market); any = true; }
+    if (detail.fourPillar && detail.fourPillar.ticketPlan) {
+      var ob = ticketPlanBox(detail.fourPillar.ticketPlan, '');
+      if (ob) { wrap.appendChild(ob); any = true; }
+    }
+    if (detail.recommended && detail.recommended.ticketPlan) {
+      var rb = ticketPlanBox(detail.recommended.ticketPlan, 'おすすめ');
+      if (rb) { wrap.appendChild(rb); any = true; }
+    }
+    return any ? wrap : null;
   }
 
   /* 買い目タグ (2026-12-01, user spec): the racecard and the WIN5
@@ -1150,12 +1163,12 @@
         String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '') + '　買い目');
       var slot = el('div');
       app.appendChild(slot);
-      /* The bets page shows the おすすめ plan only (2026-12-06:
-         no market / original bet views); a race with no
-         recommended block falls back to the published plan.
+      /* The bets page shows the three kinds divided into
+         sections （市場 / オリジナル / おすすめ, 2026-12-06;
+         no forecast-name labels on the bets themselves).
          (2026-12-04: the late version was removed at the user's
          order — "推移はいらない。消して".) */
-      var box = betsDisplay(detail);
+      var box = betsSections(detail);
       if (box) {
         slot.appendChild(box);
       } else {
@@ -2153,12 +2166,11 @@
         });
         table.appendChild(tbody);
         cardBox.appendChild(table);
-        /* The bets on the racecard are the おすすめ plan only
-           (2026-12-06, final form): no per-forecast bet views. */
-        if (detail.recommended && detail.recommended.ticketPlan) {
-          var recBox = ticketPlanBox(detail.recommended.ticketPlan, 'おすすめ');
-          if (recBox) cardBox.appendChild(recBox);
-        }
+        /* The bets under the card are the three kinds divided
+           into sections (2026-12-06, final form), with no
+           市場 / オリジナル label on the bets. */
+        var betBox = betsSections(detail);
+        if (betBox) cardBox.appendChild(betBox);
       };
       drawCard();
       app.appendChild(cardBox);
