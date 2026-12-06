@@ -1,8 +1,91 @@
 {
- "ok": false,
+ "ok": true,
  "race_id": "jra-2026-12-06-中山-04",
- "odds": [],
- "oddsStatus": "unavailable",
- "refreshFailed": true,
- "error": "official odds unavailable"
+ "odds": [
+  {
+   "horse_no": 10,
+   "win_odds": 8.4,
+   "place_odds_min": 1.7,
+   "place_odds_max": 2.7,
+   "popularity": 5,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 1,
+   "win_odds": 5.7,
+   "place_odds_min": 1.6,
+   "place_odds_max": 2.5,
+   "popularity": 4,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 2,
+   "win_odds": 3.7,
+   "place_odds_min": 1.1,
+   "place_odds_max": 1.5,
+   "popularity": 2,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 3,
+   "win_odds": 2.6,
+   "place_odds_min": 1.2,
+   "place_odds_max": 1.7,
+   "popularity": 1,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 4,
+   "win_odds": 66.5,
+   "place_odds_min": 9.6,
+   "place_odds_max": 17.4,
+   "popularity": 9,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 5,
+   "win_odds": 5.3,
+   "place_odds_min": 1.4,
+   "place_odds_max": 2.1,
+   "popularity": 3,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 6,
+   "win_odds": 52.4,
+   "place_odds_min": 8,
+   "place_odds_max": 14.4,
+   "popularity": 8,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 7,
+   "win_odds": 29.3,
+   "place_odds_min": 4.2,
+   "place_odds_max": 7.3,
+   "popularity": 7,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 8,
+   "win_odds": 20.3,
+   "place_odds_min": 3.7,
+   "place_odds_max": 6.5,
+   "popularity": 6,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 9,
+   "win_odds": 176,
+   "place_odds_min": 19.4,
+   "place_odds_max": 35.2,
+   "popularity": 10,
+   "oddsSource": "netkeiba実オッズ"
+  }
+ ],
+ "oddsSource": "netkeiba実オッズ",
+ "oddsUpdatedAt": "2026-12-06T03:09:03.990Z",
+ "sourcePublishedAt": "2026-12-06T11:28:14+09:00",
+ "popularitySource": "供給元の人気",
+ "sourceUrl": "https://race.netkeiba.com/api/api_get_jra_odds.html?pid=api_get_jra_odds&race_id=202606050204&type=1&sort=odds&compress=0&output=json&action=init"
 }
