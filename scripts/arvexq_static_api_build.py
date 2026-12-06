@@ -957,6 +957,29 @@ def attach_four_pillar(model: DayModel, out_dir: Path) -> dict:
         return {"races": 0, "horses": 0}
 
 
+def attach_researched_original(model: DayModel, out_dir: Path) -> dict:
+    """Replace the computed original block with the researched
+    reading wherever the morning's horse-by-horse reading was
+    committed for the race (2026-12-06, user order: the original
+    is read one horse at a time, following the owner's procedure
+    as written — the computed block in arvexq_four_pillar.py is
+    the approximation and remains only as the stamped fallback,
+    generation="mechanical-fallback").  Runs immediately after
+    attach_four_pillar at the same final point; the derived
+    views (おすすめ / mixed marks) are rebuilt from the
+    researched marks inside the attach.  Fail-soft."""
+    try:
+        here = Path(__file__).resolve().parent
+        if str(here) not in sys.path:
+            sys.path.insert(0, str(here))
+        import arvexq_researched_original
+        return arvexq_researched_original.attach_researched_original(
+            model, out_dir)
+    except Exception as exc:  # the original view never blocks a build
+        print("STATIC_API_RESEARCHED_ORIGINAL_WARN", repr(exc))
+        return {"races": 0, "horses": 0}
+
+
 def carry_over_day_statuses(model: DayModel, out_dir: Path) -> list[str]:
     """Preserve a published raceStatus when the incoming summary
     row carries none.
@@ -1843,6 +1866,10 @@ def main() -> int:
         # attaches a display-only second forecast block.  It never
         # alters the issued forecast itself.
         attach_four_pillar(model, Path(args.out_dir))
+        # One step later at the same point: wherever the
+        # horse-by-horse researched reading was committed for a
+        # race, it replaces the computed original block.
+        attach_researched_original(model, Path(args.out_dir))
     except Exception as e:  # fail soft: keep the last good packs deployed
         print(f"STATIC_API_INPUT_FAILED {e!r}")
         return 2
