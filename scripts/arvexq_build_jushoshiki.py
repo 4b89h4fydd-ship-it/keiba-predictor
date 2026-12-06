@@ -81,8 +81,9 @@ probabilities lose to the market in the user's own verification
 (11/21--12/4), so both products' plans are now built on the market
 -- each race's win odds in the pack, normalised to implied
 probabilities with the takeout removed -- with the shared logic in
-scripts/arvexq_jushoshiki_plan.py (greedy allocation by marginal
-hit gain per point; two versions, 本線版 and 高配当版; hard caps:
+scripts/arvexq_jushoshiki_plan.py (exhaustive-search allocation
+maximising the all-legs hit probability; two versions, 本線版 and
+高配当版; hard caps:
 WIN5 50 points at 100 yen, triple-umantan 100 points at 50 yen,
 each 5,000 yen at most).  The candidate pool still carries the
 engine's published win probability, and now also the pack's win
