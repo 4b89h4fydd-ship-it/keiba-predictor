@@ -18,7 +18,14 @@ function fingerprint(text){
   return h.toString(16).padStart(16,'0');
 }
 const styleBaseline={
-  "arvexq/ui/static/styles.css": "fbf734de9d59ddd0",
+  "arvexq/ui/static/styles.css": "64c69913fef3b63a",
+  // Re-pinned 2026-12-06 (evening): user-directed racecard
+  // changes — 人気 and オッズ merge into one stacked column
+  // (odds on top, "N人気" below) and the freed width goes to a
+  // larger horse name; tappable sort headings.  User orders:
+  // "人気とオッズの2カラムを1カラムにまとめて上下2段",
+  // "空いた幅で馬名をもっと大きく", "出走表を並び替えできる
+  // ように".
   "arvexq/ui/static/styles/legacy_v118_v221.css": "f257fd1e4159db60",
   "arvexq/ui/static/styles/race_v222_plus.css": "d0f3c5933ba41ef0",
   // Re-pinned 2026-12-06: user-directed racecard change — the
@@ -137,7 +144,18 @@ const layoutBaseline={
   // number rendering is unchanged.  User orders: "アプリの
   // 表示は市場のやつと…2つ出して", "見出し・ラベルは市場と
   // オリジナルで統一", "枠と馬番は現行のまま".
-  "renderRace": "9ab07fa85ea505bc"
+  // Re-pinned 2026-12-06 (evening): user-directed racecard
+  // changes — 人気 and オッズ merge into one stacked column
+  // (odds on top, "N人気" below) so the horse name runs larger;
+  // the 馬番 / オッズ・人気 / 勝率 headings sort on a tap and
+  // 馬番 restores the number order; the bets on the card are
+  // the おすすめ plan only (no per-forecast bet views — the
+  // switcher the user asked for earlier the same day was
+  // cancelled by the user's own correction).  User orders:
+  // "人気とオッズの2カラムを1カラムにまとめて上下2段",
+  // "出走表を並び替えできるように", "買い目の表示はおすすめ
+  // だけにして".
+  "renderRace": "c6f8ed0e6455cee7"
 };
 const baseSource=baselineRef?baseText('arvexq/ui/static/app.js'):null;
 for(const [name,expected] of Object.entries(layoutBaseline))
