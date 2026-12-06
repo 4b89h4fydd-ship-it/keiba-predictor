@@ -738,7 +738,7 @@ function contents(r,p){
  var evCalibrated=!!(r&&r.unifiedForecast&&r.unifiedForecast.ticketPlan&&
    r.unifiedForecast.ticketPlan.expectedValueStatus==='calibrated-estimate');
  var evLabel=evCalibrated?'校正済みの推定値':'未校正の推定値';
- var evNote=evCalibrated?'確率は校正済み（温度校正＋市場ブレンド）の推定値です。期待値による購入推奨は行っていません。':
+ var evNote=evCalibrated?'確率は校正済み（温度校正＋ブレンド済み）の推定値です。期待値による購入推奨は行っていません。':
    '確率は未校正で、勝率・回収率の実測検証は未完了です。';
  var server=r&&r.predictionStatus==='ready'&&Array.isArray(r.recommendedBets)
    ?(integratedHtml?r.recommendedBets:sealedFive(r,r.recommendedBets)):null;
