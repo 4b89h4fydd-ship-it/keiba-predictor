@@ -56,6 +56,23 @@ permanently absent and the lane's jock_top3r / trainer_wr features
 were missing for every runner. The research backfill's identical
 gap was repaired by scripts/arvexq_backfill_feat_migrate.py.
 
+Person names (2026-12-06): the committed static packs carry the
+jockey / trainer names exactly as the NAR official CSV spells
+them — truncated to three characters (青海大 for 青海大樹) —
+because the fast snapshot behind the packs is built from that
+CSV (verified against the official monthly horselist: every
+name in it is three characters). The career / jockey-form
+archives are keyed by the full names, so a truncated pack name
+silently matched nobody and the cells (and jock_wr) stayed
+absent for every runner whose name runs longer than three
+characters. When the caller supplies --details-dir (the
+collection lane's race-details packs, which carry the full
+names from the netkeiba cards), each pack horse's jockey /
+trainer is overlaid from the same race's details pack, matched
+by horse number, before any name-keyed lookup runs. Everything
+else about the horse — past runs included — still comes from
+the static pack; only the two name fields move.
+
 Usage:
   python3 scripts/arvexq_oddsfree_nar_build.py --date 2026-11-30 \
       --materials-dir <netkeiba-forward/2026-11-30> \
@@ -336,7 +353,58 @@ def _load(path):
         return json.load(f)
 
 
-def build_records(day, materials_dir, packs_dir, nk_materials=None):
+def _details_names(details_dir, rid):
+    """{horseNumber: (jockey, trainer)} from the race-details
+    pack for one race, or {} when the collection saved none.
+
+    The race-details packs are the collection lane's netkeiba
+    cards and carry the full person names; a missing or malformed
+    pack simply means no overlay for that race (the build falls
+    back to the static pack's names, exactly as before)."""
+    if not details_dir:
+        return {}
+    path = os.path.join(details_dir, rid + '.json')
+    if not os.path.exists(path):
+        return {}
+    try:
+        pack = _load(path)
+    except (OSError, ValueError):
+        return {}
+    det = pack.get('detail') or pack
+    out = {}
+    for h in det.get('horses') or []:
+        if isinstance(h, dict) and h.get('horseNumber'):
+            out[h['horseNumber']] = (h.get('jockey'),
+                                     h.get('trainer'))
+    return out
+
+
+def _overlay_names(horses, names):
+    """Replace jockey / trainer on pack horses with the
+    race-details spellings, in place. Returns how many horses
+    actually changed. Only a non-empty details name replaces; a
+    horse the details pack does not name keeps the pack
+    spelling."""
+    changed = 0
+    for n, horse in horses.items():
+        pair = names.get(n)
+        if not pair:
+            continue
+        jockey, trainer = pair
+        touched = False
+        if jockey and jockey != horse.get('jockey'):
+            horse['jockey'] = jockey
+            touched = True
+        if trainer and trainer != horse.get('trainer'):
+            horse['trainer'] = trainer
+            touched = True
+        if touched:
+            changed += 1
+    return changed
+
+
+def build_records(day, materials_dir, packs_dir, nk_materials=None,
+                  details_dir=None):
     speed = _load(os.path.join(materials_dir, 'speed-index.json'))['races']
     news = _load(os.path.join(materials_dir, 'newspaper.json'))['races']
     pace = _load(os.path.join(materials_dir, 'pace-forecast.json'))['races']
@@ -374,7 +442,7 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
     records = []
     stats = {'packs': 0, 'kept': 0, 'press_filled': 0,
              'ha_horses': 0, 'grade_horses': 0, 'jockwr_horses': 0,
-             'career_horses': 0}
+             'career_horses': 0, 'names_fixed': 0}
     jockey_form = _jockey_form()
     career_form = _career_form()
     pattern = os.path.join(packs_dir, f'nar-{day}-*.json')
@@ -388,6 +456,13 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
         if len(horses) < 3:
             continue
         stats['packs'] += 1
+        # Person-name overlay (see module docstring): the static
+        # pack's names are the official CSV's three-character
+        # spellings; the race-details pack carries the full names
+        # the career / jockey-form archives are keyed by.
+        names = _details_names(details_dir, rid)
+        if names:
+            stats['names_fixed'] += _overlay_names(horses, names)
         field = sorted(horses)
         netid = rid2net.get(rid) or det.get('netkeibaRaceId')
         spd = (speed.get(netid) or {}).get('horses') or {}
@@ -473,13 +548,17 @@ def main():
     ap.add_argument('--out')
     ap.add_argument('--nk-materials',
                     help='nk materials JSON (default: the date\'s committed file)')
+    ap.add_argument('--details-dir',
+                    help='race-details packs dir (full person names); '
+                         'default: no name overlay')
     args = ap.parse_args()
     out = args.out or os.path.join(
         os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
         'rewrite', 'data', 'oddsfree_nar', args.date + '.json')
     records, stats = build_records(args.date, args.materials_dir,
                                    args.packs_dir,
-                                   nk_materials=args.nk_materials)
+                                   nk_materials=args.nk_materials,
+                                   details_dir=args.details_dir)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump(records, open(out, 'w'), ensure_ascii=False)
     print(f"oddsfree-nar build {args.date}: {stats} -> {out}")
