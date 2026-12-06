@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Researched original view — the owner's procedure, read horse
-by horse.
+by horse.  This is the ONLY original the packs carry.
 
 User order (2026-12-06, ~/workspace/original-method/PROCEDURE.md):
 the original (オリジナル) is not a formula.  The owner ran the
@@ -10,8 +10,15 @@ eliminations named, the ticket in the step-7 shape — is the
 acceptance standard ("一頭ずつやらな意味ないねん").  The
 computed approximation in arvexq_four_pillar.py cannot read a
 stable comment's content, knows nothing of a retirement race or
-the training, and deals a fixed five marks; it stays on only as
-the fallback for races the reading did not reach.
+the training, and deals a fixed five marks.
+
+Later the same night the owner abolished that approximation as
+a fallback ("機械版はいらん。調べた版だけでいい"): a race the
+reading has not covered carries NO original at all — the block
+is absent, never filled in by the computed version — and the
+reading itself is expected to cover every race ("そんなんない
+やろ": a missing race is a gap in the morning's generation, to
+be reported and retried there, not papered over here).
 
 The reading itself is done on the Muse side every morning
 after the packs are issued: every runner of every race is read
@@ -28,23 +35,22 @@ one data file per date:
     {"date": "<date>", "version": "original-researched-v1",
      "races": {"<raceId>": <fourPillar block>, ...}}
 
-This module is the build-side half.  At the same final point as
-attach_four_pillar, right after it, every detail whose race id
-has a researched block gets that block in place of the computed
-one, and the derived views (おすすめ and the mixed marks) are
-rebuilt from the researched marks so every original-derived
-view on the card agrees.  A researched block carries
+This module is the build-side half.  At the final point of the
+static build, every detail whose race id has a researched block
+gets that block as its fourPillar, and the derived views
+(おすすめ and the combined marks) are rebuilt from the
+researched marks so every original-derived view on the card
+agrees.  Every other detail has any original-shaped keys
+removed, so no computed block can reach a pack even if one
+arrives on an input payload.  A researched block carries
 generation="researched" and method
-"owner-procedure-researched-v1" on its face; every computed
-block left in place is stamped generation="mechanical-fallback"
-by this attach, so a reader of the pack can always tell which
-of the two produced a race's original.  A block that claims
-odds were used, or has no horses, is refused.
+"owner-procedure-researched-v1" on its face.  A block that
+claims odds were used, or has no horses, is refused.
 
 Odds are never an input to the reading.  The block is
 display-only: it never feeds back into the issued forecast, the
 marks, the bets or any post.  Fail-soft throughout: any problem
-leaves the computed blocks untouched and never fails a build.
+leaves the model untouched and never fails a build.
 """
 from __future__ import annotations
 
@@ -54,6 +60,11 @@ from pathlib import Path
 from typing import Any
 
 DATA_VERSION = "original-researched-v1"
+
+# Keys that make up the original and everything derived from it.
+# A race with no researched reading carries none of them.
+ORIGINAL_KEYS = ("fourPillar", "recommended", "combinedMarks",
+                 "mixedMarks")
 
 
 def _data_dir(out_dir: Path):
@@ -89,29 +100,18 @@ def _usable(block: Any) -> bool:
 
 
 def attach_researched_original(model, out_dir: Path) -> dict:
-    """Replace computed fourPillar blocks with researched ones.
-    Fail-soft: any problem leaves the model untouched."""
-    report = {"races": 0, "horses": 0}
+    """Attach the researched reading as the race's original —
+    and nothing else.  Races without a reading end up with no
+    original keys at all.  Fail-soft: any problem leaves the
+    model untouched."""
+    report = {"races": 0, "horses": 0, "stripped": 0}
     date = str(getattr(model, "date", "") or "")
     if not (len(date) == 10 and date[4] == "-" and date[7] == "-"):
         return report
     try:
         details = getattr(model, "details", None) or {}
-        # Stamp every computed block first: even on a date with
-        # no researched file at all, the pack says plainly that
-        # its originals are the mechanical fallback.
-        for detail in details.values():
-            if not isinstance(detail, dict):
-                continue
-            current = detail.get("fourPillar")
-            if isinstance(current, dict) and not current.get("generation"):
-                current["generation"] = "mechanical-fallback"
         data_dir = _data_dir(out_dir)
-        if data_dir is None:
-            return report
-        races = _load_day(data_dir, date)
-        if not races:
-            return report
+        races = _load_day(data_dir, date) if data_dir else {}
         import arvexq_four_pillar as fp
         for rid, detail in details.items():
             if not isinstance(detail, dict):
@@ -119,30 +119,37 @@ def attach_researched_original(model, out_dir: Path) -> dict:
             block = races.get(str(rid)) or races.get(
                 str(detail.get("id") or ""))
             if not _usable(block):
+                # No reading for this race: no original.  Strip
+                # anything original-shaped so a computed block
+                # can never reach the pack as a stand-in.
+                for key in ORIGINAL_KEYS:
+                    if key in detail:
+                        detail.pop(key, None)
+                        report["stripped"] += 1
                 continue
             block = copy.deepcopy(block)
             detail["fourPillar"] = block
             report["races"] += 1
             report["horses"] += len(block["horses"])
-            # The derived views were built from the computed
-            # block a moment ago; rebuild them from the
-            # researched marks so the card stays consistent.
+            # The derived views are built from the researched
+            # marks so the card stays consistent; if one cannot
+            # be built, the stale copy goes too.
             rec = fp.build_recommended(detail, block)
             if rec is not None:
                 detail["recommended"] = rec
-            combined = getattr(fp, "build_combined_marks", None)
-            if combined is not None:
-                cm = combined(detail, block)
-                if cm is not None:
-                    detail["combinedMarks"] = cm
             else:
-                mixed = fp.build_mixed_marks(detail, block)
-                if mixed is not None:
-                    detail["mixedMarks"] = mixed
+                detail.pop("recommended", None)
+            combined = fp.build_combined_marks(detail, block)
+            if combined is not None:
+                detail["combinedMarks"] = combined
+            else:
+                detail.pop("combinedMarks", None)
+            detail.pop("mixedMarks", None)
     except Exception as exc:  # the original view never blocks a build
         print("STATIC_API_RESEARCHED_ORIGINAL_WARN", repr(exc))
-        return {"races": 0, "horses": 0}
-    if report["races"]:
+        return {"races": 0, "horses": 0, "stripped": 0}
+    if report["races"] or report["stripped"]:
         print("STATIC_API_RESEARCHED_ORIGINAL", date,
-              "races", report["races"], "horses", report["horses"])
+              "races", report["races"], "horses", report["horses"],
+              "stripped", report["stripped"])
     return report
