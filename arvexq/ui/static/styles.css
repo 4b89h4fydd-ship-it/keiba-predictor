@@ -1,8 +1,11 @@
 /* ARVEXQ minimal UI: venue list -> race list -> racecard in the
-   netkeiba entry-table layout (number in frame colour / mark where
+   netkeiba entry-table layout (number in frame colour / the two
+   marks — 市場 (issued) and オリジナル (four-pillar) — where
    netkeiba puts its check box / name with a sex-age, jockey and
-   carried-weight sub-line / win probability / top-3 probability).
-   Fixed column widths and one uniform row height for every row. */
+   carried-weight sub-line / popularity / win odds / win
+   probability of the forecast the 市場 / オリジナル toggle
+   selects).  Fixed column widths and one uniform row height for
+   every row. */
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
 body{background:#ffffff;color:#222222;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;font-size:16px;line-height:1.5}
@@ -36,7 +39,8 @@ table.racecard{width:100%;border-collapse:collapse;table-layout:fixed}
 table.racecard col.col-number{width:36px}
 table.racecard col.col-mark{width:36px}
 table.racecard col.col-winprob{width:66px}
-table.racecard col.col-top3prob{width:76px}
+table.racecard col.col-popularity{width:40px}
+table.racecard col.col-odds{width:58px}
 table.racecard th,table.racecard td{border-bottom:1px solid #dddddd;padding:6px;text-align:left;font-weight:400;vertical-align:middle}
 table.racecard th:not(:first-child),table.racecard td:not(:first-child){border-left:1px solid #eeeeee}
 table.racecard th{background:#f7f7f7;font-size:12px;color:#555555;border-bottom:1px solid #cccccc;text-align:center}
@@ -44,7 +48,26 @@ table.racecard th.name{text-align:left}
 table.racecard tbody td{height:52px}
 table.racecard td.number{text-align:center;font-weight:700}
 table.racecard td.mark{text-align:center;font-weight:700;font-size:17px}
-table.racecard td.winprob,table.racecard td.top3prob{text-align:center;font-weight:600;white-space:nowrap}
+table.racecard td.winprob,table.racecard td.popularity,table.racecard td.odds{text-align:center;font-weight:600;white-space:nowrap}
+/* The オリジナル (four-pillar) mark column carries a pale amber
+   ground so the two marks read apart at a glance: plain = 市場,
+   tinted = オリジナル. */
+table.racecard th.mark-original,table.racecard td.mark-original{background:#fff8e1}
+/* Win-odds colouring (racing-paper / netkeiba convention):
+   single-digit odds in red, three-digit odds in blue. */
+table.racecard td.odds-low{color:#e60012;font-weight:700}
+table.racecard td.odds-high{color:#0055c8}
+/* 市場 / オリジナル toggle above the racecard. */
+.fp-toggle{display:flex;gap:6px;margin:0 0 8px}
+.fp-tab{flex:1;padding:9px 4px;border:1px solid #555555;border-radius:8px;background:#ffffff;color:#222222;font-size:14px;font-weight:700}
+.fp-tab.on{background:#222222;color:#ffffff}
+table.racecard td.name .fp-reasons{margin-top:2px}
+table.racecard td.name .fp-reason{font-size:11px;color:#8f6d00;line-height:1.4;white-space:normal}
+.fp-context{margin:0 0 8px;font-size:13px;color:#555555}
+.fp-plan{margin:10px 0 4px;border:1px solid #e3c878;border-radius:8px;background:#fff8e1;padding:10px 12px}
+.fp-plan-title{font-weight:700;font-size:14px}
+.fp-plan-body{font-size:14px;margin-top:2px}
+.fp-plan-note{font-size:12px;color:#666666;margin-top:2px}
 table.racecard td.name .hname{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35}
 table.racecard td.name .hsub{font-size:12px;color:#888888;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35;min-height:16px}
 table.racecard td.name .hsub{font-size:12px;color:#888888;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35;min-height:16px}
