@@ -226,6 +226,21 @@
     return map;
   }
 
+  /* Mixed marks (ミックス) per horse number: the build scores
+     the 市場 and オリジナル marks (◎=5 … ☆=1), adds them per
+     horse and deals ◎○▲△☆ to the five highest totals
+     (detail.mixedMarks, in the predictionMarks shape).  Shown
+     as a third always-on mark column beside the other two;
+     races whose pack carries no fourPillar block carry no
+     mixed marks and stay blank here. */
+  function mixedByNumber(detail) {
+    var map = {};
+    (Array.isArray(detail.mixedMarks) ? detail.mixedMarks : []).forEach(function (m) {
+      if (m && m.horseNumber != null && m.mark) map[Number(m.horseNumber)] = String(m.mark);
+    });
+    return map;
+  }
+
   var FP_STEP_LABELS = { ability: '能力', pace: '展開', bias: '馬場', jockey: '騎手', comment: '陣営', fine: '微調整' };
 
   /* Win-odds colouring, the racing-paper / netkeiba convention:
@@ -2044,9 +2059,11 @@
       app.appendChild(tags);
       var marks = marksByNumber(detail);
       var fpByNo = fourPillarByNumber(detail);
+      var mixed = mixedByNumber(detail);
       var hasFp = Object.keys(fpByNo).length > 0;
-      /* Both marks are always on the card — 市場 (issued) and
-         オリジナル (four-pillar) side by side under their own
+      /* The marks are always on the card — 市場 (issued),
+         オリジナル (four-pillar) and ミックス (the two mark
+         sets scored and added) side by side under their own
          headings.  The 市場 / オリジナル toggle only chooses
          which forecast the 勝率 column reads (and, on オリジナル,
          shows each horse's pillar reasons under its name).  The
@@ -2086,7 +2103,7 @@
         }
         var table = el('table', 'racecard');
         var colgroup = document.createElement('colgroup');
-        ['col-number', 'col-mark', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob'].forEach(function (c) {
+        ['col-number', 'col-mark', 'col-mark', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob'].forEach(function (c) {
           var col = document.createElement('col');
           col.className = c;
           colgroup.appendChild(col);
@@ -2109,6 +2126,7 @@
         htr.appendChild(headTh('number', '馬番', null, true));
         htr.appendChild(el('th', 'mark', '市場'));
         htr.appendChild(el('th', 'mark mark-original', 'オリジナル'));
+        htr.appendChild(el('th', 'mark mark-mixed', 'ミックス'));
         htr.appendChild(el('th', 'name', '馬名'));
         htr.appendChild(headTh('oddspop', 'オッズ・人気', 'odds', true));
         htr.appendChild(headTh('winprob', '勝率', 'winprob', false));
@@ -2138,6 +2156,7 @@
           tr.appendChild(el('td', 'number' + waku, row.number));
           tr.appendChild(el('td', 'mark', marks[row.number] || ''));
           tr.appendChild(el('td', 'mark mark-original', fp && fp.mark ? fp.mark : ''));
+          tr.appendChild(el('td', 'mark mark-mixed', mixed[row.number] || ''));
           var nameTd = el('td', 'name');
           nameTd.appendChild(el('div', 'hname', row.name));
           var sub = [row.sexAge, row.jockey, row.carriedWeight].filter(function (s) { return s; }).join(' ');
