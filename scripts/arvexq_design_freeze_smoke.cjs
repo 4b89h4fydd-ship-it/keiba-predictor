@@ -148,14 +148,15 @@ const layoutBaseline={
   // changes — 人気 and オッズ merge into one stacked column
   // (odds on top, "N人気" below) so the horse name runs larger;
   // the 馬番 / オッズ・人気 / 勝率 headings sort on a tap and
-  // 馬番 restores the number order; the bets on the card are
-  // the おすすめ plan only (no per-forecast bet views — the
-  // switcher the user asked for earlier the same day was
-  // cancelled by the user's own correction).  User orders:
-  // "人気とオッズの2カラムを1カラムにまとめて上下2段",
-  // "出走表を並び替えできるように", "買い目の表示はおすすめ
-  // だけにして".
-  "renderRace": "c6f8ed0e6455cee7"
+  // 馬番 restores the number order; the bets under the card
+  // are the three kinds divided into sections with no
+  // 市場 / オリジナル label on the bets (the user's final
+  // correction of the day: divide them, drop those two tags,
+  // keep the おすすめ name).  User orders: "人気とオッズの
+  // 2カラムを1カラムにまとめて上下2段", "出走表を並び替え
+  // できるように", "買い目は市場／オリジナル／おすすめに
+  // 分けて出す。ただしタグは付けない".
+  "renderRace": "0d0b83cf0e3b4f92"
 };
 const baseSource=baselineRef?baseText('arvexq/ui/static/app.js'):null;
 for(const [name,expected] of Object.entries(layoutBaseline))
