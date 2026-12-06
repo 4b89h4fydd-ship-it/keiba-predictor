@@ -142,15 +142,17 @@ race (the collection lane does not gather comments there), keeps
 its horses comment-less.
 
 Original view: at the same final point, after the comments,
-``attach_four_pillar`` computes the app's second forecast
-(オリジナル) by the owner's own odds-free procedure
-(2026-12-06): ability read off every runner's last five runs
-(margins and class, never odds), overlaid with the race shape
-and the course bias, fine-adjusted by at most one mark step,
-with the bias history and rider tables folded walk-forward from
-the results archive.  The block also carries the procedure's
-own ticket plan.  It is display-only: it never changes the
-issued forecast, the marks, the bets or any post.
+``attach_researched_original`` grafts the app's second forecast
+(オリジナル) from the morning's horse-by-horse researched
+reading — the owner's own odds-free procedure, read one runner
+at a time on the Muse side and committed as
+``rewrite/data/original_researched/<date>.json``.  A race the
+reading has not covered carries no original at all: the
+computed approximation that used to fill those races in was
+abolished by the owner (2026-12-06, "機械版はいらん。調べた
+版だけでいい"), so this build never attaches it.  The block is
+display-only: it never changes the issued forecast, the marks,
+the bets or any post.
 
 With ``--merge-existing`` the input model is overlaid on the packs
 already in ``--out-dir`` for the same date instead of replacing them.
@@ -932,19 +934,16 @@ def attach_stable_comments(model: DayModel, out_dir: Path) -> dict:
 
 
 def attach_four_pillar(model: DayModel, out_dir: Path) -> dict:
-    """Attach the original forecast block.
+    """Attach the computed original forecast block.
 
-    The app shows two forecasts side by side (2026-12-06, user
-    order): the issued one (市場) and a second reading built by
-    the owner's own odds-free procedure (オリジナル) — ability
-    from the last five runs, the race shape, the course bias,
-    and fine adjustments from the rider's form and the stable
-    comment.  It never feeds back into the issued forecast, the
-    marks or the bets.  The computation lives in
-    scripts/arvexq_four_pillar.py (stdlib-only) and runs here,
-    at the same final point as the stable comments — after
-    them, because the comment is one of its inputs on JRA
-    races.  Fail-soft: any problem leaves the model untouched.
+    RETIRED from the build path (2026-12-06, user order
+    "機械版はいらん。調べた版だけでいい"): main() no longer
+    calls this.  The packs' original is the researched reading
+    only (see attach_researched_original below); a race without
+    a reading carries no original.  The function remains for
+    the four-pillar module's own tests and for the derived-view
+    builders the researched attach reuses.  Fail-soft: any
+    problem leaves the model untouched.
     """
     try:
         here = Path(__file__).resolve().parent
@@ -958,16 +957,17 @@ def attach_four_pillar(model: DayModel, out_dir: Path) -> dict:
 
 
 def attach_researched_original(model: DayModel, out_dir: Path) -> dict:
-    """Replace the computed original block with the researched
-    reading wherever the morning's horse-by-horse reading was
-    committed for the race (2026-12-06, user order: the original
-    is read one horse at a time, following the owner's procedure
-    as written — the computed block in arvexq_four_pillar.py is
-    the approximation and remains only as the stamped fallback,
-    generation="mechanical-fallback").  Runs immediately after
-    attach_four_pillar at the same final point; the derived
-    views (おすすめ / mixed marks) are rebuilt from the
-    researched marks inside the attach.  Fail-soft."""
+    """Attach the horse-by-horse researched reading as the
+    race's original (2026-12-06, user order: the original is
+    read one horse at a time, following the owner's procedure
+    as written).  This is the only original the packs carry:
+    the computed block in arvexq_four_pillar.py was abolished
+    as a fallback the same night ("機械版はいらん。調べた版
+    だけでいい"), so a race with no committed reading gets no
+    original at all, and any original-shaped keys already on a
+    detail are stripped.  The derived views (おすすめ /
+    combined marks) are rebuilt from the researched marks
+    inside the attach.  Fail-soft."""
     try:
         here = Path(__file__).resolve().parent
         if str(here) not in sys.path:
@@ -1860,15 +1860,12 @@ def main() -> int:
         # the one point every lane's packs pass through — or the
         # app and the per-horse diagnosis never see them.
         attach_stable_comments(model, Path(args.out_dir))
-        # Same point for the original (four-pillar) view: it reads
-        # the assembled roster, the issued probabilities and — on
-        # JRA races — the stable comments grafted just above, and
-        # attaches a display-only second forecast block.  It never
-        # alters the issued forecast itself.
-        attach_four_pillar(model, Path(args.out_dir))
-        # One step later at the same point: wherever the
-        # horse-by-horse researched reading was committed for a
-        # race, it replaces the computed original block.
+        # Same point for the original view: the only original
+        # the packs carry is the morning's horse-by-horse
+        # researched reading, committed as a data file and
+        # grafted here.  The computed four-pillar approximation
+        # is NOT attached (abolished as a fallback, 2026-12-06):
+        # a race the reading has not covered has no original.
         attach_researched_original(model, Path(args.out_dir))
     except Exception as e:  # fail soft: keep the last good packs deployed
         print(f"STATIC_API_INPUT_FAILED {e!r}")
