@@ -1,9 +1,9 @@
 /* ARVEXQ minimal UI: venue list -> race list -> racecard in the
    netkeiba entry-table layout (number in frame colour / the two
-   marks — 市場 (issued) and オリジナル (four-pillar) — where
+   marks — market (issued) and original (four-pillar) — where
    netkeiba puts its check box / name with a sex-age, jockey and
    carried-weight sub-line / popularity / win odds / win
-   probability of the forecast the 市場 / オリジナル toggle
+   probability of the forecast the market / original toggle
    selects).  Fixed column widths and one uniform row height for
    every row. */
 *{box-sizing:border-box}
@@ -56,9 +56,9 @@ table.racecard td.oddspop .odds-line{font-weight:700;font-size:15px;line-height:
 table.racecard td.oddspop .pop-line{font-size:11px;color:#666666;line-height:1.35}
 table.racecard th.sortable{cursor:pointer}
 table.racecard th.sorted{color:#111111;font-weight:700}
-/* The オリジナル (four-pillar) mark column carries a pale amber
-   ground so the two marks read apart at a glance: plain = 市場,
-   tinted = オリジナル. */
+/* The original (four-pillar) mark column carries a pale amber
+   ground so the two marks read apart at a glance: plain = market,
+   tinted = original. */
 table.racecard th.mark-original,table.racecard td.mark-original{background:#fff8e1}
 /* The combined marks (ミックス) sit under the card as a
    by-mark list (user order 2026-12-06, corrected the same
@@ -73,14 +73,16 @@ table.combined-table th,table.combined-table td{padding:4px 6px;text-align:left;
 table.combined-table thead th{font-size:12px;color:#555555;border-bottom:1px solid #b9cdf2}
 table.combined-table td.combined-mark,table.combined-table th.combined-mark{width:44px;text-align:center;font-weight:700}
 table.combined-table tbody tr+tr td{border-top:1px solid #dde7f8}
+table.combined-table th.combined-original,table.combined-table td.combined-original{background:#fff8e1}
 /* Win-odds colouring (racing-paper / netkeiba convention):
    single-digit odds in red, three-digit odds in blue.  The
    classes sit on the odds line inside the stacked cell. */
 table.racecard td.oddspop .odds-low{color:#e60012}
 table.racecard td.oddspop .odds-high{color:#0055c8}
-/* 市場 / オリジナル toggle above the racecard. */
+/* market / original toggle above the racecard. */
 .fp-toggle{display:flex;gap:6px;margin:0 0 8px}
 .fp-tab{flex:1;padding:9px 4px;border:1px solid #555555;border-radius:8px;background:#ffffff;color:#222222;font-size:14px;font-weight:700}
+.fp-tab-original{background:#fff8e1}
 .fp-tab.on{background:#222222;color:#ffffff}
 table.racecard td.name .fp-reasons{margin-top:2px}
 table.racecard td.name .fp-reason{font-size:11px;color:#8f6d00;line-height:1.4;white-space:normal}
