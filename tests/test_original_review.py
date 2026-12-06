@@ -164,6 +164,64 @@ class ClassifyTests(unittest.TestCase):
         self.assertFalse(pending)
 
 
+class ResearchedMarksTests(unittest.TestCase):
+    """The researched original (PR #675) stamps △ on several
+    horses and adds 注 / 押さえ.  Every △ must count toward
+    the top-5 rates; 注 / 押さえ count only as marked."""
+
+    def _researched_field(self):
+        return _field({1: "◎", 2: "○", 3: "▲", 4: "△", 5: "△",
+                       6: "△", 7: "☆", 8: "注"})
+
+    def _fins(self, order):
+        return [_fin(i + 1, no, i + 1) for i, no in enumerate(order)]
+
+    def test_second_and_third_delta_count_in_top5(self):
+        # Under the old single-horse-per-mark map only the last
+        # △ survived; the 2nd △ winner would have been lost.
+        for winner in (5, 6):
+            horses = self._researched_field()
+            order = [winner] + [n for n in (1, 2, 3, 4, 6, 7, 8)
+                                if n != winner]
+            det = _detail(horses, {"pace": "平均", "leadHorses": []},
+                          NEUTRAL, NO_BET, self._fins(order),
+                          marks=[])
+            row, _ = rev.review_race(det)
+            self.assertTrue(row["original"]["winnerInTop5"],
+                            f"△ winner {winner} must be in top 5")
+            self.assertTrue(row["original"]["winnerMarked"])
+
+    def test_chu_and_osae_are_marked_not_top5(self):
+        for mark in ("注", "押", "押さえ"):
+            horses = _field({1: "◎", 2: "○", 3: "▲", 4: "△",
+                             5: "△", 6: "△", 7: "☆", 8: mark},
+                            ranks={8: 1})
+            order = [8, 1, 2, 3, 4, 5, 6, 7]
+            det = _detail(horses, {"pace": "平均", "leadHorses": []},
+                          NEUTRAL, NO_BET, self._fins(order),
+                          marks=[])
+            row, _ = rev.review_race(det)
+            self.assertFalse(row["original"]["winnerInTop5"],
+                             f"{mark} must not take a top-5 slot")
+            self.assertTrue(row["original"]["winnerMarked"],
+                            f"{mark} must count as marked")
+
+    def test_betting_miss_with_multiple_delta(self):
+        # Winner is the 2nd △; the marks had the winner and two
+        # of the top 3, but the wheel missed the 3rd finisher.
+        horses = self._researched_field()
+        plan = {"type": "3連複流し", "axis": [1],
+                "partners": [2, 3, 4, 6], "combos": []}
+        det = _detail(horses, {"pace": "平均", "leadHorses": []},
+                      NEUTRAL, plan,
+                      self._fins([5, 1, 7, 2, 3, 4, 6, 8]),
+                      marks=[])
+        row, _ = rev.review_race(det)
+        self.assertTrue(row["original"]["winnerInTop5"])
+        self.assertEqual(row["ticket"]["hit"], False)
+        self.assertEqual(row["category"], "買い方")
+
+
 class TicketTests(unittest.TestCase):
     def _act(self, top3, first2):
         by_no = {no: {"finish": i + 1, "relFirst": None}

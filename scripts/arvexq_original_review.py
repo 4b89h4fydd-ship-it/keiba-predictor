@@ -16,6 +16,12 @@ original view against the issued (市場) view — ◎ win rate, winner
 containment in the top 3 / top 5 marks, log loss — scores the
 procedure's own ticket plan, and classifies each missed race:
 
+The researched original (PR #675) stamps △ on several horses
+and adds 注 / 押さえ.  A mark therefore maps to a set of horses,
+never a single horse: every △ counts toward the top-5 rates,
+while 注 / 押さえ count only as "marked" (winnerMarked) and
+take no top-5 slot, so the top-5 frame stays ◎○▲△☆.
+
   展開    the shape call was wrong: the predicted lead horses did
           not go forward, or the finish came from the opposite
           side of the field than the pace call implied.
@@ -58,6 +64,11 @@ JST = timezone(timedelta(hours=9))
 
 MARKS_TOP3 = ("◎", "○", "▲")
 MARKS_TOP5 = ("◎", "○", "▲", "△", "☆")
+# Marks outside the top-5 frame.  The researched original
+# (PR #675) stamps △ on several horses and adds 注 / 押さえ:
+# they count as marked horses, but they do not take a top-5
+# slot, so the top-5 frame stays ◎○▲△☆ as before.
+MARKS_EXTRA = ("注", "押", "押さえ")
 CATEGORIES = ("展開", "バイアス", "買い方", "能力", "その他")
 
 
@@ -190,13 +201,33 @@ def _market_probs(detail: dict) -> dict:
     return {no: (1.0 / o) / tot for no, o in odds.items()}
 
 
-def _mark_map(marks) -> dict:
+def _marks_by_mark(rows) -> dict:
+    """mark -> set of horse numbers.
+
+    A mark maps to a set, never a single horse: the researched
+    original (PR #675) stamps △ on several horses, and 注 /
+    押さえ exist alongside the top-5 marks.  A single-horse
+    map silently drops every △ after the first."""
     out = {}
-    for m in marks or []:
-        if isinstance(m, dict) and m.get("mark") \
-                and m.get("horseNumber") is not None:
-            out[str(m["mark"])] = int(m["horseNumber"])
+    for row in rows or []:
+        if isinstance(row, dict) and row.get("mark") \
+                and row.get("horseNumber") is not None:
+            out.setdefault(str(row["mark"]), set()).add(
+                int(row["horseNumber"]))
     return out
+
+
+def _top_horse(by_mark: dict, mark: str, orig: dict):
+    """The single horse carrying `mark` (◎ is unique by
+    construction).  Deterministic pick by final rank, then
+    ability rank, then horse number if the data ever
+    carries the mark twice."""
+    cands = by_mark.get(mark) or set()
+    if not cands:
+        return None
+    return min(cands, key=lambda no: (
+        (orig.get(no) or {}).get("finalRank") or 999,
+        (orig.get(no) or {}).get("abilityRank") or 999, no))
 
 
 # ------------------------------------------------------------------
@@ -219,10 +250,15 @@ def review_race(detail: dict):
 
     orig = {int(h["horseNumber"]): h for h in (fp.get("horses") or [])
             if isinstance(h, dict) and h.get("horseNumber") is not None}
-    orig_mark = {h["mark"]: no for no, h in orig.items() if h.get("mark")}
-    orig_top1 = orig_mark.get("◎")
-    orig_top3 = {orig_mark[m] for m in MARKS_TOP3 if m in orig_mark}
-    orig_top5 = {orig_mark[m] for m in MARKS_TOP5 if m in orig_mark}
+    orig_by_mark = _marks_by_mark(fp.get("horses") or [])
+    orig_top1 = _top_horse(orig_by_mark, "◎", orig)
+    orig_top3 = set().union(
+        *(orig_by_mark.get(m, set()) for m in MARKS_TOP3))
+    orig_top5 = set().union(
+        *(orig_by_mark.get(m, set()) for m in MARKS_TOP5))
+    # 注 / 押さえ are marked horses, but they take no top-5 slot.
+    orig_marked = orig_top5 | set().union(
+        *(orig_by_mark.get(m, set()) for m in MARKS_EXTRA))
     honmei_hit = orig_top1 in winners
     w_ent = orig.get(winner) or {}
     orig_prob = w_ent.get("probability")
@@ -230,10 +266,13 @@ def review_race(detail: dict):
         if isinstance(orig_prob, (int, float)) else None
     ability_rank = w_ent.get("abilityRank")
 
-    mk = _mark_map(detail.get("predictionMarks"))
-    mk_top1 = mk.get("◎")
-    mk_top3 = {mk[m] for m in MARKS_TOP3 if m in mk}
-    mk_top5 = {mk[m] for m in MARKS_TOP5 if m in mk}
+    mk_by_mark = _marks_by_mark(detail.get("predictionMarks") or [])
+    mk_top1 = _top_horse(mk_by_mark, "◎", {})
+    mk_top3 = set().union(
+        *(mk_by_mark.get(m, set()) for m in MARKS_TOP3))
+    mk_top5 = set().union(
+        *(mk_by_mark.get(m, set()) for m in MARKS_TOP5))
+    mk = mk_by_mark
     mprobs = _market_probs(detail)
     mk_ll = -math.log(max(mprobs[winner], 1e-4)) \
         if winner in mprobs else None
@@ -292,6 +331,10 @@ def review_race(detail: dict):
             "honmeiHit": honmei_hit,
             "winnerInTop3": winner in orig_top3,
             "winnerInTop5": winner in orig_top5,
+            # The winner carried any mark at all, 注 / 押さえ
+            # included.  It is recorded for visibility only:
+            # the top-5 rates keep the ◎○▲△☆ frame.
+            "winnerMarked": winner in orig_marked,
             "winnerProbability": orig_prob,
             "logLoss": round(orig_ll, 4) if orig_ll is not None else None,
             "winnerAbilityRank": ability_rank,
