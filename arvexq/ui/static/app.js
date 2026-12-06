@@ -213,10 +213,10 @@
   /* Original (four-pillar) view per horse number: the second
      forecast block the build attaches beside the issued one
      (detail.fourPillar).  The racecard shows both marks at all
-     times — 市場 (the issued forecast) and オリジナル (this
-     block) — and the 勝率 column follows the 市場 / オリジナル
+     times — market (the issued forecast) and original (this
+     block) — and the 勝率 column follows the market / original
      toggle.  Races whose pack carries no block stay blank in the
-     オリジナル column and get no toggle. */
+     original column and get no toggle. */
   function fourPillarByNumber(detail) {
     var fp = detail.fourPillar || {};
     var map = {};
@@ -226,14 +226,18 @@
     return map;
   }
 
-  /* Combined marks (ミックス): the 市場 and オリジナル marks
+  /* Combined marks (ミックス): the market and original marks
      laid side by side, each kept exactly as its forecast dealt
      it — never scored, never added, never re-ranked (detail.
      combinedMarks, built by the pack; a scored blend was shown
      here first and the user rejected it the same night, 2026-
      12-06).  Rendered as a list under the card: one row per
      mark, pairing the market horse(s) with the original
-     horse(s).  The list is mark-agnostic — wider original
+     horse(s).  The two side headings carry no text label:
+     the user ordered every market / original word label off
+     the screen (2026-12-06, repeated the same night); the
+     sides read apart by position and by the amber ground on
+     the original side, the same convention as the card.  The list is mark-agnostic — wider original
      marks (extra △, 注, 押さえ) show as their own rows.
      Races whose pack carries no fourPillar block carry no
      combined marks and show nothing here. */
@@ -254,8 +258,8 @@
     var thead = el('thead');
     var htr = el('tr');
     htr.appendChild(el('th', 'combined-mark', '印'));
-    htr.appendChild(el('th', 'combined-side', '市場'));
-    htr.appendChild(el('th', 'combined-side', 'オリジナル'));
+    htr.appendChild(el('th', 'combined-side', ''));
+    htr.appendChild(el('th', 'combined-side combined-original', ''));
     thead.appendChild(htr);
     table.appendChild(thead);
     var tbody = el('tbody');
@@ -265,7 +269,7 @@
       tr.appendChild(el('td', 'combined-mark', String(g.mark)));
       tr.appendChild(el('td', 'combined-side',
         (Array.isArray(g.market) ? g.market : []).map(label).join('・')));
-      tr.appendChild(el('td', 'combined-side',
+      tr.appendChild(el('td', 'combined-side combined-original',
         (Array.isArray(g.original) ? g.original : []).map(label).join('・')));
       tbody.appendChild(tr);
     });
@@ -1137,9 +1141,9 @@
 
   /* A fourPillar-style ticket plan as a titled box: the plan
      type, its combinations in the axis-group form, and the
-     builder's note.  The label is empty for the オリジナル plan
+     builder's note.  The label is empty for the original plan
      and 'おすすめ' for the pooled plan — the bets carry no
-     市場 / オリジナル label (user order, 2026-12-06). */
+     market / original label (user order, 2026-12-06). */
   function ticketPlanBox(plan, label) {
     if (!plan || !plan.type) return null;
     var planBox = el('div', 'fp-plan');
@@ -1160,10 +1164,10 @@
 
   /* The bets display (2026-12-06, user orders, final form): the
      bets are divided into the three kinds — the published
-     market plan (preRaceBet), the オリジナル plan (fourPillar
+     market plan (preRaceBet), the original plan (fourPillar
      step 7) and the おすすめ plan (pooled from both forecasts'
      marks, detail.recommended) — shown as three sections in
-     that order.  No 市場 / オリジナル label is attached to a
+     that order.  No market / original label is attached to a
      bet section (the user's own correction: divide them, but
      those two tags are not wanted); the おすすめ name is used
      as-is.  A section appears only when the pack carries that
@@ -1213,7 +1217,7 @@
       var slot = el('div');
       app.appendChild(slot);
       /* The bets page shows the three kinds divided into
-         sections （市場 / オリジナル / おすすめ, 2026-12-06;
+         sections （market / original / おすすめ, 2026-12-06;
          no forecast-name labels on the bets themselves).
          (2026-12-04: the late version was removed at the user's
          order — "推移はいらない。消して".) */
@@ -2094,14 +2098,18 @@
       var marks = marksByNumber(detail);
       var fpByNo = fourPillarByNumber(detail);
       var hasFp = Object.keys(fpByNo).length > 0;
-      /* The marks are always on the card — 市場 (issued) and
-         オリジナル (four-pillar) side by side under their own
-         headings; under the card, the ミックス list pairs the
-         two mark sets by mark, each kept exactly as dealt.
-         The 市場 / オリジナル toggle only chooses
-         which forecast the 勝率 column reads (and, on オリジナル,
-         shows each horse's pillar reasons under its name).  The
-         default is 市場.  人気 and オッズ share one stacked
+      /* The marks are always on the card — the issued marks
+         and the four-pillar marks side by side; under the
+         card, the ミックス list pairs the two mark sets by
+         mark, each kept exactly as dealt.  No word label
+         names either side anywhere on the screen (user order
+         2026-12-06, repeated the same night): the columns
+         read apart by position and by the amber ground on
+         the four-pillar column, and the toggle above the
+         card only chooses which forecast the 勝率 column
+         reads (and, on the four-pillar side, shows each
+         horse's pillar reasons under its name).  The default
+         is the issued side.  人気 and オッズ share one stacked
          column (odds on top, "N人気" below) so the horse name
          gets the freed width, and the 馬番 / オッズ・人気 /
          勝率 headings sort the card on a tap, with 馬番
@@ -2114,8 +2122,8 @@
         cardBox.textContent = '';
         if (hasFp) {
           var toggle = el('div', 'fp-toggle');
-          [['market', '市場'], ['original', 'オリジナル']].forEach(function (pair) {
-            var b = el('button', 'fp-tab' + (mode === pair[0] ? ' on' : ''), pair[1]);
+          [['market', ''], ['original', ' fp-tab-original']].forEach(function (pair) {
+            var b = el('button', 'fp-tab' + pair[1] + (mode === pair[0] ? ' on' : ''), '勝率');
             b.type = 'button';
             b.addEventListener('click', function () {
               if (mode !== pair[0]) { mode = pair[0]; drawCard(); }
@@ -2158,8 +2166,8 @@
           return th;
         }
         htr.appendChild(headTh('number', '馬番', null, true));
-        htr.appendChild(el('th', 'mark', '市場'));
-        htr.appendChild(el('th', 'mark mark-original', 'オリジナル'));
+        htr.appendChild(el('th', 'mark', ''));
+        htr.appendChild(el('th', 'mark mark-original', ''));
         htr.appendChild(el('th', 'name', '馬名'));
         htr.appendChild(headTh('oddspop', 'オッズ・人気', 'odds', true));
         htr.appendChild(headTh('winprob', '勝率', 'winprob', false));
@@ -2223,7 +2231,7 @@
         if (combinedBox) cardBox.appendChild(combinedBox);
         /* The bets under the card are the three kinds divided
            into sections (2026-12-06, final form), with no
-           市場 / オリジナル label on the bets. */
+           market / original label on the bets. */
         var betBox = betsSections(detail);
         if (betBox) cardBox.appendChild(betBox);
       };
