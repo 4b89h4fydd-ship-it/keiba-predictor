@@ -49,6 +49,15 @@ treated preferentially (axis side).  The pooled priority order
 feeds the same ticket-plan assembler as step 7, and the block
 is attached as detail["recommended"] beside the fourPillar
 block.  A race with no fourPillar block gets no おすすめ.
+
+ミックス (the mixed marks, user order 2026-12-06 evening): a
+third set of marks for the racecard, again from the marks
+alone — each forecast's marks are scored (◎=5 … ☆=1), the two
+scores are added per horse, and the top five totals take
+◎○▲△☆ in that order.  Ties go to the horse with the higher
+best single-forecast mark, then to the higher market mark.
+Attached as detail["mixedMarks"] in the predictionMarks shape;
+a race with no fourPillar block gets no mixed marks either.
 """
 from __future__ import annotations
 
@@ -863,13 +872,74 @@ def build_recommended(detail: dict, block: dict):
 
 
 # ------------------------------------------------------------------
+# ミックス (mixed marks): the two forecasts' marks, scored and
+# added — never an average of their probabilities.
+# ------------------------------------------------------------------
+
+MIXED_VERSION = "mixed-marks-v1"
+
+
+def build_mixed_marks(detail: dict, block: dict):
+    """Score each forecast's marks (◎=5, ○=4, ▲=3, △=2, ☆=1,
+    unmarked=0), add the two scores per horse, and deal ◎○▲△☆
+    to the five highest totals.  Ties go to the horse with the
+    higher best single-forecast mark, then to the higher market
+    mark, then to the lower horse number so the order is stable.
+    Returns a list in the predictionMarks shape (with the two
+    source marks and the total kept alongside), or None when
+    neither forecast marks anything.  Display-only, like the
+    other views: it never feeds back into the issued forecast.
+    """
+    if not isinstance(detail, dict) or not isinstance(block, dict):
+        return None
+    try:
+        market = _market_marks(detail)
+        original = {}
+        for h in block.get("horses") or []:
+            mark = str(h.get("mark") or "")
+            if mark in MARK_POINTS:
+                original[int(h["horseNumber"])] = mark
+        scored = []
+        for no in sorted(set(market) | set(original)):
+            mm = market.get(no)
+            om = original.get(no)
+            mp = MARK_POINTS.get(mm, 0)
+            op = MARK_POINTS.get(om, 0)
+            scored.append({
+                "horseNumber": no,
+                "marketMark": mm or "",
+                "originalMark": om or "",
+                "points": mp + op,
+                "_best": max(mp, op),
+                "_market": mp,
+            })
+        if not scored:
+            return None
+        scored.sort(key=lambda e: (
+            -e["points"], -e["_best"], -e["_market"], e["horseNumber"]))
+        out = []
+        for i, e in enumerate(scored[:len(MARKS)]):
+            out.append({
+                "horseNumber": e["horseNumber"],
+                "mark": MARKS[i],
+                "points": e["points"],
+                "marketMark": e["marketMark"],
+                "originalMark": e["originalMark"],
+            })
+        return out
+    except Exception as exc:  # the mixed view never blocks
+        print("STATIC_API_MIXED_MARKS_WARN", repr(exc))
+        return None
+
+
+# ------------------------------------------------------------------
 # Attach (same final-point pattern as attach_stable_comments).
 # ------------------------------------------------------------------
 
 def attach_four_pillar(model, out_dir: Path) -> dict:
     """Attach the fourPillar block to every detail.  Fail-soft:
     any problem leaves the model untouched.  Returns counts."""
-    report = {"races": 0, "horses": 0, "recommended": 0}
+    report = {"races": 0, "horses": 0, "recommended": 0, "mixed": 0}
     date = str(getattr(model, "date", "") or "")
     if not (len(date) == 10 and date[4] == "-" and date[7] == "-"):
         return report
@@ -892,11 +962,16 @@ def attach_four_pillar(model, out_dir: Path) -> dict:
             if rec is not None:
                 detail["recommended"] = rec
                 report["recommended"] += 1
+            mixed = build_mixed_marks(detail, block)
+            if mixed is not None:
+                detail["mixedMarks"] = mixed
+                report["mixed"] += 1
     except Exception as exc:  # the original view never blocks a build
         print("STATIC_API_FOUR_PILLAR_WARN", repr(exc))
-        return {"races": 0, "horses": 0, "recommended": 0}
+        return {"races": 0, "horses": 0, "recommended": 0, "mixed": 0}
     if report["races"]:
         print("STATIC_API_FOUR_PILLAR", date,
               "races", report["races"], "horses", report["horses"],
-              "recommended", report["recommended"])
+              "recommended", report["recommended"],
+              "mixed", report["mixed"])
     return report
