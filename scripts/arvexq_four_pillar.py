@@ -758,12 +758,6 @@ def evaluate_detail(detail: dict, agg: dict, today_bias: dict = None):
         "version": VERSION,
         "label": "オリジナル",
         "method": "owner-procedure-2026-12-06",
-        # From 2026-12-07 the original is read horse by horse
-        # (scripts/arvexq_researched_original.py replaces this
-        # block wherever a researched reading exists).  This
-        # computed block remains only as the fallback for races
-        # the reading did not cover, and says so on its face.
-        "generation": "mechanical-fallback",
         "oddsUsed": False,
         "probabilityMethod": (
             f"softmax(finalScore, T={SOFTMAX_T}) dealt in final-rank order"),
@@ -961,6 +955,14 @@ def attach_four_pillar(model, out_dir: Path) -> dict:
             block = evaluate_detail(detail, agg, tb)
             if block is None:
                 continue
+            # From 2026-12-07 the original is read horse by horse
+            # (scripts/arvexq_researched_original.py replaces this
+            # block wherever a researched reading exists).  This
+            # computed block remains only as the fallback for the
+            # races the reading did not cover, and says so on its
+            # face.  The stamp is applied here, at attach time, so
+            # evaluate_detail's own return shape is unchanged.
+            block["generation"] = "mechanical-fallback"
             detail["fourPillar"] = block
             report["races"] += 1
             report["horses"] += len(block["horses"])
