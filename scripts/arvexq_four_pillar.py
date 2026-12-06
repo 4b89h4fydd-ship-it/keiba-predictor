@@ -39,6 +39,16 @@ odds product.  The block is display-only: it never feeds
 back into the issued forecast, the marks, the bets or any post,
 and it is attached to the assembled detail at the same final
 point as the stable comments.
+
+おすすめ (the recommended view, user order 2026-12-06): a third
+bet plan pooled from the two forecasts' MARKS — never from
+averaging their probabilities (that construction was proposed
+and explicitly cancelled by the user).  The pool is every horse
+carrying a mark in either forecast; a horse marked by both is
+treated preferentially (axis side).  The pooled priority order
+feeds the same ticket-plan assembler as step 7, and the block
+is attached as detail["recommended"] beside the fourPillar
+block.  A race with no fourPillar block gets no おすすめ.
 """
 from __future__ import annotations
 
@@ -752,13 +762,114 @@ def evaluate_detail(detail: dict, agg: dict, today_bias: dict = None):
 
 
 # ------------------------------------------------------------------
+# おすすめ (recommended): the two forecasts' marks, pooled.
+# ------------------------------------------------------------------
+
+MARK_POINTS = {"◎": 5, "○": 4, "▲": 3, "△": 2, "☆": 1}
+RECOMMENDED_VERSION = "recommended-v1"
+
+
+def _market_marks(detail: dict) -> dict:
+    """The issued forecast's marks by horse number: the detail's
+    predictionMarks, falling back to unifiedForecast.marks."""
+    out = {}
+    for m in detail.get("predictionMarks") or []:
+        if isinstance(m, dict) and m.get("horseNumber") is not None:
+            mark = str(m.get("mark") or "")
+            if mark in MARK_POINTS:
+                out[int(m["horseNumber"])] = mark
+    if out:
+        return out
+    uf = detail.get("unifiedForecast") or {}
+    for m in uf.get("marks") or []:
+        if isinstance(m, dict) and m.get("horseNumber") is not None:
+            mark = str(m.get("markSymbol") or "")
+            if mark in MARK_POINTS:
+                out[int(m["horseNumber"])] = mark
+    return out
+
+
+def build_recommended(detail: dict, block: dict):
+    """Pool the horses marked by either forecast and build the
+    おすすめ ticket plan.  Priority: horses marked by BOTH
+    forecasts first (the axis side), then horses marked by one,
+    ordered by their mark points.  The probability dealt along
+    that order is a softmax of the pooled mark points — a
+    display conversion of the priority, never an average of
+    the two forecasts' probabilities and never odds.  The plan
+    itself comes from the same assembler as step 7."""
+    if not isinstance(detail, dict) or not isinstance(block, dict):
+        return None
+    try:
+        market = _market_marks(detail)
+        original = {}
+        for h in block.get("horses") or []:
+            mark = str(h.get("mark") or "")
+            if mark in MARK_POINTS:
+                original[int(h["horseNumber"])] = mark
+        pool = []
+        for no in sorted(set(market) | set(original)):
+            mm = market.get(no)
+            om = original.get(no)
+            points = MARK_POINTS.get(mm, 0) + MARK_POINTS.get(om, 0)
+            pool.append({
+                "horseNumber": no,
+                "marketMark": mm or "",
+                "originalMark": om or "",
+                "both": bool(mm and om),
+                "points": points,
+            })
+        if len(pool) < 2:
+            return None
+        pool.sort(key=lambda e: (
+            0 if e["both"] else 1,
+            -e["points"],
+            -MARK_POINTS.get(e["marketMark"], 0),
+            -MARK_POINTS.get(e["originalMark"], 0),
+            e["horseNumber"]))
+        raw = [e["points"] + (3 if e["both"] else 0) for e in pool]
+        top = max(raw)
+        weights = [math.exp((r - top) / SOFTMAX_T) for r in raw]
+        tot = sum(weights) or 1.0
+        horses_out = []
+        for i, e in enumerate(pool):
+            horses_out.append({
+                "horseNumber": e["horseNumber"],
+                "marketMark": e["marketMark"],
+                "originalMark": e["originalMark"],
+                "both": e["both"],
+                "points": e["points"],
+                "probability": round(weights[i] / tot, 4),
+                "mark": MARKS[i] if i < len(MARKS) else "",
+            })
+        ranked = [{"horseNumber": h["horseNumber"],
+                   "probability": h["probability"]}
+                  for h in horses_out]
+        return {
+            "version": RECOMMENDED_VERSION,
+            "label": "おすすめ",
+            "method": "marks-pool-union",
+            "oddsUsed": False,
+            "probabilityMethod": (
+                "softmax(pooled mark points, both-marked bonus) "
+                "dealt in pool priority order"),
+            "pool": pool,
+            "horses": horses_out,
+            "ticketPlan": _ticket_plan(ranked),
+        }
+    except Exception as exc:  # the recommended view never blocks
+        print("STATIC_API_RECOMMENDED_WARN", repr(exc))
+        return None
+
+
+# ------------------------------------------------------------------
 # Attach (same final-point pattern as attach_stable_comments).
 # ------------------------------------------------------------------
 
 def attach_four_pillar(model, out_dir: Path) -> dict:
     """Attach the fourPillar block to every detail.  Fail-soft:
     any problem leaves the model untouched.  Returns counts."""
-    report = {"races": 0, "horses": 0}
+    report = {"races": 0, "horses": 0, "recommended": 0}
     date = str(getattr(model, "date", "") or "")
     if not (len(date) == 10 and date[4] == "-" and date[7] == "-"):
         return report
@@ -777,10 +888,15 @@ def attach_four_pillar(model, out_dir: Path) -> dict:
             detail["fourPillar"] = block
             report["races"] += 1
             report["horses"] += len(block["horses"])
+            rec = build_recommended(detail, block)
+            if rec is not None:
+                detail["recommended"] = rec
+                report["recommended"] += 1
     except Exception as exc:  # the original view never blocks a build
         print("STATIC_API_FOUR_PILLAR_WARN", repr(exc))
-        return {"races": 0, "horses": 0}
+        return {"races": 0, "horses": 0, "recommended": 0}
     if report["races"]:
         print("STATIC_API_FOUR_PILLAR", date,
-              "races", report["races"], "horses", report["horses"])
+              "races", report["races"], "horses", report["horses"],
+              "recommended", report["recommended"])
     return report
