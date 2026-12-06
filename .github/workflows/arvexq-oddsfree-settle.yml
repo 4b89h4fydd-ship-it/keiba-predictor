@@ -1,0 +1,61 @@
+name: arvexq-oddsfree-settle
+
+# Odds-free settle lane (chain-audit F1 fix, 2026-12-06). The
+# odds-free lanes refit every morning on the settled records in
+# rewrite/data/oddsfree_<circuit>/dataset.json, but nothing ever
+# appended settled records to it — the pool froze at 2026-11-29
+# and the refits kept running on the frozen pool. Every night,
+# after the day's results are confirmed in the packs,
+# scripts/arvexq_oddsfree_settle.py builds each unsettled date's
+# records with the production builders, attaches the confirmed
+# winner / top-3 from the packs, and appends the records the
+# pool does not already hold. Appends only: the prediction
+# method, the lanes and the publish lane are untouched, and a
+# failure here fails only this workflow.
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 02:12 JST, after result ingest, the candidate tracking
+    # (23:42 / 00:17) and the odds-marks shadow (01:12).
+    - cron: "12 17 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-oddsfree-settle
+  cancel-in-progress: false
+
+jobs:
+  settle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Settle odds-free training records and commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git checkout -q -B oddsfree-settle origin/main
+            python3 scripts/arvexq_oddsfree_settle.py
+            git add rewrite/data/oddsfree_nar/dataset.json rewrite/data/oddsfree_jra/dataset.json rewrite/data/oddsfree_settle
+            if git diff --cached --quiet; then
+              echo "ODDSFREE_SETTLE_UNCHANGED"
+              exit 0
+            fi
+            git commit -q -m "data: oddsfree settled accumulation"
+            if git push -q origin HEAD:main; then
+              echo "ODDSFREE_SETTLE_PUBLISHED"
+              exit 0
+            fi
+            echo "::warning::push race (attempt $attempt); retrying on latest main"
+            sleep $((attempt * 5))
+          done
+          echo "::error::oddsfree settle could not be pushed"
+          exit 1
