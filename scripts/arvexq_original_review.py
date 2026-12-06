@@ -219,22 +219,10 @@ def review_race(detail: dict):
 
     orig = {int(h["horseNumber"]): h for h in (fp.get("horses") or [])
             if isinstance(h, dict) and h.get("horseNumber") is not None}
-    # The researched reading (2026-12-06) deals newspaper-style
-    # marks: △ may sit on several horses, and 注・押さえ sit
-    # below ☆.  Collect every horse per mark instead of letting
-    # one △ overwrite the others; the top-3 / top-5 sets are the
-    # horses carrying those marks, and "marked" is any mark at
-    # all, 注・押さえ included.
-    orig_mark_all: dict = {}
-    for no, h in orig.items():
-        if h.get("mark"):
-            orig_mark_all.setdefault(str(h["mark"]), []).append(no)
-    orig_top1 = (orig_mark_all.get("◎") or [None])[0]
-    orig_top3 = {no for m in MARKS_TOP3
-                 for no in orig_mark_all.get(m, [])}
-    orig_top5 = {no for m in MARKS_TOP5
-                 for no in orig_mark_all.get(m, [])}
-    orig_marked = {no for nos in orig_mark_all.values() for no in nos}
+    orig_mark = {h["mark"]: no for no, h in orig.items() if h.get("mark")}
+    orig_top1 = orig_mark.get("◎")
+    orig_top3 = {orig_mark[m] for m in MARKS_TOP3 if m in orig_mark}
+    orig_top5 = {orig_mark[m] for m in MARKS_TOP5 if m in orig_mark}
     honmei_hit = orig_top1 in winners
     w_ent = orig.get(winner) or {}
     orig_prob = w_ent.get("probability")
@@ -304,7 +292,6 @@ def review_race(detail: dict):
             "honmeiHit": honmei_hit,
             "winnerInTop3": winner in orig_top3,
             "winnerInTop5": winner in orig_top5,
-            "winnerInMarked": winner in orig_marked,
             "winnerProbability": orig_prob,
             "logLoss": round(orig_ll, 4) if orig_ll is not None else None,
             "winnerAbilityRank": ability_rank,
