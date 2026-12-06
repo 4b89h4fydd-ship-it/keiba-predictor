@@ -60,10 +60,19 @@ table.racecard th.sorted{color:#111111;font-weight:700}
    ground so the two marks read apart at a glance: plain = 市場,
    tinted = オリジナル. */
 table.racecard th.mark-original,table.racecard td.mark-original{background:#fff8e1}
-/* The ミックス mark column (the two mark sets scored and
-   added, user order 2026-12-06) carries a pale blue ground so
-   the three marks read apart at a glance. */
-table.racecard th.mark-mixed,table.racecard td.mark-mixed{background:#e8f0fe}
+/* The combined marks (ミックス) sit under the card as a
+   by-mark list (user order 2026-12-06, corrected the same
+   night): one row per mark, the market horse(s) and the
+   original horse(s) side by side, each mark kept exactly as
+   its forecast dealt it.  The scored-blend column that stood
+   here first is gone. */
+.combined-marks{margin:10px 0 4px;border:1px solid #b9cdf2;border-radius:8px;background:#f4f8ff;padding:10px 12px}
+.combined-head{font-weight:700;font-size:14px;margin-bottom:6px}
+table.combined-table{width:100%;border-collapse:collapse;font-size:14px}
+table.combined-table th,table.combined-table td{padding:4px 6px;text-align:left;vertical-align:top}
+table.combined-table thead th{font-size:12px;color:#555555;border-bottom:1px solid #b9cdf2}
+table.combined-table td.combined-mark,table.combined-table th.combined-mark{width:44px;text-align:center;font-weight:700}
+table.combined-table tbody tr+tr td{border-top:1px solid #dde7f8}
 /* Win-odds colouring (racing-paper / netkeiba convention):
    single-digit odds in red, three-digit odds in blue.  The
    classes sit on the odds line inside the stacked cell. */
