@@ -1,0 +1,64 @@
+name: arvexq-jra-going
+
+# Research-only daily capture (2026-12-06, user order): JRA official
+# going measurements — moisture content （含水率） and cushion value
+# （クッション値） — published per meeting as PDFs in the JRA "馬場情報"
+# archive. Finer than the 4-step going categories and free, but never
+# used by the prediction engine. Saved into
+# rewrite/data/research/jra_going/<year>.jsonl so it can be tested
+# later with the usual split-half method. JRA updates the PDFs on the
+# Thursday after a meeting's racing ends, so a daily sync that
+# re-reads the current year's PDFs picks every row up with at most a
+# few weeks' lag; each row carries its measurement date and is
+# classified by publication timing (kind: raceday / pre). Nothing here
+# feeds the prediction engine, the app or the posts, and a failure
+# here never blocks production flows.
+
+on:
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "全期間バックフィル (2018..今年)"
+        required: false
+        type: boolean
+        default: false
+  schedule:
+    - cron: "35 1 * * *"  # 10:35 JST — after the 09:30 race-day publication
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-jra-going
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q pdfplumber
+      - name: Capture JRA going measurements
+        run: |
+          if [ "${{ inputs.backfill }}" = "true" ]; then
+            python scripts/arvexq_research_jra_going.py --backfill
+          else
+            python scripts/arvexq_research_jra_going.py
+          fi
+      - name: Commit JRA going data
+        if: always()
+        run: |
+          git config user.name "ARVEXQ Research Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rewrite/data/research/jra_going || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "data: research jra going measurements"
+            for t in 1 2 3 4 5; do
+              git -c rebase.autoStash=true pull -q --rebase origin main && git push -q origin HEAD:main && break
+              sleep $((t*3))
+            done
+          fi
