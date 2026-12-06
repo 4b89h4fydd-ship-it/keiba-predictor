@@ -50,14 +50,20 @@ feeds the same ticket-plan assembler as step 7, and the block
 is attached as detail["recommended"] beside the fourPillar
 block.  A race with no fourPillar block gets no おすすめ.
 
-ミックス (the mixed marks, user order 2026-12-06 evening): a
-third set of marks for the racecard, again from the marks
-alone — each forecast's marks are scored (◎=5 … ☆=1), the two
-scores are added per horse, and the top five totals take
-◎○▲△☆ in that order.  Ties go to the horse with the higher
-best single-forecast mark, then to the higher market mark.
-Attached as detail["mixedMarks"] in the predictionMarks shape;
-a race with no fourPillar block gets no mixed marks either.
+合わせた印 (the combined marks, user order 2026-12-06,
+corrected the same night): the 市場 and オリジナル marks laid
+side by side, each kept exactly as its forecast dealt it —
+never scored, never added, never re-ranked.  A scored blend
+was built first and the user rejected it ("市場の印とオリン
+ジナルの印を合わせてってゆうとんねん"), then confirmed this
+form on a 中京11R sample.  Attached as detail["combinedMarks"]:
+per horse, the two marks it carries, and a by-mark list that
+pairs, for every mark, the market horse(s) with the original
+horse(s).  The lists are mark-agnostic — the original's marks
+are expected to grow beyond the fixed five (extra △, 注,
+押さえ), and whatever a forecast deals passes through
+untouched.  A race with no fourPillar block gets no combined
+marks either.
 """
 from __future__ import annotations
 
@@ -872,63 +878,92 @@ def build_recommended(detail: dict, block: dict):
 
 
 # ------------------------------------------------------------------
-# ミックス (mixed marks): the two forecasts' marks, scored and
-# added — never an average of their probabilities.
+# 合わせた印 (combined marks): the two forecasts' marks, laid
+# side by side exactly as dealt — never scored or re-ranked.
 # ------------------------------------------------------------------
 
-MIXED_VERSION = "mixed-marks-v1"
+COMBINED_VERSION = "combined-marks-v1"
+
+# Display order for the combined list: the classic five first,
+# then the wider marks the original is expected to grow into
+# (注, 押さえ), then anything else in first-seen order.
+COMBINED_MARK_ORDER = ("◎", "○", "▲", "△", "☆", "注", "押さえ")
 
 
-def build_mixed_marks(detail: dict, block: dict):
-    """Score each forecast's marks (◎=5, ○=4, ▲=3, △=2, ☆=1,
-    unmarked=0), add the two scores per horse, and deal ◎○▲△☆
-    to the five highest totals.  Ties go to the horse with the
-    higher best single-forecast mark, then to the higher market
-    mark, then to the lower horse number so the order is stable.
-    Returns a list in the predictionMarks shape (with the two
-    source marks and the total kept alongside), or None when
-    neither forecast marks anything.  Display-only, like the
-    other views: it never feeds back into the issued forecast.
+def _verbatim_marks(detail: dict, block: dict):
+    """(market, original) mark strings by horse number, exactly
+    as each forecast dealt them.  Unlike _market_marks (which
+    feeds the points-based おすすめ pool), nothing is filtered
+    to the classic five here, so wider original marks — extra
+    △, 注, 押さえ — pass through untouched."""
+    market = {}
+    for m in detail.get("predictionMarks") or []:
+        if isinstance(m, dict) and m.get("horseNumber") is not None:
+            mark = str(m.get("mark") or "")
+            if mark:
+                market[int(m["horseNumber"])] = mark
+    if not market:
+        uf = detail.get("unifiedForecast") or {}
+        for m in uf.get("marks") or []:
+            if isinstance(m, dict) and m.get("horseNumber") is not None:
+                mark = str(m.get("markSymbol") or "")
+                if mark:
+                    market[int(m["horseNumber"])] = mark
+    original = {}
+    for h in block.get("horses") or []:
+        if not isinstance(h, dict) or h.get("horseNumber") is None:
+            continue
+        mark = str(h.get("mark") or "")
+        if mark:
+            original[int(h["horseNumber"])] = mark
+    return market, original
+
+
+def build_combined_marks(detail: dict, block: dict):
+    """The two forecasts' marks combined into one list, each
+    mark kept exactly as its forecast dealt it (user order
+    2026-12-06; a scored re-ranking was built first and the
+    user rejected it the same night).  Returns
+    {version, horses, byMark}: horses carries, per horse that
+    holds any mark, the market mark and the original mark;
+    byMark pairs, for every mark in display order, the horse
+    number(s) each forecast gave that mark to.  Returns None
+    when neither forecast marks anything.  Display-only, like
+    the other views: it never feeds back into the issued
+    forecast.
     """
     if not isinstance(detail, dict) or not isinstance(block, dict):
         return None
     try:
-        market = _market_marks(detail)
-        original = {}
-        for h in block.get("horses") or []:
-            mark = str(h.get("mark") or "")
-            if mark in MARK_POINTS:
-                original[int(h["horseNumber"])] = mark
-        scored = []
-        for no in sorted(set(market) | set(original)):
-            mm = market.get(no)
-            om = original.get(no)
-            mp = MARK_POINTS.get(mm, 0)
-            op = MARK_POINTS.get(om, 0)
-            scored.append({
-                "horseNumber": no,
-                "marketMark": mm or "",
-                "originalMark": om or "",
-                "points": mp + op,
-                "_best": max(mp, op),
-                "_market": mp,
-            })
-        if not scored:
+        market, original = _verbatim_marks(detail, block)
+        numbers = sorted(set(market) | set(original))
+        if not numbers:
             return None
-        scored.sort(key=lambda e: (
-            -e["points"], -e["_best"], -e["_market"], e["horseNumber"]))
-        out = []
-        for i, e in enumerate(scored[:len(MARKS)]):
-            out.append({
-                "horseNumber": e["horseNumber"],
-                "mark": MARKS[i],
-                "points": e["points"],
-                "marketMark": e["marketMark"],
-                "originalMark": e["originalMark"],
+        horses = [{
+            "horseNumber": no,
+            "marketMark": market.get(no, ""),
+            "originalMark": original.get(no, ""),
+        } for no in numbers]
+        seen = []
+        for e in horses:
+            for mk in (e["marketMark"], e["originalMark"]):
+                if mk and mk not in seen:
+                    seen.append(mk)
+        ordered = [mk for mk in COMBINED_MARK_ORDER if mk in seen]
+        ordered += [mk for mk in seen if mk not in COMBINED_MARK_ORDER]
+        by_mark = []
+        for mk in ordered:
+            by_mark.append({
+                "mark": mk,
+                "market": [e["horseNumber"] for e in horses
+                           if e["marketMark"] == mk],
+                "original": [e["horseNumber"] for e in horses
+                             if e["originalMark"] == mk],
             })
-        return out
-    except Exception as exc:  # the mixed view never blocks
-        print("STATIC_API_MIXED_MARKS_WARN", repr(exc))
+        return {"version": COMBINED_VERSION,
+                "horses": horses, "byMark": by_mark}
+    except Exception as exc:  # the combined view never blocks
+        print("STATIC_API_COMBINED_MARKS_WARN", repr(exc))
         return None
 
 
@@ -939,7 +974,7 @@ def build_mixed_marks(detail: dict, block: dict):
 def attach_four_pillar(model, out_dir: Path) -> dict:
     """Attach the fourPillar block to every detail.  Fail-soft:
     any problem leaves the model untouched.  Returns counts."""
-    report = {"races": 0, "horses": 0, "recommended": 0, "mixed": 0}
+    report = {"races": 0, "horses": 0, "recommended": 0, "combined": 0}
     date = str(getattr(model, "date", "") or "")
     if not (len(date) == 10 and date[4] == "-" and date[7] == "-"):
         return report
@@ -962,16 +997,19 @@ def attach_four_pillar(model, out_dir: Path) -> dict:
             if rec is not None:
                 detail["recommended"] = rec
                 report["recommended"] += 1
-            mixed = build_mixed_marks(detail, block)
-            if mixed is not None:
-                detail["mixedMarks"] = mixed
-                report["mixed"] += 1
+            # The scored blend (mixedMarks) is retired: drop any
+            # stale copy a previous build left on the detail.
+            detail.pop("mixedMarks", None)
+            combined = build_combined_marks(detail, block)
+            if combined is not None:
+                detail["combinedMarks"] = combined
+                report["combined"] += 1
     except Exception as exc:  # the original view never blocks a build
         print("STATIC_API_FOUR_PILLAR_WARN", repr(exc))
-        return {"races": 0, "horses": 0, "recommended": 0, "mixed": 0}
+        return {"races": 0, "horses": 0, "recommended": 0, "combined": 0}
     if report["races"]:
         print("STATIC_API_FOUR_PILLAR", date,
               "races", report["races"], "horses", report["horses"],
               "recommended", report["recommended"],
-              "mixed", report["mixed"])
+              "combined", report["combined"])
     return report
