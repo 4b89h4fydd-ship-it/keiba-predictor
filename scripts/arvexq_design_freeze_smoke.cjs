@@ -199,7 +199,14 @@ const layoutBaseline={
   // user had ordered the two names as headings earlier the
   // same day and reversed it the same night, repeatedly:
   // the tags are not gone, do it properly.
-  "renderRace": "102e92cb6e90e28b"
+  // Re-pinned 2026-12-06 (late night, bets under the card
+  // removed): the three bet sections (published plan /
+  // original plan / おすすめ plan) no longer render under
+  // the racecard on the race screen; the bets live on the
+  // 買い目 page (#/b/<raceId>) only, which is unchanged.
+  // The card and the combined-marks list are unchanged.
+  // User order: "出走表の下の買い目いらんよ。消して".
+  "renderRace": "3b6ff6b3f7166e9b"
 };
 const baseSource=baselineRef?baseText('arvexq/ui/static/app.js'):null;
 for(const [name,expected] of Object.entries(layoutBaseline))
