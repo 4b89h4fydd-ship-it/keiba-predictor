@@ -1,20 +1,23 @@
-"""Unit tests for the odds-marks stage (odds-marks-v1, 2026-12-05).
+"""Unit tests for the odds-marks stage (odds-marks-v2, 2026-12-06).
 
 The stage (scripts/arvexq_rewrite_publish._market_marks_rebuild)
 re-bases a materials-lane forecast on the market-implied vector
-when the payload carries a real win odd for every runner. These
-tests pin, on synthetic forecasts:
+when the payload carries a real win odd for every runner. From
+odds-marks-v2 (user order 2026-12-06: issue on the market alone)
+the issued vector is the pure market vector. These tests pin, on
+synthetic forecasts:
 
 * the ranking is the win-odds order (◎ goes to the market's
   first choice even when the model disagrees),
-* inside an odds band (far edge within the band ratio of the
-  band's shortest odds) the model's own order decides,
-* the market's probability mass is preserved exactly — only
-  its assignment inside a band follows the hybrid order,
+* every runner's issued strength is its OWN market-implied
+  probability — inside what odds-marks-v1 treated as a band
+  (far edge within 1.15 of the band's shortest odds) the model
+  can no longer reorder runners or take their probability mass,
 * forecast (predicted) odds never qualify a race,
 * a partial market never qualifies a race (the materials
   vector is kept),
-* the stamp info records the market source and update time,
+* the stamp info marks the pure-market mode and version, and
+  records the market source and update time,
 * the stamp info preserves the consumed win-odds vector itself
   (marketOdds, with its sha256) so an issued probability stays
   re-derivable after the payload's odds rows have moved on
@@ -80,20 +83,22 @@ class OddsMarksStageTests(unittest.TestCase):
         for expected, got in zip(market, issued):
             self.assertAlmostEqual(expected, got, places=5)
 
-    def test_band_reorders_by_model(self):
-        # 2.0 and 2.2 are inside one band (ratio 1.10 <= 1.15):
-        # the model's preferred runner takes the higher mark.
+    def test_inside_old_band_market_order_stands(self):
+        # 2.0 and 2.2 were inside one band under odds-marks-v1
+        # (ratio 1.10 <= 1.15) and the model's preferred runner
+        # took the higher mark. Under v2 the market order stands
+        # even there: the model's preference moves nothing.
         fc = _forecast({1: 0.05, 2: 0.20, 3: 0.40, 4: 0.05, 5: 0.20, 6: 0.10})
         new_forecast, _ = _market_marks_rebuild(
             fc, _old({1: 30.0, 2: 2.0, 3: 2.2, 4: 25.0, 5: 6.0, 6: 10.0}),
-            "2026-12-05")
+            "2026-12-06")
         marks = {r.number: r.mark for r in new_forecast.runners if r.mark}
-        self.assertEqual(marks[3], "◎")
-        self.assertEqual(marks[2], "○")
+        self.assertEqual(marks[2], "◎")
+        self.assertEqual(marks[3], "○")
 
     def test_outside_band_market_order_stands(self):
-        # 2.0 vs 2.4: ratio 1.20 > 1.15, so the model's
-        # preference cannot move the higher-odds runner up.
+        # 2.0 vs 2.4: the market's order stands, as it did
+        # under v1 outside a band.
         fc = _forecast({1: 0.05, 2: 0.20, 3: 0.40, 4: 0.05, 5: 0.20, 6: 0.10})
         new_forecast, _ = _market_marks_rebuild(
             fc, _old({1: 30.0, 2: 2.0, 3: 2.4, 4: 25.0, 5: 6.0, 6: 10.0}),
@@ -101,6 +106,29 @@ class OddsMarksStageTests(unittest.TestCase):
         marks = {r.number: r.mark for r in new_forecast.runners if r.mark}
         self.assertEqual(marks[2], "◎")
         self.assertEqual(marks[3], "○")
+
+    def test_issued_strength_is_own_market_probability(self):
+        # Pure market: each runner's issued strength equals its
+        # own inverse-odds share, runner by runner — not merely
+        # the same multiset of probabilities reassigned along a
+        # hybrid order (the v1 behaviour inside a band).
+        odds = {1: 30.0, 2: 2.0, 3: 2.2, 4: 25.0, 5: 6.0, 6: 10.0}
+        fc = _forecast({1: 0.05, 2: 0.20, 3: 0.40, 4: 0.05, 5: 0.20, 6: 0.10})
+        new_forecast, _ = _market_marks_rebuild(
+            fc, _old(odds), "2026-12-06")
+        inv = {n: 1.0 / o for n, o in odds.items()}
+        total = sum(inv.values())
+        for r in new_forecast.runners:
+            self.assertAlmostEqual(
+                r.strength, inv[r.number] / total, places=5)
+
+    def test_stamp_info_marks_pure_market(self):
+        fc = _forecast({n: 0.1 for n in range(1, 7)})
+        _, info = _market_marks_rebuild(
+            fc, _old({n: 3.0 for n in range(1, 7)}), "2026-12-06")
+        self.assertEqual(info["version"], "odds-marks-v2")
+        self.assertEqual(info["mode"], "pure-market")
+        self.assertNotIn("bandRatio", info)
 
     def test_forecast_odds_never_qualify(self):
         fc = _forecast({n: 0.1 for n in range(1, 7)})
