@@ -226,19 +226,53 @@
     return map;
   }
 
-  /* Mixed marks (ミックス) per horse number: the build scores
-     the 市場 and オリジナル marks (◎=5 … ☆=1), adds them per
-     horse and deals ◎○▲△☆ to the five highest totals
-     (detail.mixedMarks, in the predictionMarks shape).  Shown
-     as a third always-on mark column beside the other two;
-     races whose pack carries no fourPillar block carry no
-     mixed marks and stay blank here. */
-  function mixedByNumber(detail) {
-    var map = {};
-    (Array.isArray(detail.mixedMarks) ? detail.mixedMarks : []).forEach(function (m) {
-      if (m && m.horseNumber != null && m.mark) map[Number(m.horseNumber)] = String(m.mark);
+  /* Combined marks (ミックス): the 市場 and オリジナル marks
+     laid side by side, each kept exactly as its forecast dealt
+     it — never scored, never added, never re-ranked (detail.
+     combinedMarks, built by the pack; a scored blend was shown
+     here first and the user rejected it the same night, 2026-
+     12-06).  Rendered as a list under the card: one row per
+     mark, pairing the market horse(s) with the original
+     horse(s).  The list is mark-agnostic — wider original
+     marks (extra △, 注, 押さえ) show as their own rows.
+     Races whose pack carries no fourPillar block carry no
+     combined marks and show nothing here. */
+  function combinedMarksBox(detail) {
+    var cm = detail.combinedMarks || {};
+    var groups = Array.isArray(cm.byMark) ? cm.byMark : [];
+    if (!groups.length) return null;
+    var names = {};
+    (Array.isArray(detail.horses) ? detail.horses : []).forEach(function (h) {
+      if (h && h.horseNumber != null) names[Number(h.horseNumber)] = String(h.name || '');
     });
-    return map;
+    var label = function (no) {
+      return String(no) + (names[no] ? ' ' + names[no] : '');
+    };
+    var box = el('div', 'combined-marks');
+    box.appendChild(el('div', 'combined-head', 'ミックス'));
+    var table = el('table', 'combined-table');
+    var thead = el('thead');
+    var htr = el('tr');
+    htr.appendChild(el('th', 'combined-mark', '印'));
+    htr.appendChild(el('th', 'combined-side', '市場'));
+    htr.appendChild(el('th', 'combined-side', 'オリジナル'));
+    thead.appendChild(htr);
+    table.appendChild(thead);
+    var tbody = el('tbody');
+    groups.forEach(function (g) {
+      if (!g || !g.mark) return;
+      var tr = el('tr');
+      tr.appendChild(el('td', 'combined-mark', String(g.mark)));
+      tr.appendChild(el('td', 'combined-side',
+        (Array.isArray(g.market) ? g.market : []).map(label).join('・')));
+      tr.appendChild(el('td', 'combined-side',
+        (Array.isArray(g.original) ? g.original : []).map(label).join('・')));
+      tbody.appendChild(tr);
+    });
+    if (!tbody.childNodes.length) return null;
+    table.appendChild(tbody);
+    box.appendChild(table);
+    return box;
   }
 
   var FP_STEP_LABELS = { ability: '能力', pace: '展開', bias: '馬場', jockey: '騎手', comment: '陣営', fine: '微調整' };
@@ -2059,12 +2093,12 @@
       app.appendChild(tags);
       var marks = marksByNumber(detail);
       var fpByNo = fourPillarByNumber(detail);
-      var mixed = mixedByNumber(detail);
       var hasFp = Object.keys(fpByNo).length > 0;
-      /* The marks are always on the card — 市場 (issued),
-         オリジナル (four-pillar) and ミックス (the two mark
-         sets scored and added) side by side under their own
-         headings.  The 市場 / オリジナル toggle only chooses
+      /* The marks are always on the card — 市場 (issued) and
+         オリジナル (four-pillar) side by side under their own
+         headings; under the card, the ミックス list pairs the
+         two mark sets by mark, each kept exactly as dealt.
+         The 市場 / オリジナル toggle only chooses
          which forecast the 勝率 column reads (and, on オリジナル,
          shows each horse's pillar reasons under its name).  The
          default is 市場.  人気 and オッズ share one stacked
@@ -2103,7 +2137,7 @@
         }
         var table = el('table', 'racecard');
         var colgroup = document.createElement('colgroup');
-        ['col-number', 'col-mark', 'col-mark', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob'].forEach(function (c) {
+        ['col-number', 'col-mark', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob'].forEach(function (c) {
           var col = document.createElement('col');
           col.className = c;
           colgroup.appendChild(col);
@@ -2126,7 +2160,6 @@
         htr.appendChild(headTh('number', '馬番', null, true));
         htr.appendChild(el('th', 'mark', '市場'));
         htr.appendChild(el('th', 'mark mark-original', 'オリジナル'));
-        htr.appendChild(el('th', 'mark mark-mixed', 'ミックス'));
         htr.appendChild(el('th', 'name', '馬名'));
         htr.appendChild(headTh('oddspop', 'オッズ・人気', 'odds', true));
         htr.appendChild(headTh('winprob', '勝率', 'winprob', false));
@@ -2156,7 +2189,6 @@
           tr.appendChild(el('td', 'number' + waku, row.number));
           tr.appendChild(el('td', 'mark', marks[row.number] || ''));
           tr.appendChild(el('td', 'mark mark-original', fp && fp.mark ? fp.mark : ''));
-          tr.appendChild(el('td', 'mark mark-mixed', mixed[row.number] || ''));
           var nameTd = el('td', 'name');
           nameTd.appendChild(el('div', 'hname', row.name));
           var sub = [row.sexAge, row.jockey, row.carriedWeight].filter(function (s) { return s; }).join(' ');
@@ -2185,6 +2217,10 @@
         });
         table.appendChild(tbody);
         cardBox.appendChild(table);
+        /* The combined marks (ミックス) sit under the card as
+           a by-mark list, before the bets. */
+        var combinedBox = combinedMarksBox(detail);
+        if (combinedBox) cardBox.appendChild(combinedBox);
         /* The bets under the card are the three kinds divided
            into sections (2026-12-06, final form), with no
            市場 / オリジナル label on the bets. */
