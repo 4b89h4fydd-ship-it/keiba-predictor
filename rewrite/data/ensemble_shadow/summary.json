@@ -21,7 +21,7 @@
   ]
  },
  "protocol": "walk-forward; train = production training_records(date); serving_drop as production; alternative temperatures fitted on own out-of-sample scores, last 21 scored dates; no completeness gate (as in the comparison); production marks never modified",
- "updated_at": "2026-12-05T22:28:54.566952+00:00",
+ "updated_at": "2026-12-06T22:28:30.500964+00:00",
  "forward": {
   "dates": [
    "2026-11-30",
@@ -588,7 +588,8 @@
   }
  },
  "pending_results": [
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "skipped_no_materials": [
   "2026-12-01"
