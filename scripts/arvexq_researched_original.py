@@ -35,9 +35,11 @@ one, and the derived views (おすすめ and the mixed marks) are
 rebuilt from the researched marks so every original-derived
 view on the card agrees.  A researched block carries
 generation="researched" and method
-"owner-procedure-researched-v1" on its face; the computed block
-it replaces carries generation="mechanical-fallback".  A block
-that claims odds were used, or has no horses, is refused.
+"owner-procedure-researched-v1" on its face; every computed
+block left in place is stamped generation="mechanical-fallback"
+by this attach, so a reader of the pack can always tell which
+of the two produced a race's original.  A block that claims
+odds were used, or has no horses, is refused.
 
 Odds are never an input to the reading.  The block is
 display-only: it never feeds back into the issued forecast, the
@@ -94,6 +96,16 @@ def attach_researched_original(model, out_dir: Path) -> dict:
     if not (len(date) == 10 and date[4] == "-" and date[7] == "-"):
         return report
     try:
+        details = getattr(model, "details", None) or {}
+        # Stamp every computed block first: even on a date with
+        # no researched file at all, the pack says plainly that
+        # its originals are the mechanical fallback.
+        for detail in details.values():
+            if not isinstance(detail, dict):
+                continue
+            current = detail.get("fourPillar")
+            if isinstance(current, dict) and not current.get("generation"):
+                current["generation"] = "mechanical-fallback"
         data_dir = _data_dir(out_dir)
         if data_dir is None:
             return report
@@ -101,7 +113,6 @@ def attach_researched_original(model, out_dir: Path) -> dict:
         if not races:
             return report
         import arvexq_four_pillar as fp
-        details = getattr(model, "details", None) or {}
         for rid, detail in details.items():
             if not isinstance(detail, dict):
                 continue
