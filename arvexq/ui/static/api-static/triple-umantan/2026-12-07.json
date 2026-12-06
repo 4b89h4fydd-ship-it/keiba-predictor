@@ -1,0 +1,739 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "triple-umantan",
+ "date": "2026-12-07",
+ "venue": "船橋",
+ "races": [
+  {
+   "raceId": "nar-2026-12-07-船橋-10",
+   "track": "船橋",
+   "raceNumber": 10,
+   "title": "犬吠埼賞Ｃ２一",
+   "startTime": "19:40",
+   "candidates": [
+    {
+     "number": 3,
+     "name": "ピゲ",
+     "winProbability": 0.4973,
+     "winOdds": 1.6,
+     "marketProbability": 0.497287
+    },
+    {
+     "number": 6,
+     "name": "グレゴリオ",
+     "winProbability": 0.1941,
+     "winOdds": 4.1,
+     "marketProbability": 0.194063
+    },
+    {
+     "number": 2,
+     "name": "レーザーベルン",
+     "winProbability": 0.117,
+     "winOdds": 6.8,
+     "marketProbability": 0.117009
+    },
+    {
+     "number": 13,
+     "name": "コパノハワード",
+     "winProbability": 0.0421,
+     "winOdds": 18.9,
+     "marketProbability": 0.042098
+    },
+    {
+     "number": 12,
+     "name": "エントジアスタ",
+     "winProbability": 0.0386,
+     "winOdds": 20.6,
+     "marketProbability": 0.038624
+    },
+    {
+     "number": 11,
+     "name": "シージャムブルース",
+     "winProbability": 0.0377,
+     "winOdds": 21.1,
+     "marketProbability": 0.037709
+    },
+    {
+     "number": 4,
+     "name": "サンタアナウインド",
+     "winProbability": 0.024,
+     "winOdds": 33.1,
+     "marketProbability": 0.024038
+    },
+    {
+     "number": 14,
+     "name": "サイジング",
+     "winProbability": 0.0178,
+     "winOdds": 44.8,
+     "marketProbability": 0.01776
+    },
+    {
+     "number": 8,
+     "name": "マデイニスルー",
+     "winProbability": 0.0092,
+     "winOdds": 86.4,
+     "marketProbability": 0.009209
+    },
+    {
+     "number": 7,
+     "name": "レオソルジャー",
+     "winProbability": 0.0068,
+     "winOdds": 117.1,
+     "marketProbability": 0.006795
+    },
+    {
+     "number": 1,
+     "name": "メタルキング",
+     "winProbability": 0.0064,
+     "winOdds": 124.3,
+     "marketProbability": 0.006401
+    },
+    {
+     "number": 9,
+     "name": "タイムトゥキル",
+     "winProbability": 0.0041,
+     "winOdds": 192.4,
+     "marketProbability": 0.004135
+    },
+    {
+     "number": 5,
+     "name": "ラブリーモンスター",
+     "winProbability": 0.0036,
+     "winOdds": 222.3,
+     "marketProbability": 0.003579
+    },
+    {
+     "number": 10,
+     "name": "サマーストーリー",
+     "winProbability": 0.0013,
+     "winOdds": 615.6,
+     "marketProbability": 0.001292
+    }
+   ],
+   "oddsUpdatedAt": "05:58:00",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 3,
+     "firstName": "ピゲ",
+     "secondNumber": 6,
+     "secondName": "グレゴリオ",
+     "prob": 0.148131,
+     "reason": "本線。3番ピゲが勝ち、6番グレゴリオが2着に来る組み合わせ（1着→2着の推定14.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 3,
+     "firstName": "ピゲ",
+     "secondNumber": 2,
+     "secondName": "レーザーベルン",
+     "prob": 0.101357,
+     "reason": "押さえ。3番ピゲが勝ち、2番レーザーベルンが2着に来る組み合わせ（1着→2着の推定10.1%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 6,
+     "firstName": "グレゴリオ",
+     "secondNumber": 3,
+     "secondName": "ピゲ",
+     "prob": 0.089687,
+     "reason": "押さえ。6番グレゴリオが勝ち、3番ピゲが2着に来る組み合わせ（1着→2着の推定9.0%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-07-船橋-11",
+   "track": "船橋",
+   "raceNumber": 11,
+   "title": "シクラメン特別Ｂ３二",
+   "startTime": "20:15",
+   "candidates": [
+    {
+     "number": 10,
+     "name": "コマサ",
+     "winProbability": 0.205,
+     "winOdds": 3.9,
+     "marketProbability": 0.204959
+    },
+    {
+     "number": 2,
+     "name": "ムチャスエルテ",
+     "winProbability": 0.1378,
+     "winOdds": 5.8,
+     "marketProbability": 0.137817
+    },
+    {
+     "number": 11,
+     "name": "トップランカー",
+     "winProbability": 0.1158,
+     "winOdds": 6.9,
+     "marketProbability": 0.115846
+    },
+    {
+     "number": 14,
+     "name": "エイシンキャロッツ",
+     "winProbability": 0.1052,
+     "winOdds": 7.6,
+     "marketProbability": 0.105176
+    },
+    {
+     "number": 7,
+     "name": "ユニゾン",
+     "winProbability": 0.1012,
+     "winOdds": 7.9,
+     "marketProbability": 0.101182
+    },
+    {
+     "number": 12,
+     "name": "バランスザブックス",
+     "winProbability": 0.0701,
+     "winOdds": 11.4,
+     "marketProbability": 0.070118
+    },
+    {
+     "number": 1,
+     "name": "サダムモンブラン",
+     "winProbability": 0.0559,
+     "winOdds": 14.3,
+     "marketProbability": 0.055898
+    },
+    {
+     "number": 3,
+     "name": "アーサーバローズ",
+     "winProbability": 0.0551,
+     "winOdds": 14.5,
+     "marketProbability": 0.055127
+    },
+    {
+     "number": 4,
+     "name": "グロリアンズタイム",
+     "winProbability": 0.0547,
+     "winOdds": 14.6,
+     "marketProbability": 0.054749
+    },
+    {
+     "number": 9,
+     "name": "グラツィオーソ",
+     "winProbability": 0.0306,
+     "winOdds": 26.1,
+     "marketProbability": 0.030626
+    },
+    {
+     "number": 5,
+     "name": "チュラット",
+     "winProbability": 0.0277,
+     "winOdds": 28.9,
+     "marketProbability": 0.027659
+    },
+    {
+     "number": 13,
+     "name": "リュウノレガシー",
+     "winProbability": 0.0203,
+     "winOdds": 39.3,
+     "marketProbability": 0.020339
+    },
+    {
+     "number": 8,
+     "name": "ラファエラエンゼル",
+     "winProbability": 0.0114,
+     "winOdds": 70.0,
+     "marketProbability": 0.011419
+    },
+    {
+     "number": 6,
+     "name": "スノーライトニング",
+     "winProbability": 0.0091,
+     "winOdds": 88.0,
+     "marketProbability": 0.009083
+    }
+   ],
+   "oddsUpdatedAt": "05:58:00",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 10,
+     "firstName": "コマサ",
+     "secondNumber": 2,
+     "secondName": "ムチャスエルテ",
+     "prob": 0.030375,
+     "reason": "本線。10番コマサが勝ち、2番ムチャスエルテが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "コマサ",
+     "secondNumber": 11,
+     "secondName": "トップランカー",
+     "prob": 0.026665,
+     "reason": "押さえ。10番コマサが勝ち、11番トップランカーが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "ムチャスエルテ",
+     "secondNumber": 10,
+     "secondName": "コマサ",
+     "prob": 0.026161,
+     "reason": "押さえ。2番ムチャスエルテが勝ち、10番コマサが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "コマサ",
+     "secondNumber": 14,
+     "secondName": "エイシンキャロッツ",
+     "prob": 0.024801,
+     "reason": "押さえ。10番コマサが勝ち、14番エイシンキャロッツが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "コマサ",
+     "secondNumber": 7,
+     "secondName": "ユニゾン",
+     "prob": 0.024091,
+     "reason": "押さえ。10番コマサが勝ち、7番ユニゾンが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-07-船橋-12",
+   "track": "船橋",
+   "raceNumber": 12,
+   "title": "聡明叡智賞Ｃ１選抜馬",
+   "startTime": "20:50",
+   "candidates": [
+    {
+     "number": 10,
+     "name": "タツノスカイ",
+     "winProbability": 0.2429,
+     "winOdds": 3.3,
+     "marketProbability": 0.242939
+    },
+    {
+     "number": 3,
+     "name": "ナフセッド",
+     "winProbability": 0.1603,
+     "winOdds": 5.0,
+     "marketProbability": 0.16034
+    },
+    {
+     "number": 9,
+     "name": "ゴールドブリーダー",
+     "winProbability": 0.1382,
+     "winOdds": 5.8,
+     "marketProbability": 0.138224
+    },
+    {
+     "number": 5,
+     "name": "ノンフィクション",
+     "winProbability": 0.1197,
+     "winOdds": 6.7,
+     "marketProbability": 0.119657
+    },
+    {
+     "number": 14,
+     "name": "シュヴァルツナーガ",
+     "winProbability": 0.1002,
+     "winOdds": 8.0,
+     "marketProbability": 0.100212
+    },
+    {
+     "number": 6,
+     "name": "オランジー",
+     "winProbability": 0.0438,
+     "winOdds": 18.3,
+     "marketProbability": 0.043809
+    },
+    {
+     "number": 4,
+     "name": "グラビティモデル",
+     "winProbability": 0.0433,
+     "winOdds": 18.5,
+     "marketProbability": 0.043335
+    },
+    {
+     "number": 1,
+     "name": "マダヤルカイ",
+     "winProbability": 0.0403,
+     "winOdds": 19.9,
+     "marketProbability": 0.040286
+    },
+    {
+     "number": 8,
+     "name": "オオイシフジノハナ",
+     "winProbability": 0.0387,
+     "winOdds": 20.7,
+     "marketProbability": 0.038729
+    },
+    {
+     "number": 12,
+     "name": "ウィンザーバローズ",
+     "winProbability": 0.0307,
+     "winOdds": 26.1,
+     "marketProbability": 0.030716
+    },
+    {
+     "number": 13,
+     "name": "ティナバローズ",
+     "winProbability": 0.0117,
+     "winOdds": 68.8,
+     "marketProbability": 0.011653
+    },
+    {
+     "number": 11,
+     "name": "ハイエストコード",
+     "winProbability": 0.0114,
+     "winOdds": 70.5,
+     "marketProbability": 0.011372
+    },
+    {
+     "number": 7,
+     "name": "バジルフレイバー",
+     "winProbability": 0.011,
+     "winOdds": 73.0,
+     "marketProbability": 0.010982
+    },
+    {
+     "number": 2,
+     "name": "ミスサラワク",
+     "winProbability": 0.0077,
+     "winOdds": 103.5,
+     "marketProbability": 0.007746
+    }
+   ],
+   "oddsUpdatedAt": "05:58:00",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 10,
+     "firstName": "タツノスカイ",
+     "secondNumber": 3,
+     "secondName": "ナフセッド",
+     "prob": 0.042948,
+     "reason": "本線。10番タツノスカイが勝ち、3番ナフセッドが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "タツノスカイ",
+     "secondNumber": 9,
+     "secondName": "ゴールドブリーダー",
+     "prob": 0.038424,
+     "reason": "押さえ。10番タツノスカイが勝ち、9番ゴールドブリーダーが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 3,
+     "firstName": "ナフセッド",
+     "secondNumber": 10,
+     "secondName": "タツノスカイ",
+     "prob": 0.03636,
+     "reason": "押さえ。3番ナフセッドが勝ち、10番タツノスカイが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "タツノスカイ",
+     "secondNumber": 5,
+     "secondName": "ノンフィクション",
+     "prob": 0.034484,
+     "reason": "押さえ。10番タツノスカイが勝ち、5番ノンフィクションが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 9,
+     "firstName": "ゴールドブリーダー",
+     "secondNumber": 10,
+     "secondName": "タツノスカイ",
+     "prob": 0.030806,
+     "reason": "押さえ。9番ゴールドブリーダーが勝ち、10番タツノスカイが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "タツノスカイ",
+     "secondNumber": 14,
+     "secondName": "シュヴァルツナーガ",
+     "prob": 0.030189,
+     "reason": "押さえ。10番タツノスカイが勝ち、14番シュヴァルツナーガが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "honsen": {
+   "points": 90,
+   "amount": 4500,
+   "unitYen": 50,
+   "hitProbability": 0.009553,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-07-船橋-10",
+     "pairs": [
+      {
+       "firstNumber": 3,
+       "firstName": "ピゲ",
+       "secondNumber": 6,
+       "secondName": "グレゴリオ",
+       "prob": 0.148131,
+       "reason": "本線。3番ピゲが勝ち、6番グレゴリオが2着に来る組み合わせ（1着→2着の推定14.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ピゲ",
+       "secondNumber": 2,
+       "secondName": "レーザーベルン",
+       "prob": 0.101357,
+       "reason": "押さえ。3番ピゲが勝ち、2番レーザーベルンが2着に来る組み合わせ（1着→2着の推定10.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "グレゴリオ",
+       "secondNumber": 3,
+       "secondName": "ピゲ",
+       "prob": 0.089687,
+       "reason": "押さえ。6番グレゴリオが勝ち、3番ピゲが2着に来る組み合わせ（1着→2着の推定9.0%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "05:58:00",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-07-船橋-11",
+     "pairs": [
+      {
+       "firstNumber": 10,
+       "firstName": "コマサ",
+       "secondNumber": 2,
+       "secondName": "ムチャスエルテ",
+       "prob": 0.030375,
+       "reason": "本線。10番コマサが勝ち、2番ムチャスエルテが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "コマサ",
+       "secondNumber": 11,
+       "secondName": "トップランカー",
+       "prob": 0.026665,
+       "reason": "押さえ。10番コマサが勝ち、11番トップランカーが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ムチャスエルテ",
+       "secondNumber": 10,
+       "secondName": "コマサ",
+       "prob": 0.026161,
+       "reason": "押さえ。2番ムチャスエルテが勝ち、10番コマサが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "コマサ",
+       "secondNumber": 14,
+       "secondName": "エイシンキャロッツ",
+       "prob": 0.024801,
+       "reason": "押さえ。10番コマサが勝ち、14番エイシンキャロッツが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "コマサ",
+       "secondNumber": 7,
+       "secondName": "ユニゾン",
+       "prob": 0.024091,
+       "reason": "押さえ。10番コマサが勝ち、7番ユニゾンが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "05:58:00",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-07-船橋-12",
+     "pairs": [
+      {
+       "firstNumber": 10,
+       "firstName": "タツノスカイ",
+       "secondNumber": 3,
+       "secondName": "ナフセッド",
+       "prob": 0.042948,
+       "reason": "本線。10番タツノスカイが勝ち、3番ナフセッドが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "タツノスカイ",
+       "secondNumber": 9,
+       "secondName": "ゴールドブリーダー",
+       "prob": 0.038424,
+       "reason": "押さえ。10番タツノスカイが勝ち、9番ゴールドブリーダーが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ナフセッド",
+       "secondNumber": 10,
+       "secondName": "タツノスカイ",
+       "prob": 0.03636,
+       "reason": "押さえ。3番ナフセッドが勝ち、10番タツノスカイが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "タツノスカイ",
+       "secondNumber": 5,
+       "secondName": "ノンフィクション",
+       "prob": 0.034484,
+       "reason": "押さえ。10番タツノスカイが勝ち、5番ノンフィクションが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "ゴールドブリーダー",
+       "secondNumber": 10,
+       "secondName": "タツノスカイ",
+       "prob": 0.030806,
+       "reason": "押さえ。9番ゴールドブリーダーが勝ち、10番タツノスカイが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "タツノスカイ",
+       "secondNumber": 14,
+       "secondName": "シュヴァルツナーガ",
+       "prob": 0.030189,
+       "reason": "押さえ。10番タツノスカイが勝ち、14番シュヴァルツナーガが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "05:58:00",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  },
+  "highPayout": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.00606,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-07-船橋-10",
+     "pairs": [
+      {
+       "firstNumber": 3,
+       "firstName": "ピゲ",
+       "secondNumber": 2,
+       "secondName": "レーザーベルン",
+       "prob": 0.101357,
+       "reason": "押さえ。3番ピゲが勝ち、2番レーザーベルンが2着に来る組み合わせ（1着→2着の推定10.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "グレゴリオ",
+       "secondNumber": 3,
+       "secondName": "ピゲ",
+       "prob": 0.089687,
+       "reason": "押さえ。6番グレゴリオが勝ち、3番ピゲが2着に来る組み合わせ（1着→2着の推定9.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "レーザーベルン",
+       "secondNumber": 3,
+       "secondName": "ピゲ",
+       "prob": 0.050442,
+       "reason": "1着→2着の推定5.0%（オッズ換算）の組み合わせ。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ピゲ",
+       "secondNumber": 13,
+       "secondName": "コパノハワード",
+       "prob": 0.047085,
+       "reason": "1着→2着の推定4.7%（オッズ換算）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "05:58:00",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-07-船橋-11",
+     "pairs": [
+      {
+       "firstNumber": 10,
+       "firstName": "コマサ",
+       "secondNumber": 11,
+       "secondName": "トップランカー",
+       "prob": 0.026665,
+       "reason": "押さえ。10番コマサが勝ち、11番トップランカーが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ムチャスエルテ",
+       "secondNumber": 10,
+       "secondName": "コマサ",
+       "prob": 0.026161,
+       "reason": "押さえ。2番ムチャスエルテが勝ち、10番コマサが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "コマサ",
+       "secondNumber": 14,
+       "secondName": "エイシンキャロッツ",
+       "prob": 0.024801,
+       "reason": "押さえ。10番コマサが勝ち、14番エイシンキャロッツが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "コマサ",
+       "secondNumber": 7,
+       "secondName": "ユニゾン",
+       "prob": 0.024091,
+       "reason": "押さえ。10番コマサが勝ち、7番ユニゾンが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "トップランカー",
+       "secondNumber": 10,
+       "secondName": "コマサ",
+       "prob": 0.021619,
+       "reason": "1着→2着の推定2.2%（オッズ換算）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "05:58:00",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-07-船橋-12",
+     "pairs": [
+      {
+       "firstNumber": 10,
+       "firstName": "タツノスカイ",
+       "secondNumber": 9,
+       "secondName": "ゴールドブリーダー",
+       "prob": 0.038424,
+       "reason": "押さえ。10番タツノスカイが勝ち、9番ゴールドブリーダーが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ナフセッド",
+       "secondNumber": 10,
+       "secondName": "タツノスカイ",
+       "prob": 0.03636,
+       "reason": "押さえ。3番ナフセッドが勝ち、10番タツノスカイが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "タツノスカイ",
+       "secondNumber": 5,
+       "secondName": "ノンフィクション",
+       "prob": 0.034484,
+       "reason": "押さえ。10番タツノスカイが勝ち、5番ノンフィクションが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "ゴールドブリーダー",
+       "secondNumber": 10,
+       "secondName": "タツノスカイ",
+       "prob": 0.030806,
+       "reason": "押さえ。9番ゴールドブリーダーが勝ち、10番タツノスカイが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "タツノスカイ",
+       "secondNumber": 14,
+       "secondName": "シュヴァルツナーガ",
+       "prob": 0.030189,
+       "reason": "押さえ。10番タツノスカイが勝ち、14番シュヴァルツナーガが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "05:58:00",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  }
+ }
+}
