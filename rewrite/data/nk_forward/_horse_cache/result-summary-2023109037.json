@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023109037",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/06/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 447～",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハートは、震えている(3歳)",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2026/04/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ダイヤモンド特別(3歳)",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2026/04/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 四組下",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2026/03/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 四組下",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2026/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "南関デビュー未勝利馬(3歳)",
+    "finish": "5",
+    "prize": 20.0
+   },
+   {
+    "date": "2025/10/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ローズデビュー(2歳)",
+    "finish": "3",
+    "prize": 102.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/06/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/03/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

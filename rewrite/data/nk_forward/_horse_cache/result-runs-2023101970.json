@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023101970",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-24",
+   "track": "名古屋",
+   "raceNumber": 5,
+   "raceId": "202648112405",
+   "title": "C19組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 101.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-10",
+   "track": "名古屋",
+   "raceNumber": 2,
+   "raceId": "202648111002",
+   "title": "やまぐち和牛燦(C)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 100.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-15",
+   "track": "名古屋",
+   "raceNumber": 4,
+   "raceId": "202648091504",
+   "title": "3歳12組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 98.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-02",
+   "track": "名古屋",
+   "raceNumber": 1,
+   "raceId": "202648090201",
+   "title": "3歳14組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 98.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-02",
+   "track": "新潟",
+   "raceNumber": 4,
+   "raceId": "202604020404",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 118.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-07",
+   "track": "東京",
+   "raceNumber": 2,
+   "raceId": "202605030202",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 2100,
+   "timeSeconds": 138.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020103452",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2023/08/20",
+    "venue": "2札幌4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 55.0
+   },
+   {
+    "date": "2023/06/24",
+    "venue": "3東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/23",
+    "venue": "1札幌1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/08/20",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100289",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 選抜牝馬",
+    "finish": "5",
+    "prize": 15.0
+   },
+   {
+    "date": "2026/08/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "月見草特別競走(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳一 二三(3歳二)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "牡丹特別競走(3歳二)",
+    "finish": "4",
+    "prize": 39.0
+   },
+   {
+    "date": "2026/04/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳六 七八(3歳七)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/12/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "カナリア特別競走(2歳)",
+    "finish": "2",
+    "prize": 192.0
+   },
+   {
+    "date": "2025/11/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳三 四",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2025/10/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "3",
+    "prize": 112.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/09/04",
+  "graded": [],
+  "win_races": []
+ }
+}

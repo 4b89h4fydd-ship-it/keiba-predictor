@@ -1,0 +1,60 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022100225",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/09/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "岩手デビュー限定競走(2歳)",
+    "finish": "4",
+    "prize": 32.5
+   },
+   {
+    "date": "2024/09/08",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ビギナーズC(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/11",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "フューチャーステップ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/31",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "若鮎賞(重賞)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/16",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/09/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/06/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020106709",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2023/04/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイムチャレン(3歳)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳5",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2023/03/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ハリケーン特別(3歳)",
+    "finish": "4",
+    "prize": 27.0
+   },
+   {
+    "date": "2023/01/31",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シュトゥルム特別(3歳)",
+    "finish": "4",
+    "prize": 27.0
+   },
+   {
+    "date": "2022/10/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "マンティス特別(2歳)",
+    "finish": "4",
+    "prize": 33.0
+   },
+   {
+    "date": "2022/09/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "キリギリス特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ツクツクボウシ特別(2歳)",
+    "finish": "5",
+    "prize": 22.0
+   },
+   {
+    "date": "2022/08/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ヒグラシ賞(2歳)",
+    "finish": "3",
+    "prize": 47.5
+   },
+   {
+    "date": "2022/07/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/04/25",
+  "graded": [],
+  "win_races": []
+ }
+}

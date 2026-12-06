@@ -1,0 +1,36 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024103544",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ひばり特別競走(2歳)",
+    "finish": "5",
+    "prize": 48.0
+   },
+   {
+    "date": "2026/10/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

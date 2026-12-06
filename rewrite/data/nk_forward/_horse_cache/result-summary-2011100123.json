@@ -1,0 +1,160 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011100123",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2014/11/02",
+    "venue": "3福島6",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/07",
+    "venue": "2札幌6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/23",
+    "venue": "2札幌1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/26",
+    "venue": "1札幌1",
+    "circuit": "JRA",
+    "race_name": "北辰特別(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/05",
+    "venue": "2福島1",
+    "circuit": "JRA",
+    "race_name": "開成山特別(500万下)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "初夏特別",
+    "finish": "3",
+    "prize": 48.0
+   },
+   {
+    "date": "2014/05/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若駒特別",
+    "finish": "2",
+    "prize": 60.0
+   },
+   {
+    "date": "2014/05/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "びわ特別",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2014/01/27",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "若竹特別",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ニューイヤーC(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "全日本2歳優駿[指定(JpnI)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/11/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "サンライズ賞",
+    "finish": "2",
+    "prize": 45.0
+   },
+   {
+    "date": "2013/10/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "平和賞(重賞)",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2013/10/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鎌倉記念(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "’13ゴールドジュニ(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/08/08",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新生特別",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2013/05/31",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬イ",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2014/11/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2013/08/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/05/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

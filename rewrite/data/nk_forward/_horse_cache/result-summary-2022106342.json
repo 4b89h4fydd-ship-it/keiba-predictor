@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106342",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2025/07/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳18組",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋モーニングフィ(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳10組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/24",
+    "venue": "2東京9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/10",
+    "venue": "1新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/22",
+    "venue": "1京都7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/08",
+    "venue": "1東京3",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/07/25",
+  "graded": [],
+  "win_races": []
+ }
+}

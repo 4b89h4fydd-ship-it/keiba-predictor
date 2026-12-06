@@ -1,0 +1,116 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106395",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー11組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "函館馬主協会来場記念(C2)",
+    "finish": "4",
+    "prize": 6.8
+   },
+   {
+    "date": "2026/10/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー16組",
+    "finish": "2",
+    "prize": 15.8
+   },
+   {
+    "date": "2026/10/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー19組",
+    "finish": "2",
+    "prize": 15.8
+   },
+   {
+    "date": "2026/09/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー19組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー21組",
+    "finish": "2",
+    "prize": 15.8
+   },
+   {
+    "date": "2026/07/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/06/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "4",
+    "prize": 7.5
+   },
+   {
+    "date": "2026/04/26",
+    "venue": "1福島6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "エイプリルフラワー賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

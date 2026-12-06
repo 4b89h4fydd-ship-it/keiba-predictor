@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013100331",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2016/07/02",
+    "venue": "3中京1",
+    "circuit": "JRA",
+    "race_name": "御在所特別(500万下)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/12",
+    "venue": "3阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/14",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "5",
+    "prize": 72.0
+   },
+   {
+    "date": "2016/03/12",
+    "venue": "2中京1",
+    "circuit": "JRA",
+    "race_name": "フローラルウォーク賞(500万下)",
+    "finish": "3",
+    "prize": 224.1
+   },
+   {
+    "date": "2016/02/14",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "こぶし賞(500万下)",
+    "finish": "5",
+    "prize": 100.0
+   },
+   {
+    "date": "2015/12/06",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/07/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/12/06",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

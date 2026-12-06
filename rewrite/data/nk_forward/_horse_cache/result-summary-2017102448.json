@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017102448",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2019/10/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利リミテッド",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳100万円以下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/25",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2019/07/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/29",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "初出走",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/10/11",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024100103",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー5組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー6組",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2026/10/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー5組",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2026/07/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 10.5
+   },
+   {
+    "date": "2026/07/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/06/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/06/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2026/05/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/28",
+  "graded": [],
+  "win_races": []
+ }
+}

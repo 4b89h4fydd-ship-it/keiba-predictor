@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106642",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/24",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C20組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C20組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C28組",
+    "finish": "4",
+    "prize": 8.6
+   },
+   {
+    "date": "2026/10/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳11組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳15組",
+    "finish": "5",
+    "prize": 5.7
+   },
+   {
+    "date": "2026/09/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "あゆみ誕生日おめでと(3歳)",
+    "finish": "5",
+    "prize": 5.7
+   },
+   {
+    "date": "2026/07/26",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/24",
+  "graded": [],
+  "win_races": []
+ }
+}

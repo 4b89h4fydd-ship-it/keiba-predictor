@@ -1,0 +1,111 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106446",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/06/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳8組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "グランプリDAYオー(3歳)",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2026/04/07",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳8組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳6組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/10",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/18",
+    "venue": "4新潟1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/04",
+    "venue": "4東京1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/06/18",
+  "graded": [],
+  "win_races": []
+ }
+}

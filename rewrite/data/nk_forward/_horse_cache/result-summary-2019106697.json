@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106697",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/05/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2022/04/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/09",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/04",
+    "venue": "5中山1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/05/01",
+  "graded": [],
+  "win_races": []
+ }
+}

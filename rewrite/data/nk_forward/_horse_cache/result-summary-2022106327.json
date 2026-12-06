@@ -1,0 +1,31 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106327",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2025/05/24",
+    "venue": "2東京9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/11",
+    "venue": "1新潟4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/05/24",
+  "graded": [],
+  "win_races": []
+ }
+}

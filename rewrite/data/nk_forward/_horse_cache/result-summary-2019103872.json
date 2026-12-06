@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019103872",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "福禄寿特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパイダー賞(2歳)",
+    "finish": "3",
+    "prize": 40.0
+   },
+   {
+    "date": "2021/11/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ショウリョウバッタ特(2歳)",
+    "finish": "4",
+    "prize": 33.0
+   },
+   {
+    "date": "2021/10/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "小町特別(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スズムシ特別(2歳)",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2021/07/31",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シャイニングヒーロー(2歳)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アゲハチョウ特別(2歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2021/06/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "テントウムシ特別(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "5",
+    "prize": 27.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/01/03",
+  "graded": [],
+  "win_races": []
+ }
+}

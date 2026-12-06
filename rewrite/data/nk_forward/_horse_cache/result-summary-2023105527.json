@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105527",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/07/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "天の川疾風戦(B)",
+    "finish": "2",
+    "prize": 24.5
+   },
+   {
+    "date": "2026/06/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B6組",
+    "finish": "3",
+    "prize": 14.0
+   },
+   {
+    "date": "2026/06/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "東海優駿(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B6組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "エイプリルドリーム戦(3歳)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/03/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "沓掛特別(3歳)",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2026/03/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "本宮新橋特別(3歳)",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/02/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "タルト特別(3歳)",
+    "finish": "2",
+    "prize": 31.5
+   },
+   {
+    "date": "2026/01/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "梅桜賞(OP)(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "梅花特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ディセンバーフューチ(2歳)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2025/11/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳特別",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2025/10/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "オータムフューチャー(2歳)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2025/10/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳2組",
+    "finish": "2",
+    "prize": 24.5
+   },
+   {
+    "date": "2025/10/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "オクトーバーフューチ(2歳)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2025/09/18",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳特別",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "門別温泉とねっこの湯(2歳)",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2025/06/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "3",
+    "prize": 31.5
+   },
+   {
+    "date": "2025/05/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "3",
+    "prize": 63.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/07/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/04/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

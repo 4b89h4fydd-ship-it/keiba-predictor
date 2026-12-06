@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023101175",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-09",
+   "track": "名古屋",
+   "raceNumber": 7,
+   "raceId": "202648110907",
+   "title": "C25組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 98.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-27",
+   "track": "名古屋",
+   "raceNumber": 12,
+   "raceId": "202648102712",
+   "title": "金シャチ最終戦(C)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 99.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-14",
+   "track": "名古屋",
+   "raceNumber": 1,
+   "raceId": "202648101401",
+   "title": "C25組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 97.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-02",
+   "track": "名古屋",
+   "raceNumber": 3,
+   "raceId": "202648100203",
+   "title": "みみちゃん20歳記念(3歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 98.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-15",
+   "track": "名古屋",
+   "raceNumber": 4,
+   "raceId": "202648091504",
+   "title": "3歳12組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 101.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-01",
+   "track": "名古屋",
+   "raceNumber": 6,
+   "raceId": "202648090106",
+   "title": "あゆみ誕生日おめでと(3歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 98.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-25",
+   "track": "中京",
+   "raceNumber": 3,
+   "raceId": "202607020103",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 122.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-29",
+   "track": "阪神",
+   "raceNumber": 5,
+   "raceId": "202609020205",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 122.6,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024109079",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-27",
+   "track": "浦和",
+   "raceNumber": 7,
+   "raceId": "202642112707",
+   "title": "サザンクロス賞(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-09",
+   "track": "川崎",
+   "raceNumber": 4,
+   "raceId": "202645110904",
+   "title": "オオカマキリ賞(2歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 104.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-14",
+   "track": "浦和",
+   "raceNumber": 3,
+   "raceId": "202642071403",
+   "title": "ドリームチャレンジ(2歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

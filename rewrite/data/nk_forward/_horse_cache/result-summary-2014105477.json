@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014105477",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2020/03/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "忘れ雪賞(B1)",
+    "finish": "3",
+    "prize": 62.5
+   },
+   {
+    "date": "2020/02/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "梅見月特別(B2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "睦月特別(B2)",
+    "finish": "2",
+    "prize": 91.0
+   },
+   {
+    "date": "2019/11/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "初霜特別(B2)",
+    "finish": "1",
+    "prize": 260.0
+   },
+   {
+    "date": "2019/11/08",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "菊日和特別(B2)",
+    "finish": "2",
+    "prize": 91.0
+   },
+   {
+    "date": "2019/09/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "遊園地はよみうりラン(B2)",
+    "finish": "1",
+    "prize": 260.0
+   },
+   {
+    "date": "2019/08/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フライデーナイトスペ(B1B2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "井藤漢方製薬のしじみ(B3)",
+    "finish": "1",
+    "prize": 240.0
+   },
+   {
+    "date": "2019/06/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "伏姫スプリント(B3)",
+    "finish": "2",
+    "prize": 96.0
+   },
+   {
+    "date": "2018/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "B2五",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "群馬県畜産協会長賞特(B3)",
+    "finish": "2",
+    "prize": 77.0
+   },
+   {
+    "date": "2018/10/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "川越藩のお蔵米記念(B3)",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2018/10/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "秋の宵賞(B3)",
+    "finish": "3",
+    "prize": 52.5
+   },
+   {
+    "date": "2018/09/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "豊年特別(C1)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2018/08/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "朝顔賞(C1)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2018/07/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ウミネコ賞(C1C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京プリンセス賞競走(重賞)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ジーナフォンテン・メ(3歳)",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2016/10/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "美しいまち・あだちビ(2歳)",
+    "finish": "1",
+    "prize": 280.0
+   },
+   {
+    "date": "2016/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "紅蜀葵デビュー(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 7,
+  "ovs_wins": 0,
+  "last_date": "2020/03/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/11/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/09/26",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/07/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/10/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/09/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/10/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/09/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

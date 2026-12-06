@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100512",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-09",
+   "track": "名古屋",
+   "raceNumber": 6,
+   "raceId": "202648110906",
+   "title": "創太・智惠結婚記念(C)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 100.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-27",
+   "track": "名古屋",
+   "raceNumber": 5,
+   "raceId": "202648102705",
+   "title": "C21組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 103.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-16",
+   "track": "新潟",
+   "raceNumber": 2,
+   "raceId": "202604020802",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 2400,
+   "timeSeconds": 147.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-18",
+   "track": "福島",
+   "raceNumber": 7,
+   "raceId": "202603020707",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 122.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-14",
+   "track": "東京",
+   "raceNumber": 1,
+   "raceId": "202605030401",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 84.3,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

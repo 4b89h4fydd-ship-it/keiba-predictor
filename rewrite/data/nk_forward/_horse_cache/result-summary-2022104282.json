@@ -1,0 +1,240 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104282",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2三 四",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2五 六",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(C2C3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ユウゼンギクスプリン(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/10",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "雁坂峠特別(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "上尾串ぎょうざ賞(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "五月雨ダッシュ(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "さいたまスイーツ賞(C2)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/03/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(C2)",
+    "finish": "5",
+    "prize": 11.0
+   },
+   {
+    "date": "2025/11/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "近いがうまい埼玉の豚(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/30",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "YJSトライアルラウ(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(3歳)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2025/02/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "4",
+    "prize": 27.0
+   },
+   {
+    "date": "2025/02/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "迦陵頻伽賞(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/09",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "URAWAなでしこオ(OP)(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "クライマックスリレー(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "5",
+    "prize": 26.0
+   },
+   {
+    "date": "2024/09/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "3",
+    "prize": 60.0
+   },
+   {
+    "date": "2024/08/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "4",
+    "prize": 39.0
+   },
+   {
+    "date": "2024/06/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/04/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/08/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

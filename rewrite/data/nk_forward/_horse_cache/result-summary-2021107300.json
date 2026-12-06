@@ -1,0 +1,140 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021107300",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3三 四",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2026/10/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2026/09/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイム(C3四)",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2026/09/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3五",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2026/08/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2026/07/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ヒラマサ賞(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3四 五六(C3五)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3六 七",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2026/04/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3六 七",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2025/10/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3六",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3六",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3五 六",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3八",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/01/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3十",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2025/01/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3十 11",
+    "finish": "3",
+    "prize": 20.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/03/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

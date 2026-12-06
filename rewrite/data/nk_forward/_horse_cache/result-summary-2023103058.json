@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103058",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/08/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スパイラルカーブ賞(B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "サマーライジングオー(OP)(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "藤右衛門川特別(3歳)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2026/06/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナイスビット特別(3歳未格)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/02/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2026/01/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 300P",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2025/12/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ILOVEMILKい(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2025/11/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ユーカリデビュー(2歳)",
+    "finish": "4",
+    "prize": 61.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/08/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

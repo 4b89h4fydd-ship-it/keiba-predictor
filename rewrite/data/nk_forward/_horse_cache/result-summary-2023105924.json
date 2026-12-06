@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105924",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1五 六",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1四 五六 ウ(C1五)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "入道雲特別(3歳)",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2026/07/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "麻綿原特別(3歳)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2026/06/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "HEARTBEATD(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/03/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ドリーム賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/12/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カトレアデビュー(2歳)",
+    "finish": "3",
+    "prize": 102.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/10/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/02",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

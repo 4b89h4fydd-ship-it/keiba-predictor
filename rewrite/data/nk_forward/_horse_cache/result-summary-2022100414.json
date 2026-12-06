@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022100414",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2025/10/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2025/07/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "3",
+    "prize": 42.5
+   },
+   {
+    "date": "2025/06/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "3",
+    "prize": 42.5
+   },
+   {
+    "date": "2024/11/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カトレアデビュー(2歳)",
+    "finish": "5",
+    "prize": 41.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/10/01",
+  "graded": [],
+  "win_races": []
+ }
+}

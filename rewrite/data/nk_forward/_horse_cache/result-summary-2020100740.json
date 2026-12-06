@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100740",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/02/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 四組下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 四組下",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 六組下",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C12・C15組(CC)",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2023/11/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "まねき馬倶楽部in笠(CC)",
+    "finish": "2",
+    "prize": 14.7
+   },
+   {
+    "date": "2023/11/09",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ビブリオテーク特別(C)",
+    "finish": "4",
+    "prize": 5.0
+   },
+   {
+    "date": "2023/10/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "時雨月特別(C)",
+    "finish": "2",
+    "prize": 17.5
+   },
+   {
+    "date": "2023/10/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C21組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/09/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳10組",
+    "finish": "4",
+    "prize": 4.5
+   },
+   {
+    "date": "2023/09/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳8組",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2023/08/31",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "4",
+    "prize": 4.5
+   },
+   {
+    "date": "2023/08/16",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "5",
+    "prize": 2.2
+   },
+   {
+    "date": "2023/08/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "3",
+    "prize": 6.8
+   },
+   {
+    "date": "2023/07/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "5",
+    "prize": 2.8
+   },
+   {
+    "date": "2023/06/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "rapora賞(C4)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "チロロの巨石賞(C4)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/30",
+    "venue": "4東京9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/22",
+    "venue": "4東京6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/30",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/02/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/10/10",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

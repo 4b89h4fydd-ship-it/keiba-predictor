@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2023104119",
- "as_of": "2026-12-05",
+ "as_of": "2026-12-07",
  "value": {
   "races": [
+   {
+    "date": "2026/12/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道北方宿特選(C1)",
+    "finish": "3",
+    "prize": 12.0
+   },
    {
     "date": "2026/11/23",
     "venue": "佐賀",
@@ -160,7 +168,7 @@
   "jra_wins": 0,
   "nar_wins": 4,
   "ovs_wins": 0,
-  "last_date": "2026/11/23",
+  "last_date": "2026/12/05",
   "graded": [],
   "win_races": [
    {

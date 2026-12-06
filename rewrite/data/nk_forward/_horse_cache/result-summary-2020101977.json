@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020101977",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2023/05/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/15",
+    "venue": "3中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/08",
+    "venue": "3中山5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/05/21",
+  "graded": [],
+  "win_races": []
+ }
+}

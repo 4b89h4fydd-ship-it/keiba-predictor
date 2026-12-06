@@ -1,0 +1,239 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022107303",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3五",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3五",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3四 五六(C3五)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3六 七",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3六 七",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳十 11",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳11",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マンハッタン賞(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳11 12",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2025/07/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 選抜牝馬",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 選抜牝馬",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳16",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 選抜牝馬",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 選抜牝馬",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳14 15",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "越中島川賞(3歳15)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳12 1314(3歳13)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳12 13",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳12 13",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 選抜牝馬",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 選抜牝馬",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 選抜牝馬",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "江東!コトミちゃん記(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 選抜牝馬",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳七",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/03",
+  "graded": [],
+  "win_races": []
+ }
+}

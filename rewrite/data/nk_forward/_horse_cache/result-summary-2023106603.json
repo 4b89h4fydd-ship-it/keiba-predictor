@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106603",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/01/24",
+    "venue": "1中山8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/12",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/26",
+    "venue": "4東京9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/12",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/27",
+    "venue": "4中山8",
+    "circuit": "JRA",
+    "race_name": "芙蓉S(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/07",
+    "venue": "4中山2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/17",
+    "venue": "2新潟8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/01/24",
+  "graded": [],
+  "win_races": []
+ }
+}

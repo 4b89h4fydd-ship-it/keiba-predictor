@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024109082",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-04",
+   "track": "船橋",
+   "raceNumber": 7,
+   "raceId": "202643110407",
+   "title": "シーサイドアイドル特(2歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 100.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-21",
+   "track": "浦和",
+   "raceNumber": 3,
+   "raceId": "202642102103",
+   "title": "2歳二",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 91.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-28",
+   "track": "船橋",
+   "raceNumber": 2,
+   "raceId": "202643092802",
+   "title": "2歳二",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 78.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-26",
+   "track": "船橋",
+   "raceNumber": 1,
+   "raceId": "202643082601",
+   "title": "2歳六 未受賞",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 77.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-06",
+   "track": "船橋",
+   "raceNumber": 1,
+   "raceId": "202643080601",
+   "title": "ハイビスカスデビュー(2歳)",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 65.5,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

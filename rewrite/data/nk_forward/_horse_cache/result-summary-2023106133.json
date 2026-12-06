@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106133",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "2026猫みーこ誕生(C)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ベイクドモチョチョ☆(C)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/10/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "マサキ・ミズキ結婚記(C)",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/09/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "チャミーだぞ!祝え杯(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "祝!!平林生誕30周(3歳)",
+    "finish": "2",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/08/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "87咲く玄ちゃん記念(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/25",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/14",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/17",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/07",
+    "venue": "1東京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/18",
+  "graded": [],
+  "win_races": []
+ }
+}

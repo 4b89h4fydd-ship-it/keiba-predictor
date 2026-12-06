@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024104572",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-22",
+   "track": "水沢",
+   "raceNumber": 5,
+   "raceId": "202636112205",
+   "title": "2歳",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 93.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-14",
+   "track": "盛岡",
+   "raceNumber": 4,
+   "raceId": "202635071404",
+   "title": "2歳",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 84.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-29",
+   "track": "盛岡",
+   "raceNumber": 1,
+   "raceId": "202635062901",
+   "title": "ファーストステップ2(2歳)",
+   "surface": "芝",
+   "distance": 1000,
+   "timeSeconds": 63.8,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2022104436",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-24",
+   "track": "名古屋",
+   "raceNumber": 3,
+   "raceId": "202648112403",
+   "title": "橙弥ちゃん一歳おめで(C)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 104.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-12",
+   "track": "小倉",
+   "raceNumber": 12,
+   "raceId": "202610020612",
+   "title": "3歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 70.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-02",
+   "track": "新潟",
+   "raceNumber": 8,
+   "raceId": "202604010108",
+   "title": "4歳以上1勝クラス",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 100.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-09-13",
+   "track": "阪神",
+   "raceNumber": 4,
+   "raceId": "202509040304",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 121.4,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

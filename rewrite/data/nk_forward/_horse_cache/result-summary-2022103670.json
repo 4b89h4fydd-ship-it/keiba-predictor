@@ -1,0 +1,224 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022103670",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/12/01",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2026/11/17",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/10/27",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ハヤテ特別(OP)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/13",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "スプリント特別(OP)",
+    "finish": "5",
+    "prize": 12.6
+   },
+   {
+    "date": "2026/09/15",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "スプリント特別(OP)",
+    "finish": "4",
+    "prize": 23.4
+   },
+   {
+    "date": "2026/08/31",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "スプリント特別(OP)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/16",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "葉月特別(A)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/21",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "スプリント特別(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/07",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "岩鷲賞(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/23",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "スプリント特別(OP)",
+    "finish": "4",
+    "prize": 23.4
+   },
+   {
+    "date": "2026/05/26",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "スプリント特別(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "スプリント特別(OP)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/28",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "栗駒賞(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/08",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ハヤテスプリント(重賞)",
+    "finish": "5",
+    "prize": 35.0
+   },
+   {
+    "date": "2025/06/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ウイナーC(重賞)",
+    "finish": "4",
+    "prize": 45.5
+   },
+   {
+    "date": "2025/05/11",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳A",
+    "finish": "3",
+    "prize": 24.0
+   },
+   {
+    "date": "2025/04/06",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ネクストスター北日本(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/09",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "スプリングC(重賞)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2024/10/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ネクストスター盛岡(重賞)",
+    "finish": "1",
+    "prize": 1000.0
+   },
+   {
+    "date": "2024/09/08",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ビギナーズC(重賞)",
+    "finish": "2",
+    "prize": 105.0
+   },
+   {
+    "date": "2024/08/13",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "岩手デビュー限定競走(2歳)",
+    "finish": "2",
+    "prize": 87.5
+   },
+   {
+    "date": "2024/07/31",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "若鮎賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2024/05/19",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "1",
+    "prize": 200.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/12/01",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/17",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/03/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/10/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/05/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

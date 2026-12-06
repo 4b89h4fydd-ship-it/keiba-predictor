@@ -1,0 +1,56 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024104460",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "グランシャリオドリー(2歳)",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2026/09/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "30周年賞(2歳)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/09/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "クンツァイト特別(OP)(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "4",
+    "prize": 35.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/10/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/09/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

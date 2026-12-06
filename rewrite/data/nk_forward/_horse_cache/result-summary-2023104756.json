@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104756",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "一生懸命ダッシュ(B2B3)",
+    "finish": "4",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/08/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "オーガストダッシュ(B2B3)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アキレアスプリント(B3)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2026/07/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "半夏生スプリント(B2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "若潮スプリント(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ヤマブキスプリント(3歳未格)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2026/04/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "牡羊座スプリント(3歳)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2026/03/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "千葉の酪農応援賞(3歳)",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2026/02/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "寒椿スプリント(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ジュニアスプリント(2歳)",
+    "finish": "2",
+    "prize": 124.0
+   },
+   {
+    "date": "2025/11/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "シーサイドアイドル特(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フューチュリティスプ(2歳)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/08/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "3",
+    "prize": 65.0
+   },
+   {
+    "date": "2025/07/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "2",
+    "prize": 84.0
+   },
+   {
+    "date": "2025/07/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リアトリスデビュー(2歳)",
+    "finish": "2",
+    "prize": 164.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/02",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

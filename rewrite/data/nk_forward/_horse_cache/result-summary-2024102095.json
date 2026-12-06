@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024102095",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "山茶花特別(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢ヤングチャンピオ(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "霜月特別(2歳)",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2026/10/20",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "真実社会日本人コミュ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/09/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "熊本地震被災者支援竜(2歳)",
+    "finish": "2",
+    "prize": 20.4
+   },
+   {
+    "date": "2026/08/23",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳2",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2026/08/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "優翔&香菜子結婚記念(2歳)",
+    "finish": "2",
+    "prize": 20.4
+   },
+   {
+    "date": "2026/07/26",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "けんご&あすか結婚記(2歳)",
+    "finish": "3",
+    "prize": 10.8
+   },
+   {
+    "date": "2026/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "5",
+    "prize": 48.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

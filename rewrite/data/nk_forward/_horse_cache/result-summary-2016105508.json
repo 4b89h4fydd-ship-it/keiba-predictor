@@ -1,0 +1,212 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016105508",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "いるかスプリント(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/03/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2022/02/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2020/08/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "天下無双賞(B1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "電光石火賞(B3)",
+    "finish": "2",
+    "prize": 79.8
+   },
+   {
+    "date": "2020/05/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "颯爽賞(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2019/05/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "皐月OP(OP)(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京ダービートライア(OP)(3歳)",
+    "finish": "5",
+    "prize": 34.0
+   },
+   {
+    "date": "2019/04/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "雪柳特別(3歳)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2019/01/08",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若水特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川崎ジュニアOP(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川崎若駒OP(2歳)",
+    "finish": "3",
+    "prize": 87.5
+   },
+   {
+    "date": "2018/11/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "平和賞(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アドバンス賞(2歳)",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2018/09/16",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ジュニアグランプリ(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/11",
+    "venue": "1札幌5",
+    "circuit": "JRA",
+    "race_name": "コスモス賞(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ターフチャ(OP)(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ルビー特別(OP)(2歳)",
+    "finish": "2",
+    "prize": 20.0
+   },
+   {
+    "date": "2018/06/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2018/06/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2018/05/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "4",
+    "prize": 15.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2022/05/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/04/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/05/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/04/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/10/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/06/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

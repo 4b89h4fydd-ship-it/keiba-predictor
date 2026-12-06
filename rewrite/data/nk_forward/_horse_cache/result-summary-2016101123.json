@@ -1,0 +1,212 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016101123",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2019/06/23",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ファイナルレース(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/09",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー17",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2019/05/19",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ファイナルレース(C3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/03",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "梅ちゃん高知就職特別(C3)",
+    "finish": "4",
+    "prize": 4.5
+   },
+   {
+    "date": "2019/04/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー2",
+    "finish": "4",
+    "prize": 4.5
+   },
+   {
+    "date": "2019/03/27",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー1",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/10",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "祝川村文乃初凱旋特別(3歳)",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2019/02/26",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ファイト君誕生日特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/11",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/05",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー1",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2019/01/23",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー1",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2019/01/16",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー1",
+    "finish": "3",
+    "prize": 6.0
+   },
+   {
+    "date": "2019/01/09",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "3歳ー1",
+    "finish": "4",
+    "prize": 4.5
+   },
+   {
+    "date": "2018/12/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "アンドロメダ特別(2歳)",
+    "finish": "4",
+    "prize": 7.5
+   },
+   {
+    "date": "2018/12/16",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ケフェウス特別(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "柚子酢特別(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "黒潮ジュニアチャンピ(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/04",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー2",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2018/10/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー1",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/30",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー1",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/17",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー1",
+    "finish": "5",
+    "prize": 1.5
+   },
+   {
+    "date": "2018/09/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー2",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2018/08/19",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳ー2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/29",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2019/06/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/11/04",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "kind": "ped",
+ "horse_id": "2022110059",
+ "as_of": "2026-12-07",
+ "value": {
+  "sire": "Connect",
+  "sireSire": "Curlin",
+  "sireSireSire": "Smart Strike",
+  "sireSireDam": "Sherriff's Deputy",
+  "sireDam": "Bullville Belle",
+  "sireDamSire": "Holy Bull",
+  "sireDamDam": "Barkerville Belle",
+  "dam": "Nec Metu",
+  "damSire": "Successful Appeal",
+  "damSireSire": "Valid Appeal",
+  "damSireDam": "Successful Dancer",
+  "damDam": "Detect",
+  "damDamSire": "Devil's Bag",
+  "damDamDam": "Find",
+  "dam_id": "000a01fb07",
+  "sire_id": "000a01babf"
+ }
+}

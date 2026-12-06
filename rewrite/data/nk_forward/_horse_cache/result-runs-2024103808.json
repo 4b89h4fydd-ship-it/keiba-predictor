@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024103808",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-24",
+   "track": "浦和",
+   "raceNumber": 1,
+   "raceId": "202642112401",
+   "title": "2歳 選抜馬",
+   "surface": "ダート",
+   "distance": 800,
+   "timeSeconds": 49.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-01",
+   "track": "園田",
+   "raceNumber": 6,
+   "raceId": "202650100106",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1230,
+   "timeSeconds": 89.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-11",
+   "track": "園田",
+   "raceNumber": 3,
+   "raceId": "202650091103",
+   "title": "2歳一",
+   "surface": "ダート",
+   "distance": 1230,
+   "timeSeconds": 85.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-21",
+   "track": "園田",
+   "raceNumber": 3,
+   "raceId": "202650082103",
+   "title": "2歳未勝利一",
+   "surface": "ダート",
+   "distance": 820,
+   "timeSeconds": 52.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-05",
+   "track": "園田",
+   "raceNumber": 3,
+   "raceId": "202650080503",
+   "title": "NewBeginni(初出)",
+   "surface": "ダート",
+   "distance": 820,
+   "timeSeconds": 53.2,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

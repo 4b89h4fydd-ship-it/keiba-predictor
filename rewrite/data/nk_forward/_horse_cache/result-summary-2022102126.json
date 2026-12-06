@@ -1,0 +1,184 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102126",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 選抜馬",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!淡路玉ねぎしま(C3)",
+    "finish": "5",
+    "prize": 8.8
+   },
+   {
+    "date": "2026/08/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 選抜馬",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "雄風スプリント(C3)",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2026/04/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2六 七八 ウ(C2七)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2七 八九 イ(C2八)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2六 七八 イ(C2七)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2七 八九 ウ(C2八)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!熊本菊池生ごぼ(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C113",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/09/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C111",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "アンバー特別(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/07/29",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "カーネリアン特別(3歳)",
+    "finish": "4",
+    "prize": 5.4
+   },
+   {
+    "date": "2025/05/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "つじぽん&せいな結婚(3歳)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/03/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "3",
+    "prize": 10.5
+   },
+   {
+    "date": "2024/06/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "5",
+    "prize": 8.4
+   },
+   {
+    "date": "2024/05/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "3",
+    "prize": 52.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/11/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/09/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

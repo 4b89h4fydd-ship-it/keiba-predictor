@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022101501",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/07/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C13組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C10組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C10組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "石橋和子さんもうすぐ(C)",
+    "finish": "5",
+    "prize": 4.0
+   },
+   {
+    "date": "2026/04/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ただいま、カサマツ記(C)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/31",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "荘川桜特別(C)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "御存知!ごきげん由乃(C)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/02/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サイバーセキュリティ(C)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2026/01/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "カサオク・サンクス賞(C)",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2025/09/06",
+    "venue": "4阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/07/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/03/03",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

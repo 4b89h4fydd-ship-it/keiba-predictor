@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018104851",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2021/08/21",
+    "venue": "4新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/10",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/19",
+    "venue": "1札幌3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/23",
+    "venue": "2東京10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/16",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/24",
+    "venue": "1中山8",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/08/21",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2021106464",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-07",
  "value": {
   "races": [
+   {
+    "date": "2026/12/03",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "ポインセチア賞C2",
+    "finish": "11",
+    "prize": 0.0
+   },
    {
     "date": "2026/11/12",
     "venue": "園田",
@@ -288,7 +296,7 @@
   "jra_wins": 0,
   "nar_wins": 5,
   "ovs_wins": 0,
-  "last_date": "2026/11/12",
+  "last_date": "2026/12/03",
   "graded": [],
   "win_races": [
    {

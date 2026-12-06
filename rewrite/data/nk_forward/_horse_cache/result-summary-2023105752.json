@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105752",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1四 五六 ウ(C1五)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2026/08/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1四 五六 ウ(C1五)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ウミネコスプリント(3歳)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/06/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "菖蒲賞(3歳)",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/03/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クラーベセクレタ・メ(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "シーサイドアイドル特(2歳)",
+    "finish": "5",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "1",
+    "prize": 230.0
+   },
+   {
+    "date": "2025/08/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "プルメリアデビュー(2歳)",
+    "finish": "3",
+    "prize": 102.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/09/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/09/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

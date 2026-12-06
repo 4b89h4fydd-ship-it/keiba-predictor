@@ -1,0 +1,80 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023101492",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/08/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1四 五六 ウ(C1五)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナティビット特別(3歳C1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2026/06/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2026/01/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 未出走(未出走)",
+    "finish": "2",
+    "prize": 80.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/08/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

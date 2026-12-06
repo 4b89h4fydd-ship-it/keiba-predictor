@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013101803",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2017/08/20",
+    "venue": "2小倉8",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/16",
+    "venue": "3中京6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/16",
+    "venue": "2阪神8",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/18",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/21",
+    "venue": "1中京3",
+    "circuit": "JRA",
+    "race_name": "西尾特別(500万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/20",
+    "venue": "3福島6",
+    "circuit": "JRA",
+    "race_name": "土湯温泉特別(500万下)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/10",
+    "venue": "2函館2",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/19",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 480.0
+   },
+   {
+    "date": "2016/05/22",
+    "venue": "3京都10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2016/04/02",
+    "venue": "2阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/31",
+    "venue": "4京都8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/08/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2016/06/19",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

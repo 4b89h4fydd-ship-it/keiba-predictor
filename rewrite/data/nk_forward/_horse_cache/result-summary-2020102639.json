@@ -1,0 +1,436 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020102639",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/09",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "4",
+    "prize": 6.5
+   },
+   {
+    "date": "2026/10/26",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "釜石リアス海藻店リア(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/28",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "3",
+    "prize": 8.6
+   },
+   {
+    "date": "2026/09/08",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2三組",
+    "finish": "1",
+    "prize": 43.0
+   },
+   {
+    "date": "2026/08/23",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/26",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "釜淵の滝賞(B2)",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/14",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "4",
+    "prize": 10.4
+   },
+   {
+    "date": "2026/05/31",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/19",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/20",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/05",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "お食事処「山水」賞(B1B2)",
+    "finish": "4",
+    "prize": 10.4
+   },
+   {
+    "date": "2026/03/23",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "サクラコマチ賞(B1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/09",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/21",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/08",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "エメラルドピンク賞(B1)",
+    "finish": "2",
+    "prize": 28.0
+   },
+   {
+    "date": "2025/11/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "5",
+    "prize": 5.6
+   },
+   {
+    "date": "2025/11/10",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/27",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ブルートパーズ賞(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "5",
+    "prize": 4.2
+   },
+   {
+    "date": "2025/09/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B2",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/09/15",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ポルックス賞(B2)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/08/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "5",
+    "prize": 5.6
+   },
+   {
+    "date": "2025/08/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー10",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2025/07/19",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー10",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/06",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ぶしゅかん特別(C3)",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2025/06/21",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ファイナルレース(C3)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/06/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ファイナルレース(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/10",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ファイナルレース(C3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/27",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー19",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2025/04/13",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー20",
+    "finish": "3",
+    "prize": 15.0
+   },
+   {
+    "date": "2025/02/23",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー3",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー4",
+    "finish": "4",
+    "prize": 10.5
+   },
+   {
+    "date": "2025/01/19",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー3",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/05",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C2ー3",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2024/12/08",
+    "venue": "4中京4",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/16",
+    "venue": "3福島5",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/02",
+    "venue": "3福島1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/18",
+    "venue": "2小倉4",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/28",
+    "venue": "1小倉6",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/04",
+    "venue": "3福島1",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/02",
+    "venue": "3小倉7",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/18",
+    "venue": "2小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 550.0
+   },
+   {
+    "date": "2023/01/21",
+    "venue": "1小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/10",
+    "venue": "6中京3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 210.0
+   },
+   {
+    "date": "2022/10/15",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 210.0
+   },
+   {
+    "date": "2022/09/25",
+    "venue": "5中京7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/09/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/09/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/02/18",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

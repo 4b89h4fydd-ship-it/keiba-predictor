@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017106343",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2020/10/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー4C4",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2020/09/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "2",
+    "prize": 8.4
+   },
+   {
+    "date": "2020/08/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ピスカリの森賞(C4)",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2020/07/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道みんなの日特別(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ソガベツの滝賞(C4)",
+    "finish": "3",
+    "prize": 6.3
+   },
+   {
+    "date": "2020/06/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2020/05/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー6",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2020/04/19",
+    "venue": "3中山8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/15",
+    "venue": "1東京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/23",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2020/10/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/05/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

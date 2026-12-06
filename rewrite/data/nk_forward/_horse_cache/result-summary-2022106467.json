@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106467",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/01/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "第1回エアライン記念(C)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "馬産地日高特別(C)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "みあちゃんヘルメット(C)",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2025/11/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "絹ちゃん1歳ハピハピ(C)",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2025/10/21",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ウマが合う片岡夫妻カ(C)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "瞭ぴ&大ぴ降誕杯ー誕(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳6組",
+    "finish": "4",
+    "prize": 6.7
+   },
+   {
+    "date": "2025/08/13",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳6組",
+    "finish": "3",
+    "prize": 11.3
+   },
+   {
+    "date": "2025/06/12",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/02",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "4",
+    "prize": 6.7
+   },
+   {
+    "date": "2025/02/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/22",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2024/10/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 170.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/01/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/10/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

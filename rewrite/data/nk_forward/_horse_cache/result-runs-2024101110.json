@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024101110",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-08-27",
+   "track": "船橋",
+   "raceNumber": 4,
+   "raceId": "202643082704",
+   "title": "2歳 船橋所属",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 102.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-03",
+   "track": "船橋",
+   "raceNumber": 3,
+   "raceId": "202643080303",
+   "title": "線香花火特別(2歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 103.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-03",
+   "track": "船橋",
+   "raceNumber": 4,
+   "raceId": "202643070304",
+   "title": "リアトリスデビュー(2歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 102.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

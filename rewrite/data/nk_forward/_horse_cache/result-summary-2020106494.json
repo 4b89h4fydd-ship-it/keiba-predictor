@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020106494",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/04/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "小岩ダイナマイツ21(C2)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "タンポポダッシュ(C2)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2022/10/02",
+    "venue": "4中山9",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 210.0
+   },
+   {
+    "date": "2022/09/10",
+    "venue": "4中山1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/04/12",
+  "graded": [],
+  "win_races": []
+ }
+}

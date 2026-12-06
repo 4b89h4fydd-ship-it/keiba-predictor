@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2022102995",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "value": {
   "races": [
+   {
+    "date": "2026/12/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "香美町ふるさと納税特(A2B1)",
+    "finish": "5",
+    "prize": 28.0
+   },
    {
     "date": "2026/11/06",
     "venue": "園田",
@@ -112,7 +120,7 @@
   "jra_wins": 2,
   "nar_wins": 0,
   "ovs_wins": 0,
-  "last_date": "2026/11/06",
+  "last_date": "2026/12/04",
   "graded": [],
   "win_races": [
    {

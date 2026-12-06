@@ -1,0 +1,292 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017102365",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2021/04/20",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ツバメ賞(C3)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 選抜馬",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/01",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ミーアキャット賞(C3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/02",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(C3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ブリザード特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "アロー特別(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(3歳)",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2020/10/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スピア特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/17",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "エトワール賞(3歳)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2020/09/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ソレイユルヴァン賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ソレイユルヴァン賞(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 130万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 145万",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "水無月ドリーム戦(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "5",
+    "prize": 2.9
+   },
+   {
+    "date": "2020/05/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳2組",
+    "finish": "4",
+    "prize": 4.3
+   },
+   {
+    "date": "2020/05/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳2組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "卯月ドリーム戦(3歳)",
+    "finish": "5",
+    "prize": 4.6
+   },
+   {
+    "date": "2020/04/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ドリーム戦(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "丹頂鶴特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳2組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2020/01/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ドリーム戦(3歳)",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2020/01/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "上ちゃん&よっぴー結(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "さな夢賞ことり大神祭(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳2組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "フューチャー戦(2歳)",
+    "finish": "2",
+    "prize": 18.5
+   },
+   {
+    "date": "2019/10/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "セレクトゴールド第3(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ゴールドウィング賞(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳2組",
+    "finish": "1",
+    "prize": 49.0
+   },
+   {
+    "date": "2019/09/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "2",
+    "prize": 12.9
+   },
+   {
+    "date": "2019/08/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳2組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 24.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2021/04/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/09/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

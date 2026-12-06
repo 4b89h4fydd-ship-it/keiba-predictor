@@ -1,0 +1,184 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102162",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/24",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "オリオン座特別(B)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B4組",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/10/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B11組",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/09/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "秋の鞍(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "壮馬大空特別(3歳)",
+    "finish": "2",
+    "prize": 35.0
+   },
+   {
+    "date": "2026/07/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "アレキサンドリア特別(3歳)",
+    "finish": "2",
+    "prize": 35.0
+   },
+   {
+    "date": "2026/07/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "舞.みっちゃん祝誕生(3歳)",
+    "finish": "2",
+    "prize": 20.0
+   },
+   {
+    "date": "2026/06/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "優駿DAYオープニン(3歳)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/04/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "春爛漫特別(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "本宮新橋特別(3歳)",
+    "finish": "5",
+    "prize": 9.0
+   },
+   {
+    "date": "2026/02/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "フェブラリードリーム(3歳)",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/02/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "1",
+    "prize": 58.0
+   },
+   {
+    "date": "2026/01/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "奥崎風太4月から一人(3歳)",
+    "finish": "2",
+    "prize": 20.3
+   },
+   {
+    "date": "2026/01/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "基晴と出会えて良かっ(3歳)",
+    "finish": "4",
+    "prize": 8.7
+   },
+   {
+    "date": "2026/01/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "祝箸賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/06",
+    "venue": "5中山1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/12",
+    "venue": "4東京4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/04",
+    "venue": "4東京1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/21",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/24",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/10/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/12",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

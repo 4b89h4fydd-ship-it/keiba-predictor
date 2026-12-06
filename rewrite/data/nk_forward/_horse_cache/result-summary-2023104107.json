@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104107",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2九組",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2二組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/19",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "紫波deエール5周年(3歳C2)",
+    "finish": "4",
+    "prize": 6.5
+   },
+   {
+    "date": "2026/07/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2一組",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/06/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2四組",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2026/04/27",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C1二組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/12",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C1二組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C1二組",
+    "finish": "4",
+    "prize": 7.8
+   },
+   {
+    "date": "2025/11/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "4",
+    "prize": 26.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/29",
+  "graded": [],
+  "win_races": []
+ }
+}

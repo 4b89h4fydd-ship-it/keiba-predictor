@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020103689",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/11/23",
+    "venue": "5東京7",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/22",
+    "venue": "1函館5",
+    "circuit": "JRA",
+    "race_name": "恵山特別(1勝クラス)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/26",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2024/02/24",
+    "venue": "2小倉5",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/17",
+    "venue": "2小倉3",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2022/10/10",
+    "venue": "4東京3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/11/23",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020102564",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2025/11/02",
+    "venue": "3京都11",
+    "circuit": "JRA",
+    "race_name": "まほろばS(L)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/06",
+    "venue": "4中山1",
+    "circuit": "JRA",
+    "race_name": "京成杯オータムH(GIII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/24",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "朱鷺S(L)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/12",
+    "venue": "2福島5",
+    "circuit": "JRA",
+    "race_name": "安達太良S(OP)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/26",
+    "venue": "2京都1",
+    "circuit": "JRA",
+    "race_name": "天王山S(OP)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/09",
+    "venue": "1京都4",
+    "circuit": "JRA",
+    "race_name": "令月S(OP)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/17",
+    "venue": "2京都7",
+    "circuit": "JRA",
+    "race_name": "京都牝馬S(GIII)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/16",
+    "venue": "5阪神5",
+    "circuit": "JRA",
+    "race_name": "タンザナイトS(OP)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/12",
+    "venue": "5東京4",
+    "circuit": "JRA",
+    "race_name": "オーロC(L)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/08",
+    "venue": "2京都2",
+    "circuit": "JRA",
+    "race_name": "夕刊フジ杯オパールS(L)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/11",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "函館スプリントS(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/09",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/12",
+    "venue": "1阪神10",
+    "circuit": "JRA",
+    "race_name": "フィリーズレビュー(GII)",
+    "finish": "2",
+    "prize": 2139.2
+   },
+   {
+    "date": "2022/12/11",
+    "venue": "6阪神4",
+    "circuit": "JRA",
+    "race_name": "阪神ジュベナイルF(GI)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/27",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "白菊賞(1勝クラス)",
+    "finish": "1",
+    "prize": 1054.5
+   },
+   {
+    "date": "2022/10/23",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 520.0
+   },
+   {
+    "date": "2022/10/01",
+    "venue": "5中京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "5",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/11/02",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "フィリーズレビュー",
+    "grade": "G2",
+    "prize": 2139.2,
+    "date": "2023/03/12",
+    "race_name": "フィリーズレビュー(GII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2022/11/27",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/10/23",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

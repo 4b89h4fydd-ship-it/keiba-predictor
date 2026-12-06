@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024101592",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "はやて賞(2歳)",
+    "finish": "5",
+    "prize": 22.0
+   },
+   {
+    "date": "2026/09/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "のぞみ賞(2歳)",
+    "finish": "3",
+    "prize": 55.0
+   },
+   {
+    "date": "2026/08/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "4",
+    "prize": 39.0
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "4",
+    "prize": 31.5
+   },
+   {
+    "date": "2026/07/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リアトリスデビュー(2歳)",
+    "finish": "3",
+    "prize": 102.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/13",
+  "graded": [],
+  "win_races": []
+ }
+}

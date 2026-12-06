@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106393",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/06",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "くすのき復活記念(C)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "アオラキ杯(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/16",
+    "venue": "2新潟8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/06",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023107322",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイム(3歳)",
+    "finish": "2",
+    "prize": 72.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナティブーツ特別(3歳C1)",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2026/06/07",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインメイト特別(3歳)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/02/21",
+    "venue": "1東京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/23",
+    "venue": "5東京5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/27",
+    "venue": "4中山8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/24",
+  "graded": [],
+  "win_races": []
+ }
+}

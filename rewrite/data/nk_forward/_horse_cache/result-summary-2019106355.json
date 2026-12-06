@@ -1,0 +1,140 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106355",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/08/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ペパーミント特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 3",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 3",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 4",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢芸妓特別(3歳)",
+    "finish": "5",
+    "prize": 3.6
+   },
+   {
+    "date": "2022/05/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2022/05/09",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3",
+    "finish": "3",
+    "prize": 5.6
+   },
+   {
+    "date": "2022/05/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ありがとうまゆち!F(3歳3)",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2022/03/27",
+    "venue": "2中京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/11",
+    "venue": "5中山3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/23",
+    "venue": "4東京5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/25",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/08",
+    "venue": "3新潟6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/17",
+    "venue": "1福島5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/08/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/05/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

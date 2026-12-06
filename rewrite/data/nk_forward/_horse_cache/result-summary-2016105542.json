@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016105542",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2019/08/28",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "3",
+    "prize": 4.9
+   },
+   {
+    "date": "2019/07/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1一",
+    "finish": "5",
+    "prize": 4.8
+   },
+   {
+    "date": "2019/01/26",
+    "venue": "2京都1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/08/28",
+  "graded": [],
+  "win_races": []
+ }
+}

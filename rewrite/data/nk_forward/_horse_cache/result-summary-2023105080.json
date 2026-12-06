@@ -1,0 +1,47 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105080",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2十組",
+    "finish": "2",
+    "prize": 15.1
+   },
+   {
+    "date": "2026/05/03",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "御嶽宿特別(3歳)",
+    "finish": "5",
+    "prize": 7.0
+   },
+   {
+    "date": "2025/10/18",
+    "venue": "3京都6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/22",
+  "graded": [],
+  "win_races": []
+ }
+}

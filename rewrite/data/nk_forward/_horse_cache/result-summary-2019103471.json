@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019103471",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "アザミ特別(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳A 3",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/28",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳5組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳6組",
+    "finish": "4",
+    "prize": 3.2
+   },
+   {
+    "date": "2021/12/21",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C2二組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/07",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C2一組",
+    "finish": "3",
+    "prize": 9.0
+   },
+   {
+    "date": "2021/11/23",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳C2二組",
+    "finish": "4",
+    "prize": 4.5
+   },
+   {
+    "date": "2021/10/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高国際スキー場賞(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/04/19",
+  "graded": [],
+  "win_races": []
+ }
+}

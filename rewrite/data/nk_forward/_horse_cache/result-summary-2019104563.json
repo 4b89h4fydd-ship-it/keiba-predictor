@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019104563",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2023/05/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー8",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/13",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー9",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/29",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー8",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2023/03/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "サラサレンゲ特別(C3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/15",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "岡山県吉備の温羅特別(C3)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/03/07",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "祝レオス爆誕前夜特別(C3)",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2023/02/22",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "出会い7周年記念特別(C3)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/02/01",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー10",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2022/08/06",
+    "venue": "2新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/25",
+    "venue": "3阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/22",
+    "venue": "1小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/09",
+    "venue": "1中京3",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2023/05/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/03/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/02/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/02/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

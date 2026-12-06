@@ -1,0 +1,172 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019103720",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/12/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "かおりん誕生日記念(C)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/23",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "競馬同好会2周年記念(C)",
+    "finish": "4",
+    "prize": 4.6
+   },
+   {
+    "date": "2022/11/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C19組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C19組",
+    "finish": "5",
+    "prize": 3.2
+   },
+   {
+    "date": "2022/10/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C19組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "愛を忘れた男、田丸に(C2)",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2022/08/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "鶴仙渓賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ペパーミント特別(3歳)",
+    "finish": "4",
+    "prize": 4.3
+   },
+   {
+    "date": "2022/07/18",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 4",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2022/07/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "さくでぃー30歳おめ(3歳)",
+    "finish": "2",
+    "prize": 11.2
+   },
+   {
+    "date": "2022/06/08",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳BC1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1一",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "アマリリス賞3歳C1",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2022/03/05",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/31",
+    "venue": "4阪神8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/16",
+    "venue": "4阪神3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/28",
+    "venue": "4新潟5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "11",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/12/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/07/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

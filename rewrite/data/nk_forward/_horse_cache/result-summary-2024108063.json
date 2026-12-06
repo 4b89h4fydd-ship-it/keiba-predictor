@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024108063",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "4",
+    "prize": 8.5
+   },
+   {
+    "date": "2026/11/08",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "青森県軽種馬生産農業(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/25",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "おいしい!いわての原(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/29",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/22",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016106249",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2019/08/05",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "オニキス賞(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/21",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "アハルテケイオン杯ピ(3歳B2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/08",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳80万円以下",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2019/06/19",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳2組特選",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "あじめ峡賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳2組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/24",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "春風特別(3歳)",
+    "finish": "5",
+    "prize": 2.2
+   },
+   {
+    "date": "2019/04/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "3",
+    "prize": 5.4
+   },
+   {
+    "date": "2019/04/04",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳2組特選",
+    "finish": "1",
+    "prize": 34.0
+   },
+   {
+    "date": "2019/03/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "2",
+    "prize": 7.5
+   },
+   {
+    "date": "2019/02/28",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2019/01/13",
+    "venue": "1中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/02",
+    "venue": "5中山2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/08",
+    "venue": "2福島4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/16",
+    "venue": "3東京5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/03",
+    "venue": "3東京2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2019/08/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/04/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/02/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

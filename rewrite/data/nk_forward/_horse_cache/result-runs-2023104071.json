@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023104071",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-15",
+   "track": "佐賀",
+   "raceNumber": 8,
+   "raceId": "202655111508",
+   "title": "AIさがのうまこ賞(C1)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-31",
+   "track": "佐賀",
+   "raceNumber": 12,
+   "raceId": "202655103112",
+   "title": "SAGAリベFEVE(C2)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-27",
+   "track": "佐賀",
+   "raceNumber": 5,
+   "raceId": "202655092705",
+   "title": "UMATENA賞(C2)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-05",
+   "track": "佐賀",
+   "raceNumber": 2,
+   "raceId": "202655090502",
+   "title": "C2ー19組",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 84.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-20",
+   "track": "阪神",
+   "raceNumber": 2,
+   "raceId": "202609030502",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-26",
+   "track": "京都",
+   "raceNumber": 1,
+   "raceId": "202608030201",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-24",
+   "track": "小倉",
+   "raceNumber": 3,
+   "raceId": "202610010103",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 61.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-05",
+   "track": "京都",
+   "raceNumber": 3,
+   "raceId": "202608010203",
+   "title": "3歳新馬",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 74.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

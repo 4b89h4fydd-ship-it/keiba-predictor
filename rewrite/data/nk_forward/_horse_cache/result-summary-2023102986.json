@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102986",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "JBC2026金沢・(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2026/03/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "3",
+    "prize": 57.5
+   },
+   {
+    "date": "2026/02/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若盛特別(3歳)",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2026/02/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/01/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 300P",
+    "finish": "3",
+    "prize": 62.5
+   },
+   {
+    "date": "2025/12/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳 二組下",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ユーカリデビュー(2歳)",
+    "finish": "1",
+    "prize": 410.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/11/07",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021102509",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2025/03/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "LJSイベントin園(C3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/13",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "不撓不屈ダッシュC3",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/23",
+    "venue": "4京都8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/18",
+    "venue": "2京都8",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/03/12",
+  "graded": [],
+  "win_races": []
+ }
+}

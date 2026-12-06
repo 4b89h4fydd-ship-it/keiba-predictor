@@ -1,0 +1,47 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023100226",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C25組",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/13",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C26組",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋チャレンジカッ(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/12",
+    "venue": "2福島6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/09",
+  "graded": [],
+  "win_races": []
+ }
+}

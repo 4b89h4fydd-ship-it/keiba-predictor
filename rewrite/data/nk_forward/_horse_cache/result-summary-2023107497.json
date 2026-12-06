@@ -1,0 +1,132 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023107497",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "こどもまんなか応援サ(C3)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C3ー2C4",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2026/09/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北広島市制30周年記(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー2",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2026/07/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー6組",
+    "finish": "5",
+    "prize": 5.0
+   },
+   {
+    "date": "2026/06/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "2",
+    "prize": 17.5
+   },
+   {
+    "date": "2026/05/10",
+    "venue": "1新潟4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/07",
+    "venue": "1小倉5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/25",
+    "venue": "1小倉2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/18",
+    "venue": "4新潟1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/20",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "4",
+    "prize": 110.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

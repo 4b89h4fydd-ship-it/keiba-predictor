@@ -1,0 +1,31 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024101572",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-03",
+   "track": "船橋",
+   "raceNumber": 2,
+   "raceId": "202643110302",
+   "title": "2歳四",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 77.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-02",
+   "track": "船橋",
+   "raceNumber": 2,
+   "raceId": "202643100202",
+   "title": "ローズデビュー(2歳)",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 64.0,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

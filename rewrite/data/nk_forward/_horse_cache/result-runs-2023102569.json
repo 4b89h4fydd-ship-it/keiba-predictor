@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023102569",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-07",
+   "track": "佐賀",
+   "raceNumber": 6,
+   "raceId": "202655110706",
+   "title": "C2ー19組",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 84.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-24",
+   "track": "佐賀",
+   "raceNumber": 3,
+   "raceId": "202655102403",
+   "title": "C2ー24組",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-11",
+   "track": "佐賀",
+   "raceNumber": 8,
+   "raceId": "202655101108",
+   "title": "SAGAリベンジャー(C2)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-19",
+   "track": "佐賀",
+   "raceNumber": 4,
+   "raceId": "202655091904",
+   "title": "SAGAリベンジャー(C2)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-19",
+   "track": "小倉",
+   "raceNumber": 6,
+   "raceId": "202610020806",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 109.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-30",
+   "track": "京都",
+   "raceNumber": 1,
+   "raceId": "202608031101",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 86.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102587",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2025/06/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "東海優駿(重賞)",
+    "finish": "2",
+    "prize": 490.0
+   },
+   {
+    "date": "2025/05/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ツバメ特別(3歳)",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2025/05/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "駿蹄賞(重賞)",
+    "finish": "5",
+    "prize": 90.0
+   },
+   {
+    "date": "2025/04/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "カルガモ特別(3歳)",
+    "finish": "4",
+    "prize": 13.5
+   },
+   {
+    "date": "2025/03/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "中京ペガスターC",
+    "finish": "2",
+    "prize": 87.5
+   },
+   {
+    "date": "2025/03/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋CCオレンジ賞(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/02/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳2組",
+    "finish": "4",
+    "prize": 8.1
+   },
+   {
+    "date": "2025/02/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "フェブラリードリーム(3歳)",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2024/10/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳特別",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "セレクトゴールド第2(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/09/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "セレクトゴールド第1(2歳)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2024/08/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳特別",
+    "finish": "4",
+    "prize": 13.5
+   },
+   {
+    "date": "2024/08/08",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "若駒盃(OP)",
+    "finish": "4",
+    "prize": 30.0
+   },
+   {
+    "date": "2024/06/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2024/05/20",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 59.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/06/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/06/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

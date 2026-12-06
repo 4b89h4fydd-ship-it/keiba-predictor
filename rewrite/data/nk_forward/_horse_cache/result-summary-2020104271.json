@@ -1,0 +1,120 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020104271",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/11/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "全道PKグランプリ特(A2)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "九州ダービー栄城賞(重賞)",
+    "finish": "1",
+    "prize": 2000.0
+   },
+   {
+    "date": "2023/05/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "鯱の門特別(3歳)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2023/04/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀皐月賞(重賞)",
+    "finish": "2",
+    "prize": 280.0
+   },
+   {
+    "date": "2023/03/02",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "兵庫ユースC(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "バルーン特別(3歳)",
+    "finish": "2",
+    "prize": 25.6
+   },
+   {
+    "date": "2023/02/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "竜門峡特別(3歳)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2023/01/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ホワイトスター特別(3歳)",
+    "finish": "5",
+    "prize": 6.4
+   },
+   {
+    "date": "2023/01/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ニュースター特別(3歳)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2022/11/19",
+    "venue": "5阪神5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/01",
+    "venue": "5中京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2024/11/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/05/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/05/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/02/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/01/03",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

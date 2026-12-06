@@ -1,0 +1,136 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018100117",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2023/05/22",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "5",
+    "prize": 2.5
+   },
+   {
+    "date": "2022/04/10",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1二組",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2022/03/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "アリエス賞(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/11",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "LOVE&HOPE陸(B2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/07",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2三組",
+    "finish": "1",
+    "prize": 29.0
+   },
+   {
+    "date": "2021/11/23",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2三組",
+    "finish": "2",
+    "prize": 10.2
+   },
+   {
+    "date": "2021/11/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2七組",
+    "finish": "1",
+    "prize": 29.0
+   },
+   {
+    "date": "2021/08/01",
+    "venue": "1函館10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/25",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "メイフラワー賞(3歳)",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2021/04/11",
+    "venue": "1新潟2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/28",
+    "venue": "2中山2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/31",
+    "venue": "1中京10",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 51.0
+   },
+   {
+    "date": "2020/12/26",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/15",
+    "venue": "5東京4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "9",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2023/05/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/12/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/11/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

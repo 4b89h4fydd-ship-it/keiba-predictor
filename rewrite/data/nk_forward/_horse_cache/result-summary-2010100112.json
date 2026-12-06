@@ -1,0 +1,356 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010100112",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2019/02/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3三 四",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 選抜馬",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3二 三",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/31",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3三 四",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2018/04/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3九 十",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2018/03/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3八 九",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/09/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3二 三四(C3三)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/08/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3二 三四(C3三)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/08/11",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3五 六七(C3六)",
+    "finish": "3",
+    "prize": 13.6
+   },
+   {
+    "date": "2016/07/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "秩父龍勢賞(C3)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/06/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3四 五",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2016/06/01",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3七 八九(C3八)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/05/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3九 十",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/04/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C312 1314(C313)",
+    "finish": "3",
+    "prize": 13.6
+   },
+   {
+    "date": "2016/03/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3八 九",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2016/02/29",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C314 1516(C315)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2016/02/02",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C313 14",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2015/06/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3八 九",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2015/05/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3十 11",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2015/04/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3十 1112(C311)",
+    "finish": "3",
+    "prize": 13.6
+   },
+   {
+    "date": "2014/09/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3三 四",
+    "finish": "4",
+    "prize": 10.4
+   },
+   {
+    "date": "2014/08/04",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3五 六",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2014/01/16",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C3 4歳ウ",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2013/12/23",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1三組",
+    "finish": "1",
+    "prize": 16.0
+   },
+   {
+    "date": "2013/11/25",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1七組",
+    "finish": "1",
+    "prize": 16.0
+   },
+   {
+    "date": "2013/10/27",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "不来方賞(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/07",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2一組",
+    "finish": "1",
+    "prize": 10.0
+   },
+   {
+    "date": "2013/09/23",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2二組",
+    "finish": "1",
+    "prize": 10.0
+   },
+   {
+    "date": "2013/09/01",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "選抜戦C2五組",
+    "finish": "1",
+    "prize": 12.0
+   },
+   {
+    "date": "2013/08/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C1二組",
+    "finish": "2",
+    "prize": 3.8
+   },
+   {
+    "date": "2013/07/21",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2一組",
+    "finish": "1",
+    "prize": 16.0
+   },
+   {
+    "date": "2013/06/08",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "もりおか短角牛レース",
+    "finish": "2",
+    "prize": 3.8
+   },
+   {
+    "date": "2013/05/27",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2四組",
+    "finish": "1",
+    "prize": 16.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 19,
+  "ovs_wins": 0,
+  "last_date": "2019/02/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/05/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/04/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/03/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/09/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/08/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/07/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/06/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/05/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/02/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/06/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/05/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/01/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/12/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/11/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/10/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/09/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/09/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/07/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2013/05/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024104750",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "サザンクロス賞(2歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "赤黒の勇者賞(2歳)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/08/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高山脈最高峰幌尻岳(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "2",
+    "prize": 70.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

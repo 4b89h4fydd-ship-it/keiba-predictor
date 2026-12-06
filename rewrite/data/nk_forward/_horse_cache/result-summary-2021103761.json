@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2021103761",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-07",
  "value": {
   "races": [
+   {
+    "date": "2026/12/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "地鶏日本一の徳島阿波(B2)",
+    "finish": "7",
+    "prize": 0.0
+   },
    {
     "date": "2026/11/11",
     "venue": "園田",
@@ -376,7 +384,7 @@
   "jra_wins": 0,
   "nar_wins": 3,
   "ovs_wins": 0,
-  "last_date": "2026/11/11",
+  "last_date": "2026/12/02",
   "graded": [],
   "win_races": [
    {

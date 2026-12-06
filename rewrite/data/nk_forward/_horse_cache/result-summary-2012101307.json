@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012101307",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2015/11/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/10/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "天馬街道賞(C4)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー5",
+    "finish": "1",
+    "prize": 20.0
+   },
+   {
+    "date": "2015/08/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー5",
+    "finish": "2",
+    "prize": 3.2
+   },
+   {
+    "date": "2015/08/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー6",
+    "finish": "2",
+    "prize": 3.2
+   },
+   {
+    "date": "2015/07/18",
+    "venue": "3中京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/11",
+    "venue": "2阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2015/11/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2015/09/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

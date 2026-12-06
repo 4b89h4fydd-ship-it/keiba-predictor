@@ -1,0 +1,132 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018100047",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/10/02",
+    "venue": "4中山9",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/13",
+    "venue": "2小倉2",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/23",
+    "venue": "1小倉4",
+    "circuit": "JRA",
+    "race_name": "八幡特別(1勝クラス)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/25",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "ノエル賞(1勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/19",
+    "venue": "6中京6",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/20",
+    "venue": "2福島5",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "うらかわオープン〔準(OP)(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町歩くスキー賞(C3)",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/09/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/08/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー5",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/06/27",
+    "venue": "3東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/10/10",
+    "venue": "4東京1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/13",
+    "venue": "4中山2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2022/10/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/09/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/09/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/08/18",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

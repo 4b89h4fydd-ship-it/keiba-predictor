@@ -1,0 +1,165 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016105712",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2020/09/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道えぞまつ特別1(A1)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "一般社団法人東京馬主(A1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ハスカップ特別(A1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "エピファネイア・プレ(A1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/07/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JAバンクよりぞう特(A1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ビオラ賞競走(A2)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京ダービー競走(重賞)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "東京湾C(重賞)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "全日本2歳優駿【国際(JpnI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "北海道2歳優駿(JpnIII)",
+    "finish": "1",
+    "prize": 2500.0
+   },
+   {
+    "date": "2018/10/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "サンライズカップ〔H(重賞)",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2018/09/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(OP)(2歳)",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2018/07/31",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ブリーダーズゴールド(重賞)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2018/06/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "栄冠賞〔H2〕(重賞)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定スーパーフ(2歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2018/04/18",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定スーパーフ(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2020/09/09",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "北海道2歳優駿",
+    "grade": "G3",
+    "prize": 2500.0,
+    "date": "2018/11/01",
+    "race_name": "北海道2歳優駿(JpnIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2018/11/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/07/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/05/02",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

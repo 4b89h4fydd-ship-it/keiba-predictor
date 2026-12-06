@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022100563",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/04/12",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "4",
+    "prize": 5.6
+   },
+   {
+    "date": "2026/03/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "4",
+    "prize": 5.2
+   },
+   {
+    "date": "2026/03/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2",
+    "finish": "4",
+    "prize": 5.2
+   },
+   {
+    "date": "2026/03/08",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "春の水沢競馬オープニ(C2)",
+    "finish": "4",
+    "prize": 5.2
+   },
+   {
+    "date": "2025/05/30",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳十",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/12/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/04/12",
+  "graded": [],
+  "win_races": []
+ }
+}

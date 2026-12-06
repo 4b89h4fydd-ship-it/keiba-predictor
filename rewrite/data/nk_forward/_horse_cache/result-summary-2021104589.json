@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2021104589",
- "as_of": "2026-12-05",
+ "as_of": "2026-12-07",
  "value": {
   "races": [
+   {
+    "date": "2026/12/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "KYUSHUDREA(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
    {
     "date": "2026/11/21",
     "venue": "佐賀",
@@ -336,7 +344,7 @@
   "jra_wins": 0,
   "nar_wins": 5,
   "ovs_wins": 0,
-  "last_date": "2026/11/21",
+  "last_date": "2026/12/05",
   "graded": [],
   "win_races": [
    {

@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022102272",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2025/12/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー10組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "なんてったってゾンビ(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "AIパッカル賞(C2)",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/10/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "KYUSHUDREA(C2)",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2025/09/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー19組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2025/07/20",
+    "venue": "2福島8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/13",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "4",
+    "prize": 93.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2025/12/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/09/28",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

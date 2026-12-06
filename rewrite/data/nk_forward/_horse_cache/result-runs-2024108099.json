@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024108099",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-03",
+   "track": "船橋",
+   "raceNumber": 2,
+   "raceId": "202643110302",
+   "title": "2歳四",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 77.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-30",
+   "track": "船橋",
+   "raceNumber": 1,
+   "raceId": "202643093001",
+   "title": "2歳四",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 78.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-28",
+   "track": "船橋",
+   "raceNumber": 3,
+   "raceId": "202643082803",
+   "title": "プルメリアデビュー(2歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 103.3,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012103328",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2015/05/23",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C1二組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/05/04",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C1二組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/25",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "猊鼻渓名勝指定50周(3歳C1)",
+    "finish": "3",
+    "prize": 1.9
+   },
+   {
+    "date": "2015/04/11",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳B2二組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/03/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C1一組",
+    "finish": "4",
+    "prize": 1.4
+   },
+   {
+    "date": "2015/01/04",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C1一組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C1一組",
+    "finish": "5",
+    "prize": 0.9
+   },
+   {
+    "date": "2014/12/20",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C1二組",
+    "finish": "4",
+    "prize": 2.2
+   },
+   {
+    "date": "2014/12/06",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C1二組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C1一組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/11/08",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳B2",
+    "finish": "5",
+    "prize": 1.0
+   },
+   {
+    "date": "2014/10/27",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳C2二組",
+    "finish": "1",
+    "prize": 28.0
+   },
+   {
+    "date": "2014/06/22",
+    "venue": "1函館4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "13",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2015/05/23",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/10/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

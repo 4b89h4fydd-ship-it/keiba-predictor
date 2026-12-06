@@ -1,0 +1,47 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100292",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/04/29",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "オリジナルクリアうち(C)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C23組",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2024/03/04",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "好きです笠松競馬(C)",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2023/09/03",
+    "venue": "3新潟8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/04/29",
+  "graded": [],
+  "win_races": []
+ }
+}

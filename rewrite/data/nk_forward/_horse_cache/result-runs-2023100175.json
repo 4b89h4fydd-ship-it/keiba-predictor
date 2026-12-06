@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100175",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-19",
+   "track": "園田",
+   "raceNumber": 12,
+   "raceId": "202650111912",
+   "title": "C2",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 116.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-22",
+   "track": "園田",
+   "raceNumber": 10,
+   "raceId": "202650102210",
+   "title": "C2二",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 116.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-24",
+   "track": "園田",
+   "raceNumber": 5,
+   "raceId": "202650092405",
+   "title": "神山7ハロンC2二",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-03",
+   "track": "園田",
+   "raceNumber": 2,
+   "raceId": "202650090302",
+   "title": "C3二",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 94.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

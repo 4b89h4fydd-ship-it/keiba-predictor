@@ -1,0 +1,43 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024108015",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-08-02",
+   "track": "船橋",
+   "raceNumber": 3,
+   "raceId": "202643080203",
+   "title": "リバーサイドアイドル(2歳)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 78.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-02",
+   "track": "船橋",
+   "raceNumber": 2,
+   "raceId": "202643070202",
+   "title": "2歳二",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 78.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-05",
+   "track": "船橋",
+   "raceNumber": 3,
+   "raceId": "202643060503",
+   "title": "ライラックデビュー(2歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 106.4,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

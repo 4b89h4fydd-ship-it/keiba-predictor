@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023102550",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-09",
+   "track": "名古屋",
+   "raceNumber": 12,
+   "raceId": "202648110912",
+   "title": "金シャチ最終戦(C)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 99.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-27",
+   "track": "名古屋",
+   "raceNumber": 6,
+   "raceId": "202648102706",
+   "title": "C20組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 99.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-15",
+   "track": "札幌",
+   "raceNumber": 4,
+   "raceId": "202601010704",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 2400,
+   "timeSeconds": 162.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-04",
+   "track": "福島",
+   "raceNumber": 3,
+   "raceId": "202603020303",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 109.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-11",
+   "track": "福島",
+   "raceNumber": 5,
+   "raceId": "202603010105",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 122.4,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

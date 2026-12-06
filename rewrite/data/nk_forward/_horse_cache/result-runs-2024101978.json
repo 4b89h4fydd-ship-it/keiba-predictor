@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024101978",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-02",
+   "track": "船橋",
+   "raceNumber": 2,
+   "raceId": "202643110202",
+   "title": "2歳二",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 76.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-29",
+   "track": "船橋",
+   "raceNumber": 5,
+   "raceId": "202643092905",
+   "title": "フューチュリティスプ(2歳)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 79.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-29",
+   "track": "船橋",
+   "raceNumber": 3,
+   "raceId": "202643062903",
+   "title": "ジャスパー賞(2歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 100.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-02",
+   "track": "船橋",
+   "raceNumber": 4,
+   "raceId": "202643060204",
+   "title": "スイカズラ特別(2歳)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 76.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-08",
+   "track": "船橋",
+   "raceNumber": 3,
+   "raceId": "202643050803",
+   "title": "スズランデビュー(2歳)",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 62.9,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

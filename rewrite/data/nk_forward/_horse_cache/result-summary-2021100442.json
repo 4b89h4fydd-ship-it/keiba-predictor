@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021100442",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/02/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "3",
+    "prize": 7.2
+   },
+   {
+    "date": "2024/01/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー8組",
+    "finish": "5",
+    "prize": 3.2
+   },
+   {
+    "date": "2024/01/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(2歳)",
+    "finish": "5",
+    "prize": 4.8
+   },
+   {
+    "date": "2023/12/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "今年のJBCは大井と(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/02/03",
+  "graded": [],
+  "win_races": []
+ }
+}

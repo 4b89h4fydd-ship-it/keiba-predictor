@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023105080",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-22",
+   "track": "水沢",
+   "raceNumber": 2,
+   "raceId": "202636112202",
+   "title": "C2十組",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 82.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-03",
+   "track": "京都",
+   "raceNumber": 1,
+   "raceId": "202608030401",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 86.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-05",
+   "track": "笠松",
+   "raceNumber": 8,
+   "raceId": "202647020508",
+   "title": "御嶽宿特別(3歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 91.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-18",
+   "track": "京都",
+   "raceNumber": 5,
+   "raceId": "202508030605",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1600,
+   "timeSeconds": 97.2,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

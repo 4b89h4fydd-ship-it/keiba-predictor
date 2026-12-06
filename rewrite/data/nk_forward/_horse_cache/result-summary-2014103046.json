@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014103046",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2017/03/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳B",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/07",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳B",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/18",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA交流鉢伏山特別",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート(一組)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート(一組)",
+    "finish": "4",
+    "prize": 20.0
+   },
+   {
+    "date": "2016/11/16",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2016/10/27",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫若駒賞(重賞)",
+    "finish": "5",
+    "prize": 21.0
+   },
+   {
+    "date": "2016/08/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "4",
+    "prize": 8.0
+   },
+   {
+    "date": "2016/08/03",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "3",
+    "prize": 22.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/03/07",
+  "graded": [],
+  "win_races": []
+ }
+}

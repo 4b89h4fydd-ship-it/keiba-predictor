@@ -1,0 +1,119 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102234",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2020/08/26",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C16組",
+    "finish": "2",
+    "prize": 5.6
+   },
+   {
+    "date": "2020/08/10",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C20組",
+    "finish": "2",
+    "prize": 5.6
+   },
+   {
+    "date": "2020/06/15",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C20組",
+    "finish": "4",
+    "prize": 1.7
+   },
+   {
+    "date": "2019/12/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C28組",
+    "finish": "4",
+    "prize": 1.4
+   },
+   {
+    "date": "2019/11/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "第6回賛導会杯(C)",
+    "finish": "4",
+    "prize": 1.4
+   },
+   {
+    "date": "2019/11/05",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C28組",
+    "finish": "4",
+    "prize": 1.4
+   },
+   {
+    "date": "2019/10/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "JBC浦和まであと1(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳16組",
+    "finish": "2",
+    "prize": 6.3
+   },
+   {
+    "date": "2019/09/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳15組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系3歳10組",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/20",
+    "venue": "3中京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/26",
+    "venue": "3京都12",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/23",
+    "venue": "2阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/08/26",
+  "graded": [],
+  "win_races": []
+ }
+}

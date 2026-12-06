@@ -1,0 +1,103 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011105495",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2014/11/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3",
+    "finish": "5",
+    "prize": 0.6
+   },
+   {
+    "date": "2014/11/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/09",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/05",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2三",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/02",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/29",
+    "venue": "3東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/15",
+    "venue": "3東京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "若鮎賞",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/13",
+    "venue": "1福島2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2014/11/19",
+  "graded": [],
+  "win_races": []
+ }
+}

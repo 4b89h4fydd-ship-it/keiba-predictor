@@ -1,0 +1,104 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018102858",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2021/08/29",
+    "venue": "2札幌6",
+    "circuit": "JRA",
+    "race_name": "苫小牧特別(2勝クラス)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/31",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "月岡温泉特別(2勝クラス)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/03",
+    "venue": "1福島1",
+    "circuit": "JRA",
+    "race_name": "松島特別(2勝クラス)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/05",
+    "venue": "3東京1",
+    "circuit": "JRA",
+    "race_name": "由比ヶ浜特別(2勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/09",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "橘S(L)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/11",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "桜花賞(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/14",
+    "venue": "1阪神10",
+    "circuit": "JRA",
+    "race_name": "フィリーズレビュー(GII)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/30",
+    "venue": "3新潟6",
+    "circuit": "JRA",
+    "race_name": "新潟2歳S(GIII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/08",
+    "venue": "2新潟5",
+    "circuit": "JRA",
+    "race_name": "ダリア賞(OP)",
+    "finish": "1",
+    "prize": 1623.1
+   },
+   {
+    "date": "2020/07/11",
+    "venue": "2福島3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 2,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/08/29",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/08/08",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/07/11",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

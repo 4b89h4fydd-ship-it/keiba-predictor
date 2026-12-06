@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017100704",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2020/04/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 210万",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 140万",
+    "finish": "2",
+    "prize": 88.0
+   },
+   {
+    "date": "2020/03/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 160万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 85万円",
+    "finish": "4",
+    "prize": 25.5
+   },
+   {
+    "date": "2020/02/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 30万円",
+    "finish": "2",
+    "prize": 68.0
+   },
+   {
+    "date": "2020/01/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "TCKオープニング賞(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 45万円",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/04/30",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020101611",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/12/31",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C2一組",
+    "finish": "5",
+    "prize": 2.5
+   },
+   {
+    "date": "2022/12/19",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C1二組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/06",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C2一組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/22",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳C2",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/08",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳C2",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/25",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳C2",
+    "finish": "5",
+    "prize": 2.5
+   },
+   {
+    "date": "2022/10/09",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "4",
+    "prize": 15.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/12/31",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100804",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2023/03/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー6組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "てげうめっちゃが!宮(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀競馬移転開設50(3歳)",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2023/01/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "さがけいば無料ネット(3歳)",
+    "finish": "2",
+    "prize": 11.8
+   },
+   {
+    "date": "2023/01/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "千両賞(3歳)",
+    "finish": "2",
+    "prize": 11.8
+   },
+   {
+    "date": "2022/12/17",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 64.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/03/24",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015105625",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2019/08/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "小野ファームミルクジ(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2019/07/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "駿逸賞(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2019/06/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "瞬足賞(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2019/05/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "稲光賞(C2)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2019/01/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "昇龍特別(C2)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "初風賞(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "射手座特別(B)",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2018/11/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "LVR名古屋ラウンド(B)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2018/10/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "キツツキ特別(3歳)",
+    "finish": "1",
+    "prize": 52.0
+   },
+   {
+    "date": "2018/10/18",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "肥後菊特別(3歳)",
+    "finish": "3",
+    "prize": 4.0
+   },
+   {
+    "date": "2018/10/03",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "竜神特別(3歳)",
+    "finish": "2",
+    "prize": 9.2
+   },
+   {
+    "date": "2018/09/20",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "仲秋特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "カルガモ特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/25",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "しゃくなげ特別(3歳)",
+    "finish": "2",
+    "prize": 9.2
+   },
+   {
+    "date": "2017/11/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "蠍座特別(OP)(2歳)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2017/10/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2017/10/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "3",
+    "prize": 7.5
+   },
+   {
+    "date": "2017/09/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ホクレンホームセンタ(2歳)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2017/08/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "2",
+    "prize": 16.0
+   },
+   {
+    "date": "2017/08/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "2",
+    "prize": 30.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 9,
+  "ovs_wins": 0,
+  "last_date": "2019/08/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/08/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/07/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/06/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/05/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/11/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/10/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/11/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/10/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/09/13",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

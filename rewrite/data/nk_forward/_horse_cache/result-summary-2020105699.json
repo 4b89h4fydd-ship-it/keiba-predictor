@@ -1,0 +1,224 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020105699",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/07/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道原田宿特選(C1)",
+    "finish": "4",
+    "prize": 6.6
+   },
+   {
+    "date": "2024/06/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道山家宿特選(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道内野宿特選(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道常盤橋特選(C1)",
+    "finish": "2",
+    "prize": 17.6
+   },
+   {
+    "date": "2024/03/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "うまかばい!福岡の乳(C1)",
+    "finish": "2",
+    "prize": 11.8
+   },
+   {
+    "date": "2024/03/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー3組",
+    "finish": "3",
+    "prize": 6.7
+   },
+   {
+    "date": "2024/01/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "七福神賞(C1)",
+    "finish": "2",
+    "prize": 11.8
+   },
+   {
+    "date": "2023/12/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー6組",
+    "finish": "1",
+    "prize": 37.0
+   },
+   {
+    "date": "2023/11/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "うまかつJC2nd第(C1)",
+    "finish": "1",
+    "prize": 37.0
+   },
+   {
+    "date": "2023/11/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "うまかつJC2nd第",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2023/10/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "さがけいば無料ネット(C2)",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2023/10/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ほとめきナイター賞(C2)",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2023/09/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(3歳)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/08/19",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/11",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/13",
+    "venue": "1新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/11",
+    "venue": "2中京1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/04",
+    "venue": "1小倉7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/14",
+    "venue": "1小倉1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/20",
+    "venue": "3福島6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/24",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/17",
+    "venue": "3小倉6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2022/07/02",
+    "venue": "3小倉1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 6,
+  "ovs_wins": 0,
+  "last_date": "2024/07/07",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/12/18",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/11/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/11/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/09/23",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

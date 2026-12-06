@@ -1,0 +1,332 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019105582",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2023/06/06",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C2二組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/24",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1四組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/10",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ブッシュローズ賞(C1)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/28",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/13",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "アイスランドポピー賞(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/02",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1五組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2022/12/18",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "C1六組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/12/05",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ポインセチア賞(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/11/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2四組",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2022/10/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2四組",
+    "finish": "2",
+    "prize": 10.5
+   },
+   {
+    "date": "2022/10/17",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2五組",
+    "finish": "5",
+    "prize": 1.5
+   },
+   {
+    "date": "2022/10/03",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "C2五組",
+    "finish": "4",
+    "prize": 3.0
+   },
+   {
+    "date": "2022/09/19",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳B2一組",
+    "finish": "4",
+    "prize": 6.0
+   },
+   {
+    "date": "2022/09/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳B2一組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/22",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳B2一組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/09",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳B2一組",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2022/07/24",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳B1",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2022/06/28",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "はまなす賞(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/13",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳B2一組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳B2一組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/16",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳B1二組",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2022/04/18",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳B1",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2022/04/05",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳B2一組",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2022/01/04",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳300万円以下",
+    "finish": "5",
+    "prize": 9.0
+   },
+   {
+    "date": "2021/11/04",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "5",
+    "prize": 4.2
+   },
+   {
+    "date": "2021/09/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町ふるさと納税大(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "3",
+    "prize": 21.0
+   },
+   {
+    "date": "2021/07/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2021/06/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2021/06/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "DOシニア65賞(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "3",
+    "prize": 21.0
+   },
+   {
+    "date": "2021/05/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "4",
+    "prize": 28.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2023/06/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/01/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/11/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/07/13",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

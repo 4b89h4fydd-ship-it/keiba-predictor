@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2017105077",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-07",
  "value": {
   "races": [
+   {
+    "date": "2026/12/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C3二",
+    "finish": "3",
+    "prize": 15.0
+   },
    {
     "date": "2026/11/13",
     "venue": "園田",
@@ -1024,7 +1032,7 @@
   "jra_wins": 0,
   "nar_wins": 5,
   "ovs_wins": 0,
-  "last_date": "2026/11/13",
+  "last_date": "2026/12/02",
   "graded": [],
   "win_races": [
    {

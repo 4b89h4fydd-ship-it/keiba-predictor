@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2024105459",
- "as_of": "2026-12-05",
+ "as_of": "2026-12-07",
  "value": {
   "races": [
+   {
+    "date": "2026/12/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "アルデバラン特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
    {
     "date": "2026/11/22",
     "venue": "佐賀",
@@ -88,7 +96,7 @@
   "jra_wins": 0,
   "nar_wins": 3,
   "ovs_wins": 0,
-  "last_date": "2026/11/22",
+  "last_date": "2026/12/05",
   "graded": [],
   "win_races": [
    {

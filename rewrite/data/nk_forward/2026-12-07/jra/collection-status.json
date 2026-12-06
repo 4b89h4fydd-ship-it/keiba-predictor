@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-07",
+ "circuit": "jra",
+ "collector": "netkeiba_direct_collect",
+ "authentication": {
+  "loginCookiePresentAtCollectionEnd": true,
+  "premiumDataAccess": "not-confirmed",
+  "premiumDataRaceIds": []
+ },
+ "materials": {
+  "race-entries": {
+   "races": 0,
+   "horses": 0
+  },
+  "speed": {
+   "races": 0,
+   "horses": 0
+  },
+  "newspaper": {
+   "races": 0,
+   "horses": 0
+  },
+  "pace": {
+   "races": 0,
+   "horses": 0
+  },
+  "course": {
+   "races": 0,
+   "horses": 0
+  },
+  "odds": {
+   "races": 0,
+   "horses": 0
+  },
+  "judgements": {
+   "races": 0,
+   "horses": 0
+  },
+  "comments": {
+   "races": 0,
+   "horses": 0
+  },
+  "analysis": {
+   "races": 0,
+   "horses": 0
+  },
+  "details": {
+   "races": 0,
+   "horses": 0,
+   "horsesWithRuns": 0,
+   "debutHorses": 0
+  },
+  "profiles": {
+   "horses": 0,
+   "horsesWithSireDam": 0
+  }
+ },
+ "failures": []
+}

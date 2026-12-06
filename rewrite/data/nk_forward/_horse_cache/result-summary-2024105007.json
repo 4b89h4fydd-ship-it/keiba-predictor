@@ -1,0 +1,111 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024105007",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "サザンクロス賞(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "つばめ賞(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新鋭特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "フューチュリティスプ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "のぞみ賞(2歳)",
+    "finish": "4",
+    "prize": 33.0
+   },
+   {
+    "date": "2026/08/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "3",
+    "prize": 65.0
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リバーサイドアイドル(2歳)",
+    "finish": "5",
+    "prize": 35.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ツワブキ特別(2歳)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2026/06/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スイカズラ特別(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スズランデビュー(2歳)",
+    "finish": "2",
+    "prize": 164.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/27",
+  "graded": [],
+  "win_races": []
+ }
+}

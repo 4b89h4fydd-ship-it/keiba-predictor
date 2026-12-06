@@ -1,0 +1,172 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104563",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/09",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ぎょしゃ座特別(B)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "くじら座特別(B)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/30",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "金風特別(A)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/02",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋CCヴェスタ賞(A)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "日暮特別(A)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "けやき杯(OP)(3歳)",
+    "finish": "2",
+    "prize": 77.0
+   },
+   {
+    "date": "2026/06/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "麦秋特別(A)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "東海優駿(重賞)",
+    "finish": "5",
+    "prize": 150.0
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "第65回駿蹄賞(重賞)",
+    "finish": "4",
+    "prize": 135.0
+   },
+   {
+    "date": "2026/04/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "春爛漫特別(3歳)",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2026/03/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3月22日はばんえい(3歳)",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2026/02/26",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "スプリングC(重賞)",
+    "finish": "2",
+    "prize": 315.0
+   },
+   {
+    "date": "2026/02/11",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "マカロン特別(3歳)",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2026/01/27",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳4組",
+    "finish": "1",
+    "prize": 58.0
+   },
+   {
+    "date": "2025/12/14",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/20",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/07",
+    "venue": "4中山2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/24",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/03/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

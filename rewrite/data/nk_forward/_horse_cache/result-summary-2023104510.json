@@ -1,0 +1,63 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104510",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/07/20",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "うまレター賞(3歳C2)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2三組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/22",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2五組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/11",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "3歳C2三組",
+    "finish": "3",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/04/28",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2二組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/13",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2一組",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/07/20",
+  "graded": [],
+  "win_races": []
+ }
+}

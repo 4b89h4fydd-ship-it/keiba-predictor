@@ -1,0 +1,44 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024100360",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "とき特別競走(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "1",
+    "prize": 260.0
+   },
+   {
+    "date": "2026/05/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "2",
+    "prize": 168.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/10/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

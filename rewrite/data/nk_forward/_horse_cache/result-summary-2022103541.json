@@ -1,0 +1,111 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022103541",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3四",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!新米魚沼でんべ(C3)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 二組下",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3五",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C3十",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2025/12/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳四 五",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "5",
+    "prize": 14.0
+   },
+   {
+    "date": "2025/07/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/05/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/03",
+  "graded": [],
+  "win_races": []
+ }
+}

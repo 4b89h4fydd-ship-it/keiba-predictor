@@ -1,0 +1,47 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105472",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2025/12/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳六",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(2歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "除",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/12/25",
+  "graded": [],
+  "win_races": []
+ }
+}

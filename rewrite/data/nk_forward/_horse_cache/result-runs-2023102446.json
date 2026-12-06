@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023102446",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-24",
+   "track": "名古屋",
+   "raceNumber": 1,
+   "raceId": "202648112401",
+   "title": "C級疾風戦",
+   "surface": "ダート",
+   "distance": 920,
+   "timeSeconds": 59.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-26",
+   "track": "大井",
+   "raceNumber": 1,
+   "raceId": "202644102601",
+   "title": "東京メトロポリタンウ(3歳)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 107.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-06",
+   "track": "大井",
+   "raceNumber": 1,
+   "raceId": "202644100601",
+   "title": "3歳五",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 76.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-14",
+   "track": "大井",
+   "raceNumber": 4,
+   "raceId": "202644091404",
+   "title": "3歳十 11",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 91.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-20",
+   "track": "大井",
+   "raceNumber": 5,
+   "raceId": "202644072005",
+   "title": "3歳11 12",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-29",
+   "track": "大井",
+   "raceNumber": 1,
+   "raceId": "202644062901",
+   "title": "3歳11 12",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 91.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024107108",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-03",
+   "track": "船橋",
+   "raceNumber": 1,
+   "raceId": "202643110301",
+   "title": "2歳五",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 78.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-28",
+   "track": "船橋",
+   "raceNumber": 4,
+   "raceId": "202643092804",
+   "title": "2歳三",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 78.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-25",
+   "track": "船橋",
+   "raceNumber": 2,
+   "raceId": "202643082502",
+   "title": "2歳四",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 78.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-05",
+   "track": "船橋",
+   "raceNumber": 3,
+   "raceId": "202643080503",
+   "title": "ハイビスカスデビュー(2歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 106.1,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

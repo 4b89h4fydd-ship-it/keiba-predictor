@@ -1,0 +1,136 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017102059",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2020/06/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!あんずを食べよ(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "あやめ賞(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "立ち呑みとーど亀戸店(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/30",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ルミエール賞(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若水特別(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "招福OP(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リバーサイドアイドル(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "雷鳥特別競走(2歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "シーサイドジュニア特(2歳)",
+    "finish": "5",
+    "prize": 27.0
+   },
+   {
+    "date": "2019/09/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "トーシンブリザード・(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳五",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2019/08/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クボタスピアーズカッ(2歳)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2019/08/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハイビスカスデビュー(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リアトリスデビュー(2歳)",
+    "finish": "除",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2020/06/16",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/09/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/08/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014105735",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2016/10/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/08/14",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー1組",
+    "finish": "5",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/20",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/09",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/25",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "4",
+    "prize": 8.0
+   },
+   {
+    "date": "2016/04/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "3",
+    "prize": 22.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/10/08",
+  "graded": [],
+  "win_races": []
+ }
+}

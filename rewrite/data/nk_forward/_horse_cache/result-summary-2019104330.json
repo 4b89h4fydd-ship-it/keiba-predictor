@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019104330",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2021/10/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ドーレくん賞(2歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "新冠町判官館森林公園(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高国際スキー場賞(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/10/12",
+  "graded": [],
+  "win_races": []
+ }
+}

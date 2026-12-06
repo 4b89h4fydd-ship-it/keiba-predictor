@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021102580",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2023/10/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "新風特別(2歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "はやて賞(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/30",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ルーキーズサマーカッ(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/15",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2023/07/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ドリームチャレンジ(2歳)",
+    "finish": "5",
+    "prize": 32.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2023/10/19",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/08/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

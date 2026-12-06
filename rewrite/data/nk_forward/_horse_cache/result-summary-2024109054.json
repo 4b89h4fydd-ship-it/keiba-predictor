@@ -1,0 +1,76 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024109054",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "来年も応援ホッカイド(2歳)",
+    "finish": "4",
+    "prize": 9.1
+   },
+   {
+    "date": "2026/10/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳3組",
+    "finish": "4",
+    "prize": 8.4
+   },
+   {
+    "date": "2026/10/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "日高町ふるさと納税大(2歳)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/09/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2026/08/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 3.5
+   },
+   {
+    "date": "2026/08/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "3",
+    "prize": 52.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

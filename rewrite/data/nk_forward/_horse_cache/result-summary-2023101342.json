@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023101342",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カモミール賞(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ダリア特別(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "灯籠賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "西瓜特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 303.",
+    "finish": "1",
+    "prize": 170.0
+   },
+   {
+    "date": "2026/06/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 214P",
+    "finish": "3",
+    "prize": 42.5
+   },
+   {
+    "date": "2026/05/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2026/04/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳九",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/03/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳 四組下",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リアトリスデビュー(2歳)",
+    "finish": "3",
+    "prize": 102.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/06/28",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

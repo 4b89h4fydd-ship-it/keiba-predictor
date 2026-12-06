@@ -1,0 +1,160 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022107124",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マイルグランプリ競走(重賞)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "日本テレビ盃(JpnII)",
+    "finish": "5",
+    "prize": 200.0
+   },
+   {
+    "date": "2026/08/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングサマーカ(重賞)",
+    "finish": "1",
+    "prize": 2100.0
+   },
+   {
+    "date": "2026/07/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングサマーチ(OP)(3歳)",
+    "finish": "1",
+    "prize": 800.0
+   },
+   {
+    "date": "2026/05/27",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "プラチナC(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "かしわ記念(JpnI)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "幸OP(OP)(A14歳)",
+    "finish": "1",
+    "prize": 600.0
+   },
+   {
+    "date": "2026/02/26",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "梅花賞(OP)(4上)",
+    "finish": "5",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/08/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングサマーカ(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "若潮スプリント(重賞)",
+    "finish": "1",
+    "prize": 1700.0
+   },
+   {
+    "date": "2024/10/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鎌倉記念【地方交流】(重賞)",
+    "finish": "1",
+    "prize": 1500.0
+   },
+   {
+    "date": "2024/09/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "若武者(重賞)",
+    "finish": "1",
+    "prize": 1200.0
+   },
+   {
+    "date": "2024/08/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "初陣(OP)(2歳)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2024/07/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 420.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 8,
+  "ovs_wins": 0,
+  "last_date": "2026/10/28",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/08/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/04/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/10/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/09/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/08/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/07/05",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

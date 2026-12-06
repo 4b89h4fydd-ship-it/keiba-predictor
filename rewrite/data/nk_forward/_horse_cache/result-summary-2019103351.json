@@ -1,0 +1,128 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019103351",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/07/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ヒラマサ賞(C3)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "トビウオ賞(C3)",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2024/06/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ハヤブサ賞(C3)",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2024/05/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3二",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スズメ賞(C3)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "迅雷賞(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "トウザヨリ賞(C3)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2023/06/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "トンビ賞(C3)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2023/05/31",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "浦和800ラウンド(C3)",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2023/05/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "オオタカ賞(C3)",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2023/04/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3六",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2022/05/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "未受賞・未出走(3歳)",
+    "finish": "2",
+    "prize": 56.0
+   },
+   {
+    "date": "2022/04/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ニューフェイス賞(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2024/07/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/07/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/06/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

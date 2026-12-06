@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020106695",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/08/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "acacia【アカシ(B2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/25",
+    "venue": "2東京11",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/30",
+    "venue": "3中山3",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/09",
+    "venue": "1中京1",
+    "circuit": "JRA",
+    "race_name": "4歳以上1勝クラス",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/23",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "ノエル賞(1勝クラス)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "頑張れ!愛実ちゃんお(B2)",
+    "finish": "1",
+    "prize": 44.0
+   },
+   {
+    "date": "2023/09/03",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "サラブレッド大賞典(重賞)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "地方競馬教養センター(3歳)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2023/08/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "無料ネット新聞うまか(3歳二走)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/07/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ルビー賞(3歳)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2023/06/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "無料ネット新聞うまか(3歳)",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2023/05/20",
+    "venue": "1新潟7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/26",
+    "venue": "2中京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/14",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2024/08/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/10/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/08/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/08/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/07/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/06/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

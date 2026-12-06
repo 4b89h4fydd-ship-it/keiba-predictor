@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023103344",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-24",
+   "track": "名古屋",
+   "raceNumber": 6,
+   "raceId": "202648112406",
+   "title": "C18組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 101.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-09",
+   "track": "名古屋",
+   "raceNumber": 3,
+   "raceId": "202648110903",
+   "title": "C27組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 101.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-13",
+   "track": "名古屋",
+   "raceNumber": 6,
+   "raceId": "202648101306",
+   "title": "アヤノバースデイ(C)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 98.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-29",
+   "track": "名古屋",
+   "raceNumber": 3,
+   "raceId": "202648092903",
+   "title": "3歳14組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 99.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-22",
+   "track": "中京",
+   "raceNumber": 12,
+   "raceId": "202607030112",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 69.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-08",
+   "track": "笠松",
+   "raceNumber": 9,
+   "raceId": "202647070809",
+   "title": "落合宿特別(3歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 93.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-10-25",
+   "track": "京都",
+   "raceNumber": 1,
+   "raceId": "202508030801",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 90.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-08-09",
+   "track": "中京",
+   "raceNumber": 4,
+   "raceId": "202507030504",
+   "title": "2歳新馬",
+   "surface": "芝",
+   "distance": 1400,
+   "timeSeconds": 83.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

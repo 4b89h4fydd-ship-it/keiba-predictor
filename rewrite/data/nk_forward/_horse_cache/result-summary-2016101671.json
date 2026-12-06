@@ -1,0 +1,111 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016101671",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2020/04/21",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C24組",
+    "finish": "3",
+    "prize": 5.4
+   },
+   {
+    "date": "2020/04/07",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C25組",
+    "finish": "2",
+    "prize": 9.6
+   },
+   {
+    "date": "2020/03/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "MITO3周年記念(C)",
+    "finish": "4",
+    "prize": 2.7
+   },
+   {
+    "date": "2020/02/24",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C26組",
+    "finish": "3",
+    "prize": 4.3
+   },
+   {
+    "date": "2019/07/15",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "祝二千枚☆まのつくも(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/31",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳9組",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2019/05/17",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳9組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/06",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳8組",
+    "finish": "2",
+    "prize": 9.5
+   },
+   {
+    "date": "2019/04/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳9組",
+    "finish": "3",
+    "prize": 5.4
+   },
+   {
+    "date": "2019/03/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "2",
+    "prize": 7.5
+   },
+   {
+    "date": "2019/01/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳5組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/10",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "2歳5組",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2020/04/21",
+  "graded": [],
+  "win_races": []
+ }
+}

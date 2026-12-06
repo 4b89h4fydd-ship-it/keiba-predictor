@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023102260",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/11",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "冬桜賞(C1)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2026/10/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "展覧会「富野由悠季の(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2026/04/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "鶯特別(3歳)",
+    "finish": "5",
+    "prize": 30.0
+   },
+   {
+    "date": "2026/04/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "牡羊座スプリント(3歳)",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2026/02/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ユングフラウ賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ガーネットフラワー賞(3歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/01/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "招福特別(3歳)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/12/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "パネトーネ賞(2歳)",
+    "finish": "1",
+    "prize": 220.0
+   },
+   {
+    "date": "2025/11/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "2",
+    "prize": 160.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2025/12/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024105773",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-04",
+   "track": "門別",
+   "raceNumber": 6,
+   "raceId": "202630110406",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 65.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-13",
+   "track": "門別",
+   "raceNumber": 3,
+   "raceId": "202630101303",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1100,
+   "timeSeconds": 71.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-29",
+   "track": "門別",
+   "raceNumber": 4,
+   "raceId": "202630092904",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1100,
+   "timeSeconds": 70.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-23",
+   "track": "門別",
+   "raceNumber": 1,
+   "raceId": "202630062301",
+   "title": "2歳未勝利",
+   "surface": "ダート",
+   "distance": 1000,
+   "timeSeconds": 64.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-03",
+   "track": "門別",
+   "raceNumber": 5,
+   "raceId": "202630060305",
+   "title": "JRA認定競走アタッ(2歳)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 79.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-21",
+   "track": "門別",
+   "raceNumber": 6,
+   "raceId": "202630052106",
+   "title": "JRA認定競走フレッ(2歳)",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 119.6,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

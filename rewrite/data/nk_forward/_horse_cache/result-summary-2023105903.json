@@ -1,0 +1,192 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105903",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ノベンバー特選(C1)",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2026/09/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "不来方賞(JpnII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/02",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "黒潮菊花賞[地方交流(重賞)",
+    "finish": "3",
+    "prize": 300.0
+   },
+   {
+    "date": "2026/05/31",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "九州優駿栄城賞(重賞)",
+    "finish": "4",
+    "prize": 300.0
+   },
+   {
+    "date": "2026/05/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀皐月賞(重賞)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀桜花特別(B)",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2026/03/22",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "ネクストスター西日本(重賞)",
+    "finish": "5",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/02/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "竜門峡特別(3歳)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/02/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "飛燕賞(重賞)",
+    "finish": "2",
+    "prize": 175.0
+   },
+   {
+    "date": "2026/01/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ウインタースター特別(3歳)",
+    "finish": "2",
+    "prize": 25.6
+   },
+   {
+    "date": "2025/12/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "アルデバラン特別(2歳)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/11/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/11/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "2",
+    "prize": 19.2
+   },
+   {
+    "date": "2025/10/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "道産牛乳飲んで健康に(2歳)",
+    "finish": "2",
+    "prize": 16.8
+   },
+   {
+    "date": "2025/09/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2025/09/10",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "2",
+    "prize": 14.0
+   },
+   {
+    "date": "2025/08/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "新ひだか町静内地酒・(2歳)",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2025/06/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走アタッ(2歳)",
+    "finish": "4",
+    "prize": 16.8
+   },
+   {
+    "date": "2025/05/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/04/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定競走フレッ(2歳)",
+    "finish": "除",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2026/11/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/02/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/09/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

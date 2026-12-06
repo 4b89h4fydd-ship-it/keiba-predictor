@@ -1,0 +1,68 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104498",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/09/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "くじら座特別競走(C1四)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "月見特別競走(C1四)",
+    "finish": "4",
+    "prize": 48.0
+   },
+   {
+    "date": "2026/07/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フォーチュネイトひま(C13歳)",
+    "finish": "1",
+    "prize": 280.0
+   },
+   {
+    "date": "2026/07/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳四 五六(3歳五)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2026/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳12 13",
+    "finish": "1",
+    "prize": 150.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/09/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/07/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

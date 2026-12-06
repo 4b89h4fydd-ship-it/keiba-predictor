@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020106735",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2023/08/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "けいごくん3歳お誕生",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2023/08/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "無料ネット新聞うまか(3歳)",
+    "finish": "4",
+    "prize": 4.8
+   },
+   {
+    "date": "2023/07/24",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "無料ネット新聞うまか(3歳)",
+    "finish": "3",
+    "prize": 6.4
+   },
+   {
+    "date": "2023/06/17",
+    "venue": "3阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/16",
+    "venue": "2阪神8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/08/21",
+  "graded": [],
+  "win_races": []
+ }
+}

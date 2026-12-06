@@ -1,0 +1,220 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016100328",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2021/03/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3九",
+    "finish": "3",
+    "prize": 20.0
+   },
+   {
+    "date": "2021/03/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3七 八九(C3八)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/02/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3九",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3十",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/12/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3二 三",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3五",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2020/03/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3五 六",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3五 六",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "本格ナポリピッツァコ(C3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アネモネ賞(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳三 四",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/09/11",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "乗馬で新しい夏に出逢(3歳)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2019/05/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "道の駅「みのりの郷東(3歳)",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2019/01/29",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳5",
+    "finish": "4",
+    "prize": 19.5
+   },
+   {
+    "date": "2019/01/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四 五",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カトレアデビュー(2歳)",
+    "finish": "3",
+    "prize": 67.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2021/03/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/09/28",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106902",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2023/08/25",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ファイナルアンサー賞(C3)",
+    "finish": "5",
+    "prize": 8.0
+   },
+   {
+    "date": "2023/07/26",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3五 六",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3七",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3三 四五(C3四)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3五 六",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/13",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ラファール賞(3歳)",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "リュフトヒエン賞(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳九 選抜馬ア",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳7",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ニューフェイス賞(3歳)",
+    "finish": "4",
+    "prize": 31.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/08/25",
+  "graded": [],
+  "win_races": []
+ }
+}

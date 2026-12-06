@@ -1,0 +1,452 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018103647",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/27",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ハヤテ特別(OP)",
+    "finish": "3",
+    "prize": 28.0
+   },
+   {
+    "date": "2026/09/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "スプリント特別(OP)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/06",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "B1",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/25",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ポーチュラカ賞(B1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/07",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ハヤテ特別(OP)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/09",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ハヤテ特別(OP)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/26",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "スプリント特別(OP)",
+    "finish": "2",
+    "prize": 63.0
+   },
+   {
+    "date": "2026/05/12",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "ハヤテ特別(OP)",
+    "finish": "3",
+    "prize": 28.0
+   },
+   {
+    "date": "2026/04/06",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "桜並木賞(B1)",
+    "finish": "1",
+    "prize": 90.0
+   },
+   {
+    "date": "2026/03/23",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "サクラコマチ賞(B1)",
+    "finish": "1",
+    "prize": 80.0
+   },
+   {
+    "date": "2026/03/09",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "夢・希望未来へ前進(B1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "スプリント特別(OP)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2025/12/02",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ハヤテ特別(OP)",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2025/11/16",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "絆C(重賞)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/01",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "霜月特別(A)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "セブンコンチネンツ創(A2)",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2025/07/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "月見草スプリント(A2B1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "千葉日報賞スプリント(OP)(4上)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/06/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ドレミダッシュ(A2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/11/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋記念(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/10/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カムイユカラスプリン(OP)(3上)",
+    "finish": "2",
+    "prize": 240.0
+   },
+   {
+    "date": "2024/09/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "サファイアスプリント(A2)",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2024/08/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "新涼スプリント(A2B1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナデシコスプリント(A2B1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "春告鳥スプリント(A2B1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋ケイバウマ娘コラ(OP)(4上)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ベストウィッシュスプ(A2B1)",
+    "finish": "3",
+    "prize": 100.0
+   },
+   {
+    "date": "2023/12/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "里神楽スプリント(A2B1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "新涼スプリント(A2B1)",
+    "finish": "4",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/07/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "文月スプリント(A2B1)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2023/06/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "千葉日報賞スプリント(OP)(4上)",
+    "finish": "5",
+    "prize": 80.0
+   },
+   {
+    "date": "2023/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "閃光スプリント(A2)",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2023/04/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ルクバースプリント(A2B1)",
+    "finish": "1",
+    "prize": 400.0
+   },
+   {
+    "date": "2023/03/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "雪柳スプリント(A2)",
+    "finish": "3",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "サファイアスプリント(A2B1)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2022/08/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "新涼スプリント(A2B1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "文月スプリント(A2B1)",
+    "finish": "2",
+    "prize": 160.0
+   },
+   {
+    "date": "2022/06/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "千葉日報賞スプリント(OP)(4上)",
+    "finish": "3",
+    "prize": 160.0
+   },
+   {
+    "date": "2022/05/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "閃光スプリント(A2)",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2022/04/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カシオペア座スプリン(A2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "雪柳スプリント(A2B1)",
+    "finish": "3",
+    "prize": 100.0
+   },
+   {
+    "date": "2022/02/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "春告鳥スプリント(A2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "若潮スプリント(重賞)",
+    "finish": "1",
+    "prize": 1200.0
+   },
+   {
+    "date": "2021/04/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クロッカススプリント(3歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2021/03/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "弥生スプリント(3歳)",
+    "finish": "5",
+    "prize": 35.0
+   },
+   {
+    "date": "2020/12/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナイキアディライト・(2歳)",
+    "finish": "1",
+    "prize": 350.0
+   },
+   {
+    "date": "2020/10/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "シーサイドアイドル特(2歳)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2020/09/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "マキバスナイパー・メ(2歳)",
+    "finish": "3",
+    "prize": 87.5
+   },
+   {
+    "date": "2020/09/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シャイニングトレジャ(2歳)",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2020/08/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハイビスカスデビュー(2歳)",
+    "finish": "1",
+    "prize": 270.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 9,
+  "ovs_wins": 0,
+  "last_date": "2026/10/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/04/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/07/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/04/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/05/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/04/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/12/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/08/06",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

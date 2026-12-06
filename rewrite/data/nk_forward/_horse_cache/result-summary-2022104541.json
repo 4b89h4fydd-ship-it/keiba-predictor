@@ -1,0 +1,184 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022104541",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カムイユカラスプリン(A2)",
+    "finish": "1",
+    "prize": 600.0
+   },
+   {
+    "date": "2026/09/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "サファイア賞(B1B2)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "獅子奮迅スプリント(B1B2)",
+    "finish": "2",
+    "prize": 132.0
+   },
+   {
+    "date": "2026/08/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "黒勾玉スプリント(B1B2)",
+    "finish": "2",
+    "prize": 132.0
+   },
+   {
+    "date": "2026/07/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "モクレンスプリント(B1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/02/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "みずがめ座スプリント(B2)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2026/01/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スノードロップスプリ(B2)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2025/12/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "冬三日月スプリント(B3)",
+    "finish": "4",
+    "prize": 40.5
+   },
+   {
+    "date": "2025/11/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ノーベンバースプリン(B3)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2025/10/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "渡り鳥スプリント(C1二)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2025/08/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "北総スプリント(C1二)",
+    "finish": "5",
+    "prize": 18.0
+   },
+   {
+    "date": "2025/07/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1四 五六 ウ(C1五)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2025/06/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2025/06/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/01/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "3",
+    "prize": 62.5
+   },
+   {
+    "date": "2024/12/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "2",
+    "prize": 96.0
+   },
+   {
+    "date": "2024/11/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カトレアデビュー(2歳)",
+    "finish": "2",
+    "prize": 164.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 8,
+  "ovs_wins": 0,
+  "last_date": "2026/11/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/09/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/02/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/07/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/06/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

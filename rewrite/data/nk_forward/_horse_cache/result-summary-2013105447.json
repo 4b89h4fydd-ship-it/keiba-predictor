@@ -1,0 +1,188 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105447",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2018/04/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "クォーツ賞(C1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スカパー!南関東地方(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "招福賞(C1)",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2017/09/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "やまなみ五湖「津久井(C1)",
+    "finish": "4",
+    "prize": 18.2
+   },
+   {
+    "date": "2017/07/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C1六 七",
+    "finish": "2",
+    "prize": 40.8
+   },
+   {
+    "date": "2017/05/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C1九 十",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2017/05/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "金目鯛賞(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "春風賞(C1)",
+    "finish": "4",
+    "prize": 19.5
+   },
+   {
+    "date": "2017/01/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "祝!!成人賞競馬デビ(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "烈風スプリント(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2016/10/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シャーク賞(C2)",
+    "finish": "2",
+    "prize": 33.0
+   },
+   {
+    "date": "2016/09/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "桔梗賞(3歳)",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2016/07/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "サンダーソニア賞(3歳)",
+    "finish": "4",
+    "prize": 15.6
+   },
+   {
+    "date": "2016/07/07",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "雷神賞(3歳)",
+    "finish": "2",
+    "prize": 36.0
+   },
+   {
+    "date": "2016/06/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ローズ賞(3歳)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "3",
+    "prize": 23.4
+   },
+   {
+    "date": "2015/11/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "シーサイドジュニア特(2歳)",
+    "finish": "5",
+    "prize": 20.0
+   },
+   {
+    "date": "2015/10/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2015/09/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アマリネデビュー(2歳)",
+    "finish": "4",
+    "prize": 24.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2018/04/09",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/05/29",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/11/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/10/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100300",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-24",
+   "track": "名古屋",
+   "raceNumber": 2,
+   "raceId": "202648112402",
+   "title": "C22組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 103.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-09",
+   "track": "名古屋",
+   "raceNumber": 6,
+   "raceId": "202648110906",
+   "title": "創太・智惠結婚記念(C)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 101.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-27",
+   "track": "名古屋",
+   "raceNumber": 4,
+   "raceId": "202648102704",
+   "title": "C22組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 103.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-13",
+   "track": "名古屋",
+   "raceNumber": 12,
+   "raceId": "202648101312",
+   "title": "金シャチ最終戦(C)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 100.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-14",
+   "track": "名古屋",
+   "raceNumber": 5,
+   "raceId": "202648091405",
+   "title": "3歳16組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 104.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-01",
+   "track": "新潟",
+   "raceNumber": 11,
+   "raceId": "202604020311",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 122.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-04-26",
+   "track": "福島",
+   "raceNumber": 2,
+   "raceId": "202603010602",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 71.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-28",
+   "track": "小倉",
+   "raceNumber": 2,
+   "raceId": "202610011102",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 1200,
+   "timeSeconds": 71.5,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

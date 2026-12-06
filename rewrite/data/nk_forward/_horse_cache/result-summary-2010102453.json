@@ -1,0 +1,220 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010102453",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2015/01/12",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/10/26",
+    "venue": "3福島4",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/06",
+    "venue": "2札幌5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/24",
+    "venue": "2札幌2",
+    "circuit": "JRA",
+    "race_name": "知床特別(500万下)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/12",
+    "venue": "2函館3",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/28",
+    "venue": "1函館5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/15",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "湯川特別(500万下)",
+    "finish": "3",
+    "prize": 255.0
+   },
+   {
+    "date": "2014/05/17",
+    "venue": "1新潟5",
+    "circuit": "JRA",
+    "race_name": "胎内川特別(500万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/27",
+    "venue": "1福島6",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/23",
+    "venue": "1小倉6",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/08",
+    "venue": "1小倉1",
+    "circuit": "JRA",
+    "race_name": "唐戸特別(500万下)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/13",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/11/17",
+    "venue": "3福島6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/11/03",
+    "venue": "3福島2",
+    "circuit": "JRA",
+    "race_name": "檜原湖特別(500万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/19",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "瓢湖特別(500万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/21",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "3",
+    "prize": 180.0
+   },
+   {
+    "date": "2013/07/13",
+    "venue": "2函館3",
+    "circuit": "JRA",
+    "race_name": "大森浜特別(500万下)",
+    "finish": "5",
+    "prize": 99.0
+   },
+   {
+    "date": "2013/06/29",
+    "venue": "1函館5",
+    "circuit": "JRA",
+    "race_name": "恵山特別(500万下)",
+    "finish": "3",
+    "prize": 254.2
+   },
+   {
+    "date": "2013/05/25",
+    "venue": "2東京11",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/06",
+    "venue": "1福島1",
+    "circuit": "JRA",
+    "race_name": "ひめさゆり賞(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/16",
+    "venue": "2中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2013/01/20",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/11/10",
+    "venue": "5東京3",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "18",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/10/27",
+    "venue": "4新潟5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/10/07",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "12",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2015/01/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2013/03/16",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106234",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/01/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "お年玉ドリームシリー(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー4組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー4組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/11",
+    "venue": "4中山1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/31",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "17",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/01/03",
+  "graded": [],
+  "win_races": []
+ }
+}

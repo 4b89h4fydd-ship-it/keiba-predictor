@@ -1,0 +1,103 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106788",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/04/12",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2二組",
+    "finish": "3",
+    "prize": 8.0
+   },
+   {
+    "date": "2022/03/29",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2二組",
+    "finish": "3",
+    "prize": 8.0
+   },
+   {
+    "date": "2022/03/15",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "3歳C2一組",
+    "finish": "5",
+    "prize": 2.0
+   },
+   {
+    "date": "2021/12/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C2二組",
+    "finish": "5",
+    "prize": 2.3
+   },
+   {
+    "date": "2021/12/21",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C2三組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/07",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳C2二組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "まるごと!エンタメ?(2歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/06",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2021日高ホースカ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/07",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳牝馬未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/26",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/04/12",
+  "graded": [],
+  "win_races": []
+ }
+}

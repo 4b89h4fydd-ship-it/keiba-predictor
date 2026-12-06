@@ -1,0 +1,172 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017100999",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2021/12/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京シンデレラマイル(重賞)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京シンデレラマイル(OP)(3上)",
+    "finish": "3",
+    "prize": 152.5
+   },
+   {
+    "date": "2021/05/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀ヴィーナスC(重賞)",
+    "finish": "5",
+    "prize": 35.0
+   },
+   {
+    "date": "2021/05/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "’21ネモフィラ賞競(OP)(4上)",
+    "finish": "3",
+    "prize": 143.0
+   },
+   {
+    "date": "2021/03/30",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "’21ティアラC(A2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "プリムラ賞競走(A2B1)",
+    "finish": "4",
+    "prize": 79.5
+   },
+   {
+    "date": "2020/06/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "関東オークス【指定交(JpnII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/05/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "のじぎく賞(重賞)",
+    "finish": "1",
+    "prize": 700.0
+   },
+   {
+    "date": "2020/04/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京プリンセス賞競走(重賞)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/25",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "桜花賞(重賞)",
+    "finish": "2",
+    "prize": 700.0
+   },
+   {
+    "date": "2020/02/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ユングフラウ賞(重賞)",
+    "finish": "5",
+    "prize": 60.0
+   },
+   {
+    "date": "2019/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京2歳優駿牝馬競走(重賞)",
+    "finish": "2",
+    "prize": 700.0
+   },
+   {
+    "date": "2019/11/07",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "ラブミーチャン記念(重賞)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2019/09/26",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "園田プリンセスC(重賞)",
+    "finish": "2",
+    "prize": 140.0
+   },
+   {
+    "date": "2019/08/29",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "リリーカップ〔H3〕(重賞)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/08/15",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "フルールカップ〔H3(重賞)",
+    "finish": "4",
+    "prize": 25.0
+   },
+   {
+    "date": "2019/07/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(OP)(2歳)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2019/06/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "1",
+    "prize": 150.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2021/12/30",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/05/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/11/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/06/13",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

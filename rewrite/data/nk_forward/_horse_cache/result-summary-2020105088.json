@@ -1,0 +1,156 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020105088",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/04/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハルシャギクスプリン(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2二 三",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/02/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬イ",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/15",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カストルスプリント(C2)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "地方競馬教養センター(C1五)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "サンダースライダー賞(C1五)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ニセアカシア特別(3歳)",
+    "finish": "5",
+    "prize": 21.0
+   },
+   {
+    "date": "2023/05/31",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイムチャレン(3歳)",
+    "finish": "1",
+    "prize": 140.0
+   },
+   {
+    "date": "2023/05/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四 五",
+    "finish": "3",
+    "prize": 45.0
+   },
+   {
+    "date": "2023/04/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2023/03/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/02/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳六",
+    "finish": "5",
+    "prize": 18.0
+   },
+   {
+    "date": "2023/01/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2022/12/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳八 未受賞",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2022/12/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳七",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ユーカリデビュー(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/04/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/05/31",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

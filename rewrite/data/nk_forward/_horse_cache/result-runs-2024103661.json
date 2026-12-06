@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024103661",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-27",
+   "track": "名古屋",
+   "raceNumber": 1,
+   "raceId": "202648112701",
+   "title": "2歳3組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 105.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-30",
+   "track": "名古屋",
+   "raceNumber": 8,
+   "raceId": "202648103008",
+   "title": "2歳2組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 107.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-21",
+   "track": "名古屋",
+   "raceNumber": 4,
+   "raceId": "202648082104",
+   "title": "2歳2組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": null,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-30",
+   "track": "名古屋",
+   "raceNumber": 3,
+   "raceId": "202648073003",
+   "title": "サンシャイン特別(2歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 106.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-03",
+   "track": "名古屋",
+   "raceNumber": 4,
+   "raceId": "202648070304",
+   "title": "ゴールデンデビュー名(2歳)",
+   "surface": "ダート",
+   "distance": 900,
+   "timeSeconds": 56.4,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

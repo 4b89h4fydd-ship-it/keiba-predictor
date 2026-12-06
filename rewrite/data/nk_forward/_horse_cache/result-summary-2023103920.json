@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023103920",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/25",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B4組",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/11/12",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "B9組",
+    "finish": "1",
+    "prize": 70.0
+   },
+   {
+    "date": "2026/10/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "C2組",
+    "finish": "1",
+    "prize": 57.0
+   },
+   {
+    "date": "2026/10/01",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "結秋特別(3歳)",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2026/09/16",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "名古屋チャレンジカッ(3歳)",
+    "finish": "4",
+    "prize": 22.5
+   },
+   {
+    "date": "2026/09/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "秋兆賞(3歳)",
+    "finish": "4",
+    "prize": 8.6
+   },
+   {
+    "date": "2026/08/19",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "ブラックベリー賞(3歳)",
+    "finish": "1",
+    "prize": 57.0
+   },
+   {
+    "date": "2026/07/29",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳3組",
+    "finish": "3",
+    "prize": 11.4
+   },
+   {
+    "date": "2026/07/14",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "1",
+    "prize": 57.0
+   },
+   {
+    "date": "2026/06/22",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "4",
+    "prize": 9.0
+   },
+   {
+    "date": "2026/06/03",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳7組",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2026/05/04",
+    "venue": "名古屋",
+    "circuit": "NAR",
+    "race_name": "3歳10組",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2026/02/07",
+    "venue": "2京都3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/01/24",
+    "venue": "1中山8",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2026/11/25",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/25",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/11/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/10/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/08/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/07/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023102116",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-22",
+   "track": "水沢",
+   "raceNumber": 4,
+   "raceId": "202636112204",
+   "title": "C2八組",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 87.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-15",
+   "track": "水沢",
+   "raceNumber": 5,
+   "raceId": "202636111505",
+   "title": "#異時空旅賞(C2)",
+   "surface": "ダート",
+   "distance": 1300,
+   "timeSeconds": 88.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-07",
+   "track": "大井",
+   "raceNumber": 2,
+   "raceId": "202644100702",
+   "title": "3歳三 四",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 79.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-09",
+   "track": "大井",
+   "raceNumber": 6,
+   "raceId": "202644030906",
+   "title": "3歳11 12",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-16",
+   "track": "大井",
+   "raceNumber": 4,
+   "raceId": "202644021604",
+   "title": "九品仏川賞(3歳)",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 92.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-26",
+   "track": "大井",
+   "raceNumber": 3,
+   "raceId": "202644012603",
+   "title": "3歳 新馬",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 78.1,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

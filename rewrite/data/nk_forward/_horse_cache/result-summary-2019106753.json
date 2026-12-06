@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019106753",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/02/23",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "3歳B",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/02",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "JRA交流鉢伏山特別",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/14",
+    "venue": "姫路",
+    "circuit": "NAR",
+    "race_name": "3歳B",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/23",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "園田プリンセスC(重賞)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "5",
+    "prize": 25.0
+   },
+   {
+    "date": "2021/08/19",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2021/08/05",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "4",
+    "prize": 15.0
+   },
+   {
+    "date": "2021/07/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "JRA認定アッパート",
+    "finish": "3",
+    "prize": 62.5
+   },
+   {
+    "date": "2021/06/30",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2歳初出走",
+    "finish": "4",
+    "prize": 34.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2022/02/23",
+  "graded": [],
+  "win_races": []
+ }
+}

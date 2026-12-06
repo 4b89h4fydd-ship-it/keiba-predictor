@@ -1,0 +1,100 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020103089",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/04/20",
+    "venue": "1福島5",
+    "circuit": "JRA",
+    "race_name": "福島牝馬S(GIII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/20",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "初富士S(3勝クラス)",
+    "finish": "1",
+    "prize": 1865.2
+   },
+   {
+    "date": "2023/12/24",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "サンタクロースS(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/15",
+    "venue": "2京都5",
+    "circuit": "JRA",
+    "race_name": "秋華賞(GI)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/09",
+    "venue": "4中山1",
+    "circuit": "JRA",
+    "race_name": "紫苑S(GII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/09",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "忘れな草賞(L)",
+    "finish": "1",
+    "prize": 2023.1
+   },
+   {
+    "date": "2023/02/11",
+    "venue": "1東京5",
+    "circuit": "JRA",
+    "race_name": "デイリー杯クイーンC(GIII)",
+    "finish": "5",
+    "prize": 370.0
+   },
+   {
+    "date": "2022/12/17",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 520.0
+   },
+   {
+    "date": "2022/06/26",
+    "venue": "3東京8",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2024/04/20",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/01/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/04/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/12/17",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

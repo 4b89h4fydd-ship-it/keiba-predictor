@@ -1,0 +1,52 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2007102657",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2011/01/15",
+    "venue": "1京都5",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/05/22",
+    "venue": "4京都1",
+    "circuit": "JRA",
+    "race_name": "3歳500万下",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2010/02/13",
+    "venue": "2京都5",
+    "circuit": "JRA",
+    "race_name": "寒桜賞(500万下)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2009/12/19",
+    "venue": "5阪神5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2011/01/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2009/12/19",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

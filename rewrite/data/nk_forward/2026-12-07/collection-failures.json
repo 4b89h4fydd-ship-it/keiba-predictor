@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-07",
+ "collector": "netkeiba_direct_collect",
+ "failures": [
+  {
+   "date": "2026-12-07",
+   "circuit": "nar",
+   "raceId": "202636120701",
+   "arvexqRaceId": "nar-2026-12-07-水沢-01",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 8番エニシ",
+   "source": "netkeiba_direct_collect"
+  }
+ ]
+}

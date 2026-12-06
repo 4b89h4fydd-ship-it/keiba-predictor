@@ -1,0 +1,193 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105336",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2019/03/09",
+    "venue": "2中山5",
+    "circuit": "JRA",
+    "race_name": "中山牝馬S(GIII)",
+    "finish": "3",
+    "prize": 907.1
+   },
+   {
+    "date": "2019/01/19",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "初富士S(1600万下)",
+    "finish": "2",
+    "prize": 739.0
+   },
+   {
+    "date": "2018/12/09",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "常総S(1600万下)",
+    "finish": "3",
+    "prize": 464.0
+   },
+   {
+    "date": "2018/11/17",
+    "venue": "5東京5",
+    "circuit": "JRA",
+    "race_name": "ユートピアS(1600万下)",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2018/10/20",
+    "venue": "4京都6",
+    "circuit": "JRA",
+    "race_name": "トルマリンS(1600万下)",
+    "finish": "3",
+    "prize": 462.8
+   },
+   {
+    "date": "2018/09/15",
+    "venue": "4中山3",
+    "circuit": "JRA",
+    "race_name": "レインボーS(1600万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/28",
+    "venue": "2新潟1",
+    "circuit": "JRA",
+    "race_name": "佐渡S(1600万下)",
+    "finish": "3",
+    "prize": 463.0
+   },
+   {
+    "date": "2018/04/07",
+    "venue": "3中山5",
+    "circuit": "JRA",
+    "race_name": "野島崎特別(1000万下)",
+    "finish": "1",
+    "prize": 1519.6
+   },
+   {
+    "date": "2018/03/17",
+    "venue": "2中京3",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "1",
+    "prize": 750.0
+   },
+   {
+    "date": "2017/11/25",
+    "venue": "5京都7",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/11/12",
+    "venue": "5京都4",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2017/10/15",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "粟島特別(500万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/04/30",
+    "venue": "3京都4",
+    "circuit": "JRA",
+    "race_name": "糺の森特別(1000万下)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/12/17",
+    "venue": "4中京5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "1",
+    "prize": 700.0
+   },
+   {
+    "date": "2016/11/26",
+    "venue": "5京都7",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "2",
+    "prize": 300.0
+   },
+   {
+    "date": "2016/10/29",
+    "venue": "3新潟5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "3",
+    "prize": 180.0
+   },
+   {
+    "date": "2016/08/14",
+    "venue": "2小倉6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 480.0
+   },
+   {
+    "date": "2016/07/23",
+    "venue": "3中京7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2016/04/30",
+    "venue": "3京都3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/03/09",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "中山牝馬S",
+    "grade": "G3",
+    "prize": 907.1,
+    "date": "2019/03/09",
+    "race_name": "中山牝馬S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2018/04/07",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2018/03/17",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/12/17",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2016/08/14",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

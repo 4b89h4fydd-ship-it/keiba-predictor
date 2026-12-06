@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022106008",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2025/04/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "毎月初めてのことをや(3歳)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/22",
+    "venue": "2中山7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/25",
+    "venue": "1中山8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/04/22",
+  "graded": [],
+  "win_races": []
+ }
+}

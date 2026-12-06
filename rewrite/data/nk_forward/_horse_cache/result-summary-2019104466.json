@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019104466",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/10/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ノエルルージュ賞(C2以下)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "あやちゃんプロデュー(C2)",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2022/09/11",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C28",
+    "finish": "3",
+    "prize": 5.6
+   },
+   {
+    "date": "2022/08/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 2",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2022/07/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "徳光海岸特別(3歳)",
+    "finish": "4",
+    "prize": 4.3
+   },
+   {
+    "date": "2022/07/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "ニワゼキショウ特別(3歳)",
+    "finish": "4",
+    "prize": 4.3
+   },
+   {
+    "date": "2022/06/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 5",
+    "finish": "1",
+    "prize": 35.0
+   },
+   {
+    "date": "2022/04/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "能登禄剛崎賞(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/13",
+    "venue": "1東京6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/04",
+    "venue": "5中山1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/21",
+    "venue": "2福島6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2022/10/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/06/19",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

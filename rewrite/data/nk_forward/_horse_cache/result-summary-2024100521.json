@@ -1,0 +1,53 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024100521",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/14",
+    "venue": "5京都3",
+    "circuit": "JRA",
+    "race_name": "デイリー杯2歳S(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/23",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "新潟2歳S(GIII)",
+    "finish": "3",
+    "prize": 855.0
+   },
+   {
+    "date": "2026/06/21",
+    "venue": "3阪神6",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 780.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/11/14",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "新潟2歳S",
+    "grade": "G3",
+    "prize": 855.0,
+    "date": "2026/08/23",
+    "race_name": "新潟2歳S(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/06/21",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013105822",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2018/02/17",
+    "venue": "1東京7",
+    "circuit": "JRA",
+    "race_name": "4歳以上500万下",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/12/02",
+    "venue": "4中京1",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/21",
+    "venue": "3新潟3",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/07/14",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系B8・C3組(BC)",
+    "finish": "1",
+    "prize": 19.0
+   },
+   {
+    "date": "2017/06/30",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C5組",
+    "finish": "3",
+    "prize": 1.8
+   },
+   {
+    "date": "2017/06/16",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "付知峡特別(C)",
+    "finish": "3",
+    "prize": 2.4
+   },
+   {
+    "date": "2017/05/11",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "日本ライン賞(C)",
+    "finish": "1",
+    "prize": 18.0
+   },
+   {
+    "date": "2017/04/27",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "サラ系C10組",
+    "finish": "2",
+    "prize": 4.2
+   },
+   {
+    "date": "2016/12/31",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "年末特別(C)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/23",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "善隆&結衣ウェディン(C)",
+    "finish": "1",
+    "prize": 16.0
+   },
+   {
+    "date": "2016/09/18",
+    "venue": "4阪神4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 110.0
+   },
+   {
+    "date": "2016/08/06",
+    "venue": "1札幌3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/16",
+    "venue": "3中京5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/25",
+    "venue": "3阪神7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 190.0
+   },
+   {
+    "date": "2016/06/04",
+    "venue": "3阪神1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 120.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2018/02/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2017/07/14",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/05/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/11/23",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

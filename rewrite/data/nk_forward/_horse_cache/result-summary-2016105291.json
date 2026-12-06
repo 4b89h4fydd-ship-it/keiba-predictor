@@ -1,0 +1,95 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016105291",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2019/11/05",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "姫林檎特別(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/23",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "静内産米「万馬券」特(C3)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/10/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "様似町幌満峡特別(C3)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/22",
+    "venue": "1函館3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/16",
+    "venue": "1函館2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/19",
+    "venue": "1新潟8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/16",
+    "venue": "1小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/12",
+    "venue": "1中山3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2018/12/15",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2018/11/17",
+    "venue": "3福島5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/11/05",
+  "graded": [],
+  "win_races": []
+ }
+}

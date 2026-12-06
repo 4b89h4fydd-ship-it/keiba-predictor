@@ -1,0 +1,436 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2009105438",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2015/03/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "未来賞(C2)",
+    "finish": "3",
+    "prize": 21.6
+   },
+   {
+    "date": "2015/02/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2015/01/07",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "3",
+    "prize": 17.0
+   },
+   {
+    "date": "2014/12/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ポインセチア賞",
+    "finish": "4",
+    "prize": 15.6
+   },
+   {
+    "date": "2014/12/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2014/11/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2014/10/10",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2014/09/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "お疲れ様でした青沼さ",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "C2六",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/08/22",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "沢山真結子ちゃん生誕",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/07/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2十 11",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/06/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2七 八九",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/05/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "5",
+    "prize": 10.0
+   },
+   {
+    "date": "2014/03/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2四 五六",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/04",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2六 七八",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2014/01/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2七 八",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1九 十",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2013/12/19",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ハッピーエンド特別",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/11/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1九",
+    "finish": "4",
+    "prize": 15.6
+   },
+   {
+    "date": "2013/11/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "都電とバラの街あらか",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1七 八九",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1七 八",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1六 七",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/06/03",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ほうき星特別競走",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/05/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/04/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ニュー・トゥインクル",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2013/02/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/12",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "特選",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/01/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジャニュアリー賞競走",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "忘年特別競走",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/12/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "烈風スプリント",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "トゥインクル・ジャッ",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/07/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "はくちょう座特別競走",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/06/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "100万人のウイニン",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/05/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "優駿スプリントトライ(OP)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/04/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "マーガレット特別競走",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2012/03/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインファイター特別",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2012/02/21",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインドリーム特別",
+    "finish": "2",
+    "prize": 60.0
+   },
+   {
+    "date": "2012/01/31",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ツインエース特別",
+    "finish": "4",
+    "prize": 26.0
+   },
+   {
+    "date": "2012/01/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フォーチュネイト寒椿",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2011/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "2",
+    "prize": 56.0
+   },
+   {
+    "date": "2011/11/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "1",
+    "prize": 160.0
+   },
+   {
+    "date": "2011/08/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "3",
+    "prize": 50.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2015/03/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/12/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/11/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/10/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2012/03/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2011/11/29",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

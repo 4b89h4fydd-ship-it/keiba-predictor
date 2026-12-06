@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018105459",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2021/10/12",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "赤黒の勇者賞(C4)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/09/28",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JAにいかっぷピーマ(C4)",
+    "finish": "2",
+    "prize": 8.4
+   },
+   {
+    "date": "2021/09/14",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー3",
+    "finish": "5",
+    "prize": 2.1
+   },
+   {
+    "date": "2021/09/01",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー4",
+    "finish": "2",
+    "prize": 8.4
+   },
+   {
+    "date": "2021/08/17",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "3歳以上C4ー5",
+    "finish": "2",
+    "prize": 8.4
+   },
+   {
+    "date": "2021/07/03",
+    "venue": "1函館1",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/01",
+    "venue": "2東京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/30",
+    "venue": "1東京1",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "15",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2021/10/12",
+  "graded": [],
+  "win_races": []
+ }
+}

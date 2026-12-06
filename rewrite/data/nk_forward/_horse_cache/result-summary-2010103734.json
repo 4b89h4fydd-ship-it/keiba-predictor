@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010103734",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2013/11/10",
+    "venue": "3福島4",
+    "circuit": "JRA",
+    "race_name": "三春駒特別(500万下)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/05",
+    "venue": "3新潟1",
+    "circuit": "JRA",
+    "race_name": "菅名岳特別(500万下)",
+    "finish": "2",
+    "prize": 363.0
+   },
+   {
+    "date": "2013/09/17",
+    "venue": "4阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳以上500万下",
+    "finish": "4",
+    "prize": 110.0
+   },
+   {
+    "date": "2013/07/20",
+    "venue": "3中京7",
+    "circuit": "JRA",
+    "race_name": "渥美特別(500万下)",
+    "finish": "5",
+    "prize": 99.0
+   },
+   {
+    "date": "2013/07/06",
+    "venue": "3中京3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "1",
+    "prize": 460.0
+   },
+   {
+    "date": "2013/06/08",
+    "venue": "3阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 180.0
+   },
+   {
+    "date": "2013/05/25",
+    "venue": "3京都11",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 200.0
+   },
+   {
+    "date": "2013/05/12",
+    "venue": "3京都8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "3",
+    "prize": 130.0
+   },
+   {
+    "date": "2013/04/27",
+    "venue": "3京都3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/02",
+    "venue": "1阪神3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/02/17",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2013/11/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2013/07/06",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

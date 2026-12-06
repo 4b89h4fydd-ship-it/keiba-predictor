@@ -1,0 +1,125 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012100772",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2015/08/09",
+    "venue": "2新潟4",
+    "circuit": "JRA",
+    "race_name": "レパードS(GIII)",
+    "finish": "1",
+    "prize": 4052.5
+   },
+   {
+    "date": "2015/07/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジャパンダートダービ(JpnI)",
+    "finish": "2",
+    "prize": 1575.0
+   },
+   {
+    "date": "2015/05/06",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "兵庫チャンピオンシッ(JpnII)",
+    "finish": "1",
+    "prize": 2800.0
+   },
+   {
+    "date": "2015/04/05",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "伏竜S(OP)",
+    "finish": "1",
+    "prize": 1829.4
+   },
+   {
+    "date": "2015/02/22",
+    "venue": "1東京8",
+    "circuit": "JRA",
+    "race_name": "ヒヤシンスS(OP)",
+    "finish": "3",
+    "prize": 455.3
+   },
+   {
+    "date": "2014/12/20",
+    "venue": "5阪神5",
+    "circuit": "JRA",
+    "race_name": "樅の木賞(500万下)",
+    "finish": "1",
+    "prize": 1000.3
+   },
+   {
+    "date": "2014/11/16",
+    "venue": "5京都4",
+    "circuit": "JRA",
+    "race_name": "黄菊賞(500万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/27",
+    "venue": "4阪神5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 4,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2015/08/09",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "レパードS",
+    "grade": "G3",
+    "prize": 4052.5,
+    "date": "2015/08/09",
+    "race_name": "レパードS(GIII)"
+   },
+   {
+    "finish": 2,
+    "name": "ジャパンダートダービ",
+    "grade": "G1",
+    "prize": 1575.0,
+    "date": "2015/07/08",
+    "race_name": "ジャパンダートダービ(JpnI)"
+   },
+   {
+    "finish": 1,
+    "name": "兵庫チャンピオンシッ",
+    "grade": "G2",
+    "prize": 2800.0,
+    "date": "2015/05/06",
+    "race_name": "兵庫チャンピオンシッ(JpnII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2015/08/09",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2015/05/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/04/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2014/12/20",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2014/09/27",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

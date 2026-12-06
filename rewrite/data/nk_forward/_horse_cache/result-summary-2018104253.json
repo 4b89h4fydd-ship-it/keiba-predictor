@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018104253",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2023/03/18",
+    "venue": "2中京3",
+    "circuit": "JRA",
+    "race_name": "弥富特別(2勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/21",
+    "venue": "1小倉3",
+    "circuit": "JRA",
+    "race_name": "小倉城特別(2勝クラス)",
+    "finish": "3",
+    "prize": 395.2
+   },
+   {
+    "date": "2022/11/12",
+    "venue": "3福島3",
+    "circuit": "JRA",
+    "race_name": "3歳以上1勝クラス",
+    "finish": "1",
+    "prize": 770.0
+   },
+   {
+    "date": "2022/09/18",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー8",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/20",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー10",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2022/03/23",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "C3ー9",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2022/03/08",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "祝レオス超爆誕日特別(C3)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2021/07/11",
+    "venue": "3小倉4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2023/03/18",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/11/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2022/08/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/03/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/03/08",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2024101592",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-10-13",
+   "track": "川崎",
+   "raceNumber": 1,
+   "raceId": "202645101301",
+   "title": "はやて賞(2歳)",
+   "surface": "ダート",
+   "distance": 900,
+   "timeSeconds": 57.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-09-07",
+   "track": "川崎",
+   "raceNumber": 3,
+   "raceId": "202645090703",
+   "title": "のぞみ賞(2歳)",
+   "surface": "ダート",
+   "distance": 900,
+   "timeSeconds": 56.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-24",
+   "track": "船橋",
+   "raceNumber": 1,
+   "raceId": "202643082401",
+   "title": "2歳三",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 77.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-02",
+   "track": "船橋",
+   "raceNumber": 2,
+   "raceId": "202643080202",
+   "title": "2歳二",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 78.3,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-04",
+   "track": "船橋",
+   "raceNumber": 4,
+   "raceId": "202643070404",
+   "title": "リアトリスデビュー(2歳)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 77.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

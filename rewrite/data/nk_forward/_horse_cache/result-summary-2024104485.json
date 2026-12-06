@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024104485",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "パッカルくんのおとし(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/11/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "JRA認定カペラ賞(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "パッカルくんのおとし(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー4組",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2026/09/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー3組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "地方競馬教養センター(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "3",
+    "prize": 12.0
+   },
+   {
+    "date": "2026/07/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2026/06/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2026/06/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー1組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "スーパーホープフルデ(2歳)",
+    "finish": "5",
+    "prize": 26.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/21",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

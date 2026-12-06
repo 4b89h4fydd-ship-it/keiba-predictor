@@ -1,0 +1,208 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019101512",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/04/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "北極星特別競走(C1C2)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2024/03/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "おおぐま座特別競走(C1C2)",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2024/02/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2024/01/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2五 六七(C2六)",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2023/11/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ゼラニウム特別(B4)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2023/01/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1五 六",
+    "finish": "2",
+    "prize": 39.0
+   },
+   {
+    "date": "2022/12/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "人生は、予想以上だ。(C1八)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2022/12/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1九 十",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2022/10/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ハマギク特別(B4)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2022/09/08",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ペンタス特別(C2)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2022/07/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "カスミソウ特別(C2)",
+    "finish": "4",
+    "prize": 6.3
+   },
+   {
+    "date": "2022/07/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "ヤマユリ特別(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/06/22",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "エゴノキ特別(C3)",
+    "finish": "1",
+    "prize": 45.0
+   },
+   {
+    "date": "2021/11/02",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ウィナーズ(OP)(2歳)",
+    "finish": "2",
+    "prize": 61.6
+   },
+   {
+    "date": "2021/10/19",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "トルマリン特別(OP)(2歳)",
+    "finish": "3",
+    "prize": 21.0
+   },
+   {
+    "date": "2021/08/11",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2021/07/27",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "4",
+    "prize": 14.0
+   },
+   {
+    "date": "2021/07/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定アタックチ(2歳)",
+    "finish": "4",
+    "prize": 14.0
+   },
+   {
+    "date": "2021/06/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2021/06/16",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "5",
+    "prize": 14.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 8,
+  "ovs_wins": 0,
+  "last_date": "2024/04/11",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2024/04/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/03/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/11/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/10/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/09/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/06/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/08/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/06/30",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

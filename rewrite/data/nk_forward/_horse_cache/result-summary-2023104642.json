@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023104642",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "清風明月特別(B3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ペルセウス2200(B2B3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スパイラルカーブ賞(B3)",
+    "finish": "4",
+    "prize": 40.5
+   },
+   {
+    "date": "2026/07/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "サマーライジングオー(OP)(3歳)",
+    "finish": "2",
+    "prize": 240.0
+   },
+   {
+    "date": "2026/06/22",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "藤右衛門川特別(3歳)",
+    "finish": "3",
+    "prize": 62.5
+   },
+   {
+    "date": "2026/05/28",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "初夏特別(3歳)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "たんぽぽ特別(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ランチタイム(3歳)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2026/03/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳 29P",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2025/11/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ユーカリデビュー(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/10/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/04/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/12/11",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

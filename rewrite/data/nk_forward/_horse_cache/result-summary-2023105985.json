@@ -1,0 +1,84 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105985",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハートビートC(OP)(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/10/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "秋桜特別(C1)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ナティブーツ特別(3歳C1)",
+    "finish": "2",
+    "prize": 100.0
+   },
+   {
+    "date": "2026/07/28",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "芙蓉賞(OP)(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二",
+    "finish": "1",
+    "prize": 200.0
+   },
+   {
+    "date": "2026/06/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "2",
+    "prize": 80.0
+   },
+   {
+    "date": "2025/05/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "スズランデビュー(2歳)",
+    "finish": "1",
+    "prize": 410.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/11/03",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/06/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/05/09",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

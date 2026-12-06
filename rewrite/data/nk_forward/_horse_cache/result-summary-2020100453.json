@@ -1,0 +1,79 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2020100453",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2023/09/16",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "無料ネット新聞うまか(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/09/05",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 11",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2023/08/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 9",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "無料ネット新聞うまか(3歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/01",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 4",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/17",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 3",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/04/02",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "祝!宗織☆小学校卒業(3歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "2歳新馬",
+    "finish": "3",
+    "prize": 25.6
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2023/09/16",
+  "graded": [],
+  "win_races": []
+ }
+}

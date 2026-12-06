@@ -1,0 +1,112 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2011103705",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2015/03/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3 選抜馬",
+    "finish": "4",
+    "prize": 10.8
+   },
+   {
+    "date": "2015/02/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3五 六",
+    "finish": "4",
+    "prize": 9.6
+   },
+   {
+    "date": "2015/01/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "寿美家ハンバーグカレ",
+    "finish": "2",
+    "prize": 24.0
+   },
+   {
+    "date": "2014/12/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五 六",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2014/09/11",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2014/08/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "3",
+    "prize": 2.3
+   },
+   {
+    "date": "2014/08/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2四",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2014/06/29",
+    "venue": "3東京8",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/06",
+    "venue": "3中山4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/18",
+    "venue": "1中山6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/12/14",
+    "venue": "5中山5",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "7",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2015/03/12",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2014/09/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2014/08/01",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017102005",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2020/02/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "雲取賞競走(重賞)",
+    "finish": "5",
+    "prize": 60.0
+   },
+   {
+    "date": "2019/12/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "全日本2歳優駿【国際(JpnI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/11/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ハイセイコー記念競走(重賞)",
+    "finish": "1",
+    "prize": 1800.0
+   },
+   {
+    "date": "2019/10/24",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ニュージェネレーショ(2歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2019/09/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "’19ゴールドジュニ(OP)(2歳)",
+    "finish": "4",
+    "prize": 84.5
+   },
+   {
+    "date": "2019/08/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "はやぶさ特別競走(2歳)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2019/07/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リアトリスデビュー(2歳)",
+    "finish": "1",
+    "prize": 270.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2020/02/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/11/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/10/24",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/08/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/07/17",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

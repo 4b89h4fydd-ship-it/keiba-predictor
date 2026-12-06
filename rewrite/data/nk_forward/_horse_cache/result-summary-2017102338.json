@@ -1,0 +1,184 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017102338",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2021/06/10",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "3",
+    "prize": 15.0
+   },
+   {
+    "date": "2020/10/14",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "2020JBCまであ(C1)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/24",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "5",
+    "prize": 5.2
+   },
+   {
+    "date": "2020/09/02",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C1",
+    "finish": "1",
+    "prize": 65.0
+   },
+   {
+    "date": "2020/08/13",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2020/07/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2二",
+    "finish": "3",
+    "prize": 7.0
+   },
+   {
+    "date": "2020/07/01",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "C2一",
+    "finish": "4",
+    "prize": 5.0
+   },
+   {
+    "date": "2020/06/12",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1一",
+    "finish": "2",
+    "prize": 16.8
+   },
+   {
+    "date": "2020/05/22",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "さくらんぼ賞3歳C1",
+    "finish": "2",
+    "prize": 16.8
+   },
+   {
+    "date": "2020/03/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若草特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/18",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若盛特別(3歳)",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/01/14",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "若水特別(3歳)",
+    "finish": "4",
+    "prize": 37.5
+   },
+   {
+    "date": "2019/12/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京2歳優駿牝馬競走(重賞)",
+    "finish": "15",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/12/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ターコイズ特別(2歳)",
+    "finish": "2",
+    "prize": 87.5
+   },
+   {
+    "date": "2019/11/04",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "佐賀競馬特別(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2019/09/24",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "2歳OP(OP)",
+    "finish": "4",
+    "prize": 7.0
+   },
+   {
+    "date": "2019/08/13",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定ターフチャ(OP)(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/07/30",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "安平町道の駅OP(OP)(2歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/05/21",
+    "venue": "門別",
+    "circuit": "NAR",
+    "race_name": "JRA認定フレッシュ(2歳)",
+    "finish": "1",
+    "prize": 150.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 4,
+  "ovs_wins": 0,
+  "last_date": "2021/06/10",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2020/09/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2020/08/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/11/04",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/05/21",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

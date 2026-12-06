@@ -1,0 +1,52 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024107049",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "平和賞(重賞)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/09/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋デビュー馬未勝利(2歳)",
+    "finish": "1",
+    "prize": 260.0
+   },
+   {
+    "date": "2026/06/29",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ジャスパー賞(2歳)",
+    "finish": "3",
+    "prize": 62.5
+   },
+   {
+    "date": "2026/06/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ライラックデビュー(2歳)",
+    "finish": "2",
+    "prize": 164.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2026/11/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/09/28",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

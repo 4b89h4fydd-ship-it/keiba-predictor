@@ -1,0 +1,332 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021107236",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "トパーズダッシュ(C1)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2026/10/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "秋風特別(C1)",
+    "finish": "2",
+    "prize": 72.0
+   },
+   {
+    "date": "2026/07/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "夕凪特別(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/07/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ジュライダッシュ(B3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/23",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "稲荷山特別(B2B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/06/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!グリーングラス(B3)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/05/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "琥珀ダッシュ(C1)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2026/03/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "AIパッカル賞",
+    "finish": "2",
+    "prize": 28.8
+   },
+   {
+    "date": "2026/03/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "すみれ賞(B)",
+    "finish": "3",
+    "prize": 18.0
+   },
+   {
+    "date": "2026/02/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ネモフィラ賞",
+    "finish": "2",
+    "prize": 28.8
+   },
+   {
+    "date": "2026/02/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ミモザ特別(B)",
+    "finish": "2",
+    "prize": 25.6
+   },
+   {
+    "date": "2026/01/25",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "サイネリア特別(B)",
+    "finish": "5",
+    "prize": 6.4
+   },
+   {
+    "date": "2026/01/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "門松賞(B)",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2025/11/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ローズ賞(B)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "サフラン特別(B)",
+    "finish": "2",
+    "prize": 25.6
+   },
+   {
+    "date": "2025/05/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "カーネーション賞(B)",
+    "finish": "2",
+    "prize": 32.0
+   },
+   {
+    "date": "2025/05/11",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "AIパッカル賞(B)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2025/04/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "KYUSHUDREA(B)",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2025/04/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道常盤橋特選(C1)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2025/03/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "長崎街道大村宿特選(C1)",
+    "finish": "2",
+    "prize": 17.6
+   },
+   {
+    "date": "2025/03/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C1ー4組",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2025/02/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "小草生月賞(C1)",
+    "finish": "2",
+    "prize": 13.4
+   },
+   {
+    "date": "2025/02/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "太田彩夏さん来場記念(C1)",
+    "finish": "1",
+    "prize": 42.0
+   },
+   {
+    "date": "2025/01/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "SAGAリベンジャー(C1)",
+    "finish": "3",
+    "prize": 7.6
+   },
+   {
+    "date": "2025/01/12",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "王春賞(C1)",
+    "finish": "3",
+    "prize": 7.6
+   },
+   {
+    "date": "2024/12/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー3組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/12/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー5組",
+    "finish": "2",
+    "prize": 12.8
+   },
+   {
+    "date": "2024/11/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー11組",
+    "finish": "1",
+    "prize": 40.0
+   },
+   {
+    "date": "2024/10/13",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "筒井部長VS戻鰹特別(C3)",
+    "finish": "2",
+    "prize": 21.0
+   },
+   {
+    "date": "2024/09/28",
+    "venue": "高知",
+    "circuit": "NAR",
+    "race_name": "イサキ特別(3歳)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/08/18",
+    "venue": "2中京4",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/07/06",
+    "venue": "3小倉3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/05/18",
+    "venue": "3京都9",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/27",
+    "venue": "3京都3",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "2",
+    "prize": 220.0
+   },
+   {
+    "date": "2024/04/07",
+    "venue": "1福島2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 9,
+  "ovs_wins": 0,
+  "last_date": "2026/11/05",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/05/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/05/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/04/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/04/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/03/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/02/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/12/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/11/24",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018105349",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2025/03/15",
+    "venue": "1阪神5",
+    "circuit": "JRA",
+    "race_name": "阪神スプリングJ(JGII)",
+    "finish": "1",
+    "prize": 4528.0
+   },
+   {
+    "date": "2024/12/21",
+    "venue": "5中山7",
+    "circuit": "JRA",
+    "race_name": "中山大障害(JGI)",
+    "finish": "5",
+    "prize": 660.0
+   },
+   {
+    "date": "2024/11/02",
+    "venue": "5東京1",
+    "circuit": "JRA",
+    "race_name": "秋陽ジャンプS(OP)",
+    "finish": "4",
+    "prize": 250.0
+   },
+   {
+    "date": "2024/06/22",
+    "venue": "3東京7",
+    "circuit": "JRA",
+    "race_name": "東京ジャンプS(JGIII)",
+    "finish": "3",
+    "prize": 737.0
+   },
+   {
+    "date": "2024/04/06",
+    "venue": "1福島1",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上OP",
+    "finish": "1",
+    "prize": 1350.0
+   },
+   {
+    "date": "2024/01/20",
+    "venue": "1小倉3",
+    "circuit": "JRA",
+    "race_name": "障害4歳以上OP",
+    "finish": "2",
+    "prize": 540.0
+   },
+   {
+    "date": "2023/11/12",
+    "venue": "3福島4",
+    "circuit": "JRA",
+    "race_name": "障害3歳以上未勝利",
+    "finish": "1",
+    "prize": 790.0
+   },
+   {
+    "date": "2023/07/01",
+    "venue": "2福島1",
+    "circuit": "JRA",
+    "race_name": "鶴ヶ城S(3勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/05/14",
+    "venue": "2東京8",
+    "circuit": "JRA",
+    "race_name": "BSイレブン賞(3勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/03/18",
+    "venue": "2中山7",
+    "circuit": "JRA",
+    "race_name": "韓国馬事会杯(3勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/21",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "初富士S(3勝クラス)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/01/07",
+    "venue": "1中京2",
+    "circuit": "JRA",
+    "race_name": "寿S(3勝クラス)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/18",
+    "venue": "4中山4",
+    "circuit": "JRA",
+    "race_name": "レインボーS(3勝クラス)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/22",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "初富士S(3勝クラス)",
+    "finish": "4",
+    "prize": 280.0
+   },
+   {
+    "date": "2021/12/12",
+    "venue": "5中山4",
+    "circuit": "JRA",
+    "race_name": "常総S(3勝クラス)",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2021/11/28",
+    "venue": "5東京8",
+    "circuit": "JRA",
+    "race_name": "ウェルカムS(3勝クラス)",
+    "finish": "4",
+    "prize": 270.0
+   },
+   {
+    "date": "2021/10/02",
+    "venue": "5中京8",
+    "circuit": "JRA",
+    "race_name": "関ケ原S(3勝クラス)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/07/04",
+    "venue": "1福島2",
+    "circuit": "JRA",
+    "race_name": "ラジオNIKKEI賞(GIII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/09",
+    "venue": "2東京6",
+    "circuit": "JRA",
+    "race_name": "NHKマイルC(GI)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/21",
+    "venue": "2中山8",
+    "circuit": "JRA",
+    "race_name": "フジTVスプリングS(GII)",
+    "finish": "5",
+    "prize": 540.0
+   },
+   {
+    "date": "2021/01/05",
+    "venue": "1中山1",
+    "circuit": "JRA",
+    "race_name": "ジュニアC(L)",
+    "finish": "1",
+    "prize": 2025.9
+   },
+   {
+    "date": "2020/11/08",
+    "venue": "5東京2",
+    "circuit": "JRA",
+    "race_name": "百日草特別(1勝クラス)",
+    "finish": "5",
+    "prize": 101.0
+   },
+   {
+    "date": "2020/08/16",
+    "venue": "3新潟2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 700.0
+   }
+  ],
+  "jra_wins": 5,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2025/03/15",
+  "graded": [
+   {
+    "finish": 1,
+    "name": "阪神スプリングJ",
+    "grade": "JG2",
+    "prize": 4528.0,
+    "date": "2025/03/15",
+    "race_name": "阪神スプリングJ(JGII)"
+   },
+   {
+    "finish": 3,
+    "name": "東京ジャンプS",
+    "grade": "JG3",
+    "prize": 737.0,
+    "date": "2024/06/22",
+    "race_name": "東京ジャンプS(JGIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2025/03/15",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2024/04/06",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2023/11/12",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2021/01/05",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2020/08/16",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

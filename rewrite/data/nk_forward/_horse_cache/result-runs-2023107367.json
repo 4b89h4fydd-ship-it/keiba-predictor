@@ -1,0 +1,91 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023107367",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-24",
+   "track": "名古屋",
+   "raceNumber": 3,
+   "raceId": "202648112403",
+   "title": "橙弥ちゃん一歳おめで(C)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 101.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-09",
+   "track": "名古屋",
+   "raceNumber": 12,
+   "raceId": "202648110912",
+   "title": "金シャチ最終戦(C)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 100.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-27",
+   "track": "名古屋",
+   "raceNumber": 5,
+   "raceId": "202648102705",
+   "title": "C21組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 100.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-13",
+   "track": "名古屋",
+   "raceNumber": 9,
+   "raceId": "202648101309",
+   "title": "C26組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 99.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-08-29",
+   "track": "新潟",
+   "raceNumber": 2,
+   "raceId": "202604030302",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 119.2,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-06",
+   "track": "東京",
+   "raceNumber": 7,
+   "raceId": "202605030107",
+   "title": "3歳未勝利",
+   "surface": "芝",
+   "distance": 2000,
+   "timeSeconds": 121.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-31",
+   "track": "東京",
+   "raceNumber": 5,
+   "raceId": "202605010105",
+   "title": "3歳新馬",
+   "surface": "芝",
+   "distance": 1800,
+   "timeSeconds": 109.8,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

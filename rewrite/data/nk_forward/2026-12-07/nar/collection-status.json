@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-07",
+ "circuit": "nar",
+ "collector": "netkeiba_direct_collect",
+ "authentication": {
+  "loginCookiePresentAtCollectionEnd": true,
+  "premiumDataAccess": "confirmed",
+  "premiumDataRaceIds": [
+   "202636120701",
+   "202636120702",
+   "202636120703",
+   "202636120704",
+   "202636120705",
+   "202636120706",
+   "202636120707",
+   "202636120708",
+   "202636120709",
+   "202636120710",
+   "202636120711",
+   "202636120712",
+   "202643120701",
+   "202643120702",
+   "202643120703",
+   "202643120704",
+   "202643120705",
+   "202643120706",
+   "202643120707",
+   "202643120708",
+   "202643120709",
+   "202643120710",
+   "202643120711",
+   "202643120712",
+   "202648120701",
+   "202648120702",
+   "202648120703",
+   "202648120704",
+   "202648120705",
+   "202648120706",
+   "202648120707",
+   "202648120708",
+   "202648120709",
+   "202648120710",
+   "202648120711",
+   "202648120712",
+   "202655120701",
+   "202655120702",
+   "202655120703",
+   "202655120704",
+   "202655120705",
+   "202655120706",
+   "202655120707",
+   "202655120708",
+   "202655120709",
+   "202655120710",
+   "202655120711",
+   "202655120712"
+  ]
+ },
+ "materials": {
+  "race-entries": {
+   "races": 48,
+   "horses": 540
+  },
+  "speed": {
+   "races": 48,
+   "horses": 540
+  },
+  "newspaper": {
+   "races": 48,
+   "horses": 540
+  },
+  "pace": {
+   "races": 48,
+   "horses": 540
+  },
+  "course": {
+   "races": 48,
+   "horses": 0
+  },
+  "odds": {
+   "races": 48,
+   "horses": 539
+  },
+  "judgements": {
+   "races": 0,
+   "horses": 0
+  },
+  "comments": {
+   "races": 0,
+   "horses": 0
+  },
+  "analysis": {
+   "races": 48,
+   "horses": 539
+  },
+  "details": {
+   "races": 48,
+   "horses": 540,
+   "horsesWithRuns": 539,
+   "debutHorses": 0
+  },
+  "profiles": {
+   "horses": 540,
+   "horsesWithSireDam": 540
+  }
+ },
+ "failures": [
+  {
+   "date": "2026-12-07",
+   "circuit": "nar",
+   "raceId": "202636120701",
+   "arvexqRaceId": "nar-2026-12-07-水沢-01",
+   "material": "details",
+   "reason": "過去走ページが取得できなかった: 8番エニシ",
+   "source": "netkeiba_direct_collect"
+  }
+ ],
+ "newspaperCp": {
+  "202636120701": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636120702": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636120703": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636120704": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636120705": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636120706": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636120707": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636120708": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636120709": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636120710": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636120711": {
+   "listed": true,
+   "marks": 4
+  },
+  "202636120712": {
+   "listed": true,
+   "marks": 4
+  },
+  "202643120701": {
+   "listed": true,
+   "marks": 4
+  },
+  "202643120702": {
+   "listed": true,
+   "marks": 4
+  },
+  "202643120703": {
+   "listed": true,
+   "marks": 4
+  },
+  "202643120704": {
+   "listed": true,
+   "marks": 4
+  },
+  "202643120705": {
+   "listed": true,
+   "marks": 4
+  },
+  "202643120706": {
+   "listed": true,
+   "marks": 4
+  },
+  "202643120707": {
+   "listed": true,
+   "marks": 4
+  },
+  "202643120708": {
+   "listed": true,
+   "marks": 4
+  },
+  "202643120709": {
+   "listed": true,
+   "marks": 4
+  },
+  "202643120710": {
+   "listed": true,
+   "marks": 4
+  },
+  "202643120711": {
+   "listed": true,
+   "marks": 4
+  },
+  "202643120712": {
+   "listed": true,
+   "marks": 4
+  },
+  "202648120701": {
+   "listed": true,
+   "marks": 4
+  },
+  "202648120702": {
+   "listed": true,
+   "marks": 4
+  },
+  "202648120703": {
+   "listed": true,
+   "marks": 4
+  },
+  "202648120704": {
+   "listed": true,
+   "marks": 4
+  },
+  "202648120705": {
+   "listed": true,
+   "marks": 4
+  },
+  "202648120706": {
+   "listed": true,
+   "marks": 4
+  },
+  "202648120707": {
+   "listed": true,
+   "marks": 4
+  },
+  "202648120708": {
+   "listed": true,
+   "marks": 4
+  },
+  "202648120709": {
+   "listed": true,
+   "marks": 4
+  },
+  "202648120710": {
+   "listed": true,
+   "marks": 4
+  },
+  "202648120711": {
+   "listed": true,
+   "marks": 4
+  },
+  "202648120712": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120701": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120702": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120703": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120704": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120705": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120706": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120707": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120708": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120709": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120710": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120711": {
+   "listed": true,
+   "marks": 4
+  },
+  "202655120712": {
+   "listed": true,
+   "marks": 4
+  }
+ }
+}

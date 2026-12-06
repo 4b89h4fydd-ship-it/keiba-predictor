@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023105051",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ブバルディア特別(C1)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2026/06/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "トルコキキョウ特別(B3)",
+    "finish": "4",
+    "prize": 40.5
+   },
+   {
+    "date": "2026/06/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "手賀沼特別(3歳)",
+    "finish": "3",
+    "prize": 62.5
+   },
+   {
+    "date": "2026/05/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "たんぽぽ特別(3歳)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/03/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アクアマリンC(3歳未格)",
+    "finish": "4",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/02/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋フューチュリティ(3歳)",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/01/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "インテリパワー・メモ(3歳)",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2025/11/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "サンストーン特別(2歳)",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2025/10/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ローズデビュー(2歳)",
+    "finish": "1",
+    "prize": 410.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2026/11/06",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/11/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/10/03",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

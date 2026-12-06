@@ -1,0 +1,244 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2019105621",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/11/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "秋の山スプリント(B1B2)",
+    "finish": "2",
+    "prize": 132.0
+   },
+   {
+    "date": "2026/10/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "オクトーバースプリン(B2)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2026/08/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "獅子奮迅スプリント(B1B2)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "マーチスプリント(B2)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2026/02/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "みずがめ座スプリント(B2)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/01/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!淡路イザナミ玉(B2B3)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2025/07/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ラベンダースプリント(B2)",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2025/06/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ジューンスプリント(B2)",
+    "finish": "3",
+    "prize": 75.0
+   },
+   {
+    "date": "2025/05/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ネモフィラスプリント(B2B3)",
+    "finish": "4",
+    "prize": 45.0
+   },
+   {
+    "date": "2025/03/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "春蘭スプリント(B3)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2024/10/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "カリブラコアスプリン(B2B3)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2024/09/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リコリススプリント(B3)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2024/08/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "芍薬スプリント(C1)",
+    "finish": "2",
+    "prize": 72.0
+   },
+   {
+    "date": "2024/07/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "オパールスプリント(C1)",
+    "finish": "4",
+    "prize": 27.0
+   },
+   {
+    "date": "2024/05/31",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ルピナススプリント(C1)",
+    "finish": "1",
+    "prize": 180.0
+   },
+   {
+    "date": "2024/05/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "いるかスプリント(C2)",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2023/08/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1二 三",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2023/02/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1二 三",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2023/01/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1四 五",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2022/12/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ジュエルミネーション(C1)",
+    "finish": "3",
+    "prize": 30.0
+   },
+   {
+    "date": "2022/06/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "海風スプリント(3歳)",
+    "finish": "3",
+    "prize": 50.0
+   },
+   {
+    "date": "2022/05/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "馬い!初生み卵サンサ(3歳)",
+    "finish": "5",
+    "prize": 22.0
+   },
+   {
+    "date": "2022/02/17",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳二 三",
+    "finish": "2",
+    "prize": 72.0
+   },
+   {
+    "date": "2022/01/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "パプリカデビュー(3歳)",
+    "finish": "1",
+    "prize": 270.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 9,
+  "ovs_wins": 0,
+  "last_date": "2026/11/04",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/10/01",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/03/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/03/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/09/23",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/05/31",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/05/03",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/02/09",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2022/01/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

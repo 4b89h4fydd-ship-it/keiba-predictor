@@ -1,9 +1,17 @@
 {
  "kind": "result-summary",
  "horse_id": "2023104804",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "value": {
   "races": [
+   {
+    "date": "2026/12/04",
+    "venue": "笠松",
+    "circuit": "NAR",
+    "race_name": "C4組",
+    "finish": "取",
+    "prize": 0.0
+   },
    {
     "date": "2026/11/19",
     "venue": "笠松",
@@ -184,7 +192,7 @@
   "jra_wins": 0,
   "nar_wins": 2,
   "ovs_wins": 0,
-  "last_date": "2026/11/19",
+  "last_date": "2026/12/04",
   "graded": [],
   "win_races": [
    {

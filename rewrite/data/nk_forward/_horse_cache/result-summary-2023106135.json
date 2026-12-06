@@ -1,0 +1,71 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2023106135",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/01/23",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "中",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/12/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳 29P",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/11/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳 29P",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/10/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "マキバスナイパー・メ(2歳)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳五",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳三",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リアトリスデビュー(2歳)",
+    "finish": "5",
+    "prize": 41.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/01/23",
+  "graded": [],
+  "win_races": []
+ }
+}

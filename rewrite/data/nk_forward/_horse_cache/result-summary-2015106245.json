@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2015106245",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2018/08/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/07/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳三",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/05/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "SPAT4×博多華丸(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/16",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "春蘭賞(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "黄梅賞(3歳)",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2018/01/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "4",
+    "prize": 19.5
+   },
+   {
+    "date": "2017/12/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳四",
+    "finish": "4",
+    "prize": 21.0
+   },
+   {
+    "date": "2017/10/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ユーカリデビュー(2歳)",
+    "finish": "3",
+    "prize": 50.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2018/08/09",
+  "graded": [],
+  "win_races": []
+ }
+}

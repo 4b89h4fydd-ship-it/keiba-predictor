@@ -1,0 +1,108 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016106374",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2019/12/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー24組",
+    "finish": "1",
+    "prize": 25.0
+   },
+   {
+    "date": "2019/11/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "的場文男チャレンジカ(C2)",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2019/10/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー23組",
+    "finish": "3",
+    "prize": 2.5
+   },
+   {
+    "date": "2019/10/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー24組",
+    "finish": "3",
+    "prize": 2.5
+   },
+   {
+    "date": "2019/09/29",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー9組",
+    "finish": "4",
+    "prize": 1.5
+   },
+   {
+    "date": "2019/09/01",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー9組",
+    "finish": "2",
+    "prize": 7.5
+   },
+   {
+    "date": "2019/08/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー8組",
+    "finish": "3",
+    "prize": 2.5
+   },
+   {
+    "date": "2019/08/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー8組",
+    "finish": "2",
+    "prize": 7.5
+   },
+   {
+    "date": "2019/06/30",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/06/15",
+    "venue": "3阪神5",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/17",
+    "venue": "1小倉4",
+    "circuit": "JRA",
+    "race_name": "3歳新馬",
+    "finish": "14",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2019/12/07",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/12/07",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

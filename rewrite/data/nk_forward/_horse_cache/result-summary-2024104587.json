@@ -1,0 +1,45 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024104587",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/24",
+    "venue": "4東京8",
+    "circuit": "JRA",
+    "race_name": "アルテミスS(GIII)",
+    "finish": "2",
+    "prize": 1313.2
+   },
+   {
+    "date": "2026/09/22",
+    "venue": "4中山7",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "1",
+    "prize": 780.0
+   }
+  ],
+  "jra_wins": 1,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/10/24",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "アルテミスS",
+    "grade": "G3",
+    "prize": 1313.2,
+    "date": "2026/10/24",
+    "race_name": "アルテミスS(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/09/22",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

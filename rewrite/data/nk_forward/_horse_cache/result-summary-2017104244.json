@@ -1,0 +1,192 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2017104244",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2021/10/19",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C12",
+    "finish": "3",
+    "prize": 5.1
+   },
+   {
+    "date": "2021/10/04",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "新潟県畜産協会長賞(C1)",
+    "finish": "3",
+    "prize": 5.1
+   },
+   {
+    "date": "2021/09/21",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "B29",
+    "finish": "3",
+    "prize": 5.4
+   },
+   {
+    "date": "2021/09/07",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "金沢三文豪室生犀星特(C2)",
+    "finish": "3",
+    "prize": 4.9
+   },
+   {
+    "date": "2021/08/22",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C26",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/07/25",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "牧場主ゆーすけ第37(C2)",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/07/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "C213",
+    "finish": "2",
+    "prize": 9.6
+   },
+   {
+    "date": "2021/06/18",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ファイナルアンサー賞(C3)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/24",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "ワルキューレ賞(C3)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3四 五",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/22",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3四 五六(C3五)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C3四 五",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/03/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3四 五六(C3五)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/01/27",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "C3四 五六(C3五)",
+    "finish": "5",
+    "prize": 9.6
+   },
+   {
+    "date": "2021/01/03",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "福禄寿賞(C3五)",
+    "finish": "5",
+    "prize": 10.8
+   },
+   {
+    "date": "2020/12/16",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "シュネーシュトゥルム(3歳)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/11/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳5 ロ",
+    "finish": "3",
+    "prize": 25.0
+   },
+   {
+    "date": "2020/10/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "3歳5 イ",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/06/21",
+    "venue": "3阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/04/12",
+    "venue": "2阪神6",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/03/20",
+    "venue": "1阪神7",
+    "circuit": "JRA",
+    "race_name": "3歳未勝利",
+    "finish": "4",
+    "prize": 77.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2021/10/19",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2021/08/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/07/25",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

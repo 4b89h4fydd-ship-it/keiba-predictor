@@ -1,0 +1,96 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021101115",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/05/26",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "スターダスト特別(3歳)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/01/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ニュースター特別(3歳)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/12/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー2組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/11/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "矢野酒造「肥前蔵心」(2歳)",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/11/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "KYUSHUDREA(2歳)",
+    "finish": "3",
+    "prize": 10.8
+   },
+   {
+    "date": "2023/10/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー5組",
+    "finish": "1",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/10/08",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "2歳ー5組",
+    "finish": "2",
+    "prize": 19.2
+   },
+   {
+    "date": "2023/07/23",
+    "venue": "3中京8",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/07/02",
+    "venue": "3中京2",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "8",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2024/05/26",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/11/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/23",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

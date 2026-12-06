@@ -1,0 +1,87 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014100819",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2017/03/09",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 170万",
+    "finish": "4",
+    "prize": 24.0
+   },
+   {
+    "date": "2017/02/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 185万",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 170万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/26",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 220万",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 220万",
+    "finish": "5",
+    "prize": 19.0
+   },
+   {
+    "date": "2016/09/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 220万",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/01",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 110万",
+    "finish": "4",
+    "prize": 28.5
+   },
+   {
+    "date": "2016/08/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 110万",
+    "finish": "4",
+    "prize": 28.5
+   },
+   {
+    "date": "2016/06/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "3",
+    "prize": 67.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2017/03/09",
+  "graded": [],
+  "win_races": []
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2013102160",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2016/08/07",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "釜石かまリン賞(3歳A)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/26",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ジョージア賞3歳B2",
+    "finish": "4",
+    "prize": 1.7
+   },
+   {
+    "date": "2016/06/08",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 205万",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/19",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 230万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/07",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 255万",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/03/17",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 195万",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/02/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 205万",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 235万",
+    "finish": "2",
+    "prize": 59.5
+   },
+   {
+    "date": "2015/10/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 190万",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/09/18",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 200万",
+    "finish": "3",
+    "prize": 34.0
+   },
+   {
+    "date": "2015/07/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "2",
+    "prize": 87.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2016/08/07",
+  "graded": [],
+  "win_races": []
+ }
+}

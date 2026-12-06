@@ -1,0 +1,39 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2024101110",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/08/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳 船橋所属",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "線香花火特別(2歳)",
+    "finish": "5",
+    "prize": 35.0
+   },
+   {
+    "date": "2026/07/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "リアトリスデビュー(2歳)",
+    "finish": "2",
+    "prize": 164.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2026/08/27",
+  "graded": [],
+  "win_races": []
+ }
+}

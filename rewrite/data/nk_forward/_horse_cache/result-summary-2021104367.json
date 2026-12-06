@@ -1,0 +1,92 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021104367",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2024/07/17",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳五",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/06/20",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳九",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2024/05/24",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/19",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳八",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/03/29",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "3歳七",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/10/08",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "若い力カップ特別(2歳)",
+    "finish": "5",
+    "prize": 6.0
+   },
+   {
+    "date": "2023/09/10",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "JRA上級認定サファ(2歳)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/08/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "耀太くん1歳のお誕生(2歳)",
+    "finish": "1",
+    "prize": 55.0
+   },
+   {
+    "date": "2023/07/30",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "POPUPSTORE(2歳)",
+    "finish": "4",
+    "prize": 19.2
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2024/07/17",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2023/08/27",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

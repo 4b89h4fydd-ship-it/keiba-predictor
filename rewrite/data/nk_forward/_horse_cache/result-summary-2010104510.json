@@ -1,0 +1,445 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2010104510",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2019/05/26",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "目黒記念(GII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/23",
+    "venue": "3中山1",
+    "circuit": "JRA",
+    "race_name": "日経賞(GII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/10",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "京都記念(GII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/01/20",
+    "venue": "1中山7",
+    "circuit": "JRA",
+    "race_name": "アメリカジョッキーC(GII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/11/17",
+    "venue": "5京都5",
+    "circuit": "JRA",
+    "race_name": "アンドロメダS(OP)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/28",
+    "venue": "4東京9",
+    "circuit": "JRA",
+    "race_name": "天皇賞(秋)(GI)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/07",
+    "venue": "4東京2",
+    "circuit": "JRA",
+    "race_name": "毎日王冠(GII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/24",
+    "venue": "3中山1",
+    "circuit": "JRA",
+    "race_name": "日経賞(GII)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/11",
+    "venue": "2中京2",
+    "circuit": "JRA",
+    "race_name": "金鯱賞(GII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/02/11",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "京都記念(GII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/01/14",
+    "venue": "1京都5",
+    "circuit": "JRA",
+    "race_name": "日経新春杯(GII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/29",
+    "venue": "4京都9",
+    "circuit": "JRA",
+    "race_name": "カシオペアS(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/09",
+    "venue": "4京都3",
+    "circuit": "JRA",
+    "race_name": "京都大賞典(GII)",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/13",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "都大路S(OP)",
+    "finish": "5",
+    "prize": 240.0
+   },
+   {
+    "date": "2017/04/23",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "読売マイラーズC(GII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/03/26",
+    "venue": "2阪神2",
+    "circuit": "JRA",
+    "race_name": "六甲S(OP)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/02/12",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "京都記念(GII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/01/17",
+    "venue": "1京都5",
+    "circuit": "JRA",
+    "race_name": "日経新春杯(GII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/10/10",
+    "venue": "4京都3",
+    "circuit": "JRA",
+    "race_name": "京都大賞典(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/09/25",
+    "venue": "4中山6",
+    "circuit": "JRA",
+    "race_name": "産経賞オールカマー(GII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/06/04",
+    "venue": "3阪神1",
+    "circuit": "JRA",
+    "race_name": "鳴尾記念(GIII)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/05/14",
+    "venue": "3京都7",
+    "circuit": "JRA",
+    "race_name": "都大路S(OP)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/04/03",
+    "venue": "2阪神4",
+    "circuit": "JRA",
+    "race_name": "産経大阪杯(GII)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/03/26",
+    "venue": "3中山1",
+    "circuit": "JRA",
+    "race_name": "日経賞(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/03/06",
+    "venue": "1阪神4",
+    "circuit": "JRA",
+    "race_name": "大阪城S(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/12/12",
+    "venue": "5阪神3",
+    "circuit": "JRA",
+    "race_name": "チャレンジC(GIII)",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/11/21",
+    "venue": "5京都5",
+    "circuit": "JRA",
+    "race_name": "アンドロメダS(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/03/08",
+    "venue": "1阪神4",
+    "circuit": "JRA",
+    "race_name": "大阪城S(OP)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/02/15",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "京都記念(GII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/18",
+    "venue": "1京都7",
+    "circuit": "JRA",
+    "race_name": "日経新春杯(GII)",
+    "finish": "16",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/01/04",
+    "venue": "1京都1",
+    "circuit": "JRA",
+    "race_name": "スポニチ賞京都金杯(GIII)",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/12/06",
+    "venue": "5阪神1",
+    "circuit": "JRA",
+    "race_name": "逆瀬川S(1600万下)",
+    "finish": "1",
+    "prize": 1818.0
+   },
+   {
+    "date": "2014/11/09",
+    "venue": "5京都2",
+    "circuit": "JRA",
+    "race_name": "八坂S(1600万下)",
+    "finish": "3",
+    "prize": 453.6
+   },
+   {
+    "date": "2014/10/11",
+    "venue": "4京都1",
+    "circuit": "JRA",
+    "race_name": "大原S(1600万下)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/09/14",
+    "venue": "4阪神2",
+    "circuit": "JRA",
+    "race_name": "西宮S(1600万下)",
+    "finish": "5",
+    "prize": 179.0
+   },
+   {
+    "date": "2014/06/08",
+    "venue": "3阪神2",
+    "circuit": "JRA",
+    "race_name": "垂水S(1600万下)",
+    "finish": "2",
+    "prize": 726.8
+   },
+   {
+    "date": "2014/04/27",
+    "venue": "3京都2",
+    "circuit": "JRA",
+    "race_name": "読売マイラーズC(GII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/04/13",
+    "venue": "1福島2",
+    "circuit": "JRA",
+    "race_name": "福島民報杯(OP)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/03/15",
+    "venue": "2中京1",
+    "circuit": "JRA",
+    "race_name": "中日新聞杯(GIII)",
+    "finish": "17",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/02/16",
+    "venue": "2京都6",
+    "circuit": "JRA",
+    "race_name": "京都記念(GII)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2014/01/13",
+    "venue": "1京都5",
+    "circuit": "JRA",
+    "race_name": "寿S(1600万下)",
+    "finish": "1",
+    "prize": 1825.7
+   },
+   {
+    "date": "2013/12/22",
+    "venue": "5阪神8",
+    "circuit": "JRA",
+    "race_name": "サンタクロースH(1600万下)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/10/20",
+    "venue": "4京都7",
+    "circuit": "JRA",
+    "race_name": "菊花賞(GI)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/09/22",
+    "venue": "4阪神7",
+    "circuit": "JRA",
+    "race_name": "神戸新聞杯(GII)",
+    "finish": "4",
+    "prize": 780.0
+   },
+   {
+    "date": "2013/05/26",
+    "venue": "2東京12",
+    "circuit": "JRA",
+    "race_name": "東京優駿(GI)",
+    "finish": "14",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/05/04",
+    "venue": "3京都5",
+    "circuit": "JRA",
+    "race_name": "京都新聞杯(GII)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/03/17",
+    "venue": "2中山8",
+    "circuit": "JRA",
+    "race_name": "フジTVスプリングS(GII)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2013/01/21",
+    "venue": "1中山5",
+    "circuit": "JRA",
+    "race_name": "京成杯(GIII)",
+    "finish": "2",
+    "prize": 1514.2
+   },
+   {
+    "date": "2012/12/22",
+    "venue": "5阪神7",
+    "circuit": "JRA",
+    "race_name": "ラジオNIKKEI杯(GIII)",
+    "finish": "4",
+    "prize": 480.0
+   },
+   {
+    "date": "2012/12/02",
+    "venue": "5阪神2",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2012/11/11",
+    "venue": "5京都4",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "2",
+    "prize": 280.0
+   }
+  ],
+  "jra_wins": 3,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2019/05/26",
+  "graded": [
+   {
+    "finish": 2,
+    "name": "京成杯",
+    "grade": "G3",
+    "prize": 1514.2,
+    "date": "2013/01/21",
+    "race_name": "京成杯(GIII)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2014/12/06",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2014/01/13",
+    "circuit": "JRA"
+   },
+   {
+    "date": "2012/12/02",
+    "circuit": "JRA"
+   }
+  ]
+ }
+}

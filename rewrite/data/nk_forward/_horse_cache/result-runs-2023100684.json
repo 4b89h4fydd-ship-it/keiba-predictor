@@ -1,0 +1,115 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100684",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-24",
+   "track": "名古屋",
+   "raceNumber": 4,
+   "raceId": "202648112404",
+   "title": "C20組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 100.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-11-09",
+   "track": "名古屋",
+   "raceNumber": 8,
+   "raceId": "202648110908",
+   "title": "C24組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 101.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-27",
+   "track": "名古屋",
+   "raceNumber": 7,
+   "raceId": "202648102707",
+   "title": "C19組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 100.9,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-10-14",
+   "track": "名古屋",
+   "raceNumber": 2,
+   "raceId": "202648101402",
+   "title": "C24組",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 99.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-07-07",
+   "track": "金沢",
+   "raceNumber": 1,
+   "raceId": "202646070701",
+   "title": "3歳B 7",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 102.0,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-06-06",
+   "track": "阪神",
+   "raceNumber": 6,
+   "raceId": "202609030106",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 117.5,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-17",
+   "track": "京都",
+   "raceNumber": 2,
+   "raceId": "202608030802",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1400,
+   "timeSeconds": 87.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-05",
+   "track": "京都",
+   "raceNumber": 1,
+   "raceId": "202608010201",
+   "title": "3歳未勝利",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 116.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-12-20",
+   "track": "阪神",
+   "raceNumber": 6,
+   "raceId": "202509050506",
+   "title": "2歳新馬",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 119.7,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

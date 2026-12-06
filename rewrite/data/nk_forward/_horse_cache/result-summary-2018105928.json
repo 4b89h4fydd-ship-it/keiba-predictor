@@ -1,0 +1,328 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2018105928",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2022/12/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー11組",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/28",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "福島馬主協会賞(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/10/09",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "ほとめきナイター賞(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/24",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "はくちょう座特選(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/09/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "わし座特選(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/08/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "てんびん座特選(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/07/23",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー3組",
+    "finish": "4",
+    "prize": 4.2
+   },
+   {
+    "date": "2022/07/10",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "佐賀競馬移転開設50(C2)",
+    "finish": "3",
+    "prize": 6.3
+   },
+   {
+    "date": "2022/06/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "チャレンジシリーズ(C2)",
+    "finish": "5",
+    "prize": 2.8
+   },
+   {
+    "date": "2022/06/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー5組",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/05/21",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー4組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/04/30",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー13組",
+    "finish": "1",
+    "prize": 33.0
+   },
+   {
+    "date": "2022/04/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー16組",
+    "finish": "2",
+    "prize": 10.6
+   },
+   {
+    "date": "2022/04/03",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー15組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "本日SAGAリベンジ(C2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/03/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー17組",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/20",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "うまかつ.net賞(C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/02/06",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー17組",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "本日SAGAリベンジ(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2022/01/05",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "豊楽賞(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/12/19",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "「まったりゆったり勝(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/27",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "うまかつ.net賞(C2)",
+    "finish": "4",
+    "prize": 2.4
+   },
+   {
+    "date": "2021/11/13",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "木枯らし賞(C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/11/07",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "本日「勝利の女神とま(C2)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/10/16",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "C2ー25組",
+    "finish": "1",
+    "prize": 30.0
+   },
+   {
+    "date": "2021/10/02",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "つわぶき賞(C2)",
+    "finish": "5",
+    "prize": 1.8
+   },
+   {
+    "date": "2021/09/18",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー13組",
+    "finish": "2",
+    "prize": 9.0
+   },
+   {
+    "date": "2021/09/04",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー10組",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/08/22",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー10組",
+    "finish": "3",
+    "prize": 4.8
+   },
+   {
+    "date": "2021/08/15",
+    "venue": "佐賀",
+    "circuit": "NAR",
+    "race_name": "3歳ー10組",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/27",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 二走1(3歳二走)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/06/13",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 二走2(3歳二走)",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2021/06/06",
+    "venue": "金沢",
+    "circuit": "NAR",
+    "race_name": "3歳B 5",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/20",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C2一",
+    "finish": "11",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/05/05",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1二",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2021/04/21",
+    "venue": "園田",
+    "circuit": "NAR",
+    "race_name": "3歳C1",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/09/12",
+    "venue": "2中京1",
+    "circuit": "JRA",
+    "race_name": "2歳未勝利",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/08/15",
+    "venue": "2小倉1",
+    "circuit": "JRA",
+    "race_name": "2歳新馬",
+    "finish": "16",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 2,
+  "ovs_wins": 0,
+  "last_date": "2022/12/02",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2022/04/30",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2021/10/16",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

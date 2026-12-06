@@ -1,0 +1,156 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016103678",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2019/05/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 225万",
+    "finish": "5",
+    "prize": 17.0
+   },
+   {
+    "date": "2019/04/25",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 210万",
+    "finish": "12",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/04/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 175万",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/03/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 170万",
+    "finish": "4",
+    "prize": 25.5
+   },
+   {
+    "date": "2019/03/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 130万",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2019/02/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 95万",
+    "finish": "3",
+    "prize": 42.5
+   },
+   {
+    "date": "2019/01/23",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 105万",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ウマイルスクエア賞(2歳)",
+    "finish": "除",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/12/09",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳B2一組",
+    "finish": "4",
+    "prize": 4.5
+   },
+   {
+    "date": "2018/11/26",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "2歳B1",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/29",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳B1",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/15",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳B1",
+    "finish": "5",
+    "prize": 3.0
+   },
+   {
+    "date": "2018/09/30",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳A",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/08/06",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "1",
+    "prize": 50.0
+   },
+   {
+    "date": "2018/07/28",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "2",
+    "prize": 11.5
+   },
+   {
+    "date": "2018/07/14",
+    "venue": "盛岡",
+    "circuit": "NAR",
+    "race_name": "2歳",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/30",
+    "venue": "水沢",
+    "circuit": "NAR",
+    "race_name": "ファーストステップ2(2歳)",
+    "finish": "4",
+    "prize": 13.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 1,
+  "ovs_wins": 0,
+  "last_date": "2019/05/22",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/08/06",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2022105999",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/06/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "入梅特別(A2B1)",
+    "finish": "3",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/05/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "第39回開成町あじさ(B1B2)",
+    "finish": "1",
+    "prize": 320.0
+   },
+   {
+    "date": "2026/04/10",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "桜吹雪特別(B1B2)",
+    "finish": "4",
+    "prize": 48.0
+   },
+   {
+    "date": "2026/03/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川崎の名伯楽特(B1B2)",
+    "finish": "2",
+    "prize": 120.0
+   },
+   {
+    "date": "2026/01/02",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "百人一首特別(B2B3)",
+    "finish": "1",
+    "prize": 270.0
+   },
+   {
+    "date": "2025/12/15",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "風花特別(B2B3)",
+    "finish": "2",
+    "prize": 108.0
+   },
+   {
+    "date": "2025/11/21",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "秦野丹沢野外彫刻展入(B3)",
+    "finish": "1",
+    "prize": 240.0
+   },
+   {
+    "date": "2025/08/22",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "やまなみ五湖「丹沢湖(B2B3)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/08/06",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "芙蓉(OP)(3歳)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/07/09",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "江戸切子特別(B3)",
+    "finish": "4",
+    "prize": 36.0
+   },
+   {
+    "date": "2025/06/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "若竹賞競走(OP)(3歳)",
+    "finish": "5",
+    "prize": 60.0
+   },
+   {
+    "date": "2025/04/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "クラウンC(重賞)",
+    "finish": "2",
+    "prize": 525.0
+   },
+   {
+    "date": "2025/03/05",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "椿(OP)(3歳)",
+    "finish": "3",
+    "prize": 100.0
+   },
+   {
+    "date": "2025/02/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "尉鶲賞(3歳)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2024/06/14",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "スパーキングデビュー(2歳)",
+    "finish": "1",
+    "prize": 420.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 5,
+  "ovs_wins": 0,
+  "last_date": "2026/06/15",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2026/05/15",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2026/01/02",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/11/21",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2025/02/08",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2024/06/14",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

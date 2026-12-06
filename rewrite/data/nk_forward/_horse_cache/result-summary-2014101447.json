@@ -1,0 +1,204 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2014101447",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2020/02/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "スプリングタイム賞競(B1B2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2020/02/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "フェブラリー賞競走(B1B2)",
+    "finish": "3",
+    "prize": 92.5
+   },
+   {
+    "date": "2019/12/29",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "SEGAスターホース(B1B2)",
+    "finish": "2",
+    "prize": 148.0
+   },
+   {
+    "date": "2019/12/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ブルージルコン賞競走(B1B2)",
+    "finish": "5",
+    "prize": 37.0
+   },
+   {
+    "date": "2019/11/12",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "豊かな心、地に緑えど(A2B1)",
+    "finish": "2",
+    "prize": 124.0
+   },
+   {
+    "date": "2019/10/16",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "秋晴賞競走(B1B2)",
+    "finish": "1",
+    "prize": 370.0
+   },
+   {
+    "date": "2019/07/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "オフト祭り賞競走(B2)",
+    "finish": "1",
+    "prize": 340.0
+   },
+   {
+    "date": "2019/06/28",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "8月16日も浦和×大(B3)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2019/06/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "イヴニングスター賞競(B3)",
+    "finish": "1",
+    "prize": 300.0
+   },
+   {
+    "date": "2019/05/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "新緑賞競走(B3)",
+    "finish": "4",
+    "prize": 45.0
+   },
+   {
+    "date": "2019/01/22",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1一 二三(C1二)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2018/12/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ニコニコプレミアム賞(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2018/12/06",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1九 十",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2018/07/31",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1 C2(C1C2)",
+    "finish": "4",
+    "prize": 18.0
+   },
+   {
+    "date": "2018/07/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C2一 二",
+    "finish": "2",
+    "prize": 40.0
+   },
+   {
+    "date": "2017/10/02",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ミッドナイト寄席ゴー(C111)",
+    "finish": "2",
+    "prize": 64.0
+   },
+   {
+    "date": "2017/09/11",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1十 1112(C111)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/05/10",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 290万",
+    "finish": "1",
+    "prize": 150.0
+   },
+   {
+    "date": "2016/11/15",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "1",
+    "prize": 270.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 9,
+  "ovs_wins": 0,
+  "last_date": "2020/02/27",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2019/10/16",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/07/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/06/28",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/06/05",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2019/01/22",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/12/27",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2018/12/06",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/05/10",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/11/15",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

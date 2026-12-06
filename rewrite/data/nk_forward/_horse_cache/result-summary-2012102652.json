@@ -1,0 +1,332 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2012102652",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2018/12/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "エコリーン賞(C1)",
+    "finish": "3",
+    "prize": 32.5
+   },
+   {
+    "date": "2018/11/08",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "凩賞(C1)",
+    "finish": "5",
+    "prize": 13.0
+   },
+   {
+    "date": "2018/10/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ゴイサギ賞(C1C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/09/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋の名伯楽記念(C1)",
+    "finish": "3",
+    "prize": 32.5
+   },
+   {
+    "date": "2018/08/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C1七 八",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2018/07/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "涼風賞(C1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/06/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "コアジサシ賞(C1C2)",
+    "finish": "2",
+    "prize": 52.0
+   },
+   {
+    "date": "2018/05/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "C1六 七",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/04/30",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "新緑萌ゆるジオファー(C1)",
+    "finish": "2",
+    "prize": 48.0
+   },
+   {
+    "date": "2018/04/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "チドリ賞(C1C2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/03/12",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "NEW☆ハートビート(C2)",
+    "finish": "4",
+    "prize": 16.5
+   },
+   {
+    "date": "2017/12/06",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "楽天競馬賞(C1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/30",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "メトロポリタンウィー(C1二)",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/10/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ダイゼン賞(C1C2)",
+    "finish": "2",
+    "prize": 45.5
+   },
+   {
+    "date": "2017/09/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ゴイサギ賞(C1C2)",
+    "finish": "3",
+    "prize": 26.0
+   },
+   {
+    "date": "2017/09/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "セキレイ賞(C1C2)",
+    "finish": "2",
+    "prize": 45.5
+   },
+   {
+    "date": "2017/08/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "和田浦賞(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2017/07/24",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ウミネコ賞(C1C2)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2017/06/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "コアジサシ賞(C1C2)",
+    "finish": "3",
+    "prize": 26.0
+   },
+   {
+    "date": "2017/05/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "江戸川賞(C1)",
+    "finish": "10",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/11/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "落花生賞(C1)",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2016/09/26",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "食の宝庫ちば千産千消(C1)",
+    "finish": "5",
+    "prize": 12.0
+   },
+   {
+    "date": "2016/09/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬イ",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2016/08/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "沖ノ島特別(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2016/07/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ウミネコ賞(C1C2)",
+    "finish": "2",
+    "prize": 36.0
+   },
+   {
+    "date": "2016/06/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ジェミニ賞(C1)",
+    "finish": "2",
+    "prize": 33.0
+   },
+   {
+    "date": "2016/05/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬ア",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2016/04/11",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 選抜馬イ",
+    "finish": "2",
+    "prize": 30.0
+   },
+   {
+    "date": "2016/03/07",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2四 五",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2016/02/19",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "C2 十一",
+    "finish": "1",
+    "prize": 100.0
+   },
+   {
+    "date": "2016/01/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "第5回頑張れケンケン(C2)",
+    "finish": "4",
+    "prize": 12.0
+   },
+   {
+    "date": "2015/10/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "マシェバラ記念あーは(C2)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/07/20",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "3歳四",
+    "finish": "1",
+    "prize": 110.0
+   },
+   {
+    "date": "2015/05/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 160万",
+    "finish": "13",
+    "prize": 0.0
+   },
+   {
+    "date": "2015/04/20",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "3歳 35万",
+    "finish": "1",
+    "prize": 120.0
+   },
+   {
+    "date": "2014/10/21",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "2歳 新馬",
+    "finish": "6",
+    "prize": 0.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 7,
+  "ovs_wins": 0,
+  "last_date": "2018/12/14",
+  "graded": [],
+  "win_races": [
+   {
+    "date": "2018/08/11",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2017/08/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/11/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/03/07",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2016/02/19",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/07/20",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2015/04/20",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

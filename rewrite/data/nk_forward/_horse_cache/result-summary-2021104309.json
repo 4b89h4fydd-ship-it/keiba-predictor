@@ -1,0 +1,221 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2021104309",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2026/10/27",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "オパール賞競走(A2)",
+    "finish": "2",
+    "prize": 248.0
+   },
+   {
+    "date": "2026/08/28",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "濃溝の滝賞(A2B1)",
+    "finish": "8",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/08/04",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "海ほたる特別(A2B1)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/04/02",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アンデルセン特別(A2)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2026/03/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ブラッドストーン賞(A2B1)",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2026/02/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "アルメリア賞(A2B1)",
+    "finish": "1",
+    "prize": 500.0
+   },
+   {
+    "date": "2026/01/13",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "ジャニュアリー賞競走(A2B1)",
+    "finish": "4",
+    "prize": 93.0
+   },
+   {
+    "date": "2025/12/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "好機到来特別(A2B1)",
+    "finish": "4",
+    "prize": 75.0
+   },
+   {
+    "date": "2025/05/09",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "五香特別(B1B2)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/03/13",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ブラッドストーン賞(A2B1)",
+    "finish": "3",
+    "prize": 125.0
+   },
+   {
+    "date": "2025/02/14",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "バレンタイン賞(A2B1)",
+    "finish": "9",
+    "prize": 0.0
+   },
+   {
+    "date": "2025/01/21",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "船橋の名伯楽記念(A2B1)",
+    "finish": "5",
+    "prize": 50.0
+   },
+   {
+    "date": "2024/12/18",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハートビートC(OP)(3歳)",
+    "finish": "5",
+    "prize": 80.0
+   },
+   {
+    "date": "2024/09/04",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "戸塚記念(重賞)",
+    "finish": "2",
+    "prize": 1050.0
+   },
+   {
+    "date": "2024/06/05",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "東京ダービー競走(JpnI)",
+    "finish": "7",
+    "prize": 0.0
+   },
+   {
+    "date": "2024/04/24",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "羽田盃競走(JpnI)",
+    "finish": "3",
+    "prize": 1000.0
+   },
+   {
+    "date": "2024/02/14",
+    "venue": "大井",
+    "circuit": "NAR",
+    "race_name": "雲取賞競走(JpnIII)",
+    "finish": "5",
+    "prize": 100.0
+   },
+   {
+    "date": "2024/01/10",
+    "venue": "浦和",
+    "circuit": "NAR",
+    "race_name": "ニューイヤーC(重賞)",
+    "finish": "5",
+    "prize": 60.0
+   },
+   {
+    "date": "2023/11/27",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳一",
+    "finish": "2",
+    "prize": 116.0
+   },
+   {
+    "date": "2023/11/08",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "川崎若駒OP(2歳)",
+    "finish": "3",
+    "prize": 87.5
+   },
+   {
+    "date": "2023/10/12",
+    "venue": "川崎",
+    "circuit": "NAR",
+    "race_name": "蝗賞(2歳)",
+    "finish": "1",
+    "prize": 250.0
+   },
+   {
+    "date": "2023/09/25",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二 三",
+    "finish": "取",
+    "prize": 0.0
+   },
+   {
+    "date": "2023/06/22",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ライラックデビュー(2歳)",
+    "finish": "1",
+    "prize": 400.0
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 3,
+  "ovs_wins": 0,
+  "last_date": "2026/10/27",
+  "graded": [
+   {
+    "finish": 3,
+    "name": "羽田盃競走",
+    "grade": "G1",
+    "prize": 1000.0,
+    "date": "2024/04/24",
+    "race_name": "羽田盃競走(JpnI)"
+   }
+  ],
+  "win_races": [
+   {
+    "date": "2026/02/13",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/10/12",
+    "circuit": "NAR"
+   },
+   {
+    "date": "2023/06/22",
+    "circuit": "NAR"
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "kind": "result-runs",
+ "horse_id": "2023100022",
+ "as_of": "2026-12-07",
+ "value": [
+  {
+   "date": "2026-11-03",
+   "track": "船橋",
+   "raceNumber": 11,
+   "raceId": "202643110311",
+   "title": "ハートビートC(OP)(3歳)",
+   "surface": "ダート",
+   "distance": 1800,
+   "timeSeconds": 117.8,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-05-06",
+   "track": "船橋",
+   "raceNumber": 5,
+   "raceId": "202643050605",
+   "title": "たんぽぽ特別(3歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 97.7,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-03-13",
+   "track": "船橋",
+   "raceNumber": 11,
+   "raceId": "202643031311",
+   "title": "アクアマリンC(3歳未格)",
+   "surface": "ダート",
+   "distance": 1700,
+   "timeSeconds": 112.6,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-02-13",
+   "track": "船橋",
+   "raceNumber": 6,
+   "raceId": "202643021306",
+   "title": "船橋フューチュリティ(3歳)",
+   "surface": "ダート",
+   "distance": 1600,
+   "timeSeconds": 104.4,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2026-01-22",
+   "track": "船橋",
+   "raceNumber": 3,
+   "raceId": "202643012203",
+   "title": "南関デビュー未勝利馬(3歳)",
+   "surface": "ダート",
+   "distance": 1500,
+   "timeSeconds": 99.1,
+   "finish": null,
+   "condition": null
+  },
+  {
+   "date": "2025-07-05",
+   "track": "船橋",
+   "raceNumber": 4,
+   "raceId": "202543070504",
+   "title": "リアトリスデビュー(2歳)",
+   "surface": "ダート",
+   "distance": 1200,
+   "timeSeconds": 75.6,
+   "finish": null,
+   "condition": null
+  }
+ ]
+}

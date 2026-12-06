@@ -1,0 +1,47 @@
+{
+ "kind": "result-summary",
+ "horse_id": "2016102728",
+ "as_of": "2026-12-07",
+ "value": {
+  "races": [
+   {
+    "date": "2018/11/05",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "6",
+    "prize": 0.0
+   },
+   {
+    "date": "2018/10/01",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2018/09/03",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "2歳二",
+    "finish": "5",
+    "prize": 16.0
+   },
+   {
+    "date": "2018/08/10",
+    "venue": "船橋",
+    "circuit": "NAR",
+    "race_name": "ハイビスカスデビュー(2歳)",
+    "finish": "3",
+    "prize": 67.5
+   }
+  ],
+  "jra_wins": 0,
+  "nar_wins": 0,
+  "ovs_wins": 0,
+  "last_date": "2018/11/05",
+  "graded": [],
+  "win_races": []
+ }
+}
