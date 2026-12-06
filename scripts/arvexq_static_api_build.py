@@ -124,6 +124,23 @@ histories actually in the pack (2026-12-01 Oi 8R / Kanazawa 6R:
 The recompute reads only the stored evidence and invents nothing;
 a horse whose evidence is genuinely incomplete stays blocked.
 
+Stable-comment attach: the day-ahead collection lane stores each
+JRA race's stable (camp) comments — netkeiba's per-race comment
+page, the material file self-reports ``source:
+race.sp.netkeiba.com/?pid=comment`` — as
+``rewrite/data/nk_forward/<date>/jra/stable-comments.json``, but no
+lane carried them into the packs, so neither the app nor the
+per-horse diagnosis ever saw them (2026-12-06: the day's diagnosis
+ran with comments absent).  ``attach_stable_comments`` therefore
+grafts the comment text onto the assembled detail's horses at the
+same final point, keyed by the detail's netkeiba race id and the
+horse number, with a name check so a permuted roster can never
+receive another horse's comment.  It is display / diagnosis
+material only — never a forecast input — and it invents nothing:
+a race netkeiba published no comment table for, and every NAR
+race (the collection lane does not gather comments there), keeps
+its horses comment-less.
+
 With ``--merge-existing`` the input model is overlaid on the packs
 already in ``--out-dir`` for the same date instead of replacing them.
 Delta payloads (the realtime sync lane's ``live-payload.json`` carries
@@ -811,6 +828,96 @@ def refresh_career_readiness(model: DayModel) -> list[str]:
         print("STATIC_API_CAREER_READINESS_REFRESHED", model.date,
               len(refreshed), sorted(refreshed))
     return refreshed
+
+
+def _nk_forward_dir(out_dir: Path) -> Path | None:
+    """Locate ``rewrite/data/nk_forward`` above the pack tree.
+
+    Every lane builds with ``--out-dir arvexq/ui/static/api-static``
+    inside a full checkout, so the materials tree is a sibling of
+    the ``arvexq`` directory.  Walk up from the out dir until it
+    appears; return None when the build runs outside a checkout
+    (the attach then simply does nothing).
+    """
+    here = out_dir.resolve()
+    for cand in (here, *here.parents):
+        nk = cand / "rewrite" / "data" / "nk_forward"
+        if nk.is_dir():
+            return nk
+    return None
+
+
+def attach_stable_comments(model: DayModel, out_dir: Path) -> dict:
+    """Graft the day-ahead stable comments onto JRA details.
+
+    Source of truth is the collection lane's material file
+    ``nk_forward/<date>/jra/stable-comments.json`` (netkeiba's
+    per-race comment page; the file self-reports its source).
+    A horse receives ``stableComment = {"text": ..., "source":
+    "netkeiba"}`` only when its race's comment table was published,
+    the horse number matches, and the material's horse name agrees
+    with the roster name when both are present.  Horses without a
+    comment stay without one — nothing is inferred.  Fail-soft:
+    any problem leaves the model untouched.  Returns attach counts.
+    """
+    report = {"races": 0, "horses": 0}
+    if not DATE_RE.match(model.date or ""):
+        return report
+    try:
+        nk_dir = _nk_forward_dir(out_dir)
+        if nk_dir is None:
+            return report
+        path = nk_dir / model.date / "jra" / "stable-comments.json"
+        if not path.is_file():
+            return report
+        material = json.loads(path.read_text(encoding="utf-8"))
+        boxes = material.get("races") or {}
+        if not isinstance(boxes, dict):
+            return report
+        for rid, detail in model.details.items():
+            if not isinstance(detail, dict):
+                continue
+            if not (str(rid).startswith("jra-")
+                    or detail.get("circuit") == "中央"):
+                continue
+            nk_id = str(detail.get("netkeibaRaceId") or "")
+            box = boxes.get(nk_id)
+            if not isinstance(box, dict) or not box.get("published"):
+                continue
+            entries = box.get("horses") or {}
+            if not isinstance(entries, dict):
+                continue
+            attached = 0
+            for horse in detail.get("horses") or []:
+                no = _horse_number(horse)
+                if no <= 0:
+                    continue
+                entry = entries.get(str(no))
+                if not isinstance(entry, dict):
+                    continue
+                text = str(entry.get("comment") or "").strip()
+                if not text:
+                    continue
+                entry_name = str(entry.get("name") or "").strip()
+                if entry_name and _horse_name(horse) \
+                        and entry_name != _horse_name(horse):
+                    # Roster numbering disagrees with the material:
+                    # never hand a horse another horse's comment.
+                    continue
+                horse["stableComment"] = {"text": text,
+                                          "source": "netkeiba"}
+                attached += 1
+            if attached:
+                detail["stableCommentHorses"] = attached
+                report["races"] += 1
+                report["horses"] += attached
+    except Exception as exc:  # comments never block a build
+        print("STATIC_API_STABLE_COMMENTS_WARN", repr(exc))
+        return {"races": 0, "horses": 0}
+    if report["horses"]:
+        print("STATIC_API_STABLE_COMMENTS", model.date,
+              "races", report["races"], "horses", report["horses"])
+    return report
 
 
 def carry_over_day_statuses(model: DayModel, out_dir: Path) -> list[str]:
@@ -1687,6 +1794,12 @@ def main() -> int:
         # 2026-12-01 大井8R・金沢6R: 7 horses whose audit was
         # complete while readiness stayed blocked at observed=5).
         refresh_career_readiness(model)
+        # Same point for the stable comments: the collection lane
+        # stores them as a material file, no lane payload carries
+        # them, so graft them onto the assembled JRA details here —
+        # the one point every lane's packs pass through — or the
+        # app and the per-horse diagnosis never see them.
+        attach_stable_comments(model, Path(args.out_dir))
     except Exception as e:  # fail soft: keep the last good packs deployed
         print(f"STATIC_API_INPUT_FAILED {e!r}")
         return 2
