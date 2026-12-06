@@ -18,12 +18,18 @@ synthetic forecasts:
   vector is kept),
 * the stamp info marks the pure-market mode and version, and
   records the market source and update time,
+* the stamp info preserves the consumed win-odds vector itself
+  (marketOdds, with its sha256) so an issued probability stays
+  re-derivable after the payload's odds rows have moved on
+  (chain-audit F4, 2026-12-06),
 * the replaced materials vector is preserved in the stamp
   info (engineProbabilities) for the nightly odds-marks
   shadow's counterfactual plan.
 """
 from __future__ import annotations
 
+import hashlib
+import json
 import unittest
 
 from rewrite.analysis.forecast import RaceForecast, RunnerForecast
@@ -137,6 +143,28 @@ class OddsMarksStageTests(unittest.TestCase):
             fc, _old({1: 30.0, 2: 2.0, 3: 2.2, 4: 25.0, 5: 6.0}),
             "2026-12-05")
         self.assertIsNone(out)
+
+    def test_consumed_market_odds_preserved_in_info(self):
+        # Chain-audit F4 (2026-12-06): the stamp must carry the
+        # exact win-odds vector the stage consumed, per runner,
+        # so the issued probabilities can be re-derived after
+        # the payload's odds rows have been refreshed in place
+        # (source + update time alone could not prove which
+        # odds were consumed — the 2026-12-06 Saga 1R case).
+        odds = {1: 8.0, 2: 2.0, 3: 3.5, 4: 20.0, 5: 5.0, 6: 12.0}
+        fc = _forecast({n: 0.1 for n in odds})
+        _, info = _market_marks_rebuild(
+            fc, _old(odds), "2026-12-05")
+        stamped = {e["horseNumber"]: e["winOdds"]
+                   for e in info["marketOdds"]}
+        self.assertEqual(stamped, odds)
+        self.assertEqual(
+            [e["horseNumber"] for e in info["marketOdds"]],
+            sorted(odds))
+        digest = hashlib.sha256(json.dumps(
+            info["marketOdds"], separators=(",", ":"),
+            sort_keys=True).encode()).hexdigest()
+        self.assertEqual(info["marketOddsSha256"], digest)
 
     def test_engine_probabilities_preserved_in_info(self):
         # The stamp must carry the materials-only vector the

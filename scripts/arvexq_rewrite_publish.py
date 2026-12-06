@@ -132,10 +132,15 @@ publication is stamped preparedMeta.rewritePublish.oddsMarks
 (see _market_marks_rebuild). The stamp also preserves the
 materials-only vector the stage replaced
 (oddsMarks.engineProbabilities: every runner's win and top-3
-probability exactly as the lane issued them), so the bet-plan
-comparison that justified the stage — run on only 89 races
-(2026-12-02..04, NAR) before it went live — keeps accumulating
-evidence: the nightly odds-marks shadow
+probability exactly as the lane issued them) and, since the
+2026-12-06 chain-audit fix (F4), the consumed win-odds vector
+itself (oddsMarks.marketOdds, with oddsMarks.marketOddsSha256)
+— the payload's odds rows are refreshed in place by later
+cycles, so source and update time alone could not prove
+afterwards which odds an issued probability was derived from.
+The bet-plan comparison that justified the stage — run on
+only 89 races (2026-12-02..04, NAR) before it went live —
+keeps accumulating evidence: the nightly odds-marks shadow
 (scripts/arvexq_odds_marks_shadow.py) rebuilds the plan the
 engine vector would have issued and scores both plans against
 the settled payouts, in rewrite/data/odds_marks_shadow/.
@@ -2595,11 +2600,29 @@ def _market_marks_rebuild(forecast, old: dict, race_date: str):
                 status=r.status)
             for r in runners),
         "ok")
+    # The exact market vector this stage consumes (F4, 2026-12-06
+    # chain audit): the payload's odds rows keep moving after the
+    # publication (later cycles refresh them in place), so a stamp
+    # that records only the source and the update time cannot
+    # prove afterwards which odds the issued probabilities were
+    # derived from — the 2026-12-06 Saga 1R publication could not
+    # be re-derived for exactly this reason. The stamp therefore
+    # preserves the consumed win odds verbatim, per runner, plus
+    # a sha256 of the canonical form for a cheap equality check.
+    # Recording only, exactly like engineProbabilities below:
+    # nothing downstream reads this back into a publication.
+    consumed_odds = [{"horseNumber": n, "winOdds": odds[n]}
+                     for n in sorted(r.number for r in runners)]
+    consumed_sha = sha256(json.dumps(
+        consumed_odds, separators=(",", ":"), sort_keys=True
+    ).encode()).hexdigest()
     info = {"applied": True, "version": ODDS_MARKS_VERSION,
             "mode": "pure-market",
             "oddsSource": old.get("oddsSource"),
             "oddsUpdatedAt": old.get("oddsUpdatedAt"),
             "runners": len(order),
+            "marketOdds": consumed_odds,
+            "marketOddsSha256": consumed_sha,
             # The materials-only vector this stage replaces,
             # preserved verbatim (same rounding as the issued
             # win/top3 dicts in build_publish_detail) so the
@@ -3598,6 +3621,12 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
         # the materials-only vector the stage replaced
         # (engineProbabilities), the nightly odds-marks
         # shadow's counterfactual input; recording only.
+        # Since the 2026-12-06 chain-audit fix (F4) the stamp
+        # also preserves the consumed win-odds vector itself
+        # (marketOdds, with its sha256): the payload's odds rows
+        # are refreshed in place by later cycles, so source +
+        # update time alone could not prove afterwards which
+        # odds the issued probabilities were derived from.
         meta["rewritePublish"]["oddsMarks"] = {
             "version": odds_marks_info.get("version"),
             "applied": True,
@@ -3606,6 +3635,9 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
             "oddsSource": odds_marks_info.get("oddsSource"),
             "oddsUpdatedAt": odds_marks_info.get("oddsUpdatedAt"),
             "runners": odds_marks_info.get("runners"),
+            "marketOdds": odds_marks_info.get("marketOdds"),
+            "marketOddsSha256": odds_marks_info.get(
+                "marketOddsSha256"),
             "engineProbabilities": odds_marks_info.get(
                 "engineProbabilities")}
     if segment == "nar":
