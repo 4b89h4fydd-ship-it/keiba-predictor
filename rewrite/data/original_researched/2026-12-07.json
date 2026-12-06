@@ -1,0 +1,374 @@
+{
+ "date": "2026-12-07",
+ "version": "original-researched-v1",
+ "generatedAt": "2026-12-06T22:48:51+09:00",
+ "races": {
+  "nar-2026-12-07-名古屋-09": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "平均",
+    "leadCount": 3,
+    "leadHorses": [
+     3,
+     6,
+     11
+    ],
+    "favoredPositions": "先行〜好位",
+    "note": "ハナ候補は③⑥⑪の3頭。⑥は近5走すべて先行して止まる馬で、実質の競り合いは③と⑪。920mは隊列がそのまま着順に直結する。"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態は未発表",
+    "frameNote": "",
+    "note": "名古屋ダートは勝ち馬の85%が4角3番手以内、後方からの勝ちは3.9%。内外の勝ち率比は内0.99・中0.99・外1.02で枠の有利不利はほぼ無い。前を取れるかどうかがすべて。"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 11.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 11.0,
+     "probability": 0.2228,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "前走このレースで中団から追って4着（1.1秒差）。1500mでは0.1〜0.5秒差の好走が続く安定感"
+      },
+      {
+       "step": "pace",
+       "label": "1枠でロスなく中団〜好位。920mの適性記録は4戦1回3着と平凡な分、③には一歩譲る"
+      },
+      {
+       "step": "jockey",
+       "label": "今井貴大に戻る（1500mで2着2回組んだコンビ）"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 4.0,
+     "abilityRank": 9,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.0202,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "920mは10月29日に中団から4着（1.0秒差）の一走のみで材料は薄い"
+      },
+      {
+       "step": "jockey",
+       "label": "塚本征吾に乗り替わり。名古屋の勝率22.8%はこのメンバーで抜けている。中団からでも警戒が要るので注"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 12.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 12.0,
+     "probability": 0.3324,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "能力1位。この距離は2戦2連対で、前走はモズシューターに0.0秒差の2着、9月もタイセイフォルテに0.2秒差の2着"
+      },
+      {
+       "step": "pace",
+       "label": "近2走ともハナ。3枠から楽に先行できる"
+      },
+      {
+       "step": "fine",
+       "label": "55kgの軽斤量。騎手は勝率が低いが前走この馬で2着に持ってきている"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 7.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.045,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "1500mで逃げ切り勝ちと3着2回。先行力はある"
+      },
+      {
+       "step": "pace",
+       "label": "1700mからの距離短縮で920mは未知数。序盤の速さが足りるかは賭け"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 2.0,
+     "abilityRank": 11,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0061,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "bias",
+       "label": "消し。差し・追い込み脚質で、後方の勝ちが3.9%しかない名古屋920mでは届かない。前走も最後方から10着"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 1.0,
+     "abilityRank": 12,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0041,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "pace",
+       "label": "消し。近5走すべてハナ〜先行で全敗、着差は1.9〜4.1秒と止まり方が大きい。ペースを作るだけの馬"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 10.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 9.0,
+     "probability": 0.1001,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "1500mの能力は上位（0.0秒差の2着、逃げ切り勝ち）。ただし格下での勝ち上がり"
+      },
+      {
+       "step": "pace",
+       "label": "前走の920mでは8番手から進めず6着。この距離で位置を取れないのが割引"
+      }
+     ]
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 6.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.0302,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "このコース・距離は17戦1勝2着5回3着1回の専門馬。920mでは序盤2〜3番手につける"
+      },
+      {
+       "step": "fine",
+       "label": "39日の休み明けと騎手の勝率2.5%が割引。それでも距離適性で☆に残す"
+      }
+     ]
+    },
+    {
+     "horseNumber": 9,
+     "abilityScore": 5.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0135,
+     "mark": "押",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "この距離は過去2戦とも連対。ただし近走2走は大敗続きで状態が下降"
+      },
+      {
+       "step": "jockey",
+       "label": "騎手は名古屋で未勝利（14戦0勝）"
+      }
+     ]
+    },
+    {
+     "horseNumber": 10,
+     "abilityScore": 8.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.0671,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "名古屋920mで3勝のコース巧者。ただし前走は10番手から12着（4.6秒差）と崩れた"
+      },
+      {
+       "step": "pace",
+       "label": "出遅れると終わる馬。好位を取れた10月29日は5着（1.1秒差）まで来ている"
+      }
+     ]
+    },
+    {
+     "horseNumber": 11,
+     "abilityScore": 9.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 10.0,
+     "probability": 0.1494,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "11月10日の920mでミカノヴェニュスに0.2秒差の4着。距離適性は確か"
+      },
+      {
+       "step": "pace",
+       "label": "近走は常時先行。8枠でも前に行ける脚がある"
+      },
+      {
+       "step": "fine",
+       "label": "52kgは全馬最軽量。1500mでは最後に止まるが920mなら止まる前にゴール"
+      }
+     ]
+    },
+    {
+     "horseNumber": 12,
+     "abilityScore": 3.0,
+     "abilityRank": 10,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0091,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "前走は中団から7着（1.6秒差）。岩手の短距離で3着はあるが名古屋では位置が後ろになる"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "3連複流し",
+    "axis": [
+     3
+    ],
+    "partners": [
+     1,
+     11,
+     7,
+     10,
+     4,
+     8
+    ],
+    "combos": [
+     [
+      3,
+      1,
+      11
+     ],
+     [
+      3,
+      1,
+      7
+     ],
+     [
+      3,
+      1,
+      10
+     ],
+     [
+      3,
+      1,
+      4
+     ],
+     [
+      3,
+      1,
+      8
+     ],
+     [
+      3,
+      11,
+      7
+     ],
+     [
+      3,
+      11,
+      10
+     ],
+     [
+      3,
+      11,
+      4
+     ],
+     [
+      3,
+      11,
+      8
+     ],
+     [
+      3,
+      7,
+      10
+     ],
+     [
+      3,
+      7,
+      4
+     ],
+     [
+      3,
+      7,
+      8
+     ],
+     [
+      3,
+      10,
+      4
+     ],
+     [
+      3,
+      10,
+      8
+     ],
+     [
+      3,
+      4,
+      8
+     ]
+    ],
+    "note": "軸の③は距離連対率100%で堅く、相手は①⑪⑦⑩④⑧まで混戦のため軸から6頭流し"
+   },
+   "researchedAt": "2026-12-06T22:48:51+09:00"
+  }
+ }
+}
