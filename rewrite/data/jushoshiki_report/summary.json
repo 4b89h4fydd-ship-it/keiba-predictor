@@ -1,34 +1,34 @@
 {
  "versions": {
   "win5:honsen": {
-   "days": 1,
+   "days": 2,
    "fullHits": 0,
-   "legsHit": 4,
-   "legs": 5,
+   "legsHit": 7,
+   "legs": 10,
    "legsSurvived": 3,
-   "totalPoints": 48,
-   "totalAmount": 4800,
-   "meanHitProbability": 0.020259
+   "totalPoints": 98,
+   "totalAmount": 9800,
+   "meanHitProbability": 0.015622
   },
   "win5:baseline": {
-   "days": 1,
+   "days": 2,
    "fullHits": 0,
-   "legsHit": 3,
-   "legs": 5,
+   "legsHit": 5,
+   "legs": 10,
    "legsSurvived": 3,
-   "totalPoints": 48,
-   "totalAmount": 4800,
+   "totalPoints": 96,
+   "totalAmount": 9600,
    "meanHitProbability": null
   },
   "win5:highPayout": {
-   "days": 1,
+   "days": 2,
    "fullHits": 0,
-   "legsHit": 1,
-   "legs": 5,
+   "legsHit": 3,
+   "legs": 10,
    "legsSurvived": 0,
-   "totalPoints": 45,
-   "totalAmount": 4500,
-   "meanHitProbability": 0.003244
+   "totalPoints": 93,
+   "totalAmount": 9300,
+   "meanHitProbability": 0.002416
   },
   "triple:honsen": {
    "days": 4,
@@ -61,7 +61,12 @@
    "meanHitProbability": 0.00968
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "date": "2026-12-07",
+   "product": "triple"
+  }
+ ],
  "skipped": [
   {
    "date": "2026-11-29",
