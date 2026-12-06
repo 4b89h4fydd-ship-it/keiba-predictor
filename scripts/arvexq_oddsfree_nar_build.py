@@ -45,6 +45,17 @@ archive strictly before the race date
 (arvexq/prediction/jockey_form.py). A missing archive leaves the
 signal None, exactly like any other uncollected material.
 
+Jockey / trainer career cells (2026-12-06): each record's feat now
+also carries jock_starts / jock_top3 / trainer_starts /
+trainer_wins — the rider's and trainer's cumulative totals over
+the same results archive, strictly before the race date
+(arvexq/prediction/career_form.py) — whenever the pack names the
+rider / trainer and the archive has seen the name. The packs never
+carried the totals themselves, so before this fix the cells were
+permanently absent and the lane's jock_top3r / trainer_wr features
+were missing for every runner. The research backfill's identical
+gap was repaired by scripts/arvexq_backfill_feat_migrate.py.
+
 Usage:
   python3 scripts/arvexq_oddsfree_nar_build.py --date 2026-11-30 \
       --materials-dir <netkeiba-forward/2026-11-30> \
@@ -251,7 +262,7 @@ def _past_runs(pack_horse, rdate):
     return runs
 
 
-def _horse_feat(pack_horse, rdate, venue):
+def _horse_feat(pack_horse, rdate, venue, career=None, day=None):
     runs = _past_runs(pack_horse, rdate)
     feat = {}
     if runs:
@@ -264,10 +275,26 @@ def _horse_feat(pack_horse, rdate, venue):
             feat['venue_avgfinpct'] = sum(
                 x['finish'] / (x.get('fieldSize') or 12)
                 for x in v) / len(v)
-    # jockey / trainer career cells: the dataset schema carries them
-    # when the source corpus provided them; the packs do not, so the
-    # keys stay absent and nar_feat_raw reads them as missing (the
-    # model was trained with that missingness pattern present).
+    # jockey / trainer career cells (2026-12-06): the packs carry
+    # the rider's and trainer's names but never their totals, so
+    # these keys used to stay permanently absent and nar_feat_raw
+    # read them as missing in training and serving alike. The
+    # totals now come from the system's own results archive
+    # (arvexq/prediction/career_form.py), strictly before the race
+    # date — the walk-forward rule jock_wr already follows. A name
+    # the archive has never seen, or a missing archive, leaves the
+    # keys absent exactly as before.
+    if career is not None and day is not None:
+        starts, top3 = career.jockey_starts_top3(
+            pack_horse.get('jockey'), day)
+        if starts > 0:
+            feat['jock_starts'] = starts
+            feat['jock_top3'] = top3
+        starts, wins = career.trainer_starts_wins(
+            pack_horse.get('trainer'), day)
+        if starts > 0:
+            feat['trainer_starts'] = starts
+            feat['trainer_wins'] = wins
     return feat
 
 
@@ -286,6 +313,23 @@ def _jockey_form():
         return load()
     except Exception:
         return None
+
+def _career_form():
+    """The shared archive career form, or None when unavailable.
+
+    Imported lazily with the repo root on sys.path, exactly like
+    _jockey_form; any failure leaves the career cells unstamped
+    rather than failing the build."""
+    try:
+        root = os.path.dirname(
+            os.path.dirname(os.path.abspath(__file__)))
+        if root not in sys.path:
+            sys.path.insert(0, root)
+        from arvexq.prediction.career_form import load
+        return load()
+    except Exception:
+        return None
+
 
 def _load(path):
     with open(path) as f:
@@ -329,8 +373,10 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
         nkm = (_load(nk_path) or {}).get('races') or {}
     records = []
     stats = {'packs': 0, 'kept': 0, 'press_filled': 0,
-             'ha_horses': 0, 'grade_horses': 0, 'jockwr_horses': 0}
+             'ha_horses': 0, 'grade_horses': 0, 'jockwr_horses': 0,
+             'career_horses': 0}
     jockey_form = _jockey_form()
+    career_form = _career_form()
     pattern = os.path.join(packs_dir, f'nar-{day}-*.json')
     for path in sorted(glob.glob(pattern)):
         rid = os.path.basename(path)[:-5]
@@ -407,7 +453,11 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
                     s['jock_wr'] = rate
                     stats['jockwr_horses'] += 1
             signals[str(n)] = s
-            feats[str(n)] = _horse_feat(horses.get(n) or {}, rdate, venue)
+            feats[str(n)] = _horse_feat(horses.get(n) or {}, rdate,
+                                        venue, career_form, day)
+            if 'jock_starts' in feats[str(n)] \
+                    or 'trainer_starts' in feats[str(n)]:
+                stats['career_horses'] += 1
         records.append({'race_id': rid, 'date': day, 'segment': 'nar',
                         'field': field, 'signals': signals,
                         'feat': feats})
