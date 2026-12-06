@@ -121,8 +121,13 @@ materials-only marks trailing the morning market (◎ win rate
 the 84 fully covered races), so from the 2026-12-05 issuance a
 race whose payload carries a real win odd for every active
 runner is issued on the market-implied vector instead: the
-ranking is the win-odds order, the materials model only
-reorders runners inside a narrow odds band, and the
+ranking was the win-odds order with the materials model
+reordering runners inside a narrow odds band (odds-marks-v1);
+from the 2026-12-06 user order the stage issues the pure
+market vector (odds-marks-v2): the ranking is exactly the
+win-odds order and every runner stands on its own
+market-implied probability — the materials model no longer
+reorders anything. The
 publication is stamped preparedMeta.rewritePublish.oddsMarks
 (see _market_marks_rebuild). The stamp also preserves the
 materials-only vector the stage replaced
@@ -403,20 +408,21 @@ ODDSFREE_JRA_CUTOVER_DATE = "2026-11-30"
 # docstring): on the full-build path, a NAR or JRA flat race
 # dated on/after the cutover whose payload carries a real win
 # odd (never a forecast odd) for every active runner is issued
-# on the market-implied vector: win-odds order as the ranking,
-# with the materials model's own order deciding only inside a
-# band whose far edge is within ODDS_MARKS_BAND_RATIO of the
-# band's shortest odds. The market's probability mass is kept
-# exactly; only its assignment inside a band follows the
-# hybrid order. A race without a complete real market is
-# issued on the materials-only vector, unchanged.
+# on the market-implied vector. odds-marks-v1 kept the market's
+# probability mass but let the materials model's own order
+# decide inside a band whose far edge was within 1.15 of the
+# band's shortest odds; odds-marks-v2 (2026-12-06, user order:
+# issue on the market alone) issues the pure market vector:
+# the ranking is exactly the win-odds order and every runner's
+# strength is its own market-implied probability. A race
+# without a complete real market is issued on the
+# materials-only vector, unchanged.
 # The cutover was set to 2026-12-05 when the stage landed and
 # was brought forward to 2026-12-04 by user order on the day
 # itself, so the still-unrun races of 2026-12-04 convert
 # through the upgrade path below.
-ODDS_MARKS_VERSION = "odds-marks-v1"
+ODDS_MARKS_VERSION = "odds-marks-v2"
 ODDS_MARKS_CUTOVER_DATE = "2026-12-04"
-ODDS_MARKS_BAND_RATIO = 1.15
 
 
 def _oddsfree_coverage_text(coverage) -> str:
@@ -2526,15 +2532,17 @@ def _market_marks_rebuild(forecast, old: dict, race_date: str):
     carry a real win odd (> 1.0, never a row flagged oddsForecast)
     for every runner of the materials-lane forecast; otherwise
     None and the caller keeps the materials-only forecast. The
-    ranking is the win-odds order; inside a band whose far edge
-    is within ODDS_MARKS_BAND_RATIO of the band's shortest odds,
-    the materials model's win probabilities decide the order.
-    The market's probability mass is kept exactly — the sorted
-    market probabilities are assigned along the hybrid order —
-    so the issued marginals stay the market's, and marks,
-    tickets and the bet plan below all derive from this one
-    vector, exactly as they derive from the materials vector
-    when the stage does not apply.
+    issued vector is the pure market vector (odds-marks-v2,
+    2026-12-06 user order): the ranking is exactly the win-odds
+    order and every runner's strength is its own market-implied
+    probability — the inverse odds, normalised. The materials
+    model no longer reorders anything (odds-marks-v1 let its
+    order decide inside a narrow odds band); its vector survives
+    only in the stamp's engineProbabilities, the nightly
+    shadow's counterfactual input. Marks, tickets and the bet
+    plan below all derive from this one vector, exactly as they
+    derive from the materials vector when the stage does not
+    apply.
     """
     from rewrite.analysis.forecast import (
         RaceForecast as _MmRaceForecast,
@@ -2566,22 +2574,8 @@ def _market_marks_rebuild(forecast, old: dict, race_date: str):
     if total <= 0:
         return None
     market = {n: v / total for n, v in inv.items()}
-    engine = {r.number: (r.p_win or 0.0) for r in runners}
-    by_odds = sorted(market, key=lambda n: (odds[n], n))
-    order: list[int] = []
-    i = 0
-    while i < len(by_odds):
-        j = i
-        while j + 1 < len(by_odds) and \
-                odds[by_odds[j + 1]] / odds[by_odds[i]] \
-                <= ODDS_MARKS_BAND_RATIO:
-            j += 1
-        band = by_odds[i:j + 1]
-        band.sort(key=lambda n: (-engine.get(n, 0.0), odds[n], n))
-        order.extend(band)
-        i = j + 1
-    mass = sorted(market.values(), reverse=True)
-    strength = {n: mass[k] for k, n in enumerate(order)}
+    order = sorted(market, key=lambda n: (odds[n], n))
+    strength = dict(market)
     pl = _mm_marginals(_mm_distribution(
         dict(strength), discount=_place_discount(race_date)))
     marks = _mm_assign_marks(order, pl)
@@ -2602,7 +2596,7 @@ def _market_marks_rebuild(forecast, old: dict, race_date: str):
             for r in runners),
         "ok")
     info = {"applied": True, "version": ODDS_MARKS_VERSION,
-            "bandRatio": ODDS_MARKS_BAND_RATIO,
+            "mode": "pure-market",
             "oddsSource": old.get("oddsSource"),
             "oddsUpdatedAt": old.get("oddsUpdatedAt"),
             "runners": len(order),
@@ -3592,10 +3586,11 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                     oddsfree_jra_info["train_fingerprint"]
         meta["rewritePublish"]["oddsfreeJra"] = _ofj_stamp
     if odds_marks_info.get("applied"):
-        # Odds-marks stage (2026-12-05): this publication's
-        # probabilities ARE the market-implied vector (win-odds
-        # order; the materials model only reordered runners
-        # inside the stamped odds band). The stamp records the
+        # Odds-marks stage (2026-12-05; pure market from
+        # odds-marks-v2, 2026-12-06): this publication's
+        # probabilities ARE the market-implied vector — the
+        # win-odds order exactly, every runner standing on its
+        # own market probability. The stamp records the
         # market the vector stood on — source and update time
         # exactly as the payload carried them — so a reader can
         # tell a market-based publication from a materials-only
@@ -3607,7 +3602,7 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
             "version": odds_marks_info.get("version"),
             "applied": True,
             "base": "win-odds-market",
-            "bandRatio": odds_marks_info.get("bandRatio"),
+            "mode": odds_marks_info.get("mode"),
             "oddsSource": odds_marks_info.get("oddsSource"),
             "oddsUpdatedAt": odds_marks_info.get("oddsUpdatedAt"),
             "runners": odds_marks_info.get("runners"),
