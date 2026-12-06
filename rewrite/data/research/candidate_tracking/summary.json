@@ -36,22 +36,22 @@
  "candidates": {
   "A": {
    "overall": {
-    "n": 91,
-    "wins": 8,
-    "expectedWins": 7.052,
-    "oe": 1.135,
-    "oeRaw": 0.887,
-    "winROI": 0.702,
-    "placeROI": 0.858
+    "n": 111,
+    "wins": 9,
+    "expectedWins": 7.4,
+    "oe": 1.216,
+    "oeRaw": 0.952,
+    "winROI": 0.997,
+    "placeROI": 0.889
    },
    "firstWindow": {
-    "n": 91,
-    "wins": 8,
-    "expectedWins": 7.052,
-    "oe": 1.135,
-    "oeRaw": 0.887,
-    "winROI": 0.702,
-    "placeROI": 0.858
+    "n": 111,
+    "wins": 9,
+    "expectedWins": 7.4,
+    "oe": 1.216,
+    "oeRaw": 0.952,
+    "winROI": 0.997,
+    "placeROI": 0.889
    },
    "secondWindow": {
     "n": 0,
@@ -65,22 +65,22 @@
   },
   "B": {
    "overall": {
-    "n": 24,
-    "wins": 6,
-    "expectedWins": 1.809,
-    "oe": 3.317,
-    "oeRaw": 2.62,
-    "winROI": 1.7,
-    "placeROI": 0.825
+    "n": 36,
+    "wins": 7,
+    "expectedWins": 1.885,
+    "oe": 3.714,
+    "oeRaw": 2.93,
+    "winROI": 1.294,
+    "placeROI": 0.675
    },
    "firstWindow": {
-    "n": 24,
-    "wins": 6,
-    "expectedWins": 1.809,
-    "oe": 3.317,
-    "oeRaw": 2.62,
-    "winROI": 1.7,
-    "placeROI": 0.825
+    "n": 36,
+    "wins": 7,
+    "expectedWins": 1.885,
+    "oe": 3.714,
+    "oeRaw": 2.93,
+    "winROI": 1.294,
+    "placeROI": 0.675
    },
    "secondWindow": {
     "n": 0,
@@ -94,22 +94,22 @@
   },
   "C": {
    "overall": {
-    "n": 0,
-    "wins": 0,
-    "expectedWins": 0.0,
-    "oe": null,
-    "oeRaw": null,
-    "winROI": null,
-    "placeROI": null
+    "n": 52,
+    "wins": 3,
+    "expectedWins": 3.694,
+    "oe": 0.812,
+    "oeRaw": 0.636,
+    "winROI": 0.219,
+    "placeROI": 0.821
    },
    "firstWindow": {
-    "n": 0,
-    "wins": 0,
-    "expectedWins": 0.0,
-    "oe": null,
-    "oeRaw": null,
-    "winROI": null,
-    "placeROI": null
+    "n": 52,
+    "wins": 3,
+    "expectedWins": 3.694,
+    "oe": 0.812,
+    "oeRaw": 0.636,
+    "winROI": 0.219,
+    "placeROI": 0.821
    },
    "secondWindow": {
     "n": 0,
@@ -123,22 +123,22 @@
   },
   "C1": {
    "overall": {
-    "n": 0,
+    "n": 1,
     "wins": 0,
-    "expectedWins": 0.0,
-    "oe": null,
-    "oeRaw": null,
-    "winROI": null,
-    "placeROI": null
+    "expectedWins": 0.065,
+    "oe": 0.0,
+    "oeRaw": 0.0,
+    "winROI": 0.0,
+    "placeROI": 0.0
    },
    "firstWindow": {
-    "n": 0,
+    "n": 1,
     "wins": 0,
-    "expectedWins": 0.0,
-    "oe": null,
-    "oeRaw": null,
-    "winROI": null,
-    "placeROI": null
+    "expectedWins": 0.065,
+    "oe": 0.0,
+    "oeRaw": 0.0,
+    "winROI": 0.0,
+    "placeROI": 0.0
    },
    "secondWindow": {
     "n": 0,
@@ -152,22 +152,22 @@
   },
   "C2": {
    "overall": {
-    "n": 0,
-    "wins": 0,
-    "expectedWins": 0.0,
-    "oe": null,
-    "oeRaw": null,
-    "winROI": null,
-    "placeROI": null
+    "n": 50,
+    "wins": 3,
+    "expectedWins": 3.254,
+    "oe": 0.922,
+    "oeRaw": 0.722,
+    "winROI": 0.228,
+    "placeROI": 0.826
    },
    "firstWindow": {
-    "n": 0,
-    "wins": 0,
-    "expectedWins": 0.0,
-    "oe": null,
-    "oeRaw": null,
-    "winROI": null,
-    "placeROI": null
+    "n": 50,
+    "wins": 3,
+    "expectedWins": 3.254,
+    "oe": 0.922,
+    "oeRaw": 0.722,
+    "winROI": 0.228,
+    "placeROI": 0.826
    },
    "secondWindow": {
     "n": 0,
@@ -181,22 +181,22 @@
   },
   "C3": {
    "overall": {
-    "n": 0,
+    "n": 1,
     "wins": 0,
-    "expectedWins": 0.0,
-    "oe": null,
-    "oeRaw": null,
-    "winROI": null,
-    "placeROI": null
+    "expectedWins": 0.375,
+    "oe": 0.0,
+    "oeRaw": 0.0,
+    "winROI": 0.0,
+    "placeROI": 1.4
    },
    "firstWindow": {
-    "n": 0,
+    "n": 1,
     "wins": 0,
-    "expectedWins": 0.0,
-    "oe": null,
-    "oeRaw": null,
-    "winROI": null,
-    "placeROI": null
+    "expectedWins": 0.375,
+    "oe": 0.0,
+    "oeRaw": 0.0,
+    "winROI": 0.0,
+    "placeROI": 1.4
    },
    "secondWindow": {
     "n": 0,
@@ -243,18 +243,18 @@
   "2026-12-06": {
    "kind": "coverage",
    "date": "2026-12-06",
-   "racesTotal": 5,
-   "racesWithResult": 0,
-   "racesWithBaseline": 0,
-   "qualifiersA": 0,
-   "qualifiersB": 0,
-   "qualifiersC": 0,
-   "qualifiersC1": 0,
-   "qualifiersC2": 0,
-   "qualifiersC3": 0,
-   "racesNar": 0,
-   "generatedAt": "2026-12-06T07:23:25.271162+09:00"
+   "racesTotal": 59,
+   "racesWithResult": 42,
+   "racesWithBaseline": 13,
+   "qualifiersA": 20,
+   "qualifiersB": 12,
+   "qualifiersC": 52,
+   "qualifiersC1": 1,
+   "qualifiersC2": 50,
+   "qualifiersC3": 1,
+   "racesNar": 6,
+   "generatedAt": "2026-12-07T01:30:28.485102+09:00"
   }
  },
- "updatedAt": "2026-12-06T07:23:26.492441+09:00"
+ "updatedAt": "2026-12-07T01:30:31.577012+09:00"
 }
