@@ -18,9 +18,16 @@ function fingerprint(text){
   return h.toString(16).padStart(16,'0');
 }
 const styleBaseline={
-  "arvexq/ui/static/styles.css": "924bf5a30829c3bb",
+  "arvexq/ui/static/styles.css": "fbf734de9d59ddd0",
   "arvexq/ui/static/styles/legacy_v118_v221.css": "f257fd1e4159db60",
   "arvexq/ui/static/styles/race_v222_plus.css": "d0f3c5933ba41ef0",
+  // Re-pinned 2026-12-06: user-directed racecard change — the
+  // card gains the オリジナル mark column (pale amber ground),
+  // the 人気 and オッズ columns in place of 3着内率, the odds
+  // value colours (single-digit red, three-digit blue), and the
+  // 市場 / オリジナル toggle, context line, reason lines and
+  // original ticket-plan box.  User orders: "印2つ出して",
+  // "3着内率の場所はオッズと人気", "オッズは値で色分け".
   // Re-pinned 2026-11-16: user-directed netkeiba-form light colour
   // scheme (dark navy shells/rows -> light background, dark text,
   // dark-green headers) in the home/venue/race theme block.
@@ -121,7 +128,16 @@ const layoutBaseline={
   // the racecard tag row and the odds-trend page (#/o/<raceId>)
   // is deleted with it. User order: "推移はいらない。消して".
   // The racecard table itself is unchanged.
-  "renderRace": "da18e89b249ffe95"
+  // Re-pinned 2026-12-06: user-directed racecard change — both
+  // marks (市場 / オリジナル) always on the card, the 勝率
+  // column follows the 市場 / オリジナル toggle (default 市場),
+  // 人気 and オッズ replace the 3着内率 column, and on
+  // オリジナル the pace/bias context, each horse's reasons
+  // and the original ticket plan are shown.  Frame and horse
+  // number rendering is unchanged.  User orders: "アプリの
+  // 表示は市場のやつと…2つ出して", "見出し・ラベルは市場と
+  // オリジナルで統一", "枠と馬番は現行のまま".
+  "renderRace": "9ab07fa85ea505bc"
 };
 const baseSource=baselineRef?baseText('arvexq/ui/static/app.js'):null;
 for(const [name,expected] of Object.entries(layoutBaseline))
