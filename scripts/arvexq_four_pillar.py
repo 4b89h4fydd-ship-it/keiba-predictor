@@ -1,0 +1,786 @@
+#!/usr/bin/env python3
+"""Original forecast view — the owner's own procedure, no odds.
+
+User order (2026-12-06, ~/workspace/original-method/PROCEDURE.md):
+the app's race screen shows two forecasts side by side — the
+issued one (labelled 市場) and an original one (labelled
+オリジナル) built by the owner's odds-free procedure:
+
+  1. Gather: the card and frames, every runner's last five runs
+     (running order, margins, the opposition), today's results at
+     the same course, the rider's record and the stable comments.
+  2. Shape: the horses that will go for the lead are judged from
+     recent running order and the draw.  1 leader = slow pace,
+     2-3 = average, 4 or more = hot pace.
+  3. Bias: front or closers?  Inside or outside?  Judged from
+     today's finished races at the same course first, then from
+     the course's history in the results archive.
+  4. Diagnosis: every horse's ability from who beat it by how
+     much and in what class of race, plus its aptitude for the
+     distance, the course and the going.
+  5. Overlay: ability with a good position goes up; ability with
+     a bad position goes down.
+  6. Fine adjustment — the mark may move one step at most:
+     training / layoff / retirement-race colour (only where the
+     pack carries the evidence), the rider's current form and
+     course record, and the stable comment.
+  7. How to bet: a firm axis in a mixed field -> 3-renpuku with
+     the axis wheeled to six; two standouts -> umaren or wide;
+     a scramble -> a box, or no bet.
+  8. The block records the pace call, the bias call, the ability
+     ranking and the ticket plan per race, so the nightly review
+     can classify a miss as shape / bias / ability / betting.
+
+Odds are never an input: ability is read off margins and class
+alone.  The displayed win probability is a conversion of the
+final evaluation score — the field's softmax weights
+(temperature 2.5 points) dealt along the final ranking — not an
+odds product.  The block is display-only: it never feeds
+back into the issued forecast, the marks, the bets or any post,
+and it is attached to the assembled detail at the same final
+point as the stable comments.
+"""
+from __future__ import annotations
+
+import json
+import math
+import statistics
+from datetime import date as _date
+from pathlib import Path
+from typing import Any
+
+VERSION = "original-v1"
+SOFTMAX_T = 2.5
+MARKS = ("◎", "○", "▲", "△", "☆")
+
+COMMENT_POSITIVE = (
+    "良化", "上積み", "好調", "絶好調", "上向", "状態は良", "状態が良",
+    "デキは良", "出来は良", "勝ち負け", "好感触", "万全",
+)
+COMMENT_NEGATIVE = (
+    "様子見", "叩いて", "叩き台", "太め", "重め", "不安", "割引",
+    "厳しい", "苦しい", "使いつつ", "成長途上", "まだ途上", "物足りな",
+    "次走に期待", "次走こそ",
+)
+
+
+def _clamp(x: float, lo: float, hi: float) -> float:
+    return max(lo, min(hi, x))
+
+
+def _dist_band(dist: Any) -> int:
+    try:
+        return (int(dist) // 200) * 200
+    except (TypeError, ValueError):
+        return 0
+
+
+# ------------------------------------------------------------------
+# Aggregates folded from the results archive (history for the
+# bias call and the rider tables).  Only race days strictly before
+# the pack's date are folded.
+# ------------------------------------------------------------------
+
+def _new_bias() -> dict:
+    return {"tot": 0, "wins": 0, "fR": 0, "fW": 0, "bR": 0, "bW": 0,
+            "iR": 0, "iW": 0, "oR": 0, "oW": 0}
+
+
+def _fold_race(race: dict, bias3: dict, bias2: dict,
+               jock_all: dict, jock_track: dict, day_jock: dict) -> None:
+    fins = [f for f in (race.get("finishers") or [])
+            if isinstance(f, dict) and f.get("finish") is not None]
+    if not fins:
+        return
+    n = len(fins)
+    track = race.get("track")
+    surf = race.get("surface")
+    band = _dist_band(race.get("distance"))
+    for f in fins:
+        cp = [c for c in (f.get("cornerPositions") or []) if c is not None]
+        cp_f = (cp[0] / n) if cp else None
+        win = 1 if f.get("finish") == 1 else 0
+        if surf:
+            for store, key in ((bias3, (track, surf, band)),
+                               (bias2, (track, surf))):
+                b = store.setdefault(key, _new_bias())
+                b["tot"] += 1
+                b["wins"] += win
+                if cp_f is not None:
+                    if cp_f <= 0.34:
+                        b["fR"] += 1
+                        b["fW"] += win
+                    if cp_f >= 0.67:
+                        b["bR"] += 1
+                        b["bW"] += win
+                try:
+                    rn = float(f.get("horseNumber") or 0) / n
+                except (TypeError, ValueError):
+                    rn = 0.0
+                if rn and rn <= 1 / 3:
+                    b["iR"] += 1
+                    b["iW"] += win
+                if rn >= 2 / 3:
+                    b["oR"] += 1
+                    b["oW"] += win
+        jk = str(f.get("jockey") or "").strip()
+        if jk:
+            ja = jock_all.setdefault(
+                jk, {"runs": 0, "wins": 0, "earlySum": 0.0, "earlyN": 0})
+            ja["runs"] += 1
+            ja["wins"] += win
+            if cp_f is not None:
+                ja["earlySum"] += cp_f
+                ja["earlyN"] += 1
+            jt = jock_track.setdefault((jk, track), {"runs": 0, "wins": 0})
+            jt["runs"] += 1
+            jt["wins"] += win
+            dj = day_jock.setdefault(jk, [0, 0])
+            dj[0] += 1
+            dj[1] += win
+
+
+def build_aggregates(days) -> dict:
+    """days: iterable of (date, races-dict), chronological."""
+    bias3: dict = {}
+    bias2: dict = {}
+    jock_all: dict = {}
+    jock_track: dict = {}
+    jock_form: dict = {}   # jockey -> [(date, runs, wins)] per day
+    through = ""
+    for date, races in days:
+        if date:
+            through = max(through, str(date))
+        day_jock: dict = {}
+        for race in (races or {}).values():
+            if isinstance(race, dict):
+                _fold_race(race, bias3, bias2, jock_all, jock_track,
+                           day_jock)
+        for jk, (runs, wins) in day_jock.items():
+            jock_form.setdefault(jk, []).append((str(date), runs, wins))
+    return {"bias3": bias3, "bias2": bias2, "jockAll": jock_all,
+            "jockTrack": jock_track, "jockForm": jock_form,
+            "through": through}
+
+
+_AGG_CACHE: dict = {}
+
+
+def _results_dir(out_dir: Path):
+    here = out_dir.resolve()
+    for cand in (here, *here.parents):
+        res = cand / "rewrite" / "data" / "research" / "results"
+        if res.is_dir():
+            return res
+    return None
+
+
+def _load_aggregates(results_dir: Path, before_date: str) -> dict:
+    key = (str(results_dir), before_date)
+    if key in _AGG_CACHE:
+        return _AGG_CACHE[key]
+    days = []
+    for fp in sorted(results_dir.glob("*.json")):
+        date = fp.stem
+        if not (len(date) == 10 and date < before_date):
+            continue
+        try:
+            d = json.loads(fp.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        races = d.get("races") if isinstance(d, dict) else None
+        if isinstance(races, dict):
+            days.append((str(d.get("date") or date), races))
+    agg = build_aggregates(days)
+    _AGG_CACHE[key] = agg
+    return agg
+
+
+def _shrunk_rate(wins: int, runs: int, base: float, k: float = 25.0) -> float:
+    return (wins + k * base) / (runs + k) if runs > 0 else base
+
+
+def _history_bias(agg: dict, track, surf, band) -> dict:
+    """The course's historical lean: front/closer and inner/outer
+    ratios against the course's own base rate (shrinkage-folded)."""
+    out = {"frontBack": "neutral", "innerOuter": "neutral"}
+    if not agg:
+        return out
+    for store, key in ((agg["bias3"], (track, surf, band)),
+                       (agg["bias2"], (track, surf))):
+        b = store.get(key)
+        if b and b["tot"] >= 500 and b["fR"] >= 60 and b["bR"] >= 60:
+            base = b["wins"] / b["tot"]
+            if base <= 0:
+                continue
+            fr = _shrunk_rate(b["fW"], b["fR"], base) / base
+            br = _shrunk_rate(b["bW"], b["bR"], base) / base
+            ir = _shrunk_rate(b["iW"], b["iR"], base) / base
+            orr = _shrunk_rate(b["oW"], b["oR"], base) / base
+            if fr >= 1.30 and fr > br:
+                out["frontBack"] = "front"
+            elif br >= 1.30 and br > fr:
+                out["frontBack"] = "closer"
+            if ir >= 1.30 and ir > orr:
+                out["innerOuter"] = "inner"
+            elif orr >= 1.30 and orr > ir:
+                out["innerOuter"] = "outer"
+            return out
+    return out
+
+
+# ------------------------------------------------------------------
+# Today's bias at the same course, from the day model's own
+# resulted races (procedure step 1/3: 当日の同じコースの結果).
+# ------------------------------------------------------------------
+
+def _today_bias(details: dict, track, surf, exclude_id) -> dict:
+    """front/closer + inner/outer calls from today's finished races
+    at the same track and surface.  Needs at least two resulted
+    races before it says anything."""
+    front_top = back_top = inner_top = outer_top = top_total = 0
+    races = 0
+    for rid, det in (details or {}).items():
+        if rid == exclude_id or not isinstance(det, dict):
+            continue
+        if det.get("track") != track or det.get("surface") != surf:
+            continue
+        res = det.get("result") or {}
+        fins = [f for f in (res.get("finishers") or [])
+                if isinstance(f, dict) and f.get("finish") is not None]
+        if not fins:
+            continue
+        races += 1
+        n = len(fins)
+        for f in fins:
+            if f["finish"] > 3:
+                continue
+            top_total += 1
+            cp = [c for c in (f.get("cornerPositions") or [])
+                  if c is not None]
+            if cp:
+                rel = cp[0] / n
+                if rel <= 0.34:
+                    front_top += 1
+                elif rel >= 0.67:
+                    back_top += 1
+            try:
+                rn = float(f.get("horseNumber") or 0) / n
+            except (TypeError, ValueError):
+                rn = 0.0
+            if rn and rn <= 1 / 3:
+                inner_top += 1
+            elif rn >= 2 / 3:
+                outer_top += 1
+    out = {"frontBack": None, "innerOuter": None, "races": races}
+    if races >= 2 and top_total >= 6:
+        if front_top / top_total >= 0.60:
+            out["frontBack"] = "front"
+        elif back_top / top_total >= 0.50:
+            out["frontBack"] = "closer"
+        if inner_top / top_total >= 0.60:
+            out["innerOuter"] = "inner"
+        elif outer_top / top_total >= 0.50:
+            out["innerOuter"] = "outer"
+    return out
+
+
+# ------------------------------------------------------------------
+# Per-horse inputs from the pack itself.
+# ------------------------------------------------------------------
+
+def _recent_runs(horse: dict) -> list:
+    """Last five runs, most recent first.  Each run keeps the
+    fields the procedure reads: running order (corner positions),
+    the margin to the winner, the finish and the field size, and
+    the class evidence (opponentLevel) where the pack carries it.
+    Fields a pack does not carry stay None and the rules that need
+    them simply do not fire — nothing is reconstructed."""
+    raw = [r for r in (horse.get("recentRaces") or []) if isinstance(r, dict)]
+    raw.sort(key=lambda r: str(r.get("date") or ""), reverse=True)
+    out = []
+    for r in raw[:5]:
+        try:
+            n = int(r.get("fieldSize") or 0)
+        except (TypeError, ValueError):
+            n = 0
+        try:
+            finish = int(r.get("finish"))
+        except (TypeError, ValueError):
+            finish = None
+        cp = [c for c in (r.get("cornerPositions") or []) if c is not None]
+        cp_f = (cp[0] / n) if (cp and n) else None
+        led = bool(cp and cp[0] == 1)
+        margin = r.get("marginSeconds")
+        if margin is None:
+            margin = r.get("timeBehindWinner")
+        try:
+            margin = float(margin) if margin is not None else None
+        except (TypeError, ValueError):
+            margin = None
+        level = r.get("opponentLevel")
+        try:
+            level = float(level) if level is not None else None
+        except (TypeError, ValueError):
+            level = None
+        surf = str(r.get("surface") or "")
+        if surf == "ダ":
+            surf = "ダート"
+        out.append({
+            "date": str(r.get("date") or ""), "finish": finish, "n": n,
+            "cpF": cp_f, "led": led, "margin": margin, "level": level,
+            "track": r.get("track"), "surface": surf,
+            "distance": r.get("distance"),
+            "condition": r.get("condition"),
+        })
+    return out
+
+
+def _style_of(runs: list):
+    xs = [r["cpF"] for r in runs if r["cpF"] is not None]
+    if len(xs) < 2:
+        return None, None
+    m = statistics.median(xs)
+    return ("F" if m <= 0.34 else ("B" if m >= 0.67 else "M")), m
+
+
+def _run_score(run: dict) -> float:
+    """One run's ability reading: where it finished in the field
+    and how far behind the winner it was, weighted by the class
+    evidence when the pack carries it (opponentLevel)."""
+    pct = run["finish"] / run["n"]
+    margin = run["margin"]
+    m = min(max(margin, 0.0), 4.0) if margin is not None else 2.0
+    score = (1.0 - pct) * 6.0 - m * 1.5
+    if run["level"] is not None:
+        score *= _clamp(1.0 + 0.03 * (run["level"] - 5.0), 0.85, 1.25)
+    return score
+
+
+def _ability(horse_runs: list, detail: dict, all_bases: list):
+    """Procedure step 4: ability from the last five runs, plus the
+    distance / course / going aptitude read off the horse's own
+    record.  Returns (score, reasons)."""
+    reasons = []
+    known = [r for r in horse_runs
+             if r["finish"] is not None and r["n"]]
+    if not known:
+        return None, reasons
+    weights = [1.0, 0.85, 0.7, 0.6, 0.5]
+    scores = [_run_score(r) for r in known]
+    wsum = sum(weights[i] for i in range(len(scores)))
+    base = sum(scores[i] * weights[i] for i in range(len(scores))) / wsum
+    score = base
+
+    def _aptitude(key_fn, target, label_pos, label_neg, cap=1.0):
+        nonlocal score
+        here = [s for r, s in zip(known, scores) if key_fn(r) == target]
+        rest = [s for r, s in zip(known, scores) if key_fn(r) != target]
+        if len(here) >= 2 and rest:
+            diff = _clamp(statistics.mean(here) - statistics.mean(rest),
+                          -cap, cap)
+            if diff >= 0.4:
+                reasons.append({"step": "ability", "points": round(diff, 1),
+                                "label": label_pos})
+                score += diff
+            elif diff <= -0.4:
+                reasons.append({"step": "ability", "points": round(diff, 1),
+                                "label": label_neg})
+                score += diff
+
+    _aptitude(lambda r: r["track"], detail.get("track"),
+              "当該コースで好走が多い", "当該コースで結果が出ていない")
+    _aptitude(lambda r: r["surface"], detail.get("surface"),
+              "この馬場種別で好走が多い", "この馬場種別で結果が出ていない")
+
+    dist = detail.get("distance")
+    if dist:
+        def _near(r):
+            d = r.get("distance")
+            return None if not d else (
+                "near" if abs(float(d) - float(dist)) <= 200 else "far")
+        _aptitude(_near, "near",
+                  "近い距離で好走が多い", "近い距離で結果が出ていない")
+    cond = detail.get("condition")
+    if cond:
+        _aptitude(lambda r: r["condition"], cond,
+                  "この馬場状態で好走が多い", "この馬場状態で結果が出ていない",
+                  cap=0.7)
+    # Ability evidence worth naming on its own.
+    if len(known) >= 4 and sum(1 for r in known if r["finish"] <= 3) >= 3:
+        reasons.append({"step": "ability", "points": 0,
+                        "label": "近5走で3着内が安定"})
+    lat = known[0]
+    if (lat["finish"] is not None and lat["finish"] >= 4
+            and lat["margin"] is not None and lat["margin"] <= 0.5
+            and lat["level"] is not None and lat["level"] >= 7):
+        reasons.append({"step": "ability", "points": 0,
+                        "label": "前走は格の高いレースで着差の小さい敗戦"})
+    return score, reasons
+
+
+def _comment_points(text: str) -> int:
+    if not text:
+        return 0
+    pos = any(p in text for p in COMMENT_POSITIVE)
+    neg = any(p in text for p in COMMENT_NEGATIVE)
+    if pos and not neg:
+        return 1
+    if neg and not pos:
+        return -1
+    return 0
+
+
+# ------------------------------------------------------------------
+# Ticket plan (procedure step 7).
+# ------------------------------------------------------------------
+
+def _ticket_plan(ranked: list) -> dict:
+    """ranked: horses sorted by final rank, each with probability."""
+    if len(ranked) < 3:
+        return {"type": "見送り", "axis": [], "partners": [],
+                "combos": [], "note": "頭数が少なく買い目を作らない"}
+    p = [h["probability"] for h in ranked]
+    nos = [h["horseNumber"] for h in ranked]
+    if p[0] >= 0.32 and (p[0] - p[1]) >= 0.08 and p[1] < 0.22:
+        partners = nos[1:7]
+        combos = [[nos[0], a, b] for i, a in enumerate(partners)
+                  for b in partners[i + 1:]]
+        return {"type": "3連複流し", "axis": [nos[0]],
+                "partners": partners, "combos": combos,
+                "note": "軸が堅く相手が混戦のため軸から6頭流し"}
+    if p[0] >= 0.24 and p[1] >= 0.18 and (p[1] - p[2]) >= 0.07:
+        kind = "馬連" if p[1] >= 0.22 else "ワイド"
+        return {"type": kind, "axis": nos[:2], "partners": [],
+                "combos": [nos[:2]],
+                "note": "上位2頭が抜けている"}
+    if p[0] < 0.15:
+        return {"type": "見送り", "axis": [], "partners": [],
+                "combos": [], "note": "混戦で見送り"}
+    box = nos[:5]
+    combos = [[a, b, c] for i, a in enumerate(box)
+              for j, b in enumerate(box) if j > i
+              for c in box if c > b]
+    return {"type": "3連複ボックス", "axis": [], "partners": box,
+            "combos": combos, "note": "混戦のため上位5頭ボックス"}
+
+
+# ------------------------------------------------------------------
+# Evaluation (the owner's procedure, steps 2-7).
+# ------------------------------------------------------------------
+
+def evaluate_detail(detail: dict, agg: dict, today_bias: dict = None):
+    """Build the fourPillar (オリジナル) block for one detail."""
+    if not isinstance(detail, dict):
+        return None
+    horses = [h for h in (detail.get("horses") or [])
+              if isinstance(h, dict) and not h.get("scratched")]
+    runners = []
+    for h in horses:
+        try:
+            no = int(h.get("horseNumber") or 0)
+        except (TypeError, ValueError):
+            continue
+        if no >= 1:
+            runners.append({"horseNumber": no, "raw": h})
+    if len(runners) < 2:
+        return None
+    n = len(runners)
+    track = detail.get("track")
+    surf = detail.get("surface")
+    band = _dist_band(detail.get("distance"))
+    is_jra = str(detail.get("circuit") or "") == "中央" \
+        or str(detail.get("id") or "").startswith("jra-")
+    race_date = str(detail.get("date") or "")
+
+    # --- step 1/4 inputs: runs, style, ability ---
+    info = {}
+    bases = []
+    for r in runners:
+        runs = _recent_runs(r["raw"])
+        style, med = _style_of(runs)
+        info[r["horseNumber"]] = {"runs": runs, "style": style,
+                                  "medianCpF": med, "ability": None,
+                                  "reasons": []}
+    for r in runners:
+        sc, rs = _ability(info[r["horseNumber"]]["runs"], detail, bases)
+        info[r["horseNumber"]]["ability"] = sc
+        info[r["horseNumber"]]["reasons"].extend(rs)
+        if sc is not None:
+            bases.append(sc)
+    if not bases:
+        return None
+    bases_sorted = sorted(bases)
+    debut_fill = bases_sorted[max(0, int(len(bases_sorted) * 0.3) - 1)] - 0.5
+    for r in runners:
+        ent = info[r["horseNumber"]]
+        if ent["ability"] is None:
+            ent["ability"] = debut_fill
+            ent["reasons"].append({"step": "ability", "points": 0,
+                                    "label": "過去走の材料がなく能力は控えめに評価"})
+
+    # --- step 2: shape ---
+    lead = []
+    for r in runners:
+        ent = info[r["horseNumber"]]
+        led_count = sum(1 for run in ent["runs"] if run["led"])
+        ent["lead"] = bool(
+            led_count >= 1
+            or (ent["medianCpF"] is not None and ent["medianCpF"] <= 0.25))
+        if ent["lead"]:
+            lead.append(r["horseNumber"])
+    pace = "スロー" if len(lead) <= 1 else ("平均" if len(lead) <= 3 else "ハイ")
+
+    # --- step 3: bias (today first, history behind it) ---
+    hist = _history_bias(agg, track, surf, band)
+    bias = {"frontBack": hist["frontBack"], "frontBackSource": "history",
+            "innerOuter": hist["innerOuter"], "innerOuterSource": "history",
+            "todayRaces": 0}
+    if today_bias:
+        bias["todayRaces"] = today_bias.get("races", 0)
+        if today_bias.get("frontBack"):
+            bias["frontBack"] = today_bias["frontBack"]
+            bias["frontBackSource"] = "today"
+        if today_bias.get("innerOuter"):
+            bias["innerOuter"] = today_bias["innerOuter"]
+            bias["innerOuterSource"] = "today"
+
+    # --- step 5: overlay ability with position ---
+    for r in runners:
+        no = r["horseNumber"]
+        ent = info[no]
+        st = ent["style"]
+        pos = 0.0
+        if st == "F":
+            if pace == "スロー":
+                pos += 1.0
+                ent["reasons"].append({"step": "pace", "points": 1.0,
+                                        "label": "スロー想定で先行が有利"})
+            elif pace == "ハイ":
+                pos -= 1.0
+                ent["reasons"].append({"step": "pace", "points": -1.0,
+                                        "label": "ハイ想定で先行は競り合いが不利"})
+        elif st == "B":
+            if pace == "ハイ":
+                pos += 1.0
+                ent["reasons"].append({"step": "pace", "points": 1.0,
+                                        "label": "ハイ想定で差しが届く"})
+            elif pace == "スロー":
+                pos -= 1.0
+                ent["reasons"].append({"step": "pace", "points": -1.0,
+                                        "label": "スロー想定で後方は届きにくい"})
+        if bias["frontBack"] == "front":
+            if st == "F":
+                pos += 0.7
+                ent["reasons"].append({"step": "bias", "points": 0.7,
+                                        "label": "前が残る馬場で脚質に合う"})
+            elif st == "B":
+                pos -= 0.7
+                ent["reasons"].append({"step": "bias", "points": -0.7,
+                                        "label": "前が残る馬場で脚質に合わない"})
+        elif bias["frontBack"] == "closer":
+            if st == "B":
+                pos += 0.7
+                ent["reasons"].append({"step": "bias", "points": 0.7,
+                                        "label": "差しが届く馬場で脚質に合う"})
+            elif st == "F":
+                pos -= 0.7
+                ent["reasons"].append({"step": "bias", "points": -0.7,
+                                        "label": "差しが届く馬場で脚質に合わない"})
+        rn = no / n
+        if bias["innerOuter"] == "inner":
+            if rn <= 1 / 3:
+                pos += 0.5
+                ent["reasons"].append({"step": "bias", "points": 0.5,
+                                        "label": "内が伸びる馬場で内の馬番"})
+            elif rn >= 2 / 3:
+                pos -= 0.5
+                ent["reasons"].append({"step": "bias", "points": -0.5,
+                                        "label": "内が伸びる馬場で外の馬番"})
+        elif bias["innerOuter"] == "outer":
+            if rn >= 2 / 3:
+                pos += 0.5
+                ent["reasons"].append({"step": "bias", "points": 0.5,
+                                        "label": "外が伸びる馬場で外の馬番"})
+            elif rn <= 1 / 3:
+                pos -= 0.5
+                ent["reasons"].append({"step": "bias", "points": -0.5,
+                                        "label": "外が伸びる馬場で内の馬番"})
+        ent["position"] = pos
+        ent["score5"] = ent["ability"] + pos
+
+    # --- step 6: fine adjustment (mark moves at most one step) ---
+    for r in runners:
+        no = r["horseNumber"]
+        ent = info[no]
+        h = r["raw"]
+        fine = 0.0
+        runs = ent["runs"]
+        if runs and race_date and runs[0]["date"]:
+            try:
+                y, m, d = (int(x) for x in race_date.split("-"))
+                y2, m2, d2 = (int(x) for x in runs[0]["date"].split("-"))
+                gap = (_date(y, m, d) - _date(y2, m2, d2)).days
+            except Exception:
+                gap = None
+            if gap is not None and gap >= 120:
+                fine -= 0.4
+                ent["reasons"].append({"step": "fine", "points": -0.4,
+                                        "label": "休み明けで割り引き"})
+            elif gap is not None and gap <= 8:
+                fine -= 0.2
+                ent["reasons"].append({"step": "fine", "points": -0.2,
+                                        "label": "間隔が詰まっている"})
+        jk = str(h.get("jockey") or "").strip()
+        if jk and agg:
+            ja = agg["jockAll"].get(jk)
+            if ja and ja["runs"] >= 50:
+                overall = ja["wins"] / ja["runs"]
+                form = agg["jockForm"].get(jk) or []
+                recent = [t for t in form
+                          if t[0] < race_date][-12:]
+                r_runs = sum(t[1] for t in recent)
+                r_wins = sum(t[2] for t in recent)
+                if r_runs >= 15:
+                    rr = r_wins / r_runs
+                    if rr >= overall + 0.05:
+                        fine += 0.4
+                        ent["reasons"].append(
+                            {"step": "jockey", "points": 0.4,
+                             "label": "騎手が最近好調"})
+                    elif rr <= overall - 0.05:
+                        fine -= 0.4
+                        ent["reasons"].append(
+                            {"step": "jockey", "points": -0.4,
+                             "label": "騎手が最近不調"})
+                jt = agg["jockTrack"].get((jk, track))
+                if jt and jt["runs"] >= 15:
+                    tr = jt["wins"] / jt["runs"]
+                    if tr >= overall + 0.04:
+                        fine += 0.4
+                        ent["reasons"].append(
+                            {"step": "jockey", "points": 0.4,
+                             "label": "騎手の当該場成績が良い"})
+                    elif tr <= overall - 0.04:
+                        fine -= 0.4
+                        ent["reasons"].append(
+                            {"step": "jockey", "points": -0.4,
+                             "label": "騎手の当該場成績が良くない"})
+        if is_jra:
+            comment = h.get("stableComment") or {}
+            text = str(comment.get("text") or "") \
+                if isinstance(comment, dict) else ""
+            cp = _comment_points(text)
+            if cp > 0:
+                fine += 0.4
+                ent["reasons"].append({"step": "comment", "points": 0.4,
+                                        "label": "陣営コメントが前向き"})
+            elif cp < 0:
+                fine -= 0.4
+                ent["reasons"].append({"step": "comment", "points": -0.4,
+                                        "label": "陣営コメントが慎重"})
+        ent["fine"] = _clamp(fine, -0.8, 0.8)
+        ent["score"] = ent["score5"] + ent["fine"]
+
+    # Ranks after step 5, then the constrained final order: the
+    # fine adjustment may move a horse's mark at most one step.
+    order5 = sorted(runners, key=lambda r: (
+        -info[r["horseNumber"]]["score5"], r["horseNumber"]))
+    rank5 = {r["horseNumber"]: i + 1 for i, r in enumerate(order5)}
+    order = sorted(runners, key=lambda r: (
+        -info[r["horseNumber"]]["score"], -info[r["horseNumber"]]["score5"],
+        r["horseNumber"]))
+    seq = [r["horseNumber"] for r in order]
+    for _ in range(200):
+        bad = None
+        for i, no in enumerate(seq):
+            if abs((i + 1) - rank5[no]) > 1:
+                bad = (i, no)
+                break
+        if bad is None:
+            break
+        i, no = bad
+        step = 1 if (i + 1) < rank5[no] else -1
+        seq[i], seq[i + step] = seq[i + step], seq[i]
+
+    # --- probability: softmax of the final score (no odds),
+    # dealt along the final ranking so the displayed probability
+    # order always agrees with the marks (the fine adjustment may
+    # have been held to its one-step limit). ---
+    ability_order = sorted(
+        runners, key=lambda r: (-info[r["horseNumber"]]["ability"],
+                                r["horseNumber"]))
+    ability_rank = {r["horseNumber"]: i + 1
+                    for i, r in enumerate(ability_order)}
+    top = max(info[no]["score"] for no in seq)
+    weights = sorted(
+        (math.exp((info[no]["score"] - top) / SOFTMAX_T) for no in seq),
+        reverse=True)
+    tot = sum(weights) or 1.0
+    prob_by_no = {no: weights[i] / tot for i, no in enumerate(seq)}
+
+    horses_out = []
+    for i, no in enumerate(seq):
+        ent = info[no]
+        horses_out.append({
+            "horseNumber": no,
+            "abilityScore": round(ent["ability"], 2),
+            "abilityRank": ability_rank[no],
+            "positionPoints": round(ent["position"], 1),
+            "finePoints": round(ent["fine"], 1),
+            "score": round(ent["score"], 2),
+            "probability": round(prob_by_no[no], 4),
+            "mark": MARKS[i] if i < len(MARKS) else "",
+            "reasons": ent["reasons"],
+        })
+    by_no = {h["horseNumber"]: h for h in horses_out}
+    ranked = [by_no[no] for no in seq]
+    return {
+        "version": VERSION,
+        "label": "オリジナル",
+        "method": "owner-procedure-2026-12-06",
+        "oddsUsed": False,
+        "probabilityMethod": (
+            f"softmax(finalScore, T={SOFTMAX_T}) dealt in final-rank order"),
+        "aggregateThrough": (agg or {}).get("through") or "",
+        "scenario": {"pace": pace, "leadCount": len(lead),
+                     "leadHorses": lead},
+        "bias": bias,
+        "horses": sorted(horses_out, key=lambda h: h["horseNumber"]),
+        "ticketPlan": _ticket_plan(ranked),
+    }
+
+
+# ------------------------------------------------------------------
+# Attach (same final-point pattern as attach_stable_comments).
+# ------------------------------------------------------------------
+
+def attach_four_pillar(model, out_dir: Path) -> dict:
+    """Attach the fourPillar block to every detail.  Fail-soft:
+    any problem leaves the model untouched.  Returns counts."""
+    report = {"races": 0, "horses": 0}
+    date = str(getattr(model, "date", "") or "")
+    if not (len(date) == 10 and date[4] == "-" and date[7] == "-"):
+        return report
+    try:
+        results_dir = _results_dir(out_dir)
+        agg = _load_aggregates(results_dir, date) if results_dir else None
+        details = getattr(model, "details", None) or {}
+        for rid, detail in details.items():
+            if not isinstance(detail, dict):
+                continue
+            tb = _today_bias(details, detail.get("track"),
+                             detail.get("surface"), rid)
+            block = evaluate_detail(detail, agg, tb)
+            if block is None:
+                continue
+            detail["fourPillar"] = block
+            report["races"] += 1
+            report["horses"] += len(block["horses"])
+    except Exception as exc:  # the original view never blocks a build
+        print("STATIC_API_FOUR_PILLAR_WARN", repr(exc))
+        return {"races": 0, "horses": 0}
+    if report["races"]:
+        print("STATIC_API_FOUR_PILLAR", date,
+              "races", report["races"], "horses", report["horses"])
+    return report
