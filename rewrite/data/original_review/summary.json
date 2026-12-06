@@ -1,0 +1,47 @@
+{
+ "version": "original-review-v1",
+ "generatedAt": "2026-12-06T19:11:08+09:00",
+ "total": {
+  "races": 0,
+  "original": {
+   "races": 0,
+   "honmeiHits": 0,
+   "top3": 0,
+   "top5": 0,
+   "logLossSum": 0.0,
+   "logLossN": 0,
+   "honmeiRate": null,
+   "top3Rate": null,
+   "top5Rate": null,
+   "logLoss": null
+  },
+  "market": {
+   "races": 0,
+   "honmeiHits": 0,
+   "top3": 0,
+   "top5": 0,
+   "logLossSum": 0.0,
+   "logLossN": 0,
+   "honmeiRate": null,
+   "top3Rate": null,
+   "top5Rate": null,
+   "logLoss": null
+  },
+  "tickets": {
+   "placed": 0,
+   "hits": 0,
+   "hitRate": null
+  },
+  "categories": {
+   "展開": 0,
+   "バイアス": 0,
+   "買い方": 0,
+   "能力": 0,
+   "その他": 0
+  },
+  "honmeiHitRaces": 0
+ },
+ "byDate": {},
+ "byCircuit": {},
+ "pendingRaces": []
+}
