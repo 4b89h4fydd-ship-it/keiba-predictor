@@ -141,6 +141,17 @@ a race netkeiba published no comment table for, and every NAR
 race (the collection lane does not gather comments there), keeps
 its horses comment-less.
 
+Original view: at the same final point, after the comments,
+``attach_four_pillar`` computes the app's second forecast
+(オリジナル) by the owner's own odds-free procedure
+(2026-12-06): ability read off every runner's last five runs
+(margins and class, never odds), overlaid with the race shape
+and the course bias, fine-adjusted by at most one mark step,
+with the bias history and rider tables folded walk-forward from
+the results archive.  The block also carries the procedure's
+own ticket plan.  It is display-only: it never changes the
+issued forecast, the marks, the bets or any post.
+
 With ``--merge-existing`` the input model is overlaid on the packs
 already in ``--out-dir`` for the same date instead of replacing them.
 Delta payloads (the realtime sync lane's ``live-payload.json`` carries
@@ -918,6 +929,32 @@ def attach_stable_comments(model: DayModel, out_dir: Path) -> dict:
         print("STATIC_API_STABLE_COMMENTS", model.date,
               "races", report["races"], "horses", report["horses"])
     return report
+
+
+def attach_four_pillar(model: DayModel, out_dir: Path) -> dict:
+    """Attach the original forecast block.
+
+    The app shows two forecasts side by side (2026-12-06, user
+    order): the issued one (市場) and a second reading built by
+    the owner's own odds-free procedure (オリジナル) — ability
+    from the last five runs, the race shape, the course bias,
+    and fine adjustments from the rider's form and the stable
+    comment.  It never feeds back into the issued forecast, the
+    marks or the bets.  The computation lives in
+    scripts/arvexq_four_pillar.py (stdlib-only) and runs here,
+    at the same final point as the stable comments — after
+    them, because the comment is one of its inputs on JRA
+    races.  Fail-soft: any problem leaves the model untouched.
+    """
+    try:
+        here = Path(__file__).resolve().parent
+        if str(here) not in sys.path:
+            sys.path.insert(0, str(here))
+        import arvexq_four_pillar
+        return arvexq_four_pillar.attach_four_pillar(model, out_dir)
+    except Exception as exc:  # the original view never blocks a build
+        print("STATIC_API_FOUR_PILLAR_WARN", repr(exc))
+        return {"races": 0, "horses": 0}
 
 
 def carry_over_day_statuses(model: DayModel, out_dir: Path) -> list[str]:
@@ -1800,6 +1837,12 @@ def main() -> int:
         # the one point every lane's packs pass through — or the
         # app and the per-horse diagnosis never see them.
         attach_stable_comments(model, Path(args.out_dir))
+        # Same point for the original (four-pillar) view: it reads
+        # the assembled roster, the issued probabilities and — on
+        # JRA races — the stable comments grafted just above, and
+        # attaches a display-only second forecast block.  It never
+        # alters the issued forecast itself.
+        attach_four_pillar(model, Path(args.out_dir))
     except Exception as e:  # fail soft: keep the last good packs deployed
         print(f"STATIC_API_INPUT_FAILED {e!r}")
         return 2
