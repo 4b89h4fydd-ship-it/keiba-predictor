@@ -18,7 +18,13 @@ function fingerprint(text){
   return h.toString(16).padStart(16,'0');
 }
 const styleBaseline={
-  "arvexq/ui/static/styles.css": "83535f9e0ab6a755",
+  "arvexq/ui/static/styles.css": "dcd40f35a060fcbb",
+  // Re-pinned 2026-12-06 (late night, label removal): the
+  // user ordered every market / original word label off the
+  // screen (repeated the same night); the original side of
+  // the combined-marks table and the original toggle tab
+  // gain the same pale amber ground as the card column so
+  // the two sides read apart by position and colour only.
   // Re-pinned 2026-12-06 (late night): user correction —
   // the ミックス mark column (pale blue ground) is removed
   // and the combined marks become a by-mark list under the
@@ -184,7 +190,16 @@ const layoutBaseline={
   // are unchanged.  User correction: "そんなんもとめてない。
   // 市場の印とオリジナルの印を合わせてってゆうとんねん",
   // confirmed on a 中京11R sample ("そう").
-  "renderRace": "0c6d1d92de4af616"
+  // Re-pinned 2026-12-06 (late night, label removal): the
+  // market / original word labels come off the racecard
+  // headings, the toggle tabs (both read the win-probability
+  // caption; the original tab carries the amber class) and
+  // the combined-marks table headings; the two mark columns
+  // stay, told apart by position and the amber ground.  The
+  // user had ordered the two names as headings earlier the
+  // same day and reversed it the same night, repeatedly:
+  // the tags are not gone, do it properly.
+  "renderRace": "102e92cb6e90e28b"
 };
 const baseSource=baselineRef?baseText('arvexq/ui/static/app.js'):null;
 for(const [name,expected] of Object.entries(layoutBaseline))
