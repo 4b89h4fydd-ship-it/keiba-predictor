@@ -39,8 +39,7 @@ table.racecard{width:100%;border-collapse:collapse;table-layout:fixed}
 table.racecard col.col-number{width:36px}
 table.racecard col.col-mark{width:36px}
 table.racecard col.col-winprob{width:66px}
-table.racecard col.col-popularity{width:40px}
-table.racecard col.col-odds{width:58px}
+table.racecard col.col-oddspop{width:64px}
 table.racecard th,table.racecard td{border-bottom:1px solid #dddddd;padding:6px;text-align:left;font-weight:400;vertical-align:middle}
 table.racecard th:not(:first-child),table.racecard td:not(:first-child){border-left:1px solid #eeeeee}
 table.racecard th{background:#f7f7f7;font-size:12px;color:#555555;border-bottom:1px solid #cccccc;text-align:center}
@@ -48,15 +47,24 @@ table.racecard th.name{text-align:left}
 table.racecard tbody td{height:52px}
 table.racecard td.number{text-align:center;font-weight:700}
 table.racecard td.mark{text-align:center;font-weight:700;font-size:17px}
-table.racecard td.winprob,table.racecard td.popularity,table.racecard td.odds{text-align:center;font-weight:600;white-space:nowrap}
+table.racecard td.winprob{text-align:center;font-weight:600;white-space:nowrap}
+/* オッズ・人気 stacked cell (2026-12-06, user order): odds on
+   the top line, "N人気" under it, one column for both so the
+   horse name gets the freed width.  Tappable headings sort. */
+table.racecard td.oddspop{text-align:center;white-space:nowrap}
+table.racecard td.oddspop .odds-line{font-weight:700;font-size:15px;line-height:1.35}
+table.racecard td.oddspop .pop-line{font-size:11px;color:#666666;line-height:1.35}
+table.racecard th.sortable{cursor:pointer}
+table.racecard th.sorted{color:#111111;font-weight:700}
 /* The オリジナル (four-pillar) mark column carries a pale amber
    ground so the two marks read apart at a glance: plain = 市場,
    tinted = オリジナル. */
 table.racecard th.mark-original,table.racecard td.mark-original{background:#fff8e1}
 /* Win-odds colouring (racing-paper / netkeiba convention):
-   single-digit odds in red, three-digit odds in blue. */
-table.racecard td.odds-low{color:#e60012;font-weight:700}
-table.racecard td.odds-high{color:#0055c8}
+   single-digit odds in red, three-digit odds in blue.  The
+   classes sit on the odds line inside the stacked cell. */
+table.racecard td.oddspop .odds-low{color:#e60012}
+table.racecard td.oddspop .odds-high{color:#0055c8}
 /* 市場 / オリジナル toggle above the racecard. */
 .fp-toggle{display:flex;gap:6px;margin:0 0 8px}
 .fp-tab{flex:1;padding:9px 4px;border:1px solid #555555;border-radius:8px;background:#ffffff;color:#222222;font-size:14px;font-weight:700}
@@ -68,7 +76,7 @@ table.racecard td.name .fp-reason{font-size:11px;color:#8f6d00;line-height:1.4;w
 .fp-plan-title{font-weight:700;font-size:14px}
 .fp-plan-body{font-size:14px;margin-top:2px}
 .fp-plan-note{font-size:12px;color:#666666;margin-top:2px}
-table.racecard td.name .hname{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35}
+table.racecard td.name .hname{font-weight:600;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35}
 table.racecard td.name .hsub{font-size:12px;color:#888888;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35;min-height:16px}
 table.racecard td.name .hsub{font-size:12px;color:#888888;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35;min-height:16px}
 
