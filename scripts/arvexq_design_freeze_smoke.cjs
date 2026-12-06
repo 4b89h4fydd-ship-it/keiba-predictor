@@ -18,7 +18,11 @@ function fingerprint(text){
   return h.toString(16).padStart(16,'0');
 }
 const styleBaseline={
-  "arvexq/ui/static/styles.css": "64c69913fef3b63a",
+  "arvexq/ui/static/styles.css": "6df91d6af0d130bc",
+  // Re-pinned 2026-12-06 (night): user-directed racecard
+  // change — the card gains the ミックス mark column (pale
+  // blue ground) beside 市場 / オリジナル.  User order:
+  // "市場とオリジナルの印をまぜたやつだして".
   // Re-pinned 2026-12-06 (evening): user-directed racecard
   // changes — 人気 and オッズ merge into one stacked column
   // (odds on top, "N人気" below) and the freed width goes to a
@@ -156,7 +160,14 @@ const layoutBaseline={
   // 2カラムを1カラムにまとめて上下2段", "出走表を並び替え
   // できるように", "買い目は市場／オリジナル／おすすめに
   // 分けて出す。ただしタグは付けない".
-  "renderRace": "0d0b83cf0e3b4f92"
+  // Re-pinned 2026-12-06 (night): user-directed racecard
+  // change — a third always-on mark column, ミックス (the
+  // 市場 and オリジナル marks scored ◎=5 … ☆=1, added per
+  // horse, top five totals dealt ◎○▲△☆ by the build as
+  // detail.mixedMarks).  The toggle, sorting and the rest of
+  // the card are unchanged.  User order: "市場とオリジナル
+  // の印をまぜたやつだして".
+  "renderRace": "ccd7314c69f2a9dc"
 };
 const baseSource=baselineRef?baseText('arvexq/ui/static/app.js'):null;
 for(const [name,expected] of Object.entries(layoutBaseline))
