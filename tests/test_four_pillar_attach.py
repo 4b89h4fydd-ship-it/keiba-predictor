@@ -284,3 +284,57 @@ class AttachTest(TestCase):
         report = build_mod.attach_four_pillar(model, out_dir)
         self.assertEqual(report["races"], 1)
         self.assertIn("fourPillar", detail)
+
+
+class RecommendedTest(TestCase):
+    """おすすめ: the two forecasts' marks pooled (user order
+    2026-12-06).  Probabilities are never averaged — the pool is
+    built from the marks alone, both-marked horses first."""
+
+    def _block(self, marks):
+        return {"horses": [{"horseNumber": no, "mark": mk}
+                            for no, mk in marks.items()]}
+
+    def test_pool_unions_marks_and_prefers_both_marked(self):
+        detail = {"predictionMarks": [
+            {"horseNumber": 1, "mark": "◎"},
+            {"horseNumber": 2, "mark": "○"},
+            {"horseNumber": 3, "mark": "▲"}]}
+        block = self._block({2: "◎", 3: "○", 4: "▲"})
+        rec = fp.build_recommended(detail, block)
+        self.assertIsNotNone(rec)
+        self.assertEqual(rec["label"], "おすすめ")
+        self.assertFalse(rec["oddsUsed"])
+        order = [h["horseNumber"] for h in rec["horses"]]
+        # Both-marked horses lead the pool (2: ○+◎, 3: ▲+○),
+        # then the single-marked ones by their mark points.
+        self.assertEqual(order, [2, 3, 1, 4])
+        by_no = {h["horseNumber"]: h for h in rec["horses"]}
+        self.assertTrue(by_no[2]["both"])
+        self.assertTrue(by_no[3]["both"])
+        self.assertFalse(by_no[1]["both"])
+        self.assertEqual(by_no[2]["mark"], "◎")
+        self.assertIn("ticketPlan", rec)
+        total = sum(h["probability"] for h in rec["horses"])
+        self.assertAlmostEqual(total, 1.0, places=2)
+
+    def test_pool_too_small_is_none(self):
+        detail = {"predictionMarks": [{"horseNumber": 1, "mark": "◎"}]}
+        block = self._block({1: "◎"})
+        self.assertIsNone(fp.build_recommended(detail, block))
+
+    def test_attach_adds_recommended_beside_four_pillar(self):
+        _, out_dir = AttachTest._setup(self, with_archive=False)
+        horses = [_horse(1, _strong_runs())] + [
+            _horse(i, _weak_runs()) for i in range(2, 7)]
+        detail = _detail(horses)
+        detail["predictionMarks"] = [
+            {"horseNumber": 1, "mark": "◎"},
+            {"horseNumber": 2, "mark": "○"}]
+        model = build_mod.DayModel(DATE)
+        model.details[detail["id"]] = detail
+        report = build_mod.attach_four_pillar(model, out_dir)
+        self.assertEqual(report["recommended"], 1)
+        self.assertIn("recommended", detail)
+        self.assertIn("ticketPlan", detail["recommended"])
+
