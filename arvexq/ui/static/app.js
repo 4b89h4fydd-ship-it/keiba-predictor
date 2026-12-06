@@ -111,7 +111,9 @@
   }
 
   /* Per-horse detail for the name sub-line, keyed by horse name:
-     sex+age, jockey and carried weight. These live on horses[] in
+     sex+age, jockey and carried weight, plus the popularity and
+     win odds the racecard's 人気 / オッズ columns read.  These live
+     on horses[] in
      both circuits (raceCardView.sexAge is blank in the packs and
      raceCardView itself is empty for NAR), so horses[] is the single
      source; items that are absent stay absent. */
@@ -123,10 +125,14 @@
       if (h.sex) sexAge += String(h.sex);
       if (h.age != null && h.age !== '') sexAge += String(h.age);
       var cw = Number(h.carriedWeight);
+      var pop = Number(h.popularity);
+      var wo = Number(h.winOdds);
       map[String(h.name)] = {
         sexAge: sexAge,
         jockey: h.jockey ? String(h.jockey) : '',
-        carriedWeight: isFinite(cw) && cw > 0 ? cw.toFixed(1) : ''
+        carriedWeight: isFinite(cw) && cw > 0 ? cw.toFixed(1) : '',
+        popularity: isFinite(pop) && pop >= 1 ? pop : null,
+        winOdds: isFinite(wo) && wo > 0 ? wo : null
       };
     });
     return map;
@@ -157,10 +163,12 @@
     });
     var details = horseDetailByName(detail);
     rows.forEach(function (row) {
-      var d = details[row.name] || { sexAge: '', jockey: '', carriedWeight: '' };
+      var d = details[row.name] || { sexAge: '', jockey: '', carriedWeight: '', popularity: null, winOdds: null };
       row.sexAge = d.sexAge;
       row.jockey = d.jockey;
       row.carriedWeight = d.carriedWeight;
+      row.popularity = d.popularity;
+      row.winOdds = d.winOdds;
     });
     var probs = probabilitiesByNumber(detail);
     rows.forEach(function (row) {
@@ -200,6 +208,40 @@
       if (m && m.horseNumber != null && m.markSymbol) map[Number(m.horseNumber)] = String(m.markSymbol);
     });
     return map;
+  }
+
+  /* Original (four-pillar) view per horse number: the second
+     forecast block the build attaches beside the issued one
+     (detail.fourPillar).  The racecard shows both marks at all
+     times — 市場 (the issued forecast) and オリジナル (this
+     block) — and the 勝率 column follows the 市場 / オリジナル
+     toggle.  Races whose pack carries no block stay blank in the
+     オリジナル column and get no toggle. */
+  function fourPillarByNumber(detail) {
+    var fp = detail.fourPillar || {};
+    var map = {};
+    (Array.isArray(fp.horses) ? fp.horses : []).forEach(function (h) {
+      if (h && h.horseNumber != null) map[Number(h.horseNumber)] = h;
+    });
+    return map;
+  }
+
+  var FP_STEP_LABELS = { ability: '能力', pace: '展開', bias: '馬場', jockey: '騎手', comment: '陣営', fine: '微調整' };
+
+  /* Win-odds colouring, the racing-paper / netkeiba convention:
+     single-digit odds (the well-backed horses) in red so they stand
+     out, three-digit odds in blue, everything between in the plain
+     ink.  Applied to the text colour only; the cell keeps the
+     racecard's ground. */
+  function oddsClass(odds) {
+    if (odds == null) return 'odds';
+    if (odds < 10) return 'odds odds-low';
+    if (odds >= 100) return 'odds odds-high';
+    return 'odds';
+  }
+
+  function formatOdds(odds) {
+    return odds != null ? odds.toFixed(1) : '';
   }
 
   var app = document.getElementById('app');
@@ -1950,43 +1992,115 @@
       tags.appendChild(tkChip);
       app.appendChild(tags);
       var marks = marksByNumber(detail);
-      var table = el('table', 'racecard');
-      var colgroup = document.createElement('colgroup');
-      ['col-number', 'col-mark', 'col-name', 'col-winprob', 'col-top3prob'].forEach(function (c) {
-        var col = document.createElement('col');
-        col.className = c;
-        colgroup.appendChild(col);
-      });
-      table.appendChild(colgroup);
-      var thead = el('thead');
-      var htr = el('tr');
-      htr.appendChild(el('th', 'number', '馬番'));
-      htr.appendChild(el('th', 'mark', '印'));
-      htr.appendChild(el('th', 'name', '馬名'));
-      htr.appendChild(el('th', 'winprob', '勝率'));
-      htr.appendChild(el('th', 'top3prob', '3着内率'));
-      thead.appendChild(htr);
-      table.appendChild(thead);
-      var tbody = el('tbody');
-      var rows = raceRows(detail);
-      rows.forEach(function (row) {
-        var tr = el('tr');
-        var waku = row.frame >= 1 && row.frame <= 8 ? ' waku' + row.frame : '';
-        tr.appendChild(el('td', 'number' + waku, row.number));
-        tr.appendChild(el('td', 'mark', marks[row.number] || ''));
-        var nameTd = el('td', 'name');
-        nameTd.appendChild(el('div', 'hname', row.name));
-        var sub = [row.sexAge, row.jockey, row.carriedWeight].filter(function (s) { return s; }).join(' ');
-        nameTd.appendChild(el('div', 'hsub', sub));
-        var dirText = directionLine(horseByNo[row.number], dirToday);
-        if (dirText) nameTd.appendChild(el('div', 'hdir', dirText));
-        tr.appendChild(nameTd);
-        tr.appendChild(el('td', 'winprob', formatProb(row.winProb)));
-        tr.appendChild(el('td', 'top3prob', formatProb(row.top3Prob)));
-        tbody.appendChild(tr);
-      });
-      table.appendChild(tbody);
-      app.appendChild(table);
+      var fpByNo = fourPillarByNumber(detail);
+      var hasFp = Object.keys(fpByNo).length > 0;
+      /* Both marks are always on the card — 市場 (issued) and
+         オリジナル (four-pillar) side by side under their own
+         headings.  The 市場 / オリジナル toggle only chooses
+         which forecast the 勝率 column reads (and, on オリジナル,
+         shows each horse's pillar reasons under its name).  The
+         default is 市場.  The old 3着内率 column is gone: its
+         place is taken by 人気 and オッズ (user orders,
+         2026-12-06). */
+      var mode = 'market';
+      var cardBox = el('div', 'racecard-box');
+      var drawCard = function () {
+        cardBox.textContent = '';
+        if (hasFp) {
+          var toggle = el('div', 'fp-toggle');
+          [['market', '市場'], ['original', 'オリジナル']].forEach(function (pair) {
+            var b = el('button', 'fp-tab' + (mode === pair[0] ? ' on' : ''), pair[1]);
+            b.type = 'button';
+            b.addEventListener('click', function () {
+              if (mode !== pair[0]) { mode = pair[0]; drawCard(); }
+            });
+            toggle.appendChild(b);
+          });
+          cardBox.appendChild(toggle);
+        }
+        if (mode === 'original' && detail.fourPillar) {
+          var fpAll = detail.fourPillar;
+          var ctxParts = [];
+          if (fpAll.scenario) ctxParts.push('展開：' + String(fpAll.scenario.pace || '') + '（ハナ' + String(fpAll.scenario.leadCount || 0) + '頭）');
+          if (fpAll.bias) {
+            var fbMap = { front: '前が残る', closer: '差しが届く', neutral: '前後互角' };
+            var ioMap = { inner: '内が伸びる', outer: '外が伸びる', neutral: '内外互角' };
+            ctxParts.push('馬場：' + (fbMap[fpAll.bias.frontBack] || '') + '／' + (ioMap[fpAll.bias.innerOuter] || ''));
+          }
+          if (ctxParts.length) cardBox.appendChild(el('p', 'fp-context', ctxParts.join('　')));
+        }
+        var table = el('table', 'racecard');
+        var colgroup = document.createElement('colgroup');
+        ['col-number', 'col-mark', 'col-mark', 'col-name', 'col-popularity', 'col-odds', 'col-winprob'].forEach(function (c) {
+          var col = document.createElement('col');
+          col.className = c;
+          colgroup.appendChild(col);
+        });
+        table.appendChild(colgroup);
+        var thead = el('thead');
+        var htr = el('tr');
+        htr.appendChild(el('th', 'number', '馬番'));
+        htr.appendChild(el('th', 'mark', '市場'));
+        htr.appendChild(el('th', 'mark mark-original', 'オリジナル'));
+        htr.appendChild(el('th', 'name', '馬名'));
+        htr.appendChild(el('th', 'popularity', '人気'));
+        htr.appendChild(el('th', 'odds', 'オッズ'));
+        htr.appendChild(el('th', 'winprob', '勝率'));
+        thead.appendChild(htr);
+        table.appendChild(thead);
+        var tbody = el('tbody');
+        var rows = raceRows(detail);
+        rows.forEach(function (row) {
+          var fp = fpByNo[row.number] || null;
+          var tr = el('tr');
+          var waku = row.frame >= 1 && row.frame <= 8 ? ' waku' + row.frame : '';
+          tr.appendChild(el('td', 'number' + waku, row.number));
+          tr.appendChild(el('td', 'mark', marks[row.number] || ''));
+          tr.appendChild(el('td', 'mark mark-original', fp && fp.mark ? fp.mark : ''));
+          var nameTd = el('td', 'name');
+          nameTd.appendChild(el('div', 'hname', row.name));
+          var sub = [row.sexAge, row.jockey, row.carriedWeight].filter(function (s) { return s; }).join(' ');
+          nameTd.appendChild(el('div', 'hsub', sub));
+          var dirText = directionLine(horseByNo[row.number], dirToday);
+          if (dirText) nameTd.appendChild(el('div', 'hdir', dirText));
+          if (mode === 'original' && fp && Array.isArray(fp.reasons) && fp.reasons.length) {
+            var reasons = el('div', 'fp-reasons');
+            fp.reasons.forEach(function (r) {
+              var head = FP_STEP_LABELS[r.step] || '';
+              if (r.points) head += ' ' + (r.points > 0 ? '+' : '') + Number(r.points).toFixed(1);
+              reasons.appendChild(el('div', 'fp-reason',
+                (head ? head + '：' : '') + String(r.label || '')));
+            });
+            nameTd.appendChild(reasons);
+          }
+          tr.appendChild(nameTd);
+          tr.appendChild(el('td', 'popularity', row.popularity != null ? String(row.popularity) : ''));
+          tr.appendChild(el('td', oddsClass(row.winOdds), formatOdds(row.winOdds)));
+          tr.appendChild(el('td', 'winprob',
+            formatProb(mode === 'original' && fp ? fp.probability : row.winProb)));
+          tbody.appendChild(tr);
+        });
+        table.appendChild(tbody);
+        cardBox.appendChild(table);
+        if (mode === 'original' && detail.fourPillar && detail.fourPillar.ticketPlan) {
+          var plan = detail.fourPillar.ticketPlan;
+          var planBox = el('div', 'fp-plan');
+          planBox.appendChild(el('div', 'fp-plan-title', 'オリジナルの買い目：' + String(plan.type || '')));
+          var comboText = '';
+          if (plan.type === '3連複流し' && plan.axis && plan.partners) {
+            comboText = '軸 ' + plan.axis.join('') + ' → 相手 ' + plan.partners.join('・') + '（' + (plan.combos || []).length + '点）';
+          } else if ((plan.type === '馬連' || plan.type === 'ワイド') && plan.axis) {
+            comboText = plan.axis.join(' - ') + '（1点）';
+          } else if (plan.type === '3連複ボックス' && plan.partners) {
+            comboText = plan.partners.join('・') + '（' + (plan.combos || []).length + '点）';
+          }
+          if (comboText) planBox.appendChild(el('div', 'fp-plan-body', comboText));
+          if (plan.note) planBox.appendChild(el('div', 'fp-plan-note', String(plan.note)));
+          cardBox.appendChild(planBox);
+        }
+      };
+      drawCard();
+      app.appendChild(cardBox);
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     fetchJson(staticRaceUrl(id)).then(function (body) {
