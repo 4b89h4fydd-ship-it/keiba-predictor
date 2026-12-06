@@ -18,7 +18,14 @@ function fingerprint(text){
   return h.toString(16).padStart(16,'0');
 }
 const styleBaseline={
-  "arvexq/ui/static/styles.css": "6df91d6af0d130bc",
+  "arvexq/ui/static/styles.css": "83535f9e0ab6a755",
+  // Re-pinned 2026-12-06 (late night): user correction —
+  // the ミックス mark column (pale blue ground) is removed
+  // and the combined marks become a by-mark list under the
+  // card (pale blue box), each forecast's marks kept exactly
+  // as dealt.  User correction: "そんなんもとめてない。市場
+  // の印とオリジナルの印を合わせてってゆうとんねん", then
+  // confirmed on a 中京11R sample ("そう").
   // Re-pinned 2026-12-06 (night): user-directed racecard
   // change — the card gains the ミックス mark column (pale
   // blue ground) beside 市場 / オリジナル.  User order:
@@ -167,7 +174,17 @@ const layoutBaseline={
   // detail.mixedMarks).  The toggle, sorting and the rest of
   // the card are unchanged.  User order: "市場とオリジナル
   // の印をまぜたやつだして".
-  "renderRace": "ccd7314c69f2a9dc"
+  // Re-pinned 2026-12-06 (late night): user correction —
+  // the scored ミックス column is removed from the card and
+  // replaced by the combined-marks list under the card
+  // (detail.combinedMarks: the two mark sets paired by mark,
+  // each kept exactly as dealt; wider original marks such as
+  // extra △, 注, 押さえ get their own rows).  The two mark
+  // columns, the toggle, sorting and the rest of the card
+  // are unchanged.  User correction: "そんなんもとめてない。
+  // 市場の印とオリジナルの印を合わせてってゆうとんねん",
+  // confirmed on a 中京11R sample ("そう").
+  "renderRace": "0c6d1d92de4af616"
 };
 const baseSource=baselineRef?baseText('arvexq/ui/static/app.js'):null;
 for(const [name,expected] of Object.entries(layoutBaseline))
