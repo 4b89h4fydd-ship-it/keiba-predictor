@@ -2226,14 +2226,12 @@
         table.appendChild(tbody);
         cardBox.appendChild(table);
         /* The combined marks (ミックス) sit under the card as
-           a by-mark list, before the bets. */
+           a by-mark list.  The bets no longer sit under the
+           card (user order 2026-12-06, late night: "出走表の
+           下の買い目いらんよ。消して") — they live on the
+           買い目 page (#/b/<raceId>) only. */
         var combinedBox = combinedMarksBox(detail);
         if (combinedBox) cardBox.appendChild(combinedBox);
-        /* The bets under the card are the three kinds divided
-           into sections (2026-12-06, final form), with no
-           market / original label on the bets. */
-        var betBox = betsSections(detail);
-        if (betBox) cardBox.appendChild(betBox);
       };
       drawCard();
       app.appendChild(cardBox);
