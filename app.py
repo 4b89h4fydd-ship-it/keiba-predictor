@@ -159,7 +159,7 @@ MANIFEST = r'''{
   "theme_color":"#f6f2e8",
   "lang":"ja"
 }'''
-SW = r'''const RESET_TAG="arvexq-reset-v334";
+SW = r'''const RESET_TAG="arvexq-reset-v335";
 self.addEventListener("install",function(event){event.waitUntil(self.skipWaiting())});
 self.addEventListener("activate",function(event){
   event.waitUntil(caches.keys().then(function(keys){
