@@ -1,0 +1,61 @@
+name: arvexq-original-review
+
+# Nightly review of the original (オリジナル) forecast — step 8 of
+# the owner's procedure (答え合わせ, 2026-12-06 user order).  Every
+# night, after the day's results are in, scripts/
+# arvexq_original_review.py scores every settled race whose pack
+# carries a fourPillar block: the original view against the issued
+# (市場) view (◎ win rate, winner containment, log loss), the
+# procedure's own ticket plan, and — for each missed race — a
+# classification of WHERE it went wrong (展開 / バイアス / 買い方 /
+# 能力 / その他).  It rebuilds rewrite/data/original_review/
+# {rows.jsonl,summary.json}.  Review only: generation, packs and
+# posts are never touched, and a failure here fails only this
+# workflow.
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 01:25 JST, after result ingest and the jushoshiki report
+    # (00:52), before the oddsfree settle (02:12).
+    - cron: "25 16 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-original-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Rebuild the original-view review and commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git checkout -q -B original-review origin/main
+            python scripts/arvexq_original_review.py
+            git add rewrite/data/original_review
+            if git diff --cached --quiet; then
+              echo "ORIGINAL_REVIEW_UNCHANGED"
+              exit 0
+            fi
+            git commit -q -m "data: original review"
+            if git push -q origin HEAD:main; then
+              echo "ORIGINAL_REVIEW_PUBLISHED"
+              exit 0
+            fi
+            echo "::warning::push race (attempt $attempt); retrying on latest main"
+            sleep $((attempt * 5))
+          done
+          echo "::error::original review could not be pushed"
+          exit 1
