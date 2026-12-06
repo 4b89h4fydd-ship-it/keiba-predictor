@@ -33,6 +33,29 @@ PAYOUTS = [
 ]
 
 
+class _FixedDateTime(datetime):
+    """datetime stand-in reporting a fixed 'now' to the module under test.
+
+    The scenario below is defined relative to 'now' (a race that started
+    10 minutes ago, one that started 3 hours ago). Building it from the
+    real wall clock made the fixture inconsistent for runs between
+    00:00 and 00:09 JST: '10 minutes ago' falls on the previous calendar
+    day, so the recent race was dated today but timed 23:5x -- a start
+    ~24h in the future that the repair lane correctly treats as not yet
+    started. That is what blocked the Pages deploy gate on 2026-12-07.
+    Pinning the scenario clock keeps the fixture identical at any
+    wall-clock time without weakening any assertion.
+    """
+
+    fixed_now = None
+
+    @classmethod
+    def now(cls, tz=None):
+        if tz is None:
+            return cls.fixed_now.replace(tzinfo=None)
+        return cls.fixed_now.astimezone(tz)
+
+
 def _detail(rid, date, start, track, no):
     return {
         "id": rid, "date": date, "track": track, "raceNumber": no,
@@ -44,7 +67,12 @@ def _detail(rid, date, start, track, no):
 
 class LightRepairTests(unittest.TestCase):
     def test_light_mode_refreshes_only_just_started_races(self):
-        now = datetime.now(JST)
+        # Pin the scenario to mid-afternoon JST so the relative start
+        # times below never straddle midnight, and hand the same fixed
+        # 'now' to the repair module (see _FixedDateTime).
+        now = datetime.now(JST).replace(
+            hour=15, minute=0, second=0, microsecond=0)
+        _FixedDateTime.fixed_now = now
         date = now.strftime("%Y-%m-%d")
         recent_start = (now - timedelta(minutes=10)).strftime("%H:%M")
         old_start = (now - timedelta(minutes=180)).strftime("%H:%M")
@@ -73,7 +101,8 @@ class LightRepairTests(unittest.TestCase):
                      for n in ("bundle.json", "payload.json", "report.json")]
             paths[0].write_text(json.dumps(bundle, ensure_ascii=False),
                                 encoding="utf-8")
-            with patch.object(repair.app, "_refresh_result_light",
+            with patch.object(repair, "datetime", _FixedDateTime), \
+                    patch.object(repair.app, "_refresh_result_light",
                               side_effect=fake_light), \
                     patch.object(repair.app, "_refresh_result_fast",
                                  side_effect=AssertionError(
