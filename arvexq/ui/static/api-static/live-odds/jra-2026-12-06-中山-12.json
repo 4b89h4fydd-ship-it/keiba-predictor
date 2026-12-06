@@ -1,8 +1,131 @@
 {
- "ok": false,
+ "ok": true,
  "race_id": "jra-2026-12-06-中山-12",
- "odds": [],
- "oddsStatus": "unavailable",
- "refreshFailed": true,
- "error": "official odds unavailable"
+ "odds": [
+  {
+   "horse_no": 10,
+   "win_odds": 19.1,
+   "place_odds_min": 5,
+   "place_odds_max": 7.2,
+   "popularity": 9,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 11,
+   "win_odds": 5.1,
+   "place_odds_min": 1.6,
+   "place_odds_max": 2.1,
+   "popularity": 2,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 12,
+   "win_odds": 86.1,
+   "place_odds_min": 13.3,
+   "place_odds_max": 19.5,
+   "popularity": 13,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 13,
+   "win_odds": 18.1,
+   "place_odds_min": 4.7,
+   "place_odds_max": 6.8,
+   "popularity": 7,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 14,
+   "win_odds": 45.6,
+   "place_odds_min": 6,
+   "place_odds_max": 8.7,
+   "popularity": 12,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 15,
+   "win_odds": 28.4,
+   "place_odds_min": 4.7,
+   "place_odds_max": 6.7,
+   "popularity": 10,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 1,
+   "win_odds": 2.7,
+   "place_odds_min": 1.7,
+   "place_odds_max": 2.2,
+   "popularity": 1,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 2,
+   "win_odds": 13.5,
+   "place_odds_min": 3,
+   "place_odds_max": 4.2,
+   "popularity": 5,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 3,
+   "win_odds": 5.4,
+   "place_odds_min": 1.5,
+   "place_odds_max": 1.9,
+   "popularity": 3,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 4,
+   "win_odds": 102.4,
+   "place_odds_min": 15.9,
+   "place_odds_max": 23.3,
+   "popularity": 15,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 5,
+   "win_odds": 10.7,
+   "place_odds_min": 2.7,
+   "place_odds_max": 3.7,
+   "popularity": 4,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 6,
+   "win_odds": 100.3,
+   "place_odds_min": 12.8,
+   "place_odds_max": 18.8,
+   "popularity": 14,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 7,
+   "win_odds": 16.6,
+   "place_odds_min": 2.9,
+   "place_odds_max": 4.1,
+   "popularity": 6,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 8,
+   "win_odds": 19.1,
+   "place_odds_min": 4.3,
+   "place_odds_max": 6.2,
+   "popularity": 8,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 9,
+   "win_odds": 32.5,
+   "place_odds_min": 4.1,
+   "place_odds_max": 5.9,
+   "popularity": 11,
+   "oddsSource": "netkeiba実オッズ"
+  }
+ ],
+ "oddsSource": "netkeiba実オッズ",
+ "oddsUpdatedAt": "2026-12-06T03:09:04.237Z",
+ "sourcePublishedAt": "2026-12-06T11:10:29+09:00",
+ "popularitySource": "供給元の人気",
+ "sourceUrl": "https://race.netkeiba.com/api/api_get_jra_odds.html?pid=api_get_jra_odds&race_id=202606050212&type=1&sort=odds&compress=0&output=json&action=init"
 }
