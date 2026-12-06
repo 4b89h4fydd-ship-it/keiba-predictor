@@ -114,9 +114,20 @@ jobs:
             MAT="rewrite/data/nk_forward/$d"
             for c in nar jra; do
               if [ -d "$MAT/$c" ] && ls arvexq/ui/static/api-static/race/$c-$d-*.json >/dev/null 2>&1; then
+                # NAR only: the static packs' person names come
+                # from the NAR official CSV, which truncates them
+                # to three characters; the builder overlays the
+                # full names from the collection lane's
+                # race-details packs so the career / jockey-form
+                # name joins can match (2026-12-06).
+                NAME_ARGS=""
+                if [ "$c" = "nar" ]; then
+                  NAME_ARGS="--details-dir $MAT/race-details"
+                fi
                 python3 scripts/arvexq_oddsfree_${c}_build.py --date "$d" \
                   --materials-dir "$MAT/$c" \
                   --packs-dir arvexq/ui/static/api-static/race \
+                  $NAME_ARGS \
                   --out "rewrite/data/oddsfree_$c/$d.json" 2>&1 | tee -a publish-run.log \
                   || echo "WARN odds-free $c records for $d not built" | tee -a publish-run.log
               fi
