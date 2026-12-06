@@ -55,20 +55,27 @@ Thursday after training may stand in for race-day weights.
 Any future correction input must be checked against this guard
 before it is wired in.
 
-Allocation (user spec):
-  * Greedy by marginal gain: starting from one pick per leg, the
-    next pick always goes to the leg where (hit-probability gain /
-    point gain) is largest.  Points are the product of the per-leg
-    pick counts; adding a pick to a leg of k picks multiplies the
-    total by (k+1)/k.
-  * Per-leg picks are capped at MAX_PER_LEG (6).  The plan total is
-    hard-capped: WIN5 50 points at 100 yen (5,000 yen), triple 100
-    points at 50 yen (5,000 yen).  build_*_plans raises ValueError
-    if a finished plan ever exceeds its cap -- an over-cap plan is
-    never published.
+Allocation (user spec; exhaustive search since 2026-12-06):
+  * Per-leg pick counts are chosen by exhaustive search: every
+    count vector with 1..MAX_PER_LEG picks per leg whose total
+    points (the product of the counts) stay within the cap is
+    enumerated, and the vector with the largest hit probability
+    (the product of the per-leg prefix sums) wins.  The search
+    space is small (WIN5 6^5 = 7,776 vectors, triple 6^3 = 216).
+  * This replaced the marginal-gain greedy allocation on
+    2026-12-06 (user approval) after the round-2 jushoshiki
+    research measured the exact optimum ahead of greedy on the
+    same objective -- coverage +0.0012 (WIN5) / +0.0023 (triple),
+    positive in both period halves and both years.  greedy_counts
+    is kept unchanged as the research reference.
+  * The plan total is hard-capped: WIN5 50 points at 100 yen
+    (5,000 yen), triple 100 points at 50 yen (5,000 yen).
+    build_*_plans raises ValueError if a finished plan ever
+    exceeds its cap -- an over-cap plan is never published.
 
 Two versions per product (user spec):
-  * "honsen" (本線版): the greedy plan on the base probabilities.
+  * "honsen" (本線版): the coverage-maximising plan on the base
+    probabilities.
   * "highPayout" (高配当版): the same allocation after removing the
     firmest piece of every leg -- for WIN5 each leg's market
     favourite, for the triple each leg's most likely exacta pair --
@@ -81,6 +88,7 @@ triple rule) up to the same total points.
 """
 from __future__ import annotations
 
+import itertools
 import json
 import os
 
@@ -299,6 +307,39 @@ def greedy_counts(pools: list, cap: int, max_per_leg: int = MAX_PER_LEG) -> list
         counts[best] += 1
 
 
+def optimal_counts(pools: list, cap: int, max_per_leg: int = MAX_PER_LEG) -> list:
+    """Per-leg pick counts by exhaustive search (2026-12-06,
+    user approval): the count vector whose hit probability --
+    the product of the per-leg prefix sums -- is largest among
+    every vector with 1..min(max_per_leg, len(pool)) picks per
+    leg and total points (product of counts) <= cap.
+
+    Ties go to the first vector in lexicographic order, the same
+    rule the verifying backtest (round-2 jushoshiki research)
+    used.  The exact optimum never scores below greedy_counts on
+    this objective; greedy is the same search approximated."""
+    legs = [list(p) for p in pools]
+    counts = [1 if p else 0 for p in legs]
+    if any(c == 0 for c in counts):
+        return counts
+    pref = [_prefix_sums(p) for p in legs]
+    ranges = [range(1, min(max_per_leg, len(p)) + 1) for p in legs]
+    best = None
+    best_hit = -1.0
+    for trial in itertools.product(*ranges):
+        points = 1
+        for c in trial:
+            points *= c
+        if points > cap:
+            continue
+        hit = 1.0
+        for i, c in enumerate(trial):
+            hit *= pref[i][c - 1]
+        if hit > best_hit:
+            best_hit, best = hit, trial
+    return list(best) if best is not None else counts
+
+
 def plain_counts(pools: list, target_points: int,
                  max_per_leg: int = MAX_PER_LEG) -> list:
     """The naive baseline allocation: counts widened thinnest-leg
@@ -364,7 +405,7 @@ def build_win5_plans(leg_probs: list, movements: list = None) -> dict:
         probs.append(adj)
         corrected_all.extend(boosted)
     pools = [sorted(p.values(), reverse=True) for p in probs]
-    counts = greedy_counts(pools, WIN5_CAP_POINTS)
+    counts = optimal_counts(pools, WIN5_CAP_POINTS)
     points, amount = plan_totals(counts, WIN5_UNIT_YEN)
     if points > WIN5_CAP_POINTS or amount > BUDGET_YEN:
         raise ValueError(f"WIN5 plan over cap: {points} points")
@@ -380,7 +421,7 @@ def build_win5_plans(leg_probs: list, movements: list = None) -> dict:
         rest = sorted(p.values(), reverse=True)[1:]
         pools_hp.append(rest)
     if all(pools_hp):
-        counts_hp = greedy_counts(pools_hp, WIN5_CAP_POINTS)
+        counts_hp = optimal_counts(pools_hp, WIN5_CAP_POINTS)
         points_hp, amount_hp = plan_totals(counts_hp, WIN5_UNIT_YEN)
         if points_hp > WIN5_CAP_POINTS or amount_hp > BUDGET_YEN:
             raise ValueError(f"WIN5 highPayout plan over cap: {points_hp}")
@@ -405,7 +446,7 @@ def build_triple_plans(leg_probs: list, movements: list = None) -> dict:
         adj, boosted = apply_late_money_boost(leg, mv)
         corrected_all.extend(boosted)
         pair_lists.append([p for p, _, _ in exacta_pairs(adj)])
-    counts = greedy_counts(pair_lists, TRIPLE_CAP_POINTS)
+    counts = optimal_counts(pair_lists, TRIPLE_CAP_POINTS)
     points, amount = plan_totals(counts, TRIPLE_UNIT_YEN)
     if points > TRIPLE_CAP_POINTS or amount > BUDGET_YEN:
         raise ValueError(f"triple plan over cap: {points} points")
@@ -417,7 +458,7 @@ def build_triple_plans(leg_probs: list, movements: list = None) -> dict:
     }
     pools_hp = [pl[1:] for pl in pair_lists]
     if all(pools_hp):
-        counts_hp = greedy_counts(pools_hp, TRIPLE_CAP_POINTS)
+        counts_hp = optimal_counts(pools_hp, TRIPLE_CAP_POINTS)
         points_hp, amount_hp = plan_totals(counts_hp, TRIPLE_UNIT_YEN)
         if points_hp > TRIPLE_CAP_POINTS or amount_hp > BUDGET_YEN:
             raise ValueError(f"triple highPayout plan over cap: {points_hp}")
