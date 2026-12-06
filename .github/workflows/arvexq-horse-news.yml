@@ -6,6 +6,16 @@ name: arvexq-horse-news
 # rewrite/data/research/horse_news/<date>.jsonl. Never fed into
 # prediction; stored so it can be tested weeks later with the same
 # "add it to the odds" method. Isolated from production flows.
+#
+# 2026-12-06 fix: the lane had saved zero rows since creation while
+# every run reported success (a crash in every capture pass, anonymous
+# fetches the comment page rejects, and GitHub schedule starts hours
+# late losing every strict window). Now: the capture authenticates
+# like the production collector, a band whose window was missed is
+# captured late (marked lateCapture) while the race is still to run,
+# the Muse side dispatches this workflow on Sat/Sun (this schedule
+# stays as backup), and the final step fails the job when a race day
+# saved zero bands.
 
 on:
   workflow_dispatch:
@@ -34,10 +44,12 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: python -m pip install -q beautifulsoup4
+      - run: python -m pip install -q beautifulsoup4 requests
       - name: Poll comment pages at T-30/T-10 and commit each pass
         env:
           TARGET_DATE: ${{ inputs.date }}
+          NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
+          NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -71,3 +83,12 @@ jobs:
             fi
             sleep 240
           done
+      - name: Verify the day did not silently save zero
+        env:
+          TARGET_DATE: ${{ inputs.date }}
+        run: |
+          if [ -n "$TARGET_DATE" ]; then
+            python scripts/arvexq_horse_news_capture.py --date "$TARGET_DATE" --check
+          else
+            python scripts/arvexq_horse_news_capture.py --check
+          fi
