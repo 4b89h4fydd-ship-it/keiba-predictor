@@ -167,5 +167,113 @@ class BuildRecordsCareerTests(unittest.TestCase):
         self.assertEqual(stats['career_horses'], 0)
 
 
+class BuildRecordsNameOverlayTests(unittest.TestCase):
+    """Person-name overlay from the race-details packs.
+
+    The static packs carry the NAR official CSV's spellings,
+    which truncate jockey / trainer names to three characters
+    (山田太 for 山田太郎); the career archive is keyed by the
+    full names, so a truncated pack name matches nobody. With a
+    details dir the builder overlays the full names from the
+    collection lane's race-details pack before stamping; without
+    one the cells stay absent (the pre-fix behaviour).
+    """
+
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        root = Path(self._tmp.name)
+        # archive: 山田太郎 rides two finishers (1st and 3rd) for
+        # 佐藤健一 on 2026-10-01 -> jockey (2 starts, 2 top3),
+        # trainer (2 starts, 1 win), strictly before DAY.
+        self.archive = root / 'archive'
+        self.archive.mkdir()
+        _write(self.archive, '2026-10-01.json', {
+            "date": "2026-10-01", "races": {
+                "nar-2026-10-01-大井-01": {
+                    "track": "大井", "raceNumber": 1, "finishers": [
+                        _finisher(1, "アルファ", "山田太郎",
+                                  "大井 佐藤健一", 1),
+                        _finisher(2, "ブラボー", "山田太郎",
+                                  "大井 佐藤健一", 3),
+                    ]}}})
+        self.materials = root / 'materials'
+        self.materials.mkdir()
+        for name in ('speed-index', 'newspaper', 'pace-forecast'):
+            _write(self.materials, name + '.json', {'races': {}})
+        # static pack: three-character spellings, as the official
+        # CSV behind the packs carries them
+        self.packs = root / 'packs'
+        self.packs.mkdir()
+        horses = [
+            {"horseNumber": 1, "name": "アルファ", "jockey": "山田太",
+             "trainer": "佐藤健", "allPastRuns": [], "recentRaces": []},
+            {"horseNumber": 2, "name": "ブラボー", "jockey": "山田太",
+             "trainer": "佐藤健", "allPastRuns": [], "recentRaces": []},
+            {"horseNumber": 3, "name": "チャーリー", "jockey": "鈴木一",
+             "trainer": "佐藤健", "allPastRuns": [], "recentRaces": []},
+        ]
+        _write(self.packs, f'nar-{DAY}-大井-01.json',
+               {'detail': {'netkeibaRaceId': NETID, 'horses': horses}})
+        # race-details pack: the same card with full names
+        self.details = root / 'details'
+        self.details.mkdir()
+        full = [
+            {"horseNumber": 1, "name": "アルファ", "jockey": "山田太郎",
+             "trainer": "佐藤健一"},
+            {"horseNumber": 2, "name": "ブラボー", "jockey": "山田太郎",
+             "trainer": "佐藤健一"},
+            {"horseNumber": 3, "name": "チャーリー", "jockey": "鈴木一郎",
+             "trainer": "佐藤健一"},
+        ]
+        _write(self.details, f'nar-{DAY}-大井-01.json',
+               {'detail': {'horses': full}})
+        self._env = os.environ.get('ARVEXQ_CAREER_FORM_DIR')
+        os.environ['ARVEXQ_CAREER_FORM_DIR'] = str(self.archive)
+
+    def tearDown(self):
+        if self._env is None:
+            os.environ.pop('ARVEXQ_CAREER_FORM_DIR', None)
+        else:
+            os.environ['ARVEXQ_CAREER_FORM_DIR'] = self._env
+        self._tmp.cleanup()
+
+    def _build(self, **kw):
+        return NAR.build_records(
+            DAY, str(self.materials), str(self.packs),
+            nk_materials=str(Path(self._tmp.name) / 'none.json'), **kw)
+
+    def test_truncated_names_match_nobody_without_details(self):
+        records, stats = self._build()
+        self.assertEqual(len(records), 1)
+        for feat in records[0]['feat'].values():
+            self.assertNotIn('jock_starts', feat)
+            self.assertNotIn('trainer_starts', feat)
+        self.assertEqual(stats['names_fixed'], 0)
+
+    def test_details_overlay_stamps_career_cells(self):
+        records, stats = self._build(details_dir=str(self.details))
+        self.assertEqual(len(records), 1)
+        feat = records[0]['feat']
+        self.assertEqual(feat['1']['jock_starts'], 2)
+        self.assertEqual(feat['1']['jock_top3'], 2)
+        self.assertEqual(feat['1']['trainer_starts'], 2)
+        self.assertEqual(feat['1']['trainer_wins'], 1)
+        # horse 3's rider is not in the archive, but its trainer
+        # is: the overlay is per-field, not per-horse.
+        self.assertNotIn('jock_starts', feat['3'])
+        self.assertEqual(feat['3']['trainer_starts'], 2)
+        self.assertEqual(stats['names_fixed'], 3)
+        self.assertEqual(stats['career_horses'], 3)
+
+    def test_missing_details_pack_falls_back(self):
+        empty = Path(self._tmp.name) / 'empty-details'
+        empty.mkdir()
+        records, stats = self._build(details_dir=str(empty))
+        self.assertEqual(len(records), 1)
+        for feat in records[0]['feat'].values():
+            self.assertNotIn('jock_starts', feat)
+        self.assertEqual(stats['names_fixed'], 0)
+
+
 if __name__ == '__main__':
     unittest.main()
