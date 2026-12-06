@@ -60,6 +60,10 @@ table.racecard th.sorted{color:#111111;font-weight:700}
    ground so the two marks read apart at a glance: plain = 市場,
    tinted = オリジナル. */
 table.racecard th.mark-original,table.racecard td.mark-original{background:#fff8e1}
+/* The ミックス mark column (the two mark sets scored and
+   added, user order 2026-12-06) carries a pale blue ground so
+   the three marks read apart at a glance. */
+table.racecard th.mark-mixed,table.racecard td.mark-mixed{background:#e8f0fe}
 /* Win-odds colouring (racing-paper / netkeiba convention):
    single-digit odds in red, three-digit odds in blue.  The
    classes sit on the odds line inside the stacked cell. */
