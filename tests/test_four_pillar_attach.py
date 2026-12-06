@@ -338,3 +338,85 @@ class RecommendedTest(TestCase):
         self.assertIn("recommended", detail)
         self.assertIn("ticketPlan", detail["recommended"])
 
+
+class MixedMarksTest(TestCase):
+    """ミックス: the two forecasts' marks scored and added
+    (user order 2026-12-06).  ◎=5 … ☆=1 per forecast, the top
+    five totals take ◎○▲△☆; ties go to the higher best
+    single-forecast mark, then to the higher market mark.
+    Probabilities are never averaged."""
+
+    def _block(self, marks):
+        return {"horses": [{"horseNumber": no, "mark": mk}
+                            for no, mk in marks.items()]}
+
+    def _order(self, mixed):
+        return [(m["horseNumber"], m["mark"]) for m in mixed]
+
+    def test_disjoint_marks_interleave_by_points(self):
+        detail = {"predictionMarks": [
+            {"horseNumber": 1, "mark": "◎"},
+            {"horseNumber": 2, "mark": "○"},
+            {"horseNumber": 3, "mark": "▲"},
+            {"horseNumber": 4, "mark": "△"},
+            {"horseNumber": 5, "mark": "☆"}]}
+        block = self._block({6: "◎", 7: "○", 8: "▲", 9: "△", 10: "☆"})
+        mixed = fp.build_mixed_marks(detail, block)
+        # Totals: 1:5, 6:5, 2:4, 7:4, 3:3, 8:3, ... — on a tie
+        # the market-marked horse leads (market points break it).
+        self.assertEqual(self._order(mixed),
+                         [(1, "◎"), (6, "○"), (2, "▲"), (7, "△"),
+                          (3, "☆")])
+        by_no = {m["horseNumber"]: m for m in mixed}
+        self.assertEqual(by_no[6]["points"], 5)
+        self.assertEqual(by_no[6]["marketMark"], "")
+        self.assertEqual(by_no[6]["originalMark"], "◎")
+
+    def test_both_marked_horse_wins_on_the_sum(self):
+        detail = {"predictionMarks": [
+            {"horseNumber": 1, "mark": "◎"},
+            {"horseNumber": 2, "mark": "○"}]}
+        block = self._block({2: "◎", 3: "○"})
+        mixed = fp.build_mixed_marks(detail, block)
+        # 2 totals 4+5=9 and passes the market's ◎ horse (5).
+        self.assertEqual(self._order(mixed),
+                         [(2, "◎"), (1, "○"), (3, "▲")])
+        self.assertEqual(mixed[0]["points"], 9)
+
+    def test_tie_goes_to_the_higher_best_single_mark(self):
+        detail = {"predictionMarks": [
+            {"horseNumber": 1, "mark": "△"},
+            {"horseNumber": 2, "mark": "☆"}]}
+        block = self._block({2: "☆", 3: "○"})
+        mixed = fp.build_mixed_marks(detail, block)
+        # Totals: 3:4, 1:2 (best single 2), 2:2 (best single 1).
+        self.assertEqual(self._order(mixed),
+                         [(3, "◎"), (1, "○"), (2, "▲")])
+
+    def test_no_marks_anywhere_is_none(self):
+        self.assertIsNone(fp.build_mixed_marks({}, {"horses": []}))
+        self.assertIsNone(fp.build_mixed_marks(None, None))
+
+    def test_attach_adds_mixed_marks_and_keeps_market(self):
+        _, out_dir = AttachTest._setup(self, with_archive=False)
+        horses = [_horse(1, _strong_runs())] + [
+            _horse(i, _weak_runs()) for i in range(2, 7)]
+        detail = _detail(horses)
+        detail["predictionMarks"] = [
+            {"horseNumber": 1, "mark": "◎"},
+            {"horseNumber": 2, "mark": "○"}]
+        before_marks = copy.deepcopy(detail["predictionMarks"])
+        before_uf = copy.deepcopy(detail["unifiedForecast"])
+        model = build_mod.DayModel(DATE)
+        model.details[detail["id"]] = detail
+        report = build_mod.attach_four_pillar(model, out_dir)
+        self.assertEqual(report["mixed"], 1)
+        self.assertIn("mixedMarks", detail)
+        # Horse 1 is ◎ in both forecasts here (the original's
+        # ability leader), so it must lead the mixed marks too.
+        self.assertEqual(detail["mixedMarks"][0]["horseNumber"], 1)
+        self.assertEqual(detail["mixedMarks"][0]["mark"], "◎")
+        self.assertEqual(detail["mixedMarks"][0]["points"], 10)
+        self.assertEqual(detail["predictionMarks"], before_marks)
+        self.assertEqual(detail["unifiedForecast"], before_uf)
+
