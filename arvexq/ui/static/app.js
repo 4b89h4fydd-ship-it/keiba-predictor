@@ -1086,6 +1086,42 @@
     return box;
   }
 
+  /* A fourPillar-style ticket plan as a titled box: the plan
+     type, its combinations in the axis-group form, and the
+     builder's note.  Used for the おすすめ plan (the pooled
+     marks plan in detail.recommended). */
+  function ticketPlanBox(plan, label) {
+    if (!plan || !plan.type) return null;
+    var planBox = el('div', 'fp-plan');
+    planBox.appendChild(el('div', 'fp-plan-title', label + 'の買い目：' + String(plan.type || '')));
+    var comboText = '';
+    if (plan.type === '3連複流し' && plan.axis && plan.partners) {
+      comboText = '軸 ' + plan.axis.join('') + ' → 相手 ' + plan.partners.join('・') + '（' + (plan.combos || []).length + '点）';
+    } else if ((plan.type === '馬連' || plan.type === 'ワイド') && plan.axis) {
+      comboText = plan.axis.join(' - ') + '（1点）';
+    } else if (plan.type === '3連複ボックス' && plan.partners) {
+      comboText = plan.partners.join('・') + '（' + (plan.combos || []).length + '点）';
+    }
+    if (comboText) planBox.appendChild(el('div', 'fp-plan-body', comboText));
+    if (plan.note) planBox.appendChild(el('div', 'fp-plan-note', String(plan.note)));
+    return planBox;
+  }
+
+  /* The bets display (2026-12-06, user orders, final form): one
+     kind only — おすすめ, the plan pooled from both forecasts'
+     marks, built into the pack as detail.recommended.  The user
+     first asked for a 市場 / オリジナル / おすすめ switcher and
+     then cancelled it the same day: no per-forecast bet views.
+     A race whose pack carries no recommended block (no
+     fourPillar — new-horse races and the like) falls back to
+     the published market plan, the only bets it has.  The app
+     never builds a plan itself. */
+  function betsDisplay(detail) {
+    if (detail.recommended && detail.recommended.ticketPlan)
+      return ticketPlanBox(detail.recommended.ticketPlan, 'おすすめ');
+    return renderBets(detail);
+  }
+
   /* 買い目タグ (2026-12-01, user spec): the racecard and the WIN5
      list each carry one "買い目" tag that opens a separate bets
      page (#/b/<raceId>, #/win5/bets).  The triple-umantan list
@@ -1114,10 +1150,12 @@
         String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '') + '　買い目');
       var slot = el('div');
       app.appendChild(slot);
-      /* The morning plan (preRaceBet) is the only bets display
+      /* The bets page shows the おすすめ plan only (2026-12-06:
+         no market / original bet views); a race with no
+         recommended block falls back to the published plan.
          (2026-12-04: the late version was removed at the user's
-         order — "推移はいらない。消して"). */
-      var box = renderBets(detail);
+         order — "推移はいらない。消して".) */
+      var box = betsDisplay(detail);
       if (box) {
         slot.appendChild(box);
       } else {
@@ -1999,10 +2037,14 @@
          headings.  The 市場 / オリジナル toggle only chooses
          which forecast the 勝率 column reads (and, on オリジナル,
          shows each horse's pillar reasons under its name).  The
-         default is 市場.  The old 3着内率 column is gone: its
-         place is taken by 人気 and オッズ (user orders,
-         2026-12-06). */
+         default is 市場.  人気 and オッズ share one stacked
+         column (odds on top, "N人気" below) so the horse name
+         gets the freed width, and the 馬番 / オッズ・人気 /
+         勝率 headings sort the card on a tap, with 馬番
+         restoring the number order (user orders, 2026-12-06). */
       var mode = 'market';
+      var sortKey = null;
+      var sortAsc = true;
       var cardBox = el('div', 'racecard-box');
       var drawCard = function () {
         cardBox.textContent = '';
@@ -2031,7 +2073,7 @@
         }
         var table = el('table', 'racecard');
         var colgroup = document.createElement('colgroup');
-        ['col-number', 'col-mark', 'col-mark', 'col-name', 'col-popularity', 'col-odds', 'col-winprob'].forEach(function (c) {
+        ['col-number', 'col-mark', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob'].forEach(function (c) {
           var col = document.createElement('col');
           col.className = c;
           colgroup.appendChild(col);
@@ -2039,17 +2081,43 @@
         table.appendChild(colgroup);
         var thead = el('thead');
         var htr = el('tr');
-        htr.appendChild(el('th', 'number', '馬番'));
+        function headTh(cls, label, key, defAsc) {
+          var isActive = (key === null && !sortKey) || sortKey === key;
+          var th = el('th', cls + ' sortable' + (isActive ? ' sorted' : ''),
+            label + (sortKey && sortKey === key ? (sortAsc ? ' ▲' : ' ▼') : ''));
+          th.addEventListener('click', function () {
+            if (key === null) { sortKey = null; }
+            else if (sortKey === key) { sortAsc = !sortAsc; }
+            else { sortKey = key; sortAsc = defAsc; }
+            drawCard();
+          });
+          return th;
+        }
+        htr.appendChild(headTh('number', '馬番', null, true));
         htr.appendChild(el('th', 'mark', '市場'));
         htr.appendChild(el('th', 'mark mark-original', 'オリジナル'));
         htr.appendChild(el('th', 'name', '馬名'));
-        htr.appendChild(el('th', 'popularity', '人気'));
-        htr.appendChild(el('th', 'odds', 'オッズ'));
-        htr.appendChild(el('th', 'winprob', '勝率'));
+        htr.appendChild(headTh('oddspop', 'オッズ・人気', 'odds', true));
+        htr.appendChild(headTh('winprob', '勝率', 'winprob', false));
         thead.appendChild(htr);
         table.appendChild(thead);
         var tbody = el('tbody');
         var rows = raceRows(detail);
+        if (sortKey) {
+          var keyOf = function (row) {
+            if (sortKey === 'odds') return row.winOdds;
+            var fp = fpByNo[row.number] || null;
+            return (mode === 'original' && fp) ? fp.probability : row.winProb;
+          };
+          rows = rows.slice().sort(function (a, b) {
+            var ka = keyOf(a), kb = keyOf(b);
+            if (ka == null && kb == null) return a.number - b.number;
+            if (ka == null) return 1;
+            if (kb == null) return -1;
+            if (ka === kb) return a.number - b.number;
+            return sortAsc ? ka - kb : kb - ka;
+          });
+        }
         rows.forEach(function (row) {
           var fp = fpByNo[row.number] || null;
           var tr = el('tr');
@@ -2074,29 +2142,22 @@
             nameTd.appendChild(reasons);
           }
           tr.appendChild(nameTd);
-          tr.appendChild(el('td', 'popularity', row.popularity != null ? String(row.popularity) : ''));
-          tr.appendChild(el('td', oddsClass(row.winOdds), formatOdds(row.winOdds)));
+          var opTd = el('td', 'oddspop');
+          opTd.appendChild(el('div', oddsClass(row.winOdds) + ' odds-line', formatOdds(row.winOdds)));
+          opTd.appendChild(el('div', 'pop-line',
+            row.popularity != null ? String(row.popularity) + '人気' : ''));
+          tr.appendChild(opTd);
           tr.appendChild(el('td', 'winprob',
             formatProb(mode === 'original' && fp ? fp.probability : row.winProb)));
           tbody.appendChild(tr);
         });
         table.appendChild(tbody);
         cardBox.appendChild(table);
-        if (mode === 'original' && detail.fourPillar && detail.fourPillar.ticketPlan) {
-          var plan = detail.fourPillar.ticketPlan;
-          var planBox = el('div', 'fp-plan');
-          planBox.appendChild(el('div', 'fp-plan-title', 'オリジナルの買い目：' + String(plan.type || '')));
-          var comboText = '';
-          if (plan.type === '3連複流し' && plan.axis && plan.partners) {
-            comboText = '軸 ' + plan.axis.join('') + ' → 相手 ' + plan.partners.join('・') + '（' + (plan.combos || []).length + '点）';
-          } else if ((plan.type === '馬連' || plan.type === 'ワイド') && plan.axis) {
-            comboText = plan.axis.join(' - ') + '（1点）';
-          } else if (plan.type === '3連複ボックス' && plan.partners) {
-            comboText = plan.partners.join('・') + '（' + (plan.combos || []).length + '点）';
-          }
-          if (comboText) planBox.appendChild(el('div', 'fp-plan-body', comboText));
-          if (plan.note) planBox.appendChild(el('div', 'fp-plan-note', String(plan.note)));
-          cardBox.appendChild(planBox);
+        /* The bets on the racecard are the おすすめ plan only
+           (2026-12-06, final form): no per-forecast bet views. */
+        if (detail.recommended && detail.recommended.ticketPlan) {
+          var recBox = ticketPlanBox(detail.recommended.ticketPlan, 'おすすめ');
+          if (recBox) cardBox.appendChild(recBox);
         }
       };
       drawCard();
