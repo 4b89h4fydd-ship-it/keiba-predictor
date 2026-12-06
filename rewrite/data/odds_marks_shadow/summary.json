@@ -1,73 +1,74 @@
 {
  "version": "odds-marks-shadow-v1",
  "cutoverDate": "2026-12-05",
- "updatedAt": "2026-12-06T07:42:28.744988+09:00",
- "races": 49,
+ "updatedAt": "2026-12-07T07:46:53.068490+09:00",
+ "races": 80,
  "dates": [
-  "2026-12-05"
+  "2026-12-05",
+  "2026-12-06"
  ],
  "issued": {
-  "cost": 21300,
-  "return": 12950,
-  "roi": 0.608,
+  "cost": 34200,
+  "return": 21340,
+  "roi": 0.624,
   "byKind": {
    "複勝": {
-    "bets": 49,
-    "hits": 35,
-    "cost": 4900,
-    "return": 4880,
-    "roi": 0.9959
+    "bets": 80,
+    "hits": 53,
+    "cost": 8000,
+    "return": 7440,
+    "roi": 0.93
    },
    "ワイド": {
-    "bets": 98,
-    "hits": 27,
-    "cost": 9800,
-    "return": 8070,
-    "roi": 0.8235
+    "bets": 160,
+    "hits": 41,
+    "cost": 16000,
+    "return": 13900,
+    "roi": 0.8688
    },
    "3連単": {
-    "bets": 66,
+    "bets": 102,
     "hits": 0,
-    "cost": 6600,
+    "cost": 10200,
     "return": 0,
     "roi": 0.0
    }
   }
  },
  "counterfactual": {
-  "cost": 23100,
-  "return": 17610,
-  "roi": 0.7623,
+  "cost": 34800,
+  "return": 22520,
+  "roi": 0.6471,
   "byKind": {
    "複勝": {
-    "bets": 49,
-    "hits": 31,
-    "cost": 4900,
-    "return": 5090,
-    "roi": 1.0388
+    "bets": 80,
+    "hits": 47,
+    "cost": 8000,
+    "return": 7270,
+    "roi": 0.9087
    },
    "ワイド": {
-    "bets": 98,
-    "hits": 27,
-    "cost": 9800,
-    "return": 12520,
-    "roi": 1.2776
+    "bets": 160,
+    "hits": 35,
+    "cost": 16000,
+    "return": 14120,
+    "roi": 0.8825
    },
    "3連単": {
-    "bets": 84,
-    "hits": 0,
-    "cost": 8400,
-    "return": 0,
-    "roi": 0.0
+    "bets": 108,
+    "hits": 1,
+    "cost": 10800,
+    "return": 1130,
+    "roi": 0.1046
    }
   }
  },
  "top1Winner": {
-  "issued": 17,
-  "engine": 11
+  "issued": 23,
+  "engine": 19
  },
  "top3WinnerContainment": {
-  "issued": 32,
-  "engine": 25
+  "issued": 51,
+  "engine": 39
  }
 }
