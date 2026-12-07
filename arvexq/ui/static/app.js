@@ -26,14 +26,19 @@
    per-product race list fed by api-static/win5/<date>.json and
    api-static/triple-umantan/<date>.json (built by
    scripts/arvexq_build_jushoshiki.py from the same packs).
-   Each list shows the races plus, under each race, the whole
-   candidate pool the published plans were narrowed from: the
-   main-line plan's horses merged with the horses only the
-   high-payout plan carries, ordered by market rank — the order
-   of likely winners (2026-12-05, user order "来そうな順").
-   A horse the narrowed plan itself buys reads normally; a
-   pool-only horse is dimmed.  The bets pages (#/win5/bets,
-   #/triple/bets) show the narrowed plan only.  A WIN5 file
+   The WIN5 list shows the races plus, under each race, the
+   whole candidate pool the published plans were narrowed
+   from: the main-line plan's horses merged with the horses
+   only the high-payout plan carries, ordered by market rank —
+   the order of likely winners (2026-12-05, user order
+   "来そうな順").  A horse the narrowed plan itself buys reads
+   normally; a pool-only horse is dimmed.  The triple list
+   instead shows the pairs themselves (2026-12-07, user order:
+   the pool's dotted horse numbers read like WIN5 and hid the
+   pairs) — the narrowed plan's pairs grouped by axis horse,
+   with the pool-only pairs dimmed on a 候補のみ line.  The
+   bets pages (#/win5/bets, #/triple/bets) show the narrowed
+   plan only.  A WIN5 file
    without plans falls back to the older forecast-based merge
    (the race's "honsen" top runner merged with the curated
    "selected" runners), and a triple file without plans falls
@@ -307,6 +312,7 @@
   var app = document.getElementById('app');
   var dayCache = null; // {date, races}
   var scopeCache = null; // {date, body}
+  var tripleCache = null; // {date, body|null}
   var raceCache = {};  // id -> detail
 
   function loadDay() {
@@ -334,6 +340,26 @@
     }).catch(function () { return null; });
   }
 
+  /* The day's triple-umantan product file, or null when the
+     product is not on sale today (a missing file is a normal
+     state).  The home's triple frame is judged by this file's
+     existence, not by the scope categories (2026-12-07: the
+     scope file tags only the publication categories, so the
+     triple legs carry no category and the frame never
+     rendered). */
+  function loadTriple() {
+    var date = todayJst();
+    if (tripleCache && tripleCache.date === date) return Promise.resolve(tripleCache.body);
+    return fetchJson(staticTripleUrl(date)).then(function (body) {
+      var ok = body && typeof body === 'object' && Array.isArray(body.races) ? body : null;
+      tripleCache = { date: date, body: ok };
+      return ok;
+    }).catch(function () {
+      tripleCache = { date: date, body: null };
+      return null;
+    });
+  }
+
   function renderMessage(text) {
     app.textContent = '';
     app.appendChild(el('p', 'message', text));
@@ -343,12 +369,15 @@
      list -> the normal racecard (#/r/<raceId>).  The target races
      are fixed by the data files (built from the published JRA /
      NAR designations); the client never guesses them.  Under each
-     race the lists show the whole candidate pool the published
-     plans were narrowed from (2026-12-05, user order — see
-     win5PlanRunners and triplePoolHorses): the main-line plan's
-     horses merged with the horses only the high-payout plan
-     carries, in market-rank order; a horse the narrowed plan
-     itself buys reads normally, a pool-only horse is dimmed.
+     race the WIN5 list shows the whole candidate pool the
+     published plans were narrowed from (2026-12-05, user order —
+     see win5PlanRunners): the main-line plan's horses merged
+     with the horses only the high-payout plan carries, in
+     market-rank order; a horse the narrowed plan itself buys
+     reads normally, a pool-only horse is dimmed.  The triple
+     list shows the plans' pairs instead (2026-12-07, user
+     order — see triplePlanPairs): the narrowed plan's pairs
+     grouped by axis horse, pool-only pairs dimmed.
      A WIN5 file without plans falls back to
      the forecast's own runners: the data file's "selected"
      runners (horses the review judged able to win although their
@@ -613,24 +642,23 @@
     });
   }
 
-  /* The horses listed under one triple-umantan race when the
-     file carries the published plans: the whole candidate pool
-     for the leg — every horse that appears in the main-line
-     plan's pairs, merged with the horses only the high-payout
-     plan's pairs carry (2026-12-05, user order: the list shows
-     the pool before narrowing, as the WIN5 list does).  The
-     pairs themselves live on the bets page (#/triple/bets).
-     The order is the order of likely winners: each horse's
-     market probability in that race, taken from the race's
-     candidate list (the same figures the plans were built
-     from; a candidate without a market figure falls back to
-     its win probability, and a horse with neither keeps its
-     first-appearance order at the end).  A horse the narrowed
-     (main-line) plan carries reads normally (poolOnly=false);
-     a pool-only horse is dimmed by the caller.  Returns null
-     when the file carries no usable plan, so the caller falls
-     back to the pair grouping. */
-  function triplePoolHorses(race, body) {
+  /* The pairs listed under one triple-umantan race when the
+     file carries the published plans (2026-12-07, user order:
+     the list used to line up the pool's horse numbers dotted,
+     exactly like the WIN5 list, so the pairs being bought were
+     invisible — "ボックス買い？なんかウィン5みたいになってる
+     けど", then the pair-group sample was approved in chat and
+     the fix ordered).  The narrowed (main-line) plan's pairs
+     are grouped by their axis (first) horse, one line per axis
+     in the plan's priority order — "3-6.2" is axis 3 with
+     seconds 6 and 2 — the same grouping the bets page and the
+     X post use.  The pairs only the wider pool carries (the
+     main-line ∪ high-payout union minus the main-line plan)
+     follow on one dimmed line, "候補のみ：2-3、3-13", in the
+     high-payout plan's order.  Returns null when the file
+     carries no usable plan, so the caller falls back to the
+     per-race "selected" pair grouping. */
+  function triplePlanPairs(race, body) {
     var plans = body && body.plans ? body.plans : null;
     var honsen = plans && plans.honsen && Array.isArray(plans.honsen.legs)
       ? plans.honsen : null;
@@ -643,49 +671,28 @@
       return null;
     }
     var hLeg = legOf(honsen);
-    if (!hLeg) return null;
-    var hpLeg = legOf(plans.highPayout);
-    var probByNumber = {};
-    (Array.isArray(race.candidates) ? race.candidates : []).forEach(function (c) {
-      if (!c || c.number == null) return;
-      var p = typeof c.marketProbability === 'number' ? c.marketProbability
-        : (typeof c.winProbability === 'number' ? c.winProbability : null);
-      if (p != null) probByNumber[String(c.number)] = p;
+    if (!hLeg || !Array.isArray(hLeg.pairs)) return null;
+    var inPlan = {};
+    hLeg.pairs.forEach(function (pr) {
+      if (pr) inPlan[String(pr.firstNumber) + '-' + String(pr.secondNumber)] = true;
     });
-    var rows = [];
-    var byNumber = {};
-    function add(number, poolOnly) {
-      if (number == null) return;
-      var key = String(number);
-      if (byNumber[key]) {
-        if (!poolOnly) byNumber[key].poolOnly = false;
-        return;
-      }
-      var row = {
-        number: number,
-        poolOnly: !!poolOnly,
-        marketProbability: probByNumber[key] != null ? probByNumber[key] : null,
-        seq: rows.length
-      };
-      byNumber[key] = row;
-      rows.push(row);
-    }
-    function addPairs(pairs, poolOnly) {
-      (Array.isArray(pairs) ? pairs : []).forEach(function (pr) {
+    var groups = [], byAxis = {};
+    hLeg.pairs.forEach(function (pr) {
+      if (!pr) return;
+      var a = Number(pr.firstNumber);
+      if (!byAxis[a]) { byAxis[a] = { axis: a, seconds: [] }; groups.push(byAxis[a]); }
+      byAxis[a].seconds.push(Number(pr.secondNumber));
+    });
+    var poolOnly = [];
+    var hpLeg = legOf(plans.highPayout);
+    if (hpLeg && Array.isArray(hpLeg.pairs)) {
+      hpLeg.pairs.forEach(function (pr) {
         if (!pr) return;
-        add(pr.firstNumber, poolOnly);
-        add(pr.secondNumber, poolOnly);
+        var key = String(pr.firstNumber) + '-' + String(pr.secondNumber);
+        if (!inPlan[key]) poolOnly.push([Number(pr.firstNumber), Number(pr.secondNumber)]);
       });
     }
-    addPairs(hLeg.pairs, false);
-    if (hpLeg) addPairs(hpLeg.pairs, true);
-    rows.sort(function (a, b) {
-      var ma = a.marketProbability == null ? -1 : a.marketProbability;
-      var mb = b.marketProbability == null ? -1 : b.marketProbability;
-      if (mb !== ma) return mb - ma;
-      return a.seq - b.seq;
-    });
-    return rows;
+    return { groups: groups, poolOnly: poolOnly };
   }
 
   function renderTripleList() {
@@ -698,9 +705,9 @@
       }
       jushoshikiShell('トリプル馬単（' + String(body.venue) + '）');
       /* When the file carries the published plans, each race
-         below shows the leg's whole candidate pool (see
-         triplePoolHorses): the numbers the plans were narrowed
-         from, in market order, pool-only numbers dimmed.  Files
+         below shows the pairs themselves (see triplePlanPairs):
+         the narrowed plan's pairs grouped by axis horse, then
+         the pool-only pairs dimmed on a 候補のみ line.  Files
          without plans fall back to grouping the per-race
          "selected" pairs by axis horse, as before. */
       var tPlans = body && body.plans ? body.plans : null;
@@ -720,18 +727,24 @@
       races.forEach(function (race) {
         var li = el('li');
         li.appendChild(jushoshikiRaceLink(race));
-        var pool = triplePoolHorses(race, body);
-        if (pool) {
-          /* The candidate pool on one line: numbers dotted in
-             market order, a pool-only number dimmed.  The pairs
-             the narrowed plan buys are on the bets page. */
-          var main = el('div', 'pick-main');
-          pool.forEach(function (h, idx) {
-            if (idx) main.appendChild(el('span', null, '・'));
-            main.appendChild(el('span',
-              h.poolOnly ? 'jushoshiki-sel-high' : null, String(h.number)));
+        var planView = triplePlanPairs(race, body);
+        if (planView) {
+          /* The narrowed plan's pairs, one axis group per line
+             ("3-6.2", then "6-3"), then the pairs only the
+             wider pool carries on one dimmed line.  No reasons
+             here: the pair lines are the list, as on the X
+             post's final form. */
+          planView.groups.forEach(function (g) {
+            li.appendChild(jushoshikiSelected(
+              g.axis + '-' + g.seconds.join('.'), null));
           });
-          li.appendChild(jushoshikiSelBox(main, null));
+          if (planView.poolOnly.length) {
+            li.appendChild(jushoshikiSelBox(
+              el('div', 'pick-main', '候補のみ：' + planView.poolOnly.map(function (pr) {
+                return pr[0] + '-' + pr[1];
+              }).join('、')),
+              null, 'jushoshiki-sel-high'));
+          }
         } else {
           /* The bets and their reasons live on this list screen,
              grouped by axis horse (2026-12-03, user order: no
@@ -796,14 +809,26 @@
      product has target races, with a link row into the product
      list (candidate pool / bets).  A race shows under every
      frame whose category it carries.  Out-of-scope races are
-     not listed anywhere.  Fail-soft: while the day's scope
-     file does not exist yet (the 08:40 original job commits
-     it) or cannot be read, the home falls back to the venue
-     list (renderVenueList), so the app never opens blank. */
+     not listed anywhere.  The triple frame is the exception
+     (2026-12-07): the scope file tags only the publication
+     categories, so a triple day's legs carry no category at
+     all and a category test would hide the frame on every
+     triple day — the frame renders whenever the day's triple
+     product file is on sale (three races and a venue), with
+     the link row into the product list.  Fail-soft: while the
+     day's scope file does not exist yet (the 08:40 original
+     job commits it) or cannot be read, the home falls back to
+     the venue list (renderVenueList), so the app never opens
+     blank. */
   function renderVenues() {
-    Promise.all([loadDay(), loadScope()]).then(function (pair) {
-      var day = pair[0], scope = pair[1];
+    Promise.all([loadDay(), loadScope(), loadTriple()]).then(function (pair) {
+      var day = pair[0], scope = pair[1], triple = pair[2];
       if (!scope) { renderVenueList(day); return; }
+      /* The triple product is on sale today when its file
+         carries the three legs and a venue — the same test
+         the triple list itself applies. */
+      var tripleOnSale = !!(triple && triple.venue
+        && Array.isArray(triple.races) && triple.races.length === 3);
       app.textContent = '';
       app.appendChild(el('h1', 'app-title', 'ARVEXQ'));
       var frames = [
@@ -821,9 +846,14 @@
         rows.sort(function (a, b) {
           return String(a.startTime || '').localeCompare(String(b.startTime || ''));
         });
-        if (!f.always && !rows.length) return;
+        /* The triple frame renders on a triple day even when
+           no race carries the category (see the note above):
+           the frame then holds just the link row below. */
+        var showFrame = f.always || rows.length > 0
+          || (f.key === 'triple' && tripleOnSale);
+        if (!showFrame) return;
         app.appendChild(el('h2', 'section-title', f.title));
-        if (!rows.length) {
+        if (!rows.length && f.always) {
           app.appendChild(el('p', 'jushoshiki-none', '本日該当レースなし'));
           return;
         }
@@ -2377,6 +2407,7 @@
     btn.addEventListener('click', function () {
       dayCache = null;
       scopeCache = null;
+      tripleCache = null;
       raceCache = {};
       btn.textContent = '更新中…';
       btn.disabled = true;
