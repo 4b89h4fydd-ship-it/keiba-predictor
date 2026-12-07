@@ -108,7 +108,7 @@ def main():
         {"horseNumber": 4, "abilityRank": 4, "probability": 0.05}]}
     check("agreement veto", S.evaluate_seisen(d6, blk6) is None)
 
-    # ---- classify_day: categories + carryover flag ----
+    # ---- classify_day: categories (triple has no carryover gate) ----
     with tempfile.TemporaryDirectory() as td:
         packs = Path(td) / "packs"
         (packs / "day").mkdir(parents=True)
@@ -144,11 +144,11 @@ def main():
         check("graded in scope", r["jra-2026-12-07-東京-11"]["categories"] == ["graded"])
         check("win5 in scope", r["jra-2026-12-07-東京-10"]["categories"] == ["win5"])
         check("kochi final in scope", r["nar-2026-12-07-高知-12"]["categories"] == ["kochiFinal"])
-        check("triple NOT in scope without carryover",
-              r["nar-2026-12-07-船橋-12"]["inScope"] is False)
+        check("triple in scope (no carryover gate)",
+              r["nar-2026-12-07-船橋-12"]["categories"] == ["triple"])
         cfg.write_text(json.dumps({"tripleCarryoverDates": ["2026-12-07"]}))
         scope2 = S.classify_day("2026-12-07", packs, None, cfg)
-        check("triple in scope with carryover flag",
+        check("withdrawn carryover flag changes nothing",
               scope2["races"]["nar-2026-12-07-船橋-12"]["categories"] == ["triple"])
 
     # ---- materials: standard time + race quality (trial parity) ----

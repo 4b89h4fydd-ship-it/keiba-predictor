@@ -1,5 +1,10 @@
 /* ARVEXQ minimal UI.
-   Venue list (JRA / NAR) -> race list -> racecard table; a 買い目
+   Home -> racecard table.  The home screen lists the day's
+   target races in category frames — 厳選 / 重賞 / 高知ファイナル,
+   plus WIN5 and トリプル馬単 frames on the days those products
+   run — taken from the day's scope file (the publication scope,
+   2026-12-07 owner decision: the app follows the same shape as
+   the posts; the all-race venue list is gone).  A 買い目
    tag on the racecard / WIN5 list opens a separate bets page
    (added 2026-12-01).  The triple list carries no tag: its bets
    and reasons sit on the list itself, grouped by axis horse
@@ -17,9 +22,8 @@
    of the card get no link on that side).
    Data sources are unchanged: api-static/day/<date>.json and
    api-static/race/<raceId>.json ({detail, summary} wrapper).
-   The home screen also carries two jushoshiki (multi-race win)
-   tags, WIN5 and triple-umantan, which lead to a per-product race
-   list fed by api-static/win5/<date>.json and
+   The WIN5 / triple-umantan frames on the home screen lead to a
+   per-product race list fed by api-static/win5/<date>.json and
    api-static/triple-umantan/<date>.json (built by
    scripts/arvexq_build_jushoshiki.py from the same packs).
    Each list shows the races plus, under each race, the whole
@@ -64,6 +68,9 @@
   }
   function staticTripleUrl(date) {
     return arvexqBasePath() + 'api-static/triple-umantan/' + encodeURIComponent(String(date || '')) + '.json';
+  }
+  function staticScopeUrl(date) {
+    return arvexqBasePath() + 'api-static/original-scope/' + encodeURIComponent(String(date || '')) + '.json';
   }
 
   function todayJst() {
@@ -299,6 +306,7 @@
 
   var app = document.getElementById('app');
   var dayCache = null; // {date, races}
+  var scopeCache = null; // {date, body}
   var raceCache = {};  // id -> detail
 
   function loadDay() {
@@ -309,6 +317,21 @@
       dayCache = { date: date, races: body.races };
       return dayCache;
     });
+  }
+
+  /* The day's publication scope (api-static/original-scope/
+     <date>.json — the same file the posting lane reads, produced
+     by the 08:40 original job).  Resolves to null when the file
+     does not exist yet or cannot be read; the home then falls
+     back to the venue list, so the app never opens blank. */
+  function loadScope() {
+    var date = todayJst();
+    if (scopeCache && scopeCache.date === date) return Promise.resolve(scopeCache.body);
+    return fetchJson(staticScopeUrl(date)).then(function (body) {
+      if (!body || typeof body !== 'object' || !body.races) return null;
+      scopeCache = { date: date, body: body };
+      return body;
+    }).catch(function () { return null; });
   }
 
   function renderMessage(text) {
@@ -397,7 +420,7 @@
 
   function jushoshikiShell(title) {
     app.textContent = '';
-    var back = el('a', 'back', '← 会場一覧');
+    var back = el('a', 'back', '← 一覧');
     back.href = '#/';
     app.appendChild(back);
     app.appendChild(el('h2', 'race-title', title));
@@ -765,8 +788,77 @@
     });
   }
 
+  /* Home (2026-12-07, owner decision — the app follows the
+     publication shape): the day's target races in category
+     frames.  厳選 / 重賞 / 高知ファイナル frames always render
+     and read 本日該当レースなし on a day with no race in them;
+     the WIN5 / トリプル馬単 frames render only on days the
+     product has target races, with a link row into the product
+     list (candidate pool / bets).  A race shows under every
+     frame whose category it carries.  Out-of-scope races are
+     not listed anywhere.  Fail-soft: while the day's scope
+     file does not exist yet (the 08:40 original job commits
+     it) or cannot be read, the home falls back to the venue
+     list (renderVenueList), so the app never opens blank. */
   function renderVenues() {
-    loadDay().then(function (day) {
+    Promise.all([loadDay(), loadScope()]).then(function (pair) {
+      var day = pair[0], scope = pair[1];
+      if (!scope) { renderVenueList(day); return; }
+      app.textContent = '';
+      app.appendChild(el('h1', 'app-title', 'ARVEXQ'));
+      var frames = [
+        { key: 'seisen', title: '厳選', always: true },
+        { key: 'graded', title: '重賞', always: true },
+        { key: 'kochiFinal', title: '高知ファイナル', always: true },
+        { key: 'win5', title: 'WIN5', always: false, href: '#/win5' },
+        { key: 'triple', title: 'トリプル馬単', always: false, href: '#/triple' }
+      ];
+      frames.forEach(function (f) {
+        var rows = day.races.filter(function (r) {
+          var e = (scope.races || {})[String(r.id || '')];
+          return e && Array.isArray(e.categories) && e.categories.indexOf(f.key) !== -1;
+        });
+        rows.sort(function (a, b) {
+          return String(a.startTime || '').localeCompare(String(b.startTime || ''));
+        });
+        if (!f.always && !rows.length) return;
+        app.appendChild(el('h2', 'section-title', f.title));
+        if (!rows.length) {
+          app.appendChild(el('p', 'jushoshiki-none', '本日該当レースなし'));
+          return;
+        }
+        var list = el('ul', 'pick-list');
+        rows.forEach(function (r) {
+          var a = el('a');
+          a.href = '#/r/' + encodeURIComponent(String(r.id || ''));
+          a.appendChild(el('span', 'pick-main',
+            String(r.track || '') + ' ' + String(r.raceNumber) + 'R ' + String(r.title || '')));
+          a.appendChild(el('span', 'pick-sub', String(r.startTime || '')));
+          var li = el('li');
+          li.appendChild(a);
+          list.appendChild(li);
+        });
+        if (f.href) {
+          var la = el('a');
+          la.href = f.href;
+          la.appendChild(el('span', 'pick-main', f.title + ' 一覧・買い目'));
+          la.appendChild(el('span', 'pick-sub', '→'));
+          var lli = el('li');
+          lli.appendChild(la);
+          list.appendChild(lli);
+        }
+        app.appendChild(list);
+      });
+    }).catch(function () {
+      renderMessage('本日のレース情報がありません');
+    });
+  }
+
+  /* The pre-scope home: every venue of the day, by circuit.
+     Kept only as the fail-soft fallback for the hours before
+     the day's scope file exists (see renderVenues). */
+  function renderVenueList(day) {
+    {
       app.textContent = '';
       app.appendChild(el('h1', 'app-title', 'ARVEXQ'));
       renderJushoshikiTags();
@@ -801,9 +893,7 @@
         app.appendChild(list);
       });
       if (!day.races.length) renderMessage('本日のレース情報がありません');
-    }).catch(function () {
-      renderMessage('本日のレース情報がありません');
-    });
+    }
   }
 
   function renderRaceList(circuit, track) {
@@ -839,7 +929,7 @@
         if (mins > nowMin && mins < nextMin) { nextMin = mins; nextRace = r; }
       });
       app.textContent = '';
-      var back = el('a', 'back', '← 会場一覧');
+      var back = el('a', 'back', '← 一覧');
       back.href = '#/';
       app.appendChild(back);
       app.appendChild(el('h2', 'race-title', track));
@@ -2070,7 +2160,7 @@
     var done = function (detail) {
       app.textContent = '';
       var back = el('a', 'back', '← レース一覧');
-      back.href = '#/v/' + encodeURIComponent(String(detail.circuit || '')) + '/' + encodeURIComponent(String(detail.track || ''));
+      back.href = '#/';
       app.appendChild(back);
       app.appendChild(el('h2', 'race-title',
         String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '')));
@@ -2286,6 +2376,7 @@
     btn.type = 'button';
     btn.addEventListener('click', function () {
       dayCache = null;
+      scopeCache = null;
       raceCache = {};
       btn.textContent = '更新中…';
       btn.disabled = true;
