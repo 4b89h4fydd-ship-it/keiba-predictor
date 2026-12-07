@@ -1,39 +1,37 @@
 {
  "version": "original-review-v1",
- "generatedAt": "2026-12-07T07:50:58+09:00",
+ "generatedAt": "2026-12-08T01:26:19+09:00",
  "total": {
-  "races": 0,
+  "races": 1,
   "original": {
-   "races": 0,
+   "races": 1,
    "honmeiHits": 0,
    "top3": 0,
    "top5": 0,
-   "logLossSum": 0.0,
-   "logLossN": 0,
-   "honmeiRate": null,
-   "top3Rate": null,
-   "top5Rate": null,
-   "logLoss": null
+   "logLossN": 1,
+   "honmeiRate": 0.0,
+   "top3Rate": 0.0,
+   "top5Rate": 0.0,
+   "logLoss": 3.9021
   },
   "market": {
-   "races": 0,
+   "races": 1,
    "honmeiHits": 0,
    "top3": 0,
    "top5": 0,
-   "logLossSum": 0.0,
-   "logLossN": 0,
-   "honmeiRate": null,
-   "top3Rate": null,
-   "top5Rate": null,
-   "logLoss": null
+   "logLossN": 1,
+   "honmeiRate": 0.0,
+   "top3Rate": 0.0,
+   "top5Rate": 0.0,
+   "logLoss": 1.9771
   },
   "tickets": {
-   "placed": 0,
+   "placed": 1,
    "hits": 0,
-   "hitRate": null
+   "hitRate": 0.0
   },
   "categories": {
-   "展開": 0,
+   "展開": 1,
    "バイアス": 0,
    "買い方": 0,
    "能力": 0,
@@ -41,9 +39,85 @@
   },
   "honmeiHitRaces": 0
  },
- "byDate": {},
- "byCircuit": {},
- "pendingRaces": [
-  "nar-2026-12-07-名古屋-09"
- ]
+ "byDate": {
+  "2026-12-07": {
+   "races": 1,
+   "original": {
+    "races": 1,
+    "honmeiHits": 0,
+    "top3": 0,
+    "top5": 0,
+    "logLossN": 1,
+    "honmeiRate": 0.0,
+    "top3Rate": 0.0,
+    "top5Rate": 0.0,
+    "logLoss": 3.9021
+   },
+   "market": {
+    "races": 1,
+    "honmeiHits": 0,
+    "top3": 0,
+    "top5": 0,
+    "logLossN": 1,
+    "honmeiRate": 0.0,
+    "top3Rate": 0.0,
+    "top5Rate": 0.0,
+    "logLoss": 1.9771
+   },
+   "tickets": {
+    "placed": 1,
+    "hits": 0,
+    "hitRate": 0.0
+   },
+   "categories": {
+    "展開": 1,
+    "バイアス": 0,
+    "買い方": 0,
+    "能力": 0,
+    "その他": 0
+   },
+   "honmeiHitRaces": 0
+  }
+ },
+ "byCircuit": {
+  "地方": {
+   "races": 1,
+   "original": {
+    "races": 1,
+    "honmeiHits": 0,
+    "top3": 0,
+    "top5": 0,
+    "logLossN": 1,
+    "honmeiRate": 0.0,
+    "top3Rate": 0.0,
+    "top5Rate": 0.0,
+    "logLoss": 3.9021
+   },
+   "market": {
+    "races": 1,
+    "honmeiHits": 0,
+    "top3": 0,
+    "top5": 0,
+    "logLossN": 1,
+    "honmeiRate": 0.0,
+    "top3Rate": 0.0,
+    "top5Rate": 0.0,
+    "logLoss": 1.9771
+   },
+   "tickets": {
+    "placed": 1,
+    "hits": 0,
+    "hitRate": 0.0
+   },
+   "categories": {
+    "展開": 1,
+    "バイアス": 0,
+    "買い方": 0,
+    "能力": 0,
+    "その他": 0
+   },
+   "honmeiHitRaces": 0
+  }
+ },
+ "pendingRaces": []
 }
