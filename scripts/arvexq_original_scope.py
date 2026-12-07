@@ -7,7 +7,7 @@ the races the operation actually publishes / bets:
 
     JRA (中央): 厳選 / 重賞 / WIN5 target races
     NAR (地方): 厳選 / 高知ファイナル / 重賞 / トリプル馬単 target
-                races (triple ONLY on carryover days)
+                races (every day the triple product is on sale)
 
 This replaces the previous rule that the reading must cover every
 race of the day ("オリジナルは全レース分そろうのが当然").  The
@@ -31,15 +31,15 @@ Category determination (all from data the packs already carry):
                  (api-static/win5/<date>.json), which the WIN5 lane
                  builds from netkeiba's WIN5 page.
     triple     — the race id is listed in the published
-                 triple-umantan file AND the date is flagged as a
-                 carryover day.  Carryover is NOT derivable from
-                 any data the packs carry (the triple file has no
-                 carryover field), so it is an explicit config
-                 flag: rewrite/data/original_scope/config.json
-                 {"tripleCarryoverDates": ["YYYY-MM-DD", ...]},
-                 overridable by the env var
-                 ARVEXQ_TRIPLE_CARRYOVER_DATES (comma separated).
-                 No flag, no triple scope — never guessed.
+                 triple-umantan file.  This was originally gated
+                 on a carryover config flag (the packs carry no
+                 carryover field); the owner withdrew the gate
+                 later the same day (2026-12-07, "キャリーオーバー
+                 は関係なしで出す"): a day the triple product is
+                 on sale always scopes its races.  The config
+                 file's tripleCarryoverDates and the
+                 ARVEXQ_TRIPLE_CARRYOVER_DATES env var are no
+                 longer read.
     seisen     — the owner's selection procedure
                  (~/workspace/original-trial/SELECTION.md, 2026-12-07
                  "手順どおり全部入れる"): a race is bought only
@@ -354,21 +354,11 @@ def _load_json(path: Path) -> Any:
         return None
 
 
-def carryover_dates(config_path: Path | None) -> set[str]:
-    dates: set[str] = set()
-    cfg = _load_json(config_path) if config_path else None
-    if isinstance(cfg, dict):
-        for d in cfg.get("tripleCarryoverDates") or []:
-            dates.add(str(d))
-    env = os.environ.get("ARVEXQ_TRIPLE_CARRYOVER_DATES") or ""
-    for d in env.split(","):
-        if d.strip():
-            dates.add(d.strip())
-    return dates
-
-
 def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
                  config_path: Path | None) -> dict:
+    # config_path is accepted for caller compatibility; since the
+    # carryover gate was withdrawn (2026-12-07) nothing in the
+    # config changes the classification any more.
     day = _load_json(packs_dir / "day" / f"{date}.json")
     if not isinstance(day, dict):
         raise FileNotFoundError(f"no day pack for {date} under {packs_dir}")
@@ -380,8 +370,6 @@ def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
     triple = _load_json(packs_dir / "triple-umantan" / f"{date}.json") or {}
     triple_ids = {str(r.get("raceId") or r.get("id") or "")
                   for r in triple.get("races") or [] if isinstance(r, dict)}
-    carry = date in carryover_dates(config_path)
-
     researched: dict = {}
     if researched_dir:
         body = _load_json(researched_dir / f"{date}.json") or {}
@@ -401,7 +389,7 @@ def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
             cats.append("kochiFinal")
         if rid in win5_ids:
             cats.append("win5")
-        if rid in triple_ids and carry:
+        if rid in triple_ids:
             cats.append("triple")
         races[rid] = {"categories": cats, "grade": grade,
                       "circuit": circuit, "inScope": bool(cats)}
@@ -428,7 +416,6 @@ def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
                 "plan": v["plan"]}
             races[v["raceId"]]["inScope"] = True
     return {"date": date, "version": SCOPE_VERSION,
-            "tripleCarryover": carry,
             "races": races}
 
 
@@ -449,7 +436,7 @@ def main() -> int:
                    encoding="utf-8")
     in_scope = [r for r, v in scope["races"].items() if v["inScope"]]
     print("ORIGINAL_SCOPE", args.date, "races", len(scope["races"]),
-          "inScope", len(in_scope), "carryover", scope["tripleCarryover"])
+          "inScope", len(in_scope))
     for rid in sorted(in_scope):
         print(" ", rid, ",".join(scope["races"][rid]["categories"]))
     return 0
