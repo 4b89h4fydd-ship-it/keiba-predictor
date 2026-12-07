@@ -139,8 +139,25 @@ const layoutBaseline={
   // (each axis group carries its pair count, and the list closes
   // with the total points and purchase amount). User order:
   // "全部の点数、金額だして".
-  "renderTripleList": "2355e4eb18a0acc2",
-  "renderVenues": "eab5773146f73749",
+  // Re-pinned 2026-12-07: user-directed triple list repair —
+  // with plans the list no longer lines up the pool's horse
+  // numbers dotted like WIN5; it shows the narrowed plan's
+  // pairs grouped by axis horse ("3-6.2", "6-3"), then the
+  // pool-only pairs dimmed on a 候補のみ line.  The no-plans
+  // fallback (selected pairs grouped by axis, with reasons)
+  // is unchanged.  User report: "ボックス買い？なんかウィン5
+  // みたいになってるけど" on the screenshot, the pair-group
+  // sample approved in chat, then "直して".
+  "renderTripleList": "045ecc178d76cdd8",
+  // Re-pinned 2026-12-07: the home's triple frame is judged
+  // by the day's triple product file, not the scope
+  // categories — the scope file tags only the publication
+  // categories, so the triple legs carry no category and the
+  // frame never rendered on a triple day (the user's device
+  // showed no new home frames: "アプリもでてないよ").  On a
+  // triple day the frame renders with its link row; the other
+  // frames are unchanged.
+  "renderVenues": "c1842c932e045122",
   // Re-pinned 2026-12-04: user-directed next-race highlight — the
   // venue race list colours the next race still to start (pale
   // amber row with a green 次のレース chip beside its post time),
