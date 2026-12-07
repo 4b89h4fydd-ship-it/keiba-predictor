@@ -1,0 +1,739 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "triple-umantan",
+ "date": "2026-12-08",
+ "venue": "船橋",
+ "races": [
+  {
+   "raceId": "nar-2026-12-08-船橋-10",
+   "track": "船橋",
+   "raceNumber": 10,
+   "title": "ディセンバー特別Ｂ３一",
+   "startTime": "19:25",
+   "candidates": [
+    {
+     "number": 10,
+     "name": "キタサンライザー",
+     "winProbability": 0.7255,
+     "winOdds": 1.1,
+     "marketProbability": 0.725546
+    },
+    {
+     "number": 5,
+     "name": "ゴールドプレイヤー",
+     "winProbability": 0.0907,
+     "winOdds": 8.8,
+     "marketProbability": 0.090693
+    },
+    {
+     "number": 7,
+     "name": "グランピクニック",
+     "winProbability": 0.055,
+     "winOdds": 14.5,
+     "marketProbability": 0.055041
+    },
+    {
+     "number": 12,
+     "name": "リトルハバナ",
+     "winProbability": 0.0333,
+     "winOdds": 24.0,
+     "marketProbability": 0.033254
+    },
+    {
+     "number": 2,
+     "name": "ルーラーオブダート",
+     "winProbability": 0.028,
+     "winOdds": 28.5,
+     "marketProbability": 0.028004
+    },
+    {
+     "number": 14,
+     "name": "ジャスパージェット",
+     "winProbability": 0.0238,
+     "winOdds": 33.6,
+     "marketProbability": 0.023753
+    },
+    {
+     "number": 9,
+     "name": "ゴッドトレジャー",
+     "winProbability": 0.0176,
+     "winOdds": 45.4,
+     "marketProbability": 0.017579
+    },
+    {
+     "number": 11,
+     "name": "クレフェノー",
+     "winProbability": 0.0082,
+     "winOdds": 97.4,
+     "marketProbability": 0.008194
+    },
+    {
+     "number": 8,
+     "name": "ランドプラネット",
+     "winProbability": 0.0055,
+     "winOdds": 146.1,
+     "marketProbability": 0.005463
+    },
+    {
+     "number": 13,
+     "name": "ツェルニー",
+     "winProbability": 0.0038,
+     "winOdds": 208.5,
+     "marketProbability": 0.003828
+    },
+    {
+     "number": 4,
+     "name": "ジョセフィーナ",
+     "winProbability": 0.0029,
+     "winOdds": 273.6,
+     "marketProbability": 0.002917
+    },
+    {
+     "number": 3,
+     "name": "ブレイヴアウト",
+     "winProbability": 0.0027,
+     "winOdds": 295.3,
+     "marketProbability": 0.002703
+    },
+    {
+     "number": 6,
+     "name": "アナザーメイト",
+     "winProbability": 0.0022,
+     "winOdds": 364.9,
+     "marketProbability": 0.002187
+    },
+    {
+     "number": 1,
+     "name": "ロイヤルザップ",
+     "winProbability": 0.0008,
+     "winOdds": 952.9,
+     "marketProbability": 0.000838
+    }
+   ],
+   "oddsUpdatedAt": "05:58:00",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 10,
+     "firstName": "キタサンライザー",
+     "secondNumber": 5,
+     "secondName": "ゴールドプレイヤー",
+     "prob": 0.188482,
+     "reason": "本線。10番キタサンライザーが勝ち、5番ゴールドプレイヤーが2着に来る組み合わせ（1着→2着の推定18.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "キタサンライザー",
+     "secondNumber": 7,
+     "secondName": "グランピクニック",
+     "prob": 0.129599,
+     "reason": "押さえ。10番キタサンライザーが勝ち、7番グランピクニックが2着に来る組み合わせ（1着→2着の推定13.0%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "キタサンライザー",
+     "secondNumber": 12,
+     "secondName": "リトルハバナ",
+     "prob": 0.088812,
+     "reason": "押さえ。10番キタサンライザーが勝ち、12番リトルハバナが2着に来る組み合わせ（1着→2着の推定8.9%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "キタサンライザー",
+     "secondNumber": 2,
+     "secondName": "ルーラーオブダート",
+     "prob": 0.078073,
+     "reason": "押さえ。10番キタサンライザーが勝ち、2番ルーラーオブダートが2着に来る組み合わせ（1着→2着の推定7.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "キタサンライザー",
+     "secondNumber": 14,
+     "secondName": "ジャスパージェット",
+     "prob": 0.069004,
+     "reason": "押さえ。10番キタサンライザーが勝ち、14番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-08-船橋-11",
+   "track": "船橋",
+   "raceNumber": 11,
+   "title": "チバテレ盃（準重賞）（ブルーバードカップＴＲ）２歳一オープン",
+   "startTime": "20:05",
+   "candidates": [
+    {
+     "number": 10,
+     "name": "ワッショイ",
+     "winProbability": 0.4438,
+     "winOdds": 1.8,
+     "marketProbability": 0.443765
+    },
+    {
+     "number": 12,
+     "name": "トゥルーターゲット",
+     "winProbability": 0.3994,
+     "winOdds": 2.0,
+     "marketProbability": 0.399388
+    },
+    {
+     "number": 3,
+     "name": "リガンド",
+     "winProbability": 0.0499,
+     "winOdds": 16.0,
+     "marketProbability": 0.049924
+    },
+    {
+     "number": 11,
+     "name": "クレイジーロッカー",
+     "winProbability": 0.0363,
+     "winOdds": 22.0,
+     "marketProbability": 0.036308
+    },
+    {
+     "number": 9,
+     "name": "ラモンパンサー",
+     "winProbability": 0.0318,
+     "winOdds": 25.1,
+     "marketProbability": 0.031824
+    },
+    {
+     "number": 8,
+     "name": "リヴェンドラ",
+     "winProbability": 0.0188,
+     "winOdds": 42.6,
+     "marketProbability": 0.018751
+    },
+    {
+     "number": 1,
+     "name": "ラクリメ",
+     "winProbability": 0.006,
+     "winOdds": 134.0,
+     "marketProbability": 0.005961
+    },
+    {
+     "number": 13,
+     "name": "エルモ",
+     "winProbability": 0.0054,
+     "winOdds": 146.6,
+     "marketProbability": 0.005449
+    },
+    {
+     "number": 4,
+     "name": "ズットオレノターン",
+     "winProbability": 0.0021,
+     "winOdds": 387.4,
+     "marketProbability": 0.002062
+    },
+    {
+     "number": 7,
+     "name": "サンダーミキチャン",
+     "winProbability": 0.0017,
+     "winOdds": 478.6,
+     "marketProbability": 0.001669
+    },
+    {
+     "number": 6,
+     "name": "シャムホロイムア",
+     "winProbability": 0.0016,
+     "winOdds": 493.4,
+     "marketProbability": 0.001619
+    },
+    {
+     "number": 2,
+     "name": "フユナナベース",
+     "winProbability": 0.0015,
+     "winOdds": 527.9,
+     "marketProbability": 0.001513
+    },
+    {
+     "number": 5,
+     "name": "フルーツポンチ",
+     "winProbability": 0.001,
+     "winOdds": 823.6,
+     "marketProbability": 0.00097
+    },
+    {
+     "number": 14,
+     "name": "ウルトラホーネット",
+     "winProbability": 0.0008,
+     "winOdds": 999.9,
+     "marketProbability": 0.000799
+    }
+   ],
+   "oddsUpdatedAt": "05:58:00",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 10,
+     "firstName": "ワッショイ",
+     "secondNumber": 12,
+     "secondName": "トゥルーターゲット",
+     "prob": 0.246992,
+     "reason": "本線。10番ワッショイが勝ち、12番トゥルーターゲットが2着に来る組み合わせ（1着→2着の推定24.7%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 12,
+     "firstName": "トゥルーターゲット",
+     "secondNumber": 10,
+     "secondName": "ワッショイ",
+     "prob": 0.230043,
+     "reason": "押さえ。12番トゥルーターゲットが勝ち、10番ワッショイが2着に来る組み合わせ（1着→2着の推定23.0%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "ワッショイ",
+     "secondNumber": 3,
+     "secondName": "リガンド",
+     "prob": 0.051924,
+     "reason": "押さえ。10番ワッショイが勝ち、3番リガンドが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-08-船橋-12",
+   "track": "船橋",
+   "raceNumber": 12,
+   "title": "好機到来特別Ａ２",
+   "startTime": "20:50",
+   "candidates": [
+    {
+     "number": 11,
+     "name": "フタイテンロック",
+     "winProbability": 0.364,
+     "winOdds": 2.2,
+     "marketProbability": 0.363987
+    },
+    {
+     "number": 14,
+     "name": "オメガタキシード",
+     "winProbability": 0.1862,
+     "winOdds": 4.3,
+     "marketProbability": 0.186226
+    },
+    {
+     "number": 12,
+     "name": "シミズミナト",
+     "winProbability": 0.1097,
+     "winOdds": 7.3,
+     "marketProbability": 0.109695
+    },
+    {
+     "number": 13,
+     "name": "モモンウールー",
+     "winProbability": 0.0826,
+     "winOdds": 9.7,
+     "marketProbability": 0.082554
+    },
+    {
+     "number": 10,
+     "name": "マテリアルガール",
+     "winProbability": 0.0589,
+     "winOdds": 13.6,
+     "marketProbability": 0.05888
+    },
+    {
+     "number": 3,
+     "name": "シンメルーブス",
+     "winProbability": 0.0507,
+     "winOdds": 15.8,
+     "marketProbability": 0.050682
+    },
+    {
+     "number": 6,
+     "name": "グーヴェルナイユ",
+     "winProbability": 0.0396,
+     "winOdds": 20.2,
+     "marketProbability": 0.039642
+    },
+    {
+     "number": 8,
+     "name": "ケンシレインボー",
+     "winProbability": 0.0356,
+     "winOdds": 22.5,
+     "marketProbability": 0.03559
+    },
+    {
+     "number": 5,
+     "name": "ヒューゴ",
+     "winProbability": 0.0332,
+     "winOdds": 24.1,
+     "marketProbability": 0.033227
+    },
+    {
+     "number": 7,
+     "name": "モコパンチ",
+     "winProbability": 0.0124,
+     "winOdds": 64.6,
+     "marketProbability": 0.012396
+    },
+    {
+     "number": 2,
+     "name": "ウィルシャイン",
+     "winProbability": 0.0122,
+     "winOdds": 65.8,
+     "marketProbability": 0.01217
+    },
+    {
+     "number": 4,
+     "name": "タイムモーメント",
+     "winProbability": 0.0095,
+     "winOdds": 83.9,
+     "marketProbability": 0.009544
+    },
+    {
+     "number": 1,
+     "name": "ブラヴール",
+     "winProbability": 0.0046,
+     "winOdds": 175.5,
+     "marketProbability": 0.004563
+    },
+    {
+     "number": 9,
+     "name": "アウグスト",
+     "winProbability": 0.0008,
+     "winOdds": 949.1,
+     "marketProbability": 0.000844
+    }
+   ],
+   "oddsUpdatedAt": "05:58:00",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 11,
+     "firstName": "フタイテンロック",
+     "secondNumber": 14,
+     "secondName": "オメガタキシード",
+     "prob": 0.083898,
+     "reason": "本線。11番フタイテンロックが勝ち、14番オメガタキシードが2着に来る組み合わせ（1着→2着の推定8.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 14,
+     "firstName": "オメガタキシード",
+     "secondNumber": 11,
+     "secondName": "フタイテンロック",
+     "prob": 0.061673,
+     "reason": "押さえ。14番オメガタキシードが勝ち、11番フタイテンロックが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 11,
+     "firstName": "フタイテンロック",
+     "secondNumber": 12,
+     "secondName": "シミズミナト",
+     "prob": 0.05641,
+     "reason": "押さえ。11番フタイテンロックが勝ち、12番シミズミナトが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 11,
+     "firstName": "フタイテンロック",
+     "secondNumber": 13,
+     "secondName": "モモンウールー",
+     "prob": 0.04558,
+     "reason": "押さえ。11番フタイテンロックが勝ち、13番モモンウールーが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 11,
+     "firstName": "フタイテンロック",
+     "secondNumber": 10,
+     "secondName": "マテリアルガール",
+     "prob": 0.035375,
+     "reason": "押さえ。11番フタイテンロックが勝ち、10番マテリアルガールが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 12,
+     "firstName": "シミズミナト",
+     "secondNumber": 11,
+     "secondName": "フタイテンロック",
+     "prob": 0.03409,
+     "reason": "押さえ。12番シミズミナトが勝ち、11番フタイテンロックが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "honsen": {
+   "points": 90,
+   "amount": 4500,
+   "unitYen": 50,
+   "hitProbability": 0.092897,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-08-船橋-10",
+     "pairs": [
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 5,
+       "secondName": "ゴールドプレイヤー",
+       "prob": 0.188482,
+       "reason": "本線。10番キタサンライザーが勝ち、5番ゴールドプレイヤーが2着に来る組み合わせ（1着→2着の推定18.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 7,
+       "secondName": "グランピクニック",
+       "prob": 0.129599,
+       "reason": "押さえ。10番キタサンライザーが勝ち、7番グランピクニックが2着に来る組み合わせ（1着→2着の推定13.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 12,
+       "secondName": "リトルハバナ",
+       "prob": 0.088812,
+       "reason": "押さえ。10番キタサンライザーが勝ち、12番リトルハバナが2着に来る組み合わせ（1着→2着の推定8.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 2,
+       "secondName": "ルーラーオブダート",
+       "prob": 0.078073,
+       "reason": "押さえ。10番キタサンライザーが勝ち、2番ルーラーオブダートが2着に来る組み合わせ（1着→2着の推定7.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 14,
+       "secondName": "ジャスパージェット",
+       "prob": 0.069004,
+       "reason": "押さえ。10番キタサンライザーが勝ち、14番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "05:58:00",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-08-船橋-11",
+     "pairs": [
+      {
+       "firstNumber": 10,
+       "firstName": "ワッショイ",
+       "secondNumber": 12,
+       "secondName": "トゥルーターゲット",
+       "prob": 0.246992,
+       "reason": "本線。10番ワッショイが勝ち、12番トゥルーターゲットが2着に来る組み合わせ（1着→2着の推定24.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "トゥルーターゲット",
+       "secondNumber": 10,
+       "secondName": "ワッショイ",
+       "prob": 0.230043,
+       "reason": "押さえ。12番トゥルーターゲットが勝ち、10番ワッショイが2着に来る組み合わせ（1着→2着の推定23.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "ワッショイ",
+       "secondNumber": 3,
+       "secondName": "リガンド",
+       "prob": 0.051924,
+       "reason": "押さえ。10番ワッショイが勝ち、3番リガンドが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "05:58:00",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-08-船橋-12",
+     "pairs": [
+      {
+       "firstNumber": 11,
+       "firstName": "フタイテンロック",
+       "secondNumber": 14,
+       "secondName": "オメガタキシード",
+       "prob": 0.083898,
+       "reason": "本線。11番フタイテンロックが勝ち、14番オメガタキシードが2着に来る組み合わせ（1着→2着の推定8.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 14,
+       "firstName": "オメガタキシード",
+       "secondNumber": 11,
+       "secondName": "フタイテンロック",
+       "prob": 0.061673,
+       "reason": "押さえ。14番オメガタキシードが勝ち、11番フタイテンロックが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "フタイテンロック",
+       "secondNumber": 12,
+       "secondName": "シミズミナト",
+       "prob": 0.05641,
+       "reason": "押さえ。11番フタイテンロックが勝ち、12番シミズミナトが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "フタイテンロック",
+       "secondNumber": 13,
+       "secondName": "モモンウールー",
+       "prob": 0.04558,
+       "reason": "押さえ。11番フタイテンロックが勝ち、13番モモンウールーが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "フタイテンロック",
+       "secondNumber": 10,
+       "secondName": "マテリアルガール",
+       "prob": 0.035375,
+       "reason": "押さえ。11番フタイテンロックが勝ち、10番マテリアルガールが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "シミズミナト",
+       "secondNumber": 11,
+       "secondName": "フタイテンロック",
+       "prob": 0.03409,
+       "reason": "押さえ。12番シミズミナトが勝ち、11番フタイテンロックが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "05:58:00",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  },
+  "highPayout": {
+   "points": 90,
+   "amount": 4500,
+   "unitYen": 50,
+   "hitProbability": 0.036512,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-08-船橋-10",
+     "pairs": [
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 7,
+       "secondName": "グランピクニック",
+       "prob": 0.129599,
+       "reason": "押さえ。10番キタサンライザーが勝ち、7番グランピクニックが2着に来る組み合わせ（1着→2着の推定13.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 12,
+       "secondName": "リトルハバナ",
+       "prob": 0.088812,
+       "reason": "押さえ。10番キタサンライザーが勝ち、12番リトルハバナが2着に来る組み合わせ（1着→2着の推定8.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 2,
+       "secondName": "ルーラーオブダート",
+       "prob": 0.078073,
+       "reason": "押さえ。10番キタサンライザーが勝ち、2番ルーラーオブダートが2着に来る組み合わせ（1着→2着の推定7.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 14,
+       "secondName": "ジャスパージェット",
+       "prob": 0.069004,
+       "reason": "押さえ。10番キタサンライザーが勝ち、14番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ゴールドプレイヤー",
+       "secondNumber": 10,
+       "secondName": "キタサンライザー",
+       "prob": 0.056718,
+       "reason": "1着→2着の推定5.7%（オッズ換算）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "05:58:00",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-08-船橋-11",
+     "pairs": [
+      {
+       "firstNumber": 12,
+       "firstName": "トゥルーターゲット",
+       "secondNumber": 10,
+       "secondName": "ワッショイ",
+       "prob": 0.230043,
+       "reason": "押さえ。12番トゥルーターゲットが勝ち、10番ワッショイが2着に来る組み合わせ（1着→2着の推定23.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "ワッショイ",
+       "secondNumber": 3,
+       "secondName": "リガンド",
+       "prob": 0.051924,
+       "reason": "押さえ。10番ワッショイが勝ち、3番リガンドが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "トゥルーターゲット",
+       "secondNumber": 3,
+       "secondName": "リガンド",
+       "prob": 0.044687,
+       "reason": "1着→2着の推定4.5%（オッズ換算）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "05:58:00",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-08-船橋-12",
+     "pairs": [
+      {
+       "firstNumber": 14,
+       "firstName": "オメガタキシード",
+       "secondNumber": 11,
+       "secondName": "フタイテンロック",
+       "prob": 0.061673,
+       "reason": "押さえ。14番オメガタキシードが勝ち、11番フタイテンロックが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "フタイテンロック",
+       "secondNumber": 12,
+       "secondName": "シミズミナト",
+       "prob": 0.05641,
+       "reason": "押さえ。11番フタイテンロックが勝ち、12番シミズミナトが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "フタイテンロック",
+       "secondNumber": 13,
+       "secondName": "モモンウールー",
+       "prob": 0.04558,
+       "reason": "押さえ。11番フタイテンロックが勝ち、13番モモンウールーが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "フタイテンロック",
+       "secondNumber": 10,
+       "secondName": "マテリアルガール",
+       "prob": 0.035375,
+       "reason": "押さえ。11番フタイテンロックが勝ち、10番マテリアルガールが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "シミズミナト",
+       "secondNumber": 11,
+       "secondName": "フタイテンロック",
+       "prob": 0.03409,
+       "reason": "押さえ。12番シミズミナトが勝ち、11番フタイテンロックが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "フタイテンロック",
+       "secondNumber": 3,
+       "secondName": "シンメルーブス",
+       "prob": 0.031613,
+       "reason": "1着→2着の推定3.2%（オッズ換算）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "05:58:00",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  }
+ }
+}
