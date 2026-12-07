@@ -3,8 +3,18 @@
  "race_id": "nar-2026-12-07-船橋-12",
  "odds": [
   {
+   "horse_no": 4,
+   "win_odds": 2.4,
+   "place_odds_min": 2.5,
+   "place_odds_max": 3,
+   "popularity": 2,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  },
+  {
    "horse_no": 10,
-   "win_odds": 1,
+   "win_odds": 1.2,
    "place_odds_min": 1.9,
    "place_odds_max": 2.2,
    "popularity": 1,
@@ -14,8 +24,8 @@
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-07T03:12:32.227Z",
- "sourcePublishedAt": "2026-12-07T12:12:00+09:00",
+ "oddsUpdatedAt": "2026-12-07T03:16:31.110Z",
+ "sourcePublishedAt": "2026-12-07T12:16:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=19&k_raceDate=2026%2F12%2F07&k_raceNo=12"
 }
