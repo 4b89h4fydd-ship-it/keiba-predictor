@@ -1,0 +1,1 @@
+{"_note":"トリプル馬単をオリジナルの対象に入れるのはキャリーオーバー発生時のみ。キャリーオーバーの有無はパックのデータからは判定できないため、発生した日付をここに列挙する（環境変数 ARVEXQ_TRIPLE_CARRYOVER_DATES でも追加可）。空の間はトリプル対象レースは対象外。","tripleCarryoverDates":[],"version":"original-scope-config-v1"}
