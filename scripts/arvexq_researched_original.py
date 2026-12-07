@@ -51,6 +51,21 @@ Odds are never an input to the reading.  The block is
 display-only: it never feeds back into the issued forecast, the
 marks, the bets or any post.  Fail-soft throughout: any problem
 leaves the model untouched and never fails a build.
+
+Scope gate (2026-12-07, owner decision): the original is now
+generated only for the day's target races — JRA: 厳選 / 重賞 /
+WIN5 targets; NAR: 厳選 / 高知ファイナル / 重賞 / トリプル馬単
+targets on carryover days only (see
+scripts/arvexq_original_scope.py).  When a scope file exists
+for the date (rewrite/data/original_scope/<date>.json), a
+researched block for an out-of-scope race is NOT attached —
+the race is stripped like an unread one, so the published
+scope is exactly the decided scope even if a reading was
+committed for a wider set.  When no scope file exists the
+previous behaviour is kept (every usable reading attaches),
+so a day whose scope generation failed still publishes its
+originals rather than none.  Attached races also carry their
+scope categories as detail["originalScope"].
 """
 from __future__ import annotations
 
@@ -88,6 +103,29 @@ def _load_day(data_dir: Path, date: str) -> dict:
     return races if isinstance(races, dict) else {}
 
 
+def _scope_dir(out_dir: Path):
+    here = out_dir.resolve()
+    for cand in (here, *here.parents):
+        res = cand / "rewrite" / "data" / "original_scope"
+        if res.is_dir():
+            return res
+    return None
+
+
+def _load_scope(scope_dir: Path, date: str) -> dict | None:
+    """The day's scope races, or None when no scope file exists
+    (the caller then keeps the pre-2026-12-07 behaviour)."""
+    try:
+        d = json.loads((scope_dir / f"{date}.json").read_text(
+            encoding="utf-8"))
+    except Exception:
+        return None
+    if not isinstance(d, dict) or str(d.get("date") or "") != date:
+        return None
+    races = d.get("races")
+    return races if isinstance(races, dict) else None
+
+
 def _usable(block: Any) -> bool:
     """A researched block is used only if it is plainly what it
     claims to be: a full field of read horses, odds never used."""
@@ -104,7 +142,7 @@ def attach_researched_original(model, out_dir: Path) -> dict:
     and nothing else.  Races without a reading end up with no
     original keys at all.  Fail-soft: any problem leaves the
     model untouched."""
-    report = {"races": 0, "horses": 0, "stripped": 0}
+    report = {"races": 0, "horses": 0, "stripped": 0, "outOfScope": 0}
     date = str(getattr(model, "date", "") or "")
     if not (len(date) == 10 and date[4] == "-" and date[7] == "-"):
         return report
@@ -112,12 +150,24 @@ def attach_researched_original(model, out_dir: Path) -> dict:
         details = getattr(model, "details", None) or {}
         data_dir = _data_dir(out_dir)
         races = _load_day(data_dir, date) if data_dir else {}
+        scope_dir = _scope_dir(out_dir)
+        scope = _load_scope(scope_dir, date) if scope_dir else None
         import arvexq_four_pillar as fp
         for rid, detail in details.items():
             if not isinstance(detail, dict):
                 continue
             block = races.get(str(rid)) or races.get(
                 str(detail.get("id") or ""))
+            scope_info = None
+            if scope is not None:
+                scope_info = scope.get(str(rid)) or scope.get(
+                    str(detail.get("id") or ""))
+                if not (isinstance(scope_info, dict)
+                        and scope_info.get("inScope")):
+                    # Out of the day's decided scope: no original,
+                    # even if a reading was committed for it.
+                    block = None
+                    report["outOfScope"] += 1
             if not _usable(block):
                 # No reading for this race: no original.  Strip
                 # anything original-shaped so a computed block
@@ -129,6 +179,8 @@ def attach_researched_original(model, out_dir: Path) -> dict:
                 continue
             block = copy.deepcopy(block)
             detail["fourPillar"] = block
+            if isinstance(scope_info, dict):
+                detail["originalScope"] = scope_info.get("categories") or []
             report["races"] += 1
             report["horses"] += len(block["horses"])
             # The derived views are built from the researched
@@ -147,9 +199,10 @@ def attach_researched_original(model, out_dir: Path) -> dict:
             detail.pop("mixedMarks", None)
     except Exception as exc:  # the original view never blocks a build
         print("STATIC_API_RESEARCHED_ORIGINAL_WARN", repr(exc))
-        return {"races": 0, "horses": 0, "stripped": 0}
-    if report["races"] or report["stripped"]:
+        return {"races": 0, "horses": 0, "stripped": 0, "outOfScope": 0}
+    if report["races"] or report["stripped"] or report["outOfScope"]:
         print("STATIC_API_RESEARCHED_ORIGINAL", date,
               "races", report["races"], "horses", report["horses"],
-              "stripped", report["stripped"])
+              "stripped", report["stripped"],
+              "outOfScope", report["outOfScope"])
     return report
