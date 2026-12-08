@@ -448,7 +448,30 @@ def _reasons(n, pcts, raws, contrib, field_size) -> list[dict]:
     return out
 
 
-def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details) -> dict | None:
+#: 地方の合体版 (2026-12-09): log p = A*log p_netkeiba + B*own score,
+#: fitted on 451 NAR races (11/19-12/08, walk-forward predictions).
+BLEND_A, BLEND_B = 0.60, 0.89
+OWN_DIR = DATA / "owndata_scores"
+
+
+def load_own(date: str) -> dict:
+    d = _load_json(OWN_DIR / f"{date}.json")
+    return (d or {}).get("races") or {} if isinstance(d, dict) else {}
+
+
+def blend_own(p: np.ndarray, field: list[int], own_race: dict | None):
+    """NAR only: mix in the own-data model when it scored every runner."""
+    if not own_race or any(str(n) not in own_race for n in field):
+        return p, False
+    z = BLEND_A * np.log(np.maximum(p, 1e-9)) + BLEND_B * np.array(
+        [float(own_race[str(n)]) for n in field])
+    z -= z.max()
+    q = np.exp(z)
+    return q / q.sum(), True
+
+
+def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
+                own_race: dict | None = None) -> dict | None:
     field = sorted(int(h["horseNumber"]) for h in detail.get("horses") or []
                    if isinstance(h, dict) and not h.get("scratched")
                    and h.get("horseNumber"))
@@ -461,6 +484,9 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details) ->
     if len(field) < 2:
         return None
     s, p, pcts, raws, contrib = predict(fitted, horses, field, _num(detail.get("distance")))
+    blended = False
+    if rid.startswith("nar-"):
+        p, blended = blend_own(p, field, own_race)
     order = sorted(range(len(field)), key=lambda i: (-p[i], field[i]))
     rank = {field[i]: r + 1 for r, i in enumerate(order)}
     horses_out = []
@@ -494,7 +520,10 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details) ->
         "generation": "netkeiba-model",
         "oddsUsed": False,
         "probabilityMethod": (f"logistic regression over within-race percentiles of the "
-                              f"netkeiba materials, softmax T={fitted['T']:.2f}; no odds"),
+                              f"netkeiba materials, softmax T={fitted['T']:.2f}; no odds"
+                              + (f"; blended with the own-data model (official results, "
+                                 f"LightGBM) A={BLEND_A} B={BLEND_B}" if blended else "")),
+        "ownDataBlend": blended,
         "aggregateThrough": fitted["through"],
         "trainRaces": fitted["races"],
         "materialsCoverage": f"{covered}/{len(field)}",
@@ -515,6 +544,7 @@ def build_day(date: str) -> dict:
     if not isinstance(day, dict):
         raise SystemExit(f"no day pack for {date}")
     mats = load_materials(date)
+    own = load_own(date)
     results_dir = DATA / "research" / "results"
     agg = fp._load_aggregates(results_dir, date) if results_dir.is_dir() else None
     details = {}
@@ -532,10 +562,11 @@ def build_day(date: str) -> dict:
         if not mr:
             skipped.append(rid)
             continue
-        blk = build_block(rid, det, mr, fitted, agg, details)
+        blk = build_block(rid, det, mr, fitted, agg, details, own.get(rid))
         if blk:
             races[rid] = blk
     print("NK_ORIGINAL", date, "races", len(races), "skipped", len(skipped),
+          "ownBlend", sum(1 for b in races.values() if b.get("ownDataBlend")),
           "trainRaces", fitted["races"], "T", round(fitted["T"], 2))
     return {"date": date, "version": "original-researched-v1",
             "generator": METHOD, "races": races}
