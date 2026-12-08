@@ -4975,8 +4975,10 @@ def _gate_values(material: str, entry) -> set | None:
                 if isinstance(h, dict)
                 and isinstance(h.get("marks"), dict)}
     if material == "pace":
-        groups = (entry.get("positions_groups") or {}).get("c3") \
-            or []
+        # Short races (e.g. 名古屋 920m) have no 3rd-corner forecast:
+        # netkeiba shows only the start positions. Count those then.
+        pg = entry.get("positions_groups") or {}
+        groups = pg.get("c3") or pg.get("c4") or pg.get("start") or []
         out = set()
         for group in groups:
             if isinstance(group, list):
