@@ -31,39 +31,39 @@
    "meanHitProbability": 0.002416
   },
   "triple:honsen": {
-   "days": 4,
+   "days": 5,
    "fullHits": 0,
-   "legsHit": 2,
-   "legs": 12,
-   "legsSurvived": 2,
-   "totalPoints": 136,
-   "totalAmount": 10000,
-   "meanHitProbability": 0.007201
+   "legsHit": 3,
+   "legs": 15,
+   "legsSurvived": 3,
+   "totalPoints": 236,
+   "totalAmount": 15000,
+   "meanHitProbability": 0.00869
   },
   "triple:baseline": {
-   "days": 4,
+   "days": 5,
    "fullHits": 0,
-   "legsHit": 4,
-   "legs": 12,
-   "legsSurvived": 2,
-   "totalPoints": 128,
-   "totalAmount": 9600,
+   "legsHit": 5,
+   "legs": 15,
+   "legsSurvived": 3,
+   "totalPoints": 228,
+   "totalAmount": 14600,
    "meanHitProbability": null
   },
   "triple:highPayout": {
-   "days": 1,
+   "days": 2,
    "fullHits": 0,
    "legsHit": 2,
-   "legs": 3,
+   "legs": 6,
    "legsSurvived": 2,
-   "totalPoints": 90,
-   "totalAmount": 4500,
-   "meanHitProbability": 0.00968
+   "totalPoints": 190,
+   "totalAmount": 9500,
+   "meanHitProbability": 0.009704
   }
  },
  "pending": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "product": "triple"
   }
  ],
