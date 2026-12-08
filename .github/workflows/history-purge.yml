@@ -1,0 +1,38 @@
+name: history-purge
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 実行するなら「消す」と入力
+        required: true
+permissions:
+  contents: read
+jobs:
+  purge:
+    if: inputs.confirm == '消す'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - run: python3 -m pip install -q git-filter-repo
+      - env:
+          T: ${{ secrets.NK_PRIVATE_TOKEN }}
+        run: |
+          set -euo pipefail
+          T=$(printf '%s' "$T" | tr -d '[:space:]')
+          URL="https://x-access-token:${T}@github.com/${{ github.repository }}.git"
+          cd /tmp
+          git -c http.https://github.com/.extraheader= clone -q --mirror "$URL" m
+          cd m
+          git for-each-ref --format='%(refname) %(objectname)' refs/heads > /tmp/old
+          git for-each-ref --format='%(refname)' refs/pull | xargs -r -n1 git update-ref -d
+          git filter-repo --force --invert-paths \
+            --path rewrite/data/nk_forward --path rewrite/data/nk_materials \
+            --path rewrite/data/nk_results --path rewrite/data/original_materials \
+            --path rewrite/data/oddsfree_jra --path rewrite/data/oddsfree_nar \
+            --path rewrite/data/oddsfree_settle \
+            --path rewrite/data/research/equipment --path rewrite/data/research/horse_news \
+            --path rewrite/data/research/nar_comment_probe --path rewrite/data/research/training \
+            --path rewrite/data/research/training_oikiri --path rewrite/data/research/backfill
+          git remote add origin "$URL"
+          A=(); while read -r r s; do A+=("--force-with-lease=$r:$s"); done < /tmp/old
+          git -c http.https://github.com/.extraheader= push "${A[@]}" origin 'refs/heads/*:refs/heads/*'
