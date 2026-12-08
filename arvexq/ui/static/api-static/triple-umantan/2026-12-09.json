@@ -713,6 +713,143 @@
     }
    ],
    "basis": "market"
+  },
+  "original": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.017447,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-09-船橋-10",
+     "pairs": [
+      {
+       "firstNumber": 11,
+       "firstName": "ラジエーション",
+       "secondNumber": 2,
+       "secondName": "ビットコイン",
+       "prob": 0.057232,
+       "reason": "オリジナルの推定で1着→2着5.7%の組み合わせ（オッズは不使用）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ビットコイン",
+       "secondNumber": 11,
+       "secondName": "ラジエーション",
+       "prob": 0.049355,
+       "reason": "オリジナルの推定で1着→2着4.9%の組み合わせ（オッズは不使用）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "ラジエーション",
+       "secondNumber": 9,
+       "secondName": "フークアンビション",
+       "prob": 0.04836,
+       "reason": "オリジナルの推定で1着→2着4.8%の組み合わせ（オッズは不使用）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "フークアンビション",
+       "secondNumber": 11,
+       "secondName": "ラジエーション",
+       "prob": 0.038235,
+       "reason": "オリジナルの推定で1着→2着3.8%の組み合わせ（オッズは不使用）。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-09-船橋-11",
+     "pairs": [
+      {
+       "firstNumber": 1,
+       "firstName": "ナスティウェザー",
+       "secondNumber": 5,
+       "secondName": "コパノパサディナ",
+       "prob": 0.05709,
+       "reason": "オリジナルの推定で1着→2着5.7%の組み合わせ（オッズは不使用）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "コパノパサディナ",
+       "secondNumber": 1,
+       "secondName": "ナスティウェザー",
+       "prob": 0.051256,
+       "reason": "オリジナルの推定で1着→2着5.1%の組み合わせ（オッズは不使用）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "ナスティウェザー",
+       "secondNumber": 13,
+       "secondName": "ハーフブルー",
+       "prob": 0.04864,
+       "reason": "オリジナルの推定で1着→2着4.9%の組み合わせ（オッズは不使用）。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "ハーフブルー",
+       "secondNumber": 1,
+       "secondName": "ナスティウェザー",
+       "prob": 0.040156,
+       "reason": "オリジナルの推定で1着→2着4.0%の組み合わせ（オッズは不使用）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "コパノパサディナ",
+       "secondNumber": 13,
+       "secondName": "ハーフブルー",
+       "prob": 0.036131,
+       "reason": "オリジナルの推定で1着→2着3.6%の組み合わせ（オッズは不使用）。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-09-船橋-12",
+     "pairs": [
+      {
+       "firstNumber": 5,
+       "firstName": "ミルフルール",
+       "secondNumber": 10,
+       "secondName": "クリノウィリアム",
+       "prob": 0.10142,
+       "reason": "オリジナルの推定で1着→2着10.1%の組み合わせ（オッズは不使用）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ミルフルール",
+       "secondNumber": 4,
+       "secondName": "マナフラッシュ",
+       "prob": 0.093191,
+       "reason": "オリジナルの推定で1着→2着9.3%の組み合わせ（オッズは不使用）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "クリノウィリアム",
+       "secondNumber": 5,
+       "secondName": "ミルフルール",
+       "prob": 0.068003,
+       "reason": "オリジナルの推定で1着→2着6.8%の組み合わせ（オッズは不使用）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ミルフルール",
+       "secondNumber": 1,
+       "secondName": "ボディコンシャス",
+       "prob": 0.064818,
+       "reason": "オリジナルの推定で1着→2着6.5%の組み合わせ（オッズは不使用）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "マナフラッシュ",
+       "secondNumber": 5,
+       "secondName": "ミルフルール",
+       "prob": 0.059735,
+       "reason": "オリジナルの推定で1着→2着6.0%の組み合わせ（オッズは不使用）。"
+      }
+     ]
+    }
+   ],
+   "basis": "original",
+   "method": "netkeiba-all-model-v1"
   }
  }
 }
