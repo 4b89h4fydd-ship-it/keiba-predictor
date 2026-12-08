@@ -571,6 +571,9 @@ def horse_number_cell(text: str):
 # 出馬表（race-entries の元データ＋全材料の名簿）
 # ------------------------------------------------------------------
 
+_SCRATCH_CELL_TEXTS = {"取消", "除外", "出走取消", "競走除外", "取 消", "除 外"}
+
+
 def parse_shutuba(html: str) -> dict | None:
     """出馬表ページ → {"horses": {馬番: {name, jockey, trainer}},
     "meta": {track, surface, distance, race_name}}。
@@ -600,11 +603,14 @@ def parse_shutuba(html: str) -> dict | None:
     if name_idx is None:
         return None
     horses: dict = {}
-    for cells in rows[header_at + 1:]:
+    trs = table.find_all("tr")
+    for row_i, cells in enumerate(rows[header_at + 1:], start=header_at + 1):
         texts = [clean_text(c.get_text(" ", strip=True))
                  for c in cells]
         if len(texts) <= name_idx:
             continue
+        tr_classes = " ".join(trs[row_i].get("class") or []) \
+            if row_i < len(trs) else ""
         number = None
         if no_idx is not None and len(texts) > no_idx:
             number = horse_number_cell(texts[no_idx])
@@ -627,6 +633,12 @@ def parse_shutuba(html: str) -> dict | None:
         if not name:
             continue
         entry = {"name": name, "jockey": None, "trainer": None}
+        # 取消・除外: netkeiba marks the row (class "Cancel") and
+        # writes 取消/除外 in a cell. Keep the horse but flag it, so
+        # the gate and the original model leave it out.
+        if "Cancel" in tr_classes or any(
+                t in _SCRATCH_CELL_TEXTS for t in texts):
+            entry["scratched"] = True
         if jockey_idx is not None and len(texts) > jockey_idx:
             jlink = cells[jockey_idx].find("a")
             entry["jockey"] = clean_text(
@@ -5039,8 +5051,9 @@ def run_gate(date: str, day_dir: Path, targets: list[dict],
         for target in circuit_targets:
             rid = target["netkeiba_race_id"]
             aq = target["arvexq_race_id"]
-            roster = set((entries.get(rid) or {})
-                         .get("horses", {}).keys())
+            roster = {n for n, h in ((entries.get(rid) or {})
+                                     .get("horses") or {}).items()
+                      if not (isinstance(h, dict) and h.get("scratched"))}
             if not roster:
                 failures.append({
                     "race": aq, "netkeibaRaceId": rid,
@@ -5130,8 +5143,9 @@ def run_gate(date: str, day_dir: Path, targets: list[dict],
             circuit = aq.split("-", 1)[0]
             entries = _races_of(_load_json(
                 day_dir / circuit / "race-entries.json"))
-            roster = set((entries.get(rid) or {})
-                         .get("horses", {}).keys())
+            roster = {n for n, h in ((entries.get(rid) or {})
+                                     .get("horses") or {}).items()
+                      if not (isinstance(h, dict) and h.get("scratched"))}
             if not roster:
                 continue  # 名簿自体の失敗は上のループで記録済み
             payload = _load_json(

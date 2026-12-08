@@ -330,6 +330,13 @@ PACE_PHASES = ("start", "corner3", "corner4")
 # Past-run helpers (mirroring the data-analysis tab's definitions)
 # ------------------------------------------------------------------
 
+
+def _nk_scratched(entries_races, nk_id, number) -> bool:
+    """netkeiba's entry table marked this horse 取消/除外."""
+    h = ((entries_races or {}).get(nk_id) or {}).get("horses") or {}
+    e = h.get(str(number)) if isinstance(h, dict) else None
+    return bool(isinstance(e, dict) and e.get("scratched"))
+
 def _surface_kind(surface) -> str:
     s = str(surface or "")
     if s.startswith("芝"):
@@ -1422,7 +1429,8 @@ def build(date: str, speed_index: dict, course_analysis: dict,
                 number = runner.get("horseNumber")
                 if not isinstance(number, int) or number <= 0:
                     continue
-                if runner.get("scratched"):
+                if runner.get("scratched") or _nk_scratched(
+                        entries_races, nk_id, number):
                     continue  # not a runner today (the tab agrees)
                 runners.append((number, runner, _past_runs(runner)))
         h2h = _head_to_head([(n, runs) for n, _, runs in runners]) \
@@ -1729,6 +1737,11 @@ def build(date: str, speed_index: dict, course_analysis: dict,
             geometry_key = None
         first_corner = (geometry_index.get(geometry_key)
                         if geometry_key is not None else None)
+        for key, entry_e in ((entries_races.get(nk_id) or {})
+                             .get("horses") or {}).items():
+            if isinstance(entry_e, dict) and entry_e.get("scratched") \
+                    and isinstance(horses.get(str(key)), dict):
+                horses[str(key)]["scratched"] = True
         races[aq_id] = {"netkeibaRaceId": nk_id, "horses": horses,
                         "courseAnalysis": course,
                         "paceLabel": pace_label,

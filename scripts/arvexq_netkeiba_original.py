@@ -452,9 +452,14 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details) ->
     field = sorted(int(h["horseNumber"]) for h in detail.get("horses") or []
                    if isinstance(h, dict) and not h.get("scratched")
                    and h.get("horseNumber"))
+    horses = (mat_race or {}).get("horses") or {}
+    # 取消・除外 seen on netkeiba's entry table (it can come before
+    # the official feed marks it): not a runner, no mark.
+    field = [n for n in field
+             if not (isinstance(horses.get(str(n)), dict)
+                     and horses[str(n)].get("scratched"))]
     if len(field) < 2:
         return None
-    horses = (mat_race or {}).get("horses") or {}
     s, p, pcts, raws, contrib = predict(fitted, horses, field, _num(detail.get("distance")))
     order = sorted(range(len(field)), key=lambda i: (-p[i], field[i]))
     rank = {field[i]: r + 1 for r, i in enumerate(order)}
