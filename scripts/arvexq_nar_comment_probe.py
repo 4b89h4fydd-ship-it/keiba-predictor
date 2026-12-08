@@ -67,6 +67,44 @@ def nar_targets(date: str, limit: int) -> list[tuple[str, str]]:
     return picked[:limit]
 
 
+# Past races (2026-12-08 owner idea "古いやつに②を入れたらええやん"):
+# can the pre-race pages (newspaper marks, speed index, pace forecast)
+# still be read for races that already ran?  If yes, the netkeiba
+# materials can be backfilled for the 3.5万-race archive.
+PAST_RACES = {
+    # label: (host, netkeiba race id)
+    "nar_3weeks_funabashi": ("nar.netkeiba.com", "202643111701"),
+    "nar_6months_mizusawa": ("nar.netkeiba.com", "202636060101"),
+    "nar_1year_mizusawa": ("nar.netkeiba.com", "202536120901"),
+    "jra_arima_2025": ("race.netkeiba.com", "202506050811"),
+    "jra_3weeks": ("race.netkeiba.com", "202605050811"),
+}
+PAST_PAGES = ("newspaper", "speed", "pace_forecast", "tenkai", "shutuba")
+
+
+def probe_past(session) -> dict:
+    out = {}
+    for label, (host, rid) in PAST_RACES.items():
+        row = {}
+        for page in PAST_PAGES:
+            url = f"https://{host}/race/{page}.html?race_id={rid}"
+            try:
+                resp = session.get(url, timeout=30)
+                resp.encoding = resp.apparent_encoding or resp.encoding
+                info = {"status": resp.status_code, "finalUrl": resp.url[:120]}
+                if resp.status_code == 200:
+                    info.update(inspect(resp.text))
+                    info["marks"] = sum(resp.text.count(m) for m in ("◎", "○", "▲", "△"))
+                    info["digits3"] = len(re.findall(r">\s*\d{2,3}\s*<", resp.text))
+            except Exception as exc:
+                info = {"error": repr(exc)[:120]}
+            row[page] = info
+            time.sleep(1.5)
+        out[label] = {"raceId": rid, "pages": row}
+        print("past", label, {k: (v.get("status"), v.get("loginWall"), v.get("marks"), v.get("digits3"), v.get("title", "")[:30]) for k, v in row.items()})
+    return out
+
+
 def inspect(html: str) -> dict:
     soup = BeautifulSoup(html, "html.parser")
     info = {"length": len(html)}
@@ -92,6 +130,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=datetime.now(JST).strftime("%Y-%m-%d"))
     ap.add_argument("--limit", type=int, default=6)
+    ap.add_argument("--past", action="store_true", help="probe pre-race pages of past races instead")
     args = ap.parse_args()
     import netkeiba_direct_collect as nk
     try:
@@ -101,7 +140,8 @@ def main() -> int:
         import requests
         print("probe: login failed:", repr(exc))
         session, signed_in = requests.Session(), False
-    targets = nar_targets(args.date, args.limit)
+    past = probe_past(session) if args.past else None
+    targets = [] if args.past else nar_targets(args.date, args.limit)
     results = []
     for rid, nk in targets:
         row = {"raceId": rid, "netkeibaRaceId": nk, "pages": {}}
@@ -120,11 +160,12 @@ def main() -> int:
         results.append(row)
         print("probe", rid, {k: (v.get("status"), v.get("stableCommentTable"), v.get("stableCommentRows"))
                              for k, v in row["pages"].items()})
-    out = ROOT / "rewrite" / "data" / "research" / "nar_comment_probe" / f"{args.date}.json"
+    name = f"{args.date}-past.json" if args.past else f"{args.date}.json"
+    out = ROOT / "rewrite" / "data" / "research" / "nar_comment_probe" / name
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"date": args.date, "signedIn": signed_in,
                                "probedAt": datetime.now(JST).isoformat(timespec="seconds"),
-                               "races": results}, ensure_ascii=False, indent=1), encoding="utf-8")
+                               "races": results, "past": past}, ensure_ascii=False, indent=1), encoding="utf-8")
     return 0
 
 
