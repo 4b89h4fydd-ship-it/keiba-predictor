@@ -1,0 +1,613 @@
+#!/usr/bin/env python3
+"""Netkeiba-all original (オリジナル) — the original marks computed
+automatically from every netkeiba material the collector saves.
+
+Owner decision (2026-12-08): the original is no longer read horse
+by horse by an AI every morning (that reading ran on the Muse side
+and stopped when its tokens ran out).  It is now "ネット競馬のデータ
+を全て分析したやつ", computed by a program, no AI cost:
+
+  * marks (◎○▲△☆) = which horse is strongest, from the netkeiba
+    materials ONLY.  Odds are never an input to the marks
+    ("オッズは買い目のとこに入れる" — the owner, 2026-12-08).
+  * the bet decision keeps using odds downstream, as before:
+    arvexq_original_scope.evaluate_seisen compares this view with
+    the market (A: the standout is priced above its fair price,
+    B: a weak favourite, C: a last-run excuse), and the posting
+    lane buys only those.
+
+Materials used (rewrite/data/nk_materials/<date>*.json, collected
+nightly with the premium login): time index (best / recent-5
+average / distance / course / last run / trend), best time at the
+race distance, head-to-head record, sire course record, siblings,
+newspaper marks, training grade, the netkeiba pace forecast
+(start / 3rd / 4th corner position), running style, the horse
+analysis grades, course jockey / trainer records, the form
+deviation, and the stable comment's tone.  The odds fields the
+materials also carry (odds.*, oddsForecast) are NOT read.
+
+Model: a logistic regression on within-race percentiles of those
+signals (plus a missing flag per signal), trained walk-forward on
+every settled race dated BEFORE the target date (labels: the
+settled odds-free datasets rewrite/data/oddsfree_{nar,jra}/
+dataset.json), with a softmax temperature fitted on the latest
+dates of the training side only.  Scenario, bias and the ticket
+shape are the procedure's computed steps from arvexq_four_pillar.
+
+Output: rewrite/data/original_researched/<date>.json in the same
+block shape the attach step (arvexq_researched_original) reads,
+with generation="netkeiba-model" and method
+"netkeiba-all-model-v1" on its face, oddsUsed=false.
+
+    python scripts/arvexq_netkeiba_original.py --date 2026-12-09
+    python scripts/arvexq_netkeiba_original.py --eval --last 7
+"""
+from __future__ import annotations
+
+import argparse
+import glob
+import json
+import math
+import os
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import numpy as np
+from sklearn.linear_model import LogisticRegression
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+sys.path.insert(0, str(HERE))
+import arvexq_four_pillar as fp  # noqa: E402
+
+DATA = ROOT / "rewrite" / "data"
+MATERIALS = DATA / "nk_materials"
+PACKS = ROOT / "arvexq" / "ui" / "static" / "api-static"
+OUT_DIR = DATA / "original_researched"
+METHOD = "netkeiba-all-model-v1"
+MARKS = ("◎", "○", "▲", "△", "☆")
+MIN_TRAIN_RACES = 60
+JST = timezone(timedelta(hours=9))
+
+PRESS_POINTS = {"◎": 5, "○": 4, "◯": 4, "▲": 3, "△": 2, "☆": 1, "注": 1,
+                "穴": 1, "✓": 0.5, "&#10003": 0.5}
+GRADE_POINTS = {"S": 5, "A": 4, "B": 3, "C": 2, "D": 1, "E": 0}
+SECTION_POINTS = {"◎": 3, "○": 2, "◯": 2, "△": 1, "×": 0, "✕": 0}
+STYLE_ORD = {"逃げ": 0, "先行": 1, "差し": 2, "追込": 3, "追い込み": 3}
+
+#: Feature name -> Japanese label used in the per-horse reasons.
+FEATURES = {
+    "nk_best": "タイム指数（最高値）",
+    "nk_avg5": "タイム指数（近5走平均）",
+    "nk_dist": "タイム指数（同距離）",
+    "nk_course": "タイム指数（同コース）",
+    "nk_last": "タイム指数（前走）",
+    "nk_trend": "タイム指数の上昇傾向",
+    "best_time": "この距離の持ち時計",
+    "h2h": "対戦成績",
+    "sire_course": "父のこのコース成績",
+    "siblings": "兄弟の勝ち上がり",
+    "press": "新聞の印",
+    "press_top": "新聞の◎の数",
+    "train_grade": "調教評価",
+    "pace_start": "スタートの位置取り予想",
+    "pace_c3": "3コーナーの位置取り予想",
+    "pace_c4": "4コーナーの位置取り予想",
+    "style": "脚質",
+    "ha_overall": "馬分析の総合評価",
+    "ha_sections": "馬分析の項目評価",
+    "trainer_course": "調教師のこのコース成績",
+    "jockey_course": "騎手のこのコース成績",
+    "form_dev": "調子の偏差値",
+    "comment": "厩舎コメント",
+}
+#: Features where a SMALLER raw value is better (negated before
+#: the percentile so that 1.0 always reads "best in the field").
+LOWER_IS_BETTER = {"best_time", "pace_start", "pace_c3", "pace_c4", "style"}
+#: Features that are positions, not strengths: never cited as a
+#: reason on their own.
+NOT_A_REASON = {"pace_start", "pace_c3", "pace_c4", "style"}
+FEATURE_NAMES = list(FEATURES)
+
+
+# ---------------------------------------------------------------- io
+
+def _load_json(path: Path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def load_materials(date: str) -> dict:
+    """All races of the date, merged from the combined and the
+    per-circuit materials files."""
+    races: dict = {}
+    for name in (f"{date}.json", f"{date}-nar.json", f"{date}-jra.json"):
+        d = _load_json(MATERIALS / name)
+        if isinstance(d, dict) and isinstance(d.get("races"), dict):
+            for rid, r in d["races"].items():
+                if isinstance(r, dict) and isinstance(r.get("horses"), dict):
+                    races.setdefault(rid, r)
+    return races
+
+
+def material_dates() -> list[str]:
+    out = set()
+    for fpth in glob.glob(str(MATERIALS / "*.json")):
+        stem = Path(fpth).stem[:10]
+        if len(stem) == 10 and stem[4] == "-":
+            out.add(stem)
+    return sorted(out)
+
+
+def load_labels() -> dict:
+    """race id -> {date, winner, field} from the settled datasets."""
+    out = {}
+    for c in ("nar", "jra"):
+        d = _load_json(DATA / f"oddsfree_{c}" / "dataset.json")
+        recs = d.get("records") if isinstance(d, dict) else d
+        for r in recs or []:
+            if not isinstance(r, dict) or not r.get("winner"):
+                continue
+            out[str(r["race_id"])] = {"date": str(r["date"]),
+                                      "winner": int(r["winner"]),
+                                      "field": [int(x) for x in r.get("field") or []]}
+    # settled race packs fill in what the datasets have not caught
+    # up with yet (labels only: the winner and the starting field)
+    for fpth in glob.glob(str(PACKS / "race" / "*.json")):
+        rid = Path(fpth).stem
+        if rid in out or "帯広" in rid:
+            continue
+        det = _detail(rid)
+        res = (det or {}).get("result") or {}
+        fin = res.get("finishers") if isinstance(res, dict) else None
+        if not det or res.get("status") != "確定" or not fin:
+            continue
+        win = [f.get("horseNumber") for f in fin if f.get("finish") == 1]
+        field = sorted(int(h["horseNumber"]) for h in det.get("horses") or []
+                       if isinstance(h, dict) and not h.get("scratched") and h.get("horseNumber"))
+        if len(win) == 1 and win[0] in field:
+            out[rid] = {"date": str(det.get("date") or rid.split("-", 1)[1][:10]),
+                        "winner": int(win[0]), "field": field}
+    return out
+
+
+def pack_odds(rid: str) -> dict:
+    """Final win odds from the settled race pack (evaluation only)."""
+    det = _detail(rid) or {}
+    out = {}
+    for h in det.get("horses") or []:
+        if isinstance(h, dict) and _num(h.get("winOdds")) and h.get("horseNumber"):
+            out[int(h["horseNumber"])] = float(h["winOdds"])
+    return out
+
+
+# ---------------------------------------------------------- features
+
+def _num(x):
+    try:
+        v = float(x)
+    except (TypeError, ValueError):
+        return None
+    return v if math.isfinite(v) else None
+
+
+def _shrunk(wins, starts, base, k=20.0):
+    wins, starts = _num(wins), _num(starts)
+    if wins is None or not starts:
+        return None
+    return (wins + base * k) / (starts + k)
+
+
+def horse_raw(h: dict, race_distance) -> dict:
+    """Raw signal values for one horse (None = not available).
+    Odds fields are never read."""
+    f = {k: None for k in FEATURE_NAMES}
+    if not isinstance(h, dict):
+        return f
+    recent = [_num(x) for x in (h.get("nk_recent5") or h.get("nk_recent") or [])]
+    vals = [v for v in recent if v is not None]
+    f["nk_best"] = _num(h.get("nk_best"))
+    f["nk_avg5"] = _num(h.get("nk_avg5"))
+    if f["nk_avg5"] is None and vals:
+        f["nk_avg5"] = sum(vals) / len(vals)
+    f["nk_dist"] = _num(h.get("nk_dist"))
+    f["nk_course"] = _num(h.get("nk_course"))
+    if recent and recent[0] is not None:
+        f["nk_last"] = recent[0]
+    if len(vals) >= 3:
+        newer = [v for v in recent[:2] if v is not None]
+        older = [v for v in recent[2:] if v is not None]
+        if newer and older:
+            f["nk_trend"] = sum(newer) / len(newer) - sum(older) / len(older)
+    bt = h.get("bestTime") or {}
+    if isinstance(bt, dict) and race_distance and _num(bt.get("distance")) == _num(race_distance):
+        f["best_time"] = _num(bt.get("seconds"))
+    hh = h.get("headToHead") or {}
+    if isinstance(hh, dict) and (hh.get("duels") or 0) > 0:
+        f["h2h"] = _shrunk(hh.get("ahead"), hh.get("duels"), 0.5, 3.0)
+    ped = h.get("pedigree") or {}
+    sc = ped.get("sireCourse") if isinstance(ped, dict) else None
+    if isinstance(sc, dict):
+        f["sire_course"] = _shrunk(sc.get("top3"), sc.get("starts"), 0.25, 30.0)
+    sib = ped.get("siblings") if isinstance(ped, dict) else None
+    if isinstance(sib, dict) and (sib.get("count") or 0) > 0:
+        f["siblings"] = _shrunk(sib.get("wins"), sib.get("count"), 0.3, 3.0)
+    press = h.get("press") or {}
+    marks = press.get("marks") if isinstance(press, dict) else None
+    if isinstance(marks, dict):
+        pts = [PRESS_POINTS.get(str(m).strip(), 0) for m in marks.values()]
+        f["press"] = float(sum(pts))
+        f["press_top"] = float(sum(1 for m in marks.values() if str(m).strip() == "◎"))
+    g = h.get("grade")
+    if g is None and isinstance(press, dict) and press.get("chokyo"):
+        tail = str(press["chokyo"]).strip()[-1:]
+        g = tail if tail in GRADE_POINTS else None
+    if g is not None and str(g).strip() in GRADE_POINTS:
+        f["train_grade"] = float(GRADE_POINTS[str(g).strip()])
+    pace = h.get("pace") or {}
+    if isinstance(pace, dict):
+        for key, name in (("start", "pace_start"), ("corner3", "pace_c3"),
+                          ("corner4", "pace_c4")):
+            p = pace.get(key)
+            if isinstance(p, dict):
+                f[name] = _num(p.get("pct"))
+    st = h.get("styleClass")
+    if st in STYLE_ORD:
+        f["style"] = float(STYLE_ORD[st])
+    ha = h.get("horseAnalysis") or {}
+    if isinstance(ha, dict):
+        ov = str(ha.get("overall") or "").strip()
+        if ov in GRADE_POINTS:
+            f["ha_overall"] = float(GRADE_POINTS[ov])
+        secs = ha.get("sections")
+        if isinstance(secs, dict):
+            pts = [SECTION_POINTS[str(v).strip()] for v in secs.values()
+                   if str(v).strip() in SECTION_POINTS]
+            if pts:
+                f["ha_sections"] = sum(pts) / len(pts)
+    cp = h.get("coursePersons") or {}
+    if isinstance(cp, dict):
+        t = cp.get("trainer")
+        if isinstance(t, dict):
+            f["trainer_course"] = _shrunk(t.get("wins"), t.get("starts"), 0.08, 30.0)
+        j = cp.get("jockey")
+        if isinstance(j, dict):
+            f["jockey_course"] = _shrunk(j.get("wins"), j.get("starts"), 0.08, 30.0)
+    f["form_dev"] = _num(h.get("nkFormDev"))
+    text = h.get("stableComment") or h.get("comment_text")
+    if isinstance(text, dict):
+        text = text.get("text") or text.get("comment")
+    if text:
+        f["comment"] = float(fp._comment_points(str(text)))
+    return f
+
+
+def race_matrix(horses: dict, field: list[int], race_distance):
+    """Rows (one per horse in `field`) of within-race percentiles
+    plus missing flags, and the raw values."""
+    raws = {n: horse_raw(horses.get(str(n)) or horses.get(n) or {}, race_distance)
+            for n in field}
+    X, pcts = [], {n: {} for n in field}
+    for name in FEATURE_NAMES:
+        vals = {n: raws[n][name] for n in field if raws[n][name] is not None}
+        if name in LOWER_IS_BETTER:
+            vals = {n: -v for n, v in vals.items()}
+        ordered = sorted(set(vals.values()))
+        for n in field:
+            if n in vals and len(ordered) > 1:
+                pcts[n][name] = ordered.index(vals[n]) / (len(ordered) - 1)
+            elif n in vals:
+                pcts[n][name] = 0.5
+            else:
+                pcts[n][name] = None
+    for n in field:
+        row = []
+        for name in FEATURE_NAMES:
+            p = pcts[n][name]
+            row.extend([0.5 if p is None else p, 1.0 if p is None else 0.0])
+        X.append(row)
+    return np.array(X, dtype=float), pcts, raws
+
+
+def _race_distance(rid: str, mat_race: dict) -> float | None:
+    det = _detail(rid)
+    if det and det.get("distance"):
+        return _num(det.get("distance"))
+    return None
+
+
+_DETAIL_CACHE: dict = {}
+
+
+def _detail(rid: str):
+    if rid not in _DETAIL_CACHE:
+        body = _load_json(PACKS / "race" / f"{rid}.json")
+        _DETAIL_CACHE[rid] = body.get("detail") if isinstance(body, dict) else None
+    return _DETAIL_CACHE[rid]
+
+
+# -------------------------------------------------------------- model
+
+def _training_set(before: str, labels: dict):
+    rows, ys, groups, dates = [], [], [], []
+    by_date: dict = {}
+    for rid, lab in labels.items():
+        if lab["date"] < before:
+            by_date.setdefault(lab["date"], []).append(rid)
+    for date in sorted(by_date):
+        mats = load_materials(date)
+        for rid in by_date[date]:
+            mr = mats.get(rid)
+            lab = labels[rid]
+            if not mr or len(lab["field"]) < 3 or lab["winner"] not in lab["field"]:
+                continue
+            X, _, _ = race_matrix(mr["horses"], lab["field"], _race_distance(rid, mr))
+            gid = len(groups)
+            for i, n in enumerate(lab["field"]):
+                rows.append(X[i])
+                ys.append(1 if n == lab["winner"] else 0)
+                groups.append(gid)
+                dates.append(date)
+    if not rows:
+        return None
+    return np.array(rows), np.array(ys), np.array(groups), np.array(dates)
+
+
+def _race_softmax(scores: np.ndarray, groups: np.ndarray, T: float) -> np.ndarray:
+    out = np.zeros_like(scores)
+    for g in np.unique(groups):
+        m = groups == g
+        z = scores[m] / T
+        z = z - z.max()
+        e = np.exp(z)
+        out[m] = e / e.sum()
+    return out
+
+
+def _logloss(probs, ys, groups) -> float:
+    tot, n = 0.0, 0
+    for g in np.unique(groups):
+        m = groups == g
+        p = probs[m][ys[m] == 1]
+        if len(p):
+            tot += -math.log(max(float(p[0]), 1e-9))
+            n += 1
+    return tot / max(n, 1)
+
+
+def fit(before: str, labels: dict):
+    ts = _training_set(before, labels)
+    if ts is None:
+        return None
+    X, y, g, d = ts
+    if len(np.unique(g)) < MIN_TRAIN_RACES:
+        return None
+    # temperature on the latest ~20% of training dates, fitted by a
+    # model that did not see them
+    ud = sorted(set(d.tolist()))
+    cut = ud[max(1, int(len(ud) * 0.8)) - 1] if len(ud) >= 5 else None
+    T = 1.0
+    if cut:
+        tr, va = d <= cut, d > cut
+        if len(np.unique(g[va])) >= 15:
+            m0 = LogisticRegression(C=0.3, max_iter=2000).fit(X[tr], y[tr])
+            s = m0.decision_function(X[va])
+            best = None
+            for t in np.arange(0.5, 2.51, 0.05):
+                ll = _logloss(_race_softmax(s, g[va], t), y[va], g[va])
+                if best is None or ll < best[0]:
+                    best = (ll, float(t))
+            T = best[1]
+    model = LogisticRegression(C=0.3, max_iter=2000).fit(X, y)
+    return {"model": model, "T": T, "races": int(len(np.unique(g))),
+            "through": max(ud)}
+
+
+def predict(fitted, horses: dict, field: list[int], race_distance):
+    X, pcts, raws = race_matrix(horses, field, race_distance)
+    s = fitted["model"].decision_function(X)
+    p = _race_softmax(s, np.zeros(len(field), dtype=int), fitted["T"])
+    coefs = fitted["model"].coef_[0]
+    contrib = {}
+    for i, n in enumerate(field):
+        c = {}
+        for j, name in enumerate(FEATURE_NAMES):
+            v = X[i, 2 * j]
+            c[name] = coefs[2 * j] * (v - 0.5) if pcts[n][name] is not None else 0.0
+        contrib[n] = c
+    return s, p, pcts, raws, contrib
+
+
+# ------------------------------------------------------------- blocks
+
+def _reasons(n, pcts, raws, contrib, field_size) -> list[dict]:
+    out = []
+    for name, c in sorted(contrib[n].items(), key=lambda kv: -kv[1]):
+        if name in NOT_A_REASON or c <= 0.05 or pcts[n][name] is None:
+            continue
+        pct = pcts[n][name]
+        place = "メンバー上位" if pct >= 0.75 else "メンバー中位以上"
+        if pct >= 0.999:
+            place = "メンバー1位"
+        out.append({"step": "ability", "points": round(float(c), 2),
+                    "label": f"{FEATURES[name]}が{place}"})
+        if len(out) >= 3:
+            break
+    for name, c in sorted(contrib[n].items(), key=lambda kv: kv[1]):
+        if name in NOT_A_REASON or c >= -0.05 or pcts[n][name] is None:
+            continue
+        out.append({"step": "ability", "points": round(float(c), 2),
+                    "label": f"{FEATURES[name]}が下位"})
+        break
+    if not out:
+        out.append({"step": "ability", "points": 0,
+                    "label": "ネット競馬の材料では目立つ点が少ない"})
+    return out
+
+
+def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details) -> dict | None:
+    field = sorted(int(h["horseNumber"]) for h in detail.get("horses") or []
+                   if isinstance(h, dict) and not h.get("scratched")
+                   and h.get("horseNumber"))
+    if len(field) < 2:
+        return None
+    horses = (mat_race or {}).get("horses") or {}
+    s, p, pcts, raws, contrib = predict(fitted, horses, field, _num(detail.get("distance")))
+    order = sorted(range(len(field)), key=lambda i: (-p[i], field[i]))
+    rank = {field[i]: r + 1 for r, i in enumerate(order)}
+    horses_out = []
+    for i, n in enumerate(field):
+        horses_out.append({
+            "horseNumber": n,
+            "abilityScore": round(float(s[i]), 3),
+            "abilityRank": rank[n],
+            "positionPoints": 0.0,
+            "finePoints": 0.0,
+            "score": round(float(s[i]), 3),
+            "probability": round(float(p[i]), 4),
+            "mark": MARKS[rank[n] - 1] if rank[n] <= len(MARKS) else "",
+            "reasons": _reasons(n, pcts, raws, contrib, len(field)),
+        })
+    ranked = sorted(horses_out, key=lambda h: h["abilityRank"])
+    # scenario / bias: the procedure's computed steps (no odds)
+    scenario, bias = {}, {}
+    try:
+        tb = fp._today_bias(details, detail.get("track"), detail.get("surface"), rid)
+        base = fp.evaluate_detail(detail, agg, tb)
+        if base:
+            scenario, bias = base.get("scenario") or {}, base.get("bias") or {}
+    except Exception as exc:  # display-only context; never blocks
+        print("NK_ORIGINAL_SCENARIO_WARN", rid, repr(exc))
+    covered = sum(1 for n in field if str(n) in horses or n in horses)
+    return {
+        "version": "original-v2",
+        "label": "オリジナル",
+        "method": METHOD,
+        "generation": "netkeiba-model",
+        "oddsUsed": False,
+        "probabilityMethod": (f"logistic regression over within-race percentiles of the "
+                              f"netkeiba materials, softmax T={fitted['T']:.2f}; no odds"),
+        "aggregateThrough": fitted["through"],
+        "trainRaces": fitted["races"],
+        "materialsCoverage": f"{covered}/{len(field)}",
+        "scenario": scenario,
+        "bias": bias,
+        "horses": horses_out,
+        "ticketPlan": fp._ticket_plan(ranked),
+        "researchedAt": datetime.now(JST).isoformat(timespec="seconds"),
+    }
+
+
+def build_day(date: str) -> dict:
+    labels = load_labels()
+    fitted = fit(date, labels)
+    if fitted is None:
+        raise SystemExit(f"not enough settled races before {date} to train")
+    day = _load_json(PACKS / "day" / f"{date}.json")
+    if not isinstance(day, dict):
+        raise SystemExit(f"no day pack for {date}")
+    mats = load_materials(date)
+    results_dir = DATA / "research" / "results"
+    agg = fp._load_aggregates(results_dir, date) if results_dir.is_dir() else None
+    details = {}
+    for row in day.get("races") or []:
+        rid = str(row.get("id") or "")
+        det = _detail(rid)
+        if isinstance(det, dict):
+            details[rid] = det
+    races, skipped = {}, []
+    for rid, det in details.items():
+        if det.get("surface") == "障害" or "帯広" in rid:
+            skipped.append(rid)
+            continue
+        mr = mats.get(rid)
+        if not mr:
+            skipped.append(rid)
+            continue
+        blk = build_block(rid, det, mr, fitted, agg, details)
+        if blk:
+            races[rid] = blk
+    print("NK_ORIGINAL", date, "races", len(races), "skipped", len(skipped),
+          "trainRaces", fitted["races"], "T", round(fitted["T"], 2))
+    return {"date": date, "version": "original-researched-v1",
+            "generator": METHOD, "races": races}
+
+
+# --------------------------------------------------------- evaluation
+
+def evaluate(last: int) -> dict:
+    """Walk-forward: for each of the last `last` labelled dates,
+    train on earlier dates only and score that date.  The market
+    favourite (materials' final win odds) is the yardstick."""
+    labels = load_labels()
+    dates = sorted({v["date"] for v in labels.values()})[-last:]
+    tot = {"races": 0, "top1": 0, "ll": 0.0, "fav_top1": 0, "fav_races": 0,
+           "uniform_ll": 0.0, "top1_roi_back": 0.0, "top1_roi_n": 0}
+    by_c = {}
+    for date in dates:
+        fitted = fit(date, labels)
+        if fitted is None:
+            continue
+        mats = load_materials(date)
+        for rid, lab in labels.items():
+            if lab["date"] != date or rid not in mats:
+                continue
+            field = lab["field"]
+            if len(field) < 3 or lab["winner"] not in field:
+                continue
+            mr = mats[rid]
+            _, p, _, _, _ = predict(fitted, mr["horses"], field, _race_distance(rid, mr))
+            c = by_c.setdefault(rid[:3], {"races": 0, "top1": 0, "ll": 0.0,
+                                         "fav_top1": 0, "fav_races": 0,
+                                         "top1_roi_back": 0.0, "top1_roi_n": 0})
+            w = field.index(lab["winner"])
+            top = field[int(np.argmax(p))]
+            for t in (tot, c):
+                t["races"] += 1
+                t["top1"] += int(top == lab["winner"])
+                t["ll"] += -math.log(max(float(p[w]), 1e-9))
+            tot["uniform_ll"] += math.log(len(field))
+            odds = pack_odds(rid)
+            if all(n in odds for n in field):
+                fav = min(odds, key=odds.get)
+                for t in (tot, c):
+                    t["fav_races"] += 1
+                    t["fav_top1"] += int(fav == lab["winner"])
+                    t["top1_roi_n"] += 1
+                    t["top1_roi_back"] += odds[top] if top == lab["winner"] else 0.0
+    def summ(t):
+        n = max(t["races"], 1)
+        return {"races": t["races"],
+                "honmeiWinRate": round(t["top1"] / n, 3),
+                "logLoss": round(t["ll"] / n, 3),
+                "favouriteWinRate": round(t["fav_top1"] / max(t["fav_races"], 1), 3),
+                "honmeiWinROI": round(t["top1_roi_back"] / max(t["top1_roi_n"], 1), 3)}
+    out = {"dates": dates, "all": {**summ(tot), "uniformLogLoss": round(tot["uniform_ll"] / max(tot["races"], 1), 3)},
+           "byCircuit": {k: summ(v) for k, v in by_c.items()}}
+    return out
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date")
+    ap.add_argument("--out", default="")
+    ap.add_argument("--eval", action="store_true")
+    ap.add_argument("--last", type=int, default=7)
+    args = ap.parse_args()
+    if args.eval:
+        print(json.dumps(evaluate(args.last), ensure_ascii=False, indent=1))
+        return 0
+    if not args.date:
+        ap.error("--date is required")
+    body = build_day(args.date)
+    out = Path(args.out) if args.out else OUT_DIR / f"{args.date}.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(body, ensure_ascii=False, indent=1), encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
