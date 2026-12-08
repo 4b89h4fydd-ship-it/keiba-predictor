@@ -71,8 +71,34 @@ jobs:
           fi
           echo "date=$D" >> "$GITHUB_OUTPUT"
           if [ "$H" -ge 6 ] && [ "$H" -lt 20 ]; then echo "outside the collection window ($H時)"; echo "run=0" >> "$GITHUB_OUTPUT"; exit 0; fi
-          if [ -f "rewrite/data/nk_forward/$D/collection-failures.json" ]; then
-            echo "$D は収集済み"; echo "run=0" >> "$GITHUB_OUTPUT"; exit 0
+          # A date counts as collected only when its last collection
+          # mostly succeeded. A run made too early (e.g. a manual run
+          # after midnight two days ahead, 12/8 for 12/9: speed index
+          # and pace pages not out yet -> 94 failures) used to block
+          # every later run for that date. Now a date with more than
+          # 20 failures is collected again, at most 3 times in total
+          # (attempts are counted in collect-attempts.json).
+          F="rewrite/data/nk_forward/$D/collection-failures.json"
+          A="rewrite/data/nk_forward/$D/collect-attempts.json"
+          if [ -f "$F" ]; then
+            VERDICT=$(python3 - "$F" "$A" <<'PY'
+          import json, sys
+          try:
+              f = json.load(open(sys.argv[1])).get("failures") or 0
+              n = len(f) if isinstance(f, (list, dict)) else int(f)
+          except Exception:
+              n = 0
+          try:
+              tries = len(json.load(open(sys.argv[2])).get("attempts") or [])
+          except Exception:
+              tries = 1
+          print("retry" if n > 20 and tries < 3 else "done", n, tries)
+          PY
+            )
+            echo "previous collection of $D: $VERDICT (verdict failures attempts)"
+            case "$VERDICT" in
+              done*) echo "$D は収集済み"; echo "run=0" >> "$GITHUB_OUTPUT"; exit 0 ;;
+            esac
           fi
           echo "$D を収集する"; echo "run=1" >> "$GITHUB_OUTPUT"
 
@@ -202,6 +228,22 @@ jobs:
           fi
         env:
           TARGET_DATE: ${{ steps.target.outputs.date }}
+
+      - name: Record the attempt
+        if: always()
+        run: |
+          D="${{ steps.target.outputs.date }}"
+          mkdir -p "rewrite/data/nk_forward/$D"
+          python3 - "rewrite/data/nk_forward/$D/collect-attempts.json" <<'PY'
+          import json, sys, datetime
+          p = sys.argv[1]
+          try:
+              d = json.load(open(p))
+          except Exception:
+              d = {"attempts": []}
+          d["attempts"].append(datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat(timespec="seconds"))
+          json.dump(d, open(p, "w"), ensure_ascii=False, indent=1)
+          PY
 
       - name: Commit collected materials
         if: always()
