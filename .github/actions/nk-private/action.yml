@@ -60,7 +60,11 @@ runs:
         done
         clone() {
           rm -rf "$D"
-          if [ -z "$(git ls-remote --heads "$URL" main 2>/dev/null)" ]; then
+          if ! HEADS=$(git ls-remote --heads "$URL" main 2>&1); then
+            echo "::error::cannot reach the private netkeiba repository with NK_PRIVATE_TOKEN (token lacks access to arvexq-nk-private, or Contents permission): ${HEADS//$TOKEN/***}"
+            exit 1
+          fi
+          if [ -z "$HEADS" ]; then
             git init -q -b main "$D"; git -C "$D" remote add origin "$URL"; return 0
           fi
           git clone -q --filter=blob:none --no-checkout --depth 1 --branch main "$URL" "$D"
