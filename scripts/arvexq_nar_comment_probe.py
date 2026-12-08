@@ -76,8 +76,8 @@ PAST_RACES = {
     "nar_3weeks_funabashi": ("nar.netkeiba.com", "202643111701"),
     "nar_6months_mizusawa": ("nar.netkeiba.com", "202636060101"),
     "nar_1year_mizusawa": ("nar.netkeiba.com", "202536120901"),
-    "jra_arima_2025": ("race.netkeiba.com", "202506050811"),
-    "jra_3weeks": ("race.netkeiba.com", "202605050811"),
+    "jra_3weeks_kyoto": ("race.netkeiba.com", "202608050501"),
+    "jra_1year_kyoto": ("race.netkeiba.com", "202508050501"),
 }
 PAST_PAGES = ("newspaper", "speed", "pace_forecast", "tenkai", "shutuba")
 
@@ -160,7 +160,9 @@ def main() -> int:
         results.append(row)
         print("probe", rid, {k: (v.get("status"), v.get("stableCommentTable"), v.get("stableCommentRows"))
                              for k, v in row["pages"].items()})
-    name = f"{args.date}-past.json" if args.past else f"{args.date}.json"
+    # an anonymous past probe is kept apart, so the signed-in one
+    # still runs in the evening login window
+    name = (f"{args.date}-past.json" if signed_in else f"{args.date}-past-anon.json") if args.past else f"{args.date}.json"
     out = ROOT / "rewrite" / "data" / "research" / "nar_comment_probe" / name
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"date": args.date, "signedIn": signed_in,
