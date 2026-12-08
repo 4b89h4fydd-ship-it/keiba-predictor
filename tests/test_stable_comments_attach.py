@@ -19,6 +19,18 @@ from unittest import TestCase
 
 from scripts import arvexq_static_api_build as build_mod
 
+import os
+
+
+def setUpModule():
+    # 2026-12-09: the graft is off in production (netkeiba's premium text
+    # must not reach the public packs); these tests keep the mechanics.
+    os.environ["ARVEXQ_PUBLISH_STABLE_COMMENTS"] = "1"
+
+
+def tearDownModule():
+    os.environ.pop("ARVEXQ_PUBLISH_STABLE_COMMENTS", None)
+
 DATE = "2026-12-06"
 NK_ID = "202606050201"
 
