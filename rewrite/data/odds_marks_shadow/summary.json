@@ -1,74 +1,75 @@
 {
  "version": "odds-marks-shadow-v1",
  "cutoverDate": "2026-12-05",
- "updatedAt": "2026-12-07T07:46:53.068490+09:00",
- "races": 80,
+ "updatedAt": "2026-12-08T13:59:45.015231+09:00",
+ "races": 111,
  "dates": [
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "issued": {
-  "cost": 34200,
-  "return": 21340,
-  "roi": 0.624,
+  "cost": 53100,
+  "return": 30930,
+  "roi": 0.5825,
   "byKind": {
    "複勝": {
-    "bets": 80,
-    "hits": 53,
-    "cost": 8000,
-    "return": 7440,
-    "roi": 0.93
+    "bets": 111,
+    "hits": 74,
+    "cost": 11100,
+    "return": 9950,
+    "roi": 0.8964
    },
    "ワイド": {
-    "bets": 160,
-    "hits": 41,
-    "cost": 16000,
-    "return": 13900,
-    "roi": 0.8688
+    "bets": 222,
+    "hits": 62,
+    "cost": 22200,
+    "return": 18510,
+    "roi": 0.8338
    },
    "3連単": {
-    "bets": 102,
-    "hits": 0,
-    "cost": 10200,
-    "return": 0,
-    "roi": 0.0
+    "bets": 198,
+    "hits": 2,
+    "cost": 19800,
+    "return": 2470,
+    "roi": 0.1247
    }
   }
  },
  "counterfactual": {
-  "cost": 34800,
-  "return": 22520,
-  "roi": 0.6471,
+  "cost": 53700,
+  "return": 32620,
+  "roi": 0.6074,
   "byKind": {
    "複勝": {
-    "bets": 80,
-    "hits": 47,
-    "cost": 8000,
-    "return": 7270,
-    "roi": 0.9087
+    "bets": 111,
+    "hits": 73,
+    "cost": 11100,
+    "return": 10410,
+    "roi": 0.9378
    },
    "ワイド": {
-    "bets": 160,
-    "hits": 35,
-    "cost": 16000,
-    "return": 14120,
-    "roi": 0.8825
+    "bets": 222,
+    "hits": 59,
+    "cost": 22200,
+    "return": 19650,
+    "roi": 0.8851
    },
    "3連単": {
-    "bets": 108,
-    "hits": 1,
-    "cost": 10800,
-    "return": 1130,
-    "roi": 0.1046
+    "bets": 204,
+    "hits": 2,
+    "cost": 20400,
+    "return": 2560,
+    "roi": 0.1255
    }
   }
  },
  "top1Winner": {
-  "issued": 23,
-  "engine": 19
+  "issued": 36,
+  "engine": 35
  },
  "top3WinnerContainment": {
-  "issued": 51,
-  "engine": 39
+  "issued": 73,
+  "engine": 65
  }
 }
