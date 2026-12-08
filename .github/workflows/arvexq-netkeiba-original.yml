@@ -65,6 +65,31 @@ jobs:
           if [ -f "rewrite/data/original_researched/$D.json" ] && [ "${{ inputs.force }}" != "true" ]; then
             RUN=no; echo "original for $D already generated"
           fi
+          # The time index is the model's strongest material. If the
+          # night's collection left it thin, wait for a later run
+          # (until 11:00 JST), then generate anyway with a warning.
+          if [ "$RUN" = yes ]; then
+            COV=$(python3 - "$D" <<'PY'
+          import json, sys, glob
+          d = sys.argv[1]; h = s = 0
+          for f in glob.glob(f"rewrite/data/nk_materials/{d}*.json"):
+              try:
+                  c = json.load(open(f)).get("fieldCoverage") or {}
+              except Exception:
+                  continue
+              h += c.get("horses") or 0; s += c.get("speed") or 0
+          print(f"{(s / h) if h else 0:.2f}")
+          PY
+            )
+            echo "time-index coverage for $D: $COV"
+            if python3 -c "import sys; sys.exit(0 if float('$COV') < 0.5 else 1)"; then
+              if [ "$H" -lt 11 ] && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then
+                RUN=no; echo "time index too thin ($COV); waiting for a later run"
+              else
+                echo "::warning::time index coverage only $COV for $D; generating anyway"
+              fi
+            fi
+          fi
           echo "run=$RUN" >> "$GITHUB_OUTPUT"
           echo "date=$D run=$RUN"
       - name: Set up Python

@@ -93,9 +93,9 @@ def main() -> int:
     ap.add_argument("--date", default=datetime.now(JST).strftime("%Y-%m-%d"))
     ap.add_argument("--limit", type=int, default=6)
     args = ap.parse_args()
-    import arvexq_horse_news_capture as hn
+    import netkeiba_direct_collect as nk
     try:
-        session = hn.login()
+        session = nk.login()
         signed_in = True
     except Exception as exc:  # the probe still records the anonymous view
         import requests
