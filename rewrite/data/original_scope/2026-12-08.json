@@ -135,10 +135,34 @@
    "inScope": false
   },
   "nar-2026-12-08-水沢-11": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "A",
+    "reason": "自前の1番手8番が2番手と差を開けた堅い形（自前確率0.50対0.11）",
+    "plan": [
+     {
+      "kind": "単勝",
+      "combos": [
+       [
+        8
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "combos": [
+       [
+        8
+       ]
+      ]
+     }
+    ]
+   }
   },
   "nar-2026-12-08-水沢-12": {
    "categories": [
@@ -167,66 +191,10 @@
    "inScope": false
   },
   "nar-2026-12-08-船橋-04": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "B",
-    "reason": "1番人気12番は単勝4.2倍で、自前では5番手評価。人気馬を外して買う",
-    "plan": [
-     {
-      "kind": "馬連",
-      "combos": [
-       [
-        1,
-        2
-       ],
-       [
-        1,
-        3
-       ],
-       [
-        2,
-        3
-       ]
-      ]
-     },
-     {
-      "kind": "ワイド",
-      "combos": [
-       [
-        1,
-        2
-       ],
-       [
-        1,
-        3
-       ],
-       [
-        2,
-        3
-       ]
-      ]
-     },
-     {
-      "kind": "単勝",
-      "combos": [
-       [
-        1
-       ],
-       [
-        3
-       ],
-       [
-        2
-       ]
-      ]
-     }
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-08-船橋-05": {
    "categories": [],
