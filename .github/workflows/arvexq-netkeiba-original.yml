@@ -112,6 +112,10 @@ jobs:
           # (api-static/original-scope/<date>.json), not from rewrite/
           mkdir -p arvexq/ui/static/api-static/original-scope
           cp "rewrite/data/original_scope/$D.json" "arvexq/ui/static/api-static/original-scope/$D.json"
+          # rebuild the day's トリプル馬単 file so it carries the
+          # オリジナル版 plan (the 06:41/07:11 build ran before the
+          # original existed); the script leaves a frozen file alone
+          python3 scripts/arvexq_auto_triple.py --date "$D" || echo "::warning::triple rebuild failed"
       - name: Commit and push
         if: steps.gate.outputs.run == 'yes'
         env:
@@ -119,7 +123,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rewrite/data/original_researched rewrite/data/original_scope rewrite/data/original_materials arvexq/ui/static/api-static/original-scope
+          git add rewrite/data/original_researched rewrite/data/original_scope rewrite/data/original_materials arvexq/ui/static/api-static/original-scope arvexq/ui/static/api-static/triple-umantan
           git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
           git commit -q -m "data(original): netkeiba-all original + scope $D"
           for i in 1 2 3 4 5; do
