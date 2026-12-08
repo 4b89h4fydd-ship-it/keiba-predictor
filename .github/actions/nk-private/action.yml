@@ -62,6 +62,9 @@ runs:
           rm -rf "$D"
           if ! HEADS=$(git ls-remote --heads "$URL" main 2>&1); then
             echo "::error::cannot reach the private netkeiba repository with NK_PRIVATE_TOKEN (token lacks access to arvexq-nk-private, or Contents permission): ${HEADS//$TOKEN/***}"
+            # a pull carries on without the data (the job decides what
+            # that means); a push must not pretend it saved anything
+            [ "$MODE" = pull ] && exit 0
             exit 1
           fi
           if [ -z "$HEADS" ]; then
