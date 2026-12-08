@@ -108,6 +108,10 @@ jobs:
           python3 scripts/arvexq_netkeiba_original.py --date "$D"
           python3 scripts/arvexq_original_scope.py --date "$D" --out "rewrite/data/original_scope/$D.json"
           python3 scripts/arvexq_original_materials.py --date "$D" || echo "::warning::materials build failed (display only)"
+          # the publishing lane reads the scope from the site
+          # (api-static/original-scope/<date>.json), not from rewrite/
+          mkdir -p arvexq/ui/static/api-static/original-scope
+          cp "rewrite/data/original_scope/$D.json" "arvexq/ui/static/api-static/original-scope/$D.json"
       - name: Commit and push
         if: steps.gate.outputs.run == 'yes'
         env:
@@ -115,7 +119,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rewrite/data/original_researched rewrite/data/original_scope rewrite/data/original_materials
+          git add rewrite/data/original_researched rewrite/data/original_scope rewrite/data/original_materials arvexq/ui/static/api-static/original-scope
           git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
           git commit -q -m "data(original): netkeiba-all original + scope $D"
           for i in 1 2 3 4 5; do
