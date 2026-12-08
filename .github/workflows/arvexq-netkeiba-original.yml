@@ -107,6 +107,36 @@ jobs:
         run: |
           python3 scripts/arvexq_netkeiba_original.py --date "$D"
           python3 scripts/arvexq_original_scope.py --date "$D" --out "rewrite/data/original_scope/$D.json"
+          # A thin-material day (time index under half the runners, e.g.
+          # 12/9 when netkeiba refused the night's logins) posts no 厳選:
+          # its picks would rest on half the evidence. 重賞 / 高知 /
+          # WIN5 / トリプル stay.
+          python3 - "$D" <<'PY'
+          import json, sys, glob
+          d = sys.argv[1]; h = s = 0
+          for f in glob.glob(f"rewrite/data/nk_materials/{d}*.json"):
+              try:
+                  c = json.load(open(f)).get("fieldCoverage") or {}
+              except Exception:
+                  continue
+              h += c.get("horses") or 0; s += c.get("speed") or 0
+          cov = (s / h) if h else 0
+          if cov >= 0.5:
+              sys.exit(0)
+          p = f"rewrite/data/original_scope/{d}.json"
+          body = json.load(open(p))
+          dropped = []
+          for rid, e in (body.get("races") or {}).items():
+              cats = e.get("categories") or []
+              if "seisen" in cats:
+                  e["categories"] = [c for c in cats if c != "seisen"]
+                  e.pop("seisen", None)
+                  e["inScope"] = bool(e["categories"])
+                  dropped.append(rid)
+          body["thinMaterials"] = {"timeIndexCoverage": round(cov, 2), "seisenDropped": dropped}
+          json.dump(body, open(p, "w"), ensure_ascii=False, indent=1)
+          print(f"::warning::time index coverage {cov:.2f}: no 厳選 today ({len(dropped)} dropped)")
+          PY
           python3 scripts/arvexq_original_materials.py --date "$D" || echo "::warning::materials build failed (display only)"
           # the publishing lane reads the scope from the site
           # (api-static/original-scope/<date>.json), not from rewrite/

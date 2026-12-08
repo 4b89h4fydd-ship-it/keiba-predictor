@@ -132,11 +132,24 @@ jobs:
           echo "date=$D" >> "$GITHUB_OUTPUT"
           echo "target date: $D"
 
+      # One netkeiba login per night (2026-12-08: logins from the runners
+      # were refused with 403 after several in one day). The session
+      # cookies of the night's first login are cached and reused by the
+      # later runs of the same night; a new night logs in once again.
+      - name: Restore tonight's netkeiba session
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.nk/session.json
+          key: nk-session-${{ steps.target.outputs.date }}-${{ github.run_id }}
+          restore-keys: |
+            nk-session-${{ steps.target.outputs.date }}-
+
       - name: Collect netkeiba materials (direct)
         id: collect
         continue-on-error: true
         env:
           NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
+          NETKEIBA_COOKIE_FILE: /home/runner/.nk/session.json
           NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
           NK_DEBUG: "0"
           PYTHONUNBUFFERED: "1"
@@ -158,6 +171,18 @@ jobs:
               --circuits "$CIRCUITS" \
               --delay-sec 0.3
           fi
+
+      - name: Is there a session to keep?
+        id: nksess
+        if: steps.collect.outcome == 'success'
+        run: if [ -s "$HOME/.nk/session.json" ]; then echo "keep=yes" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Keep tonight's netkeiba session for the next run
+        if: steps.nksess.outputs.keep == 'yes'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.nk/session.json
+          key: nk-session-${{ steps.target.outputs.date }}-${{ github.run_id }}
 
       - name: Build nk materials (per circuit)
         id: build

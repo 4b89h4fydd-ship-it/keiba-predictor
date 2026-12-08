@@ -254,7 +254,54 @@ def to_float(value):
 # セッション / ログイン（実証済みの方式をそのまま使う）
 # ------------------------------------------------------------------
 
+COOKIE_FILE_ENV = "NETKEIBA_COOKIE_FILE"
+
+
+def _saved_session() -> requests.Session | None:
+    """A session from the cookies a previous run saved (2026-12-08:
+    netkeiba began refusing logins from the runners after several in
+    one day; one login per night, reused, keeps that from recurring).
+    None when there is no usable saved nkauth cookie."""
+    path = os.environ.get(COOKIE_FILE_ENV, "").strip()
+    if not path or not os.path.exists(path):
+        return None
+    try:
+        saved = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        return None
+    if not isinstance(saved, list) or not any(c.get("name") == "nkauth" for c in saved):
+        return None
+    session = requests.Session()
+    session.headers.update({"User-Agent": UA})
+    for c in saved:
+        session.cookies.set(c["name"], c["value"], domain=c.get("domain") or ".netkeiba.com",
+                            path=c.get("path") or "/")
+    log("login: reusing the saved session cookies (no login request)")
+    return session
+
+
+def save_session(session: requests.Session) -> None:
+    path = os.environ.get(COOKIE_FILE_ENV, "").strip()
+    if not path or not session.cookies.get("nkauth"):
+        return
+    cookies = [{"name": c.name, "value": c.value, "domain": c.domain, "path": c.path}
+               for c in session.cookies]
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(cookies, fh)
+    os.chmod(path, 0o600)
+
+
 def login() -> requests.Session:
+    reused = _saved_session()
+    if reused is not None:
+        return reused
+    session = _login_fresh()
+    save_session(session)
+    return session
+
+
+def _login_fresh() -> requests.Session:
     """Authenticate using the live login form's action and hidden fields."""
     login_id = os.environ.get("NETKEIBA_ID", "").strip()
     password = os.environ.get("NETKEIBA_PASSWORD", "")
