@@ -483,9 +483,11 @@ def _ticket_plan(ranked: list) -> dict:
         return {"type": "見送り", "axis": [], "partners": [],
                 "combos": [], "note": "混戦で見送り"}
     box = nos[:5]
-    combos = [[a, b, c] for i, a in enumerate(box)
-              for j, b in enumerate(box) if j > i
-              for c in box if c > b]
+    # every 3-horse set of the box once (2026-12-08 fix: the old
+    # filter compared horse NUMBERS, not positions, and produced
+    # sets with a repeated horse such as [3, 1, 3])
+    combos = [[box[i], box[j], box[k]] for i in range(len(box))
+              for j in range(i + 1, len(box)) for k in range(j + 1, len(box))]
     return {"type": "3連複ボックス", "axis": [], "partners": box,
             "combos": combos, "note": "混戦のため上位5頭ボックス"}
 
