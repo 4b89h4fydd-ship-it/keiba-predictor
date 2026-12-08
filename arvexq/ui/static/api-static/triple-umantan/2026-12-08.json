@@ -14,144 +14,144 @@
     {
      "number": 10,
      "name": "キタサンライザー",
-     "winProbability": 0.7255,
-     "winOdds": 1.1,
-     "marketProbability": 0.725546
+     "winProbability": 0.6636,
+     "winOdds": 1.2,
+     "marketProbability": 0.663554
     },
     {
      "number": 5,
      "name": "ゴールドプレイヤー",
-     "winProbability": 0.0907,
-     "winOdds": 8.8,
-     "marketProbability": 0.090693
-    },
-    {
-     "number": 7,
-     "name": "グランピクニック",
-     "winProbability": 0.055,
-     "winOdds": 14.5,
-     "marketProbability": 0.055041
+     "winProbability": 0.0653,
+     "winOdds": 12.2,
+     "marketProbability": 0.065268
     },
     {
      "number": 12,
      "name": "リトルハバナ",
-     "winProbability": 0.0333,
-     "winOdds": 24.0,
-     "marketProbability": 0.033254
-    },
-    {
-     "number": 2,
-     "name": "ルーラーオブダート",
-     "winProbability": 0.028,
-     "winOdds": 28.5,
-     "marketProbability": 0.028004
+     "winProbability": 0.059,
+     "winOdds": 13.5,
+     "marketProbability": 0.058983
     },
     {
      "number": 14,
      "name": "ジャスパージェット",
-     "winProbability": 0.0238,
-     "winOdds": 33.6,
-     "marketProbability": 0.023753
+     "winProbability": 0.0415,
+     "winOdds": 19.2,
+     "marketProbability": 0.041472
     },
     {
-     "number": 9,
-     "name": "ゴッドトレジャー",
-     "winProbability": 0.0176,
-     "winOdds": 45.4,
-     "marketProbability": 0.017579
+     "number": 2,
+     "name": "ルーラーオブダート",
+     "winProbability": 0.04,
+     "winOdds": 19.9,
+     "marketProbability": 0.040013
+    },
+    {
+     "number": 7,
+     "name": "グランピクニック",
+     "winProbability": 0.0346,
+     "winOdds": 23.0,
+     "marketProbability": 0.03462
     },
     {
      "number": 11,
      "name": "クレフェノー",
-     "winProbability": 0.0082,
-     "winOdds": 97.4,
-     "marketProbability": 0.008194
+     "winProbability": 0.0178,
+     "winOdds": 44.8,
+     "marketProbability": 0.017774
     },
     {
      "number": 8,
      "name": "ランドプラネット",
-     "winProbability": 0.0055,
-     "winOdds": 146.1,
-     "marketProbability": 0.005463
-    },
-    {
-     "number": 13,
-     "name": "ツェルニー",
-     "winProbability": 0.0038,
-     "winOdds": 208.5,
-     "marketProbability": 0.003828
-    },
-    {
-     "number": 4,
-     "name": "ジョセフィーナ",
-     "winProbability": 0.0029,
-     "winOdds": 273.6,
-     "marketProbability": 0.002917
-    },
-    {
-     "number": 3,
-     "name": "ブレイヴアウト",
-     "winProbability": 0.0027,
-     "winOdds": 295.3,
-     "marketProbability": 0.002703
-    },
-    {
-     "number": 6,
-     "name": "アナザーメイト",
-     "winProbability": 0.0022,
-     "winOdds": 364.9,
-     "marketProbability": 0.002187
+     "winProbability": 0.0151,
+     "winOdds": 52.9,
+     "marketProbability": 0.015052
     },
     {
      "number": 1,
      "name": "ロイヤルザップ",
-     "winProbability": 0.0008,
-     "winOdds": 952.9,
-     "marketProbability": 0.000838
+     "winProbability": 0.0127,
+     "winOdds": 62.9,
+     "marketProbability": 0.012659
+    },
+    {
+     "number": 4,
+     "name": "ジョセフィーナ",
+     "winProbability": 0.0123,
+     "winOdds": 64.7,
+     "marketProbability": 0.012307
+    },
+    {
+     "number": 6,
+     "name": "アナザーメイト",
+     "winProbability": 0.0123,
+     "winOdds": 64.7,
+     "marketProbability": 0.012307
+    },
+    {
+     "number": 3,
+     "name": "ブレイヴアウト",
+     "winProbability": 0.0103,
+     "winOdds": 77.6,
+     "marketProbability": 0.010261
+    },
+    {
+     "number": 9,
+     "name": "ゴッドトレジャー",
+     "winProbability": 0.0103,
+     "winOdds": 77.6,
+     "marketProbability": 0.010261
+    },
+    {
+     "number": 13,
+     "name": "ツェルニー",
+     "winProbability": 0.0055,
+     "winOdds": 145.6,
+     "marketProbability": 0.005469
     }
    ],
-   "oddsUpdatedAt": "05:58:00",
-   "oddsSource": "netkeiba実オッズ",
+   "oddsUpdatedAt": "15:33:15",
+   "oddsSource": "NAR公式",
    "selected": [
     {
      "firstNumber": 10,
      "firstName": "キタサンライザー",
      "secondNumber": 5,
      "secondName": "ゴールドプレイヤー",
-     "prob": 0.188482,
-     "reason": "本線。10番キタサンライザーが勝ち、5番ゴールドプレイヤーが2着に来る組み合わせ（1着→2着の推定18.8%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 10,
-     "firstName": "キタサンライザー",
-     "secondNumber": 7,
-     "secondName": "グランピクニック",
-     "prob": 0.129599,
-     "reason": "押さえ。10番キタサンライザーが勝ち、7番グランピクニックが2着に来る組み合わせ（1着→2着の推定13.0%・オッズ換算）。"
+     "prob": 0.107331,
+     "reason": "本線。10番キタサンライザーが勝ち、5番ゴールドプレイヤーが2着に来る組み合わせ（1着→2着の推定10.7%・オッズ換算）。"
     },
     {
      "firstNumber": 10,
      "firstName": "キタサンライザー",
      "secondNumber": 12,
      "secondName": "リトルハバナ",
-     "prob": 0.088812,
-     "reason": "押さえ。10番キタサンライザーが勝ち、12番リトルハバナが2着に来る組み合わせ（1着→2着の推定8.9%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 10,
-     "firstName": "キタサンライザー",
-     "secondNumber": 2,
-     "secondName": "ルーラーオブダート",
-     "prob": 0.078073,
-     "reason": "押さえ。10番キタサンライザーが勝ち、2番ルーラーオブダートが2着に来る組み合わせ（1着→2着の推定7.8%・オッズ換算）。"
+     "prob": 0.099482,
+     "reason": "押さえ。10番キタサンライザーが勝ち、12番リトルハバナが2着に来る組み合わせ（1着→2着の推定9.9%・オッズ換算）。"
     },
     {
      "firstNumber": 10,
      "firstName": "キタサンライザー",
      "secondNumber": 14,
      "secondName": "ジャスパージェット",
-     "prob": 0.069004,
-     "reason": "押さえ。10番キタサンライザーが勝ち、14番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+     "prob": 0.076386,
+     "reason": "押さえ。10番キタサンライザーが勝ち、14番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定7.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "キタサンライザー",
+     "secondNumber": 2,
+     "secondName": "ルーラーオブダート",
+     "prob": 0.074362,
+     "reason": "押さえ。10番キタサンライザーが勝ち、2番ルーラーオブダートが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "キタサンライザー",
+     "secondNumber": 7,
+     "secondName": "グランピクニック",
+     "prob": 0.06671,
+     "reason": "押さえ。10番キタサンライザーが勝ち、7番グランピクニックが2着に来る組み合わせ（1着→2着の推定6.7%・オッズ換算）。"
     }
    ]
   },
@@ -455,7 +455,7 @@
    "points": 90,
    "amount": 4500,
    "unitYen": 50,
-   "hitProbability": 0.092897,
+   "hitProbability": 0.071147,
    "legs": [
     {
      "raceId": "nar-2026-12-08-船橋-10",
@@ -465,44 +465,44 @@
        "firstName": "キタサンライザー",
        "secondNumber": 5,
        "secondName": "ゴールドプレイヤー",
-       "prob": 0.188482,
-       "reason": "本線。10番キタサンライザーが勝ち、5番ゴールドプレイヤーが2着に来る組み合わせ（1着→2着の推定18.8%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "キタサンライザー",
-       "secondNumber": 7,
-       "secondName": "グランピクニック",
-       "prob": 0.129599,
-       "reason": "押さえ。10番キタサンライザーが勝ち、7番グランピクニックが2着に来る組み合わせ（1着→2着の推定13.0%・オッズ換算）。"
+       "prob": 0.107331,
+       "reason": "本線。10番キタサンライザーが勝ち、5番ゴールドプレイヤーが2着に来る組み合わせ（1着→2着の推定10.7%・オッズ換算）。"
       },
       {
        "firstNumber": 10,
        "firstName": "キタサンライザー",
        "secondNumber": 12,
        "secondName": "リトルハバナ",
-       "prob": 0.088812,
-       "reason": "押さえ。10番キタサンライザーが勝ち、12番リトルハバナが2着に来る組み合わせ（1着→2着の推定8.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "キタサンライザー",
-       "secondNumber": 2,
-       "secondName": "ルーラーオブダート",
-       "prob": 0.078073,
-       "reason": "押さえ。10番キタサンライザーが勝ち、2番ルーラーオブダートが2着に来る組み合わせ（1着→2着の推定7.8%・オッズ換算）。"
+       "prob": 0.099482,
+       "reason": "押さえ。10番キタサンライザーが勝ち、12番リトルハバナが2着に来る組み合わせ（1着→2着の推定9.9%・オッズ換算）。"
       },
       {
        "firstNumber": 10,
        "firstName": "キタサンライザー",
        "secondNumber": 14,
        "secondName": "ジャスパージェット",
-       "prob": 0.069004,
-       "reason": "押さえ。10番キタサンライザーが勝ち、14番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+       "prob": 0.076386,
+       "reason": "押さえ。10番キタサンライザーが勝ち、14番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定7.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 2,
+       "secondName": "ルーラーオブダート",
+       "prob": 0.074362,
+       "reason": "押さえ。10番キタサンライザーが勝ち、2番ルーラーオブダートが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 7,
+       "secondName": "グランピクニック",
+       "prob": 0.06671,
+       "reason": "押さえ。10番キタサンライザーが勝ち、7番グランピクニックが2着に来る組み合わせ（1着→2着の推定6.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "05:58:00",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "15:33:15",
+     "oddsSource": "NAR公式"
     },
     {
      "raceId": "nar-2026-12-08-船橋-11",
@@ -597,7 +597,7 @@
    "points": 90,
    "amount": 4500,
    "unitYen": 50,
-   "hitProbability": 0.036512,
+   "hitProbability": 0.030907,
    "legs": [
     {
      "raceId": "nar-2026-12-08-船橋-10",
@@ -605,46 +605,46 @@
       {
        "firstNumber": 10,
        "firstName": "キタサンライザー",
-       "secondNumber": 7,
-       "secondName": "グランピクニック",
-       "prob": 0.129599,
-       "reason": "押さえ。10番キタサンライザーが勝ち、7番グランピクニックが2着に来る組み合わせ（1着→2着の推定13.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "キタサンライザー",
        "secondNumber": 12,
        "secondName": "リトルハバナ",
-       "prob": 0.088812,
-       "reason": "押さえ。10番キタサンライザーが勝ち、12番リトルハバナが2着に来る組み合わせ（1着→2着の推定8.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "キタサンライザー",
-       "secondNumber": 2,
-       "secondName": "ルーラーオブダート",
-       "prob": 0.078073,
-       "reason": "押さえ。10番キタサンライザーが勝ち、2番ルーラーオブダートが2着に来る組み合わせ（1着→2着の推定7.8%・オッズ換算）。"
+       "prob": 0.099482,
+       "reason": "押さえ。10番キタサンライザーが勝ち、12番リトルハバナが2着に来る組み合わせ（1着→2着の推定9.9%・オッズ換算）。"
       },
       {
        "firstNumber": 10,
        "firstName": "キタサンライザー",
        "secondNumber": 14,
        "secondName": "ジャスパージェット",
-       "prob": 0.069004,
-       "reason": "押さえ。10番キタサンライザーが勝ち、14番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+       "prob": 0.076386,
+       "reason": "押さえ。10番キタサンライザーが勝ち、14番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定7.6%・オッズ換算）。"
       },
       {
-       "firstNumber": 5,
-       "firstName": "ゴールドプレイヤー",
-       "secondNumber": 10,
-       "secondName": "キタサンライザー",
-       "prob": 0.056718,
-       "reason": "1着→2着の推定5.7%（オッズ換算）の組み合わせ。"
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 2,
+       "secondName": "ルーラーオブダート",
+       "prob": 0.074362,
+       "reason": "押さえ。10番キタサンライザーが勝ち、2番ルーラーオブダートが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 7,
+       "secondName": "グランピクニック",
+       "prob": 0.06671,
+       "reason": "押さえ。10番キタサンライザーが勝ち、7番グランピクニックが2着に来る組み合わせ（1着→2着の推定6.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "キタサンライザー",
+       "secondNumber": 11,
+       "secondName": "クレフェノー",
+       "prob": 0.040461,
+       "reason": "1着→2着の推定4.0%（オッズ換算）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "05:58:00",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "15:33:15",
+     "oddsSource": "NAR公式"
     },
     {
      "raceId": "nar-2026-12-08-船橋-11",
