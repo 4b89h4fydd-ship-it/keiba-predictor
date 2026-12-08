@@ -1295,6 +1295,12 @@
   function betsSections(detail) {
     var wrap = el('div', 'bet-sections');
     var any = false;
+    /* Original only (owner order 2026-12-08): a race with an
+       original plan shows that plan alone. */
+    if (detail.fourPillar && detail.fourPillar.ticketPlan) {
+      var only = ticketPlanBox(detail.fourPillar.ticketPlan, '');
+      if (only) { wrap.appendChild(only); return wrap; }
+    }
     var market = renderBets(detail);
     if (market) { wrap.appendChild(market); any = true; }
     if (detail.fourPillar && detail.fourPillar.ticketPlan) {
@@ -2234,24 +2240,17 @@
          gets the freed width, and the 馬番 / オッズ・人気 /
          勝率 headings sort the card on a tap, with 馬番
          restoring the number order (user orders, 2026-12-06). */
-      var mode = 'market';
+      /* Original only (owner order 2026-12-08: "この勝率２ついらん",
+         "通常買い目もオリジナルだけでいいよ"): with an original block
+         the card shows the original's marks, 勝率 and reasons
+         only — no toggle, no market marks column, no ミックス.
+         A race without an original block keeps the market view. */
+      var mode = hasFp ? 'original' : 'market';
       var sortKey = null;
       var sortAsc = true;
       var cardBox = el('div', 'racecard-box');
       var drawCard = function () {
         cardBox.textContent = '';
-        if (hasFp) {
-          var toggle = el('div', 'fp-toggle');
-          [['market', ''], ['original', ' fp-tab-original']].forEach(function (pair) {
-            var b = el('button', 'fp-tab' + pair[1] + (mode === pair[0] ? ' on' : ''), '勝率');
-            b.type = 'button';
-            b.addEventListener('click', function () {
-              if (mode !== pair[0]) { mode = pair[0]; drawCard(); }
-            });
-            toggle.appendChild(b);
-          });
-          cardBox.appendChild(toggle);
-        }
         if (mode === 'original' && detail.fourPillar) {
           var fpAll = detail.fourPillar;
           var ctxParts = [];
@@ -2265,7 +2264,8 @@
         }
         var table = el('table', 'racecard');
         var colgroup = document.createElement('colgroup');
-        ['col-number', 'col-mark', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob'].forEach(function (c) {
+        (hasFp ? ['col-number', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob']
+               : ['col-number', 'col-mark', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob']).forEach(function (c) {
           var col = document.createElement('col');
           col.className = c;
           colgroup.appendChild(col);
@@ -2286,8 +2286,8 @@
           return th;
         }
         htr.appendChild(headTh('number', '馬番', null, true));
-        htr.appendChild(el('th', 'mark', ''));
-        htr.appendChild(el('th', 'mark mark-original', ''));
+        if (!hasFp) htr.appendChild(el('th', 'mark', ''));
+        if (hasFp) htr.appendChild(el('th', 'mark mark-original', ''));
         htr.appendChild(el('th', 'name', '馬名'));
         htr.appendChild(headTh('oddspop', 'オッズ・人気', 'odds', true));
         htr.appendChild(headTh('winprob', '勝率', 'winprob', false));
@@ -2315,8 +2315,8 @@
           var tr = el('tr');
           var waku = row.frame >= 1 && row.frame <= 8 ? ' waku' + row.frame : '';
           tr.appendChild(el('td', 'number' + waku, row.number));
-          tr.appendChild(el('td', 'mark', marks[row.number] || ''));
-          tr.appendChild(el('td', 'mark mark-original', fp && fp.mark ? fp.mark : ''));
+          if (!hasFp) tr.appendChild(el('td', 'mark', marks[row.number] || ''));
+          if (hasFp) tr.appendChild(el('td', 'mark mark-original', fp && fp.mark ? fp.mark : ''));
           var nameTd = el('td', 'name');
           nameTd.appendChild(el('div', 'hname', row.name));
           var sub = [row.sexAge, row.jockey, row.carriedWeight].filter(function (s) { return s; }).join(' ');
@@ -2350,7 +2350,7 @@
            card (user order 2026-12-06, late night: "出走表の
            下の買い目いらんよ。消して") — they live on the
            買い目 page (#/b/<raceId>) only. */
-        var combinedBox = combinedMarksBox(detail);
+        var combinedBox = hasFp ? null : combinedMarksBox(detail);
         if (combinedBox) cardBox.appendChild(combinedBox);
       };
       drawCard();
