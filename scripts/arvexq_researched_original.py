@@ -164,9 +164,13 @@ def attach_researched_original(model, out_dir: Path) -> dict:
                     str(detail.get("id") or ""))
                 if not (isinstance(scope_info, dict)
                         and scope_info.get("inScope")):
-                    # Out of the day's decided scope: no original,
-                    # even if a reading was committed for it.
-                    block = None
+                    # Out of the day's scope: since 2026-12-08 (owner:
+                    # the app shows every race, original only) the
+                    # original is attached to every race it was
+                    # computed for; the scope still decides what is
+                    # posted, and out-of-scope races carry no
+                    # originalScope categories.
+                    scope_info = None
                     report["outOfScope"] += 1
             if not _usable(block):
                 # No reading for this race: no original.  Strip

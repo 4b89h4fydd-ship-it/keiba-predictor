@@ -2320,7 +2320,7 @@
         var table = el('table', 'racecard');
         var colgroup = document.createElement('colgroup');
         (hasFp ? ['col-number', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob']
-               : ['col-number', 'col-mark', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob']).forEach(function (c) {
+               : ['col-number', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob']).forEach(function (c) {
           var col = document.createElement('col');
           col.className = c;
           colgroup.appendChild(col);
