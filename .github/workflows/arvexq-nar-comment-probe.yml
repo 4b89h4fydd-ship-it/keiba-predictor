@@ -1,0 +1,48 @@
+name: arvexq-nar-comment-probe
+
+# One-off probe (2026-12-08): where, if anywhere, netkeiba publishes
+# NAR stable comments. Runs when this file or the probe changes, or
+# by hand. Read-only towards production; commits only the probe
+# result under rewrite/data/research/nar_comment_probe/.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/arvexq-nar-comment-probe.yml"
+      - "scripts/arvexq_nar_comment_probe.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: python3 -m pip install -q requests beautifulsoup4
+      - name: Probe
+        env:
+          NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
+          NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
+        run: python3 scripts/arvexq_nar_comment_probe.py --limit 6
+      - name: Commit result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rewrite/data/research/nar_comment_probe
+          git diff --cached --quiet && exit 0
+          git commit -q -m "research: NAR stable-comment probe $(TZ=Asia/Tokyo date +%F)"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
