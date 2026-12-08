@@ -204,3 +204,9 @@ a.bet-chip:active{background:#ffe1cc}
 .diagnosis .diag-prob{margin-left:auto;font-size:14px}
 .diagnosis .diag-odds{font-size:13px;color:#666666}
 .diagnosis .fp-reason{font-size:13px;color:#5c4600;line-height:1.5;margin-top:3px}
+/* Home tags (2026-12-08): 厳選 / 重賞 / 高知ファイナル / WIN5 / トリプル馬単 */
+.home-tags{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}
+a.home-chip{display:flex;align-items:center;justify-content:center;min-height:60px;padding:12px 8px;border:2px solid #d4380d;border-radius:12px;background:#fff2e8;color:#a8071a;text-decoration:none;font-size:18px;font-weight:700;text-align:center}
+a.home-chip:active{background:#ffe1cc}
+a.home-chip-win5{border-color:#00803c;background:#e8f5ec;color:#00592a}
+a.home-chip-triple{border-color:#e05f00;background:#fdf0e2;color:#8f3d00}

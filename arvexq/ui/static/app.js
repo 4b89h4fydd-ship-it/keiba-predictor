@@ -820,74 +820,88 @@
      job commits it) or cannot be read, the home falls back to
      the venue list (renderVenueList), so the app never opens
      blank. */
+  /* Home (owner order 2026-12-08: "トリプル馬単、ウィン5は上にタグ
+     厳選、重賞もタグでわけて"): a row of tags on top — 厳選, 重賞,
+     高知ファイナル (on a Kochi day), WIN5 and トリプル馬単 (when on
+     sale) — each opening its own list, then the day's 開催場一覧. */
+  var PICK_FRAMES = [
+    { key: 'seisen', title: '厳選' },
+    { key: 'graded', title: '重賞' },
+    { key: 'kochiFinal', title: '高知ファイナル' }
+  ];
+  function scopeRows(day, scope, key) {
+    var rows = day.races.filter(function (r) {
+      var e = ((scope || {}).races || {})[String(r.id || '')];
+      return e && Array.isArray(e.categories) && e.categories.indexOf(key) !== -1;
+    });
+    rows.sort(function (x, y) { return String(x.startTime || '').localeCompare(String(y.startTime || '')); });
+    return rows;
+  }
   function renderVenues() {
-    Promise.all([loadDay(), loadScope(), loadTriple()]).then(function (pair) {
-      var day = pair[0], scope = pair[1], triple = pair[2];
-      if (!scope) { renderVenueList(day); return; }
-      /* The triple product is on sale today when its file
-         carries the three legs and a venue — the same test
-         the triple list itself applies. */
+    var win5 = fetchJson(staticWin5Url(todayJst())).catch(function () { return null; });
+    Promise.all([loadDay(), loadScope(), loadTriple(), win5]).then(function (pair) {
+      var day = pair[0], scope = pair[1], triple = pair[2], w5 = pair[3];
       var tripleOnSale = !!(triple && triple.venue
         && Array.isArray(triple.races) && triple.races.length === 3);
+      var win5Day = !!(w5 && Array.isArray(w5.races) && w5.races.length);
       app.textContent = '';
       app.appendChild(el('h1', 'app-title', 'ARVEXQ'));
-      var frames = [
-        { key: 'seisen', title: '厳選', always: true },
-        { key: 'graded', title: '重賞', always: true },
-        { key: 'kochiFinal', title: '高知ファイナル', always: true },
-        { key: 'win5', title: 'WIN5', always: false, href: '#/win5' },
-        { key: 'triple', title: 'トリプル馬単', always: false, href: '#/triple' }
-      ];
-      frames.forEach(function (f) {
-        var rows = day.races.filter(function (r) {
-          var e = (scope.races || {})[String(r.id || '')];
-          return e && Array.isArray(e.categories) && e.categories.indexOf(f.key) !== -1;
-        });
-        rows.sort(function (a, b) {
-          return String(a.startTime || '').localeCompare(String(b.startTime || ''));
-        });
-        /* The triple frame renders on a triple day even when
-           no race carries the category (see the note above):
-           the frame then holds just the link row below. */
-        var showFrame = f.always || rows.length > 0
-          || (f.key === 'triple' && tripleOnSale);
-        if (!showFrame) return;
-        app.appendChild(el('h2', 'section-title', f.title));
-        if (!rows.length && f.always) {
-          app.appendChild(el('p', 'jushoshiki-none', '本日該当レースなし'));
-          return;
-        }
-        var list = el('ul', 'pick-list');
-        rows.forEach(function (r) {
-          var a = el('a');
-          a.href = '#/r/' + encodeURIComponent(String(r.id || ''));
-          a.appendChild(el('span', 'pick-main',
-            String(r.track || '') + ' ' + String(r.raceNumber) + 'R ' + String(r.title || '')));
-          a.appendChild(el('span', 'pick-sub', String(r.startTime || '')));
-          var li = el('li');
-          li.appendChild(a);
-          list.appendChild(li);
-        });
-        if (f.href) {
-          var la = el('a');
-          la.href = f.href;
-          la.appendChild(el('span', 'pick-main', f.title + ' 一覧・買い目'));
-          la.appendChild(el('span', 'pick-sub', '→'));
-          var lli = el('li');
-          lli.appendChild(la);
-          list.appendChild(lli);
-        }
-        app.appendChild(list);
+      var nav = el('nav', 'home-tags');
+      PICK_FRAMES.forEach(function (f) {
+        var n = scope ? scopeRows(day, scope, f.key).length : 0;
+        if (f.key === 'kochiFinal' && !n) return;
+        var a = el('a', 'home-chip', f.title + (scope ? '（' + n + '）' : ''));
+        a.href = '#/p/' + f.key;
+        nav.appendChild(a);
       });
-      /* 開催場一覧 under the frames (owner order 2026-12-08:
-         "アプリは全レースも出してもらっていい？開催場一覧だして見れる
-         ように"): every venue of the day, by circuit, each opening
-         its full race list. X / note stay scoped. */
+      if (win5Day) {
+        var w = el('a', 'home-chip home-chip-win5', 'WIN5');
+        w.href = '#/win5';
+        nav.appendChild(w);
+      }
+      if (tripleOnSale) {
+        var t = el('a', 'home-chip home-chip-triple', 'トリプル馬単');
+        t.href = '#/triple';
+        nav.appendChild(t);
+      }
+      app.appendChild(nav);
       app.appendChild(el('h2', 'section-title', '開催場一覧'));
       appendVenueSections(day);
+      if (!day.races.length) renderMessage('本日のレース情報がありません');
     }).catch(function () {
       renderMessage('本日のレース情報がありません');
     });
+  }
+
+  /* One pick category's list (#/p/<key>). */
+  function renderPickList(key) {
+    var frame = PICK_FRAMES.filter(function (f) { return f.key === key; })[0];
+    if (!frame) { renderVenues(); return; }
+    Promise.all([loadDay(), loadScope()]).then(function (pair) {
+      var day = pair[0], scope = pair[1];
+      app.textContent = '';
+      var back = el('a', 'back', '← ホーム');
+      back.href = '#/';
+      app.appendChild(back);
+      app.appendChild(el('h2', 'race-title', frame.title));
+      var rows = scope ? scopeRows(day, scope, key) : [];
+      if (!rows.length) {
+        app.appendChild(el('p', 'jushoshiki-none', scope ? '本日該当レースなし' : 'まだ選定前です（毎朝8時すぎに決まります）'));
+        return;
+      }
+      var list = el('ul', 'pick-list');
+      rows.forEach(function (r) {
+        var a = el('a');
+        a.href = '#/r/' + encodeURIComponent(String(r.id || ''));
+        a.appendChild(el('span', 'pick-main',
+          String(r.track || '') + ' ' + String(r.raceNumber) + 'R ' + String(r.title || '')));
+        a.appendChild(el('span', 'pick-sub', String(r.startTime || '')));
+        var li = el('li');
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      app.appendChild(list);
+    }).catch(function () { renderMessage('本日のレース情報がありません'); });
   }
 
   /* Every venue of the day, grouped by circuit (中央 first). */
@@ -2484,6 +2498,7 @@
     else if (seg[0] === 'b' && seg.length >= 2) renderRaceBets(seg.slice(1).join('/'));
     else if (seg[0] === 't' && seg.length >= 2) renderTenkai(seg.slice(1).join('/'));
     else if (seg[0] === 'd' && seg.length >= 2) renderDiagnosis(seg.slice(1).join('/'));
+    else if (seg[0] === 'p' && seg.length >= 2) renderPickList(seg[1]);
     else if (seg[0] === 'r' && seg.length >= 2) renderRace(seg.slice(1).join('/'));
     else renderVenues();
   }
