@@ -1,0 +1,267 @@
+#!/usr/bin/env python3
+"""Original scorecard — how the original marks are doing, every day,
+next to the yardsticks (owner order 2026-12-08: "成績表を自動で作る").
+
+For every settled race that has an original block (rewrite/data/
+original_researched/<date>.json) one row is recorded with:
+
+  * the original's ◎: win / top-3, the win and place payouts
+  * the same ◎ only when its expected value (original win
+    probability x final win odds) is at least 1 — the bet rule under
+    trial; it enters the bets only if this column keeps beating
+    plain ◎ over one to two months
+  * the market favourite (lowest final win odds): win, payout
+  * the market column's ◎ (the issued forecast's marks): win, payout
+  * the seisen (厳選) ticket of the day's scope, if the race was one:
+    stake and return per its plan, 100 yen per combination
+
+Payouts are the settled pack's own (result.payouts), so a return is
+exactly what 100 yen would have paid.  The EV column uses the final
+odds, i.e. slightly better information than at bet time; it is a
+tracking column, not a claim of a bettable edge.
+
+--backfill also scores walk-forward originals for dates that have no
+published original (each date trained only on earlier dates by
+arvexq_netkeiba_original); those rows are tagged source="walk-forward".
+
+Outputs (rewrite/data/original_scorecard/):
+  rows.jsonl   one row per race (rewritten per date, idempotent)
+  summary.json totals: all / by circuit / by source, last 7 and 30 days
+  summary.md   the same as a short Japanese table
+
+    python scripts/arvexq_original_scorecard.py --dates 2026-12-07 2026-12-08
+    python scripts/arvexq_original_scorecard.py --backfill 12
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from datetime import date as _date, datetime, timedelta, timezone
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+sys.path.insert(0, str(HERE))
+
+DATA = ROOT / "rewrite" / "data"
+PACKS = ROOT / "arvexq" / "ui" / "static" / "api-static"
+OUT = DATA / "original_scorecard"
+JST = timezone(timedelta(hours=9))
+
+
+def _load(path: Path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def _detail(rid: str):
+    body = _load(PACKS / "race" / f"{rid}.json")
+    return body.get("detail") if isinstance(body, dict) else None
+
+
+def _payouts(detail: dict) -> dict:
+    out = {}
+    for p in ((detail.get("result") or {}).get("payouts") or []):
+        if isinstance(p, dict):
+            key = (str(p.get("type")), str(p.get("combination")).replace(" ", ""))
+            out[key] = out.get(key, 0) + int(p.get("amount") or 0)
+    return out
+
+
+def _combo_key(kind: str, combo) -> str:
+    nums = [int(x) for x in combo]
+    if kind in ("馬連", "ワイド", "3連複", "枠連"):
+        nums = sorted(nums)
+    return "-".join(str(n) for n in nums)
+
+
+def _plan_return(plan, pay: dict):
+    stake = back = 0
+    for leg in plan or []:
+        kind = str(leg.get("kind") or "")
+        for combo in leg.get("combos") or []:
+            stake += 100
+            back += pay.get((kind, _combo_key(kind, combo)), 0)
+    return stake, back
+
+
+def score_race(rid: str, block: dict, detail: dict, seisen: dict | None, source: str):
+    res = detail.get("result") or {}
+    if res.get("status") != "確定":
+        return None
+    fin = {int(f["horseNumber"]): int(f["finish"]) for f in res.get("finishers") or []
+           if isinstance(f, dict) and f.get("horseNumber") and f.get("finish")}
+    if not fin:
+        return None
+    pay = _payouts(detail)
+    odds = {int(h["horseNumber"]): float(h["winOdds"]) for h in detail.get("horses") or []
+            if isinstance(h, dict) and h.get("horseNumber") and h.get("winOdds")
+            and not h.get("scratched")}
+    horses = [h for h in block.get("horses") or [] if isinstance(h, dict)]
+    honmei = next((h for h in horses if h.get("mark") == "◎"), None)
+    if not honmei:
+        return None
+    hn = int(honmei["horseNumber"])
+    p = float(honmei.get("probability") or 0)
+    ev = p * odds[hn] if hn in odds else None
+    fav = min(odds, key=odds.get) if odds else None
+    mk = next((int(m["horseNumber"]) for m in detail.get("predictionMarks") or []
+               if isinstance(m, dict) and m.get("mark") == "◎"), None)
+
+    def win_pay(n):
+        return pay.get(("単勝", str(n)), 0) if n else 0
+
+    row = {
+        "date": str(detail.get("date") or rid.split("-", 1)[1][:10]),
+        "raceId": rid, "circuit": rid[:3], "source": source,
+        "method": block.get("method"),
+        "honmei": hn, "honmeiProb": round(p, 4),
+        "honmeiOdds": odds.get(hn), "honmeiEV": round(ev, 3) if ev is not None else None,
+        "honmeiFinish": fin.get(hn),
+        "honmeiWinPay": win_pay(hn), "honmeiPlacePay": pay.get(("複勝", str(hn)), 0),
+        "favourite": fav, "favouriteWin": fin.get(fav) == 1 if fav else None,
+        "favouriteWinPay": win_pay(fav),
+        "marketHonmei": mk, "marketHonmeiWin": fin.get(mk) == 1 if mk else None,
+        "marketHonmeiWinPay": win_pay(mk),
+    }
+    if seisen:
+        st, bk = _plan_return(seisen.get("plan"), pay)
+        row["seisen"] = {"category": seisen.get("category"), "stake": st, "back": bk}
+    return row
+
+
+def rows_for_date(date: str, backfill: bool) -> list[dict]:
+    body = _load(DATA / "original_researched" / f"{date}.json")
+    source = "published"
+    races = body.get("races") if isinstance(body, dict) else None
+    if not isinstance(races, dict) or not races:
+        if not backfill:
+            return []
+        import arvexq_netkeiba_original as nk
+        try:
+            races = nk.build_day(date)["races"]
+        except SystemExit as exc:
+            print("SCORECARD_SKIP", date, exc)
+            return []
+        source = "walk-forward"
+    scope = _load(DATA / "original_scope" / f"{date}.json") or {}
+    srs = scope.get("races") if isinstance(scope, dict) else {}
+    out = []
+    for rid, block in races.items():
+        det = _detail(rid)
+        if not isinstance(det, dict) or not isinstance(block, dict):
+            continue
+        seisen = ((srs or {}).get(rid) or {}).get("seisen") if source == "published" else None
+        row = score_race(rid, block, det, seisen, source)
+        if row:
+            out.append(row)
+    return out
+
+
+def _agg(rows: list[dict]) -> dict:
+    n = len(rows)
+    if not n:
+        return {"races": 0}
+    ev = [r for r in rows if r.get("honmeiEV") is not None and r["honmeiEV"] >= 1.0]
+    fav = [r for r in rows if r.get("favourite")]
+    mk = [r for r in rows if r.get("marketHonmei")]
+    se = [r["seisen"] for r in rows if r.get("seisen")]
+    rnd = lambda x: round(x, 3)
+    return {
+        "races": n,
+        "honmeiWinRate": rnd(sum(r["honmeiFinish"] == 1 for r in rows) / n),
+        "honmeiTop3Rate": rnd(sum((r["honmeiFinish"] or 99) <= 3 for r in rows) / n),
+        "honmeiWinROI": rnd(sum(r["honmeiWinPay"] for r in rows) / n / 100),
+        "honmeiPlaceROI": rnd(sum(r["honmeiPlacePay"] for r in rows) / n / 100),
+        "evBets": len(ev),
+        "evWinRate": rnd(sum(r["honmeiFinish"] == 1 for r in ev) / len(ev)) if ev else None,
+        "evWinROI": rnd(sum(r["honmeiWinPay"] for r in ev) / len(ev) / 100) if ev else None,
+        "favouriteWinRate": rnd(sum(bool(r["favouriteWin"]) for r in fav) / len(fav)) if fav else None,
+        "favouriteWinROI": rnd(sum(r["favouriteWinPay"] for r in fav) / len(fav) / 100) if fav else None,
+        "marketHonmeiWinRate": rnd(sum(bool(r["marketHonmeiWin"]) for r in mk) / len(mk)) if mk else None,
+        "marketHonmeiWinROI": rnd(sum(r["marketHonmeiWinPay"] for r in mk) / len(mk) / 100) if mk else None,
+        "seisenBets": len(se),
+        "seisenROI": rnd(sum(s["back"] for s in se) / max(sum(s["stake"] for s in se), 1)) if se else None,
+    }
+
+
+def summarize(rows: list[dict]) -> dict:
+    today = datetime.now(JST).date()
+    def window(days):
+        lo = (today - timedelta(days=days)).isoformat()
+        return [r for r in rows if r["date"] > lo]
+    out = {"generatedAt": datetime.now(JST).isoformat(timespec="seconds"),
+           "dates": sorted({r["date"] for r in rows})}
+    for name, rs in (("all", rows), ("last7", window(7)), ("last30", window(30))):
+        out[name] = {"total": _agg(rs),
+                     "nar": _agg([r for r in rs if r["circuit"] == "nar"]),
+                     "jra": _agg([r for r in rs if r["circuit"] == "jra"]),
+                     "published": _agg([r for r in rs if r["source"] == "published"])}
+    return out
+
+
+def _pct(x):
+    return "-" if x is None else f"{x * 100:.1f}%"
+
+
+def to_markdown(s: dict) -> str:
+    lines = ["# オリジナル成績表", "",
+             f"更新: {s['generatedAt']}　対象日: {s['dates'][0] if s['dates'] else '-'}〜{s['dates'][-1] if s['dates'] else '-'}",
+             "", "単勝・複勝は100円ずつ買った場合の回収率（払戻金で計算）。期待値＝オリジナルの勝率×確定オッズ。",
+             ""]
+    for name, title in (("last7", "直近7日"), ("last30", "直近30日"), ("all", "全期間")):
+        lines += [f"## {title}", "",
+                  "| | レース | ◎勝率 | ◎単勝回収 | ◎複勝回収 | 期待値1超の◎（件数・回収） | 1番人気 勝率・回収 | 市場側◎ 勝率・回収 | 厳選（件数・回収） |",
+                  "|---|---|---|---|---|---|---|---|---|"]
+        for key, label in (("nar", "地方"), ("jra", "中央"), ("total", "合計")):
+            a = s[name][key]
+            if not a.get("races"):
+                lines.append(f"| {label} | 0 | | | | | | | |")
+                continue
+            lines.append(
+                f"| {label} | {a['races']} | {_pct(a['honmeiWinRate'])} | {_pct(a['honmeiWinROI'])} | "
+                f"{_pct(a['honmeiPlaceROI'])} | {a['evBets']}件・{_pct(a['evWinROI'])} | "
+                f"{_pct(a['favouriteWinRate'])}・{_pct(a['favouriteWinROI'])} | "
+                f"{_pct(a['marketHonmeiWinRate'])}・{_pct(a['marketHonmeiWinROI'])} | "
+                f"{a['seisenBets']}件・{_pct(a['seisenROI'])} |")
+        lines.append("")
+    lines.append("※ walk-forward の行は、公開前の日付を後から「その日より前のデータだけ」で計算したもの。")
+    return "\n".join(lines) + "\n"
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dates", nargs="*", default=[])
+    ap.add_argument("--backfill", type=int, default=0,
+                    help="also score the last N days (walk-forward where unpublished)")
+    args = ap.parse_args()
+    OUT.mkdir(parents=True, exist_ok=True)
+    rows_path = OUT / "rows.jsonl"
+    rows = []
+    if rows_path.exists():
+        rows = [json.loads(l) for l in rows_path.read_text(encoding="utf-8").splitlines() if l.strip()]
+    dates = list(args.dates)
+    today = datetime.now(JST).date()
+    if args.backfill:
+        dates += [(today - timedelta(days=i)).isoformat() for i in range(args.backfill, -1, -1)]
+    if not dates:
+        dates = [(today - timedelta(days=1)).isoformat(), today.isoformat()]
+    for d in sorted(set(dates)):
+        new = rows_for_date(d, bool(args.backfill))
+        if new:
+            rows = [r for r in rows if r["date"] != d] + new
+        print("SCORECARD", d, "rows", len(new))
+    rows.sort(key=lambda r: (r["date"], r["raceId"]))
+    rows_path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows),
+                         encoding="utf-8")
+    s = summarize(rows)
+    (OUT / "summary.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / "summary.md").write_text(to_markdown(s), encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

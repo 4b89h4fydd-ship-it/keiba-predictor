@@ -1,0 +1,50 @@
+name: arvexq-original-scorecard
+
+# Nightly scorecard of the original marks next to the yardsticks
+# (owner order 2026-12-08). Scores yesterday and today from the
+# settled packs and commits rewrite/data/original_scorecard/.
+
+on:
+  workflow_run:
+    workflows: ["ARVEXQ Result Ingest"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: "47 13 * * *"   # 22:47 JST
+    - cron: "17 15 * * *"   # 00:17 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-original-scorecard
+  cancel-in-progress: false
+
+jobs:
+  scorecard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: python3 -m pip install -q "scikit-learn>=1.7,<2" "numpy>=1.26"
+      - name: Score
+        run: python3 scripts/arvexq_original_scorecard.py
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rewrite/data/original_scorecard
+          git diff --cached --quiet && { echo "no change"; exit 0; }
+          git commit -q -m "data(original): scorecard $(TZ=Asia/Tokyo date +%F)"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          echo "::error::push failed"; exit 1
