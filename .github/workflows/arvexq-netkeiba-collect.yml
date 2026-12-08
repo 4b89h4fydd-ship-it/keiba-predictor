@@ -150,6 +150,7 @@ jobs:
         env:
           NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
           NETKEIBA_COOKIE_FILE: /home/runner/.nk/session.json
+          NETKEIBA_COOKIES: ${{ secrets.NETKEIBA_COOKIES }}
           NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
           NK_DEBUG: "0"
           PYTHONUNBUFFERED: "1"

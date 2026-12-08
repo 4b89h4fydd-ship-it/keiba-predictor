@@ -262,12 +262,33 @@ def _saved_session() -> requests.Session | None:
     netkeiba began refusing logins from the runners after several in
     one day; one login per night, reused, keeps that from recurring).
     None when there is no usable saved nkauth cookie."""
+    saved = None
     path = os.environ.get(COOKIE_FILE_ENV, "").strip()
-    if not path or not os.path.exists(path):
-        return None
-    try:
-        saved = json.load(open(path, encoding="utf-8"))
-    except Exception:
+    if path and os.path.exists(path):
+        try:
+            saved = json.load(open(path, encoding="utf-8"))
+        except Exception:
+            saved = None
+    if saved is None:
+        # The owner's own browser session (secret NETKEIBA_COOKIES,
+        # 2026-12-08): netkeiba refuses logins from the runners, so
+        # the owner logs in on a computer and registers the cookie
+        # header ("nkauth=...; other=...") or Cookie-Editor's JSON.
+        raw = os.environ.get("NETKEIBA_COOKIES", "").strip()
+        if raw:
+            try:
+                parsed = json.loads(raw)
+                saved = [{"name": c["name"], "value": c["value"],
+                          "domain": c.get("domain") or ".netkeiba.com", "path": c.get("path") or "/"}
+                         for c in parsed if isinstance(c, dict) and c.get("name")]
+            except (ValueError, TypeError):
+                saved = []
+                for part in raw.split(";"):
+                    if "=" in part:
+                        k, v = part.strip().split("=", 1)
+                        saved.append({"name": k.strip(), "value": v.strip(),
+                                      "domain": ".netkeiba.com", "path": "/"})
+    if not saved:
         return None
     if not isinstance(saved, list) or not any(c.get("name") == "nkauth" for c in saved):
         return None
