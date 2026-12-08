@@ -1,0 +1,718 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "triple-umantan",
+ "date": "2026-12-09",
+ "venue": "船橋",
+ "races": [
+  {
+   "raceId": "nar-2026-12-09-船橋-10",
+   "track": "船橋",
+   "raceNumber": 10,
+   "title": "師走スプリントＢ２選抜馬",
+   "startTime": "19:25",
+   "candidates": [
+    {
+     "number": 9,
+     "name": "フークアンビション",
+     "winProbability": 0.2577,
+     "winOdds": 3.1,
+     "marketProbability": 0.257694
+    },
+    {
+     "number": 11,
+     "name": "ラジエーション",
+     "winProbability": 0.1858,
+     "winOdds": 4.3,
+     "marketProbability": 0.18578
+    },
+    {
+     "number": 5,
+     "name": "クニノハッピー",
+     "winProbability": 0.1024,
+     "winOdds": 7.8,
+     "marketProbability": 0.102417
+    },
+    {
+     "number": 6,
+     "name": "ゴルトリッチ",
+     "winProbability": 0.094,
+     "winOdds": 8.5,
+     "marketProbability": 0.093983
+    },
+    {
+     "number": 4,
+     "name": "クラウンブラヴォー",
+     "winProbability": 0.0918,
+     "winOdds": 8.7,
+     "marketProbability": 0.091822
+    },
+    {
+     "number": 2,
+     "name": "ビットコイン",
+     "winProbability": 0.0649,
+     "winOdds": 12.3,
+     "marketProbability": 0.064947
+    },
+    {
+     "number": 3,
+     "name": "セイショウフジ",
+     "winProbability": 0.0551,
+     "winOdds": 14.5,
+     "marketProbability": 0.055093
+    },
+    {
+     "number": 8,
+     "name": "コスモエンエン",
+     "winProbability": 0.0509,
+     "winOdds": 15.7,
+     "marketProbability": 0.050882
+    },
+    {
+     "number": 7,
+     "name": "ビレッジスティール",
+     "winProbability": 0.0379,
+     "winOdds": 21.1,
+     "marketProbability": 0.03786
+    },
+    {
+     "number": 10,
+     "name": "レイデルマール",
+     "winProbability": 0.023,
+     "winOdds": 34.7,
+     "marketProbability": 0.023022
+    },
+    {
+     "number": 1,
+     "name": "ヒーローショー",
+     "winProbability": 0.0226,
+     "winOdds": 35.3,
+     "marketProbability": 0.02263
+    },
+    {
+     "number": 12,
+     "name": "キャッスルシオン",
+     "winProbability": 0.0139,
+     "winOdds": 57.6,
+     "marketProbability": 0.013869
+    }
+   ],
+   "oddsUpdatedAt": "01:07:15",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 9,
+     "firstName": "フークアンビション",
+     "secondNumber": 11,
+     "secondName": "ラジエーション",
+     "prob": 0.05232,
+     "reason": "本線。9番フークアンビションが勝ち、11番ラジエーションが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 11,
+     "firstName": "ラジエーション",
+     "secondNumber": 9,
+     "secondName": "フークアンビション",
+     "prob": 0.045633,
+     "reason": "押さえ。11番ラジエーションが勝ち、9番フークアンビションが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 9,
+     "firstName": "フークアンビション",
+     "secondNumber": 5,
+     "secondName": "クニノハッピー",
+     "prob": 0.033473,
+     "reason": "押さえ。9番フークアンビションが勝ち、5番クニノハッピーが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 9,
+     "firstName": "フークアンビション",
+     "secondNumber": 6,
+     "secondName": "ゴルトリッチ",
+     "prob": 0.031384,
+     "reason": "押さえ。9番フークアンビションが勝ち、6番ゴルトリッチが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 9,
+     "firstName": "フークアンビション",
+     "secondNumber": 4,
+     "secondName": "クラウンブラヴォー",
+     "prob": 0.030841,
+     "reason": "押さえ。9番フークアンビションが勝ち、4番クラウンブラヴォーが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-09-船橋-11",
+   "track": "船橋",
+   "raceNumber": 11,
+   "title": "第７１回 船橋記念３上オープン",
+   "startTime": "20:05",
+   "candidates": [
+    {
+     "number": 13,
+     "name": "ハーフブルー",
+     "winProbability": 0.1982,
+     "winOdds": 4.0,
+     "marketProbability": 0.198218
+    },
+    {
+     "number": 7,
+     "name": "ギガース",
+     "winProbability": 0.1525,
+     "winOdds": 5.2,
+     "marketProbability": 0.152476
+    },
+    {
+     "number": 12,
+     "name": "キングスバリー",
+     "winProbability": 0.1239,
+     "winOdds": 6.4,
+     "marketProbability": 0.123887
+    },
+    {
+     "number": 5,
+     "name": "コパノパサディナ",
+     "winProbability": 0.0901,
+     "winOdds": 8.8,
+     "marketProbability": 0.090099
+    },
+    {
+     "number": 9,
+     "name": "メンコイボクチャン",
+     "winProbability": 0.0727,
+     "winOdds": 10.9,
+     "marketProbability": 0.072741
+    },
+    {
+     "number": 3,
+     "name": "ザイデルバスト",
+     "winProbability": 0.065,
+     "winOdds": 12.2,
+     "marketProbability": 0.06499
+    },
+    {
+     "number": 8,
+     "name": "ワンダーランド",
+     "winProbability": 0.0619,
+     "winOdds": 12.8,
+     "marketProbability": 0.061943
+    },
+    {
+     "number": 1,
+     "name": "ナスティウェザー",
+     "winProbability": 0.0592,
+     "winOdds": 13.4,
+     "marketProbability": 0.05917
+    },
+    {
+     "number": 14,
+     "name": "フリーダム",
+     "winProbability": 0.0518,
+     "winOdds": 15.3,
+     "marketProbability": 0.051822
+    },
+    {
+     "number": 4,
+     "name": "ストライクオン",
+     "winProbability": 0.0436,
+     "winOdds": 18.2,
+     "marketProbability": 0.043564
+    },
+    {
+     "number": 2,
+     "name": "プライルード",
+     "winProbability": 0.0402,
+     "winOdds": 19.7,
+     "marketProbability": 0.040247
+    },
+    {
+     "number": 6,
+     "name": "ティアラフォーカス",
+     "winProbability": 0.0187,
+     "winOdds": 42.3,
+     "marketProbability": 0.018744
+    },
+    {
+     "number": 11,
+     "name": "ポリゴンウェイヴ",
+     "winProbability": 0.012,
+     "winOdds": 65.8,
+     "marketProbability": 0.01205
+    },
+    {
+     "number": 10,
+     "name": "ベルウッドワン",
+     "winProbability": 0.01,
+     "winOdds": 78.9,
+     "marketProbability": 0.010049
+    }
+   ],
+   "oddsUpdatedAt": "01:07:15",
+   "oddsSource": "NAR公式",
+   "selected": [
+    {
+     "firstNumber": 13,
+     "firstName": "ハーフブルー",
+     "secondNumber": 7,
+     "secondName": "ギガース",
+     "prob": 0.03135,
+     "reason": "本線。13番ハーフブルーが勝ち、7番ギガースが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "ギガース",
+     "secondNumber": 13,
+     "secondName": "ハーフブルー",
+     "prob": 0.028384,
+     "reason": "押さえ。7番ギガースが勝ち、13番ハーフブルーが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 13,
+     "firstName": "ハーフブルー",
+     "secondNumber": 12,
+     "secondName": "キングスバリー",
+     "prob": 0.026829,
+     "reason": "押さえ。13番ハーフブルーが勝ち、12番キングスバリーが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 12,
+     "firstName": "キングスバリー",
+     "secondNumber": 13,
+     "secondName": "ハーフブルー",
+     "prob": 0.022564,
+     "reason": "押さえ。12番キングスバリーが勝ち、13番ハーフブルーが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 13,
+     "firstName": "ハーフブルー",
+     "secondNumber": 5,
+     "secondName": "コパノパサディナ",
+     "prob": 0.021129,
+     "reason": "押さえ。13番ハーフブルーが勝ち、5番コパノパサディナが2着に来る組み合わせ（1着→2着の推定2.1%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-09-船橋-12",
+   "track": "船橋",
+   "raceNumber": 12,
+   "title": "速戦即決ダッシュＢ２Ｂ３選抜馬イ",
+   "startTime": "20:50",
+   "candidates": [
+    {
+     "number": 5,
+     "name": "ミルフルール",
+     "winProbability": 0.5072,
+     "winOdds": 1.6,
+     "marketProbability": 0.507222
+    },
+    {
+     "number": 4,
+     "name": "マナフラッシュ",
+     "winProbability": 0.1268,
+     "winOdds": 6.4,
+     "marketProbability": 0.126805
+    },
+    {
+     "number": 10,
+     "name": "クリノウィリアム",
+     "winProbability": 0.0882,
+     "winOdds": 9.2,
+     "marketProbability": 0.088213
+    },
+    {
+     "number": 1,
+     "name": "ボディコンシャス",
+     "winProbability": 0.0751,
+     "winOdds": 10.8,
+     "marketProbability": 0.075144
+    },
+    {
+     "number": 6,
+     "name": "エクセレンアーサー",
+     "winProbability": 0.07,
+     "winOdds": 11.6,
+     "marketProbability": 0.069962
+    },
+    {
+     "number": 8,
+     "name": "チェルカトローヴァ",
+     "winProbability": 0.0412,
+     "winOdds": 19.7,
+     "marketProbability": 0.041196
+    },
+    {
+     "number": 3,
+     "name": "フィレタン",
+     "winProbability": 0.0254,
+     "winOdds": 31.9,
+     "marketProbability": 0.025441
+    },
+    {
+     "number": 2,
+     "name": "ルールメイプル",
+     "winProbability": 0.0196,
+     "winOdds": 41.4,
+     "marketProbability": 0.019603
+    },
+    {
+     "number": 9,
+     "name": "メイメイメファ",
+     "winProbability": 0.0192,
+     "winOdds": 42.3,
+     "marketProbability": 0.019186
+    },
+    {
+     "number": 13,
+     "name": "ビスマルク",
+     "winProbability": 0.0145,
+     "winOdds": 55.8,
+     "marketProbability": 0.014544
+    },
+    {
+     "number": 12,
+     "name": "ブライティアブエナ",
+     "winProbability": 0.009,
+     "winOdds": 90.5,
+     "marketProbability": 0.008967
+    },
+    {
+     "number": 7,
+     "name": "タツノマッハ",
+     "winProbability": 0.0021,
+     "winOdds": 390.9,
+     "marketProbability": 0.002076
+    },
+    {
+     "number": 11,
+     "name": "アイドル",
+     "winProbability": 0.0016,
+     "winOdds": 494.2,
+     "marketProbability": 0.001642
+    }
+   ],
+   "oddsUpdatedAt": "01:07:15",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 5,
+     "firstName": "ミルフルール",
+     "secondNumber": 4,
+     "secondName": "マナフラッシュ",
+     "prob": 0.107578,
+     "reason": "本線。5番ミルフルールが勝ち、4番マナフラッシュが2着に来る組み合わせ（1着→2着の推定10.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 5,
+     "firstName": "ミルフルール",
+     "secondNumber": 10,
+     "secondName": "クリノウィリアム",
+     "prob": 0.081945,
+     "reason": "押さえ。5番ミルフルールが勝ち、10番クリノウィリアムが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 5,
+     "firstName": "ミルフルール",
+     "secondNumber": 1,
+     "secondName": "ボディコンシャス",
+     "prob": 0.07266,
+     "reason": "押さえ。5番ミルフルールが勝ち、1番ボディコンシャスが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 5,
+     "firstName": "ミルフルール",
+     "secondNumber": 6,
+     "secondName": "エクセレンアーサー",
+     "prob": 0.068868,
+     "reason": "押さえ。5番ミルフルールが勝ち、6番エクセレンアーサーが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "honsen": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.00835,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-09-船橋-10",
+     "pairs": [
+      {
+       "firstNumber": 9,
+       "firstName": "フークアンビション",
+       "secondNumber": 11,
+       "secondName": "ラジエーション",
+       "prob": 0.05232,
+       "reason": "本線。9番フークアンビションが勝ち、11番ラジエーションが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "ラジエーション",
+       "secondNumber": 9,
+       "secondName": "フークアンビション",
+       "prob": 0.045633,
+       "reason": "押さえ。11番ラジエーションが勝ち、9番フークアンビションが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "フークアンビション",
+       "secondNumber": 5,
+       "secondName": "クニノハッピー",
+       "prob": 0.033473,
+       "reason": "押さえ。9番フークアンビションが勝ち、5番クニノハッピーが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "フークアンビション",
+       "secondNumber": 6,
+       "secondName": "ゴルトリッチ",
+       "prob": 0.031384,
+       "reason": "押さえ。9番フークアンビションが勝ち、6番ゴルトリッチが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "フークアンビション",
+       "secondNumber": 4,
+       "secondName": "クラウンブラヴォー",
+       "prob": 0.030841,
+       "reason": "押さえ。9番フークアンビションが勝ち、4番クラウンブラヴォーが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "01:07:15",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-09-船橋-11",
+     "pairs": [
+      {
+       "firstNumber": 13,
+       "firstName": "ハーフブルー",
+       "secondNumber": 7,
+       "secondName": "ギガース",
+       "prob": 0.03135,
+       "reason": "本線。13番ハーフブルーが勝ち、7番ギガースが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ギガース",
+       "secondNumber": 13,
+       "secondName": "ハーフブルー",
+       "prob": 0.028384,
+       "reason": "押さえ。7番ギガースが勝ち、13番ハーフブルーが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "ハーフブルー",
+       "secondNumber": 12,
+       "secondName": "キングスバリー",
+       "prob": 0.026829,
+       "reason": "押さえ。13番ハーフブルーが勝ち、12番キングスバリーが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "キングスバリー",
+       "secondNumber": 13,
+       "secondName": "ハーフブルー",
+       "prob": 0.022564,
+       "reason": "押さえ。12番キングスバリーが勝ち、13番ハーフブルーが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "ハーフブルー",
+       "secondNumber": 5,
+       "secondName": "コパノパサディナ",
+       "prob": 0.021129,
+       "reason": "押さえ。13番ハーフブルーが勝ち、5番コパノパサディナが2着に来る組み合わせ（1着→2着の推定2.1%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "01:07:15",
+     "oddsSource": "NAR公式"
+    },
+    {
+     "raceId": "nar-2026-12-09-船橋-12",
+     "pairs": [
+      {
+       "firstNumber": 5,
+       "firstName": "ミルフルール",
+       "secondNumber": 4,
+       "secondName": "マナフラッシュ",
+       "prob": 0.107578,
+       "reason": "本線。5番ミルフルールが勝ち、4番マナフラッシュが2着に来る組み合わせ（1着→2着の推定10.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ミルフルール",
+       "secondNumber": 10,
+       "secondName": "クリノウィリアム",
+       "prob": 0.081945,
+       "reason": "押さえ。5番ミルフルールが勝ち、10番クリノウィリアムが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ミルフルール",
+       "secondNumber": 1,
+       "secondName": "ボディコンシャス",
+       "prob": 0.07266,
+       "reason": "押さえ。5番ミルフルールが勝ち、1番ボディコンシャスが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ミルフルール",
+       "secondNumber": 6,
+       "secondName": "エクセレンアーサー",
+       "prob": 0.068868,
+       "reason": "押さえ。5番ミルフルールが勝ち、6番エクセレンアーサーが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "01:07:15",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  },
+  "highPayout": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.005461,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-09-船橋-10",
+     "pairs": [
+      {
+       "firstNumber": 11,
+       "firstName": "ラジエーション",
+       "secondNumber": 9,
+       "secondName": "フークアンビション",
+       "prob": 0.045633,
+       "reason": "押さえ。11番ラジエーションが勝ち、9番フークアンビションが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "フークアンビション",
+       "secondNumber": 5,
+       "secondName": "クニノハッピー",
+       "prob": 0.033473,
+       "reason": "押さえ。9番フークアンビションが勝ち、5番クニノハッピーが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "フークアンビション",
+       "secondNumber": 6,
+       "secondName": "ゴルトリッチ",
+       "prob": 0.031384,
+       "reason": "押さえ。9番フークアンビションが勝ち、6番ゴルトリッチが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "フークアンビション",
+       "secondNumber": 4,
+       "secondName": "クラウンブラヴォー",
+       "prob": 0.030841,
+       "reason": "押さえ。9番フークアンビションが勝ち、4番クラウンブラヴォーが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "フークアンビション",
+       "secondNumber": 2,
+       "secondName": "ビットコイン",
+       "prob": 0.023787,
+       "reason": "1着→2着の推定2.4%（オッズ換算）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "01:07:15",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-09-船橋-11",
+     "pairs": [
+      {
+       "firstNumber": 7,
+       "firstName": "ギガース",
+       "secondNumber": 13,
+       "secondName": "ハーフブルー",
+       "prob": 0.028384,
+       "reason": "押さえ。7番ギガースが勝ち、13番ハーフブルーが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "ハーフブルー",
+       "secondNumber": 12,
+       "secondName": "キングスバリー",
+       "prob": 0.026829,
+       "reason": "押さえ。13番ハーフブルーが勝ち、12番キングスバリーが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "キングスバリー",
+       "secondNumber": 13,
+       "secondName": "ハーフブルー",
+       "prob": 0.022564,
+       "reason": "押さえ。12番キングスバリーが勝ち、13番ハーフブルーが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "ハーフブルー",
+       "secondNumber": 5,
+       "secondName": "コパノパサディナ",
+       "prob": 0.021129,
+       "reason": "押さえ。13番ハーフブルーが勝ち、5番コパノパサディナが2着に来る組み合わせ（1着→2着の推定2.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ギガース",
+       "secondNumber": 12,
+       "secondName": "キングスバリー",
+       "prob": 0.019952,
+       "reason": "1着→2着の推定2.0%（オッズ換算）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "01:07:15",
+     "oddsSource": "NAR公式"
+    },
+    {
+     "raceId": "nar-2026-12-09-船橋-12",
+     "pairs": [
+      {
+       "firstNumber": 5,
+       "firstName": "ミルフルール",
+       "secondNumber": 10,
+       "secondName": "クリノウィリアム",
+       "prob": 0.081945,
+       "reason": "押さえ。5番ミルフルールが勝ち、10番クリノウィリアムが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ミルフルール",
+       "secondNumber": 1,
+       "secondName": "ボディコンシャス",
+       "prob": 0.07266,
+       "reason": "押さえ。5番ミルフルールが勝ち、1番ボディコンシャスが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ミルフルール",
+       "secondNumber": 6,
+       "secondName": "エクセレンアーサー",
+       "prob": 0.068868,
+       "reason": "押さえ。5番ミルフルールが勝ち、6番エクセレンアーサーが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "マナフラッシュ",
+       "secondNumber": 5,
+       "secondName": "ミルフルール",
+       "prob": 0.054813,
+       "reason": "1着→2着の推定5.5%（オッズ換算）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "01:07:15",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  }
+ }
+}
