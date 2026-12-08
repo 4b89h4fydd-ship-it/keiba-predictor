@@ -551,7 +551,54 @@ def _triple_plans(races: list[dict], date: str) -> dict:
     plans = {"honsen": render(raw["honsen"], drop_top=False)}
     if "highPayout" in raw:
         plans["highPayout"] = render(raw["highPayout"], drop_top=True)
+    orig = _triple_original_plan(races, date)
+    if orig:
+        plans["original"] = orig
     return plans
+
+
+def _triple_original_plan(races: list[dict], date: str) -> dict | None:
+    """オリジナル版 (2026-12-08, owner order "トリプル馬単もオリジナルで
+    選んだ買い目だして"): the same allocator (50 yen, at most 100
+    points) on the ORIGINAL's win probabilities -- the netkeiba-all
+    model, no odds -- instead of the market's.  Shown next to the
+    market plans, never instead of them: the original is not yet
+    shown to beat the odds (rewrite/data/original_scorecard).
+    None when any leg has no original block."""
+    path = ROOT / "rewrite" / "data" / "original_researched" / f"{date}.json"
+    try:
+        blocks = (json.loads(path.read_text(encoding="utf-8")).get("races") or {})
+    except (OSError, ValueError):
+        return None
+    leg_probs, by_numbers = [], []
+    for race in races:
+        blk = blocks.get(race["raceId"])
+        cands = {int(c["number"]): c for c in race.get("candidates") or []}
+        if not isinstance(blk, dict):
+            return None
+        probs = {int(h["horseNumber"]): float(h.get("probability") or 0)
+                 for h in blk.get("horses") or []
+                 if isinstance(h, dict) and int(h.get("horseNumber") or 0) in cands}
+        total = sum(probs.values())
+        if len(probs) < 2 or total <= 0:
+            return None
+        leg_probs.append({n: p / total for n, p in probs.items()})
+        by_numbers.append(cands)
+    raw = planmod.build_triple_plans(leg_probs, [{}] * len(leg_probs))["honsen"]
+    legs = []
+    for race, probs, cands, count in zip(races, leg_probs, by_numbers, raw["counts"]):
+        pairs = []
+        for p, a, b in planmod.exacta_pairs(probs)[:count]:
+            pairs.append({
+                "firstNumber": a, "firstName": str(cands[a].get("name") or ""),
+                "secondNumber": b, "secondName": str(cands[b].get("name") or ""),
+                "prob": round(p, 6),
+                "reason": f"オリジナルの推定で1着→2着{_pct(p)}の組み合わせ（オッズは不使用）。",
+            })
+        legs.append({"raceId": race["raceId"], "pairs": pairs})
+    return {"points": raw["points"], "amount": raw["amount"], "unitYen": raw["unitYen"],
+            "hitProbability": round(raw["hitProbability"], 6), "legs": legs,
+            "basis": "original", "method": "netkeiba-all-model-v1"}
 
 
 def _build(
