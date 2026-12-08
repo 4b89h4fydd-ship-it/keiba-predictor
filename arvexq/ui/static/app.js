@@ -2220,6 +2220,14 @@
       var tkChip = el('a', 'bet-chip', '展開');
       tkChip.href = '#/t/' + encodeURIComponent(String(id));
       tags.appendChild(tkChip);
+      /* 全頭診断 tag (owner order 2026-12-08: "説明は全頭診断のタグを
+         作ってそこにいれて"): the original's per-horse reasons live
+         on their own page (#/d/<id>), not under the names. */
+      if (detail.fourPillar && Array.isArray(detail.fourPillar.horses)) {
+        var dgChip = el('a', 'bet-chip', '全頭診断');
+        dgChip.href = '#/d/' + encodeURIComponent(String(id));
+        tags.appendChild(dgChip);
+      }
       app.appendChild(tags);
       var marks = marksByNumber(detail);
       var fpByNo = fourPillarByNumber(detail);
@@ -2251,17 +2259,6 @@
       var cardBox = el('div', 'racecard-box');
       var drawCard = function () {
         cardBox.textContent = '';
-        if (mode === 'original' && detail.fourPillar) {
-          var fpAll = detail.fourPillar;
-          var ctxParts = [];
-          if (fpAll.scenario) ctxParts.push('展開：' + String(fpAll.scenario.pace || '') + '（ハナ' + String(fpAll.scenario.leadCount || 0) + '頭）');
-          if (fpAll.bias) {
-            var fbMap = { front: '前が残る', closer: '差しが届く', neutral: '前後互角' };
-            var ioMap = { inner: '内が伸びる', outer: '外が伸びる', neutral: '内外互角' };
-            ctxParts.push('馬場：' + (fbMap[fpAll.bias.frontBack] || '') + '／' + (ioMap[fpAll.bias.innerOuter] || ''));
-          }
-          if (ctxParts.length) cardBox.appendChild(el('p', 'fp-context', ctxParts.join('　')));
-        }
         var table = el('table', 'racecard');
         var colgroup = document.createElement('colgroup');
         (hasFp ? ['col-number', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob']
@@ -2323,16 +2320,6 @@
           nameTd.appendChild(el('div', 'hsub', sub));
           var dirText = directionLine(horseByNo[row.number], dirToday);
           if (dirText) nameTd.appendChild(el('div', 'hdir', dirText));
-          if (mode === 'original' && fp && Array.isArray(fp.reasons) && fp.reasons.length) {
-            var reasons = el('div', 'fp-reasons');
-            fp.reasons.forEach(function (r) {
-              var head = FP_STEP_LABELS[r.step] || '';
-              if (r.points) head += ' ' + (r.points > 0 ? '+' : '') + Number(r.points).toFixed(1);
-              reasons.appendChild(el('div', 'fp-reason',
-                (head ? head + '：' : '') + String(r.label || '')));
-            });
-            nameTd.appendChild(reasons);
-          }
           tr.appendChild(nameTd);
           var opTd = el('td', 'oddspop');
           opTd.appendChild(el('div', oddsClass(row.winOdds) + ' odds-line', formatOdds(row.winOdds)));
@@ -2383,6 +2370,63 @@
     }).catch(function () { renderMessage('レース情報がありません'); });
   }
 
+  /* 全頭診断 page (#/d/<id>, owner order 2026-12-08): every runner
+     in the original's order — mark, number, name, the original's
+     win probability, odds for reference, and its reasons — with the
+     race context (pace, track bias) on top. */
+  function diagnosisBlock(detail) {
+    var fpAll = detail.fourPillar || {};
+    var list = Array.isArray(fpAll.horses) ? fpAll.horses.slice() : [];
+    if (!list.length) return null;
+    var byNo = {};
+    (detail.horses || []).forEach(function (h) { if (h) byNo[Number(h.horseNumber)] = h; });
+    list = list.filter(function (h) { var x = byNo[Number(h.horseNumber)]; return x && !x.scratched; });
+    list.sort(function (a, b) { return (a.abilityRank || 99) - (b.abilityRank || 99); });
+    var box = el('section', 'diagnosis');
+    var ctx = [];
+    if (fpAll.scenario && fpAll.scenario.pace) ctx.push('展開：' + String(fpAll.scenario.pace) + '（ハナ候補' + String(fpAll.scenario.leadCount || 0) + '頭）');
+    if (fpAll.bias) {
+      var fbMap = { front: '前が残る', closer: '差しが届く', neutral: '前後互角' };
+      var ioMap = { inner: '内が伸びる', outer: '外が伸びる', neutral: '内外互角' };
+      ctx.push('馬場：' + (fbMap[fpAll.bias.frontBack] || '-') + '／' + (ioMap[fpAll.bias.innerOuter] || '-'));
+    }
+    if (ctx.length) box.appendChild(el('p', 'fp-context', ctx.join('　')));
+    list.forEach(function (h) {
+      var no = Number(h.horseNumber);
+      var src = byNo[no] || {};
+      var card = el('div', 'diag-horse');
+      var head = el('div', 'diag-head');
+      head.appendChild(el('span', 'diag-mark', String(h.mark || '')));
+      head.appendChild(el('span', 'diag-no', no + '番'));
+      head.appendChild(el('span', 'diag-name', String(src.name || '')));
+      head.appendChild(el('span', 'diag-prob', '勝率 ' + formatProb(h.probability)));
+      if (src.winOdds) head.appendChild(el('span', 'diag-odds', formatOdds(src.winOdds) + '倍'));
+      card.appendChild(head);
+      (h.reasons || []).forEach(function (r) {
+        var lab = FP_STEP_LABELS[r.step] || '';
+        card.appendChild(el('div', 'fp-reason', (lab ? lab + '：' : '') + String(r.label || '')));
+      });
+      box.appendChild(card);
+    });
+    return box;
+  }
+
+  function renderDiagnosis(id) {
+    var done = function (detail) {
+      betShell('#/r/' + encodeURIComponent(String(id)), '← 出走表',
+        String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '') + '　全頭診断');
+      var dg = diagnosisBlock(detail);
+      if (dg) app.appendChild(dg);
+      else app.appendChild(el('p', 'jushoshiki-none', '全頭診断はまだありません'));
+    };
+    if (raceCache[id]) { done(raceCache[id]); return; }
+    fetchJson(staticRaceUrl(id)).then(function (body) {
+      var detail = (body && body.detail) || {};
+      raceCache[id] = detail;
+      done(detail);
+    }).catch(function () { renderMessage('レース情報がありません'); });
+  }
+
   function render() {
     var hash = String(location.hash || '');
     var seg = hash.replace(/^#\/?/, '').split('/').map(function (s) {
@@ -2395,6 +2439,7 @@
     else if (seg[0] === 'triple') renderTripleList();
     else if (seg[0] === 'b' && seg.length >= 2) renderRaceBets(seg.slice(1).join('/'));
     else if (seg[0] === 't' && seg.length >= 2) renderTenkai(seg.slice(1).join('/'));
+    else if (seg[0] === 'd' && seg.length >= 2) renderDiagnosis(seg.slice(1).join('/'));
     else if (seg[0] === 'r' && seg.length >= 2) renderRace(seg.slice(1).join('/'));
     else renderVenues();
   }
