@@ -43,6 +43,11 @@ runs:
           echo "::warning::NK_PRIVATE_TOKEN is not set: the private netkeiba data is unavailable to this run"
           exit 0
         fi
+        TOKEN=$(printf '%s' "$TOKEN" | tr -d '[:space:]')
+        case "$TOKEN" in
+          github_pat_*|ghp_*) ;;
+          *) echo "::error::NK_PRIVATE_TOKEN does not look like a GitHub token (length ${#TOKEN}); paste the github_pat_... value again" ;;
+        esac
         URL="https://x-access-token:${TOKEN}@github.com/4b89h4fydd-ship-it/arvexq-nk-private.git"
         WS="$GITHUB_WORKSPACE"
         D=/tmp/nk-private
