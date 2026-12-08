@@ -60,7 +60,13 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          sparse-checkout: rewrite/data/nk_forward
+          sparse-checkout: .github/actions
+      - name: Pull the private netkeiba data
+        uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          recent_days: "3"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - id: g
         run: |
           H=$(TZ=Asia/Tokyo date +%-H)
@@ -113,6 +119,12 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
+      - name: Pull the private netkeiba data
+        uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          recent_days: "3"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -271,12 +283,19 @@ jobs:
           json.dump(d, open(p, "w"), ensure_ascii=False, indent=1)
           PY
 
+      - name: Push the private netkeiba data
+        if: ${{ !cancelled() }}
+        uses: ./.github/actions/nk-private
+        with:
+          mode: push
+          paths: "rewrite/data/nk_forward rewrite/data/nk_materials"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - name: Commit collected materials
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add rewrite/data/nk_forward rewrite/data/nk_materials
+          true  # private netkeiba data goes to arvexq-nk-private (nk-private push)
           if git diff --cached --quiet; then
             echo "nothing to commit"
           else

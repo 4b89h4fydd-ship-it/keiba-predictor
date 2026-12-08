@@ -51,6 +51,12 @@ jobs:
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v5
+      - name: Pull the private netkeiba data
+        uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          recent_days: "0"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -106,6 +112,13 @@ jobs:
               --out "rewrite/data/nk_materials/$D-$C.json" || true
           fi
           done
+      - name: Push the private netkeiba data
+        if: ${{ !cancelled() }}
+        uses: ./.github/actions/nk-private
+        with:
+          mode: push
+          paths: "rewrite/data/research/backfill"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - name: Convert and commit the research rows
         if: steps.d.outputs.stop != '1'
         run: |
@@ -118,7 +131,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3 4 5; do
-            git add rewrite/data/research/backfill rewrite/data/research/market_rows.jsonl rewrite/data/research/results
+            git add rewrite/data/research/market_rows.jsonl rewrite/data/research/results
             git diff --cached --quiet && break
             git commit -q -m "data: research backfill $D"
             git push -q origin HEAD:main && break

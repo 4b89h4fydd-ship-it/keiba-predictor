@@ -12,6 +12,12 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
+      - name: Pull the private netkeiba data
+        uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          recent_days: "1"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"

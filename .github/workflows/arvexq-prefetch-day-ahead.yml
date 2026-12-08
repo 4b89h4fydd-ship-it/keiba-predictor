@@ -74,6 +74,12 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+      - name: Pull the private netkeiba data
+        uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          recent_days: "4"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - name: Dispatch tomorrow's prefetch until its listing exists
         env:
           GH_TOKEN: ${{ github.token }}

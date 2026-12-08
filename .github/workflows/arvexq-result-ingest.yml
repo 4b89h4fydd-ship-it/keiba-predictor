@@ -87,6 +87,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Pull the private netkeiba data
+        uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          recent_days: "4"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -283,6 +289,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Pull the private netkeiba data
+        uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          recent_days: "4"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - name: Set up Python
         uses: actions/setup-python@v5
         with:

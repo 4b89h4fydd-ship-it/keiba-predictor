@@ -874,6 +874,16 @@ def attach_stable_comments(model: DayModel, out_dir: Path) -> dict:
     any problem leaves the model untouched.  Returns attach counts.
     """
     report = {"races": 0, "horses": 0}
+    # 2026-12-09 (owner): netkeiba's stable comments are its premium
+    # text and the packs are public (GitHub Pages), so they are no
+    # longer grafted, and any already on a detail are removed.
+    for detail in model.details.values():
+        if isinstance(detail, dict):
+            for h in detail.get("horses") or []:
+                if isinstance(h, dict):
+                    h.pop("stableComment", None)
+    if not os.environ.get("ARVEXQ_PUBLISH_STABLE_COMMENTS"):
+        return report
     if not DATE_RE.match(model.date or ""):
         return report
     try:

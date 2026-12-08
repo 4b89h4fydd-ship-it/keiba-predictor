@@ -52,3 +52,20 @@ research-output/
 .DS_Store
 .vscode/
 .idea/
+
+# netkeiba-derived data: kept in the private repo arvexq-nk-private
+# (owner, 2026-12-09; netkeiba terms Art. 14(1)). Workflows pull/push
+# it with .github/actions/nk-private. Never commit these here.
+/rewrite/data/nk_forward/
+/rewrite/data/nk_materials/
+/rewrite/data/nk_results/
+/rewrite/data/original_materials/
+/rewrite/data/oddsfree_jra/
+/rewrite/data/oddsfree_nar/
+/rewrite/data/oddsfree_settle/
+/rewrite/data/research/equipment/
+/rewrite/data/research/horse_news/
+/rewrite/data/research/nar_comment_probe/
+/rewrite/data/research/training/
+/rewrite/data/research/training_oikiri/
+/rewrite/data/research/backfill/

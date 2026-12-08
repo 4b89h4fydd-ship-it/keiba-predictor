@@ -1,0 +1,25 @@
+name: nk-private-check
+# Manual check that NK_PRIVATE_TOKEN reaches the private netkeiba data.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: .github/actions
+      - name: Pull the private netkeiba data
+        uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          recent_days: "3"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
+      - run: |
+          for d in rewrite/data/nk_forward rewrite/data/nk_materials rewrite/data/oddsfree_nar; do
+            echo "$d: $(find $d -type f 2>/dev/null | wc -l) files"
+          done
+          test -n "$(ls rewrite/data/nk_materials 2>/dev/null)" || { echo "::error::private data not reachable (is NK_PRIVATE_TOKEN set?)"; exit 1; }

@@ -444,7 +444,7 @@ def _reasons(n, pcts, raws, contrib, field_size) -> list[dict]:
         break
     if not out:
         out.append({"step": "ability", "points": 0,
-                    "label": "ネット競馬の材料では目立つ点が少ない"})
+                    "label": "材料では目立つ点が少ない"})
     return out
 
 

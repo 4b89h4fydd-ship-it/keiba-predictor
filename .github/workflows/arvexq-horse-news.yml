@@ -41,10 +41,23 @@ jobs:
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@v5
+      - name: Pull the private netkeiba data
+        uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          recent_days: "4"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: python -m pip install -q beautifulsoup4 requests
+      - name: Push the private netkeiba data
+        if: ${{ !cancelled() }}
+        uses: ./.github/actions/nk-private
+        with:
+          mode: push
+          paths: "rewrite/data/research/horse_news"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - name: Poll comment pages at T-30/T-10 and commit each pass
         env:
           TARGET_DATE: ${{ inputs.date }}
@@ -54,7 +67,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           publish() {
-            git add rewrite/data/research/horse_news
+            true  # private netkeiba data goes to arvexq-nk-private (nk-private push)
             if git diff --cached --quiet; then
               return 0
             fi

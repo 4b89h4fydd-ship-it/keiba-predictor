@@ -1,0 +1,101 @@
+name: nk-private
+description: >
+  netkeiba-derived data lives in the private repository
+  4b89h4fydd-ship-it/arvexq-nk-private (owner, 2026-12-09: the public
+  repository must not publish netkeiba's data — terms Art. 14(1)).
+  mode=pull copies the private directories into the workspace;
+  mode=push copies them back and commits them to the private repo.
+  The paths are .gitignored here, so nothing reaches the public repo.
+inputs:
+  mode:
+    description: pull | push
+    required: true
+  paths:
+    description: space-separated repo-relative paths (default every private path)
+    required: false
+    default: ""
+  recent_days:
+    description: pull only the last N days (and the next 2) of nk_forward (0 = all)
+    required: false
+    default: "0"
+  message:
+    description: commit message for push
+    required: false
+    default: "data: netkeiba materials"
+  token:
+    description: NK_PRIVATE_TOKEN (contents read/write on arvexq-nk-private)
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        MODE: ${{ inputs.mode }}
+        PATHS_IN: ${{ inputs.paths }}
+        RECENT: ${{ inputs.recent_days }}
+        MSG: ${{ inputs.message }}
+        TOKEN: ${{ inputs.token }}
+      run: |
+        set -euo pipefail
+        ALL="rewrite/data/nk_forward rewrite/data/nk_materials rewrite/data/nk_results rewrite/data/original_materials rewrite/data/oddsfree_jra rewrite/data/oddsfree_nar rewrite/data/oddsfree_settle rewrite/data/research/equipment rewrite/data/research/horse_news rewrite/data/research/nar_comment_probe rewrite/data/research/training rewrite/data/research/training_oikiri rewrite/data/research/backfill"
+        PATHS="${PATHS_IN:-$ALL}"
+        if [ -z "$TOKEN" ]; then
+          echo "::warning::NK_PRIVATE_TOKEN is not set: the private netkeiba data is unavailable to this run"
+          exit 0
+        fi
+        URL="https://x-access-token:${TOKEN}@github.com/4b89h4fydd-ship-it/arvexq-nk-private.git"
+        WS="$GITHUB_WORKSPACE"
+        D=/tmp/nk-private
+        # sparse patterns (pull may narrow nk_forward / nk_materials to recent dates)
+        PATS=()
+        for p in $PATHS; do
+          if [ "$MODE" = pull ] && [ "$RECENT" != "0" ] && [ "$p" = rewrite/data/nk_forward ]; then
+            for i in $(seq -2 "$RECENT"); do
+              d=$(TZ=Asia/Tokyo date -d "-$i day" +%F)
+              PATS+=("/$p/$d/")
+            done
+          else
+            PATS+=("/$p/")
+          fi
+        done
+        clone() {
+          rm -rf "$D"
+          if [ -z "$(git ls-remote --heads "$URL" main 2>/dev/null)" ]; then
+            git init -q -b main "$D"; git -C "$D" remote add origin "$URL"; return 0
+          fi
+          git clone -q --filter=blob:none --no-checkout --depth 1 --branch main "$URL" "$D"
+          git -C "$D" sparse-checkout set --no-cone "${PATS[@]}"
+          git -C "$D" checkout -q main
+        }
+        if [ "$MODE" = pull ]; then
+          clone
+          n=0
+          for p in $PATHS; do
+            if [ -e "$D/$p" ]; then
+              mkdir -p "$WS/$(dirname "$p")"
+              cp -a "$D/$p" "$WS/$(dirname "$p")/"
+              n=$((n+1))
+            fi
+          done
+          echo "nk-private: pulled $n path(s)"
+          exit 0
+        fi
+        for attempt in 1 2 3 4 5; do
+          clone
+          for p in $PATHS; do
+            if [ -e "$WS/$p" ]; then
+              mkdir -p "$D/$(dirname "$p")"
+              cp -a "$WS/$p" "$D/$(dirname "$p")/"
+            fi
+          done
+          cd "$D"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -- . >/dev/null 2>&1 || true
+          if git diff --cached --quiet; then echo "nk-private: nothing to push"; exit 0; fi
+          git commit -q -m "$MSG"
+          if git push -q origin HEAD:main; then echo "nk-private: pushed"; exit 0; fi
+          cd "$WS"; sleep $((attempt * 7))
+        done
+        echo "::error::could not push to the private netkeiba repository"
+        exit 1
