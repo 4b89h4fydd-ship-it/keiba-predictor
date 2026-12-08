@@ -41,8 +41,10 @@ jobs:
           NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
         run: |
           H=$(TZ=Asia/Tokyo date +%-H); D=$(TZ=Asia/Tokyo date +%F)
-          if [ "${{ github.event_name }}" != "push" ] && [ "$H" -ge 20 ] && [ "$H" -le 23 ] \
-             && [ ! -f "rewrite/data/research/nar_comment_probe/$D-past.json" ]; then
+          NOW=no
+          case "${{ github.event_name }}" in push|workflow_dispatch) NOW=yes ;; esac
+          if [ "$H" -ge 20 ] && [ "$H" -le 23 ]; then NOW=yes; fi
+          if [ "$NOW" = yes ] && [ ! -f "rewrite/data/research/nar_comment_probe/$D-past.json" ]; then
             python3 scripts/arvexq_nar_comment_probe.py --past
           else
             echo "probe runs on its schedule (21:23 JST, inside the login window)"
