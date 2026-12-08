@@ -64,8 +64,12 @@ runs:
           fi
         done
         clone() {
+          # Outside the workspace: actions/checkout leaves its own token
+          # as an http extraheader in the workspace's git config, which
+          # would override this URL's token (-> "Repository not found").
+          cd /tmp
           rm -rf "$D"
-          if ! HEADS=$(git ls-remote --heads "$URL" main 2>&1); then
+          if ! HEADS=$(git -c http.https://github.com/.extraheader= ls-remote --heads "$URL" main 2>&1); then
             echo "::error::cannot reach the private netkeiba repository with NK_PRIVATE_TOKEN (token lacks access to arvexq-nk-private, or Contents permission): ${HEADS//$TOKEN/***}"
             # a pull carries on without the data (the job decides what
             # that means); a push must not pretend it saved anything
@@ -75,7 +79,7 @@ runs:
           if [ -z "$HEADS" ]; then
             git init -q -b main "$D"; git -C "$D" remote add origin "$URL"; return 0
           fi
-          git clone -q --filter=blob:none --no-checkout --depth 1 --branch main "$URL" "$D"
+          git -c http.https://github.com/.extraheader= clone -q --filter=blob:none --no-checkout --depth 1 --branch main "$URL" "$D"
           git -C "$D" sparse-checkout set --no-cone "${PATS[@]}"
           git -C "$D" checkout -q main
         }
