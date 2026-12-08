@@ -264,7 +264,10 @@ def _saved_session() -> requests.Session | None:
     None when there is no usable saved nkauth cookie."""
     saved = None
     path = os.environ.get(COOKIE_FILE_ENV, "").strip()
-    if path and os.path.exists(path):
+    # The owner's registered cookie wins over the runner cache, so a
+    # re-exported cookie takes effect on the very next run.
+    if path and os.path.exists(path) \
+            and not os.environ.get("NETKEIBA_COOKIES", "").strip():
         try:
             saved = json.load(open(path, encoding="utf-8"))
         except Exception:
@@ -5366,6 +5369,14 @@ def main() -> int:
         log(f"GATE FAIL {failure['race']} {failure['material']}: "
             f"{failure['values']}/{failure['roster']} "
             f"(rate {failure['rate']})")
+    if collector.targets and not any(collector.premium_data_races.values()):
+        # No race returned the premium speed table. With the owner's
+        # browser cookie this almost always means the cookie expired
+        # or was logged out (2026-12-09).
+        log("::error::ネット競馬のプレミアムデータが1レースも取れませんでした。"
+            "Cookieが切れた可能性があります。PCのEdgeでネット競馬にログインし、"
+            "Cookie-Editor → Export → Header String でコピーして、GitHubの"
+            "シークレット NETKEIBA_COOKIES を更新してください。")
     log(f"summary: races={len(collector.targets)} "
         f"collection_failures={len(collector.failures)} "
         f"gate_failures={len(failures)} "
