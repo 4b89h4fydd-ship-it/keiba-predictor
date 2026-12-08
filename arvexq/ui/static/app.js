@@ -879,8 +879,52 @@
         }
         app.appendChild(list);
       });
+      /* 開催場一覧 under the frames (owner order 2026-12-08:
+         "アプリは全レースも出してもらっていい？開催場一覧だして見れる
+         ように"): every venue of the day, by circuit, each opening
+         its full race list. X / note stay scoped. */
+      app.appendChild(el('h2', 'section-title', '開催場一覧'));
+      appendVenueSections(day);
     }).catch(function () {
       renderMessage('本日のレース情報がありません');
+    });
+  }
+
+  /* Every venue of the day, grouped by circuit (中央 first). */
+  function appendVenueSections(day) {
+    var circuits = [];
+    day.races.forEach(function (r) {
+      var c = String(r.circuit || '');
+      if (circuits.indexOf(c) === -1) circuits.push(c);
+    });
+    circuits.sort(function (a, b) {
+      var order = { '中央': 0, '地方': 1 };
+      var oa = order[a] != null ? order[a] : 2;
+      var ob = order[b] != null ? order[b] : 2;
+      return oa - ob;
+    });
+    circuits.forEach(function (circuit) {
+      var cc = circuitClass(circuit);
+      app.appendChild(el('h3', 'section-title' + (cc ? ' ' + cc : ''), circuit));
+      var list = el('ul', 'pick-list venue-list' + (cc ? ' ' + cc : ''));
+      var seen = [];
+      day.races.forEach(function (r) {
+        if (String(r.circuit || '') !== circuit) return;
+        var track = String(r.track || '');
+        if (seen.indexOf(track) !== -1) return;
+        seen.push(track);
+        var n = day.races.filter(function (x) {
+          return String(x.circuit || '') === circuit && String(x.track || '') === track;
+        }).length;
+        var a = el('a');
+        a.href = '#/v/' + encodeURIComponent(circuit) + '/' + encodeURIComponent(track);
+        a.appendChild(el('span', 'pick-main', track));
+        a.appendChild(el('span', 'pick-sub', n + 'レース'));
+        var li = el('li');
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      app.appendChild(list);
     });
   }
 
@@ -2403,8 +2447,8 @@
       if (src.winOdds) head.appendChild(el('span', 'diag-odds', formatOdds(src.winOdds) + '倍'));
       card.appendChild(head);
       (h.reasons || []).forEach(function (r) {
-        var lab = FP_STEP_LABELS[r.step] || '';
-        card.appendChild(el('div', 'fp-reason', (lab ? lab + '：' : '') + String(r.label || '')));
+        var lab = r.step === 'ability' ? '' : (FP_STEP_LABELS[r.step] || '');
+        card.appendChild(el('div', 'fp-reason', '・' + (lab ? lab + '：' : '') + String(r.label || '')));
       });
       box.appendChild(card);
     });
