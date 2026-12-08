@@ -6,17 +6,8 @@ name: arvexq-nar-comment-probe
 # result under rewrite/data/research/nar_comment_probe/.
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/arvexq-nar-comment-probe.yml"
-      - "scripts/arvexq_nar_comment_probe.py"
-  workflow_run:
-    workflows: ["arvexq-netkeiba-collect"]
-    types: [completed]
-    branches: [main]
-  schedule:
-    - cron: "23 12 8 12 *"   # once: 21:23 JST 2026-12-08 (netkeiba login window)
+  # Manual only (2026-12-08): netkeiba refused every login from the
+  # runners since midday; the probe must not add login attempts.
   workflow_dispatch:
 
 permissions:
