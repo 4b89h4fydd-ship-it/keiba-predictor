@@ -442,6 +442,34 @@ def _load_json(path: Path) -> Any:
         return None
 
 
+MAX_TEPPAN = 5
+TEPPAN_DIR = Path(__file__).resolve().parent.parent / "rewrite" / "data" / "teppan"
+
+
+def load_teppan(date: str, base: Path | None = None) -> list[dict] | None:
+    """The day's 鉄板 picks as seisen candidates, or None when the
+    鉄板 file was not produced (then the NAR 厳選 falls back to the
+    short-race rule)."""
+    body = _load_json((base or TEPPAN_DIR) / f"{date}.json")
+    if not isinstance(body, dict) or not isinstance(body.get("picks"), list):
+        return None
+    out = []
+    for p in body["picks"]:
+        try:
+            n = int(p["horseNumber"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        reasons = [str(x) for x in p.get("reasons") or []][:3]
+        out.append({"raceId": str(p.get("raceId")), "category": "鉄板",
+                    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。"
+                              + ("理由：" + "・".join(reasons) + "。" if reasons else ""),
+                    "plan": [{"kind": "単勝", "label": "鉄板", "combos": [[n]]}],
+                    "horseNumber": n, "horseName": p.get("name"),
+                    "morningOdds": p.get("morningOdds"), "reasons": reasons,
+                    "score": float(p.get("score") or 0)})
+    return out
+
+
 def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
                  config_path: Path | None) -> dict:
     # config_path is accepted for caller compatibility; since the
@@ -495,13 +523,23 @@ def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
                    else evaluate_open_race(detail, block))
         if verdict:
             seisen_candidates[circuit].append({"raceId": rid, **verdict})
+    teppan = load_teppan(date)
+    if teppan is not None:
+        # 鉄板 replaces the NAR 厳選 (owner 2026-12-09/10): the morning
+        # favourites the market underrates.  A day with no 鉄板 posts
+        # no NAR 厳選 ("出さない日があるほうが信用される").
+        seisen_candidates["nar"] = [c for c in teppan if c["raceId"] in races]
     for circuit, cands in seisen_candidates.items():
         cands.sort(key=lambda v: -float(v["score"]))
-        for v in cands[:MAX_SEISEN_PER_CIRCUIT]:
+        cap = MAX_TEPPAN if (circuit == "nar" and teppan is not None) else MAX_SEISEN_PER_CIRCUIT
+        for v in cands[:cap]:
             races[v["raceId"]]["categories"].append("seisen")
             races[v["raceId"]]["seisen"] = {
                 "category": v["category"], "reason": v["reason"],
-                "plan": v["plan"]}
+                "plan": v["plan"],
+                **({"horseNumber": v["horseNumber"], "horseName": v.get("horseName"),
+                    "morningOdds": v.get("morningOdds"), "reasons": v.get("reasons") or []}
+                   if v.get("horseNumber") else {})}
             races[v["raceId"]]["inScope"] = True
     return {"date": date, "version": SCOPE_VERSION,
             "races": races}

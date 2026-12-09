@@ -57,3 +57,20 @@ class ShortNarTest(TestCase):
     def test_small_field_and_missing_distance_are_not(self):
         self.assertIsNone(sc.evaluate_short_nar({"distance": 1200}, _short_block([.3, .3, .2, .1, .1])))
         self.assertIsNone(sc.evaluate_short_nar({}, _short_block(self.PS)))
+
+
+class TeppanScopeTest(TestCase):
+    def test_teppan_file_becomes_candidates(self):
+        import json, tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as d:
+            Path(d, "2026-12-10.json").write_text(json.dumps({"picks": [
+                {"raceId": "nar-2026-12-10-船橋-03", "horseNumber": 5, "name": "テスト",
+                 "morningOdds": 2.1, "score": 0.3, "reasons": ["前に行ける（先行力がある）"]}]}),
+                encoding="utf-8")
+            c = sc.load_teppan("2026-12-10", Path(d))
+            self.assertEqual(c[0]["category"], "鉄板")
+            self.assertEqual(c[0]["horseNumber"], 5)
+            self.assertEqual(c[0]["plan"], [{"kind": "単勝", "label": "鉄板", "combos": [[5]]}])
+            self.assertIn("前に行ける", c[0]["reason"])
+            self.assertIsNone(sc.load_teppan("2026-12-11", Path(d)))

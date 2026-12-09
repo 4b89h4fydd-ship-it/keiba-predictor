@@ -113,6 +113,13 @@ jobs:
         env:
           D: ${{ steps.gate.outputs.date }}
         run: python3 scripts/arvexq_owndata_scores.py --date "$D"
+      - name: 鉄板 (morning favourites the market underrates; scope falls back if this fails)
+        if: steps.gate.outputs.run == 'yes'
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          D: ${{ steps.gate.outputs.date }}
+        run: python3 scripts/arvexq_teppan.py --date "$D"
       - name: Generate original, scope and materials
         if: steps.gate.outputs.run == 'yes'
         env:
@@ -141,7 +148,8 @@ jobs:
           dropped = []
           for rid, e in (body.get("races") or {}).items():
               cats = e.get("categories") or []
-              if "seisen" in cats:
+              # 鉄板 rests on the own data, not the netkeiba materials
+              if "seisen" in cats and (e.get("seisen") or {}).get("category") != "鉄板":
                   e["categories"] = [c for c in cats if c != "seisen"]
                   e.pop("seisen", None)
                   e["inScope"] = bool(e["categories"])
@@ -177,7 +185,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rewrite/data/owndata_scores rewrite/data/original_researched rewrite/data/original_scope arvexq/ui/static/api-static/original-scope arvexq/ui/static/api-static/triple-umantan arvexq/ui/static/api-static/race
+          git add rewrite/data/owndata_scores rewrite/data/teppan rewrite/data/original_researched rewrite/data/original_scope arvexq/ui/static/api-static/original-scope arvexq/ui/static/api-static/triple-umantan arvexq/ui/static/api-static/race
           git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
           git commit -q -m "data(original): netkeiba-all original + scope $D"
           for i in 1 2 3 4 5; do
