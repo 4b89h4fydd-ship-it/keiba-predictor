@@ -1,0 +1,22 @@
+name: delete-branches
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 実行するなら「消す」と入力
+        required: true
+permissions:
+  contents: write
+jobs:
+  delete:
+    if: inputs.confirm == '消す'
+    runs-on: ubuntu-24.04
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/branches?per_page=100" --paginate --jq '.[].name' | grep -vx main > b.txt || true
+          echo "branches to delete: $(wc -l < b.txt)"
+          while read -r b; do
+            gh api -X DELETE "repos/${{ github.repository }}/git/refs/heads/$b" >/dev/null && echo "deleted $b" || echo "FAILED $b"
+          done < b.txt
