@@ -460,7 +460,7 @@ def _comment_points(text: str) -> int:
 # Ticket plan (procedure step 7).
 # ------------------------------------------------------------------
 
-def _ticket_plan(ranked: list, odds: dict | None = None, circuit: str = "nar") -> dict:
+def _ticket_plan(ranked: list, odds: dict | None = None) -> dict:
     """ranked: horses sorted by final rank, each with probability.
     odds: {horse number: win odds} at plan time (optional).
 
@@ -481,16 +481,12 @@ def _ticket_plan(ranked: list, odds: dict | None = None, circuit: str = "nar") -
     ana = None
     if odds and len(nos) >= 6:
         ana = next((n for n in nos[1:] if (odds.get(n) or odds.get(str(n)) or 0) >= 10), None)
-    if ana is not None and circuit == "jra":
-        # 2026-12-09 (owner: やろか): JRA 穴 = the 穴 horse's 複勝.
-        # Aug-Nov 620 JRA races: 穴 複勝 hit 21% ROI 103% (106/97 by
-        # half); the 3連複 ◎○穴 was 99% (146/26), the open-race 馬連 72%.
-        legs.append({"kind": "複勝", "label": "穴", "combos": [[ana]], "ana": ana})
-        return {"type": "本線＋穴", "axis": [nos[0]], "partners": [ana],
-                "combos": [c for leg in legs for c in leg["combos"]], "legs": legs,
-                "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝"}
     if ana is not None:
         second = nos[1] if nos[1] != ana else nos[2]
+        # 2026-12-09 (owner: 穴複勝もつけて／中央、地方同じに): the 穴
+        # horse's 複勝 is posted on both circuits (JRA 620 races: hit
+        # 21% ROI 103%; NAR <1400m: hit 28% ROI 80%).
+        legs.append({"kind": "複勝", "label": "穴", "combos": [[ana]], "ana": ana})
         legs.append({"kind": "3連複", "label": "穴", "combos": [sorted([nos[0], second, ana])],
                      "ana": ana})
         # 2026-12-09 (owner: 両方): 穴押さえ = ◎・○ and the next 10x+
@@ -507,7 +503,7 @@ def _ticket_plan(ranked: list, odds: dict | None = None, circuit: str = "nar") -
     return {"type": "本線＋穴" if ana is not None else "複勝",
             "axis": [nos[0]], "partners": partners,
             "combos": [c for leg in legs for c in leg["combos"]], "legs": legs,
-            "note": ("本線は◎の複勝。穴は◎・○と、単勝10倍以上で評価が一番高い馬の3連複1点"
+            "note": ("本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点"
                      + ("。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
                         if len(partners) > 1 else "")
                      if ana is not None else "◎の複勝1点")}
