@@ -134,6 +134,13 @@ def score_race(rid: str, block: dict, detail: dict, seisen: dict | None, source:
     if tp.get("legs"):
         st, bk = _plan_return(tp["legs"], pay)
         row["plan"] = {"type": t, "stake": st, "back": bk}
+        # Per leg (2026-12-09, 本線 / 穴 複勝 / 穴 3連複 / 穴押さえ),
+        # so each bet's return is followed on its own.
+        row["legs"] = {}
+        for leg in tp["legs"]:
+            key = f"{leg.get('label') or ''} {leg.get('kind') or ''}".strip()
+            lst, lbk = _plan_return([leg], pay)
+            row["legs"][key] = {"stake": lst, "back": lbk}
     elif kind and tp.get("combos"):
         st, bk = _plan_return([{"kind": kind, "combos": tp["combos"]}], pay)
         row["plan"] = {"type": t, "stake": st, "back": bk}
@@ -196,9 +203,23 @@ def _agg(rows: list[dict]) -> dict:
         "marketHonmeiWinROI": rnd(sum(r["marketHonmeiWinPay"] for r in mk) / len(mk) / 100) if mk else None,
         "planBets": len(pl),
         "planROI": rnd(sum(x["back"] for x in pl) / max(sum(x["stake"] for x in pl), 1)) if pl else None,
+        "legs": {k: {"bets": len(v), "hitRate": rnd(sum(x["back"] > 0 for x in v) / len(v)),
+                     "roi": rnd(sum(x["back"] for x in v) / max(sum(x["stake"] for x in v), 1))}
+                 for k, v in _by_leg(rows).items()},
         "seisenBets": len(se),
         "seisenROI": rnd(sum(s["back"] for s in se) / max(sum(s["stake"] for s in se), 1)) if se else None,
     }
+
+
+LEG_ORDER = ("本線 複勝", "穴 複勝", "穴 3連複", "穴押さえ 3連複")
+
+
+def _by_leg(rows: list[dict]) -> dict:
+    out: dict = {}
+    for r in rows:
+        for k, v in (r.get("legs") or {}).items():
+            out.setdefault(k, []).append(v)
+    return out
 
 
 def summarize(rows: list[dict]) -> dict:
@@ -242,6 +263,19 @@ def to_markdown(s: dict) -> str:
                 f"{a.get('planBets', 0)}件・{_pct(a.get('planROI'))} | "
                 f"{a['seisenBets']}件・{_pct(a['seisenROI'])} |")
         lines.append("")
+        legs = {k: s[name][k].get("legs") or {} for k in ("nar", "jra")}
+        keys = [k for k in LEG_ORDER if any(k in legs[c] for c in legs)] + sorted(
+            {k for c in legs for k in legs[c]} - set(LEG_ORDER))
+        if keys:
+            lines += ["買い目別（件数・的中率・回収率）", "", "| | " + " | ".join(keys) + " |",
+                      "|---|" + "---|" * len(keys)]
+            for c, label in (("nar", "地方"), ("jra", "中央")):
+                cells = []
+                for k in keys:
+                    v = legs[c].get(k)
+                    cells.append(f"{v['bets']}件・{_pct(v['hitRate'])}・{_pct(v['roi'])}" if v else "")
+                lines.append(f"| {label} | " + " | ".join(cells) + " |")
+            lines.append("")
     lines.append("※ walk-forward の行は、公開前の日付を後から「その日より前のデータだけ」で計算したもの。")
     return "\n".join(lines) + "\n"
 
