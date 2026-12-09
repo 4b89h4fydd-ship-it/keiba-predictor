@@ -658,10 +658,18 @@
      high-payout plan's order.  Returns null when the file
      carries no usable plan, so the caller falls back to the
      per-race "selected" pair grouping. */
+  /* The posted triple plan is the original one (オリジナル×オッズ,
+     2026-12-08); the market-only honsen is the fallback. */
+  function triplePostedPlan(plans) {
+    if (!plans) return null;
+    if (plans.original && Array.isArray(plans.original.legs)) return plans.original;
+    if (plans.honsen && Array.isArray(plans.honsen.legs)) return plans.honsen;
+    return null;
+  }
+
   function triplePlanPairs(race, body) {
     var plans = body && body.plans ? body.plans : null;
-    var honsen = plans && plans.honsen && Array.isArray(plans.honsen.legs)
-      ? plans.honsen : null;
+    var honsen = triplePostedPlan(plans);
     if (!honsen) return null;
     function legOf(plan) {
       if (!plan || !Array.isArray(plan.legs)) return null;
@@ -1536,11 +1544,12 @@
         return points;
       }
       var plans = body && body.plans ? body.plans : null;
-      if (plans && plans.honsen && Array.isArray(plans.honsen.legs)) {
-        /* The main-line plan only (2026-12-05, user order: the
-           high-payout plan is not displayed — see renderWin5Bets). */
-        var unit = Number(plans.honsen.unitYen) || 100;
-        var pts = renderLegs(plans.honsen.legs.map(function (leg) { return leg.pairs || []; }), null);
+      var posted = triplePostedPlan(plans);
+      if (posted) {
+        /* The posted plan only (2026-12-05: the high-payout plan is
+           not displayed; 2026-12-09: the original plan, as posted). */
+        var unit = Number(posted.unitYen) || 100;
+        var pts = renderLegs(posted.legs.map(function (leg) { return leg.pairs || []; }), null);
         box.appendChild(el('p', 'bets-sum', '合計 ' + pts + '点（' + (pts * unit).toLocaleString('ja-JP') + '円）'));
       } else {
         var points = renderLegs(races.map(function (race) {
