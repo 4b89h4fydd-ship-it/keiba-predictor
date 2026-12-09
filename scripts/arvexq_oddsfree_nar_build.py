@@ -201,7 +201,14 @@ def _ha_signals(entry):
 def _pace_pcts(race_entry):
     """positions_groups -> per-horse percentile (rank / group size)."""
     out = {}
-    groups = (race_entry or {}).get('positions_groups') or {}
+    groups = dict((race_entry or {}).get('positions_groups') or {})
+    # Short races (名古屋 920m, 2026-12-09) have no 3rd/4th-corner
+    # forecast on netkeiba, only the start: the nearest phase stands in,
+    # so the race is not withheld for a corner it does not have.
+    if not groups.get('c3'):
+        groups['c3'] = groups.get('c4') or groups.get('start') or []
+    if not groups.get('c4'):
+        groups['c4'] = groups.get('c3') or []
     for phase, key in (('start', 'pace_start_pct'), ('c3', 'pace_c3_pct'),
                        ('c4', 'pace_c4_pct')):
         flat = []
