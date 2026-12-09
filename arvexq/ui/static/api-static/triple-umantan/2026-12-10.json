@@ -727,6 +727,143 @@
     }
    ],
    "basis": "market"
+  },
+  "original": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.012312,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-10-船橋-10",
+     "pairs": [
+      {
+       "firstNumber": 7,
+       "firstName": "アヤサンジョウタロ",
+       "secondNumber": 5,
+       "secondName": "イルカンダ",
+       "prob": 0.047044,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "アヤサンジョウタロ",
+       "secondNumber": 2,
+       "secondName": "レッドエウロス",
+       "prob": 0.041166,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.1%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "アヤサンジョウタロ",
+       "secondNumber": 12,
+       "secondName": "ベラジオエンペラー",
+       "prob": 0.04082,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.1%の組み合わせ。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "イルカンダ",
+       "secondNumber": 7,
+       "secondName": "アヤサンジョウタロ",
+       "prob": 0.038834,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.9%の組み合わせ。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "レッドエウロス",
+       "secondNumber": 7,
+       "secondName": "アヤサンジョウタロ",
+       "prob": 0.031832,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.2%の組み合わせ。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-10-船橋-11",
+     "pairs": [
+      {
+       "firstNumber": 11,
+       "firstName": "ピーチピーチ",
+       "secondNumber": 4,
+       "secondName": "ナーサリーテイル",
+       "prob": 0.047001,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "ナーサリーテイル",
+       "secondNumber": 11,
+       "secondName": "ピーチピーチ",
+       "prob": 0.045048,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.5%の組み合わせ。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "ピーチピーチ",
+       "secondNumber": 9,
+       "secondName": "プリンセスデイジー",
+       "prob": 0.028892,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.9%の組み合わせ。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "ピーチピーチ",
+       "secondNumber": 3,
+       "secondName": "ティーズセラフ",
+       "prob": 0.027097,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "ナーサリーテイル",
+       "secondNumber": 9,
+       "secondName": "プリンセスデイジー",
+       "prob": 0.025631,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.6%の組み合わせ。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-10-船橋-12",
+     "pairs": [
+      {
+       "firstNumber": 13,
+       "firstName": "ネイティヴプライド",
+       "secondNumber": 12,
+       "secondName": "アンパト",
+       "prob": 0.134833,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着13.5%の組み合わせ。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "アンパト",
+       "secondNumber": 13,
+       "secondName": "ネイティヴプライド",
+       "prob": 0.1078,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着10.8%の組み合わせ。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "ネイティヴプライド",
+       "secondNumber": 4,
+       "secondName": "テリオスボス",
+       "prob": 0.05724,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "ネイティヴプライド",
+       "secondNumber": 10,
+       "secondName": "シェナスーパー",
+       "prob": 0.055135,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.5%の組み合わせ。"
+      }
+     ]
+    }
+   ],
+   "basis": "original+market",
+   "method": "arvexq-original-model-v1"
   }
  }
 }
