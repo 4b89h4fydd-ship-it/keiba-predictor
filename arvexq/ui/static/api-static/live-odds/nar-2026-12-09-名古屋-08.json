@@ -1,8 +1,51 @@
 {
- "ok": false,
+ "ok": true,
  "race_id": "nar-2026-12-09-名古屋-08",
- "odds": [],
- "oddsStatus": "unavailable",
- "refreshFailed": true,
- "error": "official odds unavailable"
+ "odds": [
+  {
+   "horse_no": 1,
+   "win_odds": 2.4,
+   "place_odds_min": null,
+   "place_odds_max": null,
+   "popularity": 1,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  },
+  {
+   "horse_no": 5,
+   "win_odds": 2.4,
+   "place_odds_min": 1,
+   "place_odds_max": 1.6,
+   "popularity": 1,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  },
+  {
+   "horse_no": 7,
+   "win_odds": 4.8,
+   "place_odds_min": null,
+   "place_odds_max": null,
+   "popularity": 3,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  },
+  {
+   "horse_no": 9,
+   "win_odds": 4.8,
+   "place_odds_min": 1,
+   "place_odds_max": 1.4,
+   "popularity": 3,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  }
+ ],
+ "oddsSource": "NAR公式",
+ "oddsUpdatedAt": "2026-12-09T01:15:24.698Z",
+ "sourcePublishedAt": "2026-12-09T10:15:00+09:00",
+ "popularitySource": "NAR公式単勝オッズ順位",
+ "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=24&k_raceDate=2026%2F12%2F09&k_raceNo=8"
 }
