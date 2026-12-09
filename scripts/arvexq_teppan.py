@@ -18,7 +18,8 @@ final odds; corrected 2026-12-10 — the first figures included ばんえい):
   favourite >= 2.0x, top 5%      win 37.8%  win ROI 92%  place ROI 80%
                                  (2025: 86%, 2026: 98%; 495 horses)
 The 2.0 floor (owner 2026-12-09) was chosen on the uncorrected figures
-(100% vs 95%); corrected, both return 92%.
+(100% vs 95%); corrected, both return 92%, so the floor is off again
+(owner 2026-12-10: "外すのが自然").
 
     python scripts/arvexq_teppan.py --date 2026-12-10
 writes rewrite/data/teppan/<date>.json
@@ -49,7 +50,7 @@ TRAIN_FROM = "2025-03-01"
 TOP_QUANTILE = 0.95
 LAMBDA = 3.0
 MIN_FIELD = 6
-MIN_ODDS = 2.0
+MIN_ODDS = 1.0  # no floor (owner 2026-12-10: same 92% ROI, win 37.8% -> 56.1%)
 
 BASE_FEATURES = ([k + "_rk" for k in F.RELATIVE] + [k + "_gap" for k in F.RELATIVE]
                  + ["n_runs", "sp_trend", "days_since", "dist_change", "surface_switch",
@@ -239,8 +240,8 @@ def build(date: str) -> dict:
             "threshold": round(threshold, 4), "racesChecked": checked,
             "minOdds": MIN_ODDS,
             "record": {"basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
-                       "horses": 495, "winRate": 0.378, "winROI": 0.92,
-                       "placeROI": 0.80},
+                       "horses": 1550, "winRate": 0.561, "winROI": 0.92,
+                       "placeROI": 0.88},
             "picks": picks}
 
 
