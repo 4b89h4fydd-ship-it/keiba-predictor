@@ -21,7 +21,7 @@
   ]
  },
  "protocol": "walk-forward; train = production training_records(date); serving_drop as production; alternative temperatures fitted on own out-of-sample scores, last 21 scored dates; no completeness gate (as in the comparison); production marks never modified",
- "updated_at": "2026-12-08T04:36:10.880098+00:00",
+ "updated_at": "2026-12-09T01:27:20.963348+00:00",
  "forward": {
   "dates": [
    "2026-11-30",
@@ -29,100 +29,101 @@
    "2026-12-03",
    "2026-12-04",
    "2026-12-05",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
-  "race_days": 6,
-  "races": 215,
+  "race_days": 7,
+  "races": 262,
   "cumulative": {
    "lr_current": {
-    "races": 215,
-    "logloss": 1.7677,
-    "top1_rate": 0.3907,
-    "top3_rate": 0.7302
+    "races": 262,
+    "logloss": 1.7646,
+    "top1_rate": 0.4084,
+    "top3_rate": 0.7519
    },
    "gbm_pct": {
-    "races": 215,
-    "logloss": 1.8742,
-    "top1_rate": 0.3907,
-    "top3_rate": 0.7163
+    "races": 262,
+    "logloss": 1.8589,
+    "top1_rate": 0.3969,
+    "top3_rate": 0.7252
    },
    "gbm_raw": {
-    "races": 215,
-    "logloss": 1.8716,
-    "top1_rate": 0.386,
-    "top3_rate": 0.7349
+    "races": 262,
+    "logloss": 1.8561,
+    "top1_rate": 0.3817,
+    "top3_rate": 0.7481
    },
    "rf_pct": {
-    "races": 215,
-    "logloss": 1.769,
-    "top1_rate": 0.4093,
-    "top3_rate": 0.7349
+    "races": 262,
+    "logloss": 1.7558,
+    "top1_rate": 0.4046,
+    "top3_rate": 0.7519
    },
    "mlp_pct": {
-    "races": 215,
-    "logloss": 2.1099,
-    "top1_rate": 0.2977,
-    "top3_rate": 0.6558
+    "races": 262,
+    "logloss": 2.1168,
+    "top1_rate": 0.2786,
+    "top3_rate": 0.6374
    },
    "lambdarank": {
-    "races": 215,
-    "logloss": 1.8476,
-    "top1_rate": 0.3767,
-    "top3_rate": 0.7535
+    "races": 262,
+    "logloss": 1.8409,
+    "top1_rate": 0.3817,
+    "top3_rate": 0.7595
    },
    "elo": {
-    "races": 215,
-    "logloss": 2.1056,
-    "top1_rate": 0.2558,
-    "top3_rate": 0.5628
+    "races": 262,
+    "logloss": 2.1071,
+    "top1_rate": 0.2595,
+    "top3_rate": 0.5611
    },
    "pace_sim": {
-    "races": 215,
-    "logloss": 2.0667,
-    "top1_rate": 0.2651,
-    "top3_rate": 0.6093
+    "races": 262,
+    "logloss": 2.047,
+    "top1_rate": 0.2901,
+    "top3_rate": 0.6031
    },
    "bench_recent5": {
-    "races": 215,
-    "logloss": 2.1147,
-    "top1_rate": 0.2744,
-    "top3_rate": 0.586
+    "races": 262,
+    "logloss": 2.0933,
+    "top1_rate": 0.2863,
+    "top3_rate": 0.5725
    },
    "pl": {
-    "races": 215,
-    "logloss": 1.759,
-    "top1_rate": 0.386,
-    "top3_rate": 0.7395
+    "races": 262,
+    "logloss": 1.7525,
+    "top1_rate": 0.3931,
+    "top3_rate": 0.7481
    },
    "time_pred": {
-    "races": 215,
-    "logloss": 1.9051,
-    "top1_rate": 0.3628,
-    "top3_rate": 0.7023
+    "races": 262,
+    "logloss": 1.8843,
+    "top1_rate": 0.3779,
+    "top3_rate": 0.7214
    },
    "bayes_lite": {
-    "races": 215,
-    "logloss": 2.1432,
-    "top1_rate": 0.2605,
-    "top3_rate": 0.5256
+    "races": 262,
+    "logloss": 2.1368,
+    "top1_rate": 0.2748,
+    "top3_rate": 0.5458
    },
    "transformer": {
-    "races": 215,
-    "logloss": 1.7759,
-    "top1_rate": 0.386,
-    "top3_rate": 0.7302
+    "races": 262,
+    "logloss": 1.7619,
+    "top1_rate": 0.3931,
+    "top3_rate": 0.7366
    },
    "ensemble_all": {
-    "races": 215,
-    "logloss": 1.7954,
-    "top1_rate": 0.3907,
-    "top3_rate": 0.7395
+    "races": 262,
+    "logloss": 1.7913,
+    "top1_rate": 0.3931,
+    "top3_rate": 0.7481
    },
    "ensemble_top4": {
-    "races": 215,
-    "logloss": 1.747,
-    "top1_rate": 0.3953,
-    "top3_rate": 0.7488
+    "races": 262,
+    "logloss": 1.7391,
+    "top1_rate": 0.4084,
+    "top3_rate": 0.7595
    }
   },
   "by_date": {
@@ -677,12 +678,103 @@
      "top1_rate": 0.3333,
      "top3_rate": 0.6875
     }
+   },
+   "2026-12-08": {
+    "lr_current": {
+     "races": 47,
+     "logloss": 1.7504,
+     "top1_rate": 0.4894,
+     "top3_rate": 0.8511
+    },
+    "gbm_pct": {
+     "races": 47,
+     "logloss": 1.7884,
+     "top1_rate": 0.4255,
+     "top3_rate": 0.766
+    },
+    "gbm_raw": {
+     "races": 47,
+     "logloss": 1.7856,
+     "top1_rate": 0.3617,
+     "top3_rate": 0.8085
+    },
+    "rf_pct": {
+     "races": 47,
+     "logloss": 1.6959,
+     "top1_rate": 0.383,
+     "top3_rate": 0.8298
+    },
+    "mlp_pct": {
+     "races": 47,
+     "logloss": 2.1479,
+     "top1_rate": 0.1915,
+     "top3_rate": 0.5532
+    },
+    "lambdarank": {
+     "races": 47,
+     "logloss": 1.8106,
+     "top1_rate": 0.4043,
+     "top3_rate": 0.7872
+    },
+    "elo": {
+     "races": 47,
+     "logloss": 2.1139,
+     "top1_rate": 0.2766,
+     "top3_rate": 0.5532
+    },
+    "pace_sim": {
+     "races": 47,
+     "logloss": 1.9565,
+     "top1_rate": 0.4043,
+     "top3_rate": 0.5745
+    },
+    "bench_recent5": {
+     "races": 47,
+     "logloss": 1.9954,
+     "top1_rate": 0.3404,
+     "top3_rate": 0.5106
+    },
+    "pl": {
+     "races": 47,
+     "logloss": 1.7227,
+     "top1_rate": 0.4255,
+     "top3_rate": 0.7872
+    },
+    "time_pred": {
+     "races": 47,
+     "logloss": 1.7893,
+     "top1_rate": 0.4468,
+     "top3_rate": 0.8085
+    },
+    "bayes_lite": {
+     "races": 47,
+     "logloss": 2.1077,
+     "top1_rate": 0.3404,
+     "top3_rate": 0.6383
+    },
+    "transformer": {
+     "races": 47,
+     "logloss": 1.6978,
+     "top1_rate": 0.4255,
+     "top3_rate": 0.766
+    },
+    "ensemble_all": {
+     "races": 47,
+     "logloss": 1.7723,
+     "top1_rate": 0.4043,
+     "top3_rate": 0.7872
+    },
+    "ensemble_top4": {
+     "races": 47,
+     "logloss": 1.7027,
+     "top1_rate": 0.4681,
+     "top3_rate": 0.8085
+    }
    }
   }
  },
  "pending_results": [
   "2026-12-06",
-  "2026-12-08",
   "2026-12-09"
  ],
  "skipped_no_materials": [
