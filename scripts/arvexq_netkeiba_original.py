@@ -378,6 +378,83 @@ def _logloss(probs, ys, groups) -> float:
     return tot / max(n, 1)
 
 
+
+# ------------------------------------------------- saved backfill (2026-12-09)
+#: The earlier engine's saved training set: netkeiba pre-race signals plus
+#: the winner for past races (2026-08-01..11-15; JRA 824 races, NAR about
+#: 4,200), in the private repo.  Added to the training rows: walk-forward
+#: on JRA 11/28-12/06 log loss 2.198 -> 2.100 (◎ win 28.1% -> 28.9%), NAR
+#: unchanged.  Its signals are mapped onto this model's features; the ones
+#: it never had (train grade, head-to-head, comments...) stay missing.
+BACKFILL_DIR = DATA / "research" / "backfill"
+_BF_MAP = {"nk_best": "nk_best", "nk_avg5": "nk_avg5", "nk_dist": "nk_dist",
+           "nk_course": "nk_course", "press": "press_all",
+           "pace_start": "pace_start_pct", "pace_c3": "pace_c3_pct",
+           "pace_c4": "pace_c4_pct", "style": "style_ord",
+           "ha_overall": "ha_overall", "ha_sections": "ha_sections",
+           "siblings": "siblings_wr", "sire_course": "sire_course_wr",
+           "trainer_course": "course_trainer", "jockey_course": "course_jockey",
+           "form_dev": "form_dev"}
+_BF_CACHE: list | None = None
+
+
+def _bf_matrix(rec: dict):
+    field = [int(x) for x in rec.get("field") or []]
+    raws = {}
+    for n in field:
+        sig = (rec.get("signals") or {}).get(str(n)) or {}
+        r = {k: None for k in FEATURE_NAMES}
+        for k, src in _BF_MAP.items():
+            v = sig.get(src)
+            r[k] = float(v) if isinstance(v, (int, float)) and not isinstance(v, bool) else None
+        v = sig.get("best_time")  # stored higher-is-better; ours is seconds
+        r["best_time"] = -float(v) if isinstance(v, (int, float)) else None
+        raws[n] = r
+    pcts = {n: {} for n in field}
+    for name in FEATURE_NAMES:
+        vals = {n: raws[n][name] for n in field if raws[n][name] is not None}
+        if name in LOWER_IS_BETTER:
+            vals = {n: -v for n, v in vals.items()}
+        ordered = sorted(set(vals.values()))
+        for n in field:
+            if n in vals:
+                pcts[n][name] = ordered.index(vals[n]) / (len(ordered) - 1) if len(ordered) > 1 else 0.5
+            else:
+                pcts[n][name] = None
+    X = []
+    for n in field:
+        row = []
+        for name in FEATURE_NAMES:
+            p = pcts[n][name]
+            row.extend([0.5 if p is None else p, 1.0 if p is None else 0.0])
+        X.append(row)
+    return np.array(X, dtype=float), field
+
+
+def _backfill_races() -> list:
+    """[(date, X, y)] for every saved backfill race with a winner."""
+    global _BF_CACHE
+    if _BF_CACHE is None:
+        out = []
+        for circ in ("jra", "nar"):
+            for f in sorted((BACKFILL_DIR / circ).glob("*.json")):
+                body = _load_json(f)
+                for rec in body if isinstance(body, list) else []:
+                    if not isinstance(rec, dict) or rec.get("winner") is None:
+                        continue
+                    try:
+                        X, field = _bf_matrix(rec)
+                    except Exception:
+                        continue
+                    w = int(rec["winner"])
+                    if len(field) < 3 or w not in field:
+                        continue
+                    out.append((str(rec.get("date") or ""), X,
+                                np.array([1 if n == w else 0 for n in field])))
+        _BF_CACHE = out
+    return _BF_CACHE
+
+
 def fit(before: str, labels: dict):
     ts = _training_set(before, labels)
     if ts is None:
@@ -393,7 +470,10 @@ def fit(before: str, labels: dict):
     if cut:
         tr, va = d <= cut, d > cut
         if len(np.unique(g[va])) >= 15:
-            m0 = LogisticRegression(C=0.3, max_iter=2000).fit(X[tr], y[tr])
+            bx = [b for b in _backfill_races() if b[0] <= cut]
+            Xt = np.vstack([X[tr]] + [b[1] for b in bx]) if bx else X[tr]
+            yt = np.concatenate([y[tr]] + [b[2] for b in bx]) if bx else y[tr]
+            m0 = LogisticRegression(C=0.3, max_iter=3000).fit(Xt, yt)
             s = m0.decision_function(X[va])
             best = None
             for t in np.arange(0.5, 2.51, 0.05):
@@ -401,8 +481,11 @@ def fit(before: str, labels: dict):
                 if best is None or ll < best[0]:
                     best = (ll, float(t))
             T = best[1]
-    model = LogisticRegression(C=0.3, max_iter=2000).fit(X, y)
-    return {"model": model, "T": T, "races": int(len(np.unique(g))),
+    bx = [b for b in _backfill_races() if b[0] < before]
+    Xa = np.vstack([X] + [b[1] for b in bx]) if bx else X
+    ya = np.concatenate([y] + [b[2] for b in bx]) if bx else y
+    model = LogisticRegression(C=0.3, max_iter=3000).fit(Xa, ya)
+    return {"model": model, "T": T, "races": int(len(np.unique(g))) + len(bx),
             "through": max(ud)}
 
 
