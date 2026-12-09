@@ -461,35 +461,31 @@ def _comment_points(text: str) -> int:
 # ------------------------------------------------------------------
 
 def _ticket_plan(ranked: list) -> dict:
-    """ranked: horses sorted by final rank, each with probability."""
+    """ranked: horses sorted by final rank, each with probability.
+
+    Refit 2026-12-09 on the settled payouts of 508 races (11/19-12/08,
+    walk-forward original probabilities, NAR blended): when the ◎ is
+    a clear favourite (win probability >= 32%) every exotic bet lost
+    money (the crowd backs it as well) and the ◎'s place bet lost the
+    least; when the race is open (◎ < 32%) the 馬連 ◎ to the 2nd-5th
+    returned 110% / 146% in the two halves for NAR.  The old shape
+    (3連複 flows / boxes, 馬連・ワイド 1点) returned 62% on NAR.
+    JRA was too few races to tell (current 92%, this 91%); the same
+    rule is used, at a third of the cost.
+    """
     if len(ranked) < 3:
         return {"type": "見送り", "axis": [], "partners": [],
                 "combos": [], "note": "頭数が少なく買い目を作らない"}
     p = [h["probability"] for h in ranked]
     nos = [h["horseNumber"] for h in ranked]
-    if p[0] >= 0.32 and (p[0] - p[1]) >= 0.08 and p[1] < 0.22:
-        partners = nos[1:7]
-        combos = [[nos[0], a, b] for i, a in enumerate(partners)
-                  for b in partners[i + 1:]]
-        return {"type": "3連複流し", "axis": [nos[0]],
-                "partners": partners, "combos": combos,
-                "note": "軸が堅く相手が混戦のため軸から6頭流し"}
-    if p[0] >= 0.24 and p[1] >= 0.18 and (p[1] - p[2]) >= 0.07:
-        kind = "馬連" if p[1] >= 0.22 else "ワイド"
-        return {"type": kind, "axis": nos[:2], "partners": [],
-                "combos": [nos[:2]],
-                "note": "上位2頭が抜けている"}
-    if p[0] < 0.15:
-        return {"type": "見送り", "axis": [], "partners": [],
-                "combos": [], "note": "混戦で見送り"}
-    box = nos[:5]
-    # every 3-horse set of the box once (2026-12-08 fix: the old
-    # filter compared horse NUMBERS, not positions, and produced
-    # sets with a repeated horse such as [3, 1, 3])
-    combos = [[box[i], box[j], box[k]] for i in range(len(box))
-              for j in range(i + 1, len(box)) for k in range(j + 1, len(box))]
-    return {"type": "3連複ボックス", "axis": [], "partners": box,
-            "combos": combos, "note": "混戦のため上位5頭ボックス"}
+    if p[0] >= 0.32 or len(ranked) < 5:
+        return {"type": "複勝", "axis": [nos[0]], "partners": [],
+                "combos": [[nos[0]]],
+                "note": "◎が抜けていて配当がつきにくいので複勝1点"}
+    partners = nos[1:5]
+    return {"type": "馬連流し", "axis": [nos[0]], "partners": partners,
+            "combos": [[nos[0], x] for x in partners],
+            "note": "混戦なので◎から馬連で2〜5番手へ流す（4点）"}
 
 
 # ------------------------------------------------------------------

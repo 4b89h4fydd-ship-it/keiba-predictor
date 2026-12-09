@@ -1332,6 +1332,10 @@
       comboText = '軸 ' + plan.axis.join('') + ' → 相手 ' + plan.partners.join('・') + '（' + (plan.combos || []).length + '点）';
     } else if ((plan.type === '馬連' || plan.type === 'ワイド') && plan.axis) {
       comboText = plan.axis.join(' - ') + '（1点）';
+    } else if (plan.type === '馬連流し' && plan.axis && plan.partners) {
+      comboText = '軸 ' + plan.axis.join('') + ' → 相手 ' + plan.partners.join('・') + '（' + (plan.combos || []).length + '点）';
+    } else if (plan.type === '複勝' && plan.axis) {
+      comboText = plan.axis.join('') + '（1点）';
     } else if (plan.type === '3連複ボックス' && plan.partners) {
       comboText = plan.partners.join('・') + '（' + (plan.combos || []).length + '点）';
     }

@@ -175,29 +175,32 @@ class FineAdjustmentTest(TestCase):
 
 
 class TicketPlanTest(TestCase):
-    def test_firm_axis_wheels_to_six(self):
+    """The 2026-12-09 refit: a clear ◎ (>= 32%) -> 複勝 1点; an open
+    race -> 馬連 ◎ to the 2nd-5th (4点)."""
+
+    @staticmethod
+    def _ranked(ps):
+        return [{"horseNumber": i + 1, "probability": p} for i, p in enumerate(ps)]
+
+    def test_firm_axis_is_a_place_bet(self):
         horses = [_horse(1, _strong_runs())] + [
             _horse(i, _weak_runs()) for i in range(2, 9)]
         block = fp.evaluate_detail(_detail(horses),
                                    fp.build_aggregates([]))
         plan = block["ticketPlan"]
-        self.assertEqual(plan["type"], "3連複流し")
+        self.assertEqual(plan["type"], "複勝")
+        self.assertEqual(plan["combos"], [[1]])
+
+    def test_open_race_wheels_umaren_to_four(self):
+        plan = fp._ticket_plan(self._ranked([.25, .2, .15, .12, .1, .08, .06, .04]))
+        self.assertEqual(plan["type"], "馬連流し")
         self.assertEqual(plan["axis"], [1])
-        self.assertEqual(len(plan["partners"]), 6)
-        self.assertEqual(len(plan["combos"]), 15)
+        self.assertEqual(plan["combos"], [[1, 2], [1, 3], [1, 4], [1, 5]])
 
-    def test_two_standouts_make_umaren(self):
-        horses = [_horse(1, _strong_runs()), _horse(2, _strong_runs())] + [
-            _horse(i, _weak_runs()) for i in range(3, 9)]
-        block = fp.evaluate_detail(_detail(horses),
-                                   fp.build_aggregates([]))
-        self.assertEqual(block["ticketPlan"]["type"], "馬連")
-
-    def test_dead_even_field_is_a_pass(self):
-        horses = [_horse(i, _strong_runs()) for i in range(1, 9)]
-        block = fp.evaluate_detail(_detail(horses),
-                                   fp.build_aggregates([]))
-        self.assertEqual(block["ticketPlan"]["type"], "見送り")
+    def test_threshold_and_small_fields(self):
+        self.assertEqual(fp._ticket_plan(self._ranked([.32, .2, .2, .15, .13]))["type"], "複勝")
+        self.assertEqual(fp._ticket_plan(self._ranked([.3, .3, .2, .2]))["type"], "複勝")
+        self.assertEqual(fp._ticket_plan(self._ranked([.5, .5]))["type"], "見送り")
 
 
 def _archive_race(track, winner_no):
