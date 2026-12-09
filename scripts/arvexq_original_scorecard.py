@@ -131,7 +131,10 @@ def score_race(rid: str, block: dict, detail: dict, seisen: dict | None, source:
     t = str(tp.get("type") or "")
     kind = ("3連複" if "3連複" in t else "馬連" if t.startswith("馬連") else
             t if t in ("ワイド", "複勝", "単勝") else None)
-    if kind and tp.get("combos"):
+    if tp.get("legs"):
+        st, bk = _plan_return(tp["legs"], pay)
+        row["plan"] = {"type": t, "stake": st, "back": bk}
+    elif kind and tp.get("combos"):
         st, bk = _plan_return([{"kind": kind, "combos": tp["combos"]}], pay)
         row["plan"] = {"type": t, "stake": st, "back": bk}
     if seisen:

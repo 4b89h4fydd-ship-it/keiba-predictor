@@ -460,33 +460,36 @@ def _comment_points(text: str) -> int:
 # Ticket plan (procedure step 7).
 # ------------------------------------------------------------------
 
-def _ticket_plan(ranked: list) -> dict:
+def _ticket_plan(ranked: list, odds: dict | None = None) -> dict:
     """ranked: horses sorted by final rank, each with probability.
+    odds: {horse number: win odds} at plan time (optional).
 
-    Refit 2026-12-09 on the settled payouts of 508 races (11/19-12/08,
-    walk-forward original probabilities, NAR blended): when the ◎ is
-    a clear favourite (win probability >= 32%) every exotic bet lost
-    money (the crowd backs it as well) and the ◎'s place bet lost the
-    least; when the race is open (◎ < 32%) the 馬連 ◎ to the 2nd-5th
-    returned 110% / 146% in the two halves for NAR.  The old shape
-    (3連複 flows / boxes, 馬連・ワイド 1点) returned 62% on NAR.
-    JRA was too few races to tell (current 92%, this 91%); the same
-    rule is used, at a third of the cost.
+    2026-12-09 (owner: 1と2 — よく当たる本線＋たまに大きい穴; 3連単は買う人に任せる).
+    Checked on the settled payouts of Aug-Nov (NAR 3,028 / JRA 622 races,
+    walk-forward original probabilities, two halves):
+      本線 複勝 ◎ 1点      NAR hit 70-71% ROI 87%;  JRA hit 50% ROI 77%
+      穴   3連複 ◎・○・穴 1点  NAR hit 7-8% ROI 89% / 103%
+    where 穴 is the original's highest-ranked horse (after ◎) at 10x or
+    more in the win odds, and ○ is the best other horse.  Odds are used
+    only to name the 穴 — the marks stay odds-free.
     """
     if len(ranked) < 3:
         return {"type": "見送り", "axis": [], "partners": [],
-                "combos": [], "note": "頭数が少なく買い目を作らない"}
-    p = [h["probability"] for h in ranked]
-    nos = [h["horseNumber"] for h in ranked]
-    if p[0] >= 0.32 or len(ranked) < 5:
-        return {"type": "複勝", "axis": [nos[0]], "partners": [],
-                "combos": [[nos[0]]],
-                "note": "◎が抜けていて配当がつきにくいので複勝1点"}
-    partners = nos[1:5]
-    return {"type": "馬連流し", "axis": [nos[0]], "partners": partners,
-            "combos": [[nos[0], x] for x in partners],
-            "note": "混戦なので◎から馬連で2〜5番手へ流す（4点）"}
-
+                "combos": [], "legs": [], "note": "頭数が少なく買い目を作らない"}
+    nos = [int(h["horseNumber"]) for h in ranked]
+    legs = [{"kind": "複勝", "label": "本線", "combos": [[nos[0]]]}]
+    ana = None
+    if odds and len(nos) >= 6:
+        ana = next((n for n in nos[1:] if (odds.get(n) or odds.get(str(n)) or 0) >= 10), None)
+    if ana is not None:
+        second = nos[1] if nos[1] != ana else nos[2]
+        legs.append({"kind": "3連複", "label": "穴", "combos": [sorted([nos[0], second, ana])],
+                     "ana": ana})
+    return {"type": "本線＋穴" if ana is not None else "複勝",
+            "axis": [nos[0]], "partners": [ana] if ana is not None else [],
+            "combos": [c for leg in legs for c in leg["combos"]], "legs": legs,
+            "note": ("本線は◎の複勝。穴は◎・○と、単勝10倍以上で評価が一番高い馬の3連複1点"
+                     if ana is not None else "◎の複勝1点")}
 
 # ------------------------------------------------------------------
 # Evaluation (the owner's procedure, steps 2-7).

@@ -257,9 +257,10 @@ def evaluate_open_race(detail: dict, block: dict | None) -> dict | None:
     top = int(hs[0]["horseNumber"])
     partners = [int(h["horseNumber"]) for h in hs[1:5]]
     return {"category": "混戦",
-            "reason": (f"◎{top}番の勝率{p0:.0%}の混戦。過去の払戻で、この形は"
-                       f"◎から馬連で2〜5番手へ流すのが一番プラスでした。"),
-            "plan": [{"kind": "馬連", "combos": [[top, x] for x in partners]}],
+            "reason": f"◎{top}番の勝率{p0:.0%}の混戦レース。",
+            "plan": ([{"kind": l["kind"], "combos": l["combos"]}
+                      for l in (block.get("ticketPlan") or {}).get("legs") or []]
+                     or [{"kind": "馬連", "combos": [[top, x] for x in partners]}]),
             "score": p0}
 
 

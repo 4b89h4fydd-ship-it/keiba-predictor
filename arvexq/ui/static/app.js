@@ -1328,7 +1328,15 @@
     planBox.appendChild(el('div', 'fp-plan-title',
       (label ? label + 'の買い目：' : '買い目：') + String(plan.type || '')));
     var comboText = '';
-    if (plan.type === '3連複流し' && plan.axis && plan.partners) {
+    if (plan.legs && plan.legs.length) {
+      /* 2026-12-09: 本線（◎の複勝）＋穴（3連複1点） */
+      plan.legs.forEach(function (leg) {
+        var line = (leg.label ? '【' + leg.label + '】' : '') + leg.kind + ' ' +
+          (leg.combos || []).map(function (c) { return c.join('-'); }).join('、') +
+          '（' + (leg.combos || []).length + '点）';
+        planBox.appendChild(el('div', 'fp-plan-body', line));
+      });
+    } else if (plan.type === '3連複流し' && plan.axis && plan.partners) {
       comboText = '軸 ' + plan.axis.join('') + ' → 相手 ' + plan.partners.join('・') + '（' + (plan.combos || []).length + '点）';
     } else if ((plan.type === '馬連' || plan.type === 'ワイド') && plan.axis) {
       comboText = plan.axis.join(' - ') + '（1点）';
