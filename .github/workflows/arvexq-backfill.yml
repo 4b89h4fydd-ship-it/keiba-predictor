@@ -10,6 +10,13 @@ name: arvexq-backfill
 # set and the published product are untouched.
 
 on:
+  # Owner 2026-12-09 ("1日2回"): JRA only, two dates per slot, one lane at a
+  # time (never parallel), outside the nightly collection.
+  schedule:
+    - cron: "7 18 * * *"    # 03:07 JST
+    - cron: "37 19 * * *"   # 04:37 JST
+    - cron: "7 4 * * *"     # 13:07 JST
+    - cron: "37 5 * * *"    # 14:37 JST
   workflow_dispatch:
     inputs:
       date:
@@ -19,7 +26,7 @@ on:
       chain:
         description: "Dispatch the previous date when done"
         required: false
-        default: "true"
+        default: "false"
         type: string
       lane:
         description: "Parallel lane name (each lane chains on its own)"
@@ -38,12 +45,14 @@ permissions:
 # One run per lane at a time (2026-12-02: two lanes, user order
 # "昨日あつめたんじゃないん？" — lane a walks down from November, lane b
 # from mid-September, so the corpus reaches FLOOR in about half the time).
+# Shares the nightly collection's group (2026-12-09): never two netkeiba
+# sessions on the owner's cookie at the same time.
 concurrency:
-  group: arvexq-backfill-${{ inputs.lane || 'a' }}
+  group: arvexq-netkeiba-collect
   cancel-in-progress: false
 
 env:
-  FLOOR: "2026-08-01"
+  FLOOR: "2025-01-01"
 
 jobs:
   backfill:
@@ -51,31 +60,39 @@ jobs:
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v5
-      - name: Pull the private netkeiba data
+      - name: Pull the backfill done so far
         uses: ./.github/actions/nk-private
         with:
           mode: pull
-          recent_days: "0"
+          paths: "rewrite/data/research/backfill"
           token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Install dependencies
-        run: python -m pip install -q requests beautifulsoup4
+        run: python -m pip install -q requests beautifulsoup4 numpy pandas
       - name: Pick the date
         id: d
         run: |
           D="${{ inputs.date }}"
           if [ -z "$D" ]; then
-            FIRST=$(ls rewrite/data/research/backfill/nar 2>/dev/null | sed 's/\.json$//' | sort | head -1)
-            [ -n "$FIRST" ] || FIRST=2026-11-17
-            D=$(date -d "$FIRST -1 day" +%F)
+            # the JRA race day before the earliest one already backfilled
+            D=$(python3 - <<'PY'
+          import os, sys
+          sys.path.insert(0, "scripts")
+          import arvexq_owndata_features as F
+          done = sorted(f[:-5] for f in os.listdir("rewrite/data/research/backfill/jra")) if os.path.isdir("rewrite/data/research/backfill/jra") else []
+          first = done[0] if done else "2026-08-01"
+          days = sorted({r["date"] for r in F.load_races() if r["circuit"] == "jra" and r["date"] < first})
+          print(days[-1] if days else "")
+          PY
+          )
           fi
           echo "date=$D" >> "$GITHUB_OUTPUT"
           echo "backfill date: $D"
           LANE_FLOOR="${{ inputs.floor }}"; LANE_FLOOR="${LANE_FLOOR:-$FLOOR}"
-          if [[ "$D" < "$LANE_FLOOR" ]]; then echo "stop=1" >> "$GITHUB_OUTPUT"; fi
-          if [ -f "rewrite/data/research/backfill/nar/$D.json" ] && [ -n "${{ inputs.date }}" ]; then echo "stop=1" >> "$GITHUB_OUTPUT"; echo "already backfilled by another lane: stopping this chain"; fi
+          if [ -z "$D" ] || [[ "$D" < "$LANE_FLOOR" ]]; then echo "stop=1" >> "$GITHUB_OUTPUT"; fi
+          if [ -f "rewrite/data/research/backfill/jra/$D.json" ] && [ -n "${{ inputs.date }}" ]; then echo "stop=1" >> "$GITHUB_OUTPUT"; echo "already backfilled: stopping this chain"; fi
       - name: Restore the horse cache
         if: steps.d.outputs.stop != '1'
         uses: actions/cache@v4
@@ -86,20 +103,20 @@ jobs:
       - name: Collect materials and results
         if: steps.d.outputs.stop != '1'
         env:
-          NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
-          NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
+          # the owner's browser cookie only: runner logins get 403
+          NETKEIBA_COOKIES: ${{ secrets.NETKEIBA_COOKIES }}
           PYTHONUNBUFFERED: "1"
         run: |
           D="${{ steps.d.outputs.date }}"
           python scripts/netkeiba_direct_collect.py --date "$D" \
-            --out-root rewrite/data/nk_forward --circuits jra,nar \
-            --delay-sec 0.3 --no-gate || echo "collect exited $? (kept what was collected)"
+            --out-root rewrite/data/nk_forward --circuits jra \
+            --delay-sec 0.7 --workers 2 --no-gate || echo "collect exited $? (kept what was collected)"
           python scripts/netkeiba_direct_results.py --date "$D" \
-            --out-root rewrite/data/nk_results --circuits jra,nar || echo "results exited $?"
+            --out-root rewrite/data/nk_results --circuits jra || echo "results exited $?"
           # the record builders read the extra signals (best time, pedigree,
           # style, course persons) from the date's nk materials
           DAY="rewrite/data/nk_forward/$D"
-          for C in jra nar; do
+          for C in jra; do
           if [ -d "$DAY/$C" ]; then
             BOX="$DAY/$C"
             python scripts/arvexq_nk_materials_build.py --date "$D" --circuit "$C" \
@@ -112,13 +129,6 @@ jobs:
               --out "rewrite/data/nk_materials/$D-$C.json" || true
           fi
           done
-      - name: Push the private netkeiba data
-        if: ${{ !cancelled() }}
-        uses: ./.github/actions/nk-private
-        with:
-          mode: push
-          paths: "rewrite/data/research/backfill"
-          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - name: Convert and commit the research rows
         if: steps.d.outputs.stop != '1'
         run: |
@@ -126,8 +136,8 @@ jobs:
           python scripts/arvexq_backfill_build.py --date "$D"
           python scripts/arvexq_results_archive.py --date "$D" || true
           # an empty day (no races) still marks the date as done
-          mkdir -p rewrite/data/research/backfill/nar
-          [ -f "rewrite/data/research/backfill/nar/$D.json" ] || echo "[]" > "rewrite/data/research/backfill/nar/$D.json"
+          mkdir -p rewrite/data/research/backfill/jra
+          [ -f "rewrite/data/research/backfill/jra/$D.json" ] || echo "[]" > "rewrite/data/research/backfill/jra/$D.json"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3 4 5; do
@@ -138,13 +148,23 @@ jobs:
             git reset -q --soft HEAD~1
             git fetch -q origin main && git reset -q --hard origin/main
             python scripts/arvexq_backfill_build.py --date "$D"
-            [ -f "rewrite/data/research/backfill/nar/$D.json" ] || echo "[]" > "rewrite/data/research/backfill/nar/$D.json"
+            [ -f "rewrite/data/research/backfill/jra/$D.json" ] || echo "[]" > "rewrite/data/research/backfill/jra/$D.json"
             sleep $((attempt * 5))
           done
+      - name: Push the private netkeiba data
+        if: steps.d.outputs.stop != '1' && !cancelled()
+        uses: ./.github/actions/nk-private
+        with:
+          mode: push
+          paths: "rewrite/data/research/backfill rewrite/data/nk_forward/${{ steps.d.outputs.date }} rewrite/data/nk_results rewrite/data/nk_materials"
+          message: "backfill: JRA ${{ steps.d.outputs.date }}"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - name: Continue with the previous date
-        if: steps.d.outputs.stop != '1' && (inputs.chain || 'true') == 'true'
+        if: steps.d.outputs.stop != '1' && (github.event_name == 'schedule' || inputs.chain == 'true')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          PREV=$(date -d "${{ steps.d.outputs.date }} -1 day" +%F)
-          gh workflow run arvexq-backfill.yml --ref main -f date="$PREV" -f chain=true -f lane="${{ inputs.lane || 'a' }}" -f floor="${{ inputs.floor }}"
+          # a scheduled slot does one more date and stops (chain=false);
+          # a manual chain=true run keeps walking down one date at a time
+          NEXT_CHAIN=false; [ "${{ inputs.chain }}" = "true" ] && NEXT_CHAIN=true
+          gh workflow run arvexq-backfill.yml --ref main -f chain="$NEXT_CHAIN" -f lane=a -f floor="${{ inputs.floor }}"
