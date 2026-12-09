@@ -1,0 +1,100 @@
+name: nk-backfill-jra
+# Owner 2026-12-09 (おすすめ = 2 JRA race days a night): collect netkeiba's
+# pre-race materials for PAST JRA race days, newest first, so the JRA
+# original can learn from far more than the 8 days collected live.
+# A probe showed netkeiba still serves every pre-race material back to
+# 2024-12. Uses the owner's cookie only (never a password login), runs
+# after the nightly collection, and stores everything in the private
+# repo (arvexq-nk-private) — never here.
+on:
+  schedule:
+    - cron: "37 18 * * *"   # 03:37 JST
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: "JRA dates to collect (comma-separated); blank = the next 2 not yet done"
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: arvexq-netkeiba-collect
+  cancel-in-progress: false
+jobs:
+  backfill:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q requests beautifulsoup4
+      - name: Pull the backfill progress
+        uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          paths: "rewrite/data/nk_backfill"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
+      - name: Pick the dates
+        id: pick
+        env:
+          IN_DATES: ${{ inputs.dates }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, sys
+          sys.path.insert(0, "scripts")
+          import arvexq_owndata_features as F
+          done_p = "rewrite/data/nk_backfill/jra-done.json"
+          try:
+              done = set(json.load(open(done_p)).get("dates", []))
+          except Exception:
+              done = set()
+          if os.environ.get("IN_DATES", "").strip():
+              todo = [d.strip() for d in os.environ["IN_DATES"].split(",") if d.strip()]
+          else:
+              days = sorted({r["date"] for r in F.load_races() if r["circuit"] == "jra"}, reverse=True)
+              # the live collection covers 2026-11-21 onward
+              todo = [d for d in days if d < "2026-11-21" and d not in done][:2]
+          print("dates=" + ",".join(todo))
+          print("paths=" + " ".join([f"rewrite/data/nk_forward/{d}" for d in todo] + ["rewrite/data/nk_backfill"]))
+          PY
+      - name: Collect (cookie only, gentle)
+        id: collect
+        if: steps.pick.outputs.dates != ''
+        env:
+          NETKEIBA_COOKIES: ${{ secrets.NETKEIBA_COOKIES }}
+          DATES: ${{ steps.pick.outputs.dates }}
+        run: |
+          mkdir -p rewrite/data/nk_backfill
+          ok=""
+          for D in ${DATES//,/ }; do
+            echo "== $D"
+            python scripts/netkeiba_direct_collect.py --date "$D" \
+              --out-root rewrite/data/nk_forward --circuits jra \
+              --materials speed,newspaper,pace,judgements,comments,analysis,course \
+              --delay-sec 1.0 --workers 1 --no-gate --no-horse-cache > "/tmp/bf-$D.log" 2>&1 || true
+            grep -E "login:|summary:|TARGET SCAN END" "/tmp/bf-$D.log" || true
+            n=$(grep -c "PREMIUM_DATA_ACCESS_OK" "/tmp/bf-$D.log" || true)
+            echo "$D premium races: $n"
+            if [ "${n:-0}" -ge 1 ]; then ok="$ok $D"; else
+              echo "::warning::$D: no premium data (cookie expired, or no JRA races that day) — left for a later night"
+              if ! grep -q "reusing the saved session" "/tmp/bf-$D.log"; then echo "::error::the cookie was not used; stopping"; break; fi
+            fi
+          done
+          python3 - "$ok" <<'PY'
+          import json, sys
+          p = "rewrite/data/nk_backfill/jra-done.json"
+          try: d = json.load(open(p))
+          except Exception: d = {"dates": []}
+          d["dates"] = sorted(set(d["dates"]) | set(sys.argv[1].split()), reverse=True)
+          json.dump(d, open(p, "w"), indent=1)
+          print("done dates:", len(d["dates"]))
+          PY
+      - name: Push to the private repo
+        if: steps.pick.outputs.dates != ''
+        uses: ./.github/actions/nk-private
+        with:
+          mode: push
+          paths: ${{ steps.pick.outputs.paths }}
+          message: "backfill: JRA ${{ steps.pick.outputs.dates }}"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}

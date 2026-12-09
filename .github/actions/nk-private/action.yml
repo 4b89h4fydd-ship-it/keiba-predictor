@@ -37,7 +37,7 @@ runs:
         TOKEN: ${{ inputs.token }}
       run: |
         set -euo pipefail
-        ALL="rewrite/data/nk_forward rewrite/data/nk_materials rewrite/data/nk_results rewrite/data/original_materials rewrite/data/oddsfree_jra rewrite/data/oddsfree_nar rewrite/data/oddsfree_settle rewrite/data/research/equipment rewrite/data/research/horse_news rewrite/data/research/nar_comment_probe rewrite/data/research/training rewrite/data/research/training_oikiri rewrite/data/research/backfill"
+        ALL="rewrite/data/nk_forward rewrite/data/nk_materials rewrite/data/nk_results rewrite/data/original_materials rewrite/data/oddsfree_jra rewrite/data/oddsfree_nar rewrite/data/oddsfree_settle rewrite/data/research/equipment rewrite/data/research/horse_news rewrite/data/research/nar_comment_probe rewrite/data/research/training rewrite/data/research/training_oikiri rewrite/data/research/backfill rewrite/data/nk_backfill"
         PATHS="${PATHS_IN:-$ALL}"
         if [ -z "$TOKEN" ]; then
           echo "::warning::NK_PRIVATE_TOKEN is not set: the private netkeiba data is unavailable to this run"
