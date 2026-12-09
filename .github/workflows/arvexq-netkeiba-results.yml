@@ -81,6 +81,10 @@ jobs:
         env:
           NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
           NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
+          # The owner's browser cookie (2026-12-08): runner logins get
+          # 403, so the results use the same registered session as the
+          # nightly collection instead of a fresh login.
+          NETKEIBA_COOKIES: ${{ secrets.NETKEIBA_COOKIES }}
           NK_DEBUG: "1"
         run: |
           CIRCUITS="${{ inputs.circuits }}"
