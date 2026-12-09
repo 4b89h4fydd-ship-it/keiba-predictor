@@ -616,7 +616,7 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         "ticketPlan": fp._ticket_plan(ranked, {
             int(h["horseNumber"]): float(h["winOdds"]) for h in detail.get("horses") or []
             if isinstance(h, dict) and h.get("horseNumber") and h.get("winOdds")
-            and not h.get("scratched")}),
+            and not h.get("scratched")}, "jra" if str(rid).startswith("jra") else "nar"),
         "researchedAt": datetime.now(JST).isoformat(timespec="seconds"),
     }
 
