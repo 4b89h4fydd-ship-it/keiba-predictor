@@ -96,7 +96,7 @@
      "marketProbability": 0.013869
     }
    ],
-   "oddsUpdatedAt": "01:07:15",
+   "oddsUpdatedAt": "09:26:45",
    "oddsSource": "netkeiba実オッズ",
    "selected": [
     {
@@ -247,7 +247,7 @@
      "marketProbability": 0.010049
     }
    ],
-   "oddsUpdatedAt": "01:07:15",
+   "oddsUpdatedAt": "09:26:45",
    "oddsSource": "NAR公式",
    "selected": [
     {
@@ -480,7 +480,7 @@
        "reason": "押さえ。9番フークアンビションが勝ち、4番クラウンブラヴォーが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "01:07:15",
+     "oddsUpdatedAt": "09:26:45",
      "oddsSource": "netkeiba実オッズ"
     },
     {
@@ -527,7 +527,7 @@
        "reason": "押さえ。13番ハーフブルーが勝ち、5番コパノパサディナが2着に来る組み合わせ（1着→2着の推定2.1%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "01:07:15",
+     "oddsUpdatedAt": "09:26:45",
      "oddsSource": "NAR公式"
     },
     {
@@ -622,7 +622,7 @@
        "reason": "1着→2着の推定2.4%（オッズ換算）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "01:07:15",
+     "oddsUpdatedAt": "09:26:45",
      "oddsSource": "netkeiba実オッズ"
     },
     {
@@ -669,7 +669,7 @@
        "reason": "1着→2着の推定2.0%（オッズ換算）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "01:07:15",
+     "oddsUpdatedAt": "09:26:45",
      "oddsSource": "NAR公式"
     },
     {
@@ -718,7 +718,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.017447,
+   "hitProbability": 0.009439,
    "legs": [
     {
      "raceId": "nar-2026-12-09-船橋-10",
@@ -726,34 +726,42 @@
       {
        "firstNumber": 11,
        "firstName": "ラジエーション",
-       "secondNumber": 2,
-       "secondName": "ビットコイン",
-       "prob": 0.057232,
-       "reason": "オリジナルの推定で1着→2着5.7%の組み合わせ（オッズは不使用）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "ビットコイン",
-       "secondNumber": 11,
-       "secondName": "ラジエーション",
-       "prob": 0.049355,
-       "reason": "オリジナルの推定で1着→2着4.9%の組み合わせ（オッズは不使用）。"
-      },
-      {
-       "firstNumber": 11,
-       "firstName": "ラジエーション",
        "secondNumber": 9,
        "secondName": "フークアンビション",
-       "prob": 0.04836,
-       "reason": "オリジナルの推定で1着→2着4.8%の組み合わせ（オッズは不使用）。"
+       "prob": 0.050839,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.1%の組み合わせ。"
       },
       {
        "firstNumber": 9,
        "firstName": "フークアンビション",
        "secondNumber": 11,
        "secondName": "ラジエーション",
-       "prob": 0.038235,
-       "reason": "オリジナルの推定で1着→2着3.8%の組み合わせ（オッズは不使用）。"
+       "prob": 0.048308,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.8%の組み合わせ。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "ラジエーション",
+       "secondNumber": 2,
+       "secondName": "ビットコイン",
+       "prob": 0.032985,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.3%の組み合わせ。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "ラジエーション",
+       "secondNumber": 4,
+       "secondName": "クラウンブラヴォー",
+       "prob": 0.029325,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.9%の組み合わせ。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "フークアンビション",
+       "secondNumber": 2,
+       "secondName": "ビットコイン",
+       "prob": 0.028605,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.9%の組み合わせ。"
       }
      ]
     },
@@ -761,44 +769,44 @@
      "raceId": "nar-2026-12-09-船橋-11",
      "pairs": [
       {
-       "firstNumber": 1,
-       "firstName": "ナスティウェザー",
+       "firstNumber": 13,
+       "firstName": "ハーフブルー",
        "secondNumber": 5,
        "secondName": "コパノパサディナ",
-       "prob": 0.05709,
-       "reason": "オリジナルの推定で1着→2着5.7%の組み合わせ（オッズは不使用）。"
-      },
-      {
-       "firstNumber": 5,
-       "firstName": "コパノパサディナ",
-       "secondNumber": 1,
-       "secondName": "ナスティウェザー",
-       "prob": 0.051256,
-       "reason": "オリジナルの推定で1着→2着5.1%の組み合わせ（オッズは不使用）。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "ナスティウェザー",
-       "secondNumber": 13,
-       "secondName": "ハーフブルー",
-       "prob": 0.04864,
-       "reason": "オリジナルの推定で1着→2着4.9%の組み合わせ（オッズは不使用）。"
+       "prob": 0.03113,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.1%の組み合わせ。"
       },
       {
        "firstNumber": 13,
        "firstName": "ハーフブルー",
        "secondNumber": 1,
        "secondName": "ナスティウェザー",
-       "prob": 0.040156,
-       "reason": "オリジナルの推定で1着→2着4.0%の組み合わせ（オッズは不使用）。"
+       "prob": 0.029231,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.9%の組み合わせ。"
       },
       {
        "firstNumber": 5,
        "firstName": "コパノパサディナ",
        "secondNumber": 13,
        "secondName": "ハーフブルー",
-       "prob": 0.036131,
-       "reason": "オリジナルの推定で1着→2着3.6%の組み合わせ（オッズは不使用）。"
+       "prob": 0.027917,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "ハーフブルー",
+       "secondNumber": 7,
+       "secondName": "ギガース",
+       "prob": 0.02782,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "ナスティウェザー",
+       "secondNumber": 13,
+       "secondName": "ハーフブルー",
+       "prob": 0.025435,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.5%の組み合わせ。"
       }
      ]
     },
@@ -808,48 +816,40 @@
       {
        "firstNumber": 5,
        "firstName": "ミルフルール",
-       "secondNumber": 10,
-       "secondName": "クリノウィリアム",
-       "prob": 0.10142,
-       "reason": "オリジナルの推定で1着→2着10.1%の組み合わせ（オッズは不使用）。"
+       "secondNumber": 4,
+       "secondName": "マナフラッシュ",
+       "prob": 0.108446,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着10.8%の組み合わせ。"
       },
       {
        "firstNumber": 5,
        "firstName": "ミルフルール",
-       "secondNumber": 4,
-       "secondName": "マナフラッシュ",
-       "prob": 0.093191,
-       "reason": "オリジナルの推定で1着→2着9.3%の組み合わせ（オッズは不使用）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "クリノウィリアム",
-       "secondNumber": 5,
-       "secondName": "ミルフルール",
-       "prob": 0.068003,
-       "reason": "オリジナルの推定で1着→2着6.8%の組み合わせ（オッズは不使用）。"
+       "secondNumber": 10,
+       "secondName": "クリノウィリアム",
+       "prob": 0.098739,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.9%の組み合わせ。"
       },
       {
        "firstNumber": 5,
        "firstName": "ミルフルール",
        "secondNumber": 1,
        "secondName": "ボディコンシャス",
-       "prob": 0.064818,
-       "reason": "オリジナルの推定で1着→2着6.5%の組み合わせ（オッズは不使用）。"
+       "prob": 0.07433,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.4%の組み合わせ。"
       },
       {
-       "firstNumber": 4,
-       "firstName": "マナフラッシュ",
-       "secondNumber": 5,
-       "secondName": "ミルフルール",
-       "prob": 0.059735,
-       "reason": "オリジナルの推定で1着→2着6.0%の組み合わせ（オッズは不使用）。"
+       "firstNumber": 5,
+       "firstName": "ミルフルール",
+       "secondNumber": 6,
+       "secondName": "エクセレンアーサー",
+       "prob": 0.069381,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.9%の組み合わせ。"
       }
      ]
     }
    ],
-   "basis": "original",
-   "method": "netkeiba-all-model-v1"
+   "basis": "original+market",
+   "method": "arvexq-original-model-v1"
   }
  }
 }
