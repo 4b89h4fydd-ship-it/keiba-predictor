@@ -1389,6 +1389,25 @@ def choose_newspaper_marks(pro_columns, pro_marks, honshi_api):
     return columns, marks
 
 
+
+def _oikiri_rows(html: str) -> dict:
+    """newspaper.html の追い切り表 -> {馬番(str): {"header", "rows"}}.
+
+    行は表示どおりの文字列のまま（日付・コース・馬場・乗り役・
+    ラップ・位置・脚色・短評・評価）。解釈は材料側で行う。
+    """
+    try:
+        from bs4 import BeautifulSoup
+        import arvexq_research_training as rt
+        soup = BeautifulSoup(html, "html.parser")
+        out = {}
+        for header, horses in rt._oikiri_tables(soup):
+            for number, rows in horses:
+                out.setdefault(str(number), {"header": header, "rows": rows})
+        return out
+    except Exception:  # noqa: BLE001 - 検証用の付帯情報
+        return {}
+
 def parse_oikiri(html: str) -> dict:
     """新聞ページ内の調教表（OikiriTable）→ {馬番: 短評+評価}。
 
@@ -3865,6 +3884,7 @@ class DayCollector:
             from urllib.parse import urljoin
             candidates.append(urljoin(candidates[0], link))
         chokyo: dict = {}
+        oikiri_rows: dict = {}
         legacy = None
         seen: set = set()
         for url in candidates:
@@ -3878,6 +3898,8 @@ class DayCollector:
                 continue
             if not chokyo:
                 chokyo = parse_oikiri(html)
+            if not oikiri_rows:
+                oikiri_rows = _oikiri_rows(html)
             if legacy is None:
                 try:
                     legacy = parse_newspaper(html)
@@ -3914,6 +3936,10 @@ class DayCollector:
                 "chokyo": chokyo.get(number) or leg.get("chokyo"),
                 "rating": leg.get("rating"),
             }
+            if oikiri_rows.get(number):
+                # 追い切り表の生行（2026-12-09: 調教タイムを材料に足す
+                # 検証用。同じ新聞ページから取るので追加の取得なし）
+                horses[number]["oikiri"] = oikiri_rows[number]
         self.store[circuit]["newspaper"][race_id] = {
             "columns": columns, "horses": horses}
 
