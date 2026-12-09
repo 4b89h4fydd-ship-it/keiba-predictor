@@ -1,75 +1,76 @@
 {
  "version": "odds-marks-shadow-v1",
  "cutoverDate": "2026-12-05",
- "updatedAt": "2026-12-08T13:59:45.015231+09:00",
- "races": 111,
+ "updatedAt": "2026-12-09T10:50:47.890544+09:00",
+ "races": 155,
  "dates": [
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "issued": {
-  "cost": 53100,
-  "return": 30930,
-  "roi": 0.5825,
+  "cost": 78900,
+  "return": 48330,
+  "roi": 0.6125,
   "byKind": {
    "複勝": {
-    "bets": 111,
-    "hits": 74,
-    "cost": 11100,
-    "return": 9950,
-    "roi": 0.8964
+    "bets": 155,
+    "hits": 109,
+    "cost": 15500,
+    "return": 14000,
+    "roi": 0.9032
    },
    "ワイド": {
-    "bets": 222,
-    "hits": 62,
-    "cost": 22200,
-    "return": 18510,
-    "roi": 0.8338
+    "bets": 310,
+    "hits": 93,
+    "cost": 31000,
+    "return": 24090,
+    "roi": 0.7771
    },
    "3連単": {
-    "bets": 198,
-    "hits": 2,
-    "cost": 19800,
-    "return": 2470,
-    "roi": 0.1247
+    "bets": 324,
+    "hits": 6,
+    "cost": 32400,
+    "return": 10240,
+    "roi": 0.316
    }
   }
  },
  "counterfactual": {
-  "cost": 53700,
-  "return": 32620,
-  "roi": 0.6074,
+  "cost": 77100,
+  "return": 47360,
+  "roi": 0.6143,
   "byKind": {
    "複勝": {
-    "bets": 111,
-    "hits": 73,
-    "cost": 11100,
-    "return": 10410,
-    "roi": 0.9378
+    "bets": 155,
+    "hits": 106,
+    "cost": 15500,
+    "return": 14330,
+    "roi": 0.9245
    },
    "ワイド": {
-    "bets": 222,
-    "hits": 59,
-    "cost": 22200,
-    "return": 19650,
-    "roi": 0.8851
+    "bets": 310,
+    "hits": 92,
+    "cost": 31000,
+    "return": 26940,
+    "roi": 0.869
    },
    "3連単": {
-    "bets": 204,
-    "hits": 2,
-    "cost": 20400,
-    "return": 2560,
-    "roi": 0.1255
+    "bets": 306,
+    "hits": 5,
+    "cost": 30600,
+    "return": 6090,
+    "roi": 0.199
    }
   }
  },
  "top1Winner": {
-  "issued": 36,
-  "engine": 35
+  "issued": 56,
+  "engine": 53
  },
  "top3WinnerContainment": {
-  "issued": 73,
-  "engine": 65
+  "issued": 104,
+  "engine": 99
  }
 }
