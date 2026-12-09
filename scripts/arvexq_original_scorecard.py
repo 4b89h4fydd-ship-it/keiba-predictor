@@ -127,6 +127,13 @@ def score_race(rid: str, block: dict, detail: dict, seisen: dict | None, source:
         "marketHonmei": mk, "marketHonmeiWin": fin.get(mk) == 1 if mk else None,
         "marketHonmeiWinPay": win_pay(mk),
     }
+    tp = block.get("ticketPlan") or {}
+    t = str(tp.get("type") or "")
+    kind = ("3連複" if "3連複" in t else "馬連" if t.startswith("馬連") else
+            t if t in ("ワイド", "複勝", "単勝") else None)
+    if kind and tp.get("combos"):
+        st, bk = _plan_return([{"kind": kind, "combos": tp["combos"]}], pay)
+        row["plan"] = {"type": t, "stake": st, "back": bk}
     if seisen:
         st, bk = _plan_return(seisen.get("plan"), pay)
         row["seisen"] = {"category": seisen.get("category"), "stake": st, "back": bk}
@@ -169,6 +176,7 @@ def _agg(rows: list[dict]) -> dict:
     fav = [r for r in rows if r.get("favourite")]
     mk = [r for r in rows if r.get("marketHonmei")]
     se = [r["seisen"] for r in rows if r.get("seisen")]
+    pl = [r["plan"] for r in rows if r.get("plan")]
     rnd = lambda x: round(x, 3)
     return {
         "races": n,
@@ -183,6 +191,8 @@ def _agg(rows: list[dict]) -> dict:
         "favouriteWinROI": rnd(sum(r["favouriteWinPay"] for r in fav) / len(fav) / 100) if fav else None,
         "marketHonmeiWinRate": rnd(sum(bool(r["marketHonmeiWin"]) for r in mk) / len(mk)) if mk else None,
         "marketHonmeiWinROI": rnd(sum(r["marketHonmeiWinPay"] for r in mk) / len(mk) / 100) if mk else None,
+        "planBets": len(pl),
+        "planROI": rnd(sum(x["back"] for x in pl) / max(sum(x["stake"] for x in pl), 1)) if pl else None,
         "seisenBets": len(se),
         "seisenROI": rnd(sum(s["back"] for s in se) / max(sum(s["stake"] for s in se), 1)) if se else None,
     }
@@ -214,18 +224,19 @@ def to_markdown(s: dict) -> str:
              ""]
     for name, title in (("last7", "直近7日"), ("last30", "直近30日"), ("all", "全期間")):
         lines += [f"## {title}", "",
-                  "| | レース | ◎勝率 | ◎単勝回収 | ◎複勝回収 | 期待値1超の◎（件数・回収） | 1番人気 勝率・回収 | 市場側◎ 勝率・回収 | 厳選（件数・回収） |",
-                  "|---|---|---|---|---|---|---|---|---|"]
+                  "| | レース | ◎勝率 | ◎単勝回収 | ◎複勝回収 | 期待値1超の◎（件数・回収） | 1番人気 勝率・回収 | 市場側◎ 勝率・回収 | オリジナル買い目（件数・回収） | 厳選（件数・回収） |",
+                  "|---|---|---|---|---|---|---|---|---|---|"]
         for key, label in (("nar", "地方"), ("jra", "中央"), ("total", "合計")):
             a = s[name][key]
             if not a.get("races"):
-                lines.append(f"| {label} | 0 | | | | | | | |")
+                lines.append(f"| {label} | 0 | | | | | | | | |")
                 continue
             lines.append(
                 f"| {label} | {a['races']} | {_pct(a['honmeiWinRate'])} | {_pct(a['honmeiWinROI'])} | "
                 f"{_pct(a['honmeiPlaceROI'])} | {a['evBets']}件・{_pct(a['evWinROI'])} | "
                 f"{_pct(a['favouriteWinRate'])}・{_pct(a['favouriteWinROI'])} | "
                 f"{_pct(a['marketHonmeiWinRate'])}・{_pct(a['marketHonmeiWinROI'])} | "
+                f"{a.get('planBets', 0)}件・{_pct(a.get('planROI'))} | "
                 f"{a['seisenBets']}件・{_pct(a['seisenROI'])} |")
         lines.append("")
     lines.append("※ walk-forward の行は、公開前の日付を後から「その日より前のデータだけ」で計算したもの。")

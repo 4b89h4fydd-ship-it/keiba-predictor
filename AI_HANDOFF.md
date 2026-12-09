@@ -6,6 +6,18 @@
 - 作業の記録として正なのは**コミットとPR**です。このファイルは「現在の状態の要約」であり、履歴の代替ではありません。
 - ユーザー（野中 龍一）が両AIの橋渡しをします。ユーザーの明示指示はこのファイルの記述より優先します。
 
+## 0b. 2026-12-09 更新（Claude）
+
+- **ネット競馬のデータは非公開リポジトリ `arvexq-nk-private` へ移動**（規約14条1項。本人承認）。公開側では .gitignore 済み：`nk_forward / nk_materials / nk_results / original_materials / oddsfree_* / research/{equipment,horse_news,nar_comment_probe,training,training_oikiri,backfill}`。各ワークフローは `.github/actions/nk-private`（pull/push、secret `NK_PRIVATE_TOKEN`）で読み書き。公開リポの履歴からも削除済み（本人が history-purge を実行）。パックへの厩舎コメント転載は停止。**これらのパスを公開側にコミットしないこと。**
+- **ネット競馬ログイン**：ランナーからのログインは 403。本人の Edge の Cookie を secret `NETKEIBA_COOKIES` に登録し、収集はログインせずにそれを使う。プレミアムが1件も取れないと「Cookie切れ」のエラーを出す（本人が Cookie-Editor で再登録）。
+- **地方のオリジナル = 合体版**：ネット競馬モデル＋公式成績の自前モデル（`scripts/arvexq_owndata_scores.py`、LightGBM）を log p = 0.60·log p_nk + 0.89·score で合成。中央はネット競馬のみ。
+- **買い目の型を払戻で再設定**（`arvexq_four_pillar._ticket_plan`）：◎勝率32%以上→複勝◎1点、それ未満→馬連◎→2〜5番手（4点）。旧型は地方62%、新型113%（508R）。
+- **厳選 = 混戦レース**（`arvexq_original_scope.evaluate_open_race`）：◎勝率22〜32%、各場最大3、馬連◎→2〜5番手。旧手順の厳選は選ばない方が回収が良かった（98% vs 117%）。
+- **投稿もオリジナルの印・買い目**（compose の dayRaces が旧エンジンの印を読んでいたのを修正）。朝の前チェックは、オリジナルがあれば準備OK、未発行は1日の5%まで除外して続行。
+- **オリジナルのパック付与**：original ワークフローが `scripts/arvexq_attach_original_packs.py` で当日の全パックに付けてから Pages をデプロイ。
+- **cron-job.org**：Request body が空になって 422 が出ていた。本文は `{"ref":"main","inputs":{"mode":"auto"}}`。
+- 成績表に「オリジナル買い目」の回収列を追加。
+
 ## 0a. 2026-12-08 更新（Claude）
 
 - **オリジナルの印は自動計算に変更**（本人決定 2026-12-08「オリジナルもネット競馬のデータを全て分析したやつ」「プログラムで自動計算」）。Muse による毎朝の1頭ずつの読み取りは、トークン切れで止まったため廃止。
