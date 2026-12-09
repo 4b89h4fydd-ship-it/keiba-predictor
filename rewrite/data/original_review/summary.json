@@ -1,129 +1,210 @@
 {
  "version": "original-review-v1",
- "generatedAt": "2026-12-08T14:14:15+09:00",
+ "generatedAt": "2026-12-09T10:57:53+09:00",
  "total": {
-  "races": 1,
+  "races": 95,
   "original": {
-   "races": 1,
-   "honmeiHits": 0,
-   "top3": 0,
-   "top5": 0,
-   "logLossN": 1,
-   "honmeiRate": 0.0,
-   "top3Rate": 0.0,
-   "top5Rate": 0.0,
-   "logLoss": 3.9021
+   "races": 95,
+   "honmeiHits": 40,
+   "top3": 68,
+   "top5": 82,
+   "logLossN": 95,
+   "honmeiRate": 0.4211,
+   "top3Rate": 0.7158,
+   "top5Rate": 0.8632,
+   "logLoss": 1.8291
   },
   "market": {
-   "races": 1,
-   "honmeiHits": 0,
-   "top3": 0,
-   "top5": 0,
-   "logLossN": 1,
-   "honmeiRate": 0.0,
-   "top3Rate": 0.0,
-   "top5Rate": 0.0,
-   "logLoss": 1.9771
+   "races": 95,
+   "honmeiHits": 39,
+   "top3": 65,
+   "top5": 81,
+   "logLossN": 91,
+   "honmeiRate": 0.4105,
+   "top3Rate": 0.6842,
+   "top5Rate": 0.8526,
+   "logLoss": 1.6981
   },
   "tickets": {
-   "placed": 1,
-   "hits": 0,
-   "hitRate": 0.0
+   "placed": 95,
+   "hits": 36,
+   "hitRate": 0.3789
   },
   "categories": {
-   "展開": 1,
-   "バイアス": 0,
-   "買い方": 0,
-   "能力": 0,
-   "その他": 0
+   "展開": 17,
+   "バイアス": 5,
+   "買い方": 19,
+   "能力": 7,
+   "その他": 7
   },
-  "honmeiHitRaces": 0
+  "honmeiHitRaces": 40
  },
  "byDate": {
   "2026-12-07": {
-   "races": 1,
+   "races": 48,
    "original": {
-    "races": 1,
-    "honmeiHits": 0,
-    "top3": 0,
-    "top5": 0,
-    "logLossN": 1,
-    "honmeiRate": 0.0,
-    "top3Rate": 0.0,
-    "top5Rate": 0.0,
-    "logLoss": 3.9021
+    "races": 48,
+    "honmeiHits": 17,
+    "top3": 33,
+    "top5": 42,
+    "logLossN": 48,
+    "honmeiRate": 0.3542,
+    "top3Rate": 0.6875,
+    "top5Rate": 0.875,
+    "logLoss": 1.9556
    },
    "market": {
-    "races": 1,
-    "honmeiHits": 0,
-    "top3": 0,
-    "top5": 0,
-    "logLossN": 1,
-    "honmeiRate": 0.0,
-    "top3Rate": 0.0,
-    "top5Rate": 0.0,
-    "logLoss": 1.9771
+    "races": 48,
+    "honmeiHits": 17,
+    "top3": 32,
+    "top5": 40,
+    "logLossN": 47,
+    "honmeiRate": 0.3542,
+    "top3Rate": 0.6667,
+    "top5Rate": 0.8333,
+    "logLoss": 1.6905
    },
    "tickets": {
-    "placed": 1,
-    "hits": 0,
-    "hitRate": 0.0
+    "placed": 48,
+    "hits": 17,
+    "hitRate": 0.3542
    },
    "categories": {
-    "展開": 1,
-    "バイアス": 0,
-    "買い方": 0,
-    "能力": 0,
-    "その他": 0
+    "展開": 5,
+    "バイアス": 4,
+    "買い方": 14,
+    "能力": 3,
+    "その他": 5
    },
-   "honmeiHitRaces": 0
+   "honmeiHitRaces": 17
+  },
+  "2026-12-08": {
+   "races": 47,
+   "original": {
+    "races": 47,
+    "honmeiHits": 23,
+    "top3": 35,
+    "top5": 40,
+    "logLossN": 47,
+    "honmeiRate": 0.4894,
+    "top3Rate": 0.7447,
+    "top5Rate": 0.8511,
+    "logLoss": 1.7
+   },
+   "market": {
+    "races": 47,
+    "honmeiHits": 22,
+    "top3": 33,
+    "top5": 41,
+    "logLossN": 44,
+    "honmeiRate": 0.4681,
+    "top3Rate": 0.7021,
+    "top5Rate": 0.8723,
+    "logLoss": 1.7062
+   },
+   "tickets": {
+    "placed": 47,
+    "hits": 19,
+    "hitRate": 0.4043
+   },
+   "categories": {
+    "展開": 12,
+    "バイアス": 1,
+    "買い方": 5,
+    "能力": 4,
+    "その他": 2
+   },
+   "honmeiHitRaces": 23
   }
  },
  "byCircuit": {
   "地方": {
-   "races": 1,
+   "races": 95,
    "original": {
-    "races": 1,
-    "honmeiHits": 0,
-    "top3": 0,
-    "top5": 0,
-    "logLossN": 1,
-    "honmeiRate": 0.0,
-    "top3Rate": 0.0,
-    "top5Rate": 0.0,
-    "logLoss": 3.9021
+    "races": 95,
+    "honmeiHits": 40,
+    "top3": 68,
+    "top5": 82,
+    "logLossN": 95,
+    "honmeiRate": 0.4211,
+    "top3Rate": 0.7158,
+    "top5Rate": 0.8632,
+    "logLoss": 1.8291
    },
    "market": {
-    "races": 1,
-    "honmeiHits": 0,
-    "top3": 0,
-    "top5": 0,
-    "logLossN": 1,
-    "honmeiRate": 0.0,
-    "top3Rate": 0.0,
-    "top5Rate": 0.0,
-    "logLoss": 1.9771
+    "races": 95,
+    "honmeiHits": 39,
+    "top3": 65,
+    "top5": 81,
+    "logLossN": 91,
+    "honmeiRate": 0.4105,
+    "top3Rate": 0.6842,
+    "top5Rate": 0.8526,
+    "logLoss": 1.6981
    },
    "tickets": {
-    "placed": 1,
-    "hits": 0,
-    "hitRate": 0.0
+    "placed": 95,
+    "hits": 36,
+    "hitRate": 0.3789
    },
    "categories": {
-    "展開": 1,
-    "バイアス": 0,
-    "買い方": 0,
-    "能力": 0,
-    "その他": 0
+    "展開": 17,
+    "バイアス": 5,
+    "買い方": 19,
+    "能力": 7,
+    "その他": 7
    },
-   "honmeiHitRaces": 0
+   "honmeiHitRaces": 40
   }
  },
  "pendingRaces": [
-  "nar-2026-12-08-水沢-12",
-  "nar-2026-12-08-船橋-04",
-  "nar-2026-12-08-船橋-10",
-  "nar-2026-12-08-船橋-11",
-  "nar-2026-12-08-船橋-12"
+  "nar-2026-12-09-名古屋-01",
+  "nar-2026-12-09-名古屋-02",
+  "nar-2026-12-09-名古屋-03",
+  "nar-2026-12-09-名古屋-04",
+  "nar-2026-12-09-名古屋-05",
+  "nar-2026-12-09-名古屋-06",
+  "nar-2026-12-09-名古屋-07",
+  "nar-2026-12-09-名古屋-08",
+  "nar-2026-12-09-名古屋-09",
+  "nar-2026-12-09-名古屋-10",
+  "nar-2026-12-09-名古屋-11",
+  "nar-2026-12-09-名古屋-12",
+  "nar-2026-12-09-園田-01",
+  "nar-2026-12-09-園田-02",
+  "nar-2026-12-09-園田-03",
+  "nar-2026-12-09-園田-04",
+  "nar-2026-12-09-園田-05",
+  "nar-2026-12-09-園田-06",
+  "nar-2026-12-09-園田-07",
+  "nar-2026-12-09-園田-08",
+  "nar-2026-12-09-園田-09",
+  "nar-2026-12-09-園田-10",
+  "nar-2026-12-09-園田-11",
+  "nar-2026-12-09-園田-12",
+  "nar-2026-12-09-水沢-01",
+  "nar-2026-12-09-水沢-02",
+  "nar-2026-12-09-水沢-03",
+  "nar-2026-12-09-水沢-04",
+  "nar-2026-12-09-水沢-05",
+  "nar-2026-12-09-水沢-06",
+  "nar-2026-12-09-水沢-07",
+  "nar-2026-12-09-水沢-08",
+  "nar-2026-12-09-水沢-09",
+  "nar-2026-12-09-水沢-10",
+  "nar-2026-12-09-水沢-11",
+  "nar-2026-12-09-水沢-12",
+  "nar-2026-12-09-船橋-01",
+  "nar-2026-12-09-船橋-02",
+  "nar-2026-12-09-船橋-03",
+  "nar-2026-12-09-船橋-04",
+  "nar-2026-12-09-船橋-05",
+  "nar-2026-12-09-船橋-06",
+  "nar-2026-12-09-船橋-07",
+  "nar-2026-12-09-船橋-08",
+  "nar-2026-12-09-船橋-09",
+  "nar-2026-12-09-船橋-10",
+  "nar-2026-12-09-船橋-11",
+  "nar-2026-12-09-船橋-12"
  ]
 }
