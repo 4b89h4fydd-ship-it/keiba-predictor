@@ -65,7 +65,7 @@ DATA = ROOT / "rewrite" / "data"
 MATERIALS = DATA / "nk_materials"
 PACKS = ROOT / "arvexq" / "ui" / "static" / "api-static"
 OUT_DIR = DATA / "original_researched"
-METHOD = "netkeiba-all-model-v1"
+METHOD = "arvexq-original-model-v1"  # neutral name in public files (2026-12-09)
 MARKS = ("◎", "○", "▲", "△", "☆")
 MIN_TRAIN_RACES = 60
 JST = timezone(timedelta(hours=9))
@@ -517,10 +517,10 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         "version": "original-v2",
         "label": "オリジナル",
         "method": METHOD,
-        "generation": "netkeiba-model",
+        "generation": "model",
         "oddsUsed": False,
         "probabilityMethod": (f"logistic regression over within-race percentiles of the "
-                              f"netkeiba materials, softmax T={fitted['T']:.2f}; no odds"
+                              f"race materials, softmax T={fitted['T']:.2f}; no odds"
                               + (f"; blended with the own-data model (official results, "
                                  f"LightGBM) A={BLEND_A} B={BLEND_B}" if blended else "")),
         "ownDataBlend": blended,

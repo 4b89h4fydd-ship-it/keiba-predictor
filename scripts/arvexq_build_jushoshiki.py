@@ -598,7 +598,7 @@ def _triple_original_plan(races: list[dict], date: str) -> dict | None:
         legs.append({"raceId": race["raceId"], "pairs": pairs})
     return {"points": raw["points"], "amount": raw["amount"], "unitYen": raw["unitYen"],
             "hitProbability": round(raw["hitProbability"], 6), "legs": legs,
-            "basis": "original", "method": "netkeiba-all-model-v1"}
+            "basis": "original", "method": "arvexq-original-model-v1"}
 
 
 def _build(
