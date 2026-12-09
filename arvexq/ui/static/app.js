@@ -298,6 +298,38 @@
      out, three-digit odds in blue, everything between in the plain
      ink.  Applied to the text colour only; the cell keeps the
      racecard's ground. */
+  /* Half-and-half 勝率 (owner order 2026-12-10: "とりあえず半々で
+     混ぜて", "アプリに出していいよ"): the original's win probability
+     and the market's (1 / win odds) mixed 50:50 on the log scale,
+     re-normalised over the runners — P ∝ sqrt(p_original / odds).
+     Walk-forward on 2026-12-07..09 (NAR, 143 races) this was closer
+     to the actual win rates than either side alone (log loss lower
+     than the odds alone on all three days).  It follows the live
+     odds, so it moves with them.  狙い = mixed 勝率 × odds ≥ 1 at
+     under 10x odds, the best-looking rule in that test (110 bets,
+     win return 105%, too few races to call it an edge).  Returns
+     null when any runner lacks odds or an original probability. */
+  var AIM_MAX_ODDS = 10;
+  function blendedByNumber(rows, fpByNo) {
+    var scores = {}, total = 0, ok = true;
+    rows.forEach(function (row) {
+      var fp = fpByNo[row.number];
+      var p = fp && typeof fp.probability === 'number' ? fp.probability : null;
+      var o = typeof row.winOdds === 'number' ? row.winOdds : parseFloat(row.winOdds);
+      if (!(p > 0) || !(o > 1)) { ok = false; return; }
+      scores[row.number] = Math.sqrt(p / o);
+    });
+    if (!ok || !rows.length) return null;
+    Object.keys(scores).forEach(function (k) { total += scores[k]; });
+    var out = {};
+    rows.forEach(function (row) {
+      var o = typeof row.winOdds === 'number' ? row.winOdds : parseFloat(row.winOdds);
+      var b = scores[row.number] / total;
+      out[row.number] = { prob: b, aim: b * o >= 1 && o < AIM_MAX_ODDS };
+    });
+    return out;
+  }
+
   function oddsClass(odds) {
     if (odds == null) return 'odds';
     if (odds < 10) return 'odds odds-low';
@@ -2377,11 +2409,16 @@
         table.appendChild(thead);
         var tbody = el('tbody');
         var rows = raceRows(detail);
+        var blend = mode === 'original' ? blendedByNumber(rows, fpByNo) : null;
+        var probOf = function (row) {
+          if (blend && blend[row.number]) return blend[row.number].prob;
+          var fp = fpByNo[row.number] || null;
+          return (mode === 'original' && fp) ? fp.probability : row.winProb;
+        };
         if (sortKey) {
           var keyOf = function (row) {
             if (sortKey === 'odds') return row.winOdds;
-            var fp = fpByNo[row.number] || null;
-            return (mode === 'original' && fp) ? fp.probability : row.winProb;
+            return probOf(row);
           };
           rows = rows.slice().sort(function (a, b) {
             var ka = keyOf(a), kb = keyOf(b);
@@ -2400,7 +2437,11 @@
           if (!hasFp) tr.appendChild(el('td', 'mark', marks[row.number] || ''));
           if (hasFp) tr.appendChild(el('td', 'mark mark-original', fp && fp.mark ? fp.mark : ''));
           var nameTd = el('td', 'name');
-          nameTd.appendChild(el('div', 'hname', row.name));
+          var hn = el('div', 'hname', row.name);
+          if (blend && blend[row.number] && blend[row.number].aim) {
+            hn.insertBefore(el('span', 'aim-chip', '狙い'), hn.firstChild);
+          }
+          nameTd.appendChild(hn);
           var sub = [row.sexAge, row.jockey, row.carriedWeight].filter(function (s) { return s; }).join(' ');
           nameTd.appendChild(el('div', 'hsub', sub));
           var dirText = directionLine(horseByNo[row.number], dirToday);
@@ -2411,8 +2452,7 @@
           opTd.appendChild(el('div', 'pop-line',
             row.popularity != null ? String(row.popularity) + '人気' : ''));
           tr.appendChild(opTd);
-          tr.appendChild(el('td', 'winprob',
-            formatProb(mode === 'original' && fp ? fp.probability : row.winProb)));
+          tr.appendChild(el('td', 'winprob', formatProb(probOf(row))));
           tbody.appendChild(tr);
         });
         table.appendChild(tbody);
