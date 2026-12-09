@@ -1370,7 +1370,10 @@
      those two tags are not wanted); the おすすめ name is used
      as-is.  A section appears only when the pack carries that
      plan, and the app never builds a plan itself. */
+  var RACE_BETS = false;
+
   function betsSections(detail) {
+    if (!RACE_BETS) return null;
     var wrap = el('div', 'bet-sections');
     var any = false;
     /* Original only (owner order 2026-12-08): a race with an
@@ -1429,7 +1432,7 @@
       if (box) {
         slot.appendChild(box);
       } else {
-        slot.appendChild(el('p', 'message', 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）'));
+        slot.appendChild(el('p', 'message', RACE_BETS ? 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）' : 'レースごとの買い目は出していません（印・展開・全頭診断をご覧ください）'));
       }
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
@@ -2295,7 +2298,10 @@
       nav.appendChild(el('span', 'race-nav-slot race-nav-next'));
       app.appendChild(nav);
       fillRaceNav(nav, detail, id);
-      var tags = betTag('#/b/' + encodeURIComponent(String(id)));
+      /* 2026-12-09 (owner: 買い目出さんとこ): no race bets in the app;
+         the racecard keeps its other tags. WIN5 / triple keep theirs. */
+      var tags = RACE_BETS ? betTag('#/b/' + encodeURIComponent(String(id)))
+        : el('nav', 'bet-tags');
       var tkChip = el('a', 'bet-chip', '展開');
       tkChip.href = '#/t/' + encodeURIComponent(String(id));
       tags.appendChild(tkChip);
