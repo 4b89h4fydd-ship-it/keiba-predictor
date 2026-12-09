@@ -274,8 +274,11 @@ def evaluate_short_nar(detail: dict, block: dict | None) -> dict | None:
     (3連複 ◎・○・穴 1点) in NAR races under 1400m returned 115 / 157 /
     157 / 105% by month (n=1,171) — the only condition above 100% in
     every month.  Without the five biggest payouts it is 86%, so the
-    scorecard keeps watching it.  Ranked by the 穴 horse's original
-    win probability (the widest gap against its 10x+ odds).
+    scorecard keeps watching it.  Ranked by the 穴 horse's expected
+    value (original win probability x win odds): over 901 candidates
+    on 77 days, the top 3 per day by that order returned 188 / 227 /
+    398 / 149% by month, against 90 / 233 / 412 / 20% ranked by the
+    穴 horse's probability alone.  Both still lean on two big payouts.
     """
     if not isinstance(block, dict) or block.get("oddsUsed") is not False:
         return None
@@ -301,11 +304,13 @@ def evaluate_short_nar(detail: dict, block: dict | None) -> dict | None:
     ana = int(ana_leg.get("ana") or 0)
     p_ana = next((float(h["probability"]) for h in hs
                   if int(h["horseNumber"]) == ana), 0.0)
+    odds_ana = next((float(h.get("winOdds") or 0) for h in detail.get("horses") or []
+                     if isinstance(h, dict) and str(h.get("horseNumber")) == str(ana)), 0.0)
     return {"category": "短距離",
             "reason": f"{distance}mの短距離戦。◎{top}番と穴{ana}番の組み合わせ。",
             "plan": [{"kind": l["kind"], "label": l.get("label"),
                       "combos": l["combos"]} for l in legs],
-            "score": p_ana}
+            "score": p_ana * (odds_ana or 10.0)}
 
 
 def evaluate_seisen(detail: dict, block: dict | None) -> dict | None:

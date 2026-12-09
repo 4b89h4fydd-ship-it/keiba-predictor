@@ -43,7 +43,10 @@ class ShortNarTest(TestCase):
         v = sc.evaluate_short_nar({"distance": 1200, "surface": "ダート"}, _short_block(self.PS))
         self.assertEqual(v["category"], "短距離")
         self.assertEqual([l["label"] for l in v["plan"]], ["本線", "穴"])
-        self.assertAlmostEqual(v["score"], .05)
+        self.assertAlmostEqual(v["score"], .5)  # no odds: 10x floor
+        v = sc.evaluate_short_nar({"distance": 1200, "horses": [{"horseNumber": 7, "winOdds": 30}]},
+                                  _short_block(self.PS))
+        self.assertAlmostEqual(v["score"], 1.5)
 
     def test_long_race_and_no_ana_leg_are_not(self):
         self.assertIsNone(sc.evaluate_short_nar({"distance": 1400}, _short_block(self.PS)))
