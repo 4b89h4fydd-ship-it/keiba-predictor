@@ -7,8 +7,7 @@ name: nk-backfill-jra
 # after the nightly collection, and stores everything in the private
 # repo (arvexq-nk-private) — never here.
 on:
-  schedule:
-    - cron: "37 18 * * *"   # 03:37 JST
+  # schedule: not enabled until the owner picks the pace (2026-12-09)
   workflow_dispatch:
     inputs:
       dates:
@@ -53,8 +52,9 @@ jobs:
               todo = [d.strip() for d in os.environ["IN_DATES"].split(",") if d.strip()]
           else:
               days = sorted({r["date"] for r in F.load_races() if r["circuit"] == "jra"}, reverse=True)
-              # the live collection covers 2026-11-21 onward
-              todo = [d for d in days if d < "2026-11-21" and d not in done][:2]
+              # the live collection covers 2026-11-21 onward and the saved
+              # research/backfill covers 2026-08-01..11-15: start before it
+              todo = [d for d in days if d < "2026-08-01" and d not in done][:2]
           print("dates=" + ",".join(todo))
           print("paths=" + " ".join([f"rewrite/data/nk_forward/{d}" for d in todo] + ["rewrite/data/nk_backfill"]))
           PY
