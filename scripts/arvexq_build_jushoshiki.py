@@ -394,6 +394,37 @@ def _plan_meta(plans_raw: dict, bases: list, boosted_by_race: list) -> dict:
     return meta
 
 
+
+# 2026-12-09 (owner: 合わせ技): the WIN5 and triple legs are chosen on an
+# even blend of the original and the market — sqrt(p_original x p_market),
+# renormalised.  On 504 settled races (11/19-12/08) this hit the most in
+# every simulated size: triple 64pt 5.4% (original 3.8%, market 4.4%),
+# WIN5 32pt 5.3% (2.3% / 4.8%).  The marks stay the original's own.
+def _original_race_probs(date: str) -> dict:
+    path = ROOT / "rewrite" / "data" / "original_researched" / f"{date}.json"
+    try:
+        blocks = json.loads(path.read_text(encoding="utf-8")).get("races") or {}
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for rid, blk in blocks.items():
+        if isinstance(blk, dict) and blk.get("oddsUsed") is False:
+            out[rid] = {int(h["horseNumber"]): float(h.get("probability") or 0)
+                        for h in blk.get("horses") or []
+                        if isinstance(h, dict) and h.get("horseNumber")}
+    return out
+
+
+def _blend(market: dict, original: dict | None) -> tuple[dict, bool]:
+    """sqrt(p_original x p_market) over the leg's candidates; the market
+    alone when the original does not cover every candidate."""
+    if not original or any(original.get(n, 0) <= 0 for n in market) or \
+            any(v <= 0 for v in market.values()):
+        return market, False
+    raw = {n: (market[n] * original[n]) ** 0.5 for n in market}
+    tot = sum(raw.values())
+    return {n: v / tot for n, v in raw.items()}, True
+
 def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
     """The published WIN5 bet plans (2026-12-04 basis): 本線版 and
     高配当版, built by the shared allocator on each race's base
@@ -410,12 +441,14 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
         # No correction is enabled (2026-12-04); the shared
         # builder receives no movements.
         movements.append({})
-    raw = planmod.build_win5_plans(
-        [{n: (float(c.get("marketProbability")) if basis == "market"
-              else float(c.get("winProbability") or 0))
-          for n, c in ((int(c["number"]), c) for c in race.get("candidates") or [])}
-         for race, (_, basis, _) in zip(races, bases)],
-        movements)
+    orig_all = _original_race_probs(date)
+    blended_any = False
+    for i, race in enumerate(races):
+        b, ok = _blend(leg_probs[i], orig_all.get(race["raceId"]))
+        if ok:
+            leg_probs[i] = b
+            blended_any = True
+    raw = planmod.build_win5_plans(leg_probs, movements)
     meta = _plan_meta(raw, bases, [b for _, _, b in bases])
 
     def render(raw_plan: dict, drop_top: bool) -> dict:
@@ -437,7 +470,10 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
                 c = by_number[n]
                 reason = selected_reasons.get(n)
                 if not reason:
-                    if basis_of(bases, race) == "market":
+                    if blended_any:
+                        reason = (f"オリジナルとオッズを半々で合わせた推定{_pct(p)}で、"
+                                  f"このレースの{rank[n]}番手。")
+                    elif basis_of(bases, race) == "market":
                         odds_txt = f"・単勝{c['winOdds']}倍" if c.get("winOdds") else ""
                         reason = (f"市場確率{_pct(p)}{odds_txt}で、"
                                   f"このレースの市場{rank[n]}番手。")
@@ -471,6 +507,8 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
             "legs": out_legs,
         }
         plan.update(meta)
+        if blended_any:
+            plan["basis"] = "original+market"
         return plan
 
     def basis_of(bases_list, race):
@@ -582,7 +620,13 @@ def _triple_original_plan(races: list[dict], date: str) -> dict | None:
         total = sum(probs.values())
         if len(probs) < 2 or total <= 0:
             return None
-        leg_probs.append({n: p / total for n, p in probs.items()})
+        orig = {n: p / total for n, p in probs.items()}
+        market = {n: float(c.get("marketProbability") or 0) for n, c in cands.items()}
+        mt = sum(market.values())
+        if mt > 0 and all(v > 0 for v in market.values()):
+            market = {n: v / mt for n, v in market.items()}
+            orig, _ = _blend(market, orig)
+        leg_probs.append(orig)
         by_numbers.append(cands)
     raw = planmod.build_triple_plans(leg_probs, [{}] * len(leg_probs))["honsen"]
     legs = []
@@ -593,12 +637,12 @@ def _triple_original_plan(races: list[dict], date: str) -> dict | None:
                 "firstNumber": a, "firstName": str(cands[a].get("name") or ""),
                 "secondNumber": b, "secondName": str(cands[b].get("name") or ""),
                 "prob": round(p, 6),
-                "reason": f"オリジナルの推定で1着→2着{_pct(p)}の組み合わせ（オッズは不使用）。",
+                "reason": f"オリジナルとオッズを半々で合わせた推定で1着→2着{_pct(p)}の組み合わせ。",
             })
         legs.append({"raceId": race["raceId"], "pairs": pairs})
     return {"points": raw["points"], "amount": raw["amount"], "unitYen": raw["unitYen"],
             "hitProbability": round(raw["hitProbability"], 6), "legs": legs,
-            "basis": "original", "method": "arvexq-original-model-v1"}
+            "basis": "original+market", "method": "arvexq-original-model-v1"}
 
 
 def _build(
