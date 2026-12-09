@@ -74,7 +74,10 @@ from pathlib import Path
 from typing import Any
 
 SCOPE_VERSION = "original-scope-v1"
-MAX_SEISEN_PER_CIRCUIT = 1
+# 2026-12-09 (owner: おすすめ = 2〜3 per circuit): the 厳選 is now the
+# open race (see evaluate_open_race); up to three per circuit.
+MAX_SEISEN_PER_CIRCUIT = 3
+OPEN_P_MIN, OPEN_P_MAX = 0.22, 0.32
 MAX_PLAN_POINTS = 20          # 見送り: 買い目が多くないと当たらない
 TRACK_SPEED_MIN_EVIDENCE = 0.3  # 見送り: 当日の馬場傾向がつかめない
 LAYOFF_DAYS = 180               # 長期休み明けの目安
@@ -223,6 +226,41 @@ def _trouble_proxy(horse: dict, detail: dict) -> str | None:
 
 def _plan_points(plan: list[dict]) -> int:
     return sum(len(b.get("combos") or []) for b in plan)
+
+
+
+def evaluate_open_race(detail: dict, block: dict | None) -> dict | None:
+    """厳選 since 2026-12-09: the open race.
+
+    Measured on the settled payouts of 508 races (11/19-12/08, walk-
+    forward original probabilities): the old procedure's picks
+    (evaluate_seisen, kept below for reference) returned 98% on NAR
+    against 117% for the races it did not pick, and 68% on its own
+    bets.  The races where the original's ◎ has a 22-32% win
+    probability, bought as 馬連 ◎ to the 2nd-5th, returned 130% on NAR
+    (110% / 149% by half) and 108% on JRA (112% / 106%) — the only shape
+    above 100% in both halves on both circuits.
+    """
+    if not isinstance(block, dict) or block.get("oddsUsed") is not False:
+        return None
+    if detail.get("surface") == "障害":
+        return None
+    hs = [h for h in block.get("horses") or []
+          if isinstance(h, dict) and h.get("abilityRank")
+          and h.get("probability") is not None]
+    if len(hs) < 5:
+        return None
+    hs.sort(key=lambda h: h["abilityRank"])
+    p0 = float(hs[0]["probability"])
+    if not (OPEN_P_MIN <= p0 < OPEN_P_MAX):
+        return None
+    top = int(hs[0]["horseNumber"])
+    partners = [int(h["horseNumber"]) for h in hs[1:5]]
+    return {"category": "混戦",
+            "reason": (f"◎{top}番の勝率{p0:.0%}の混戦。過去の払戻で、この形は"
+                       f"◎から馬連で2〜5番手へ流すのが一番プラスでした。"),
+            "plan": [{"kind": "馬連", "combos": [[top, x] for x in partners]}],
+            "score": p0}
 
 
 def evaluate_seisen(detail: dict, block: dict | None) -> dict | None:
@@ -403,12 +441,11 @@ def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
         if not isinstance(detail, dict):
             continue
         block = researched.get(rid) or detail.get("fourPillar")
-        verdict = evaluate_seisen(detail, block)
+        verdict = evaluate_open_race(detail, block)
         if verdict:
             seisen_candidates[circuit].append({"raceId": rid, **verdict})
     for circuit, cands in seisen_candidates.items():
-        cands.sort(key=lambda v: ({"A": 0, "B": 1, "C": 2}[v["category"]],
-                                  -float(v["score"])))
+        cands.sort(key=lambda v: -float(v["score"]))
         for v in cands[:MAX_SEISEN_PER_CIRCUIT]:
             races[v["raceId"]]["categories"].append("seisen")
             races[v["raceId"]]["seisen"] = {
