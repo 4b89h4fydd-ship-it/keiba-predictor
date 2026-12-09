@@ -9,10 +9,7 @@ name: arvexq-odds-history
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "50 0 * * *"
-    - cron: "35 6 * * *"
-
+  # schedule removed 2026-12-09 (owner: 飛ばされすぎ): research/shadow job, run by hand when needed
 permissions:
   contents: write
   actions: write

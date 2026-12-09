@@ -7,10 +7,7 @@ name: arvexq-bet-shadow
 
 on:
   workflow_dispatch:
-  schedule:
-    # 23:47 JST, after the day's results are ingested.
-    - cron: "47 14 * * *"
-
+  # schedule removed 2026-12-09 (owner: 飛ばされすぎ): research/shadow job, run by hand when needed
 permissions:
   contents: write
 

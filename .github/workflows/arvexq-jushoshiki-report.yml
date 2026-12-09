@@ -12,11 +12,7 @@ name: arvexq-jushoshiki-report
 
 on:
   workflow_dispatch:
-  schedule:
-    # 00:52 JST, after result ingest, the bet shadow and the
-    # ensemble shadow (00:32).
-    - cron: "52 15 * * *"
-
+  # schedule removed 2026-12-09 (owner: 飛ばされすぎ): research/shadow job, run by hand when needed
 permissions:
   contents: write
 

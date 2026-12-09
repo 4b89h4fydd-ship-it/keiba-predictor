@@ -71,7 +71,7 @@ name: ARVEXQ Same-Day Prefetch Watchdog
     # when issuance and day-ahead collection matter; GitHub may drop
     # individual slots, but at this density several checks land
     # per hour.
-    - cron: "7,27,47 * * * *"
+    - cron: "7 * * * *"
 
 permissions:
   actions: write

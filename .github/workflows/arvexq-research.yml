@@ -8,10 +8,7 @@ name: arvexq-research
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "23 16 * * *"   # 01:23 JST
-    - cron: "23 19 * * *"   # 04:23 JST (the scheduler drops slots)
-
+  # schedule removed 2026-12-09 (owner: 飛ばされすぎ): research/shadow job, run by hand when needed
 permissions:
   contents: write
 

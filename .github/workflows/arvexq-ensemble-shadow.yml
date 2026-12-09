@@ -13,10 +13,7 @@ name: arvexq-ensemble-shadow
 
 on:
   workflow_dispatch:
-  schedule:
-    # 00:32 JST, after result ingest and the bet shadow (23:47 JST).
-    - cron: "32 15 * * *"
-
+  # schedule removed 2026-12-09 (owner: 飛ばされすぎ): research/shadow job, run by hand when needed
 permissions:
   contents: write
 

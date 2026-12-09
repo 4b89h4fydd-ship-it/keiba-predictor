@@ -14,10 +14,7 @@ on:
         description: "対象日 YYYY-MM-DD（空欄なら当日 JST）"
         required: false
         type: string
-  schedule:
-    - cron: "42 14 * * *"   # 23:42 JST
-    - cron: "17 15 * * *"   # 00:17 JST (second chance; run is idempotent)
-
+  # schedule removed 2026-12-09 (owner: 飛ばされすぎ): research/shadow job, run by hand when needed
 permissions:
   contents: write
 

@@ -15,10 +15,7 @@ name: arvexq-odds-marks-shadow
 
 on:
   workflow_dispatch:
-  schedule:
-    # 01:12 JST, after result ingest and the ensemble shadow (00:32).
-    - cron: "12 16 * * *"
-
+  # schedule removed 2026-12-09 (owner: 飛ばされすぎ): research/shadow job, run by hand when needed
 permissions:
   contents: write
 

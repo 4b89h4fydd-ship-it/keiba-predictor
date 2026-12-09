@@ -35,7 +35,7 @@ on:
   # いくため、15分間隔で当日分を回す（JST 15:00-23:45 =
   # UTC 06:00-14:45）。
   schedule:
-    - cron: "*/15 6-14 * * *"
+    - cron: "*/30 6-14 * * *"
 
 permissions:
   contents: write
