@@ -26,3 +26,31 @@ class OpenRaceTest(TestCase):
         self.assertIsNone(sc.evaluate_open_race({"surface": "障害"}, _block([.28, .2, .15, .12, .1])))
         b = _block([.28, .2, .15, .12, .1]); b["oddsUsed"] = True
         self.assertIsNone(sc.evaluate_open_race({}, b))
+
+
+def _short_block(ps, ana=7):
+    b = _block(ps)
+    b["ticketPlan"] = {"legs": [
+        {"kind": "複勝", "label": "本線", "combos": [[1]]},
+        {"kind": "3連複", "label": "穴", "combos": [[1, 2, ana]], "ana": ana}]}
+    return b
+
+
+class ShortNarTest(TestCase):
+    PS = [.3, .2, .15, .12, .1, .08, .05]
+
+    def test_short_race_with_ana_leg_is_picked(self):
+        v = sc.evaluate_short_nar({"distance": 1200, "surface": "ダート"}, _short_block(self.PS))
+        self.assertEqual(v["category"], "短距離")
+        self.assertEqual([l["label"] for l in v["plan"]], ["本線", "穴"])
+        self.assertAlmostEqual(v["score"], .05)
+
+    def test_long_race_and_no_ana_leg_are_not(self):
+        self.assertIsNone(sc.evaluate_short_nar({"distance": 1400}, _short_block(self.PS)))
+        self.assertIsNone(sc.evaluate_short_nar({"distance": 1600}, _short_block(self.PS)))
+        b = _short_block(self.PS); b["ticketPlan"]["legs"] = b["ticketPlan"]["legs"][:1]
+        self.assertIsNone(sc.evaluate_short_nar({"distance": 1200}, b))
+
+    def test_small_field_and_missing_distance_are_not(self):
+        self.assertIsNone(sc.evaluate_short_nar({"distance": 1200}, _short_block([.3, .3, .2, .1, .1])))
+        self.assertIsNone(sc.evaluate_short_nar({}, _short_block(self.PS)))

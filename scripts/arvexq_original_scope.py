@@ -258,10 +258,54 @@ def evaluate_open_race(detail: dict, block: dict | None) -> dict | None:
     partners = [int(h["horseNumber"]) for h in hs[1:5]]
     return {"category": "混戦",
             "reason": f"◎{top}番の勝率{p0:.0%}の混戦レース。",
-            "plan": ([{"kind": l["kind"], "combos": l["combos"]}
+            "plan": ([{"kind": l["kind"], "label": l.get("label"), "combos": l["combos"]}
                       for l in (block.get("ticketPlan") or {}).get("legs") or []]
                      or [{"kind": "馬連", "combos": [[top, x] for x in partners]}]),
             "score": p0}
+
+
+SHORT_NAR_MAX_DISTANCE = 1400
+
+
+def evaluate_short_nar(detail: dict, block: dict | None) -> dict | None:
+    """厳選 (NAR) since 2026-12-09: the short race with a 穴 leg.
+
+    Walk-forward over 3,650 settled races (Aug-Nov): the 穴 leg
+    (3連複 ◎・○・穴 1点) in NAR races under 1400m returned 115 / 157 /
+    157 / 105% by month (n=1,171) — the only condition above 100% in
+    every month.  Without the five biggest payouts it is 86%, so the
+    scorecard keeps watching it.  Ranked by the 穴 horse's original
+    win probability (the widest gap against its 10x+ odds).
+    """
+    if not isinstance(block, dict) or block.get("oddsUsed") is not False:
+        return None
+    if detail.get("surface") == "障害":
+        return None
+    try:
+        distance = int(detail.get("distance") or 0)
+    except (TypeError, ValueError):
+        return None
+    if not (0 < distance < SHORT_NAR_MAX_DISTANCE):
+        return None
+    hs = [h for h in block.get("horses") or []
+          if isinstance(h, dict) and h.get("abilityRank")
+          and h.get("probability") is not None]
+    if len(hs) < 6:
+        return None
+    legs = (block.get("ticketPlan") or {}).get("legs") or []
+    ana_leg = next((l for l in legs if l.get("label") == "穴"), None)
+    if not ana_leg:
+        return None
+    hs.sort(key=lambda h: h["abilityRank"])
+    top = int(hs[0]["horseNumber"])
+    ana = int(ana_leg.get("ana") or 0)
+    p_ana = next((float(h["probability"]) for h in hs
+                  if int(h["horseNumber"]) == ana), 0.0)
+    return {"category": "短距離",
+            "reason": f"{distance}mの短距離戦。◎{top}番と穴{ana}番の組み合わせ。",
+            "plan": [{"kind": l["kind"], "label": l.get("label"),
+                      "combos": l["combos"]} for l in legs],
+            "score": p_ana}
 
 
 def evaluate_seisen(detail: dict, block: dict | None) -> dict | None:
@@ -442,7 +486,8 @@ def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
         if not isinstance(detail, dict):
             continue
         block = researched.get(rid) or detail.get("fourPillar")
-        verdict = evaluate_open_race(detail, block)
+        verdict = (evaluate_short_nar(detail, block) if circuit == "nar"
+                   else evaluate_open_race(detail, block))
         if verdict:
             seisen_candidates[circuit].append({"raceId": rid, **verdict})
     for circuit, cands in seisen_candidates.items():
