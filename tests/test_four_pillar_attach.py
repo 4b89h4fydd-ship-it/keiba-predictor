@@ -195,11 +195,14 @@ class TicketPlanTest(TestCase):
         self.assertEqual(plan["type"], "本線＋穴")
         self.assertEqual(plan["legs"][1]["kind"], "3連複")
         self.assertEqual(plan["legs"][1]["combos"], [[1, 2, 4]])
+        self.assertEqual(plan["legs"][2], {"kind": "3連複", "label": "穴押さえ",
+                                           "combos": [[1, 2, 5]], "ana": 5})
 
     def test_ana_as_second_uses_the_next_horse(self):
         odds = {1: 2.5, 2: 11.0, 3: 6.0, 4: 12.0, 5: 15.0, 6: 30.0}
         plan = fp._ticket_plan(self._ranked([.3, .2, .15, .1, .1, .08]), odds)
         self.assertEqual(plan["legs"][1]["combos"], [[1, 2, 3]])
+        self.assertEqual(plan["legs"][2]["combos"], [[1, 3, 4]])
 
     def test_no_odds_or_small_field_is_place_only(self):
         self.assertEqual(fp._ticket_plan(self._ranked([.3, .2, .2, .15, .15, .1]))["type"], "複勝")

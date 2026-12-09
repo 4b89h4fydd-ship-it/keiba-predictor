@@ -485,10 +485,23 @@ def _ticket_plan(ranked: list, odds: dict | None = None) -> dict:
         second = nos[1] if nos[1] != ana else nos[2]
         legs.append({"kind": "3連複", "label": "穴", "combos": [sorted([nos[0], second, ana])],
                      "ana": ana})
+        # 2026-12-09 (owner: 両方): 穴押さえ = ◎・○ and the next 10x+
+        # horse, so a buyer can take 穴 alone (1点) or both (2点).
+        # NAR <1400m Aug-Nov: 1点 hit 8.2% ROI 150% (115/157/157/139 by
+        # month), 2点 hit 13.2% ROI 104% (94/107/101/109).
+        ana2 = next((n for n in nos[1:] if n not in (ana, second)
+                     and nos.index(n) > nos.index(ana)
+                     and (odds.get(n) or odds.get(str(n)) or 0) >= 10), None)
+        if ana2 is not None:
+            legs.append({"kind": "3連複", "label": "穴押さえ",
+                         "combos": [sorted([nos[0], second, ana2])], "ana": ana2})
+    partners = [l["ana"] for l in legs if "ana" in l]
     return {"type": "本線＋穴" if ana is not None else "複勝",
-            "axis": [nos[0]], "partners": [ana] if ana is not None else [],
+            "axis": [nos[0]], "partners": partners,
             "combos": [c for leg in legs for c in leg["combos"]], "legs": legs,
             "note": ("本線は◎の複勝。穴は◎・○と、単勝10倍以上で評価が一番高い馬の3連複1点"
+                     + ("。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
+                        if len(partners) > 1 else "")
                      if ana is not None else "◎の複勝1点")}
 
 # ------------------------------------------------------------------
