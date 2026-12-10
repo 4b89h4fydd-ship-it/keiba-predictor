@@ -1,0 +1,56 @@
+name: arvexq-keibabook-collect
+
+# Keibabook training tables (調教, 中央 and 地方) per race, with the
+# member cookie (KEIBABOOK_COOKIES). Saved to the private repo only
+# (rewrite/data/kb_forward/<date>/training.json). Slow on purpose.
+
+on:
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: "Comma-separated YYYY-MM-DD (empty = today and tomorrow JST)"
+        required: false
+        type: string
+      circuits:
+        description: "nar,jra"
+        required: false
+        type: string
+        default: "nar,jra"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: keibabook-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          paths: rewrite/data/kb_forward
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
+      - name: Collect
+        env:
+          KEIBABOOK_COOKIES: ${{ secrets.KEIBABOOK_COOKIES }}
+        run: |
+          D="${{ inputs.dates }}"
+          if [ -z "$D" ]; then D="$(TZ=Asia/Tokyo date +%F),$(TZ=Asia/Tokyo date -d tomorrow +%F)"; fi
+          C="${{ inputs.circuits }}"; [ -n "$C" ] || C="nar,jra"
+          python scripts/keibabook_training_collect.py --dates "$D" --circuits "$C"
+      - if: always()
+        uses: ./.github/actions/nk-private
+        with:
+          mode: push
+          paths: rewrite/data/kb_forward
+          message: "data: keibabook training"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
