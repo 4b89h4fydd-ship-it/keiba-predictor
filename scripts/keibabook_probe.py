@@ -1,0 +1,97 @@
+"""Keibabook (p.keibabook.co.jp) login probe.
+
+Owner order 2026-12-10 ("やって" after joining keibabook web): check that
+the saved cookie (secret KEIBABOOK_COOKIES, Cookie-Editor "Header
+String") opens the member-only training (調教) tables for 地方 and 中央.
+
+Saves the fetched pages under rewrite/data/kb_forward/probe/ (private
+repo only; the path is .gitignored here) and prints only counts, never
+the page content, so the public run log carries none of keibabook's data.
+"""
+from __future__ import annotations
+
+import argparse
+import os
+import re
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+
+import requests
+
+BASE = "https://p.keibabook.co.jp"
+UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) "
+      "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1")
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                   "rewrite", "data", "kb_forward", "probe")
+JST = timezone(timedelta(hours=9))
+
+
+def session() -> requests.Session:
+    raw = os.environ.get("KEIBABOOK_COOKIES", "").strip()
+    if raw.lower().startswith("cookie:"):
+        raw = raw[7:].strip()
+    s = requests.Session()
+    s.headers.update({"User-Agent": UA, "Accept-Language": "ja"})
+    kept = dropped = 0
+    for part in raw.split(";"):
+        if "=" not in part:
+            continue
+        k, v = part.strip().split("=", 1)
+        try:
+            (k + v).encode("latin-1")
+        except UnicodeEncodeError:
+            dropped += 1
+            continue
+        s.cookies.set(k.strip(), v.strip(), domain=".keibabook.co.jp")
+        kept += 1
+    print(f"cookies kept={kept} dropped={dropped} names={sorted(c.name for c in s.cookies)}")
+    return s
+
+
+def get(s, path: str) -> str:
+    r = s.get(BASE + path, timeout=30)
+    r.encoding = "utf-8"
+    time.sleep(1.5)
+    return r.text
+
+
+def summary(name: str, html: str) -> None:
+    os.makedirs(OUT, exist_ok=True)
+    with open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8") as f:
+        f.write(html)
+    body = re.sub(r"<script.*?</script>|<style.*?</style>", "", html, flags=re.S)
+    text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body))
+    ntimes = len(re.findall(r"\b\d{2}\.\d\b", text))
+    cls = sorted(set(re.findall(r'class="([a-z_]*(?:cyokyo|oikiri|time|kaisetu)[a-z_]*)', html)))[:12]
+    print(f"[{name}] bytes={len(html)} logout={'ログアウト' in text} "
+          f"login_link={'>ログイン<' in html} tables={html.count('<table')} "
+          f"rows={html.count('<tr')} times={ntimes} classes={cls}")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--chihou-date", default=datetime.now(JST).strftime("%Y%m%d"))
+    ap.add_argument("--cyuou-date", default="20261206")
+    a = ap.parse_args()
+    s = session()
+    top = get(s, "/")
+    summary("top", top)
+    day = get(s, f"/chihou/nittei/{a.chihou_date}")
+    races = re.findall(r'href="(/chihou/syutuba/\d+)"', day)
+    print("chihou races", len(races))
+    if races:
+        card = get(s, races[0])
+        cy = re.findall(r'href="(/chihou/cyokyo/[\d/]+)"', card)
+        if cy:
+            summary("chihou_cyokyo", get(s, cy[0]))
+    day = get(s, f"/cyuou/nittei/{a.cyuou_date}")
+    cy = re.findall(r'href="(/cyuou/cyokyo/[\d/]+)"', day)
+    print("cyuou cyokyo links", len(cy))
+    if cy:
+        summary("cyuou_cyokyo", get(s, cy[-1]))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

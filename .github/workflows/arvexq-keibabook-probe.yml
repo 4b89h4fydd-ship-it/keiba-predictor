@@ -1,0 +1,39 @@
+name: arvexq-keibabook-probe
+
+# Checks that the keibabook member cookie (KEIBABOOK_COOKIES) opens the
+# training tables. Pages go to the private repo only; the log prints counts.
+
+on:
+  workflow_dispatch:
+    inputs:
+      chihou_date:
+        description: "地方 date YYYYMMDD (empty = today JST)"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Probe
+        env:
+          KEIBABOOK_COOKIES: ${{ secrets.KEIBABOOK_COOKIES }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.chihou_date }}" ]; then ARGS="--chihou-date ${{ inputs.chihou_date }}"; fi
+          python scripts/keibabook_probe.py $ARGS
+      - uses: ./.github/actions/nk-private
+        with:
+          mode: push
+          paths: rewrite/data/kb_forward
+          message: "data: keibabook probe pages"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
