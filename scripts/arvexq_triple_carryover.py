@@ -91,6 +91,7 @@ def main() -> int:
         for w in ("キャリーオーバー", "トリプル馬単"):
             for m in list(re.finditer(w, flat))[:4]:
                 print(f"[snippet {w}] " + flat[max(0, m.start() - 200):m.end() + 300], file=sys.stderr)
+        print(f"[head] status={getattr(locals().get('r'), 'status_code', None)} " + flat[:600], file=sys.stderr)
         print(f"[page] bytes={len(page)} has_triple={'トリプル馬単' in page} has_carry={'キャリーオーバー' in page}", file=sys.stderr)
         print(json.dumps({"carryover": None, "reason": "no トリプル馬単 carryover found on the page"}, ensure_ascii=False))
         return 0
