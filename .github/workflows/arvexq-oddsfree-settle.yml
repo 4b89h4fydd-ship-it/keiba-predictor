@@ -42,13 +42,6 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: Push the private netkeiba data
-        if: ${{ !cancelled() }}
-        uses: ./.github/actions/nk-private
-        with:
-          mode: push
-          paths: "rewrite/data/oddsfree_nar/dataset.json rewrite/data/oddsfree_jra/dataset.json rewrite/data/oddsfree_settle"
-          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - name: Settle odds-free training records and commit
         run: |
           git config user.name "github-actions[bot]"
@@ -72,3 +65,14 @@ jobs:
           done
           echo "::error::oddsfree settle could not be pushed"
           exit 1
+      # 2026-12-10: this step used to run BEFORE the settle step, so it
+      # always found nothing to push and every day's appended records
+      # (47 NAR races on 12/09) were thrown away with the runner; the
+      # private dataset.json stayed at 12/07 (NAR) / 12/06 (JRA).
+      - name: Push the private netkeiba data
+        if: ${{ !cancelled() }}
+        uses: ./.github/actions/nk-private
+        with:
+          mode: push
+          paths: "rewrite/data/oddsfree_nar/dataset.json rewrite/data/oddsfree_jra/dataset.json rewrite/data/oddsfree_settle"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}

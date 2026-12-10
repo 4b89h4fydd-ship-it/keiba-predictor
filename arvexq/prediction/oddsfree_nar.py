@@ -144,14 +144,39 @@ def nar_feat_raw(race, n):
     return out
 
 
+def race_signal_values(race, k):
+    """{horse_number: value} for one signal over the race's field,
+    with one coverage repair applied identically to training and
+    serving records (material coverage survey, 2026-12-10):
+
+    * press_cp — the CP予想 column marks only the few horses it
+      picks, so an unmarked runner was stored as missing (about 37%
+      of NAR runners carried a value). When the race carries a CP
+      mark for any runner, an unmarked runner is 0 (no mark), the
+      same rule press_all already follows.
+
+    nk_avg5 is left as collected: the page leaves it blank for about
+    one runner in six (12/02 on), but it is the rounded mean of the
+    last five figures, which nk_recent5 already carries. Filling it
+    from nk_recent5 was tried (walk-forward 12/02-12/07, 186 NAR
+    races: log loss 1.7538 -> 1.7552, ◎ hit 39.2% -> 38.7%) and
+    dropped; press_cp alone: 1.7538 -> 1.7541, ◎ unchanged.
+    """
+    sig = race.get('signals') or {}
+    field = race['field']
+    vals = {n: (sig.get(str(n)) or {}).get(k) for n in field}
+    if k == 'press_cp':
+        if any(v is not None for v in vals.values()):
+            vals = {n: (0.0 if v is None else v) for n, v in vals.items()}
+    return vals
+
+
 def build_features(race, extra_drop=()):
     """{horse_number: [features]}, feature names — NAR v2 config."""
     sig = race['signals']
     field = race['field']
     kept = [k for k in SIGNALS if k not in NAR_DROP and k not in extra_drop]
-    pcts = {k: pct_rank({n: (sig.get(str(n)) or {}).get(k)
-                         for n in field})
-            for k in kept}
+    pcts = {k: pct_rank(race_signal_values(race, k)) for k in kept}
     names = []
     for k in kept:
         names += [k + '_pct', k + '_miss']

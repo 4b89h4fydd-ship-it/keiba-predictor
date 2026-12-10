@@ -282,6 +282,28 @@ class ParserTests(unittest.TestCase):
         self.assertIn("有利な脚質", tabs)
         self.assertIn("得意な騎手", tabs)
 
+    def test_course_tab_discovery_skips_foreign_links(self):
+        # 2026-12-10: links elsewhere on the page whose text says
+        # 騎手 (a premium sign-up link carrying the course-analysis
+        # URL, the 出走馬 section) must not be taken for the tab;
+        # a tab that is not linked falls back to its known URL.
+        html = ('<a href="https://regist.netkeiba.com/?pid=premium&'
+                'return=data_list.html?race_id=7&mode=courseanalysis'
+                '&cid=2">騎手</a>'
+                '<a href="/race/data_list.html?race_id=7&mode=concerned'
+                '&cid=0">騎手</a>'
+                '<a href="/race/data_list.html?race_id=7&'
+                'mode=courseanalysis&cid=3#race_data__menu">調教師</a>')
+        tabs = nk.discover_course_tabs(html, "7")
+        self.assertEqual(tabs["得意な調教師"],
+                         "/race/data_list.html?race_id=7&"
+                         "mode=courseanalysis&cid=3")
+        self.assertEqual(tabs["得意な騎手"],
+                         "data_list.html?race_id=7&"
+                         "mode=courseanalysis&cid=2")
+        self.assertEqual(tabs["得意な種牡馬"],
+                         "data_list.html?race_id=7&mode=coursedata&cid=1")
+
     def test_barometer(self):
         values = nk.parse_barometer(BAROMETER_HTML)
         self.assertEqual(values, {"1": 59.0, "2": 50.0, "3": 61.0})

@@ -2012,21 +2012,55 @@ def parse_course_table(html: str):
     return best
 
 
-def discover_course_tabs(html: str) -> dict:
+# The course-analysis tab URLs, as the page itself links them
+# (checked 2026-12-10 on nar.netkeiba.com): 枠順 / 脚質 / 騎手 / 調教師
+# are mode=courseanalysis&cid=0..3 and 種牡馬 is mode=coursedata&cid=1.
+# Used when the page's own links cannot be read.
+_COURSE_TAB_QUERY = {
+    "有利な枠順": "mode=courseanalysis&cid=0",
+    "有利な脚質": "mode=courseanalysis&cid=1",
+    "得意な騎手": "mode=courseanalysis&cid=2",
+    "得意な調教師": "mode=courseanalysis&cid=3",
+    "得意な種牡馬": "mode=coursedata&cid=1",
+}
+
+
+def discover_course_tabs(html: str, race_id: str | None = None) -> dict:
     """コース分析ページのタブリンクから {セクション名: URL} を
-    発見する（cid の番号順を仮定しない）。"""
+    発見する（cid の番号順を仮定しない）。
+
+    2026-12-10: only a real tab link counts — a data_list.html link
+    for this race with mode=courseanalysis / coursedata and a cid.
+    The page also carries other links whose text says 騎手 / 枠 /
+    種牡馬 (the 出走馬 section, premium sign-up links that carry the
+    course-analysis URL as their return address); taking the first
+    of those made every tab but 調教師 fetch the wrong page, so the
+    jockey table was collected for 1 race in 4 days.  A section whose
+    tab link is not found falls back to the known URL."""
     soup = BeautifulSoup(html, "html.parser")
     found: dict = {}
     for a in soup.find_all("a", href=True):
         href = a["href"]
-        if "courseanalysis" not in href and "cid=" not in href:
+        if "data_list.html" not in href or "cid=" not in href:
+            continue
+        if "mode=courseanalysis" not in href \
+                and "mode=coursedata" not in href:
+            continue
+        if race_id and f"race_id={race_id}" not in href:
+            continue
+        if "regist" in href or "login" in href:
             continue
         text = clean_text(a.get_text(" ", strip=True))
         for section, keys in _COURSE_SECTIONS:
             if section in found:
                 continue
             if any(k in text for k in keys):
-                found[section] = href
+                found[section] = href.split("#", 1)[0]
+                break
+    if race_id:
+        for section, query in _COURSE_TAB_QUERY.items():
+            found.setdefault(
+                section, f"data_list.html?race_id={race_id}&{query}")
     return found
 
 
@@ -3943,6 +3977,32 @@ class DayCollector:
         self.store[circuit]["newspaper"][race_id] = {
             "columns": columns, "horses": horses}
 
+    # 2026-12-10 (material coverage survey): the straight-stretch
+    # rating (3 = 大きく伸びる / 2 = 伸びる / 1 = 少し伸びる) that the
+    # old browser collection carried has never been parsed here —
+    # parse_pace leaves "stretch" None — and its markup is behind the
+    # premium login, so it cannot be read from outside.  For the
+    # first STRETCH_PROBE_RACES races of each circuit per run, a raw
+    # excerpt of the page around the first 伸び is saved in the race's
+    # pace entry ("_stretch_probe", private store only) so the parser
+    # can be written against the real markup.  Remove once parsed.
+    STRETCH_PROBE_RACES = 2
+    STRETCH_PROBE_CHARS = 2500
+
+    def _stretch_probe(self, circuit, url, html):
+        done = getattr(self, "_stretch_probe_done", None)
+        if done is None:
+            done = self._stretch_probe_done = {}
+        if done.get(circuit, 0) >= self.STRETCH_PROBE_RACES * 3:
+            return None
+        at = html.find("伸び")
+        if at < 0:
+            return None
+        done[circuit] = done.get(circuit, 0) + 1
+        half = self.STRETCH_PROBE_CHARS // 2
+        return {"url": url, "count": html.count("伸び"),
+                "html": html[max(0, at - half):at + half]}
+
     def _collect_pace(self, race_id, circuit, aq_id, roster,
                       shutuba_html):
         template = os.environ.get("NK_PACE_URL_TEMPLATE")
@@ -3971,10 +4031,14 @@ class DayCollector:
         best = None
         best_phases = -1
         style_donor = None
+        probes = []
         for url in candidates:
             try:
                 html = self.get(url)
                 describe_page(html, f"pace {race_id}")
+                probe = self._stretch_probe(circuit, url, html)
+                if probe:
+                    probes.append(probe)
                 result = parse_pace(html, roster, circuit)
             except CollectError as exc:
                 last_error = str(exc)
@@ -4018,6 +4082,9 @@ class DayCollector:
                     if entry.get("stretch") is None \
                             and donor.get("stretch") is not None:
                         entry["stretch"] = donor["stretch"]
+            if probes:
+                best = dict(best)
+                best["_stretch_probe"] = probes
             self.store[circuit]["pace"][race_id] = best
             return
         self.fail(circuit, race_id, aq_id, "pace", last_error)
@@ -4025,7 +4092,13 @@ class DayCollector:
     def _collect_course(self, race_id, circuit, aq_id, track, meta):
         surface = meta.get("surface")
         distance = meta.get("distance")
-        cache_key = (circuit, track, surface, distance)
+        # The persons tables (得意な騎手 / 得意な調教師) list THIS
+        # race's runners — each row ends with the horse name the
+        # materials builder joins on — so a table cached from
+        # another race on the same course matched only the horses
+        # the two races shared (course_trainer about 50%,
+        # 2026-12-10 survey).  Cache per race.
+        cache_key = (circuit, race_id)
         if cache_key in self.course_cache:
             sections, period, descriptor = self.course_cache[
                 cache_key]
@@ -4038,7 +4111,7 @@ class DayCollector:
                 describe_tables(html, f"course {race_id}")
                 period = parse_aggregation_period(html)
                 descriptor = parse_course_descriptor(html, track)
-                tabs = discover_course_tabs(html)
+                tabs = discover_course_tabs(html, race_id)
                 sections = {}
                 for section, _keys in _COURSE_SECTIONS:
                     tab_url = tabs.get(section)
