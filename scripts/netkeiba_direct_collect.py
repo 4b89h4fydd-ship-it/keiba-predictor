@@ -4052,9 +4052,18 @@ class DayCollector:
         best_phases = -1
         style_donor = None
         probes = []
-        for url in candidates:
+        # 2026-12-10 (owner: "出走表の下にあるやろ"): the 出馬表 page
+        # itself carries the race's 展開予想 at the bottom, and it is
+        # already fetched for the roster, so it is tried first with no
+        # extra request.  On 12/10 midday every newspaper candidate
+        # came back without positions for 12/11 (47/47 pace failures).
+        shutuba_url = f"https://{pc}/race/shutuba.html?race_id={race_id}"
+        pages = ([(shutuba_url, shutuba_html)] if shutuba_html else []) \
+            + [(u, None) for u in candidates]
+        for url, prefetched in pages:
             try:
-                html = self.get(url)
+                html = prefetched if prefetched is not None \
+                    else self.get(url)
                 describe_page(html, f"pace {race_id}")
                 probe = self._stretch_probe(circuit, url, html)
                 if probe:
