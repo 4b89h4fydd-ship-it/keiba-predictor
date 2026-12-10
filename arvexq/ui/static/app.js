@@ -806,6 +806,12 @@
         return;
       }
       jushoshikiShell('トリプル馬単（' + String(body.venue) + '）');
+      /* The plan follows the latest odds until its formal post
+         (2026-12-10); say which odds it was built from. */
+      var tStamp = String((races[0] && races[0].oddsUpdatedAt) || '');
+      if (/^\d{1,2}:\d{2}/.test(tStamp)) {
+        app.appendChild(el('p', 'odds-time', 'オッズ ' + tStamp.slice(0, 5) + '時点で組んだ買い目'));
+      }
       /* When the file carries the published plans, each race
          below shows the pairs themselves (see triplePlanPairs):
          the narrowed plan's pairs grouped by axis horse, then
