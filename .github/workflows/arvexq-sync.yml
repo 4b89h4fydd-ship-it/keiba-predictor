@@ -19,6 +19,13 @@ name: ARVEXQ Realtime Sync
     - cron: "*/15 22-23 * * *"
     - cron: "*/15 0-14 * * *"
 
+# 2026-12-10: no permissions block, so the job token was read-only and
+# every save of the refreshed packs (odds, results) was refused with 403
+# ("STATIC_API_LANE_PUBLISH_DEFERRED"); the app showed no results today.
+permissions:
+  contents: write
+  actions: write
+
 concurrency:
   group: arvexq-realtime-sync
   # Queue instead of cancelling: on a degraded-scheduler day the one
