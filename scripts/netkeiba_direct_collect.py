@@ -278,6 +278,8 @@ def _saved_session() -> requests.Session | None:
         # the owner logs in on a computer and registers the cookie
         # header ("nkauth=...; other=...") or Cookie-Editor's JSON.
         raw = os.environ.get("NETKEIBA_COOKIES", "").strip()
+        if raw.lower().startswith("cookie:"):
+            raw = raw[7:].strip()
         if raw:
             try:
                 parsed = json.loads(raw)
@@ -293,7 +295,25 @@ def _saved_session() -> requests.Session | None:
                                       "domain": ".netkeiba.com", "path": "/"})
     if not saved:
         return None
-    if not isinstance(saved, list) or not any(c.get("name") == "nkauth" for c in saved):
+    if not isinstance(saved, list):
+        return None
+    # 2026-12-10: a header string exported on the owner's iPhone
+    # carried cookies requests cannot send (non-latin-1 text), and
+    # every request failed, the race list too.  Keep the ones that can
+    # be sent and say how many were dropped.
+    def _sendable(c):
+        try:
+            name, value = str(c.get("name") or ""), str(c.get("value") or "")
+            (name + "=" + value).encode("latin-1")
+        except UnicodeEncodeError:
+            return False
+        return bool(name) and not any(ch in name for ch in " \t\r\n;=,")
+    kept = [c for c in saved if _sendable(c)]
+    if len(kept) < len(saved):
+        log(f"login: dropped {len(saved) - len(kept)} unsendable cookie(s) "
+            f"of {len(saved)}")
+    saved = kept
+    if not any(c.get("name") == "nkauth" for c in saved):
         return None
     session = requests.Session()
     session.headers.update({"User-Agent": UA})
