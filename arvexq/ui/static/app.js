@@ -1115,11 +1115,30 @@
      card is applied (狙い = half-and-half 勝率 × odds ≥ 1 under 10x):
      "買い 5・6番" or "見送り".  Nothing for a settled race or one
      whose mixed 勝率 cannot be drawn. */
+  /* 高知の「消し」(2026-12-11, owner "はい"): runners whose rider
+     ran down their last Kochi start in the official post-race comment
+     (scripts/arvexq_kochi_flags.py).  detail.kochiFlags = {number:
+     {flag, reason}}; such a runner is never 狙い. */
+  var kochiFlagCache = {};
+  function loadKochiFlags(id) {
+    var m = /^nar-(\d{4}-\d{2}-\d{2})-高知-/.exec(String(id || ''));
+    if (!m) return Promise.resolve(null);
+    if (!kochiFlagCache[m[1]]) {
+      kochiFlagCache[m[1]] = fetchJson(arvexqBasePath() + 'api-static/kochi-flags/' + m[1] + '.json')
+        .then(function (b) { return (b && b.races) || {}; }, function () { return {}; });
+    }
+    return kochiFlagCache[m[1]].then(function (races) { return races[id] || null; });
+  }
   function loadRaceWithLiveOdds(id) {
     return fetchJson(staticRaceUrl(id)).then(function (body) {
       var detail = (body && body.detail) || {};
       return fetchJson(staticLiveOddsUrl(id)).then(function (live) {
         overlayLiveOdds(detail, live);
+        return detail;
+      }, function () { return detail; });
+    }).then(function (detail) {
+      return loadKochiFlags(id).then(function (f) {
+        if (f) detail.kochiFlags = f;
         return detail;
       }, function () { return detail; });
     });
@@ -1128,7 +1147,8 @@
     if (!detail || (detail.result && detail.result.status === '確定')) return null;
     var blend = blendedByNumber(raceRows(detail), fourPillarByNumber(detail));
     if (!blend) return null;
-    return Object.keys(blend).filter(function (k) { return blend[k].aim; })
+    var kf = detail.kochiFlags || {};
+    return Object.keys(blend).filter(function (k) { return blend[k].aim && !kf[k]; })
       .map(Number).sort(function (a, b) { return a - b; });
   }
   function fillAimChip(chip, id) {
@@ -1141,6 +1161,11 @@
       if (sk.length) {
         var sc = el('span', 'aim-list-chip steam', '売れてる ' + sk.join('・') + '番');
         chip.parentNode && chip.parentNode.insertBefore(sc, chip.nextSibling);
+      }
+      var kk = detail.kochiFlags ? Object.keys(detail.kochiFlags).map(Number).sort(function (a, b) { return a - b; }) : [];
+      if (kk.length) {
+        var kc = el('span', 'aim-list-chip keshi', '消し ' + kk.join('・') + '番');
+        chip.parentNode && chip.parentNode.insertBefore(kc, chip.nextSibling);
       }
     }).catch(function () { chip.remove(); });
   }
@@ -2567,8 +2592,14 @@
           }
           var nameTd = el('td', 'name');
           var hn = el('div', 'hname', row.name);
-          if (blend && blend[row.number] && blend[row.number].aim) {
+          var kfl = detail.kochiFlags && detail.kochiFlags[String(row.number)];
+          if (blend && blend[row.number] && blend[row.number].aim && !kfl) {
             hn.insertBefore(el('span', 'aim-chip', '狙い'), hn.firstChild);
+          }
+          if (kfl) {
+            var kchip = el('span', 'keshi-chip', '消し');
+            kchip.title = kfl.reason || '';
+            hn.insertBefore(kchip, hn.firstChild);
           }
           var st = detail.steam && detail.steam[String(row.number)];
           if (st && !(detail.result && detail.result.status === '確定')) {
@@ -2596,7 +2627,10 @@
            the race is settled, nor where the mixed 勝率 cannot be
            drawn. */
         if (blend && !(detail.result && detail.result.status === '確定')) {
-          var aimRows = rows.filter(function (r) { return blend[r.number] && blend[r.number].aim; })
+          var aimRows = rows.filter(function (r) {
+            return blend[r.number] && blend[r.number].aim
+              && !(detail.kochiFlags && detail.kochiFlags[String(r.number)]);
+          })
             .sort(function (a, b) { return a.number - b.number; });
           var betBox = el('div', 'aim-bets' + (aimRows.length ? '' : ' none'));
           betBox.appendChild(el('span', 'aim-bets-label', '買い目'));

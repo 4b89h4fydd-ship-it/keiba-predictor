@@ -224,3 +224,8 @@ table.racecard td.name .aim-chip{display:inline-block;margin-right:6px;padding:0
 .aim-list-chip.steam{background:#1565c0}
 .triple-carryover{margin:4px 0 6px;font-size:13px;color:#777}
 .triple-carryover.on{padding:8px 12px;border-radius:8px;background:#fff8e1;border:1px solid #ffcc80;color:#e65100;font-weight:700;font-size:15px}
+
+/* 高知の「消し」(前走で騎手がダメ出し) */
+.keshi-chip { display:inline-block; margin-right:4px; padding:0 5px; border-radius:4px;
+  background:#6b7280; color:#fff; font-size:11px; font-weight:700; line-height:16px; }
+.aim-list-chip.keshi { background:#6b7280; color:#fff; }

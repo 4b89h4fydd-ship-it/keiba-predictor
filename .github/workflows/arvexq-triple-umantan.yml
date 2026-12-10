@@ -58,9 +58,10 @@ jobs:
             git checkout -q -B triple-umantan origin/main
             python scripts/arvexq_auto_triple.py --date "$DATE"
             python scripts/arvexq_triple_carryover.py --date "$DATE" || true
+            python scripts/arvexq_kochi_flags.py --date "$DATE" || echo "::warning::kochi flags not built"
             python scripts/arvexq_auto_win5.py || echo "::warning::WIN5 not built"
             python scripts/arvexq_result_card.py --date "$DATE" --picks || echo "::warning::picks card not built"
-            git add arvexq/ui/static/api-static/triple-umantan arvexq/ui/static/api-static/win5 arvexq/ui/static/api-static/result-card arvexq/ui/static/api-static/triple-carryover
+            git add arvexq/ui/static/api-static/triple-umantan arvexq/ui/static/api-static/win5 arvexq/ui/static/api-static/result-card arvexq/ui/static/api-static/triple-carryover arvexq/ui/static/api-static/kochi-flags
             if git diff --cached --quiet; then
               echo "TRIPLE_UNCHANGED"
               exit 0
