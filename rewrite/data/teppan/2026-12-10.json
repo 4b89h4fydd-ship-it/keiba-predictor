@@ -1,11 +1,11 @@
 {
  "date": "2026-12-10",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-10T08:19:54+09:00",
+ "generatedAt": "2026-12-10T20:22:42+09:00",
  "trainedRaces": 23138,
  "marketCoef": 1.0416,
  "threshold": 0.2195,
- "racesChecked": 35,
+ "racesChecked": 33,
  "minOdds": 1.0,
  "record": {
   "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
@@ -23,8 +23,8 @@
    "course": "ダート1500m",
    "horseNumber": 4,
    "name": "ボーントゥラブユー",
-   "morningOdds": 1.4,
-   "score": 0.3075,
+   "morningOdds": 1.0,
+   "score": 0.3074,
    "reasons": [
     "前に行ける（先行力がある）",
     "この距離での時計が上位",
