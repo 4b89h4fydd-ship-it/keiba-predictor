@@ -71,6 +71,57 @@
   function staticLiveOddsUrl(id) {
     return arvexqBasePath() + 'api-static/live-odds/' + encodeURIComponent(String(id || '')) + '.json';
   }
+  /* Live odds on the race card (2026-12-10, owner: "つぎ" after
+     the half-and-half 勝率 went live).  The race pack's odds change
+     only when the realtime sync runs, and GitHub drops most of its
+     scheduled runs (12/09: 船橋10R odds stamped 13:15 and 18:29
+     only), while the odds-history job republishes the official
+     odds every 15-20 minutes under api-static/live-odds/.  When
+     that file is newer than the pack's stamp, its win odds,
+     popularity and scratches replace the pack's, so the 勝率 and
+     狙い follow them.  Returns the time shown, or null. */
+  function packOddsTime(detail) {
+    var t = String(detail.oddsUpdatedAt || '');
+    if (/^\d{1,2}:\d{2}/.test(t) && detail.date) {
+      var d = new Date(String(detail.date) + 'T' + (t.length === 5 ? t + ':00' : t) + '+09:00');
+      return isNaN(d.getTime()) ? null : d;
+    }
+    var iso = new Date(t);
+    return isNaN(iso.getTime()) ? null : iso;
+  }
+  function overlayLiveOdds(detail, live) {
+    if (!live || !live.ok || String(live.race_id || '') !== String(detail.id || '')) return null;
+    if (detail.result && detail.result.status === '確定') return null;
+    var liveAt = new Date(String(live.oddsUpdatedAt || ''));
+    if (isNaN(liveAt.getTime())) return null;
+    var packAt = packOddsTime(detail);
+    if (packAt && packAt.getTime() >= liveAt.getTime()) return null;
+    var byNo = {};
+    (Array.isArray(live.odds) ? live.odds : []).forEach(function (o) {
+      if (o && o.horse_no != null) byNo[Number(o.horse_no)] = o;
+    });
+    var used = 0;
+    (detail.horses || []).forEach(function (h) {
+      var o = h && byNo[Number(h.horseNumber)];
+      if (!o) return;
+      if (o.scratched) { h.scratched = true; used++; return; }
+      var w = Number(o.win_odds);
+      if (isFinite(w) && w > 0) { h.winOdds = w; used++; }
+      var pop = Number(o.popularity);
+      if (isFinite(pop) && pop >= 1) h.popularity = pop;
+    });
+    if (!used) return null;
+    detail.oddsUpdatedAt = liveAt.toISOString();
+    return liveAt;
+  }
+  function oddsTimeLabel(detail) {
+    var d = packOddsTime(detail);
+    if (!d) return '';
+    var j = new Date(d.getTime() + 9 * 3600 * 1000);
+    var hh = j.getUTCHours(), mm = j.getUTCMinutes();
+    return 'オッズ ' + hh + ':' + (mm < 10 ? '0' : '') + mm + '時点';
+  }
+
   function staticTripleUrl(date) {
     return arvexqBasePath() + 'api-static/triple-umantan/' + encodeURIComponent(String(date || '')) + '.json';
   }
@@ -2346,6 +2397,8 @@
         tags.appendChild(dgChip);
       }
       app.appendChild(tags);
+      var oddsLabel = (detail.result && detail.result.status === '確定') ? '' : oddsTimeLabel(detail);
+      if (oddsLabel) app.appendChild(el('p', 'odds-time', oddsLabel));
       var marks = marksByNumber(detail);
       var fpByNo = fourPillarByNumber(detail);
       var hasFp = Object.keys(fpByNo).length > 0;
@@ -2471,6 +2524,11 @@
     if (raceCache[id]) { done(raceCache[id]); return; }
     fetchJson(staticRaceUrl(id)).then(function (body) {
       var detail = (body && body.detail) || {};
+      return fetchJson(staticLiveOddsUrl(id)).then(function (live) {
+        overlayLiveOdds(detail, live);
+        return detail;
+      }, function () { return detail; });
+    }).then(function (detail) {
       raceCache[id] = detail;
       done(detail);
     }).catch(function () {

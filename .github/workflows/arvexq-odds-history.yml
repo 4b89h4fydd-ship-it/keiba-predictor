@@ -9,17 +9,56 @@ name: arvexq-odds-history
 
 on:
   workflow_dispatch:
+  # 2026-12-10: the race card now reads api-static/live-odds/ (the
+  # 半々 勝率 and 狙い follow the odds), so the job must run every race
+  # day without a hand start.  GitHub drops most scheduled runs, so it
+  # rides the static API lane, which completes many times a day; the
+  # gate job below starts it only between 08:30 and 21:00 JST and only
+  # when no other run of this workflow is already collecting.
+  workflow_run:
+    workflows: ["ARVEXQ Static API"]
+    types: [completed]
+    branches: [main]
   # schedule removed 2026-12-09 (owner: 飛ばされすぎ): research/shadow job, run by hand when needed
 permissions:
   contents: write
   actions: write
 
-concurrency:
-  group: arvexq-odds-history
-  cancel-in-progress: false
-
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          EVENT: ${{ github.event_name }}
+          SELF: ${{ github.run_id }}
+        run: |
+          HM=$(TZ=Asia/Tokyo date +%H%M)
+          if [ "$EVENT" != workflow_dispatch ] && { [ "$HM" -lt 0830 ] || [ "$HM" -ge 2100 ]; }; then
+            echo "outside 08:30-21:00 JST ($HM)"; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          # a hand start, or the job's own 5.5-hour hand-over, always
+          # goes ahead: the collect job's concurrency queues it behind
+          # the run that is finishing
+          if [ "$EVENT" = workflow_dispatch ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          BUSY=$(gh run list -R "$REPO" -w arvexq-odds-history.yml -L 20 \
+            --json databaseId,status --jq "[.[]|select(.databaseId != $SELF and (.status == \"in_progress\" or .status == \"queued\"))]|length")
+          if [ "${BUSY:-0}" -gt 0 ]; then
+            echo "already collecting ($BUSY run(s))"; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          echo "go=true" >> "$GITHUB_OUTPUT"
+
   collect:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
+    concurrency:
+      group: arvexq-odds-history
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
