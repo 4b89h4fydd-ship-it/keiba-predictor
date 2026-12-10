@@ -27,6 +27,14 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(ROOT, "arvexq", "ui", "static", "api-static", "triple-carryover")
 URL = "https://www.nankankeiba.com/"
+# nankankeiba.com blocks requests from outside Japan (GitHub runners), so
+# fall back to other public pages that mention the トリプル馬単 carryover.
+FALLBACK_URLS = (
+    "https://www.spat4.jp/keiba/pc",
+    "https://nar.netkeiba.com/top/",
+    "https://www.oddspark.com/keiba/",
+    "https://www.keiba.go.jp/",
+)
 VENUES = ("大井", "川崎", "船橋", "浦和")
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
@@ -68,6 +76,35 @@ def parse(page: str) -> dict[str, int]:
     return out
 
 
+def parse_generic(page: str, venue: str | None) -> dict[str, int]:
+    """Page says 'トリプル馬単 ... キャリーオーバー N円' without a venue name."""
+    if not venue:
+        return {}
+    text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", page, flags=re.S | re.I)
+    text = re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", " ", text)))
+    for m in re.finditer(r"トリプル馬単", text):
+        win = text[max(0, m.start() - 120):m.end() + 160]
+        c = re.search(r"キャリーオーバー\s*[:：]?\s*(?:発生中?)?\s*[:：]?\s*((?:\d[\d,]*億)?(?:\d[\d,]*万)?\d[\d,]*円)", win)
+        if c and yen(c.group(1)):
+            return {venue: yen(c.group(1))}
+    return {}
+
+
+def today_venue(date: str) -> str | None:
+    try:
+        p = os.path.join(os.path.dirname(OUT_DIR), "triple-umantan", f"{date}.json")
+        return json.load(open(p, encoding="utf-8")).get("venue")
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def fetch(url: str) -> tuple[int, str]:
+    import requests
+    r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "ja"}, timeout=20)
+    r.encoding = r.apparent_encoding or "utf-8"
+    return r.status_code, r.text
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date().isoformat())
@@ -77,28 +114,41 @@ def main() -> int:
         if a.html:
             page = open(a.html, encoding="utf-8", errors="replace").read()
         else:
-            import requests
-            r = requests.get(URL, headers={"User-Agent": UA}, timeout=20)
-            r.encoding = r.apparent_encoding or "utf-8"
-            page = r.text
+            page = ""
     except Exception as exc:  # noqa: BLE001 - never break the host job
         print(json.dumps({"carryover": None, "reason": f"fetch failed: {exc}"}, ensure_ascii=False))
         return 0
-    venues = parse(page)
+    venue = today_venue(a.date)
+    source = URL
+    if a.html:
+        venues = parse(page) or parse_generic(page, venue)
+    else:
+        venues = {}
+        for u in (URL,) + FALLBACK_URLS:
+            try:
+                st, pg = fetch(u)
+            except Exception as exc:  # noqa: BLE001
+                print(f"[try] {u} error {exc}", file=sys.stderr)
+                continue
+            got = parse(pg) or parse_generic(pg, venue)
+            print(f"[try] {u} status={st} bytes={len(pg)} triple={'トリプル馬単' in pg} carry={'キャリーオーバー' in pg} found={got}", file=sys.stderr)
+            if got:
+                venues, page, source = got, pg, u
+                break
+            page = pg
     if not venues:
         # show what the page has around the words (public page text)
         flat = re.sub(r"\s+", " ", page)
         for w in ("キャリーオーバー", "トリプル馬単"):
             for m in list(re.finditer(w, flat))[:4]:
                 print(f"[snippet {w}] " + flat[max(0, m.start() - 200):m.end() + 300], file=sys.stderr)
-        print(f"[head] status={getattr(locals().get('r'), 'status_code', None)} " + flat[:600], file=sys.stderr)
-        print(f"[page] bytes={len(page)} has_triple={'トリプル馬単' in page} has_carry={'キャリーオーバー' in page}", file=sys.stderr)
+                print(f"[page] bytes={len(page)} has_triple={'トリプル馬単' in page} has_carry={'キャリーオーバー' in page}", file=sys.stderr)
         print(json.dumps({"carryover": None, "reason": "no トリプル馬単 carryover found on the page"}, ensure_ascii=False))
         return 0
     os.makedirs(OUT_DIR, exist_ok=True)
     body = {"date": a.date,
             "checkedAt": dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec="minutes"),
-            "source": URL, "venues": venues}
+            "source": source, "venues": venues}
     path = os.path.join(OUT_DIR, f"{a.date}.json")
     try:
         old = json.load(open(path, encoding="utf-8"))
