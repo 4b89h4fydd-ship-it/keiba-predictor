@@ -83,9 +83,10 @@ class OddsFreeNarLaneTest(unittest.TestCase):
         X, names = lane.build_features(
             _record('x', '2026-11-29', [1, 2, 3], strong=1))
         # 44 + jock_wr pct/miss for proven debutants (主因B, 2026-12-03),
-        # minus form_dev / grade pct/miss (no NAR source, 2026-12-10)
-        self.assertEqual(len(names), 42)
-        self.assertEqual(len(X[1]), 42)
+        # minus form_dev / grade pct/miss (no NAR source, 2026-12-10),
+        # plus prev_fin pct/miss (last-start finish, 2026-12-10)
+        self.assertEqual(len(names), 44)
+        self.assertEqual(len(X[1]), 44)
         banned = ('odds', 'pop', 'v5', 'market')
         hits = [n for n in names
                 if any(b in n.lower() for b in banned)]

@@ -286,6 +286,24 @@ def _past_runs(pack_horse, rdate):
     return runs
 
 
+def _prev_fin(pack_horse, rdate):
+    """Last start's finish as a field percentile, higher = better
+    (1st = 0.0, last = -1.0). Added 2026-12-10 (owner question
+    "前走掲示板、着差とか考慮してる？"): walk-forward 12/02-12/09,
+    281 NAR races on dataset + backfill: log loss 1.7786 -> 1.7547,
+    ◎ win 38.8% -> 40.9%, better on 7 of 8 days. The last-start
+    margin and the board count over 3 starts added nothing on top."""
+    runs = _past_runs(pack_horse, rdate)
+    if not runs:
+        return None
+    last = runs[-1]
+    fs = _num(last.get('fieldSize'))
+    fin = last.get('finish')
+    if not fs or fs <= 1 or not isinstance(fin, int):
+        return None
+    return -((fin - 1) / (fs - 1))
+
+
 def _horse_feat(pack_horse, rdate, venue, career=None, day=None):
     runs = _past_runs(pack_horse, rdate)
     feat = {}
@@ -526,6 +544,7 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None,
                 stats['grade_horses'] += 1
             s.update(_nk_extra(
                 ((nkm.get(rid) or {}).get('horses') or {}).get(str(n))))
+            s['prev_fin'] = _prev_fin(horses.get(n) or {}, rdate)
             s['jock_wr'] = None
             if jockey_form is not None and str(n) in absent \
                     and not _past_runs(horses.get(n) or {}, rdate):

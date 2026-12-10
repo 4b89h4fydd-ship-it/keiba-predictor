@@ -71,7 +71,10 @@ SIGNALS = ['nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
            'ha_overall', 'ha_sections', 'grade', 'jock_wr',
            # candidates from the nk materials (2026-12-02); kept out of
            # the model (NAR_CANDIDATES) until the nightly research adopts them
-           'sire_course_wr', 'style_ord']
+           'sire_course_wr', 'style_ord',
+           # last start's finish percentile (2026-12-10, see
+           # scripts/arvexq_oddsfree_nar_build.py _prev_fin)
+           'prev_fin']
 #: Signals the v2 NAR model drops (measured no-contribution; baba
 #: removed 2026-12-01 by user order with its collection — the pro
 #: track-aptitude opinion is not collectable on the account).
