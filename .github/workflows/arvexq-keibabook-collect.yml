@@ -5,6 +5,9 @@ name: arvexq-keibabook-collect
 # (rewrite/data/kb_forward/<date>/training.json). Slow on purpose.
 
 on:
+  schedule:
+    - cron: "41 22 * * *"   # 07:41 JST: today and tomorrow
+    - cron: "11 9 * * *"    # 18:11 JST: tomorrow's tables, once published
   workflow_dispatch:
     inputs:
       dates:
