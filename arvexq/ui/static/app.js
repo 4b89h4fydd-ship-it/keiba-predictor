@@ -1082,6 +1082,37 @@
     }
   }
 
+  /* 買い目 / 見送り on the venue race list (owner, 2026-12-10:
+     "見送りとか一覧に出してよ").  Each row's race pack and live odds
+     are read after the list is drawn and the same rule as the race
+     card is applied (狙い = half-and-half 勝率 × odds ≥ 1 under 10x):
+     "買い 5・6番" or "見送り".  Nothing for a settled race or one
+     whose mixed 勝率 cannot be drawn. */
+  function loadRaceWithLiveOdds(id) {
+    return fetchJson(staticRaceUrl(id)).then(function (body) {
+      var detail = (body && body.detail) || {};
+      return fetchJson(staticLiveOddsUrl(id)).then(function (live) {
+        overlayLiveOdds(detail, live);
+        return detail;
+      }, function () { return detail; });
+    });
+  }
+  function aimNumbers(detail) {
+    if (!detail || (detail.result && detail.result.status === '確定')) return null;
+    var blend = blendedByNumber(raceRows(detail), fourPillarByNumber(detail));
+    if (!blend) return null;
+    return Object.keys(blend).filter(function (k) { return blend[k].aim; })
+      .map(Number).sort(function (a, b) { return a - b; });
+  }
+  function fillAimChip(chip, id) {
+    loadRaceWithLiveOdds(id).then(function (detail) {
+      var nums = aimNumbers(detail);
+      if (!nums) { chip.remove(); return; }
+      chip.textContent = nums.length ? '買い ' + nums.join('・') + '番' : '見送り';
+      chip.className = 'aim-list-chip' + (nums.length ? '' : ' none');
+    }).catch(function () { chip.remove(); });
+  }
+
   function renderRaceList(circuit, track) {
     loadDay().then(function (day) {
       var races = day.races.filter(function (r) {
@@ -1139,6 +1170,9 @@
           sub.appendChild(chip);
         }
         sub.appendChild(document.createTextNode(String(r.startTime || '')));
+        var aimChip = el('span', 'aim-list-chip pending', '…');
+        sub.appendChild(aimChip);
+        fillAimChip(aimChip, r.id);
         a.appendChild(sub);
         var li = el('li');
         li.appendChild(a);
@@ -2548,13 +2582,7 @@
       app.appendChild(cardBox);
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
-    fetchJson(staticRaceUrl(id)).then(function (body) {
-      var detail = (body && body.detail) || {};
-      return fetchJson(staticLiveOddsUrl(id)).then(function (live) {
-        overlayLiveOdds(detail, live);
-        return detail;
-      }, function () { return detail; });
-    }).then(function (detail) {
+    loadRaceWithLiveOdds(id).then(function (detail) {
       raceCache[id] = detail;
       done(detail);
     }).catch(function () {
