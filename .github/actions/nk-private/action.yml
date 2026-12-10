@@ -18,6 +18,13 @@ inputs:
     description: pull only the last N days (and the next 2) of nk_forward (0 = all)
     required: false
     default: "0"
+  horse_cache:
+    description: >
+      also pull nk_forward/_horse_cache (the collector's saved horse
+      pages) when recent_days narrows nk_forward; only the collection
+      job needs it
+    required: false
+    default: "false"
   message:
     description: commit message for push
     required: false
@@ -33,6 +40,7 @@ runs:
         MODE: ${{ inputs.mode }}
         PATHS_IN: ${{ inputs.paths }}
         RECENT: ${{ inputs.recent_days }}
+        HORSE_CACHE: ${{ inputs.horse_cache }}
         MSG: ${{ inputs.message }}
         TOKEN: ${{ inputs.token }}
       run: |
@@ -59,6 +67,11 @@ runs:
               d=$(TZ=Asia/Tokyo date -d "-$i day" +%F)
               PATS+=("/$p/$d/")
             done
+            # 2026-12-10: the collector's horse-page cache lives in
+            # nk_forward/_horse_cache; narrowing nk_forward to dates
+            # left it behind, so every night re-fetched every horse
+            # page (db disk hits 0, ~67 of ~80 minutes)
+            if [ "$HORSE_CACHE" = true ]; then PATS+=("/$p/_horse_cache/"); fi
           else
             # 2026-12-10: a file path (dataset.json) must not get the
             # trailing "/" — that pattern matches folders only, so the

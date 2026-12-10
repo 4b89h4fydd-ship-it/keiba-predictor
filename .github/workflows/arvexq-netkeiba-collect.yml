@@ -124,6 +124,7 @@ jobs:
         with:
           mode: pull
           recent_days: "3"
+          horse_cache: "true"
           token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - uses: actions/setup-python@v6
         with:
