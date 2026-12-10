@@ -26,6 +26,11 @@ on:
         required: false
         default: "jra,nar"
         type: string
+      debug:
+        description: "ページ構造の診断ログを出す（NK_DEBUG=1。公開情報だけ）"
+        required: false
+        default: false
+        type: boolean
   # 対象日の前夜に翌日分を収集。GitHub の定期実行はこのリポジトリで
   # 大きく間引かれる（2026-11-30・12-01 の 20:49 は2夜とも起動せず、
   # 5分おきの同期も1日数回しか動かない）ため、時刻を複数置き、さらに
@@ -165,7 +170,7 @@ jobs:
           NETKEIBA_COOKIE_FILE: /home/runner/.nk/session.json
           NETKEIBA_COOKIES: ${{ secrets.NETKEIBA_COOKIES }}
           NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
-          NK_DEBUG: "0"
+          NK_DEBUG: ${{ inputs.debug && '1' || '0' }}
           PYTHONUNBUFFERED: "1"
         run: |
           CIRCUITS="${{ inputs.circuits }}"
