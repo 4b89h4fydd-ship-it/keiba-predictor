@@ -2519,6 +2519,22 @@
           tbody.appendChild(tr);
         });
         table.appendChild(tbody);
+        /* 買い目 (owner, 2026-12-10: "やぱ買い目出してー"): the 狙い
+           horses' 単勝, 100 yen each, in one line above the card —
+           the rule the half-and-half test liked best (12/07-12/09,
+           104 bets, win return 104%).  None → 見送り.  Not shown once
+           the race is settled, nor where the mixed 勝率 cannot be
+           drawn. */
+        if (blend && !(detail.result && detail.result.status === '確定')) {
+          var aimRows = rows.filter(function (r) { return blend[r.number] && blend[r.number].aim; })
+            .sort(function (a, b) { return a.number - b.number; });
+          var betBox = el('div', 'aim-bets' + (aimRows.length ? '' : ' none'));
+          betBox.appendChild(el('span', 'aim-bets-label', '買い目'));
+          betBox.appendChild(el('span', 'aim-bets-body', aimRows.length
+            ? '単勝 ' + aimRows.map(function (r) { return r.number + '番'; }).join('・') + '（各100円）'
+            : '見送り（狙いの馬なし）'));
+          cardBox.appendChild(betBox);
+        }
         cardBox.appendChild(table);
         /* The combined marks (ミックス) sit under the card as
            a by-mark list.  The bets no longer sit under the
