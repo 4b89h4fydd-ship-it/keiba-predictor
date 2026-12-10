@@ -45,6 +45,7 @@ with generation="netkeiba-model" and method
 from __future__ import annotations
 
 import argparse
+import bisect
 import glob
 import json
 import math
@@ -101,6 +102,7 @@ FEATURES = {
     "jockey_course": "騎手のこのコース成績",
     "form_dev": "調子の偏差値",
     "comment": "厩舎コメント",
+    "prev_fin": "前走の着順",
 }
 #: Features where a SMALLER raw value is better (negated before
 #: the percentile so that 1.0 always reads "best in the field").
@@ -277,12 +279,92 @@ def horse_raw(h: dict, race_distance) -> dict:
         if isinstance(j, dict):
             f["jockey_course"] = _shrunk(j.get("wins"), j.get("starts"), 0.08, 30.0)
     f["form_dev"] = _num(h.get("nkFormDev"))
+    f["prev_fin"] = _num(h.get("_prev_fin"))
     text = h.get("stableComment") or h.get("comment_text")
     if isinstance(text, dict):
         text = text.get("text") or text.get("comment")
     if text:
         f["comment"] = float(fp._comment_points(str(text)))
     return f
+
+
+# ------------------------------------------------ last start (2026-12-10)
+#: The last start's finish as a field percentile, higher = better
+#: (1st = 0.0, last = -1.0). Owner question 2026-12-10 "前走掲示板、
+#: 着差とか考慮してる？". Read from the race pack's past runs (before
+#: the race date); older races without a pack fall back to the results
+#: archive, which is complete through ARCHIVE_THROUGH. The margin
+#: behind the winner and the board count over 3 starts were tested too
+#: and added nothing on top of the finish.
+ARCHIVE_THROUGH = "2026-11-30"
+_ARCH: dict | None = None
+
+
+def _archive():
+    global _ARCH
+    if _ARCH is None:
+        runners, hist = {}, {}
+        rdir = DATA / "research" / "results"
+        for f in sorted(rdir.glob("*.json")) if rdir.is_dir() else []:
+            day = f.name[:10]
+            body = _load_json(f)
+            races = body.get("races") if isinstance(body, dict) else None
+            for rid, race in (races or {}).items():
+                fins = [x for x in race.get("finishers") or [] if isinstance(x, dict)]
+                n = len(fins)
+                runners[rid] = {int(x["horseNumber"]): x["name"] for x in fins
+                                if x.get("name") and x.get("horseNumber")}
+                for x in fins:
+                    fin = x.get("finish")
+                    if isinstance(fin, int) and not isinstance(fin, bool) and x.get("name") and n > 1:
+                        hist.setdefault(x["name"], []).append((day, -((fin - 1) / (n - 1))))
+        for v in hist.values():
+            v.sort()
+        _ARCH = {"runners": runners, "hist": hist}
+    return _ARCH
+
+
+def prev_fin_map(rid: str) -> dict[int, float]:
+    """{horse number: last-start finish percentile} for one race."""
+    date = rid[4:14]
+    out: dict[int, float] = {}
+    det = _detail(rid)
+    if isinstance(det, dict) and det.get("horses"):
+        for h in det["horses"]:
+            if not isinstance(h, dict) or not h.get("horseNumber"):
+                continue
+            runs = [x for x in (h.get("recentRaces") or []) + (h.get("allPastRuns") or [])
+                    if isinstance(x, dict) and str(x.get("date") or "") < date
+                    and isinstance(x.get("finish"), int) and not isinstance(x.get("finish"), bool)]
+            if not runs:
+                continue
+            last = max(runs, key=lambda x: x["date"])
+            fs = _num(last.get("fieldSize"))
+            if fs and fs > 1:
+                out[int(h["horseNumber"])] = -((last["finish"] - 1) / (fs - 1))
+        return out
+    if date <= ARCHIVE_THROUGH:
+        arch = _archive()
+        for num, name in (arch["runners"].get(rid) or {}).items():
+            hs = arch["hist"].get(name) or []
+            i = bisect.bisect_left([x[0] for x in hs], date) - 1
+            if i >= 0:
+                out[num] = hs[i][1]
+    return out
+
+
+def with_prev(rid: str, horses: dict) -> dict:
+    """The material horses with "_prev_fin" stamped in (copies)."""
+    pf = prev_fin_map(rid)
+    if not pf:
+        return horses
+    out = dict(horses)
+    for n, v in pf.items():
+        key = str(n) if str(n) in out or n not in out else n
+        h = dict(out.get(key) or {})
+        h["_prev_fin"] = v
+        out[key] = h
+    return out
 
 
 def race_matrix(horses: dict, field: list[int], race_distance):
@@ -344,7 +426,7 @@ def _training_set(before: str, labels: dict):
             lab = labels[rid]
             if not mr or len(lab["field"]) < 3 or lab["winner"] not in lab["field"]:
                 continue
-            X, _, _ = race_matrix(mr["horses"], lab["field"], _race_distance(rid, mr))
+            X, _, _ = race_matrix(with_prev(rid, mr["horses"]), lab["field"], _race_distance(rid, mr))
             gid = len(groups)
             for i, n in enumerate(lab["field"]):
                 rows.append(X[i])
@@ -394,7 +476,7 @@ _BF_MAP = {"nk_best": "nk_best", "nk_avg5": "nk_avg5", "nk_dist": "nk_dist",
            "ha_overall": "ha_overall", "ha_sections": "ha_sections",
            "siblings": "siblings_wr", "sire_course": "sire_course_wr",
            "trainer_course": "course_trainer", "jockey_course": "course_jockey",
-           "form_dev": "form_dev"}
+           "form_dev": "form_dev", "prev_fin": "prev_fin"}
 _BF_CACHE: list | None = None
 
 
@@ -566,7 +648,7 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                      and horses[str(n)].get("scratched"))]
     if len(field) < 2:
         return None
-    s, p, pcts, raws, contrib = predict(fitted, horses, field, _num(detail.get("distance")))
+    s, p, pcts, raws, contrib = predict(fitted, with_prev(rid, horses), field, _num(detail.get("distance")))
     blended = False
     if rid.startswith("nar-"):
         p, blended = blend_own(p, field, own_race)
@@ -681,7 +763,7 @@ def evaluate(last: int) -> dict:
             if len(field) < 3 or lab["winner"] not in field:
                 continue
             mr = mats[rid]
-            _, p, _, _, _ = predict(fitted, mr["horses"], field, _race_distance(rid, mr))
+            _, p, _, _, _ = predict(fitted, with_prev(rid, mr["horses"]), field, _race_distance(rid, mr))
             c = by_c.setdefault(rid[:3], {"races": 0, "top1": 0, "ll": 0.0,
                                          "fav_top1": 0, "fav_races": 0,
                                          "top1_roi_back": 0.0, "top1_roi_n": 0})
