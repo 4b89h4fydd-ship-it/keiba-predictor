@@ -361,6 +361,7 @@
      win return 105%, too few races to call it an edge).  Returns
      null when any runner lacks odds or an original probability. */
   var AIM_MAX_ODDS = 10;
+  var BLEND_MARKS = ['◎', '○', '▲', '△', '☆'];
   function blendedByNumber(rows, fpByNo) {
     var scores = {}, total = 0, ok = true;
     rows.forEach(function (row) {
@@ -376,8 +377,14 @@
     rows.forEach(function (row) {
       var o = typeof row.winOdds === 'number' ? row.winOdds : parseFloat(row.winOdds);
       var b = scores[row.number] / total;
-      out[row.number] = { prob: b, aim: b * o >= 1 && o < AIM_MAX_ODDS };
+      out[row.number] = { prob: b, aim: b * o >= 1 && o < AIM_MAX_ODDS, mark: '' };
     });
+    /* Marks follow the mixed 勝率 too (owner, 2026-12-10: "半々のやつ
+       反映してよ"): ◎○▲△☆ by its order, the same five marks the
+       original hands out by its own probability. */
+    Object.keys(out).sort(function (a, b) { return out[b].prob - out[a].prob; })
+      .slice(0, BLEND_MARKS.length)
+      .forEach(function (k, i) { out[k].mark = BLEND_MARKS[i]; });
     return out;
   }
 
@@ -2488,7 +2495,10 @@
           var waku = row.frame >= 1 && row.frame <= 8 ? ' waku' + row.frame : '';
           tr.appendChild(el('td', 'number' + waku, row.number));
           if (!hasFp) tr.appendChild(el('td', 'mark', marks[row.number] || ''));
-          if (hasFp) tr.appendChild(el('td', 'mark mark-original', fp && fp.mark ? fp.mark : ''));
+          if (hasFp) {
+            var mk = blend && blend[row.number] ? blend[row.number].mark : (fp && fp.mark ? fp.mark : '');
+            tr.appendChild(el('td', 'mark mark-original', mk));
+          }
           var nameTd = el('td', 'name');
           var hn = el('div', 'hname', row.name);
           if (blend && blend[row.number] && blend[row.number].aim) {
