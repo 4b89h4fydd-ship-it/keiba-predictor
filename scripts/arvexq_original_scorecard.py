@@ -88,6 +88,9 @@ def _plan_return(plan, pay: dict):
     return stake, back
 
 
+AIM_MAX_ODDS = 10.0
+
+
 def score_race(rid: str, block: dict, detail: dict, seisen: dict | None, source: str):
     res = detail.get("result") or {}
     if res.get("status") != "確定":
@@ -127,6 +130,32 @@ def score_race(rid: str, block: dict, detail: dict, seisen: dict | None, source:
         "marketHonmei": mk, "marketHonmeiWin": fin.get(mk) == 1 if mk else None,
         "marketHonmeiWinPay": win_pay(mk),
     }
+    # Half-and-half 勝率 (app racecard since 2026-12-10, owner order
+    # "とりあえず半々で混ぜて"): P ∝ sqrt(p_original / win odds) over the
+    # runners, the same formula the app draws (blendedByNumber in
+    # app.js).  Here with the FINAL odds — the app showed whatever odds
+    # the pack had at the time, so this is the column under trial, not
+    # an exact replay of what was on screen.  狙い = P × odds ≥ 1 under
+    # AIM_MAX_ODDS.  Skipped when any runner lacks odds or a probability.
+    probs = {int(h["horseNumber"]): float(h.get("probability") or 0)
+             for h in horses if h.get("horseNumber")}
+    if odds and set(odds) <= set(probs) and all(probs[n] > 0 for n in odds) \
+            and all(o > 1 for o in odds.values()):
+        sc = {n: (probs[n] / odds[n]) ** 0.5 for n in odds}
+        z = sum(sc.values())
+        blend = {n: v / z for n, v in sc.items()}
+        top = max(blend, key=blend.get)
+        aims = sorted(n for n, b in blend.items()
+                      if b * odds[n] >= 1 and odds[n] < AIM_MAX_ODDS)
+        row["blend"] = {
+            "top": top, "topProb": round(blend[top], 4),
+            "topOdds": odds[top], "topFinish": fin.get(top),
+            "topWinPay": win_pay(top),
+            "topPlacePay": pay.get(("複勝", str(top)), 0),
+            "aims": [{"n": n, "prob": round(blend[n], 4), "odds": odds[n],
+                      "finish": fin.get(n), "winPay": win_pay(n),
+                      "placePay": pay.get(("複勝", str(n)), 0)} for n in aims],
+        }
     tp = block.get("ticketPlan") or {}
     t = str(tp.get("type") or "")
     kind = ("3連複" if "3連複" in t else "馬連" if t.startswith("馬連") else
@@ -206,8 +235,26 @@ def _agg(rows: list[dict]) -> dict:
         "legs": {k: {"bets": len(v), "hitRate": rnd(sum(x["back"] > 0 for x in v) / len(v)),
                      "roi": rnd(sum(x["back"] for x in v) / max(sum(x["stake"] for x in v), 1))}
                  for k, v in _by_leg(rows).items()},
+        **_blend_agg(rows),
         "seisenBets": len(se),
         "seisenROI": rnd(sum(s["back"] for s in se) / max(sum(s["stake"] for s in se), 1)) if se else None,
+    }
+
+
+def _blend_agg(rows: list[dict]) -> dict:
+    """Half-and-half 勝率 columns: the top horse and the 狙い horses."""
+    bl = [r["blend"] for r in rows if r.get("blend")]
+    aims = [a for b in bl for a in b.get("aims") or []]
+    rnd = lambda x: round(x, 3)
+    return {
+        "blendRaces": len(bl),
+        "blendTopWinRate": rnd(sum(b["topFinish"] == 1 for b in bl) / len(bl)) if bl else None,
+        "blendTopWinROI": rnd(sum(b["topWinPay"] for b in bl) / len(bl) / 100) if bl else None,
+        "blendTopPlaceROI": rnd(sum(b["topPlacePay"] for b in bl) / len(bl) / 100) if bl else None,
+        "aimBets": len(aims),
+        "aimHitRate": rnd(sum(a["finish"] == 1 for a in aims) / len(aims)) if aims else None,
+        "aimWinROI": rnd(sum(a["winPay"] for a in aims) / len(aims) / 100) if aims else None,
+        "aimPlaceROI": rnd(sum(a["placePay"] for a in aims) / len(aims) / 100) if aims else None,
     }
 
 
@@ -263,6 +310,20 @@ def to_markdown(s: dict) -> str:
                 f"{a.get('planBets', 0)}件・{_pct(a.get('planROI'))} | "
                 f"{a['seisenBets']}件・{_pct(a['seisenROI'])} |")
         lines.append("")
+        if any(s[name][k].get("blendRaces") for k in ("nar", "jra")):
+            lines += ["半々の勝率（オリジナル×オッズ、アプリの勝率と狙い）", "",
+                      "| | レース | 一番の馬 勝率 | 一番の馬 単勝回収 | 一番の馬 複勝回収 | 狙い 点数 | 狙い 的中率 | 狙い 単勝回収 | 狙い 複勝回収 |",
+                      "|---|---|---|---|---|---|---|---|---|"]
+            for key, label in (("nar", "地方"), ("jra", "中央"), ("total", "合計")):
+                a = s[name][key]
+                if not a.get("blendRaces"):
+                    continue
+                lines.append(
+                    f"| {label} | {a['blendRaces']} | {_pct(a['blendTopWinRate'])} | "
+                    f"{_pct(a['blendTopWinROI'])} | {_pct(a['blendTopPlaceROI'])} | "
+                    f"{a['aimBets']} | {_pct(a['aimHitRate'])} | {_pct(a['aimWinROI'])} | "
+                    f"{_pct(a['aimPlaceROI'])} |")
+            lines.append("")
         legs = {k: s[name][k].get("legs") or {} for k in ("nar", "jra")}
         keys = [k for k in LEG_ORDER if any(k in legs[c] for c in legs)] + sorted(
             {k for c in legs for k in legs[c]} - set(LEG_ORDER))
@@ -277,6 +338,7 @@ def to_markdown(s: dict) -> str:
                 lines.append(f"| {label} | " + " | ".join(cells) + " |")
             lines.append("")
     lines.append("※ walk-forward の行は、公開前の日付を後から「その日より前のデータだけ」で計算したもの。")
+    lines.append("※ 半々の勝率は確定オッズで計算（アプリはその時点のオッズで表示）。狙い＝半々の勝率×オッズが1以上かつ10倍未満。")
     return "\n".join(lines) + "\n"
 
 
