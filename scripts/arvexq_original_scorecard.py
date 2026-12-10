@@ -90,6 +90,43 @@ def _plan_return(plan, pay: dict):
 
 AIM_MAX_ODDS = 10.0
 
+# 直前に売れている馬 (2026-12-10): under 10x at 1.5-6 minutes before the
+# off and 18%+ shorter than at 12-25 minutes before (the snapshot
+# nearest 15).  Same definition as the test that found it (12/04-12/10:
+# 104% at the win against 48% for the horses whose odds rose).
+STEAM_MAX_ODDS, STEAM_DROP = 10.0, 0.18
+_HISTORY: dict = {}
+
+
+def _steam_for(rid: str, date: str):
+    if date not in _HISTORY:
+        snaps: dict = {}
+        path = ROOT / "rewrite" / "data" / "research" / "odds_history" / f"{date}.jsonl"
+        try:
+            for line in open(path, encoding="utf-8"):
+                try:
+                    snap = json.loads(line)
+                except ValueError:
+                    continue
+                if snap.get("win"):
+                    snaps.setdefault(snap["race"], []).append(snap)
+        except OSError:
+            pass
+        _HISTORY[date] = snaps
+    ss = _HISTORY[date].get(rid) or []
+    early = [x for x in ss if 12 <= x["minsToOff"] <= 25]
+    late = [x for x in ss if 1.5 <= x["minsToOff"] <= 6]
+    if not early or not late:
+        return None
+    e = min(early, key=lambda x: abs(x["minsToOff"] - 15))
+    l = min(late, key=lambda x: x["minsToOff"])
+    out = []
+    for no, o in l["win"].items():
+        was = e["win"].get(no)
+        if o and was and 1 < o < STEAM_MAX_ODDS and o <= was * (1 - STEAM_DROP):
+            out.append((int(no), was, o))
+    return out
+
 
 def score_race(rid: str, block: dict, detail: dict, seisen: dict | None, source: str):
     res = detail.get("result") or {}
@@ -156,6 +193,11 @@ def score_race(rid: str, block: dict, detail: dict, seisen: dict | None, source:
                       "finish": fin.get(n), "winPay": win_pay(n),
                       "placePay": pay.get(("複勝", str(n)), 0)} for n in aims],
         }
+    steam = _steam_for(rid, rid[4:14])
+    if steam is not None:
+        row["steam"] = [{"n": n, "from": was, "to": o, "finish": fin.get(n),
+                         "winPay": win_pay(n), "placePay": pay.get(("複勝", str(n)), 0)}
+                        for n, was, o in steam]
     tp = block.get("ticketPlan") or {}
     t = str(tp.get("type") or "")
     kind = ("3連複" if "3連複" in t else "馬連" if t.startswith("馬連") else
@@ -243,6 +285,8 @@ def _agg(rows: list[dict]) -> dict:
 
 def _blend_agg(rows: list[dict]) -> dict:
     """Half-and-half 勝率 columns: the top horse and the 狙い horses."""
+    st = [a for r in rows for a in (r.get("steam") or [])]
+    stRaces = sum(1 for r in rows if "steam" in r)
     bl = [r["blend"] for r in rows if r.get("blend")]
     aims = [a for b in bl for a in b.get("aims") or []]
     rnd = lambda x: round(x, 3)
@@ -255,6 +299,11 @@ def _blend_agg(rows: list[dict]) -> dict:
         "aimHitRate": rnd(sum(a["finish"] == 1 for a in aims) / len(aims)) if aims else None,
         "aimWinROI": rnd(sum(a["winPay"] for a in aims) / len(aims) / 100) if aims else None,
         "aimPlaceROI": rnd(sum(a["placePay"] for a in aims) / len(aims) / 100) if aims else None,
+        "steamRaces": stRaces,
+        "steamBets": len(st),
+        "steamHitRate": rnd(sum(a["finish"] == 1 for a in st) / len(st)) if st else None,
+        "steamWinROI": rnd(sum(a["winPay"] for a in st) / len(st) / 100) if st else None,
+        "steamPlaceROI": rnd(sum(a["placePay"] for a in st) / len(st) / 100) if st else None,
     }
 
 
@@ -323,6 +372,17 @@ def to_markdown(s: dict) -> str:
                     f"{_pct(a['blendTopWinROI'])} | {_pct(a['blendTopPlaceROI'])} | "
                     f"{a['aimBets']} | {_pct(a['aimHitRate'])} | {_pct(a['aimWinROI'])} | "
                     f"{_pct(a['aimPlaceROI'])} |")
+            lines.append("")
+        if any(s[name][k].get("steamBets") for k in ("nar", "jra")):
+            lines += ["直前に売れている馬（10倍未満、15分前よりオッズ18%以上下落、2〜5分前時点）", "",
+                      "| | オッズ記録のあるレース | 点数 | 的中率 | 単勝回収 | 複勝回収 |",
+                      "|---|---|---|---|---|---|"]
+            for key, label in (("nar", "地方"), ("jra", "中央"), ("total", "合計")):
+                a = s[name][key]
+                if not a.get("steamBets"):
+                    continue
+                lines.append(f"| {label} | {a['steamRaces']} | {a['steamBets']} | {_pct(a['steamHitRate'])} | "
+                             f"{_pct(a['steamWinROI'])} | {_pct(a['steamPlaceROI'])} |")
             lines.append("")
         legs = {k: s[name][k].get("legs") or {} for k in ("nar", "jra")}
         keys = [k for k in LEG_ORDER if any(k in legs[c] for c in legs)] + sorted(

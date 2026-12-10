@@ -81,9 +81,13 @@ jobs:
             DATE=$(TZ=Asia/Tokyo date +%F)
             node scripts/arvexq_live_odds_static.mjs --manifest-dir dist-live-relay \
               --out-dir arvexq/ui/static/api-static/live-odds --date "$DATE" >/dev/null 2>&1 || true
+            rm -f /tmp/arvexq-odds-near-post
             python scripts/arvexq_odds_history.py --date "$DATE" --live-dir arvexq/ui/static/api-static/live-odds || true
             i=$((i+1))
-            if [ $((i % 5)) -eq 0 ]; then
+            # every loop while a race is within 15 minutes of the off
+            # (the 売れてる tag must reach the app before the close),
+            # every 5th loop otherwise
+            if [ $((i % 5)) -eq 0 ] || [ -f /tmp/arvexq-odds-near-post ]; then
               git add arvexq/ui/static/api-static/live-odds rewrite/data/research/odds_history
               if ! git diff --cached --quiet; then
                 git commit -q -m "data: live odds + odds history $DATE"

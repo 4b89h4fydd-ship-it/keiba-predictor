@@ -92,6 +92,10 @@
   function overlayLiveOdds(detail, live) {
     if (!live || !live.ok || String(live.race_id || '') !== String(detail.id || '')) return null;
     if (detail.result && detail.result.status === '確定') return null;
+    /* 売れてる (2026-12-10): horses under 10x whose odds fell 18% or
+       more against about 15 minutes before the off, marked by the
+       odds-history job within 12 minutes of the off. */
+    detail.steam = (live.steam && live.steam.horses) || null;
     var liveAt = new Date(String(live.oddsUpdatedAt || ''));
     if (isNaN(liveAt.getTime())) return null;
     var packAt = packOddsTime(detail);
@@ -1110,6 +1114,11 @@
       if (!nums) { chip.remove(); return; }
       chip.textContent = nums.length ? '買い ' + nums.join('・') + '番' : '見送り';
       chip.className = 'aim-list-chip' + (nums.length ? '' : ' none');
+      var sk = detail.steam ? Object.keys(detail.steam).map(Number).sort(function (a, b) { return a - b; }) : [];
+      if (sk.length) {
+        var sc = el('span', 'aim-list-chip steam', '売れてる ' + sk.join('・') + '番');
+        chip.parentNode && chip.parentNode.insertBefore(sc, chip.nextSibling);
+      }
     }).catch(function () { chip.remove(); });
   }
 
@@ -2537,6 +2546,10 @@
           var hn = el('div', 'hname', row.name);
           if (blend && blend[row.number] && blend[row.number].aim) {
             hn.insertBefore(el('span', 'aim-chip', '狙い'), hn.firstChild);
+          }
+          var st = detail.steam && detail.steam[String(row.number)];
+          if (st && !(detail.result && detail.result.status === '確定')) {
+            hn.insertBefore(el('span', 'steam-chip', '売れてる ' + st.from + '→' + st.to), hn.firstChild);
           }
           nameTd.appendChild(hn);
           var sub = [row.sexAge, row.jockey, row.carriedWeight].filter(function (s) { return s; }).join(' ');
