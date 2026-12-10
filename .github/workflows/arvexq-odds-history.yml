@@ -88,7 +88,11 @@ jobs:
             # (the 売れてる tag must reach the app before the close),
             # every 5th loop otherwise
             if [ $((i % 5)) -eq 0 ] || [ -f /tmp/arvexq-odds-near-post ]; then
-              git add arvexq/ui/static/api-static/live-odds rewrite/data/research/odds_history
+              # the day's トリプル馬単 follows the latest odds until its
+              # formal post is due (the builder freezes it from then on;
+              # owner, 2026-12-10: "投稿に合わせて最新オッズを反映させよ")
+              python scripts/arvexq_auto_triple.py --date "$DATE" >/dev/null 2>&1 || true
+              git add arvexq/ui/static/api-static/live-odds rewrite/data/research/odds_history arvexq/ui/static/api-static/triple-umantan
               if ! git diff --cached --quiet; then
                 git commit -q -m "data: live odds + odds history $DATE"
                 for t in 1 2 3 4 5; do

@@ -111,6 +111,55 @@ MARK_SYMBOLS = ("◎", "○", "▲", "△", "☆")
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_PACKS_DIR = ROOT / "arvexq" / "ui" / "static" / "api-static" / "race"
+LIVE_ODDS_DIR = ROOT / "arvexq" / "ui" / "static" / "api-static" / "live-odds"
+
+
+def _overlay_live_odds(race_id, detail, win_odds, scratched):
+    import datetime as _dt
+    try:
+        live = json.loads((LIVE_ODDS_DIR / f"{race_id}.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return detail
+    if not live.get("ok") or str(live.get("race_id") or "") != str(race_id):
+        return detail
+    try:
+        live_at = _dt.datetime.fromisoformat(str(live.get("oddsUpdatedAt")).replace("Z", "+00:00"))
+    except ValueError:
+        return detail
+    jst = _dt.timezone(_dt.timedelta(hours=9))
+    stamp = str(detail.get("oddsUpdatedAt") or "")
+    pack_at = None
+    try:
+        if len(stamp) >= 5 and stamp[2] == ":" and detail.get("date"):
+            pack_at = _dt.datetime.fromisoformat(f"{detail['date']}T{stamp if len(stamp) == 8 else stamp + ':00'}+09:00")
+        elif stamp:
+            pack_at = _dt.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+    except ValueError:
+        pack_at = None
+    if pack_at is not None and pack_at >= live_at:
+        return detail
+    used = 0
+    for o in live.get("odds") or []:
+        try:
+            n = int(o.get("horse_no"))
+        except (TypeError, ValueError):
+            continue
+        if o.get("scratched"):
+            scratched.add(n)
+            win_odds.pop(n, None)
+            used += 1
+            continue
+        w = o.get("win_odds")
+        if isinstance(w, (int, float)) and not isinstance(w, bool) and w > 1.0:
+            win_odds[n] = float(w)
+            used += 1
+    if not used:
+        return detail
+    detail = dict(detail)
+    detail["oddsUpdatedAt"] = live_at.astimezone(jst).strftime("%H:%M:%S")
+    detail["oddsSource"] = "公式オッズ（直近）"
+    return detail
+
 DEFAULT_OUT_DIR = ROOT / "arvexq" / "ui" / "static" / "api-static"
 
 
@@ -209,6 +258,13 @@ def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict,
         o = horse.get("winOdds")
         if isinstance(o, (int, float)) and not isinstance(o, bool) and o > 1.0:
             win_odds[number] = float(o)
+    # Latest odds (owner, 2026-12-10: "投稿に合わせて最新オッズを反映させよ"):
+    # the odds job republishes the official odds under live-odds/
+    # every few minutes; when that file is newer than the pack's
+    # stamp its odds and scratches replace the pack's, and its time
+    # becomes the plan's oddsUpdatedAt.  The odds job rebuilds the
+    # triple until the formal post is due (then the file is frozen).
+    detail = _overlay_live_odds(race_id, detail, win_odds, scratched)
 
     forecast = detail.get("unifiedForecast") or {}
     horses = []
