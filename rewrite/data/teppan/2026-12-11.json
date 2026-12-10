@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-11",
+ "method": "teppan-benter-v1",
+ "generatedAt": "2026-12-11T08:19:16+09:00",
+ "trainedRaces": 23100,
+ "marketCoef": 1.0416,
+ "threshold": 0.2212,
+ "racesChecked": 44,
+ "minOdds": 1.0,
+ "record": {
+  "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
+  "horses": 1550,
+  "winRate": 0.561,
+  "winROI": 0.92,
+  "placeROI": 0.88
+ },
+ "picks": [
+  {
+   "raceId": "nar-2026-12-11-船橋-01",
+   "track": "船橋",
+   "raceNumber": 1,
+   "startTime": "14:45",
+   "course": "ダート1200m",
+   "horseNumber": 5,
+   "name": "アプラオス",
+   "morningOdds": 3.9,
+   "score": 0.3421,
+   "reasons": [
+    "近走のスピードが上位",
+    "この距離での時計が上位",
+    "このコースでの時計が上位"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-11-園田-11",
+   "track": "園田",
+   "raceNumber": 11,
+   "startTime": "16:05",
+   "course": "ダート1700m",
+   "horseNumber": 5,
+   "name": "ラッキードリーム",
+   "morningOdds": 4.1,
+   "score": 0.2698,
+   "reasons": [
+    "近走の着順が安定している",
+    "近走のスピードが上位",
+    "この距離での時計が上位"
+   ]
+  }
+ ]
+}

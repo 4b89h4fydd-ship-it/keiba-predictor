@@ -713,6 +713,143 @@
     }
    ],
    "basis": "market"
+  },
+  "original": {
+   "points": 90,
+   "amount": 4500,
+   "unitYen": 50,
+   "hitProbability": 0.035288,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-11-船橋-10",
+     "pairs": [
+      {
+       "firstNumber": 1,
+       "firstName": "ドレアンティア",
+       "secondNumber": 7,
+       "secondName": "ジーティーアムール",
+       "prob": 0.104796,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着10.5%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ジーティーアムール",
+       "secondNumber": 1,
+       "secondName": "ドレアンティア",
+       "prob": 0.090305,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.0%の組み合わせ。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "ドレアンティア",
+       "secondNumber": 4,
+       "secondName": "ポジティビティ",
+       "prob": 0.077076,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "ポジティビティ",
+       "secondNumber": 1,
+       "secondName": "ドレアンティア",
+       "prob": 0.055789,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.6%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ジーティーアムール",
+       "secondNumber": 4,
+       "secondName": "ポジティビティ",
+       "prob": 0.053039,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.3%の組み合わせ。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-11-船橋-11",
+     "pairs": [
+      {
+       "firstNumber": 3,
+       "firstName": "ロードルーチェ",
+       "secondNumber": 8,
+       "secondName": "ジーティーファラオ",
+       "prob": 0.208034,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着20.8%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ジーティーファラオ",
+       "secondNumber": 3,
+       "secondName": "ロードルーチェ",
+       "prob": 0.179912,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着18.0%の組み合わせ。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ロードルーチェ",
+       "secondNumber": 4,
+       "secondName": "ヒラボクラフィット",
+       "prob": 0.070625,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.1%の組み合わせ。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-11-船橋-12",
+     "pairs": [
+      {
+       "firstNumber": 9,
+       "firstName": "アイリーズパキラ",
+       "secondNumber": 13,
+       "secondName": "ダイジェスト",
+       "prob": 0.042948,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.3%の組み合わせ。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "ダイジェスト",
+       "secondNumber": 9,
+       "secondName": "アイリーズパキラ",
+       "prob": 0.039604,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "アイリーズパキラ",
+       "secondNumber": 6,
+       "secondName": "アレスエルピーダ",
+       "prob": 0.034422,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.4%の組み合わせ。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "アイリーズパキラ",
+       "secondNumber": 8,
+       "secondName": "チャプリ",
+       "prob": 0.029266,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.9%の組み合わせ。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "アレスエルピーダ",
+       "secondNumber": 9,
+       "secondName": "アイリーズパキラ",
+       "prob": 0.02844,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "ダイジェスト",
+       "secondNumber": 6,
+       "secondName": "アレスエルピーダ",
+       "prob": 0.027291,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.7%の組み合わせ。"
+      }
+     ]
+    }
+   ],
+   "basis": "original+market",
+   "method": "arvexq-original-model-v1"
   }
  }
 }
