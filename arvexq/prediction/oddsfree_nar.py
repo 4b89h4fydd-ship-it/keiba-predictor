@@ -76,7 +76,13 @@ SIGNALS = ['nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
 #: removed 2026-12-01 by user order with its collection — the pro
 #: track-aptitude opinion is not collectable on the account).
 NAR_CANDIDATES = ('sire_course_wr', 'style_ord')
-NAR_DROP = ('maria', 'baba', 'best_time', 'siblings_wr') + NAR_CANDIDATES
+# form_dev / grade removed 2026-12-10 (owner order "いらんくない？邪魔やん"):
+# netkeiba has no NAR source for either (the barometer page is JRA-only;
+# NAR newspapers carry no 調教 column or workout table), so both were
+# empty for every NAR runner. Walk-forward 12/02-12/09, 281 races: log
+# loss 1.7739 -> 1.7739, ◎ 39.9% -> 39.9% (identical).
+NAR_DROP = ('maria', 'baba', 'best_time', 'siblings_wr', 'form_dev',
+            'grade') + NAR_CANDIDATES
 #: Signals exempt from the serving-coverage drop: jock_wr is
 #: present only for proven debutants by design (a few percent of
 #: runners), in training exactly as at serving, so its sparsity is
