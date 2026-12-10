@@ -60,7 +60,15 @@ runs:
               PATS+=("/$p/$d/")
             done
           else
-            PATS+=("/$p/")
+            # 2026-12-10: a file path (dataset.json) must not get the
+            # trailing "/" — that pattern matches folders only, so the
+            # file fell outside the sparse checkout and "git add" refused
+            # it silently: settle reported "pushed" but only the run log
+            # reached the private repo, never the appended records.
+            case "$p" in
+              *.json|*.jsonl|*.md|*.csv|*.txt) PATS+=("/$p") ;;
+              *) PATS+=("/$p/") ;;
+            esac
           fi
         done
         clone() {
@@ -107,7 +115,7 @@ runs:
           cd "$D"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A -- . >/dev/null 2>&1 || true
+          git add -A --sparse -- . >/dev/null 2>&1 || git add -A -- . >/dev/null 2>&1 || true
           if git diff --cached --quiet; then echo "nk-private: nothing to push"; exit 0; fi
           git commit -q -m "$MSG"
           if git push -q origin HEAD:main; then echo "nk-private: pushed"; exit 0; fi
