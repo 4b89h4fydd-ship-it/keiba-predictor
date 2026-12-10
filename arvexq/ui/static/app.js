@@ -808,6 +808,23 @@
       jushoshikiShell('トリプル馬単（' + String(body.venue) + '）');
       /* The plan follows the latest odds until its formal post
          (2026-12-10); say which odds it was built from. */
+      /* トリプル馬単 carryover (2026-12-10): the 南関東 official
+         page's amount for this venue, saved by the triple jobs.  A
+         carried-over pool is added to what the takeout leaves, so
+         the bet pays more on average that day. */
+      var coBox = el('p', 'triple-carryover');
+      app.appendChild(coBox);
+      fetchJson(arvexqBasePath() + 'api-static/triple-carryover/' + encodeURIComponent(todayJst()) + '.json')
+        .then(function (co) {
+          var y = co && co.venues ? co.venues[String(body.venue)] : undefined;
+          if (typeof y !== 'number') { coBox.remove(); return; }
+          if (y > 0) {
+            coBox.textContent = 'キャリーオーバー発生中：' + Math.floor(y / 10000).toLocaleString('ja-JP') + '万円（いつもより払戻が増える日）';
+            coBox.className = 'triple-carryover on';
+          } else {
+            coBox.textContent = 'キャリーオーバー：なし';
+          }
+        }, function () { coBox.remove(); });
       var tStamp = String((races[0] && races[0].oddsUpdatedAt) || '');
       if (/^\d{1,2}:\d{2}/.test(tStamp)) {
         app.appendChild(el('p', 'odds-time', 'オッズ ' + tStamp.slice(0, 5) + '時点で組んだ買い目'));
