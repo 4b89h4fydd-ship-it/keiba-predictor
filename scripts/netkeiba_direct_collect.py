@@ -2711,6 +2711,18 @@ def parse_db_result_runs(html: str):
     soup = BeautifulSoup(html, "html.parser")
     tab = soup.find("table", class_="db_h_race_results")
     if tab is None:
+        # 成績表が無い場合でも、ページ自体が「競走データが
+        # ありません」と明示している場合は未出走（0走）として
+        # 空リストを返す。取得失敗やページ構造の変化ではこの
+        # 文言は出ないため、失敗（None）と区別できる（根拠:
+        # 2026-12-11 に未出走馬セオドアの実ページ
+        # db.netkeiba.com/horse/result/2024103839/ で確認。
+        # 見出し「〜の競走成績」と本文の明示文言の両方を要求
+        # するので、壊れたページを 0走と誤認しない）。
+        text = soup.get_text(" ", strip=True)
+        if "競走データがありません" in text \
+                and "競走成績" in text:
+            return []
         return None
     rows = tab.find_all("tr")
     if len(rows) < 2:
@@ -3590,6 +3602,14 @@ class DayCollector:
             for c in ("jra", "nar")}
         self.course_cache: dict[tuple, dict] = {}
         self.failures: list[dict] = []
+        # 「データ自体が存在しない」材料の記録（失敗とは別枠。
+        # collection-status.json の notApplicable に残す）。
+        self.not_applicable: list[dict] = []
+        # 新馬戦と判定したレース（race_id -> 出馬表タイトル）。
+        # 新馬戦は全馬が未出走で、過去走・スピード指数・
+        # AplFreqSum の各馬評価は存在しない（レース条件による
+        # 明示的な根拠は出馬表タイトル。collect_race で記録）。
+        self.debut_race_titles: dict[str, str] = {}
         self.premium_data_races: dict[str, set[str]] = {
             "jra": set(), "nar": set()}
         # 新聞APIにおける CP予想 の掲載状態（race_id ->
@@ -3618,6 +3638,19 @@ class DayCollector:
                 "source": "netkeiba_direct_collect"}
         self.failures.append(item)
         log(f"FAIL {aq_id} {material}: {reason}")
+
+    def mark_not_applicable(self, circuit: str, race_id: str,
+                            aq_id: str, material: str,
+                            reason: str) -> None:
+        """「取得に失敗した」のではなく「データ自体が存在
+        しない」材料の記録。失敗とは別枠に残し、ゲートでも
+        欠けとして数えない。"""
+        item = {"date": self.date, "circuit": circuit,
+                "raceId": race_id, "arvexqRaceId": aq_id,
+                "material": material, "reason": reason,
+                "source": "netkeiba_direct_collect"}
+        self.not_applicable.append(item)
+        log(f"NOT-APPLICABLE {aq_id} {material}: {reason}")
 
     def get(self, url: str, **kw) -> str:
         if self.delay:
@@ -3757,6 +3790,16 @@ class DayCollector:
             "distance": meta.get("distance"),
             "note": "netkeiba_direct_collect"})
         log(f"{aq_id} ({race_id}): entries {len(roster)} horses")
+        # 新馬戦の判定（出馬表タイトルが根拠）。新馬戦では
+        # 全馬が未出走のため、過去走から作られる材料
+        # （スピード指数・各馬評価）は存在しない。後の
+        # フェーズが「存在しない」と「取得失敗」を区別する
+        # ために、ここでタイトルを記録しておく。
+        head = parse_race_head(html)
+        race_title = (head or {}).get("title") or ""
+        if "新馬" in race_title:
+            self.debut_race_titles[race_id] = race_title
+            log(f"{aq_id}: debut race (title: {race_title})")
 
         phases = [
             ("speed", lambda: self._collect_speed(race_id, circuit, aq_id)),
@@ -3877,7 +3920,19 @@ class DayCollector:
                           f"[{facts_str(page_facts(html))}]")
             self.store[circuit]["speed"][race_id] = {"horses": main}
         except CollectError as exc:
-            self.fail(circuit, race_id, aq_id, "speed", str(exc))
+            debut_title = self.debut_race_titles.get(race_id)
+            if debut_title and str(exc) == "speed parse empty":
+                # 新馬戦では全馬が未出走で、過去走から算出
+                # されるスピード指数は存在しない（出馬表
+                # タイトルが根拠）。表が読めないのは失敗では
+                # なく「存在しない」として記録する。
+                self.mark_not_applicable(
+                    circuit, race_id, aq_id, "speed",
+                    f"新馬戦（出馬表タイトル「{debut_title}」）"
+                    "のためスピード指数は存在しない")
+            else:
+                self.fail(circuit, race_id, aq_id, "speed",
+                          str(exc))
 
     def _collect_newspaper(self, race_id, circuit, aq_id,
                            shutuba_html, roster):
@@ -4326,6 +4381,27 @@ class DayCollector:
                 root, roster,
                 self.horse_ids.get(race_id, {}))
         except CollectError as exc:
+            debut_title = self.debut_race_titles.get(race_id)
+            if debut_title:
+                # 新馬戦では全馬が未出走で、AplFreqSum の
+                # 各馬評価は存在しない（出馬表タイトルが
+                # 根拠）。全馬を「評価なし（初出走）」として
+                # 通常の absent と同じ形で保存し、失敗では
+                # なく「存在しない」として記録する。
+                absent = {
+                    str(number): (
+                        f"新馬戦（出馬表タイトル"
+                        f"「{debut_title}」）のため評価行なし"
+                        "（初出走）")
+                    for number in roster}
+                self.store[circuit]["analysis"][race_id] = {
+                    "source": "netkeiba race_api AplFreqSum",
+                    "horses": {}, "analysis_absent": absent}
+                self.mark_not_applicable(
+                    circuit, race_id, aq_id, "analysis",
+                    f"新馬戦（出馬表タイトル「{debut_title}」）"
+                    f"のため各馬評価は存在しない: {exc}")
+                return
             self.fail(circuit, race_id, aq_id, "analysis", str(exc))
             return
 
@@ -5012,6 +5088,8 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
         "materials": {},
         "failures": [f for f in self.failures
                      if f["circuit"] == circuit],
+        "notApplicable": [f for f in self.not_applicable
+                          if f["circuit"] == circuit],
     }
     circuit_races = set()
     for material_map in store.values():
@@ -5330,6 +5408,46 @@ def run_gate(date: str, day_dir: Path, targets: list[dict],
     return failures
 
 
+def gate_verdict(failures: list[dict], targets: list[dict], *,
+                 premium_confirmed: bool,
+                 premium_expected: bool) -> list[str]:
+    """実行全体の合否（理由のリスト。空なら合格）。
+
+    材料の欠け（run_gate が数えるレース・材料単位の不足）は
+    ここでは落とさない。欠けは記録して表に出し、収集自体は
+    「欠けありで完了」として先へ進める。全体を失敗にする
+    のは、本当に全体がダメな時だけに限る:
+
+    - プレミアムデータが1レースも取れなかった（スピードが
+      対象材料で、新馬戦以外のレースがあるのに）。認証切れ
+      の兆候であり、その日の材料は土台から欠ける。
+    - 出走表（race-entries）が対象レースの半分以上で
+      欠けた。土台の名簿自体が取れていない。
+
+    根拠: 2026-12-11 夜の実績では、中央36レース中スピード
+    31・分析28でも材料として十分使えた。一部の欠けで実行
+    全体を失敗にしていた旧判定は、セッション保存（collect
+    成功時のみ実行）まで止めて事故を大きくした。欠けの
+    記録自体は従来どおり充足率（既定0.90）で数えるが、
+    合否には使わない。
+    """
+    reasons: list[str] = []
+    if premium_expected and not premium_confirmed:
+        reasons.append(
+            "プレミアムデータが1レースも取れなかった"
+            "（認証切れの疑い）")
+    total = len(targets)
+    if total:
+        entries_missing = {
+            f["race"] for f in failures
+            if f["material"] == "race-entries"}
+        if len(entries_missing) * 2 >= total:
+            reasons.append(
+                f"出走表が対象{total}レース中"
+                f"{len(entries_missing)}レースで欠けている")
+    return reasons
+
+
 # ------------------------------------------------------------------
 # 対象レースの解決と main
 # ------------------------------------------------------------------
@@ -5494,10 +5612,19 @@ def main() -> int:
     failures = run_gate(args.date, day_dir, collector.targets,
                         args.threshold, gate_materials)
     for failure in failures:
-        log(f"GATE FAIL {failure['race']} {failure['material']}: "
+        log(f"GATE GAP {failure['race']} {failure['material']}: "
             f"{failure['values']}/{failure['roster']} "
             f"(rate {failure['rate']})")
-    if collector.targets and not any(collector.premium_data_races.values()):
+    # プレミアム判定が意味を持つのは、スピードが対象材料で、
+    # 新馬戦以外のレースが1つでもある時だけ（新馬戦では
+    # スピード指数自体が存在しない）。
+    non_debut_targets = [
+        t for t in collector.targets
+        if t["netkeiba_race_id"] not in collector.debut_race_titles]
+    premium_expected = bool(non_debut_targets) \
+        and "speed" in gate_materials
+    premium_confirmed = any(collector.premium_data_races.values())
+    if premium_expected and not premium_confirmed:
         # No race returned the premium speed table. With the owner's
         # browser cookie this almost always means the cookie expired
         # or was logged out (2026-12-09).
@@ -5505,17 +5632,35 @@ def main() -> int:
             "Cookieが切れた可能性があります。PCのEdgeでネット競馬にログインし、"
             "Cookie-Editor → Export → Header String でコピーして、GitHubの"
             "シークレット NETKEIBA_COOKIES を更新してください。")
+    verdict_reasons = gate_verdict(
+        failures, collector.targets,
+        premium_confirmed=premium_confirmed,
+        premium_expected=premium_expected)
+    _atomic_write(day_dir / "gate-gaps.json", {
+        "date": args.date,
+        "gaps": failures,
+        "notApplicable": collector.not_applicable,
+        "verdictReasons": verdict_reasons})
     log(f"summary: races={len(collector.targets)} "
         f"collection_failures={len(collector.failures)} "
-        f"gate_failures={len(failures)} "
+        f"gate_gaps={len(failures)} "
+        f"not_applicable={len(collector.not_applicable)} "
         f"db_cache(disk_hit={collector.cache_stats['disk_hit']}, "
         f"disk_store={collector.cache_stats['disk_store']}, "
         f"memory={len(collector.db_cache)})")
-    if failures and not args.no_gate:
-        log("RESULT: FAIL (coverage gate)")
+    if verdict_reasons and not args.no_gate:
+        for reason in verdict_reasons:
+            log(f"::error::GATE VERDICT FAIL: {reason}")
+        log("RESULT: FAIL (全体の材料が取れていない)")
         return 1
+    if verdict_reasons:
+        log("RESULT: gate verdict reasons present (--no-gate): "
+            + "; ".join(verdict_reasons))
     if failures:
-        log("RESULT: gate failures present (--no-gate)")
+        log(f"::warning::収集は完了しましたが材料に欠けがあります"
+            f"（{len(failures)}件）。内訳は gate-gaps.json と "
+            "GATE GAP の行を参照してください。")
+        log(f"RESULT: PASS WITH GAPS ({len(failures)} gaps)")
     else:
         log("RESULT: PASS")
     return 0
