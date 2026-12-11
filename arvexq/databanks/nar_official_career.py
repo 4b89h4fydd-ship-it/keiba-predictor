@@ -22,6 +22,7 @@ from __future__ import annotations
 import re
 import threading
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import OrderedDict
@@ -44,6 +45,55 @@ _cache_lock = threading.Lock()
 _CACHE_MAX = 2000
 
 
+_net_lock = threading.Lock()
+_last_request = [0.0]
+_MIN_INTERVAL_SEC = 0.35
+_RETRY_WAITS_SEC = (3.0, 10.0, 30.0)
+_fail_streak = [0]
+_pause_until = [0.0]
+
+
+def _polite_get(url: str, timeout: float) -> str:
+    """One request at a time, spaced out, retried with growing waits.
+
+    2026-12-11: the first heavy run (485 runners, parallel workers) got
+    HTTP 404 for every page after the first ~250 runners; the same pages
+    answer 200 when requested one by one, so keiba.go.jp throttles bursts
+    this way.  The last error still propagates, so a failure stays
+    visible in the provider audit."""
+    last: Exception | None = None
+    # After several pages in a row failed even with retries, stop waiting
+    # for a while so one bad stretch cannot run the job out of time.
+    waits = (0.0,) if time.time() < _pause_until[0] else (0.0, *_RETRY_WAITS_SEC)
+    for wait in waits:
+        if wait:
+            time.sleep(wait)
+        with _net_lock:
+            gap = _MIN_INTERVAL_SEC - (time.time() - _last_request[0])
+            if gap > 0:
+                time.sleep(gap)
+            try:
+                req = urllib.request.Request(url, headers={
+                    "User-Agent": _UA, "Accept-Language": "ja-JP,ja;q=0.9",
+                    "Referer": BASE + "TodayRaceInfo/TodayRaceInfoTop"})
+                with urllib.request.urlopen(req, timeout=timeout) as res:
+                    text = res.read().decode("utf-8", "replace")
+                _fail_streak[0] = 0
+                return text
+            except urllib.error.HTTPError as exc:
+                last = exc
+                if exc.code not in (404, 429, 500, 502, 503, 504):
+                    raise
+            except (urllib.error.URLError, TimeoutError, OSError) as exc:
+                last = exc
+            finally:
+                _last_request[0] = time.time()
+    _fail_streak[0] += 1
+    if _fail_streak[0] >= 5:
+        _pause_until[0] = time.time() + 600
+    raise last  # type: ignore[misc]
+
+
 def http_get(url: str, timeout: float = 15.0, cache_sec: int = 6 * 3600) -> str:
     now = time.time()
     with _cache_lock:
@@ -51,11 +101,7 @@ def http_get(url: str, timeout: float = 15.0, cache_sec: int = 6 * 3600) -> str:
         if hit and now - hit[0] < cache_sec:
             _cache.move_to_end(url)
             return hit[1]
-    req = urllib.request.Request(url, headers={
-        "User-Agent": _UA, "Accept-Language": "ja-JP,ja;q=0.9",
-        "Referer": BASE + "TodayRaceInfo/TodayRaceInfoTop"})
-    with urllib.request.urlopen(req, timeout=timeout) as res:
-        text = res.read().decode("utf-8", "replace")
+    text = _polite_get(url, timeout)
     with _cache_lock:
         _cache[url] = (now, text)
         while len(_cache) > _CACHE_MAX:
