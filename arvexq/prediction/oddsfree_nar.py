@@ -74,11 +74,19 @@ SIGNALS = ['nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
            'sire_course_wr', 'style_ord',
            # last start's finish percentile (2026-12-10, see
            # scripts/arvexq_oddsfree_nar_build.py _prev_fin)
-           'prev_fin']
+           'prev_fin',
+           # keibabook materials (2026-12-11, user order): the
+           # kb_forward collection's training marks / arrow /
+           # stable talk / reporter marks, attached by the
+           # builders as candidates (NAR_CANDIDATES) — recorded
+           # and accumulated, never model inputs until a
+           # validation adopts them.
+           'kb_train_mark', 'kb_arrow', 'kb_danwa', 'kb_press']
 #: Signals the v2 NAR model drops (measured no-contribution; baba
 #: removed 2026-12-01 by user order with its collection — the pro
 #: track-aptitude opinion is not collectable on the account).
-NAR_CANDIDATES = ('sire_course_wr', 'style_ord')
+NAR_CANDIDATES = ('sire_course_wr', 'style_ord',
+                  'kb_train_mark', 'kb_arrow', 'kb_danwa', 'kb_press')
 # form_dev / grade removed 2026-12-10 (owner order "いらんくない？邪魔やん"):
 # netkeiba has no NAR source for either (the barometer page is JRA-only;
 # NAR newspapers carry no 調教 column or workout table), so both were
@@ -500,6 +508,24 @@ def race_gate(record):
     return all(v >= GATE_THRESHOLD for v in coverage.values()), coverage
 
 
+def kb_coverage(record, field):
+    """Share of the field carrying keibabook signals, or None.
+
+    Keibabook candidate signals (2026-12-11): None when no runner
+    of the record carries a keibabook training mark (the
+    collection did not reach this race); otherwise the covered
+    share of the field being published. Coverage only — the
+    signals are candidates and never enter the model until a
+    validation adopts them.
+    """
+    signals = record.get('signals') or {}
+    vals = [(signals.get(str(n)) or {}).get('kb_train_mark')
+            for n in field]
+    if not vals or all(v is None for v in vals):
+        return None
+    return round(sum(1 for v in vals if v is not None) / len(vals), 4)
+
+
 def predict_race(date, race_id, field_names, base=None):
     """Lane decision for one race.
 
@@ -551,6 +577,7 @@ def predict_race(date, race_id, field_names, base=None):
     return {'status': 'applied', 'version': LANE_VERSION,
             'probs': {int(n): p for n, p in probs.items()},
             'coverage': coverage,
+            'kb_coverage': kb_coverage(record, sub['field']),
             'temperature': model.temperature,
             'temperature_source': model.temperature_source,
             'train_races': model.train_races,
