@@ -3,6 +3,9 @@ description: >
   netkeiba-derived data lives in the private repository
   4b89h4fydd-ship-it/arvexq-nk-private (owner, 2026-12-09: the public
   repository must not publish netkeiba's data — terms Art. 14(1)).
+  rewrite/data/kb_forward (keibabook-derived, member-only pages) is
+  private-only for the same reason and joined the default set on
+  2026-12-11 so the publish job's odds-free builders can read it.
   mode=pull copies the private directories into the workspace;
   mode=push copies them back and commits them to the private repo.
   The paths are .gitignored here, so nothing reaches the public repo.
@@ -45,7 +48,7 @@ runs:
         TOKEN: ${{ inputs.token }}
       run: |
         set -euo pipefail
-        ALL="rewrite/data/nk_forward rewrite/data/nk_materials rewrite/data/nk_results rewrite/data/original_materials rewrite/data/oddsfree_jra rewrite/data/oddsfree_nar rewrite/data/oddsfree_settle rewrite/data/research/equipment rewrite/data/research/horse_news rewrite/data/research/nar_comment_probe rewrite/data/research/training rewrite/data/research/training_oikiri rewrite/data/research/backfill rewrite/data/nk_backfill"
+        ALL="rewrite/data/nk_forward rewrite/data/nk_materials rewrite/data/nk_results rewrite/data/original_materials rewrite/data/oddsfree_jra rewrite/data/oddsfree_nar rewrite/data/oddsfree_settle rewrite/data/research/equipment rewrite/data/research/horse_news rewrite/data/research/nar_comment_probe rewrite/data/research/training rewrite/data/research/training_oikiri rewrite/data/research/backfill rewrite/data/nk_backfill rewrite/data/kb_forward"
         PATHS="${PATHS_IN:-$ALL}"
         if [ -z "$TOKEN" ]; then
           echo "::warning::NK_PRIVATE_TOKEN is not set: the private netkeiba data is unavailable to this run"
