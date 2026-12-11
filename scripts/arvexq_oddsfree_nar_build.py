@@ -73,6 +73,15 @@ by horse number, before any name-keyed lookup runs. Everything
 else about the horse — past runs included — still comes from
 the static pack; only the two name fields move.
 
+Keibabook materials (2026-12-11): when the date's kb_forward
+collection exists (rewrite/data/kb_forward/<date>/training.json,
+--kb-dir to override), each record also carries the keibabook
+candidate signals kb_train_mark / kb_arrow / kb_danwa /
+kb_press (arvexq/prediction/kb_materials.py), joined on the
+app's own race ids. A date or race the collection did not
+cover leaves them None. They are candidates — the lane keeps
+them out of the model until a validation adopts them.
+
 Usage:
   python3 scripts/arvexq_oddsfree_nar_build.py --date 2026-11-30 \
       --materials-dir <netkeiba-forward/2026-11-30> \
@@ -373,6 +382,23 @@ def _career_form():
         return None
 
 
+def _kb_module():
+    """The keibabook materials reader, or None when unavailable.
+
+    Imported lazily like _jockey_form (2026-12-11): any failure
+    leaves the keibabook candidate signals unstamped rather
+    than failing the build."""
+    try:
+        root = os.path.dirname(
+            os.path.dirname(os.path.abspath(__file__)))
+        if root not in sys.path:
+            sys.path.insert(0, root)
+        from arvexq.prediction import kb_materials
+        return kb_materials
+    except Exception:
+        return None
+
+
 def _load(path):
     with open(path) as f:
         return json.load(f)
@@ -429,7 +455,7 @@ def _overlay_names(horses, names):
 
 
 def build_records(day, materials_dir, packs_dir, nk_materials=None,
-                  details_dir=None):
+                  details_dir=None, kb_dir=None):
     speed = _load(os.path.join(materials_dir, 'speed-index.json'))['races']
     news = _load(os.path.join(materials_dir, 'newspaper.json'))['races']
     pace = _load(os.path.join(materials_dir, 'pace-forecast.json'))['races']
@@ -467,9 +493,17 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None,
     records = []
     stats = {'packs': 0, 'kept': 0, 'press_filled': 0,
              'ha_horses': 0, 'grade_horses': 0, 'jockwr_horses': 0,
-             'career_horses': 0, 'names_fixed': 0}
+             'career_horses': 0, 'names_fixed': 0, 'kb_horses': 0}
     jockey_form = _jockey_form()
     career_form = _career_form()
+    # Keibabook materials (2026-12-11): the date's kb_forward
+    # collection, joined on the app's own race ids. A date the
+    # collection did not reach leaves every kb_* signal None —
+    # never an estimate. The signals are candidates: the lane
+    # keeps them out of the model until a validation adopts
+    # them (see arvexq/prediction/kb_materials.py).
+    kb = _kb_module()
+    kb_day = kb.load_kb_day(day, kb_dir) if kb is not None else {}
     pattern = os.path.join(packs_dir, f'nar-{day}-*.json')
     for path in sorted(glob.glob(pattern)):
         rid = os.path.basename(path)[:-5]
@@ -496,6 +530,8 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None,
         pce = pace.get(netid) or {}
         ppct = _pace_pcts(pce)
         extra = pce.get('horses_extra') or {}
+        kbh = kb.kb_race_horses(kb_day, rid) if kb is not None \
+            else {}
         jdg = (judg.get(netid) or {}).get('horses') or {}
         prx = pro.get(netid) or {}
         ana = (ha.get(netid) or {}).get('horses') or {}
@@ -553,6 +589,13 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None,
                 if rate is not None:
                     s['jock_wr'] = rate
                     stats['jockwr_horses'] += 1
+            ks = kb.kb_signals(kbh.get(n)) if kb is not None \
+                else {}
+            for key in ('kb_train_mark', 'kb_arrow', 'kb_danwa',
+                        'kb_press'):
+                s[key] = ks.get(key)
+            if s['kb_train_mark'] is not None:
+                stats['kb_horses'] += 1
             signals[str(n)] = s
             feats[str(n)] = _horse_feat(horses.get(n) or {}, rdate,
                                         venue, career_form, day)
@@ -577,6 +620,9 @@ def main():
     ap.add_argument('--details-dir',
                     help='race-details packs dir (full person names); '
                          'default: no name overlay')
+    ap.add_argument('--kb-dir',
+                    help='keibabook kb_forward root (default: '
+                         'rewrite/data/kb_forward)')
     args = ap.parse_args()
     out = args.out or os.path.join(
         os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
@@ -584,7 +630,8 @@ def main():
     records, stats = build_records(args.date, args.materials_dir,
                                    args.packs_dir,
                                    nk_materials=args.nk_materials,
-                                   details_dir=args.details_dir)
+                                   details_dir=args.details_dir,
+                                   kb_dir=args.kb_dir)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump(records, open(out, 'w'), ensure_ascii=False)
     print(f"oddsfree-nar build {args.date}: {stats} -> {out}")
