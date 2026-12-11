@@ -15,143 +15,136 @@
      "number": 1,
      "name": "ドレアンティア",
      "winProbability": 0.2232,
-     "winOdds": 3.2,
-     "marketProbability": 0.207191
+     "winOdds": 2.3,
+     "marketProbability": 0.345657
     },
     {
      "number": 12,
      "name": "セザンバトラー",
      "winProbability": 0.2093,
      "winOdds": 9.9,
-     "marketProbability": 0.066971
-    },
-    {
-     "number": 7,
-     "name": "ジーティーアムール",
-     "winProbability": 0.1674,
-     "winOdds": 4.0,
-     "marketProbability": 0.165753
+     "marketProbability": 0.080304
     },
     {
      "number": 3,
      "name": "サウンドコネクト",
      "winProbability": 0.0744,
-     "winOdds": 7.7,
-     "marketProbability": 0.086106
+     "winOdds": 9.0,
+     "marketProbability": 0.088335
     },
     {
      "number": 2,
      "name": "ジオヴィグラス",
      "winProbability": 0.0632,
-     "winOdds": 5.1,
-     "marketProbability": 0.130002
+     "winOdds": 6.3,
+     "marketProbability": 0.126192
     },
     {
      "number": 5,
      "name": "エイシントゥラン",
      "winProbability": 0.0632,
-     "winOdds": 43.8,
-     "marketProbability": 0.015137
+     "winOdds": 32.0,
+     "marketProbability": 0.024844
     },
     {
      "number": 6,
      "name": "キャッスルプライド",
      "winProbability": 0.0456,
-     "winOdds": 20.8,
-     "marketProbability": 0.031876
+     "winOdds": 25.8,
+     "marketProbability": 0.030814
     },
     {
      "number": 4,
      "name": "ポジティビティ",
      "winProbability": 0.0342,
-     "winOdds": 10.2,
-     "marketProbability": 0.065001
+     "winOdds": 12.6,
+     "marketProbability": 0.063096
     },
     {
      "number": 14,
      "name": "エイシンゾディアク",
      "winProbability": 0.0285,
-     "winOdds": 15.1,
-     "marketProbability": 0.043908
+     "winOdds": 17.6,
+     "marketProbability": 0.045171
     },
     {
      "number": 8,
      "name": "マッドスピード",
      "winProbability": 0.0228,
-     "winOdds": 27.7,
-     "marketProbability": 0.023935
+     "winOdds": 33.0,
+     "marketProbability": 0.024091
     },
     {
      "number": 9,
      "name": "ゼンソレイユ",
      "winProbability": 0.0228,
-     "winOdds": 36.2,
-     "marketProbability": 0.018315
+     "winOdds": 34.1,
+     "marketProbability": 0.023314
     },
     {
      "number": 11,
      "name": "ミッドナイトホーク",
      "winProbability": 0.0228,
-     "winOdds": 30.8,
-     "marketProbability": 0.021526
+     "winOdds": 33.0,
+     "marketProbability": 0.024091
     },
     {
      "number": 10,
      "name": "キープカミング",
      "winProbability": 0.0171,
-     "winOdds": 5.7,
-     "marketProbability": 0.116318
+     "winOdds": 7.0,
+     "marketProbability": 0.113573
     },
     {
      "number": 13,
      "name": "アレグリアシチー",
      "winProbability": 0.0057,
-     "winOdds": 83.3,
-     "marketProbability": 0.007959
+     "winOdds": 75.6,
+     "marketProbability": 0.010516
     }
    ],
-   "oddsUpdatedAt": "15:01:36",
+   "oddsUpdatedAt": "15:37:46",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
      "firstNumber": 1,
      "firstName": "ドレアンティア",
-     "secondNumber": 7,
-     "secondName": "ジーティーアムール",
-     "prob": 0.035815,
-     "reason": "本線。1番ドレアンティアが勝ち、7番ジーティーアムールが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 7,
-     "firstName": "ジーティーアムール",
-     "secondNumber": 1,
-     "secondName": "ドレアンティア",
-     "prob": 0.032838,
-     "reason": "押さえ。7番ジーティーアムールが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 1,
-     "firstName": "ドレアンティア",
      "secondNumber": 2,
      "secondName": "ジオヴィグラス",
-     "prob": 0.029849,
-     "reason": "押さえ。1番ドレアンティアが勝ち、2番ジオヴィグラスが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+     "prob": 0.056511,
+     "reason": "本線。1番ドレアンティアが勝ち、2番ジオヴィグラスが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
     },
     {
      "firstNumber": 1,
      "firstName": "ドレアンティア",
      "secondNumber": 10,
      "secondName": "キープカミング",
-     "prob": 0.027461,
-     "reason": "押さえ。1番ドレアンティアが勝ち、10番キープカミングが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+     "prob": 0.052217,
+     "reason": "押さえ。1番ドレアンティアが勝ち、10番キープカミングが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 1,
+     "firstName": "ドレアンティア",
+     "secondNumber": 3,
+     "secondName": "サウンドコネクト",
+     "prob": 0.043247,
+     "reason": "押さえ。1番ドレアンティアが勝ち、3番サウンドコネクトが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 1,
+     "firstName": "ドレアンティア",
+     "secondNumber": 12,
+     "secondName": "セザンバトラー",
+     "prob": 0.040264,
+     "reason": "押さえ。1番ドレアンティアが勝ち、12番セザンバトラーが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
     },
     {
      "firstNumber": 2,
      "firstName": "ジオヴィグラス",
      "secondNumber": 1,
      "secondName": "ドレアンティア",
-     "prob": 0.025056,
-     "reason": "押さえ。2番ジオヴィグラスが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+     "prob": 0.037081,
+     "reason": "押さえ。2番ジオヴィグラスが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
     }
    ]
   },
@@ -166,114 +159,114 @@
      "number": 3,
      "name": "ロードルーチェ",
      "winProbability": 0.2632,
-     "winOdds": 2.7,
-     "marketProbability": 0.29415
+     "winOdds": 2.8,
+     "marketProbability": 0.28327
     },
     {
      "number": 8,
      "name": "ジーティーファラオ",
      "winProbability": 0.1926,
-     "winOdds": 2.8,
-     "marketProbability": 0.283645
+     "winOdds": 2.6,
+     "marketProbability": 0.30506
     },
     {
      "number": 4,
      "name": "ヒラボクラフィット",
      "winProbability": 0.1518,
-     "winOdds": 7.6,
-     "marketProbability": 0.104501
+     "winOdds": 8.3,
+     "marketProbability": 0.095561
     },
     {
      "number": 6,
      "name": "マキシマムパワー",
      "winProbability": 0.0887,
-     "winOdds": 6.9,
-     "marketProbability": 0.115102
+     "winOdds": 6.5,
+     "marketProbability": 0.122024
     },
     {
      "number": 10,
      "name": "オーシンスキャット",
      "winProbability": 0.0877,
-     "winOdds": 18.9,
-     "marketProbability": 0.042021
+     "winOdds": 21.0,
+     "marketProbability": 0.037769
     },
     {
      "number": 2,
      "name": "カーニバルマーチ",
      "winProbability": 0.0503,
-     "winOdds": 33.6,
-     "marketProbability": 0.023637
+     "winOdds": 39.9,
+     "marketProbability": 0.019879
     },
     {
      "number": 7,
      "name": "ナショナルモール",
      "winProbability": 0.0393,
-     "winOdds": 18.7,
-     "marketProbability": 0.042471
+     "winOdds": 17.5,
+     "marketProbability": 0.045323
     },
     {
      "number": 1,
      "name": "リュードマン",
      "winProbability": 0.038,
-     "winOdds": 42.1,
-     "marketProbability": 0.018865
+     "winOdds": 49.7,
+     "marketProbability": 0.015959
     },
     {
      "number": 5,
      "name": "ジルバーン",
      "winProbability": 0.0369,
-     "winOdds": 21.8,
-     "marketProbability": 0.036431
+     "winOdds": 21.2,
+     "marketProbability": 0.037413
     },
     {
      "number": 9,
      "name": "プラズマ",
      "winProbability": 0.0295,
-     "winOdds": 42.1,
-     "marketProbability": 0.018865
+     "winOdds": 45.3,
+     "marketProbability": 0.017509
     },
     {
      "number": 11,
      "name": "タカラライナー",
      "winProbability": 0.0221,
-     "winOdds": 39.1,
-     "marketProbability": 0.020312
+     "winOdds": 39.2,
+     "marketProbability": 0.020234
     }
    ],
-   "oddsUpdatedAt": "15:01:36",
+   "oddsUpdatedAt": "15:37:46",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
-    {
-     "firstNumber": 3,
-     "firstName": "ロードルーチェ",
-     "secondNumber": 8,
-     "secondName": "ジーティーファラオ",
-     "prob": 0.091045,
-     "reason": "本線。3番ロードルーチェが勝ち、8番ジーティーファラオが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
-    },
     {
      "firstNumber": 8,
      "firstName": "ジーティーファラオ",
      "secondNumber": 3,
      "secondName": "ロードルーチェ",
-     "prob": 0.089455,
-     "reason": "押さえ。8番ジーティーファラオが勝ち、3番ロードルーチェが2着に来る組み合わせ（1着→2着の推定8.9%・オッズ換算）。"
+     "prob": 0.095894,
+     "reason": "本線。8番ジーティーファラオが勝ち、3番ロードルーチェが2着に来る組み合わせ（1着→2着の推定9.6%・オッズ換算）。"
     },
     {
      "firstNumber": 3,
      "firstName": "ロードルーチェ",
-     "secondNumber": 6,
-     "secondName": "マキシマムパワー",
-     "prob": 0.04629,
-     "reason": "押さえ。3番ロードルーチェが勝ち、6番マキシマムパワーが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+     "secondNumber": 8,
+     "secondName": "ジーティーファラオ",
+     "prob": 0.092473,
+     "reason": "押さえ。3番ロードルーチェが勝ち、8番ジーティーファラオが2着に来る組み合わせ（1着→2着の推定9.2%・オッズ換算）。"
     },
     {
      "firstNumber": 8,
      "firstName": "ジーティーファラオ",
      "secondNumber": 6,
      "secondName": "マキシマムパワー",
-     "prob": 0.044258,
-     "reason": "押さえ。8番ジーティーファラオが勝ち、6番マキシマムパワーが2着に来る組み合わせ（1着→2着の推定4.4%・オッズ換算）。"
+     "prob": 0.050989,
+     "reason": "押さえ。8番ジーティーファラオが勝ち、6番マキシマムパワーが2着に来る組み合わせ（1着→2着の推定5.1%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 3,
+     "firstName": "ロードルーチェ",
+     "secondNumber": 6,
+     "secondName": "マキシマムパワー",
+     "prob": 0.046511,
+     "reason": "押さえ。3番ロードルーチェが勝ち、6番マキシマムパワーが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
     }
    ]
   },
@@ -288,143 +281,143 @@
      "number": 2,
      "name": "トールハンマー",
      "winProbability": 0.1941,
-     "winOdds": 5.6,
-     "marketProbability": 0.141757
+     "winOdds": 6.4,
+     "marketProbability": 0.124093
     },
     {
      "number": 10,
      "name": "タイセイバンクール",
      "winProbability": 0.1224,
-     "winOdds": 3.8,
-     "marketProbability": 0.208905
+     "winOdds": 4.0,
+     "marketProbability": 0.198549
     },
     {
      "number": 7,
      "name": "リゼルージュセリエ",
      "winProbability": 0.1137,
-     "winOdds": 9.8,
-     "marketProbability": 0.081004
+     "winOdds": 11.3,
+     "marketProbability": 0.070283
     },
     {
      "number": 11,
      "name": "カイトキング",
      "winProbability": 0.0995,
-     "winOdds": 14.3,
-     "marketProbability": 0.055513
+     "winOdds": 16.4,
+     "marketProbability": 0.048427
     },
     {
      "number": 13,
      "name": "ダイジェスト",
      "winProbability": 0.0915,
-     "winOdds": 6.6,
-     "marketProbability": 0.120279
+     "winOdds": 4.8,
+     "marketProbability": 0.165457
     },
     {
      "number": 6,
      "name": "アレスエルピーダ",
      "winProbability": 0.071,
-     "winOdds": 10.1,
-     "marketProbability": 0.078598
+     "winOdds": 10.0,
+     "marketProbability": 0.07942
     },
     {
      "number": 4,
      "name": "サンリコリス",
      "winProbability": 0.0627,
-     "winOdds": 15.5,
-     "marketProbability": 0.051215
+     "winOdds": 17.0,
+     "marketProbability": 0.046717
     },
     {
      "number": 5,
      "name": "ハセノガイセン",
      "winProbability": 0.0517,
-     "winOdds": 14.3,
-     "marketProbability": 0.055513
+     "winOdds": 13.2,
+     "marketProbability": 0.060166
     },
     {
      "number": 9,
      "name": "アイリーズパキラ",
      "winProbability": 0.0507,
-     "winOdds": 12.1,
-     "marketProbability": 0.065607
+     "winOdds": 11.2,
+     "marketProbability": 0.07091
     },
     {
      "number": 3,
      "name": "フミバレンタイン",
      "winProbability": 0.036,
-     "winOdds": 19.9,
-     "marketProbability": 0.039891
+     "winOdds": 20.2,
+     "marketProbability": 0.039317
     },
     {
      "number": 12,
      "name": "クレシューズ",
      "winProbability": 0.036,
-     "winOdds": 21.9,
-     "marketProbability": 0.036248
+     "winOdds": 25.2,
+     "marketProbability": 0.031516
     },
     {
      "number": 8,
      "name": "チャプリ",
      "winProbability": 0.0312,
-     "winOdds": 26.0,
-     "marketProbability": 0.030532
+     "winOdds": 23.6,
+     "marketProbability": 0.033652
     },
     {
      "number": 14,
      "name": "キングオブカズ",
      "winProbability": 0.0264,
-     "winOdds": 31.8,
-     "marketProbability": 0.024964
+     "winOdds": 36.0,
+     "marketProbability": 0.022061
     },
     {
      "number": 1,
      "name": "プレストムーラン",
      "winProbability": 0.0132,
-     "winOdds": 79.6,
-     "marketProbability": 0.009973
+     "winOdds": 84.2,
+     "marketProbability": 0.009432
     }
    ],
-   "oddsUpdatedAt": "15:01:36",
+   "oddsUpdatedAt": "15:37:47",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
      "firstNumber": 10,
      "firstName": "タイセイバンクール",
-     "secondNumber": 2,
-     "secondName": "トールハンマー",
-     "prob": 0.031313,
-     "reason": "本線。10番タイセイバンクールが勝ち、2番トールハンマーが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 10,
-     "firstName": "タイセイバンクール",
      "secondNumber": 13,
      "secondName": "ダイジェスト",
-     "prob": 0.027682,
-     "reason": "押さえ。10番タイセイバンクールが勝ち、13番ダイジェストが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 2,
-     "firstName": "トールハンマー",
-     "secondNumber": 10,
-     "secondName": "タイセイバンクール",
-     "prob": 0.027051,
-     "reason": "押さえ。2番トールハンマーが勝ち、10番タイセイバンクールが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+     "prob": 0.033309,
+     "reason": "本線。10番タイセイバンクールが勝ち、13番ダイジェストが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
     },
     {
      "firstNumber": 13,
      "firstName": "ダイジェスト",
      "secondNumber": 10,
      "secondName": "タイセイバンクール",
-     "prob": 0.022579,
-     "reason": "押さえ。13番ダイジェストが勝ち、10番タイセイバンクールが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+     "prob": 0.031061,
+     "reason": "押さえ。13番ダイジェストが勝ち、10番タイセイバンクールが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
     },
     {
      "firstNumber": 10,
      "firstName": "タイセイバンクール",
-     "secondNumber": 7,
-     "secondName": "リゼルージュセリエ",
-     "prob": 0.02058,
-     "reason": "押さえ。10番タイセイバンクールが勝ち、7番リゼルージュセリエが2着に来る組み合わせ（1着→2着の推定2.1%・オッズ換算）。"
+     "secondNumber": 2,
+     "secondName": "トールハンマー",
+     "prob": 0.026845,
+     "reason": "押さえ。10番タイセイバンクールが勝ち、2番トールハンマーが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "トールハンマー",
+     "secondNumber": 10,
+     "secondName": "タイセイバンクール",
+     "prob": 0.022578,
+     "reason": "押さえ。2番トールハンマーが勝ち、10番タイセイバンクールが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 13,
+     "firstName": "ダイジェスト",
+     "secondNumber": 2,
+     "secondName": "トールハンマー",
+     "prob": 0.021834,
+     "reason": "押さえ。13番ダイジェストが勝ち、2番トールハンマーが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
     }
    ]
   }
@@ -434,7 +427,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.005289,
+   "hitProbability": 0.008891,
    "legs": [
     {
      "raceId": "nar-2026-12-11-船橋-10",
@@ -442,84 +435,84 @@
       {
        "firstNumber": 1,
        "firstName": "ドレアンティア",
-       "secondNumber": 7,
-       "secondName": "ジーティーアムール",
-       "prob": 0.035815,
-       "reason": "本線。1番ドレアンティアが勝ち、7番ジーティーアムールが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ジーティーアムール",
-       "secondNumber": 1,
-       "secondName": "ドレアンティア",
-       "prob": 0.032838,
-       "reason": "押さえ。7番ジーティーアムールが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "ドレアンティア",
        "secondNumber": 2,
        "secondName": "ジオヴィグラス",
-       "prob": 0.029849,
-       "reason": "押さえ。1番ドレアンティアが勝ち、2番ジオヴィグラスが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+       "prob": 0.056511,
+       "reason": "本線。1番ドレアンティアが勝ち、2番ジオヴィグラスが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
       },
       {
        "firstNumber": 1,
        "firstName": "ドレアンティア",
        "secondNumber": 10,
        "secondName": "キープカミング",
-       "prob": 0.027461,
-       "reason": "押さえ。1番ドレアンティアが勝ち、10番キープカミングが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+       "prob": 0.052217,
+       "reason": "押さえ。1番ドレアンティアが勝ち、10番キープカミングが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "ドレアンティア",
+       "secondNumber": 3,
+       "secondName": "サウンドコネクト",
+       "prob": 0.043247,
+       "reason": "押さえ。1番ドレアンティアが勝ち、3番サウンドコネクトが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "ドレアンティア",
+       "secondNumber": 12,
+       "secondName": "セザンバトラー",
+       "prob": 0.040264,
+       "reason": "押さえ。1番ドレアンティアが勝ち、12番セザンバトラーが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
       },
       {
        "firstNumber": 2,
        "firstName": "ジオヴィグラス",
        "secondNumber": 1,
        "secondName": "ドレアンティア",
-       "prob": 0.025056,
-       "reason": "押さえ。2番ジオヴィグラスが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+       "prob": 0.037081,
+       "reason": "押さえ。2番ジオヴィグラスが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "15:01:36",
+     "oddsUpdatedAt": "15:37:46",
      "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-11-船橋-11",
      "pairs": [
       {
-       "firstNumber": 3,
-       "firstName": "ロードルーチェ",
-       "secondNumber": 8,
-       "secondName": "ジーティーファラオ",
-       "prob": 0.091045,
-       "reason": "本線。3番ロードルーチェが勝ち、8番ジーティーファラオが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
-      },
-      {
        "firstNumber": 8,
        "firstName": "ジーティーファラオ",
        "secondNumber": 3,
        "secondName": "ロードルーチェ",
-       "prob": 0.089455,
-       "reason": "押さえ。8番ジーティーファラオが勝ち、3番ロードルーチェが2着に来る組み合わせ（1着→2着の推定8.9%・オッズ換算）。"
+       "prob": 0.095894,
+       "reason": "本線。8番ジーティーファラオが勝ち、3番ロードルーチェが2着に来る組み合わせ（1着→2着の推定9.6%・オッズ換算）。"
       },
       {
        "firstNumber": 3,
        "firstName": "ロードルーチェ",
-       "secondNumber": 6,
-       "secondName": "マキシマムパワー",
-       "prob": 0.04629,
-       "reason": "押さえ。3番ロードルーチェが勝ち、6番マキシマムパワーが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+       "secondNumber": 8,
+       "secondName": "ジーティーファラオ",
+       "prob": 0.092473,
+       "reason": "押さえ。3番ロードルーチェが勝ち、8番ジーティーファラオが2着に来る組み合わせ（1着→2着の推定9.2%・オッズ換算）。"
       },
       {
        "firstNumber": 8,
        "firstName": "ジーティーファラオ",
        "secondNumber": 6,
        "secondName": "マキシマムパワー",
-       "prob": 0.044258,
-       "reason": "押さえ。8番ジーティーファラオが勝ち、6番マキシマムパワーが2着に来る組み合わせ（1着→2着の推定4.4%・オッズ換算）。"
+       "prob": 0.050989,
+       "reason": "押さえ。8番ジーティーファラオが勝ち、6番マキシマムパワーが2着に来る組み合わせ（1着→2着の推定5.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ロードルーチェ",
+       "secondNumber": 6,
+       "secondName": "マキシマムパワー",
+       "prob": 0.046511,
+       "reason": "押さえ。3番ロードルーチェが勝ち、6番マキシマムパワーが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "15:01:36",
+     "oddsUpdatedAt": "15:37:46",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -528,45 +521,45 @@
       {
        "firstNumber": 10,
        "firstName": "タイセイバンクール",
-       "secondNumber": 2,
-       "secondName": "トールハンマー",
-       "prob": 0.031313,
-       "reason": "本線。10番タイセイバンクールが勝ち、2番トールハンマーが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "タイセイバンクール",
        "secondNumber": 13,
        "secondName": "ダイジェスト",
-       "prob": 0.027682,
-       "reason": "押さえ。10番タイセイバンクールが勝ち、13番ダイジェストが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "トールハンマー",
-       "secondNumber": 10,
-       "secondName": "タイセイバンクール",
-       "prob": 0.027051,
-       "reason": "押さえ。2番トールハンマーが勝ち、10番タイセイバンクールが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+       "prob": 0.033309,
+       "reason": "本線。10番タイセイバンクールが勝ち、13番ダイジェストが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
       },
       {
        "firstNumber": 13,
        "firstName": "ダイジェスト",
        "secondNumber": 10,
        "secondName": "タイセイバンクール",
-       "prob": 0.022579,
-       "reason": "押さえ。13番ダイジェストが勝ち、10番タイセイバンクールが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+       "prob": 0.031061,
+       "reason": "押さえ。13番ダイジェストが勝ち、10番タイセイバンクールが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
       },
       {
        "firstNumber": 10,
        "firstName": "タイセイバンクール",
-       "secondNumber": 7,
-       "secondName": "リゼルージュセリエ",
-       "prob": 0.02058,
-       "reason": "押さえ。10番タイセイバンクールが勝ち、7番リゼルージュセリエが2着に来る組み合わせ（1着→2着の推定2.1%・オッズ換算）。"
+       "secondNumber": 2,
+       "secondName": "トールハンマー",
+       "prob": 0.026845,
+       "reason": "押さえ。10番タイセイバンクールが勝ち、2番トールハンマーが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "トールハンマー",
+       "secondNumber": 10,
+       "secondName": "タイセイバンクール",
+       "prob": 0.022578,
+       "reason": "押さえ。2番トールハンマーが勝ち、10番タイセイバンクールが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "ダイジェスト",
+       "secondNumber": 2,
+       "secondName": "トールハンマー",
+       "prob": 0.021834,
+       "reason": "押さえ。13番ダイジェストが勝ち、2番トールハンマーが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "15:01:36",
+     "oddsUpdatedAt": "15:37:47",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -576,184 +569,192 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.003642,
+   "hitProbability": 0.005853,
    "legs": [
     {
      "raceId": "nar-2026-12-11-船橋-10",
      "pairs": [
-      {
-       "firstNumber": 7,
-       "firstName": "ジーティーアムール",
-       "secondNumber": 1,
-       "secondName": "ドレアンティア",
-       "prob": 0.032838,
-       "reason": "押さえ。7番ジーティーアムールが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "ドレアンティア",
-       "secondNumber": 2,
-       "secondName": "ジオヴィグラス",
-       "prob": 0.029849,
-       "reason": "押さえ。1番ドレアンティアが勝ち、2番ジオヴィグラスが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
-      },
       {
        "firstNumber": 1,
        "firstName": "ドレアンティア",
        "secondNumber": 10,
        "secondName": "キープカミング",
-       "prob": 0.027461,
-       "reason": "押さえ。1番ドレアンティアが勝ち、10番キープカミングが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "ジオヴィグラス",
-       "secondNumber": 1,
-       "secondName": "ドレアンティア",
-       "prob": 0.025056,
-       "reason": "押さえ。2番ジオヴィグラスが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ジーティーアムール",
-       "secondNumber": 2,
-       "secondName": "ジオヴィグラス",
-       "prob": 0.023151,
-       "reason": "1着→2着の推定2.3%（オッズ換算）の組み合わせ。"
-      }
-     ],
-     "oddsUpdatedAt": "15:01:36",
-     "oddsSource": "公式オッズ（直近）"
-    },
-    {
-     "raceId": "nar-2026-12-11-船橋-11",
-     "pairs": [
-      {
-       "firstNumber": 8,
-       "firstName": "ジーティーファラオ",
-       "secondNumber": 3,
-       "secondName": "ロードルーチェ",
-       "prob": 0.089455,
-       "reason": "押さえ。8番ジーティーファラオが勝ち、3番ロードルーチェが2着に来る組み合わせ（1着→2着の推定8.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 3,
-       "firstName": "ロードルーチェ",
-       "secondNumber": 6,
-       "secondName": "マキシマムパワー",
-       "prob": 0.04629,
-       "reason": "押さえ。3番ロードルーチェが勝ち、6番マキシマムパワーが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 8,
-       "firstName": "ジーティーファラオ",
-       "secondNumber": 6,
-       "secondName": "マキシマムパワー",
-       "prob": 0.044258,
-       "reason": "押さえ。8番ジーティーファラオが勝ち、6番マキシマムパワーが2着に来る組み合わせ（1着→2着の推定4.4%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 3,
-       "firstName": "ロードルーチェ",
-       "secondNumber": 4,
-       "secondName": "ヒラボクラフィット",
-       "prob": 0.043054,
-       "reason": "1着→2着の推定4.3%（オッズ換算）の組み合わせ。"
-      }
-     ],
-     "oddsUpdatedAt": "15:01:36",
-     "oddsSource": "公式オッズ（直近）"
-    },
-    {
-     "raceId": "nar-2026-12-11-船橋-12",
-     "pairs": [
-      {
-       "firstNumber": 10,
-       "firstName": "タイセイバンクール",
-       "secondNumber": 13,
-       "secondName": "ダイジェスト",
-       "prob": 0.027682,
-       "reason": "押さえ。10番タイセイバンクールが勝ち、13番ダイジェストが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "トールハンマー",
-       "secondNumber": 10,
-       "secondName": "タイセイバンクール",
-       "prob": 0.027051,
-       "reason": "押さえ。2番トールハンマーが勝ち、10番タイセイバンクールが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 13,
-       "firstName": "ダイジェスト",
-       "secondNumber": 10,
-       "secondName": "タイセイバンクール",
-       "prob": 0.022579,
-       "reason": "押さえ。13番ダイジェストが勝ち、10番タイセイバンクールが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "タイセイバンクール",
-       "secondNumber": 7,
-       "secondName": "リゼルージュセリエ",
-       "prob": 0.02058,
-       "reason": "押さえ。10番タイセイバンクールが勝ち、7番リゼルージュセリエが2着に来る組み合わせ（1着→2着の推定2.1%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "タイセイバンクール",
-       "secondNumber": 6,
-       "secondName": "アレスエルピーダ",
-       "prob": 0.02012,
-       "reason": "1着→2着の推定2.0%（オッズ換算）の組み合わせ。"
-      }
-     ],
-     "oddsUpdatedAt": "15:01:36",
-     "oddsSource": "公式オッズ（直近）"
-    }
-   ],
-   "basis": "market"
-  },
-  "original": {
-   "points": 96,
-   "amount": 4800,
-   "unitYen": 50,
-   "hitProbability": 0.016883,
-   "legs": [
-    {
-     "raceId": "nar-2026-12-11-船橋-10",
-     "pairs": [
-      {
-       "firstNumber": 1,
-       "firstName": "ドレアンティア",
-       "secondNumber": 7,
-       "secondName": "ジーティーアムール",
-       "prob": 0.090386,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.0%の組み合わせ。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ジーティーアムール",
-       "secondNumber": 1,
-       "secondName": "ドレアンティア",
-       "prob": 0.085057,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.5%の組み合わせ。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "ドレアンティア",
-       "secondNumber": 4,
-       "secondName": "ポジティビティ",
-       "prob": 0.039632,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
+       "prob": 0.052217,
+       "reason": "押さえ。1番ドレアンティアが勝ち、10番キープカミングが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
       },
       {
        "firstNumber": 1,
        "firstName": "ドレアンティア",
        "secondNumber": 3,
        "secondName": "サウンドコネクト",
-       "prob": 0.03944,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.9%の組み合わせ。"
+       "prob": 0.043247,
+       "reason": "押さえ。1番ドレアンティアが勝ち、3番サウンドコネクトが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "ドレアンティア",
+       "secondNumber": 12,
+       "secondName": "セザンバトラー",
+       "prob": 0.040264,
+       "reason": "押さえ。1番ドレアンティアが勝ち、12番セザンバトラーが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ジオヴィグラス",
+       "secondNumber": 1,
+       "secondName": "ドレアンティア",
+       "prob": 0.037081,
+       "reason": "押さえ。2番ジオヴィグラスが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "ドレアンティア",
+       "secondNumber": 4,
+       "secondName": "ポジティビティ",
+       "prob": 0.033602,
+       "reason": "1着→2着の推定3.4%（オッズ換算）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "15:37:46",
+     "oddsSource": "公式オッズ（直近）"
+    },
+    {
+     "raceId": "nar-2026-12-11-船橋-11",
+     "pairs": [
+      {
+       "firstNumber": 3,
+       "firstName": "ロードルーチェ",
+       "secondNumber": 8,
+       "secondName": "ジーティーファラオ",
+       "prob": 0.092473,
+       "reason": "押さえ。3番ロードルーチェが勝ち、8番ジーティーファラオが2着に来る組み合わせ（1着→2着の推定9.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ジーティーファラオ",
+       "secondNumber": 6,
+       "secondName": "マキシマムパワー",
+       "prob": 0.050989,
+       "reason": "押さえ。8番ジーティーファラオが勝ち、6番マキシマムパワーが2着に来る組み合わせ（1着→2着の推定5.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ロードルーチェ",
+       "secondNumber": 6,
+       "secondName": "マキシマムパワー",
+       "prob": 0.046511,
+       "reason": "押さえ。3番ロードルーチェが勝ち、6番マキシマムパワーが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ジーティーファラオ",
+       "secondNumber": 4,
+       "secondName": "ヒラボクラフィット",
+       "prob": 0.042448,
+       "reason": "1着→2着の推定4.2%（オッズ換算）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "15:37:46",
+     "oddsSource": "公式オッズ（直近）"
+    },
+    {
+     "raceId": "nar-2026-12-11-船橋-12",
+     "pairs": [
+      {
+       "firstNumber": 13,
+       "firstName": "ダイジェスト",
+       "secondNumber": 10,
+       "secondName": "タイセイバンクール",
+       "prob": 0.031061,
+       "reason": "押さえ。13番ダイジェストが勝ち、10番タイセイバンクールが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "タイセイバンクール",
+       "secondNumber": 2,
+       "secondName": "トールハンマー",
+       "prob": 0.026845,
+       "reason": "押さえ。10番タイセイバンクールが勝ち、2番トールハンマーが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "トールハンマー",
+       "secondNumber": 10,
+       "secondName": "タイセイバンクール",
+       "prob": 0.022578,
+       "reason": "押さえ。2番トールハンマーが勝ち、10番タイセイバンクールが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "ダイジェスト",
+       "secondNumber": 2,
+       "secondName": "トールハンマー",
+       "prob": 0.021834,
+       "reason": "押さえ。13番ダイジェストが勝ち、2番トールハンマーが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "トールハンマー",
+       "secondNumber": 13,
+       "secondName": "ダイジェスト",
+       "prob": 0.019693,
+       "reason": "1着→2着の推定2.0%（オッズ換算）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "15:37:47",
+     "oddsSource": "公式オッズ（直近）"
+    }
+   ],
+   "basis": "market"
+  },
+  "original": {
+   "points": 90,
+   "amount": 4500,
+   "unitYen": 50,
+   "hitProbability": 0.022162,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-11-船橋-10",
+     "pairs": [
+      {
+       "firstNumber": 1,
+       "firstName": "ドレアンティア",
+       "secondNumber": 3,
+       "secondName": "サウンドコネクト",
+       "prob": 0.085587,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.6%の組み合わせ。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "ドレアンティア",
+       "secondNumber": 4,
+       "secondName": "ポジティビティ",
+       "prob": 0.084239,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.4%の組み合わせ。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "ドレアンティア",
+       "secondNumber": 10,
+       "secondName": "キープカミング",
+       "prob": 0.062321,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "ドレアンティア",
+       "secondNumber": 12,
+       "secondName": "セザンバトラー",
+       "prob": 0.060982,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.1%の組み合わせ。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "サウンドコネクト",
+       "secondNumber": 1,
+       "secondName": "ドレアンティア",
+       "prob": 0.043465,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.3%の組み合わせ。"
       }
      ]
     },
@@ -765,15 +766,15 @@
        "firstName": "ジーティーファラオ",
        "secondNumber": 3,
        "secondName": "ロードルーチェ",
-       "prob": 0.159031,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着15.9%の組み合わせ。"
+       "prob": 0.164561,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着16.5%の組み合わせ。"
       },
       {
        "firstNumber": 3,
        "firstName": "ロードルーチェ",
        "secondNumber": 8,
        "secondName": "ジーティーファラオ",
-       "prob": 0.144965,
+       "prob": 0.145251,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着14.5%の組み合わせ。"
       },
       {
@@ -781,16 +782,8 @@
        "firstName": "ジーティーファラオ",
        "secondNumber": 4,
        "secondName": "ヒラボクラフィット",
-       "prob": 0.062235,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.2%の組み合わせ。"
-      },
-      {
-       "firstNumber": 3,
-       "firstName": "ロードルーチェ",
-       "secondNumber": 4,
-       "secondName": "ヒラボクラフィット",
-       "prob": 0.050194,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.0%の組み合わせ。"
+       "prob": 0.063161,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.3%の組み合わせ。"
       }
      ]
     },
@@ -802,47 +795,47 @@
        "firstName": "ダイジェスト",
        "secondNumber": 10,
        "secondName": "タイセイバンクール",
-       "prob": 0.032062,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.2%の組み合わせ。"
+       "prob": 0.036424,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.6%の組み合わせ。"
       },
       {
        "firstNumber": 10,
        "firstName": "タイセイバンクール",
        "secondNumber": 13,
        "secondName": "ダイジェスト",
-       "prob": 0.031105,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.1%の組み合わせ。"
+       "prob": 0.032867,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.3%の組み合わせ。"
       },
       {
        "firstNumber": 13,
        "firstName": "ダイジェスト",
        "secondNumber": 9,
        "secondName": "アイリーズパキラ",
-       "prob": 0.025854,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.6%の組み合わせ。"
+       "prob": 0.030822,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.1%の組み合わせ。"
       },
       {
        "firstNumber": 13,
        "firstName": "ダイジェスト",
        "secondNumber": 6,
        "secondName": "アレスエルピーダ",
-       "prob": 0.024041,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.4%の組み合わせ。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "タイセイバンクール",
-       "secondNumber": 9,
-       "secondName": "アイリーズパキラ",
-       "prob": 0.023636,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.4%の組み合わせ。"
+       "prob": 0.027946,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
       },
       {
        "firstNumber": 9,
        "firstName": "アイリーズパキラ",
        "secondNumber": 13,
        "secondName": "ダイジェスト",
-       "prob": 0.0226,
+       "prob": 0.025657,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.6%の組み合わせ。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "タイセイバンクール",
+       "secondNumber": 9,
+       "secondName": "アイリーズパキラ",
+       "prob": 0.022815,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.3%の組み合わせ。"
       }
      ]
