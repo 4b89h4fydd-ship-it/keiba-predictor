@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-12",
+ "method": "teppan-benter-v1",
+ "generatedAt": "2026-12-12T08:19:57+09:00",
+ "trainedRaces": 23592,
+ "marketCoef": 1.047,
+ "threshold": 0.2212,
+ "racesChecked": 24,
+ "minOdds": 1.0,
+ "record": {
+  "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
+  "horses": 1550,
+  "winRate": 0.561,
+  "winROI": 0.92,
+  "placeROI": 0.88
+ },
+ "picks": [
+  {
+   "raceId": "nar-2026-12-12-高知-11",
+   "track": "高知",
+   "raceNumber": 11,
+   "startTime": "20:20",
+   "course": "ダート1600m",
+   "horseNumber": 7,
+   "name": "エルゲルージ",
+   "morningOdds": 1.7,
+   "score": 0.2577,
+   "reasons": [
+    "この距離での時計が上位",
+    "近走の着順が安定している",
+    "近走のスピードが上位"
+   ]
+  }
+ ]
+}

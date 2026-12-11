@@ -1,0 +1,537 @@
+{
+ "date": "2026-12-12",
+ "version": "original-scope-v1",
+ "races": {
+  "jra-2026-12-12-中京-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中京-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中京-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中京-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中京-05": {
+   "categories": [
+    "seisen"
+   ],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": true,
+   "seisen": {
+    "category": "混戦",
+    "reason": "◎3番の勝率31%の混戦レース。",
+    "plan": [
+     {
+      "kind": "複勝",
+      "label": "本線",
+      "combos": [
+       [
+        3
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "label": "穴",
+      "combos": [
+       [
+        4
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴",
+      "combos": [
+       [
+        2,
+        3,
+        4
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴押さえ",
+      "combos": [
+       [
+        2,
+        3,
+        7
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "jra-2026-12-12-中京-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中京-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中京-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中京-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中京-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中京-11": {
+   "categories": [
+    "seisen"
+   ],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": true,
+   "seisen": {
+    "category": "混戦",
+    "reason": "◎17番の勝率30%の混戦レース。",
+    "plan": [
+     {
+      "kind": "複勝",
+      "label": "本線",
+      "combos": [
+       [
+        17
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "label": "穴",
+      "combos": [
+       [
+        14
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴",
+      "combos": [
+       [
+        6,
+        14,
+        17
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴押さえ",
+      "combos": [
+       [
+        2,
+        6,
+        17
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "jra-2026-12-12-中京-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中山-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中山-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中山-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中山-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中山-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中山-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中山-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中山-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中山-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中山-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中山-11": {
+   "categories": [
+    "seisen"
+   ],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": true,
+   "seisen": {
+    "category": "混戦",
+    "reason": "◎13番の勝率30%の混戦レース。",
+    "plan": [
+     {
+      "kind": "複勝",
+      "label": "本線",
+      "combos": [
+       [
+        13
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "label": "穴",
+      "combos": [
+       [
+        4
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴",
+      "combos": [
+       [
+        4,
+        9,
+        13
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴押さえ",
+      "combos": [
+       [
+        9,
+        12,
+        13
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "jra-2026-12-12-中山-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-阪神-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-阪神-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-阪神-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-阪神-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-阪神-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-阪神-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-阪神-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-阪神-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-阪神-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-阪神-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-阪神-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-阪神-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "nar-2026-12-12-佐賀-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-佐賀-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-佐賀-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-佐賀-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-佐賀-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-佐賀-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-佐賀-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-佐賀-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-佐賀-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-佐賀-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-佐賀-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-佐賀-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-高知-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-高知-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-高知-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-高知-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-高知-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-高知-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-高知-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-高知-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-高知-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-高知-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-12-高知-11": {
+   "categories": [
+    "seisen"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：この距離での時計が上位・近走の着順が安定している・近走のスピードが上位。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        7
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 7,
+    "horseName": "エルゲルージ",
+    "morningOdds": 1.7,
+    "reasons": [
+     "この距離での時計が上位",
+     "近走の着順が安定している",
+     "近走のスピードが上位"
+    ]
+   }
+  },
+  "nar-2026-12-12-高知-12": {
+   "categories": [
+    "kochiFinal"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true
+  }
+ }
+}
