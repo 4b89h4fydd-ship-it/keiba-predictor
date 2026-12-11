@@ -20,6 +20,13 @@ permissions:
 concurrency:
   group: arvexq-pages-production
   cancel-in-progress: false
+  # Queue every run instead of replacing the pending one
+  # (2026-12-11): with the default queue, a third dispatch in a
+  # short window cancels the run still waiting, and on the night
+  # of 2026-12-11 the deploy carrying an urgent correction sat
+  # behind cancelled runs for over 15 minutes.  queue: max keeps
+  # each dispatched deploy in line until it runs.
+  queue: max
 
 jobs:
   deploy:

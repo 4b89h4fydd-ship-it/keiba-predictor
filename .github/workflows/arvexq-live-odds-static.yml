@@ -74,18 +74,35 @@ jobs:
             --out-dir arvexq/ui/static/api-static/live-odds \
             --date "$DATE"
 
+      # Scratch watch (2026-12-11, owner order after the 船橋
+      # accident): the fresh odds just generated are compared with
+      # today's published triple plan; a bet horse the feed now
+      # says is out rebuilds the plan here, in this same commit,
+      # while the plan may still change.  After the formal post
+      # the watch only reports — the plan file stays frozen.  A
+      # watch failure never blocks the odds republication.
+      - name: Rebuild today's triple plan if a bet horse was scratched
+        run: |
+          DATE=$(TZ=Asia/Tokyo date +%F)
+          python scripts/arvexq_triple_scratch_watch.py --date "$DATE" \
+            || echo "::warning::triple scratch watch failed; plan left as-is"
+
       - name: Commit live-odds files and dispatch Pages deploy
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "ARVEXQ Live Odds Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add arvexq/ui/static/api-static/live-odds
+          git add arvexq/ui/static/api-static/live-odds arvexq/ui/static/api-static/triple-umantan
           if git diff --cached --quiet; then
             echo "LIVE_ODDS_STATIC_UNCHANGED"
             exit 0
           fi
-          git commit -m "data: live odds static"
+          MSG="data: live odds static"
+          if ! git diff --cached --quiet -- arvexq/ui/static/api-static/triple-umantan; then
+            MSG="data: live odds static + triple rebuild (scratched horse in plan)"
+          fi
+          git commit -m "$MSG"
           done_push=0
           for try in 1 2 3 4 5; do
             if git push origin HEAD:main; then
@@ -94,8 +111,8 @@ jobs:
             fi
             git fetch origin main
             git -c rebase.autoStash=true pull --rebase origin main
-            git add arvexq/ui/static/api-static/live-odds
-            if git diff --cached --quiet && git diff origin/main --quiet -- arvexq/ui/static/api-static/live-odds; then
+            git add arvexq/ui/static/api-static/live-odds arvexq/ui/static/api-static/triple-umantan
+            if git diff --cached --quiet && git diff origin/main --quiet -- arvexq/ui/static/api-static/live-odds arvexq/ui/static/api-static/triple-umantan; then
               done_push=1
               break
             fi

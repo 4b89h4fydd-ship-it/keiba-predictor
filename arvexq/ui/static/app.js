@@ -114,6 +114,18 @@
       var pop = Number(o.popularity);
       if (isFinite(pop) && pop >= 1) h.popularity = pop;
     });
+    /* 除外・取消 (2026-12-11, owner order after the 船橋 accident):
+       the official feed lists only horses still running, so a
+       runner with no row in a newer feed is out — the same rule
+       the plan builder's overlay applies.  The feed does not say
+       which of 取消 / 除外 it was; the card's chip reads
+       除外・取消.  Only when the feed actually spoke for this
+       race (used > 0) does an absent row convict. */
+    if (used) {
+      (detail.horses || []).forEach(function (h) {
+        if (h && !byNo[Number(h.horseNumber)]) { h.scratched = true; used++; }
+      });
+    }
     if (!used) return null;
     detail.oddsUpdatedAt = liveAt.toISOString();
     return liveAt;
@@ -822,6 +834,54 @@
     return { groups: groups, poolOnly: poolOnly };
   }
 
+  /* 除外・取消 on the triple screens (2026-12-11, owner order):
+     the plan file freezes once its formal post is due, so a
+     horse excluded after that stays in the printed pairs; the
+     screens still have to say the horse is out.  The official
+     odds feed lists only horses still running — a candidate
+     with no row in the newest feed, or a row flagged scratched,
+     is out (the same rule the plan builder applies).  A feed
+     no newer than the plan's own odds stamp judges only its
+     flagged rows.  Display only: the plan is never changed
+     here.  Resolves to {raceId: {number: name}}. */
+  function tripleScratchMap(body) {
+    var races = body && Array.isArray(body.races) ? body.races : [];
+    var out = {};
+    return Promise.all(races.map(function (race) {
+      var id = String(race.raceId || '');
+      var cand = {};
+      (Array.isArray(race.candidates) ? race.candidates : []).forEach(function (c) {
+        if (c) cand[Number(c.number)] = String(c.name || '');
+      });
+      if (!Object.keys(cand).length) return Promise.resolve();
+      return fetchJson(staticLiveOddsUrl(id)).then(function (live) {
+        if (!live || !live.ok || String(live.race_id || '') !== id) return;
+        var rows = Array.isArray(live.odds) ? live.odds : [];
+        var seen = {};
+        rows.forEach(function (o) {
+          if (o && o.horse_no != null) seen[Number(o.horse_no)] = o;
+        });
+        if (!Object.keys(seen).length) return;
+        var liveAt = new Date(String(live.oddsUpdatedAt || ''));
+        var planAt = null;
+        var stamp = String(race.oddsUpdatedAt || '');
+        if (/^\d{1,2}:\d{2}/.test(stamp) && body.date) {
+          var pd = new Date(String(body.date) + 'T'
+            + (stamp.length === 5 ? stamp + ':00' : stamp) + '+09:00');
+          if (!isNaN(pd.getTime())) planAt = pd;
+        }
+        var judgeMissing = !(planAt && !isNaN(liveAt.getTime())
+          && liveAt.getTime() <= planAt.getTime());
+        var m = {};
+        Object.keys(cand).forEach(function (k) {
+          var o = seen[k];
+          if (o ? o.scratched : judgeMissing) m[k] = cand[k];
+        });
+        if (Object.keys(m).length) out[id] = m;
+      }, function () {});
+    })).then(function () { return out; });
+  }
+
   function renderTripleList() {
     fetchJson(staticTripleUrl(todayJst())).then(function (body) {
       var races = body && Array.isArray(body.races) ? body.races : [];
@@ -874,9 +934,12 @@
         return p || (Array.isArray(race.selected) ? race.selected : []);
       }
       var list = el('ul', 'pick-list');
+      var tripleItems = [];
       races.forEach(function (race) {
         var li = el('li');
         li.appendChild(jushoshikiRaceLink(race));
+        var shown = {};
+        tripleItems.push({ race: race, li: li, shown: shown });
         var planView = triplePlanPairs(race, body);
         if (planView) {
           /* The narrowed plan's pairs, one axis group per line
@@ -885,10 +948,16 @@
              here: the pair lines are the list, as on the X
              post's final form. */
           planView.groups.forEach(function (g) {
+            shown[g.axis] = true;
+            g.seconds.forEach(function (s) { shown[s] = true; });
             li.appendChild(jushoshikiSelected(
               g.axis + '-' + g.seconds.join('.'), null));
           });
           if (planView.poolOnly.length) {
+            planView.poolOnly.forEach(function (pr) {
+              shown[pr[0]] = true;
+              shown[pr[1]] = true;
+            });
             li.appendChild(jushoshikiSelBox(
               el('div', 'pick-main', '候補のみ：' + planView.poolOnly.map(function (pr) {
                 return pr[0] + '-' + pr[1];
@@ -917,6 +986,8 @@
             if (s.reason) byAxis[a].reasons.push(String(s.reason));
           });
           groups.forEach(function (g) {
+            shown[g.axis] = true;
+            g.seconds.forEach(function (s) { shown[s] = true; });
             li.appendChild(jushoshikiSelected(
               g.axis + '-' + g.seconds.join('.') + '（' + g.seconds.length + '点）',
               g.reasons.length ? g.reasons.join('') : null));
@@ -925,6 +996,24 @@
         list.appendChild(li);
       });
       app.appendChild(list);
+      /* 除外・取消 note under any race whose printed pairs name
+         a horse the newest official odds say is out (the plan
+         file itself is frozen after its formal post — see
+         tripleScratchMap). */
+      tripleScratchMap(body).then(function (map) {
+        tripleItems.forEach(function (it) {
+          var m = map[String(it.race.raceId || '')];
+          if (!m) return;
+          var names = [];
+          Object.keys(it.shown).forEach(function (k) {
+            if (m[k]) names.push(k + '番 ' + m[k]);
+          });
+          if (names.length) {
+            it.li.appendChild(el('p', 'triple-scratch',
+              '除外・取消：' + names.join('、')));
+          }
+        });
+      });
       /* Every group carries its pair count, and the list closes
          with the total points and purchase amount (2026-12-04,
          user order "全部の点数、金額だして") — the same total the
@@ -1767,6 +1856,30 @@
         box.appendChild(el('p', 'bets-sum', '合計 ' + points + '点（' + (points * 100).toLocaleString('ja-JP') + '円）'));
       }
       app.appendChild(box);
+      /* 除外・取消 note (see tripleScratchMap): the printed
+         pairs stay as posted; a leg whose horse is out says so. */
+      tripleScratchMap(body).then(function (map) {
+        races.forEach(function (race, i) {
+          var m = map[String(race.raceId || '')];
+          if (!m) return;
+          var picks = posted
+            ? ((posted.legs[i] || {}).pairs || [])
+            : (Array.isArray(race.selected) ? race.selected : []);
+          var hit = {};
+          picks.forEach(function (x) {
+            [x.firstNumber, x.secondNumber].forEach(function (n) {
+              if (m[Number(n)]) hit[Number(n)] = m[Number(n)];
+            });
+          });
+          var names = Object.keys(hit).map(Number).sort(function (a, b) { return a - b; })
+            .map(function (n) { return n + '番 ' + hit[n]; });
+          if (names.length) {
+            box.appendChild(el('p', 'triple-scratch',
+              String(race.track || '') + String(race.raceNumber) + 'R 除外・取消：'
+              + names.join('、')));
+          }
+        });
+      });
     }).catch(function () {
       betShell('#/triple', '← トリプル馬単', 'トリプル馬単　買い目');
       app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし'));
@@ -2629,6 +2742,11 @@
           var st = detail.steam && detail.steam[String(row.number)];
           if (st && !(detail.result && detail.result.status === '確定')) {
             hn.insertBefore(el('span', 'steam-chip', '売れてる ' + st.from + '→' + st.to), hn.firstChild);
+          }
+          var srcH = horseByNo[row.number];
+          if (srcH && srcH.scratched) {
+            hn.insertBefore(el('span', 'scratch-chip', '除外・取消'), hn.firstChild);
+            tr.className = 'is-scratched';
           }
           nameTd.appendChild(hn);
           var sub = [row.sexAge, row.jockey, row.carriedWeight].filter(function (s) { return s; }).join(' ');
