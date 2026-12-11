@@ -4,7 +4,7 @@
  "odds": [
   {
    "horse_no": 1,
-   "win_odds": 54.4,
+   "win_odds": 55.6,
    "place_odds_min": 6.8,
    "place_odds_max": 11.4,
    "popularity": 10,
@@ -14,7 +14,7 @@
   },
   {
    "horse_no": 2,
-   "win_odds": 36.2,
+   "win_odds": 37,
    "place_odds_min": 3.6,
    "place_odds_max": 6,
    "popularity": 9,
@@ -24,7 +24,7 @@
   },
   {
    "horse_no": 3,
-   "win_odds": 12,
+   "win_odds": 12.3,
    "place_odds_min": 1.6,
    "place_odds_max": 2.5,
    "popularity": 4,
@@ -34,7 +34,7 @@
   },
   {
    "horse_no": 4,
-   "win_odds": 18.1,
+   "win_odds": 18.5,
    "place_odds_min": null,
    "place_odds_max": null,
    "popularity": 6,
@@ -44,7 +44,7 @@
   },
   {
    "horse_no": 5,
-   "win_odds": 12,
+   "win_odds": 12.3,
    "place_odds_min": 2.3,
    "place_odds_max": 3.6,
    "popularity": 4,
@@ -64,7 +64,7 @@
   },
   {
    "horse_no": 7,
-   "win_odds": 108.8,
+   "win_odds": 111.2,
    "place_odds_min": 13,
    "place_odds_max": 22.1,
    "popularity": 11,
@@ -74,7 +74,7 @@
   },
   {
    "horse_no": 8,
-   "win_odds": 18.1,
+   "win_odds": 18.5,
    "place_odds_min": 4.7,
    "place_odds_max": 7.8,
    "popularity": 6,
@@ -84,7 +84,7 @@
   },
   {
    "horse_no": 9,
-   "win_odds": 4.7,
+   "win_odds": 4.2,
    "place_odds_min": 1.5,
    "place_odds_max": 2.3,
    "popularity": 2,
@@ -94,7 +94,7 @@
   },
   {
    "horse_no": 10,
-   "win_odds": 10.8,
+   "win_odds": 11.1,
    "place_odds_min": 1.2,
    "place_odds_max": 1.5,
    "popularity": 3,
@@ -104,7 +104,7 @@
   },
   {
    "horse_no": 11,
-   "win_odds": 21.7,
+   "win_odds": 22.2,
    "place_odds_min": 1.4,
    "place_odds_max": 1.9,
    "popularity": 8,
@@ -114,8 +114,8 @@
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-11T02:37:28.675Z",
- "sourcePublishedAt": "2026-12-11T11:37:00+09:00",
+ "oddsUpdatedAt": "2026-12-11T02:43:36.857Z",
+ "sourcePublishedAt": "2026-12-11T11:43:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=24&k_raceDate=2026%2F12%2F11&k_raceNo=3"
 }
