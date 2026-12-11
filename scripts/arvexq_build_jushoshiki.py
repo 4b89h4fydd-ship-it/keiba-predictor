@@ -139,11 +139,13 @@ def _overlay_live_odds(race_id, detail, win_odds, scratched):
     if pack_at is not None and pack_at >= live_at:
         return detail
     used = 0
+    seen: set[int] = set()
     for o in live.get("odds") or []:
         try:
             n = int(o.get("horse_no"))
         except (TypeError, ValueError):
             continue
+        seen.add(n)
         if o.get("scratched"):
             scratched.add(n)
             win_odds.pop(n, None)
@@ -153,6 +155,14 @@ def _overlay_live_odds(race_id, detail, win_odds, scratched):
         if isinstance(w, (int, float)) and not isinstance(w, bool) and w > 1.0:
             win_odds[n] = float(w)
             used += 1
+    if used:
+        # The official feed lists only horses still running; a pack
+        # runner missing from a newer live file was scratched or
+        # excluded after the pack was built, so it is out as well.
+        for n in list(win_odds):
+            if n not in seen:
+                scratched.add(n)
+                win_odds.pop(n, None)
     if not used:
         return detail
     detail = dict(detail)
