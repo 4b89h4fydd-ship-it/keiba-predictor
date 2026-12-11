@@ -5,14 +5,15 @@ from arvexq.databanks import own_results_career as m
 from arvexq.ingest.full_career import audit_career, merge_career
 
 
-def make_archive(tmp_path, races_by_day, complete_from="2024-01-01", complete_to="2026-12-12", holes=()):
+def make_archive(tmp_path, races_by_day, complete_from="2024-01-01", complete_to="2026-12-12", holes=None):
+    holes = holes or {}
     (tmp_path / "results").mkdir()
     for day, races in races_by_day.items():
         (tmp_path / "results" / f"{day}.json").write_text(
             json.dumps({"date": day, "races": races}, ensure_ascii=False), encoding="utf-8")
     days, d = {}, date.fromisoformat(complete_from)
     while d <= date.fromisoformat(complete_to):
-        days[d.isoformat()] = {"expected": [], "missing": ["x"] if d.isoformat() in holes else []}
+        days[d.isoformat()] = {"expected": [], "missing": [holes[d.isoformat()]] if d.isoformat() in holes else []}
         d += timedelta(days=1)
     (tmp_path / "results_coverage.json").write_text(json.dumps({"days": days}), encoding="utf-8")
     m._state.clear()
@@ -55,8 +56,13 @@ def test_window_before_the_archive_gives_nothing(tmp_path):
 
 
 def test_a_hole_in_the_window_gives_nothing(tmp_path):
-    root = make_archive(tmp_path, {}, holes=("2026-08-02",))
+    root = make_archive(tmp_path, {}, holes={"2026-08-02": "jra-2026-08-02-新潟-01"})
     assert m.fetch_ledger_career({"name": "シンマ", "age": "2"}, RACE, research=root) == {}
+
+
+def test_a_nar_only_hole_does_not_block_a_jra_runner(tmp_path):
+    root = make_archive(tmp_path, {}, holes={"2026-08-02": "nar-2026-08-02-門別-11"})
+    assert m.fetch_ledger_career({"name": "シンマ", "age": "2"}, RACE, research=root)["careerStartEvidence"]["starts"] == 0
 
 
 def test_unlabelled_zero_or_unknown_known_run_gives_nothing(tmp_path):

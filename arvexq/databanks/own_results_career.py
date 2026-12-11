@@ -73,8 +73,15 @@ def _load(research: str) -> dict[str, Any]:
                     runs.setdefault(name, []).append(row)
         try:
             cov = json.load(open(os.path.join(research, "results_coverage.json"), encoding="utf-8"))
+            # A date counts as complete for this source (JRA runners)
+            # when no JRA race of it is missing.  NAR gaps remain on
+            # some dates (races called off for weather, 2026-12-11
+            # check: 27 dates, all NAR); a JRA runner's start in such a
+            # NAR race would already be among its known runs, which the
+            # check below requires to be in the archive.
             days = {d for d, v in (cov.get("days") or {}).items()
-                    if isinstance(v, dict) and isinstance(v.get("expected"), list) and not v.get("missing")}
+                    if isinstance(v, dict) and isinstance(v.get("expected"), list)
+                    and not any(str(m).startswith("jra-") for m in (v.get("missing") or []))}
         except (OSError, ValueError, AttributeError):
             days = set()
         _state.clear()
