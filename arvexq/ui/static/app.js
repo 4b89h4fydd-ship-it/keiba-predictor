@@ -2762,6 +2762,7 @@
       scopeCache = null;
       tripleCache = null;
       raceCache = {};
+      checkForUpdate();
       btn.textContent = '更新中…';
       btn.disabled = true;
       render();
@@ -2770,7 +2771,46 @@
     document.body.appendChild(btn);
   }
 
+  /* Self-update (2026-12-11, owner: "いれて"): a home-screen app on
+     the iPhone stays suspended for days and keeps running the page it
+     loaded then (seen 12/11: a 12/7 home screen showing only the 厳選
+     races).  When the app comes back to the front, and every five
+     minutes, read the published index.html; if it names a different
+     app script fingerprint, load the new page (the query string skips
+     any cached copy).  One attempt per fingerprint per session, so a
+     cache that still serves the old page cannot loop. */
+  function currentFingerprint() {
+    var s = document.querySelector('script[src*="/app-"]');
+    var m = s && /[?&]fix=([A-Za-z0-9._-]+)/.exec(s.getAttribute('src') || '');
+    return m ? m[1] : '';
+  }
+  var selfFix = currentFingerprint();
+  var updateBusy = false;
+  function checkForUpdate() {
+    if (!selfFix || updateBusy || document.visibilityState === 'hidden') return;
+    updateBusy = true;
+    fetch(arvexqBasePath() + '?check=' + Date.now(), { cache: 'no-store' }).then(function (res) {
+      return res.ok ? res.text() : '';
+    }).then(function (html) {
+      var m = /\/app-[A-Za-z0-9]+\.js\?fix=([A-Za-z0-9._-]+)/.exec(html || '');
+      if (!m || m[1] === selfFix) return;
+      var tried = '';
+      try { tried = sessionStorage.getItem('arvexq-update-tried') || ''; } catch (e) { tried = ''; }
+      if (tried === m[1]) return;
+      try { sessionStorage.setItem('arvexq-update-tried', m[1]); } catch (e) { /* private mode */ }
+      window.location.replace(arvexqBasePath() + '?v=' + encodeURIComponent(m[1]) + (window.location.hash || ''));
+    }).catch(function () { /* offline: try again later */ }).then(function () {
+      updateBusy = false;
+    });
+  }
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible') checkForUpdate();
+  });
+  window.addEventListener('pageshow', checkForUpdate);
+  setInterval(checkForUpdate, 5 * 60 * 1000);
+
   window.addEventListener('hashchange', render);
   addRefreshButton();
   render();
+  setTimeout(checkForUpdate, 3000);
 })();
