@@ -129,7 +129,94 @@ def parse_training(page: str) -> tuple[str | None, dict]:
     return rid, horses
 
 
-def collect_day(s, date: str, circuits: list[str]) -> dict:
+_MARK = {"◎": 5, "○": 4, "▲": 3, "△": 2, "☆": 1, "注": 1, "×": 1}
+
+
+def _cells(row: str) -> list[tuple[str, str]]:
+    out = []
+    for attrs, inner in re.findall(r"<t[dh]([^>]*)>(.*?)</t[dh]>", row, re.S):
+        cls = re.search(r'class="([^"]*)"', attrs)
+        out.append((cls.group(1) if cls else "", re.sub(r"\s+", "", _txt(inner))))
+    return out
+
+
+def parse_card(page: str) -> dict:
+    """出馬表: the reporters' marks (and CPU on 中央), 短評, レイティング."""
+    tb = re.search(r'<table class="default syutuba width100".*?</table>', page, re.S)
+    if not tb:
+        return {}
+    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", tb.group(0), re.S)
+    if not rows:
+        return {}
+    head = _cells(rows[0])
+    mark_names = [t for c, t in head if c == "tmyoso" and t not in ("My印",)]
+    out = {}
+    for r in rows[1:]:
+        c = _cells(r)
+        nums = [t for cls, t in c if cls == "umaban"]
+        if not nums or not nums[0].isdigit():
+            continue
+        i = [k for k, (cls, _) in enumerate(c) if cls == "umaban"][0]
+        marks = [t for _, t in c[i + 2:i + 2 + len(mark_names)]]
+        h = {"marks": dict(zip(mark_names, marks))}
+        tanpyo = [t for cls, t in c if cls == "left" and t and not re.search(r"\d", t)]
+        if "短評" in [t for _, t in head] and len(tanpyo) >= 3:
+            h["tanpyo"] = tanpyo[-1]
+        out[int(nums[0])] = h
+    return out
+
+
+def parse_danwa(page: str) -> dict:
+    tb = re.search(r'<table class="default danwa".*?</table>', page, re.S)
+    out = {}
+    for r in re.findall(r"<tr[^>]*>(.*?)</tr>", tb.group(0) if tb else "", re.S):
+        c = _cells(r)
+        nums = [t for cls, t in c if cls == "umaban"]
+        if not nums or not nums[0].isdigit():
+            continue
+        text = c[-1][1] if c else ""
+        m = re.match(r"^([◎○▲△☆×注])", text)
+        out[int(nums[0])] = {"danwaMark": m.group(1) if m else "", "danwa": text}
+    return out
+
+
+def parse_cpu(page: str) -> dict:
+    """中央 CPU page: CPU mark, rating, factor marks, speed figures."""
+    tb = re.search(r'<table class="default cpu width100".*?</table>', page, re.S)
+    out = {}
+    for r in re.findall(r"<tr[^>]*>(.*?)</tr>", tb.group(0) if tb else "", re.S):
+        c = _cells(r)
+        nums = [t for cls, t in c if cls == "umaban"]
+        if not nums or not nums[0].isdigit():
+            continue
+        i = [k for k, (cls, _) in enumerate(c) if cls == "umaban"][0]
+        v = [t for _, t in c[i + 1:]]
+        # CPU, 馬名, 騎手, レイティング, ダ|ト, 血統, 距離, 前走, 調教, 実績, 速度 最高, 3前, 2前, 前走 ...
+        if len(v) < 14:
+            continue
+        out[int(nums[0])] = {"cpu": v[0], "rating": _num(v[3]),
+                             "factors": dict(zip(("surface", "blood", "distance", "last", "training", "record"), v[4:10])),
+                             "speedMax": _num(v[10]), "speed3": _num(v[11]), "speed2": _num(v[12]), "speed1": _num(v[13])}
+    return out
+
+
+def collect_card(s, circ: str, kid: str) -> dict:
+    key = "chihou" if circ == "nar" else "cyuou"
+    card = parse_card(get(s, f"/{key}/syutuba/{kid}"))
+    dan = parse_danwa(get(s, f"/{key}/danwa/{1 if circ == 'nar' else 0}/{kid}"))
+    cpu = parse_cpu(get(s, f"/cyuou/cpu/{kid}")) if circ == "jra" else {}
+    out = {}
+    for n in set(card) | set(dan) | set(cpu):
+        h = {}
+        h.update(card.get(n) or {})
+        h.update(dan.get(n) or {})
+        if n in cpu:
+            h["cpuPage"] = cpu[n]
+        out[n] = h
+    return out
+
+
+def collect_day(s, date: str, circuits: list[str], extra: bool = False) -> dict:
     ymd = date.replace("-", "")
     out = {"date": date, "races": {}}
     for circ in circuits:
@@ -146,6 +233,8 @@ def collect_day(s, date: str, circuits: list[str]) -> dict:
             if "帯広" in rid or "ばんえい" in rid:
                 continue
             out["races"][rid] = {"kbId": kid, "horses": horses}
+            if extra:
+                out["races"][rid]["card"] = collect_card(s, circ, kid)
             rows = sum(len(h["rows"]) for h in horses.values())
             print("KB_RACE", rid, "horses", len(horses), "rows", rows)
     return out
@@ -156,6 +245,8 @@ def main() -> int:
     ap.add_argument("--dates", required=True, help="comma-separated YYYY-MM-DD")
     ap.add_argument("--circuits", default="nar,jra")
     ap.add_argument("--skip-existing", action="store_true")
+    ap.add_argument("--extra", action="store_true",
+                    help="also the 出馬表 marks, 厩舎の話 and (中央) CPU page")
     a = ap.parse_args()
     s = session()
     circuits = [c for c in a.circuits.split(",") if c]
@@ -164,7 +255,7 @@ def main() -> int:
         if a.skip_existing and os.path.exists(path):
             print("KB_SKIP", date)
             continue
-        body = collect_day(s, date, circuits)
+        body = collect_day(s, date, circuits, a.extra)
         if not body["races"]:
             print("KB_EMPTY", date)
             continue

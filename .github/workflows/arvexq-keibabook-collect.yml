@@ -19,6 +19,11 @@ on:
         required: false
         type: string
         default: "nar,jra"
+      extra:
+        description: "Also marks, 厩舎の話, CPU page"
+        required: false
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -49,7 +54,9 @@ jobs:
           D="${{ inputs.dates }}"
           if [ -z "$D" ]; then D="$(TZ=Asia/Tokyo date +%F),$(TZ=Asia/Tokyo date -d tomorrow +%F)"; fi
           C="${{ inputs.circuits }}"; [ -n "$C" ] || C="nar,jra"
-          python scripts/keibabook_training_collect.py --dates "$D" --circuits "$C"
+          EX="--extra"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.extra }}" = "false" ]; then EX=""; fi
+          python scripts/keibabook_training_collect.py --dates "$D" --circuits "$C" $EX
       - if: always()
         uses: ./.github/actions/nk-private
         with:
