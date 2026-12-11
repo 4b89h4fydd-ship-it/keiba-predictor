@@ -16,142 +16,142 @@
      "name": "ドレアンティア",
      "winProbability": 0.3502,
      "winOdds": 2.3,
-     "marketProbability": 0.350204
+     "marketProbability": 0.190708
     },
     {
      "number": 7,
      "name": "ジーティーアムール",
      "winProbability": 0.2014,
      "winOdds": 4.0,
-     "marketProbability": 0.201368
+     "marketProbability": 0.109657
     },
     {
      "number": 4,
      "name": "ポジティビティ",
      "winProbability": 0.1611,
      "winOdds": 5.0,
-     "marketProbability": 0.161094
+     "marketProbability": 0.087726
     },
     {
      "number": 12,
      "name": "セザンバトラー",
      "winProbability": 0.1007,
      "winOdds": 8.0,
-     "marketProbability": 0.100684
+     "marketProbability": 0.054829
     },
     {
      "number": 3,
      "name": "サウンドコネクト",
      "winProbability": 0.0544,
-     "winOdds": 14.8,
-     "marketProbability": 0.054424
+     "winOdds": 8.8,
+     "marketProbability": 0.049844
     },
     {
      "number": 10,
      "name": "キープカミング",
      "winProbability": 0.0368,
      "winOdds": 21.9,
-     "marketProbability": 0.036779
+     "marketProbability": 0.020029
     },
     {
      "number": 14,
      "name": "エイシンゾディアク",
      "winProbability": 0.0206,
-     "winOdds": 39.1,
-     "marketProbability": 0.0206
+     "winOdds": 2.9,
+     "marketProbability": 0.151251
     },
     {
      "number": 8,
      "name": "マッドスピード",
      "winProbability": 0.0182,
      "winOdds": 44.2,
-     "marketProbability": 0.018223
+     "marketProbability": 0.009924
     },
     {
      "number": 9,
      "name": "ゼンソレイユ",
      "winProbability": 0.0176,
      "winOdds": 45.8,
-     "marketProbability": 0.017587
+     "marketProbability": 0.009577
     },
     {
      "number": 6,
      "name": "キャッスルプライド",
      "winProbability": 0.0151,
-     "winOdds": 53.3,
-     "marketProbability": 0.015112
+     "winOdds": 1.7,
+     "marketProbability": 0.258017
     },
     {
      "number": 11,
      "name": "ミッドナイトホーク",
      "winProbability": 0.0081,
-     "winOdds": 98.9,
-     "marketProbability": 0.008144
+     "winOdds": 8.8,
+     "marketProbability": 0.049844
     },
     {
      "number": 5,
      "name": "エイシントゥラン",
      "winProbability": 0.008,
      "winOdds": 100.4,
-     "marketProbability": 0.008023
+     "marketProbability": 0.004369
     },
     {
      "number": 2,
      "name": "ジオヴィグラス",
      "winProbability": 0.0055,
      "winOdds": 145.4,
-     "marketProbability": 0.00554
+     "marketProbability": 0.003017
     },
     {
      "number": 13,
      "name": "アレグリアシチー",
      "winProbability": 0.0022,
      "winOdds": 363.1,
-     "marketProbability": 0.002218
+     "marketProbability": 0.001208
     }
    ],
-   "oddsUpdatedAt": "11:01:00",
-   "oddsSource": "netkeiba実オッズ",
+   "oddsUpdatedAt": "12:08:16",
+   "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
+     "firstNumber": 6,
+     "firstName": "キャッスルプライド",
+     "secondNumber": 1,
+     "secondName": "ドレアンティア",
+     "prob": 0.054798,
+     "reason": "本線。6番キャッスルプライドが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+    },
+    {
      "firstNumber": 1,
      "firstName": "ドレアンティア",
+     "secondNumber": 6,
+     "secondName": "キャッスルプライド",
+     "prob": 0.048205,
+     "reason": "押さえ。1番ドレアンティアが勝ち、6番キャッスルプライドが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 6,
+     "firstName": "キャッスルプライド",
+     "secondNumber": 14,
+     "secondName": "エイシンゾディアク",
+     "prob": 0.046054,
+     "reason": "押さえ。6番キャッスルプライドが勝ち、14番エイシンゾディアクが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 14,
+     "firstName": "エイシンゾディアク",
+     "secondNumber": 6,
+     "secondName": "キャッスルプライド",
+     "prob": 0.03704,
+     "reason": "押さえ。14番エイシンゾディアクが勝ち、6番キャッスルプライドが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 6,
+     "firstName": "キャッスルプライド",
      "secondNumber": 7,
      "secondName": "ジーティーアムール",
-     "prob": 0.086995,
-     "reason": "本線。1番ドレアンティアが勝ち、7番ジーティーアムールが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 1,
-     "firstName": "ドレアンティア",
-     "secondNumber": 4,
-     "secondName": "ポジティビティ",
-     "prob": 0.073589,
-     "reason": "押さえ。1番ドレアンティアが勝ち、4番ポジティビティが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 7,
-     "firstName": "ジーティーアムール",
-     "secondNumber": 1,
-     "secondName": "ドレアンティア",
-     "prob": 0.067171,
-     "reason": "押さえ。7番ジーティーアムールが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定6.7%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 4,
-     "firstName": "ポジティビティ",
-     "secondNumber": 1,
-     "secondName": "ドレアンティア",
-     "prob": 0.051973,
-     "reason": "押さえ。4番ポジティビティが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 1,
-     "firstName": "ドレアンティア",
-     "secondNumber": 12,
-     "secondName": "セザンバトラー",
-     "prob": 0.051727,
-     "reason": "押さえ。1番ドレアンティアが勝ち、12番セザンバトラーが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+     "prob": 0.036184,
+     "reason": "押さえ。6番キャッスルプライドが勝ち、7番ジーティーアムールが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
     }
    ]
   },
@@ -281,150 +281,150 @@
      "name": "アイリーズパキラ",
      "winProbability": 0.2107,
      "winOdds": 3.8,
-     "marketProbability": 0.210678
+     "marketProbability": 0.129547
     },
     {
      "number": 13,
      "name": "ダイジェスト",
      "winProbability": 0.1906,
-     "winOdds": 4.2,
-     "marketProbability": 0.190614
+     "winOdds": 5.2,
+     "marketProbability": 0.094669
     },
     {
      "number": 6,
      "name": "アレスエルピーダ",
      "winProbability": 0.1232,
      "winOdds": 6.5,
-     "marketProbability": 0.123166
+     "marketProbability": 0.075735
     },
     {
      "number": 8,
      "name": "チャプリ",
      "winProbability": 0.1177,
      "winOdds": 6.8,
-     "marketProbability": 0.117732
+     "marketProbability": 0.072394
     },
     {
      "number": 10,
      "name": "タイセイバンクール",
      "winProbability": 0.0931,
-     "winOdds": 8.6,
-     "marketProbability": 0.09309
+     "winOdds": 10.4,
+     "marketProbability": 0.047334
     },
     {
      "number": 5,
      "name": "ハセノガイセン",
      "winProbability": 0.0488,
      "winOdds": 16.4,
-     "marketProbability": 0.048816
+     "marketProbability": 0.030017
     },
     {
      "number": 4,
      "name": "サンリコリス",
      "winProbability": 0.0445,
-     "winOdds": 18.0,
-     "marketProbability": 0.044477
+     "winOdds": 1.7,
+     "marketProbability": 0.289576
     },
     {
      "number": 12,
      "name": "クレシューズ",
      "winProbability": 0.035,
      "winOdds": 22.9,
-     "marketProbability": 0.03496
+     "marketProbability": 0.021497
     },
     {
      "number": 3,
      "name": "フミバレンタイン",
      "winProbability": 0.03,
-     "winOdds": 26.7,
-     "marketProbability": 0.029984
+     "winOdds": 3.4,
+     "marketProbability": 0.144788
     },
     {
      "number": 7,
      "name": "リゼルージュセリエ",
      "winProbability": 0.0299,
-     "winOdds": 26.8,
-     "marketProbability": 0.029872
+     "winOdds": 10.4,
+     "marketProbability": 0.047334
     },
     {
      "number": 1,
      "name": "プレストムーラン",
      "winProbability": 0.0264,
      "winOdds": 30.3,
-     "marketProbability": 0.026422
+     "marketProbability": 0.016247
     },
     {
      "number": 14,
      "name": "キングオブカズ",
      "winProbability": 0.0191,
      "winOdds": 42.0,
-     "marketProbability": 0.019061
+     "marketProbability": 0.011721
     },
     {
      "number": 11,
      "name": "カイトキング",
      "winProbability": 0.019,
      "winOdds": 42.1,
-     "marketProbability": 0.019016
+     "marketProbability": 0.011693
     },
     {
      "number": 2,
      "name": "トールハンマー",
      "winProbability": 0.0121,
      "winOdds": 66.1,
-     "marketProbability": 0.012112
+     "marketProbability": 0.007447
     }
    ],
-   "oddsUpdatedAt": "11:01:00",
-   "oddsSource": "netkeiba実オッズ",
+   "oddsUpdatedAt": "12:08:16",
+   "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
-     "firstNumber": 9,
-     "firstName": "アイリーズパキラ",
-     "secondNumber": 13,
-     "secondName": "ダイジェスト",
-     "prob": 0.040628,
-     "reason": "本線。9番アイリーズパキラが勝ち、13番ダイジェストが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
+     "firstNumber": 4,
+     "firstName": "サンリコリス",
+     "secondNumber": 3,
+     "secondName": "フミバレンタイン",
+     "prob": 0.049306,
+     "reason": "本線。4番サンリコリスが勝ち、3番フミバレンタインが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
     },
     {
-     "firstNumber": 13,
-     "firstName": "ダイジェスト",
+     "firstNumber": 4,
+     "firstName": "サンリコリス",
      "secondNumber": 9,
      "secondName": "アイリーズパキラ",
-     "prob": 0.039037,
-     "reason": "押さえ。13番ダイジェストが勝ち、9番アイリーズパキラが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
+     "prob": 0.04536,
+     "reason": "押さえ。4番サンリコリスが勝ち、9番アイリーズパキラが2着に来る組み合わせ（1着→2着の推定4.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 3,
+     "firstName": "フミバレンタイン",
+     "secondNumber": 4,
+     "secondName": "サンリコリス",
+     "prob": 0.037149,
+     "reason": "押さえ。3番フミバレンタインが勝ち、4番サンリコリスが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 4,
+     "firstName": "サンリコリス",
+     "secondNumber": 13,
+     "secondName": "ダイジェスト",
+     "prob": 0.035852,
+     "reason": "押さえ。4番サンリコリスが勝ち、13番ダイジェストが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
     },
     {
      "firstNumber": 9,
      "firstName": "アイリーズパキラ",
+     "secondNumber": 4,
+     "secondName": "サンリコリス",
+     "prob": 0.032837,
+     "reason": "押さえ。9番アイリーズパキラが勝ち、4番サンリコリスが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 4,
+     "firstName": "サンリコリス",
      "secondNumber": 6,
      "secondName": "アレスエルピーダ",
-     "prob": 0.029281,
-     "reason": "押さえ。9番アイリーズパキラが勝ち、6番アレスエルピーダが2着に来る組み合わせ（1着→2着の推定2.9%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 9,
-     "firstName": "アイリーズパキラ",
-     "secondNumber": 8,
-     "secondName": "チャプリ",
-     "prob": 0.028306,
-     "reason": "押さえ。9番アイリーズパキラが勝ち、8番チャプリが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 13,
-     "firstName": "ダイジェスト",
-     "secondNumber": 6,
-     "secondName": "アレスエルピーダ",
-     "prob": 0.0261,
-     "reason": "押さえ。13番ダイジェストが勝ち、6番アレスエルピーダが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 13,
-     "firstName": "ダイジェスト",
-     "secondNumber": 8,
-     "secondName": "チャプリ",
-     "prob": 0.025231,
-     "reason": "押さえ。13番ダイジェストが勝ち、8番チャプリが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+     "prob": 0.030327,
+     "reason": "押さえ。4番サンリコリスが勝ち、6番アレスエルピーダが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
     }
    ]
   }
@@ -434,54 +434,54 @@
    "points": 90,
    "amount": 4500,
    "unitYen": 50,
-   "hitProbability": 0.031009,
+   "hitProbability": 0.025454,
    "legs": [
     {
      "raceId": "nar-2026-12-11-船橋-10",
      "pairs": [
       {
+       "firstNumber": 6,
+       "firstName": "キャッスルプライド",
+       "secondNumber": 1,
+       "secondName": "ドレアンティア",
+       "prob": 0.054798,
+       "reason": "本線。6番キャッスルプライドが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+      },
+      {
        "firstNumber": 1,
        "firstName": "ドレアンティア",
+       "secondNumber": 6,
+       "secondName": "キャッスルプライド",
+       "prob": 0.048205,
+       "reason": "押さえ。1番ドレアンティアが勝ち、6番キャッスルプライドが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "キャッスルプライド",
+       "secondNumber": 14,
+       "secondName": "エイシンゾディアク",
+       "prob": 0.046054,
+       "reason": "押さえ。6番キャッスルプライドが勝ち、14番エイシンゾディアクが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 14,
+       "firstName": "エイシンゾディアク",
+       "secondNumber": 6,
+       "secondName": "キャッスルプライド",
+       "prob": 0.03704,
+       "reason": "押さえ。14番エイシンゾディアクが勝ち、6番キャッスルプライドが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "キャッスルプライド",
        "secondNumber": 7,
        "secondName": "ジーティーアムール",
-       "prob": 0.086995,
-       "reason": "本線。1番ドレアンティアが勝ち、7番ジーティーアムールが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "ドレアンティア",
-       "secondNumber": 4,
-       "secondName": "ポジティビティ",
-       "prob": 0.073589,
-       "reason": "押さえ。1番ドレアンティアが勝ち、4番ポジティビティが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ジーティーアムール",
-       "secondNumber": 1,
-       "secondName": "ドレアンティア",
-       "prob": 0.067171,
-       "reason": "押さえ。7番ジーティーアムールが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定6.7%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 4,
-       "firstName": "ポジティビティ",
-       "secondNumber": 1,
-       "secondName": "ドレアンティア",
-       "prob": 0.051973,
-       "reason": "押さえ。4番ポジティビティが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "ドレアンティア",
-       "secondNumber": 12,
-       "secondName": "セザンバトラー",
-       "prob": 0.051727,
-       "reason": "押さえ。1番ドレアンティアが勝ち、12番セザンバトラーが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+       "prob": 0.036184,
+       "reason": "押さえ。6番キャッスルプライドが勝ち、7番ジーティーアムールが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "11:01:00",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "12:08:16",
+     "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-11-船橋-11",
@@ -518,56 +518,56 @@
      "raceId": "nar-2026-12-11-船橋-12",
      "pairs": [
       {
-       "firstNumber": 9,
-       "firstName": "アイリーズパキラ",
-       "secondNumber": 13,
-       "secondName": "ダイジェスト",
-       "prob": 0.040628,
-       "reason": "本線。9番アイリーズパキラが勝ち、13番ダイジェストが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
+       "firstNumber": 4,
+       "firstName": "サンリコリス",
+       "secondNumber": 3,
+       "secondName": "フミバレンタイン",
+       "prob": 0.049306,
+       "reason": "本線。4番サンリコリスが勝ち、3番フミバレンタインが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
       },
       {
-       "firstNumber": 13,
-       "firstName": "ダイジェスト",
+       "firstNumber": 4,
+       "firstName": "サンリコリス",
        "secondNumber": 9,
        "secondName": "アイリーズパキラ",
-       "prob": 0.039037,
-       "reason": "押さえ。13番ダイジェストが勝ち、9番アイリーズパキラが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
+       "prob": 0.04536,
+       "reason": "押さえ。4番サンリコリスが勝ち、9番アイリーズパキラが2着に来る組み合わせ（1着→2着の推定4.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "フミバレンタイン",
+       "secondNumber": 4,
+       "secondName": "サンリコリス",
+       "prob": 0.037149,
+       "reason": "押さえ。3番フミバレンタインが勝ち、4番サンリコリスが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "サンリコリス",
+       "secondNumber": 13,
+       "secondName": "ダイジェスト",
+       "prob": 0.035852,
+       "reason": "押さえ。4番サンリコリスが勝ち、13番ダイジェストが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
       },
       {
        "firstNumber": 9,
        "firstName": "アイリーズパキラ",
+       "secondNumber": 4,
+       "secondName": "サンリコリス",
+       "prob": 0.032837,
+       "reason": "押さえ。9番アイリーズパキラが勝ち、4番サンリコリスが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "サンリコリス",
        "secondNumber": 6,
        "secondName": "アレスエルピーダ",
-       "prob": 0.029281,
-       "reason": "押さえ。9番アイリーズパキラが勝ち、6番アレスエルピーダが2着に来る組み合わせ（1着→2着の推定2.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 9,
-       "firstName": "アイリーズパキラ",
-       "secondNumber": 8,
-       "secondName": "チャプリ",
-       "prob": 0.028306,
-       "reason": "押さえ。9番アイリーズパキラが勝ち、8番チャプリが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 13,
-       "firstName": "ダイジェスト",
-       "secondNumber": 6,
-       "secondName": "アレスエルピーダ",
-       "prob": 0.0261,
-       "reason": "押さえ。13番ダイジェストが勝ち、6番アレスエルピーダが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 13,
-       "firstName": "ダイジェスト",
-       "secondNumber": 8,
-       "secondName": "チャプリ",
-       "prob": 0.025231,
-       "reason": "押さえ。13番ダイジェストが勝ち、8番チャプリが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+       "prob": 0.030327,
+       "reason": "押さえ。4番サンリコリスが勝ち、6番アレスエルピーダが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "11:01:00",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "12:08:16",
+     "oddsSource": "公式オッズ（直近）"
     }
    ],
    "basis": "market"
@@ -576,7 +576,7 @@
    "points": 90,
    "amount": 4500,
    "unitYen": 50,
-   "hitProbability": 0.014067,
+   "hitProbability": 0.012223,
    "legs": [
     {
      "raceId": "nar-2026-12-11-船橋-10",
@@ -584,46 +584,46 @@
       {
        "firstNumber": 1,
        "firstName": "ドレアンティア",
-       "secondNumber": 4,
-       "secondName": "ポジティビティ",
-       "prob": 0.073589,
-       "reason": "押さえ。1番ドレアンティアが勝ち、4番ポジティビティが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
+       "secondNumber": 6,
+       "secondName": "キャッスルプライド",
+       "prob": 0.048205,
+       "reason": "押さえ。1番ドレアンティアが勝ち、6番キャッスルプライドが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
       },
       {
-       "firstNumber": 7,
-       "firstName": "ジーティーアムール",
-       "secondNumber": 1,
-       "secondName": "ドレアンティア",
-       "prob": 0.067171,
-       "reason": "押さえ。7番ジーティーアムールが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定6.7%・オッズ換算）。"
+       "firstNumber": 6,
+       "firstName": "キャッスルプライド",
+       "secondNumber": 14,
+       "secondName": "エイシンゾディアク",
+       "prob": 0.046054,
+       "reason": "押さえ。6番キャッスルプライドが勝ち、14番エイシンゾディアクが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
       },
       {
-       "firstNumber": 4,
-       "firstName": "ポジティビティ",
-       "secondNumber": 1,
-       "secondName": "ドレアンティア",
-       "prob": 0.051973,
-       "reason": "押さえ。4番ポジティビティが勝ち、1番ドレアンティアが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+       "firstNumber": 14,
+       "firstName": "エイシンゾディアク",
+       "secondNumber": 6,
+       "secondName": "キャッスルプライド",
+       "prob": 0.03704,
+       "reason": "押さえ。14番エイシンゾディアクが勝ち、6番キャッスルプライドが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "キャッスルプライド",
+       "secondNumber": 7,
+       "secondName": "ジーティーアムール",
+       "prob": 0.036184,
+       "reason": "押さえ。6番キャッスルプライドが勝ち、7番ジーティーアムールが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
       },
       {
        "firstNumber": 1,
        "firstName": "ドレアンティア",
-       "secondNumber": 12,
-       "secondName": "セザンバトラー",
-       "prob": 0.051727,
-       "reason": "押さえ。1番ドレアンティアが勝ち、12番セザンバトラーが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ジーティーアムール",
-       "secondNumber": 4,
-       "secondName": "ポジティビティ",
-       "prob": 0.037519,
-       "reason": "1着→2着の推定3.8%（オッズ換算）の組み合わせ。"
+       "secondNumber": 14,
+       "secondName": "エイシンゾディアク",
+       "prob": 0.032294,
+       "reason": "1着→2着の推定3.2%（オッズ換算）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "11:01:00",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "12:08:16",
+     "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-11-船橋-11",
@@ -660,56 +660,56 @@
      "raceId": "nar-2026-12-11-船橋-12",
      "pairs": [
       {
-       "firstNumber": 13,
-       "firstName": "ダイジェスト",
+       "firstNumber": 4,
+       "firstName": "サンリコリス",
        "secondNumber": 9,
        "secondName": "アイリーズパキラ",
-       "prob": 0.039037,
-       "reason": "押さえ。13番ダイジェストが勝ち、9番アイリーズパキラが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
+       "prob": 0.04536,
+       "reason": "押さえ。4番サンリコリスが勝ち、9番アイリーズパキラが2着に来る組み合わせ（1着→2着の推定4.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "フミバレンタイン",
+       "secondNumber": 4,
+       "secondName": "サンリコリス",
+       "prob": 0.037149,
+       "reason": "押さえ。3番フミバレンタインが勝ち、4番サンリコリスが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "サンリコリス",
+       "secondNumber": 13,
+       "secondName": "ダイジェスト",
+       "prob": 0.035852,
+       "reason": "押さえ。4番サンリコリスが勝ち、13番ダイジェストが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
       },
       {
        "firstNumber": 9,
        "firstName": "アイリーズパキラ",
+       "secondNumber": 4,
+       "secondName": "サンリコリス",
+       "prob": 0.032837,
+       "reason": "押さえ。9番アイリーズパキラが勝ち、4番サンリコリスが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "サンリコリス",
        "secondNumber": 6,
        "secondName": "アレスエルピーダ",
-       "prob": 0.029281,
-       "reason": "押さえ。9番アイリーズパキラが勝ち、6番アレスエルピーダが2着に来る組み合わせ（1着→2着の推定2.9%・オッズ換算）。"
+       "prob": 0.030327,
+       "reason": "押さえ。4番サンリコリスが勝ち、6番アレスエルピーダが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
       },
       {
-       "firstNumber": 9,
-       "firstName": "アイリーズパキラ",
+       "firstNumber": 4,
+       "firstName": "サンリコリス",
        "secondNumber": 8,
        "secondName": "チャプリ",
-       "prob": 0.028306,
-       "reason": "押さえ。9番アイリーズパキラが勝ち、8番チャプリが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 13,
-       "firstName": "ダイジェスト",
-       "secondNumber": 6,
-       "secondName": "アレスエルピーダ",
-       "prob": 0.0261,
-       "reason": "押さえ。13番ダイジェストが勝ち、6番アレスエルピーダが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 13,
-       "firstName": "ダイジェスト",
-       "secondNumber": 8,
-       "secondName": "チャプリ",
-       "prob": 0.025231,
-       "reason": "押さえ。13番ダイジェストが勝ち、8番チャプリが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "アレスエルピーダ",
-       "secondNumber": 9,
-       "secondName": "アイリーズパキラ",
-       "prob": 0.023953,
-       "reason": "1着→2着の推定2.4%（オッズ換算）の組み合わせ。"
+       "prob": 0.029318,
+       "reason": "1着→2着の推定2.9%（オッズ換算）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "11:01:00",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "12:08:16",
+     "oddsSource": "公式オッズ（直近）"
     }
    ],
    "basis": "market"
@@ -718,7 +718,7 @@
    "points": 90,
    "amount": 4500,
    "unitYen": 50,
-   "hitProbability": 0.035288,
+   "hitProbability": 0.019904,
    "legs": [
     {
      "raceId": "nar-2026-12-11-船橋-10",
@@ -728,40 +728,40 @@
        "firstName": "ドレアンティア",
        "secondNumber": 7,
        "secondName": "ジーティーアムール",
-       "prob": 0.104796,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着10.5%の組み合わせ。"
+       "prob": 0.076197,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.6%の組み合わせ。"
       },
       {
        "firstNumber": 7,
        "firstName": "ジーティーアムール",
        "secondNumber": 1,
        "secondName": "ドレアンティア",
-       "prob": 0.090305,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.0%の組み合わせ。"
+       "prob": 0.066462,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.6%の組み合わせ。"
       },
       {
        "firstNumber": 1,
        "firstName": "ドレアンティア",
        "secondNumber": 4,
        "secondName": "ポジティビティ",
-       "prob": 0.077076,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.7%の組み合わせ。"
+       "prob": 0.056042,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.6%の組み合わせ。"
       },
       {
        "firstNumber": 4,
        "firstName": "ポジティビティ",
        "secondNumber": 1,
        "secondName": "ドレアンティア",
-       "prob": 0.055789,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.6%の組み合わせ。"
+       "prob": 0.041518,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.2%の組み合わせ。"
       },
       {
        "firstNumber": 7,
        "firstName": "ジーティーアムール",
        "secondNumber": 4,
        "secondName": "ポジティビティ",
-       "prob": 0.053039,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.3%の組み合わせ。"
+       "prob": 0.039035,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.9%の組み合わせ。"
       }
      ]
     },
@@ -802,48 +802,48 @@
        "firstName": "アイリーズパキラ",
        "secondNumber": 13,
        "secondName": "ダイジェスト",
-       "prob": 0.042948,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.3%の組み合わせ。"
+       "prob": 0.031337,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.1%の組み合わせ。"
       },
       {
        "firstNumber": 13,
        "firstName": "ダイジェスト",
        "secondNumber": 9,
        "secondName": "アイリーズパキラ",
-       "prob": 0.039604,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
+       "prob": 0.027882,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
       },
       {
        "firstNumber": 9,
        "firstName": "アイリーズパキラ",
        "secondNumber": 6,
        "secondName": "アレスエルピーダ",
-       "prob": 0.034422,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.4%の組み合わせ。"
+       "prob": 0.027211,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "アイリーズパキラ",
+       "secondNumber": 4,
+       "secondName": "サンリコリス",
+       "prob": 0.023212,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.3%の組み合わせ。"
       },
       {
        "firstNumber": 9,
        "firstName": "アイリーズパキラ",
        "secondNumber": 8,
        "secondName": "チャプリ",
-       "prob": 0.029266,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.9%の組み合わせ。"
+       "prob": 0.023135,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.3%の組み合わせ。"
       },
       {
        "firstNumber": 6,
        "firstName": "アレスエルピーダ",
        "secondNumber": 9,
        "secondName": "アイリーズパキラ",
-       "prob": 0.02844,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
-      },
-      {
-       "firstNumber": 13,
-       "firstName": "ダイジェスト",
-       "secondNumber": 6,
-       "secondName": "アレスエルピーダ",
-       "prob": 0.027291,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.7%の組み合わせ。"
+       "prob": 0.02265,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.3%の組み合わせ。"
       }
      ]
     }
