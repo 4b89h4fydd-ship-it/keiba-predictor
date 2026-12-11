@@ -170,6 +170,32 @@ hash of the record it scored, and a differing current hash
 qualifies the race for exactly one re-issue on the new
 record.
 
+Odds-marks blend (odds-marks-v3, 2026-12-11, user order
+"ネット競馬＋競馬ブックを土台にオッズを組み込む形に"): the
+pure-market issuance above stood the publication on the market
+alone and kept the materials vector as a recording only. From
+odds-marks-v3 the stage may instead issue a blend of the two
+vectors — the geometric (log-opinion) pool
+strength ∝ market ** (1 - w) * model ** w, the model's win
+probabilities being the materials lane's own issued vector —
+when, and only when, the committed blend config
+(rewrite/data/market_blend/config.json) arms the race's circuit
+with a weight that passed the pre-publication validation
+(scripts/arvexq_market_blend_validation.py: the weight is
+fitted on the first half of the saved issued packs and must
+beat — or at least not lose to — the market alone on the
+untouched second half, per circuit; JRA and NAR are fitted and
+judged separately, never pooled). A circuit the config does not
+arm keeps the pure market vector, byte-for-byte the v2
+behaviour. The blend stamp (mode "market-blend") records the
+weight and both source vectors, so an issued probability stays
+re-derivable exactly as under v2. Keibabook materials, once
+they accumulate in the lane records as candidate signals and a
+later validation adopts them, enter through the model side of
+this same blend; until then the model side is the netkeiba
+materials lane alone and the lane stamp records the keibabook
+coverage it saw (keibabookCoverage).
+
 Odds-marks upgrade (2026-12-05, user order): the odds-marks
 stage above runs only on the full-build path, so a race first
 published by an early cycle whose odds fetch came back
@@ -428,6 +454,42 @@ ODDSFREE_JRA_CUTOVER_DATE = "2026-11-30"
 # through the upgrade path below.
 ODDS_MARKS_VERSION = "odds-marks-v2"
 ODDS_MARKS_CUTOVER_DATE = "2026-12-04"
+# Odds-marks blend (odds-marks-v3, 2026-12-11, user order — see
+# the module docstring): when the committed blend config arms a
+# circuit with a validated weight, the stage issues the geometric
+# blend of the materials lane's vector with the market vector
+# instead of the pure market vector. The config is the file the
+# pre-publication validation writes
+# (scripts/arvexq_market_blend_validation.py); a circuit absent
+# from it — or an absent/unreadable file — keeps the v2
+# pure-market behaviour exactly (fail-closed).
+ODDS_MARKS_BLEND_VERSION = "odds-marks-v3"
+MARKET_BLEND_CONFIG = (ROOT / "rewrite" / "data" / "market_blend"
+                       / "config.json")
+
+
+def _market_blend_weight(segment: str) -> float | None:
+    """The validated blend weight for a segment, or None.
+
+    Segment "jra_flat" reads the config's "jra" entry. Only a
+    numeric weight in (0, 1] arms the blend; anything else —
+    missing file, unreadable JSON, missing circuit, a weight of
+    0 — returns None and the stage issues the pure market vector,
+    exactly as odds-marks-v2 did.
+    """
+    key = "jra" if segment == "jra_flat" else segment
+    try:
+        cfg = json.loads(MARKET_BLEND_CONFIG.read_text(
+            encoding="utf-8"))
+        entry = (cfg.get("circuits") or {}).get(key) or {}
+        weight = entry.get("weight")
+    except (OSError, ValueError, AttributeError):
+        return None
+    if isinstance(weight, (int, float)) \
+            and not isinstance(weight, bool) \
+            and 0.0 < float(weight) <= 1.0:
+        return float(weight)
+    return None
 
 
 def _oddsfree_coverage_text(coverage) -> str:
@@ -2530,7 +2592,8 @@ def _build_mass_feature_archive(old: dict):
                       "error": f"{type(exc).__name__}: {exc}"}
 
 
-def _market_marks_rebuild(forecast, old: dict, race_date: str):
+def _market_marks_rebuild(forecast, old: dict, race_date: str,
+                          blend_weight: float | None = None):
     """Odds-marks stage: rebuild the forecast on the market vector.
 
     Returns (new_forecast, info) when the payload's own card rows
@@ -2548,6 +2611,17 @@ def _market_marks_rebuild(forecast, old: dict, race_date: str):
     plan below all derive from this one vector, exactly as they
     derive from the materials vector when the stage does not
     apply.
+
+    Odds-marks-v3 (2026-12-11, user order): when blend_weight
+    is given (the caller resolved it from the committed blend
+    config for this race's circuit — see _market_blend_weight),
+    the issued vector is instead the geometric blend of the
+    market vector with the materials lane's own win vector:
+    strength ∝ market ** (1 - w) * model ** w, normalised, and
+    the ranking follows the blended vector. A lane vector that
+    carries no usable probability mass falls back to the pure
+    market vector for that race. With blend_weight None the
+    behaviour is exactly odds-marks-v2.
     """
     from rewrite.analysis.forecast import (
         RaceForecast as _MmRaceForecast,
@@ -2581,6 +2655,30 @@ def _market_marks_rebuild(forecast, old: dict, race_date: str):
     market = {n: v / total for n, v in inv.items()}
     order = sorted(market, key=lambda n: (odds[n], n))
     strength = dict(market)
+    blended = False
+    if blend_weight:
+        # Odds-marks-v3: geometric (log-opinion) blend of the
+        # market vector with the materials lane's own win
+        # vector (the forecast runners' p_win, normalised).
+        # Runners the lane left without a probability floor at
+        # a small epsilon instead of dropping out of the pool.
+        model = {r.number: (r.p_win or 0.0) for r in runners}
+        model_total = sum(model.values())
+        if model_total > 0:
+            w = float(blend_weight)
+            raw = {}
+            for n in market:
+                share = model[n] / model_total
+                raw[n] = (market[n] ** (1.0 - w)) \
+                    * (max(share, 1e-12) ** w)
+            raw_total = sum(raw.values())
+            if raw_total > 0:
+                strength = {n: v / raw_total
+                            for n, v in raw.items()}
+                order = sorted(
+                    strength,
+                    key=lambda n: (-strength[n], odds[n], n))
+                blended = True
     pl = _mm_marginals(_mm_distribution(
         dict(strength), discount=_place_discount(race_date)))
     marks = _mm_assign_marks(order, pl)
@@ -2616,8 +2714,16 @@ def _market_marks_rebuild(forecast, old: dict, race_date: str):
     consumed_sha = sha256(json.dumps(
         consumed_odds, separators=(",", ":"), sort_keys=True
     ).encode()).hexdigest()
-    info = {"applied": True, "version": ODDS_MARKS_VERSION,
-            "mode": "pure-market",
+    info = {"applied": True,
+            "version": (ODDS_MARKS_BLEND_VERSION if blended
+                        else ODDS_MARKS_VERSION),
+            "mode": ("market-blend" if blended
+                     else "pure-market"),
+            **({"blendWeight": float(blend_weight),
+                "modelBase": "oddsfree-materials",
+                "calibration": "lane temperature-fitted; blend "
+                               "weight validated on issued packs"}
+               if blended else {}),
             "oddsSource": old.get("oddsSource"),
             "oddsUpdatedAt": old.get("oddsUpdatedAt"),
             "runners": len(order),
@@ -3161,7 +3267,13 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
     odds_marks_info: dict = {"applied": False}
     if segment in ("nar", "jra_flat") \
             and race_date >= ODDS_MARKS_CUTOVER_DATE:
-        _mm = _market_marks_rebuild(forecast, old, race_date)
+        # Odds-marks-v3 (2026-12-11): a circuit the committed
+        # blend config arms issues the validated blend of the
+        # materials vector with the market vector; every other
+        # circuit keeps the v2 pure market vector.
+        _mm = _market_marks_rebuild(
+            forecast, old, race_date,
+            blend_weight=_market_blend_weight(segment))
         if _mm is not None:
             forecast, odds_marks_info = _mm
     if odds_marks_upgrade is not None \
@@ -3578,6 +3690,16 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 # for exactly one odds-free upgrade.
                 _of_stamp["trainFingerprint"] = oddsfree_info[
                     "train_fingerprint"]
+            if oddsfree_info.get("kb_coverage") is not None:
+                # Keibabook materials (2026-12-11): the share of
+                # the field whose lane record carried keibabook
+                # signals — recorded so a reader can tell whether
+                # the keibabook base reached this race at all.
+                # The signals are candidates only (the model does
+                # not consume them yet); the stamp never claims
+                # more than coverage.
+                _of_stamp["keibabookCoverage"] = oddsfree_info[
+                    "kb_coverage"]
         meta["rewritePublish"]["oddsfreeNar"] = _of_stamp
     if oddsfree_jra_info.get("armed"):
         # Odds-free JRA lane (oddsfree-jra-v2): the JRA twin of
@@ -3607,13 +3729,23 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                 # trainFingerprint above.
                 _ofj_stamp["trainFingerprint"] = \
                     oddsfree_jra_info["train_fingerprint"]
+            if oddsfree_jra_info.get("kb_coverage") is not None:
+                # The JRA twin of the oddsfreeNar
+                # keibabookCoverage above.
+                _ofj_stamp["keibabookCoverage"] = \
+                    oddsfree_jra_info["kb_coverage"]
         meta["rewritePublish"]["oddsfreeJra"] = _ofj_stamp
     if odds_marks_info.get("applied"):
         # Odds-marks stage (2026-12-05; pure market from
-        # odds-marks-v2, 2026-12-06): this publication's
-        # probabilities ARE the market-implied vector — the
-        # win-odds order exactly, every runner standing on its
-        # own market probability. The stamp records the
+        # odds-marks-v2, 2026-12-06; validated market blend
+        # from odds-marks-v3, 2026-12-11, on circuits the blend
+        # config arms): this publication's probabilities ARE
+        # the market-implied vector — the win-odds order
+        # exactly, every runner standing on its own market
+        # probability — or, on an armed circuit, the validated
+        # blend of that vector with the materials lane's own
+        # vector (the stamp then carries the blend weight and
+        # the model base). The stamp records the
         # market the vector stood on — source and update time
         # exactly as the payload carried them — so a reader can
         # tell a market-based publication from a materials-only
@@ -3630,8 +3762,15 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
         meta["rewritePublish"]["oddsMarks"] = {
             "version": odds_marks_info.get("version"),
             "applied": True,
-            "base": "win-odds-market",
+            "base": ("win-odds-market+materials-model"
+                     if odds_marks_info.get("mode") == "market-blend"
+                     else "win-odds-market"),
             "mode": odds_marks_info.get("mode"),
+            **({"blendWeight": odds_marks_info.get("blendWeight"),
+                "modelBase": odds_marks_info.get("modelBase"),
+                "calibration": odds_marks_info.get("calibration")}
+               if odds_marks_info.get("mode") == "market-blend"
+               else {}),
             "oddsSource": odds_marks_info.get("oddsSource"),
             "oddsUpdatedAt": odds_marks_info.get("oddsUpdatedAt"),
             "runners": odds_marks_info.get("runners"),
