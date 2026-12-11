@@ -1,0 +1,11 @@
+{
+  "version": "market-blend-config-v1",
+  "circuits": {
+    "nar": {
+      "weight": 0.6,
+      "fittedOn": "2026-12-06..2026-12-08 issued packs",
+      "evaluatedOn": "2026-12-09..2026-12-10 issued packs",
+      "validation": "scripts/arvexq_market_blend_validation.py"
+    }
+  }
+}
