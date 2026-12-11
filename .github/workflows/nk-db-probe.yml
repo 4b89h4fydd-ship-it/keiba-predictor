@@ -1,0 +1,61 @@
+name: nk-db-probe
+
+# Temporary (2026-12-11): which request shape db.netkeiba.com still
+# answers from the runners. Prints only status codes and sizes.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Probe
+        env:
+          NETKEIBA_COOKIES: ${{ secrets.NETKEIBA_COOKIES }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse, urllib.error
+          raw = os.environ.get("NETKEIBA_COOKIES", "").strip()
+          if raw.lower().startswith("cookie:"): raw = raw[7:].strip()
+          try:
+              pairs = [(c["name"], c["value"]) for c in json.loads(raw) if isinstance(c, dict)]
+          except Exception:
+              pairs = [tuple(x.strip() for x in p.split("=", 1)) for p in raw.split(";") if "=" in p]
+          keep = []
+          for k, v in pairs:
+              try: (k + "=" + v).encode("latin-1"); keep.append(f"{k}={v}")
+              except UnicodeEncodeError: pass
+          cookie = "; ".join(keep)
+          print("cookie set:", bool(cookie), "nkauth present:", any(k == "nkauth" for k, _ in pairs))
+          ios = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1"
+          pc = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          urls = {
+              "search": "https://db.netkeiba.com/?" + urllib.parse.urlencode({"pid": "horse_list", "word": "ドウデュース"}),
+              "horse": "https://db.netkeiba.com/horse/2019105219/",
+              "race": "https://race.netkeiba.com/top/race_list_sub.html?kaisai_date=20261213",
+          }
+          for name, url in urls.items():
+              for ua_name, ua in (("ios", ios), ("pc", pc)):
+                  for ck in (False, True):
+                      h = {"User-Agent": ua, "Accept-Language": "ja-JP,ja;q=0.9", "Referer": "https://race.netkeiba.com/"}
+                      if ck and cookie: h["Cookie"] = cookie
+                      try:
+                          with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=15) as r:
+                              print(name, ua_name, "cookie" if ck else "none", r.status, len(r.read()))
+                      except urllib.error.HTTPError as e:
+                          print(name, ua_name, "cookie" if ck else "none", e.code, len(e.read() or b""))
+                      except Exception as e:
+                          print(name, ua_name, "cookie" if ck else "none", "ERR", type(e).__name__)
+          PY
+          python3 -m pip install -q requests
+          python3 - <<'PY'
+          import requests
+          r = requests.get("https://db.netkeiba.com/?pid=horse_list&word=%E3%83%89%E3%82%A6%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9",
+                           headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}, timeout=15)
+          print("requests pc none", r.status_code, len(r.content))
+          PY
