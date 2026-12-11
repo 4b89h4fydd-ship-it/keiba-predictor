@@ -5,8 +5,8 @@
   {
    "horse_no": 1,
    "win_odds": 60.5,
-   "place_odds_min": 4.6,
-   "place_odds_max": 7.9,
+   "place_odds_min": 4.4,
+   "place_odds_max": 7.5,
    "popularity": 10,
    "scratched": false,
    "horse_status": "",
@@ -15,7 +15,7 @@
   {
    "horse_no": 2,
    "win_odds": 21.6,
-   "place_odds_min": 3,
+   "place_odds_min": 3.1,
    "place_odds_max": 5,
    "popularity": 6,
    "scratched": false,
@@ -35,8 +35,8 @@
   {
    "horse_no": 4,
    "win_odds": 121.1,
-   "place_odds_min": 12,
-   "place_odds_max": 21,
+   "place_odds_min": 12.3,
+   "place_odds_max": 21.2,
    "popularity": 12,
    "scratched": false,
    "horse_status": "",
@@ -45,8 +45,8 @@
   {
    "horse_no": 5,
    "win_odds": 60.5,
-   "place_odds_min": 6.9,
-   "place_odds_max": 12,
+   "place_odds_min": 6.4,
+   "place_odds_max": 11,
    "popularity": 10,
    "scratched": false,
    "horse_status": "",
@@ -55,8 +55,8 @@
   {
    "horse_no": 6,
    "win_odds": 43.2,
-   "place_odds_min": 6.2,
-   "place_odds_max": 10.8,
+   "place_odds_min": 5.9,
+   "place_odds_max": 10,
    "popularity": 9,
    "scratched": false,
    "horse_status": "",
@@ -95,8 +95,8 @@
   {
    "horse_no": 10,
    "win_odds": 23.2,
-   "place_odds_min": 3.9,
-   "place_odds_max": 6.6,
+   "place_odds_min": 3.8,
+   "place_odds_max": 6.3,
    "popularity": 7,
    "scratched": false,
    "horse_status": "",
@@ -115,8 +115,8 @@
   {
    "horse_no": 12,
    "win_odds": 28.8,
-   "place_odds_min": 8.7,
-   "place_odds_max": 15.2,
+   "place_odds_min": 7.9,
+   "place_odds_max": 13.5,
    "popularity": 8,
    "scratched": false,
    "horse_status": "",
@@ -124,8 +124,8 @@
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-11T03:33:02.044Z",
- "sourcePublishedAt": "2026-12-11T12:32:00+09:00",
+ "oddsUpdatedAt": "2026-12-11T03:36:08.942Z",
+ "sourcePublishedAt": "2026-12-11T12:35:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=27&k_raceDate=2026%2F12%2F11&k_raceNo=7"
 }
