@@ -73,8 +73,13 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--chihou-date", default=datetime.now(JST).strftime("%Y%m%d"))
     ap.add_argument("--cyuou-date", default="20261206")
+    ap.add_argument("--paths", default="", help="comma-separated site paths to save as-is")
     a = ap.parse_args()
     s = session()
+    if a.paths:
+        for p in [x.strip() for x in a.paths.split(",") if x.strip()]:
+            summary(re.sub(r"[^a-z0-9]+", "_", p.strip("/")), get(s, p))
+        return 0
     top = get(s, "/")
     summary("top", top)
     day = get(s, f"/chihou/nittei/{a.chihou_date}")

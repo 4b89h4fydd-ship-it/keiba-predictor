@@ -10,6 +10,10 @@ on:
         description: "地方 date YYYYMMDD (empty = today JST)"
         required: false
         type: string
+      paths:
+        description: "Comma-separated site paths to save (optional)"
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -30,6 +34,7 @@ jobs:
         run: |
           ARGS=""
           if [ -n "${{ inputs.chihou_date }}" ]; then ARGS="--chihou-date ${{ inputs.chihou_date }}"; fi
+          if [ -n "${{ inputs.paths }}" ]; then ARGS="$ARGS --paths ${{ inputs.paths }}"; fi
           python scripts/keibabook_probe.py $ARGS
       - uses: ./.github/actions/nk-private
         with:
