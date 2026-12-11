@@ -44,6 +44,15 @@ the only JRA difference is that course_jockey / course_trainer are
 filled from the nk-materials coursePersons blocks instead of being
 left missing.
 
+Keibabook materials (2026-12-11): when the date's kb_forward
+collection exists (rewrite/data/kb_forward/<date>/training.json,
+--kb-dir to override), each record also carries the keibabook
+candidate signals kb_train_mark / kb_arrow / kb_danwa /
+kb_press / kb_cpu_rating (arvexq/prediction/kb_materials.py),
+joined on the app's own race ids. A date or race the collection
+did not cover leaves them None. They are candidates — the lane
+keeps them out of the model until a validation adopts them.
+
 Usage:
   python3 scripts/arvexq_oddsfree_jra_build.py --date 2026-11-30 \
       --materials-dir <netkeiba-forward/2026-11-30/jra> \
@@ -58,6 +67,7 @@ import glob
 import json
 import os
 import re
+import sys
 from datetime import date as _date
 
 MARK_POINTS = {'◎': 5, '○': 4, '▲': 3, '△': 2, '☆': 1}
@@ -243,7 +253,25 @@ def _persons(nk_materials, rid, n):
     return _num(jockey), _num(trainer)
 
 
-def build_records(day, materials_dir, packs_dir, nk_materials=None):
+def _kb_module():
+    """The keibabook materials reader, or None when unavailable.
+
+    Imported lazily with the repo root on sys.path (2026-12-11):
+    any failure leaves the keibabook candidate signals
+    unstamped rather than failing the build."""
+    try:
+        root = os.path.dirname(
+            os.path.dirname(os.path.abspath(__file__)))
+        if root not in sys.path:
+            sys.path.insert(0, root)
+        from arvexq.prediction import kb_materials
+        return kb_materials
+    except Exception:
+        return None
+
+
+def build_records(day, materials_dir, packs_dir, nk_materials=None,
+                  kb_dir=None):
     speed = _load(os.path.join(materials_dir, 'speed-index.json'))['races']
     news = _load(os.path.join(materials_dir, 'newspaper.json'))['races']
     pace = _load(os.path.join(materials_dir, 'pace-forecast.json'))['races']
@@ -282,7 +310,15 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
     records = []
     stats = {'packs': 0, 'kept': 0, 'jumps_skipped': 0,
              'press_filled': 0, 'ha_horses': 0,
-             'grade_horses': 0}
+             'grade_horses': 0, 'kb_horses': 0}
+    # Keibabook materials (2026-12-11): the date's kb_forward
+    # collection, joined on the app's own race ids. A date the
+    # collection did not reach leaves every kb_* signal None.
+    # The signals are candidates: the lane keeps them out of
+    # the model until a validation adopts them (see
+    # arvexq/prediction/kb_materials.py).
+    kb = _kb_module()
+    kb_day = kb.load_kb_day(day, kb_dir) if kb is not None else {}
     pattern = os.path.join(packs_dir, f'jra-{day}-*.json')
     for path in sorted(glob.glob(pattern)):
         rid = os.path.basename(path)[:-5]
@@ -307,6 +343,8 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
         ppct = _pace_pcts(pce)
         extra = pce.get('horses_extra') or {}
         jdg = (judg.get(netid) or {}).get('horses') or {}
+        kbh = kb.kb_race_horses(kb_day, rid) if kb is not None \
+            else {}
         prx = pro.get(netid) or {}
         ana = (ha.get(netid) or {}).get('horses') or {}
         venue = rid.split('-')[4]
@@ -355,6 +393,13 @@ def build_records(day, materials_dir, packs_dir, nk_materials=None):
                 stats['grade_horses'] += 1
             for k in ('best_time', 'siblings_wr'):
                 s[k] = None
+            ks = kb.kb_signals(kbh.get(n)) if kb is not None \
+                else {}
+            for key in ('kb_train_mark', 'kb_arrow', 'kb_danwa',
+                        'kb_press', 'kb_cpu_rating'):
+                s[key] = ks.get(key)
+            if s['kb_train_mark'] is not None:
+                stats['kb_horses'] += 1
             signals[str(n)] = s
             feats[str(n)] = _horse_feat(horses.get(n) or {}, rdate, venue)
         records.append({'race_id': rid, 'date': day, 'segment': 'jra',
@@ -374,6 +419,9 @@ def main():
                          'persons source); default: the repo path '
                          'rewrite/data/nk_materials/<date>.json when '
                          'it exists')
+    ap.add_argument('--kb-dir',
+                    help='keibabook kb_forward root (default: '
+                         'rewrite/data/kb_forward)')
     ap.add_argument('--out')
     args = ap.parse_args()
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -383,7 +431,8 @@ def main():
     out = args.out or os.path.join(
         root, 'rewrite', 'data', 'oddsfree_jra', args.date + '.json')
     records, stats = build_records(args.date, args.materials_dir,
-                                   args.packs_dir, nk_materials)
+                                   args.packs_dir, nk_materials,
+                                   kb_dir=args.kb_dir)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump(records, open(out, 'w'), ensure_ascii=False)
     print(f"oddsfree-jra build {args.date}: {stats} "
