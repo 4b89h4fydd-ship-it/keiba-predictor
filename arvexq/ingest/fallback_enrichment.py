@@ -10,7 +10,7 @@ from arvexq.ingest.full_career import merge_career, audit_career, date_key
 
 # Identity-verified career sources provide both observed runs and race-date
 # start-count evidence. Track count-source outages separately for audit parity.
-START_COUNT_SOURCES = frozenset({"netkeiba_verified_career"})
+START_COUNT_SOURCES = frozenset({"netkeiba_verified_career", "nar_official_career"})
 
 
 def _validated_early_timing(data: Any) -> dict[str, Any] | None:
@@ -399,7 +399,10 @@ async def enrich_race_missing(
                 # only a partial lifetime, the next heavy prefetch must retry.
                 or previous_audit.get("complete") is not True
                 or bool(previous_audit.get("failedProviders"))
-                or bool(previous_audit.get("failedEvidenceProviders"))
+                # (a failed start-count source is retried only while the
+                # career is unverified: since 2026-12-10 netkeiba answers
+                # 403 every time, and a career another source completed
+                # must not be fetched again on every pass)
                 or (evidence_registered and previous_audit.get("reportedStarts") is None
                     and not previous_audit.get("evidenceAttempted"))
                 or not previous_audit.get("fetchAttempted", bool(previous_audit.get("providersAttempted")))

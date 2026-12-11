@@ -8,6 +8,7 @@ from .nar import build_nar_source
 from .netkeiba import build_netkeiba_source
 from .registry import registry
 from .netkeiba_career import SOURCE as NETKEIBA_CAREER_SOURCE, fetch_verified_career
+from .nar_official_career import SOURCE as NAR_OFFICIAL_CAREER_SOURCE, fetch_official_career, http_get as _nar_official_get
 from .registry import DataSource, SourceCapabilities
 
 
@@ -545,6 +546,17 @@ def register_legacy_sources(namespace: dict[str, Any]) -> dict[str, list[str]]:
             name=NETKEIBA_CAREER_SOURCE, circuit="both", priority=60,
             capabilities=SourceCapabilities(horse_history=True),
             fetchers={"horse_history": career_totals},
+        ))
+
+    # 2026-12-11: db.netkeiba.com refuses the runners (403), so NAR
+    # runners also get their date-bound start count from keiba.go.jp.
+    import os as _os
+    if str(_os.getenv("ARVEXQ_NAR_OFFICIAL_CAREER", "1")).strip().lower() not in {"0", "false", "off", "no"}:
+        registry.register(DataSource(
+            name=NAR_OFFICIAL_CAREER_SOURCE, circuit="NAR", priority=55,
+            capabilities=SourceCapabilities(horse_history=True),
+            fetchers={"horse_history": lambda horse, race, limit=5: fetch_official_career(
+                _nar_official_get, horse, race, max(int(limit or 5), 200))},
         ))
 
     # Use locally supplied official NAR CSV archives when configured.
