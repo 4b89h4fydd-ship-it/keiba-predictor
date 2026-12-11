@@ -33,6 +33,11 @@ on:
         required: false
         type: boolean
         default: false
+      marks_only:
+        description: "Remake only the original marks; keep the day's 鉄板, 厳選 scope and トリプル (already posted)"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -116,14 +121,14 @@ jobs:
         if: steps.gate.outputs.run == 'yes'
         run: python3 -m pip install -q "scikit-learn>=1.7,<2" "numpy>=1.26" "pandas>=2" "lightgbm>=4,<5"
       - name: Own-data scores (地方の合体版; the original runs without them if this fails)
-        if: steps.gate.outputs.run == 'yes'
+        if: steps.gate.outputs.run == 'yes' && inputs.marks_only != true
         continue-on-error: true
         timeout-minutes: 8
         env:
           D: ${{ steps.gate.outputs.date }}
         run: python3 scripts/arvexq_owndata_scores.py --date "$D"
       - name: 鉄板 (morning favourites the market underrates; scope falls back if this fails)
-        if: steps.gate.outputs.run == 'yes'
+        if: steps.gate.outputs.run == 'yes' && inputs.marks_only != true
         continue-on-error: true
         timeout-minutes: 8
         env:
@@ -133,8 +138,16 @@ jobs:
         if: steps.gate.outputs.run == 'yes'
         env:
           D: ${{ steps.gate.outputs.date }}
+          MARKS_ONLY: ${{ inputs.marks_only }}
         run: |
           python3 scripts/arvexq_netkeiba_original.py --date "$D"
+          if [ "$MARKS_ONLY" = "true" ]; then
+            # 2026-12-11: remake the marks mid-day (競馬ブック added) without
+            # re-picking what the morning posts already named.
+            python3 scripts/arvexq_original_materials.py --date "$D" || echo "::warning::materials build failed (display only)"
+            python3 scripts/arvexq_attach_original_packs.py --date "$D" || echo "::warning::original pack graft failed"
+            exit 0
+          fi
           python3 scripts/arvexq_original_scope.py --date "$D" --out "rewrite/data/original_scope/$D.json"
           # A thin-material day (time index under half the runners, e.g.
           # 12/9 when netkeiba refused the night's logins) posts no 厳選:
