@@ -267,7 +267,7 @@ jobs:
               print(f"wrote {out}: {len(races)} races")
           PY
           if [ "$BUILD_FAILURE" -ne 0 ]; then
-            echo "::error::one or more circuit material builds are incomplete"
+            echo "::error::material build incomplete for $D — the builder output above names the exact fields with zero coverage (see the ZERO COVERAGE UNEXPLAINED lines). A whole material missing for a circuit fails the build; per-race gaps do not."
             exit 1
           fi
         env:
@@ -324,8 +324,18 @@ jobs:
             exit 1
           fi
 
+      - name: Surface material gaps
+        if: always()
+        run: |
+          D="${{ steps.target.outputs.date }}"
+          G="rewrite/data/nk_forward/$D/gate-gaps.json"
+          if [ -s "$G" ]; then
+            echo "::warning::material gaps for $D (the run completes with gaps; only a dead premium session or a mostly-missing entry list fails it):"
+            cat "$G"
+          fi
+
       - name: Gate verdict
         if: always() && (steps.collect.outcome == 'failure' || steps.build.outcome == 'failure')
         run: |
-          echo "::error::netkeiba collect/build failed for ${{ steps.target.outputs.date }} — see the collect log, build output, and collection-failures.json"
+          echo "::error::netkeiba collect/build failed for ${{ steps.target.outputs.date }} — per-race material gaps no longer fail the run; a failure here means the collect verdict (premium session dead, or the entry list missing for most races — see the GATE VERDICT FAIL lines in the collect log) or a whole material at zero coverage in the build (see the ZERO COVERAGE UNEXPLAINED lines). Recorded gaps are in gate-gaps.json and collection-failures.json"
           exit 1
