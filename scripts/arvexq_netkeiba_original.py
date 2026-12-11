@@ -64,6 +64,9 @@ import arvexq_four_pillar as fp  # noqa: E402
 
 DATA = ROOT / "rewrite" / "data"
 MATERIALS = DATA / "nk_materials"
+KB_DIR = DATA / "kb_forward"
+KB_DANWA_POINTS = {"◎": 3, "○": 2, "◯": 2, "△": 1}
+KB_ARROW_POINTS = {"↑": 2, "↗": 1, "→": 0, "↘": -1, "↓": -2}
 PACKS = ROOT / "arvexq" / "ui" / "static" / "api-static"
 OUT_DIR = DATA / "original_researched"
 METHOD = "arvexq-original-model-v1"  # neutral name in public files (2026-12-09)
@@ -103,6 +106,14 @@ FEATURES = {
     "form_dev": "調子の偏差値",
     "comment": "厩舎コメント",
     "prev_fin": "前走の着順",
+    # 競馬ブック (2026-12-11, owner: "競馬ブックは？いれてゆうたやん").
+    # Saved nightly since 2026-11-16 by keibabook_training_collect.py
+    # (rewrite/data/kb_forward/<date>/training.json, private repo).
+    "kb_press": "競馬ブックの記者の印",
+    "kb_press_top": "競馬ブックの◎の数",
+    "kb_cpu": "競馬ブックのCPU予想",
+    "kb_danwa": "競馬ブックの厩舎の話",
+    "kb_arrow": "競馬ブックの調教の矢印",
 }
 #: Features where a SMALLER raw value is better (negated before
 #: the percentile so that 1.0 always reads "best in the field").
@@ -132,7 +143,35 @@ def load_materials(date: str) -> dict:
             for rid, r in d["races"].items():
                 if isinstance(r, dict) and isinstance(r.get("horses"), dict):
                     races.setdefault(rid, r)
+    kb = load_keibabook(date)
+    for rid, by_no in kb.items():
+        race = races.get(rid)
+        if not race:
+            continue
+        horses = dict(race["horses"])
+        for n, extra in by_no.items():
+            if n in horses and isinstance(horses[n], dict):
+                horses[n] = {**horses[n], "_kb": extra}
+        races[rid] = {**race, "horses": horses}
     return races
+
+
+def load_keibabook(date: str) -> dict:
+    """{race id: {horse number (str): {"training": ..., "card": ...}}}
+    from the 競馬ブック file of the date ({} when there is none)."""
+    d = _load_json(KB_DIR / date / "training.json")
+    out: dict = {}
+    if not isinstance(d, dict) or not isinstance(d.get("races"), dict):
+        return out
+    for rid, r in d["races"].items():
+        if not isinstance(r, dict):
+            continue
+        horses = r.get("horses") if isinstance(r.get("horses"), dict) else {}
+        card = r.get("card") if isinstance(r.get("card"), dict) else {}
+        nums = set(map(str, horses)) | set(map(str, card))
+        out[rid] = {n: {"training": horses.get(n) or horses.get(int(n)) if n.isdigit() else horses.get(n),
+                        "card": card.get(n)} for n in nums}
+    return out
 
 
 def material_dates() -> list[str]:
@@ -285,6 +324,25 @@ def horse_raw(h: dict, race_distance) -> dict:
         text = text.get("text") or text.get("comment")
     if text:
         f["comment"] = float(fp._comment_points(str(text)))
+    kb = h.get("_kb") or {}
+    card = kb.get("card") if isinstance(kb.get("card"), dict) else {}
+    kmarks = card.get("marks") if isinstance(card.get("marks"), dict) else None
+    if kmarks:
+        reporters = {who: str(m).strip() for who, m in kmarks.items()
+                     if who not in ("本紙", "CPU") and str(m).strip() != "※"}
+        if reporters:
+            f["kb_press"] = float(sum(PRESS_POINTS.get(m, 0) for m in reporters.values()))
+            f["kb_press_top"] = float(sum(1 for m in reporters.values() if m == "◎"))
+        cpu = str(kmarks.get("CPU") or "").strip()
+        if "CPU" in kmarks:
+            f["kb_cpu"] = float(PRESS_POINTS.get(cpu, 0))
+    dm = str(card.get("danwaMark") or "").strip()
+    if dm in KB_DANWA_POINTS:
+        f["kb_danwa"] = float(KB_DANWA_POINTS[dm])
+    tr = kb.get("training") if isinstance(kb.get("training"), dict) else {}
+    arrow = str(tr.get("arrow") or "").strip()
+    if arrow in KB_ARROW_POINTS:
+        f["kb_arrow"] = float(KB_ARROW_POINTS[arrow])
     return f
 
 

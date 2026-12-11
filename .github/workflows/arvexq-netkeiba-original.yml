@@ -57,6 +57,15 @@ jobs:
           mode: pull
           recent_days: "4"
           token: ${{ secrets.NK_PRIVATE_TOKEN }}
+      # 競馬ブック (2026-12-11): the engine reads its marks, 厩舎の話
+      # and training arrows; pulled on its own so no push here can
+      # write an older copy back over the collector's.
+      - name: Pull the keibabook data
+        uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          paths: rewrite/data/kb_forward
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
       - name: Gate (once per date, after 08:00 JST, day pack present)
         id: gate
         run: |
