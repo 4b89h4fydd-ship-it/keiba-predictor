@@ -24,12 +24,17 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEEP = ("finish", "horseNumber", "frameNumber", "name", "timeSeconds", "cornerPositions",
         "winOdds", "popularity", "bodyWeight", "bodyWeightChange", "marginText", "last3FSeconds",
-        "carriedWeight")
+        "carriedWeight", "finishLabel")
+# finishLabel (2026-12-11): a finish of 0 is 中止・失格 (a start) or
+# 取消・除外 (not a start); only the label tells them apart, and the
+# own-results career count needs that.
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True)
+    ap.add_argument("--merge", action="store_true",
+                    help="keep races already archived for the date (the results file may hold only some races)")
     a = ap.parse_args()
     src = os.path.join(ROOT, "rewrite", "data", "nk_results", f"{a.date}.json")
     try:
@@ -52,6 +57,12 @@ def main() -> int:
         }
     dst = os.path.join(ROOT, "rewrite", "data", "research", "results", f"{a.date}.json")
     os.makedirs(os.path.dirname(dst), exist_ok=True)
+    if a.merge:
+        try:
+            old = json.load(open(dst, encoding="utf-8")).get("races") or {}
+        except (OSError, ValueError):
+            old = {}
+        out = {**old, **out}
     json.dump({"date": a.date, "races": out}, open(dst, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(json.dumps({"date": a.date, "archived": len(out)}))
     return 0

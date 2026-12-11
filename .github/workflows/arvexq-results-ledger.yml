@@ -1,0 +1,72 @@
+name: arvexq-results-ledger
+
+# 2026-12-11 (owner: 案A): keep the research results archive provably
+# complete, so JRA career start counts can be counted from it while
+# db.netkeiba.com refuses the runners.  Each date's netkeiba race lists
+# are compared with the archive; missing races are fetched once and merged.
+# Proof per date: rewrite/data/research/results_coverage.json
+
+on:
+  schedule:
+    - cron: "47 13 * * *"   # 22:47 JST: today's results
+    - cron: "47 21 * * *"   # 06:47 JST: yesterday's late races
+  workflow_dispatch:
+    inputs:
+      from:
+        description: "Newest date YYYY-MM-DD (empty = today JST)"
+        required: false
+        type: string
+      to:
+        description: "Oldest date YYYY-MM-DD (empty = 3 days back)"
+        required: false
+        type: string
+      recheck:
+        description: "Re-read race lists of dates already proven complete"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arvexq-results-ledger
+  cancel-in-progress: false
+
+jobs:
+  ledger:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q -r requirements.txt || python -m pip install -q requests beautifulsoup4 lxml
+      - name: Check race lists and fill missing races
+        env:
+          NETKEIBA_ID: ${{ secrets.NETKEIBA_ID }}
+          NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
+          NETKEIBA_COOKIES: ${{ secrets.NETKEIBA_COOKIES }}
+          PYTHONUNBUFFERED: "1"
+          IN_FROM: ${{ inputs.from }}
+          IN_TO: ${{ inputs.to }}
+          IN_RECHECK: ${{ inputs.recheck }}
+        run: |
+          FROM="${IN_FROM:-$(TZ=Asia/Tokyo date +%F)}"
+          TO="${IN_TO:-$(TZ=Asia/Tokyo date -d '3 days ago' +%F)}"
+          EXTRA=""
+          if [ "$IN_RECHECK" = "true" ]; then EXTRA="--recheck"; fi
+          python scripts/arvexq_results_ledger_fill.py --from "$FROM" --to "$TO" $EXTRA
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git add rewrite/data/research/results rewrite/data/research/results_coverage.json 2>/dev/null || true
+            git diff --cached --quiet && break
+            git commit -q -m "data: results ledger coverage"
+            git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            sleep $((attempt * 5))
+          done

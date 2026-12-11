@@ -10,7 +10,7 @@ from arvexq.ingest.full_career import merge_career, audit_career, date_key
 
 # Identity-verified career sources provide both observed runs and race-date
 # start-count evidence. Track count-source outages separately for audit parity.
-START_COUNT_SOURCES = frozenset({"netkeiba_verified_career", "nar_official_career"})
+START_COUNT_SOURCES = frozenset({"netkeiba_verified_career", "nar_official_career", "own_results_ledger"})
 
 
 def _validated_early_timing(data: Any) -> dict[str, Any] | None:

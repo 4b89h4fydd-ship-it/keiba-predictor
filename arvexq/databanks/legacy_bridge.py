@@ -9,6 +9,7 @@ from .netkeiba import build_netkeiba_source
 from .registry import registry
 from .netkeiba_career import SOURCE as NETKEIBA_CAREER_SOURCE, fetch_verified_career
 from .nar_official_career import SOURCE as NAR_OFFICIAL_CAREER_SOURCE, fetch_official_career, http_get as _nar_official_get
+from .own_results_career import SOURCE as OWN_RESULTS_CAREER_SOURCE, fetch_ledger_career
 from .registry import DataSource, SourceCapabilities
 
 
@@ -486,6 +487,11 @@ def _netkeiba_verified_career_adapter(namespace: dict[str, Any]):
 
     return fetch
 
+def _os_env(name: str, default: str) -> str:
+    import os
+    return os.getenv(name, default)
+
+
 def register_legacy_sources(namespace: dict[str, Any]) -> dict[str, list[str]]:
     """Bridge proven legacy fetchers into one multi-source registry.
 
@@ -546,6 +552,16 @@ def register_legacy_sources(namespace: dict[str, Any]) -> dict[str, list[str]]:
             name=NETKEIBA_CAREER_SOURCE, circuit="both", priority=60,
             capabilities=SourceCapabilities(horse_history=True),
             fetchers={"horse_history": career_totals},
+        ))
+
+    # 2026-12-11 (案A): JRA runners young enough that their whole career
+    # lies inside our own results archive get a count from it.
+    if str(_os_env("ARVEXQ_OWN_RESULTS_CAREER", "1")).strip().lower() not in {"0", "false", "off", "no"}:
+        registry.register(DataSource(
+            name=OWN_RESULTS_CAREER_SOURCE, circuit="JRA", priority=50,
+            capabilities=SourceCapabilities(horse_history=True),
+            fetchers={"horse_history": lambda horse, race, limit=5: fetch_ledger_career(
+                horse, race, max(int(limit or 5), 200))},
         ))
 
     # 2026-12-11: db.netkeiba.com refuses the runners (403), so NAR
