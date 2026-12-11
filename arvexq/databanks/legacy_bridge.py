@@ -456,7 +456,13 @@ _VERIFIED_CAREER_MIN_LIMIT = 200
 def _netkeiba_verified_career_adapter(namespace: dict[str, Any]):
     """One identity-verified heavy provider for complete past runs and starts."""
     import os
-    if str(os.getenv("ARVEXQ_NETKEIBA_CAREER_TOTALS", "1")).strip().lower() in {"0", "false", "off", "no"}:
+    # Off by default since 2026-12-11 (owner: "かわらんねんやったらいらん"):
+    # db.netkeiba.com answers every runner request with 403, so each
+    # lookup only failed and queued retries.  The marks never used the
+    # count; NAR counts come from keiba.go.jp and young JRA runners'
+    # from our results archive.  Set ARVEXQ_NETKEIBA_CAREER_TOTALS=1 to
+    # try it again (e.g. if netkeiba lets the runners back in).
+    if str(os.getenv("ARVEXQ_NETKEIBA_CAREER_TOTALS", "0")).strip().lower() not in {"1", "true", "on", "yes"}:
         return None
     getter = _pick(namespace, "_netkeiba_get")
     if getter is None:

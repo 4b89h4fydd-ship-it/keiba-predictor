@@ -30,6 +30,13 @@ from arvexq.ingest.fallback_enrichment import enrich_race_missing
 from arvexq.ingest.full_career import date_key
 
 
+@pytest.fixture(autouse=True)
+def _netkeiba_career_on(monkeypatch):
+    # The netkeiba career lookup is off by default since 2026-12-11
+    # (db.netkeiba.com refuses the runners); these tests cover it on.
+    monkeypatch.setenv("ARVEXQ_NETKEIBA_CAREER_TOTALS", "1")
+
+
 # --- Defect 3: the verified-career adapter honours small-limit calls -------
 
 def _adapter(monkeypatch, calls):

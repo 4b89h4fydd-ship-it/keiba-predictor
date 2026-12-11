@@ -246,10 +246,21 @@ class WiringTests(unittest.TestCase):
             calls.append(url)
             return horse_page("2022100001") if "pid=horse_list" in url else (
                 listing_html(ROWS) if "/result/" in url else top_html(4))
-        fetch = _netkeiba_verified_career_adapter({"_netkeiba_get": getter})
-        self.assertEqual(fetch({"name": "テスト"}, RACE, 5)["careerStartEvidence"]["starts"], 3)
-        self.assertTrue(calls)
-        self.assertEqual(fetch({"name": "テスト"}, RACE, 1000)["careerStartEvidence"]["starts"], 3)
+        import os
+        os.environ["ARVEXQ_NETKEIBA_CAREER_TOTALS"] = "1"  # off by default since 2026-12-11
+        try:
+            fetch = _netkeiba_verified_career_adapter({"_netkeiba_get": getter})
+            self.assertEqual(fetch({"name": "テスト"}, RACE, 5)["careerStartEvidence"]["starts"], 3)
+            self.assertTrue(calls)
+            self.assertEqual(fetch({"name": "テスト"}, RACE, 1000)["careerStartEvidence"]["starts"], 3)
+        finally:
+            del os.environ["ARVEXQ_NETKEIBA_CAREER_TOTALS"]
+
+    def test_adapter_is_off_by_default(self):
+        import os
+        from arvexq.databanks.legacy_bridge import _netkeiba_verified_career_adapter
+        os.environ.pop("ARVEXQ_NETKEIBA_CAREER_TOTALS", None)
+        self.assertIsNone(_netkeiba_verified_career_adapter({"_netkeiba_get": lambda *a: ""}))
 
     def test_adapter_can_be_disabled(self):
         import os

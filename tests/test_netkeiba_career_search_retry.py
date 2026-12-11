@@ -101,6 +101,18 @@ class SearchGetRetryTests(unittest.TestCase):
 
 
 class AdapterTimeoutTests(unittest.TestCase):
+    def setUp(self):
+        import os
+        self._old = os.environ.get("ARVEXQ_NETKEIBA_CAREER_TOTALS")
+        os.environ["ARVEXQ_NETKEIBA_CAREER_TOTALS"] = "1"  # off by default since 2026-12-11
+
+    def tearDown(self):
+        import os
+        if self._old is None:
+            os.environ.pop("ARVEXQ_NETKEIBA_CAREER_TOTALS", None)
+        else:
+            os.environ["ARVEXQ_NETKEIBA_CAREER_TOTALS"] = self._old
+
     def test_adapter_default_timeout_has_headroom(self):
         import os
 
