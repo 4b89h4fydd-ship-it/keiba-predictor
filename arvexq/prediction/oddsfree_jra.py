@@ -67,7 +67,15 @@ SIGNALS = ['nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
            'maria', 'baba', 'press_all', 'press_cp', 'pace_start_pct',
            'pace_c3_pct', 'pace_c4_pct', 'stretch', 'form_dev',
            'best_time', 'siblings_wr', 'course_jockey', 'course_trainer',
-           'ha_overall', 'ha_sections', 'grade']
+           'ha_overall', 'ha_sections', 'grade',
+           # keibabook materials (2026-12-11, user order): the
+           # kb_forward collection's training marks / arrow /
+           # stable talk / reporter marks / CPU rating, attached
+           # by the builders as candidates (in JRA_DROP below) —
+           # recorded and accumulated, never model inputs until
+           # a validation adopts them.
+           'kb_train_mark', 'kb_arrow', 'kb_danwa', 'kb_press',
+           'kb_cpu_rating']
 #: Signals the v2 JRA model drops (measured noise on the JRA fold):
 #: the whole time-index group, form_dev, the data-analysis grade
 #: class (grade / ha_overall / ha_sections), maria, best_time,
@@ -75,7 +83,10 @@ SIGNALS = ['nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
 JRA_DROP = ('nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
             'form_dev', 'grade', 'ha_overall', 'ha_sections', 'maria',
             'baba',
-            'best_time', 'siblings_wr', 'pace_c4_pct')
+            'best_time', 'siblings_wr', 'pace_c4_pct',
+            # keibabook candidates (2026-12-11): recorded only.
+            'kb_train_mark', 'kb_arrow', 'kb_danwa', 'kb_press',
+            'kb_cpu_rating')
 #: Gate axes: the v2 completeness axes for JRA (run_v2.COMPLETE_CORE
 #: ['jra']). All three are model inputs, so the gate judges exactly
 #: the materials the model stands on — nothing it does not use.
@@ -317,6 +328,23 @@ def race_gate(record):
     return all(v >= GATE_THRESHOLD for v in coverage.values()), coverage
 
 
+def kb_coverage(record, field):
+    """Share of the field carrying keibabook signals, or None.
+
+    The JRA twin of oddsfree_nar.kb_coverage (2026-12-11): None
+    when no runner carries a keibabook training mark; otherwise
+    the covered share of the field being published. Coverage
+    only — the signals are candidates and never enter the model
+    until a validation adopts them.
+    """
+    signals = record.get('signals') or {}
+    vals = [(signals.get(str(n)) or {}).get('kb_train_mark')
+            for n in field]
+    if not vals or all(v is None for v in vals):
+        return None
+    return round(sum(1 for v in vals if v is not None) / len(vals), 4)
+
+
 def predict_race(date, race_id, field_names, base=None):
     """Lane decision for one race.
 
@@ -368,6 +396,7 @@ def predict_race(date, race_id, field_names, base=None):
     return {'status': 'applied', 'version': LANE_VERSION,
             'probs': {int(n): p for n, p in probs.items()},
             'coverage': coverage,
+            'kb_coverage': kb_coverage(record, sub['field']),
             'temperature': model.temperature,
             'train_races': model.train_races,
             'train_dates': model.train_dates,
