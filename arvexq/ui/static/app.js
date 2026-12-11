@@ -366,14 +366,39 @@
      null when any runner lacks odds or an original probability. */
   var AIM_MAX_ODDS = 10;
   var BLEND_MARKS = ['◎', '○', '▲', '△', '☆'];
-  function blendedByNumber(rows, fpByNo) {
+  /* 中央 mix by time to the off (owner, 2026-12-11: "はい").  Checked on
+     past 中央 races the same day: against the 8-10 a.m. odds the
+     original added information (87 races: ◎ 33.3% vs the morning
+     favourite 27.6%; best mix odds × original^0.3-0.5), but against
+     the closing odds it added none (698 races: any share of the
+     original made the log loss worse).  So 中央 is P ∝ (1/odds) ·
+     p_original^w with w = 0.4 two hours or more before the off,
+     falling in a straight line to 0 at the off (the marks then follow
+     the market).  地方 keeps the half-and-half mix. */
+  var JRA_MORNING_WEIGHT = 0.4;
+  var JRA_FADE_MINUTES = 120;
+  function minutesToOff(detail) {
+    var t = String((detail && (detail.startTime || detail.scheduledStartTime)) || '');
+    if (!/^\d{1,2}:\d{2}$/.test(t) || !detail.date) return null;
+    var off = new Date(String(detail.date) + 'T' + (t.length === 4 ? '0' + t : t) + ':00+09:00');
+    return isNaN(off.getTime()) ? null : (off.getTime() - Date.now()) / 60000;
+  }
+  function originalWeight(detail) {
+    var c = String((detail && detail.circuit) || '');
+    if (c !== '中央' && c !== 'JRA') return null;  // 地方: half and half
+    var m = minutesToOff(detail);
+    if (m == null) return JRA_MORNING_WEIGHT;
+    return JRA_MORNING_WEIGHT * Math.max(0, Math.min(1, m / JRA_FADE_MINUTES));
+  }
+  function blendedByNumber(rows, fpByNo, detail) {
     var scores = {}, total = 0, ok = true;
+    var w = originalWeight(detail);
     rows.forEach(function (row) {
       var fp = fpByNo[row.number];
       var p = fp && typeof fp.probability === 'number' ? fp.probability : null;
       var o = typeof row.winOdds === 'number' ? row.winOdds : parseFloat(row.winOdds);
       if (!(p > 0) || !(o > 1)) { ok = false; return; }
-      scores[row.number] = Math.sqrt(p / o);
+      scores[row.number] = w == null ? Math.sqrt(p / o) : Math.pow(p, w) / o;
     });
     if (!ok || !rows.length) return null;
     Object.keys(scores).forEach(function (k) { total += scores[k]; });
@@ -1145,7 +1170,7 @@
   }
   function aimNumbers(detail) {
     if (!detail || (detail.result && detail.result.status === '確定')) return null;
-    var blend = blendedByNumber(raceRows(detail), fourPillarByNumber(detail));
+    var blend = blendedByNumber(raceRows(detail), fourPillarByNumber(detail), detail);
     if (!blend) return null;
     var kf = detail.kochiFlags || {};
     return Object.keys(blend).filter(function (k) { return blend[k].aim && !kf[k]; })
@@ -2560,7 +2585,7 @@
         table.appendChild(thead);
         var tbody = el('tbody');
         var rows = raceRows(detail);
-        var blend = mode === 'original' ? blendedByNumber(rows, fpByNo) : null;
+        var blend = mode === 'original' ? blendedByNumber(rows, fpByNo, detail) : null;
         var probOf = function (row) {
           if (blend && blend[row.number]) return blend[row.number].prob;
           var fp = fpByNo[row.number] || null;
