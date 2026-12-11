@@ -1505,3 +1505,166 @@ class RaceListCircuitTests(unittest.TestCase):
         with mock.patch.object(nk, "fetch", side_effect=fake):
             self.assertEqual(nk.race_list_for_date(None, "2026-11-16", "jra"),
                              ["202605050611", "202608050611"])
+
+
+# ------------------------------------------------------------------
+# 2026-12-11 夜の事故対応: 新馬戦（存在しないデータ）と
+# ゲート合否の作り替え
+# ------------------------------------------------------------------
+
+NO_DATA_RUNS_HTML = """
+<html><head><title>テストウマの競走成績</title></head><body>
+<h1>テストウマの競走成績</h1>
+<p>競走データがありません</p>
+</body></html>
+"""
+
+BROKEN_RUNS_HTML = """
+<html><head><title>error</title></head><body>
+<p>ページを表示できません</p>
+</body></html>
+"""
+
+
+class DebutAndVerdictTests(unittest.TestCase):
+    def test_result_runs_no_data_page_is_empty_not_failure(self):
+        # 未出走馬の成績ページは表が無く「競走データが
+        # ありません」と明示される（2026-12-11 実ページで
+        # 確認）。これは取得失敗ではなく 0走。
+        self.assertEqual(nk.parse_db_result_runs(NO_DATA_RUNS_HTML),
+                         [])
+
+    def test_result_runs_broken_page_stays_failure(self):
+        # 明示文言の無い壊れたページは従来どおり失敗（None）。
+        self.assertIsNone(nk.parse_db_result_runs(BROKEN_RUNS_HTML))
+
+    def _collector(self):
+        return nk.DayCollector(None, "2026-12-12", Path("/tmp"),
+                               0.0, nk.ALL_MATERIALS)
+
+    def test_speed_parse_empty_on_debut_race_is_not_applicable(self):
+        race_id = "202606050305"
+        collector = self._collector()
+        collector.debut_race_titles[race_id] = "2歳新馬"
+        with mock.patch.object(
+                collector, "get",
+                return_value="<html><body>no table</body></html>"):
+            collector._collect_speed(
+                race_id, "jra", "jra-2026-12-12-中山-05")
+        self.assertEqual(collector.failures, [])
+        self.assertEqual(len(collector.not_applicable), 1)
+        self.assertEqual(
+            collector.not_applicable[0]["material"], "speed")
+        self.assertIn("2歳新馬",
+                      collector.not_applicable[0]["reason"])
+
+    def test_speed_parse_empty_on_normal_race_stays_failure(self):
+        race_id = "202606050307"
+        collector = self._collector()
+        with mock.patch.object(
+                collector, "get",
+                return_value="<html><body>no table</body></html>"):
+            collector._collect_speed(
+                race_id, "jra", "jra-2026-12-12-中山-07")
+        self.assertEqual(len(collector.failures), 1)
+        self.assertEqual(collector.failures[0]["material"], "speed")
+        self.assertEqual(collector.not_applicable, [])
+
+    def test_analysis_missing_on_debut_race_marks_all_absent(self):
+        race_id = "202606050305"
+        roster = {"1": {"name": "テストウマ"},
+                  "2": {"name": "サンプルホース"}}
+        for payload in (
+                {"status": "OK", "data": {}},
+                {"status": "OK", "data": {
+                    f"nkrace_freq_sum::{race_id}": {
+                        "freq_jockey": {}}}}):
+            session = _AnalysisPostSession(payload)
+            collector = nk.DayCollector(
+                session, "2026-12-12", Path("/tmp"), 0.0,
+                nk.ALL_MATERIALS)
+            collector.debut_race_titles[race_id] = "2歳新馬"
+            collector._collect_analysis(
+                race_id, "jra", "jra-2026-12-12-中山-05", roster)
+            self.assertEqual(collector.failures, [])
+            self.assertEqual(len(collector.not_applicable), 1)
+            saved = collector.store["jra"]["analysis"][race_id]
+            self.assertEqual(saved["horses"], {})
+            self.assertEqual(
+                set(saved["analysis_absent"]), {"1", "2"})
+
+    def test_analysis_missing_on_normal_race_stays_failure(self):
+        race_id = "202607040311"
+        session = _AnalysisPostSession({"status": "OK", "data": {}})
+        collector = nk.DayCollector(
+            session, "2026-12-12", Path("/tmp"), 0.0,
+            nk.ALL_MATERIALS)
+        collector._collect_analysis(
+            race_id, "jra", "jra-2026-12-12-中京-11",
+            {"1": {"name": "テストウマ"}})
+        self.assertEqual(len(collector.failures), 1)
+        self.assertEqual(collector.failures[0]["material"],
+                         "analysis")
+        self.assertEqual(collector.not_applicable, [])
+
+    def _targets(self, n):
+        return [{"netkeiba_race_id": f"2026060503{i:02d}",
+                 "arvexq_race_id": f"jra-2026-12-12-中山-{i:02d}"}
+                for i in range(1, n + 1)]
+
+    def test_verdict_passes_with_partial_gaps(self):
+        # 2026-12-11 夜の実績相当: スピード・分析に一部の
+        # 欠けがあっても、土台が取れていれば合格。
+        failures = [
+            {"race": "jra-2026-12-12-中山-01",
+             "material": "speed", "values": 0, "roster": 16,
+             "rate": 0.0},
+            {"race": "jra-2026-12-12-中山-02",
+             "material": "analysis", "values": 0, "roster": 14,
+             "rate": 0.0},
+        ]
+        reasons = nk.gate_verdict(
+            failures, self._targets(3),
+            premium_confirmed=True, premium_expected=True)
+        self.assertEqual(reasons, [])
+
+    def test_verdict_fails_when_premium_dead(self):
+        reasons = nk.gate_verdict(
+            [], self._targets(3),
+            premium_confirmed=False, premium_expected=True)
+        self.assertEqual(len(reasons), 1)
+        self.assertIn("プレミアム", reasons[0])
+
+    def test_verdict_skips_premium_when_not_expected(self):
+        # 全レースが新馬戦の日はプレミアム確認自体が
+        # 意味を持たない（スピード指数が存在しない）。
+        reasons = nk.gate_verdict(
+            [], self._targets(3),
+            premium_confirmed=False, premium_expected=False)
+        self.assertEqual(reasons, [])
+
+    def test_verdict_fails_when_entries_mostly_missing(self):
+        failures = [
+            {"race": "jra-2026-12-12-中山-01",
+             "material": "race-entries", "values": 0, "roster": 0,
+             "rate": 0.0},
+            {"race": "jra-2026-12-12-中山-02",
+             "material": "race-entries", "values": 0, "roster": 0,
+             "rate": 0.0},
+        ]
+        reasons = nk.gate_verdict(
+            failures, self._targets(3),
+            premium_confirmed=True, premium_expected=True)
+        self.assertEqual(len(reasons), 1)
+        self.assertIn("出走表", reasons[0])
+
+    def test_verdict_passes_when_entries_partially_missing(self):
+        failures = [
+            {"race": "jra-2026-12-12-中山-01",
+             "material": "race-entries", "values": 0, "roster": 0,
+             "rate": 0.0},
+        ]
+        reasons = nk.gate_verdict(
+            failures, self._targets(3),
+            premium_confirmed=True, premium_expected=True)
+        self.assertEqual(reasons, [])
