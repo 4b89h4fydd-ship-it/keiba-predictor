@@ -67,6 +67,12 @@ permissions:
   contents: write
   actions: read
 
+# 2026-12-11: the app's netkeiba lookups (horse search for career
+# start counts) need the owner's session; db.netkeiba.com answers
+# cookie-less runner requests with 403 since 12/10.
+env:
+  NETKEIBA_COOKIES: ${{ secrets.NETKEIBA_COOKIES }}
+
 jobs:
   repair:
     runs-on: ubuntu-latest

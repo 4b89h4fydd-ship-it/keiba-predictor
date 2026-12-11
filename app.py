@@ -1362,6 +1362,32 @@ NETKEIBA_TRACK_CODES={"01":"札幌","02":"函館","03":"福島","04":"新潟","0
 _netkeiba_cache_lock=threading.Lock(); _netkeiba_cache={}
 _NETKEIBA_PC_UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
 
+_NETKEIBA_COOKIE_HEADER=None
+def _netkeiba_cookie_header()->str:
+    # 2026-12-11: db.netkeiba.com began answering the runners'
+    # cookie-less horse search with 403 (from 12/10 every career
+    # start-count lookup failed).  Send the owner's registered
+    # session (secret NETKEIBA_COOKIES, the same one the direct
+    # collector uses): a header string or Cookie-Editor JSON.
+    global _NETKEIBA_COOKIE_HEADER
+    if _NETKEIBA_COOKIE_HEADER is not None:return _NETKEIBA_COOKIE_HEADER
+    raw=os.environ.get("NETKEIBA_COOKIES","").strip()
+    if raw.lower().startswith("cookie:"):raw=raw[7:].strip()
+    pairs=[]
+    if raw:
+        try:
+            parsed=json.loads(raw)
+            pairs=[(str(c.get("name") or ""),str(c.get("value") or "")) for c in parsed if isinstance(c,dict)]
+        except (ValueError,TypeError,AttributeError):
+            pairs=[tuple(x.strip() for x in part.split("=",1)) for part in raw.split(";") if "=" in part]
+    keep=[]
+    for k,v in pairs:
+        try:(k+"="+v).encode("latin-1")
+        except UnicodeEncodeError:continue
+        if k and not any(ch in k for ch in " \t\r\n;=,"):keep.append(f"{k}={v}")
+    _NETKEIBA_COOKIE_HEADER="; ".join(keep)
+    return _NETKEIBA_COOKIE_HEADER
+
 def _netkeiba_get(url:str,timeout:float=4.0,cache_sec:int=45,desktop:bool=False)->str:
     # desktop=True is an opt-in for the few fields the smartphone layout does
     # not publish at all (trainer). The default UA/layout is unchanged, and
@@ -1373,7 +1399,11 @@ def _netkeiba_get(url:str,timeout:float=4.0,cache_sec:int=45,desktop:bool=False)
         hit=_netkeiba_cache.get(key)
         if hit and now-hit[0]<cache_sec:return hit[1]
     ua=_NETKEIBA_PC_UA if desktop else "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1"
-    req=urllib.request.Request(url,headers={"User-Agent":ua,"Referer":"https://race.netkeiba.com/","Accept-Language":"ja-JP,ja;q=0.9"})
+    headers={"User-Agent":ua,"Referer":"https://race.netkeiba.com/","Accept-Language":"ja-JP,ja;q=0.9"}
+    if urllib.parse.urlsplit(url).hostname in ("db.netkeiba.com","race.netkeiba.com","nar.netkeiba.com"):
+        ck=_netkeiba_cookie_header()
+        if ck:headers["Cookie"]=ck
+    req=urllib.request.Request(url,headers=headers)
     with urllib.request.urlopen(req,timeout=timeout) as res: txt=_decode_site(res.read())
     with _netkeiba_cache_lock:
         _netkeiba_cache[key]=(now,txt)
