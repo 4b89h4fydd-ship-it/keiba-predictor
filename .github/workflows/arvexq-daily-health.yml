@@ -1,0 +1,66 @@
+name: arvexq-daily-health
+
+# 毎朝のデータ点検 (owner 2026-12-12: "毎朝点検はやって！いまの予想はデータが全てやし").
+# Checks the day's packs, marks, live odds, WIN5 and トリプル馬単, writes
+# api-static/health/<date>.json, and re-runs the job behind each gap.
+# Morning check at 08:41 JST plus re-checks through the day; GitHub drops
+# many scheduled runs, so the hourly triple job also starts it.
+
+on:
+  schedule:
+    - cron: "41 23 * * *"            # 08:41 JST
+    - cron: "11 1,3,5,7,9 * * *"     # 10:11 .. 18:11 JST
+  workflow_run:
+    workflows: ["arvexq-triple-umantan"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: arvexq-daily-health
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check and re-run what is missing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          HM=$(TZ=Asia/Tokyo date +%H%M)
+          if [ "${{ github.event_name }}" = workflow_run ] && { [ "$HM" -lt 0830 ] || [ "$HM" -ge 2100 ]; }; then
+            echo "outside 08:30-21:00 JST"; exit 0
+          fi
+          DATE=$(TZ=Asia/Tokyo date +%F)
+          python scripts/arvexq_daily_health.py --date "$DATE" | tee /tmp/health.txt
+          grep '^HEALTH_PROBLEM' /tmp/health.txt | sed 's/^HEALTH_PROBLEM /- /' >> "$GITHUB_STEP_SUMMARY" || true
+          busy() { gh run list -w "$1" -L 10 --json status --jq '[.[]|select(.status=="in_progress" or .status=="queued")]|length'; }
+          for job in $(grep '^HEALTH_FIX' /tmp/health.txt | awk '{print $2}'); do
+            case "$job" in
+              original) [ "$(busy arvexq-netkeiba-original.yml)" = 0 ] && gh workflow run arvexq-netkeiba-original.yml --ref main -f date="$DATE" -f force=true && echo "re-ran original" ;;
+              triple)   [ "$(busy arvexq-triple-umantan.yml)" = 0 ] && gh workflow run arvexq-triple-umantan.yml --ref main && echo "re-ran triple/WIN5" ;;
+              odds)     if [ "$(busy arvexq-odds-history.yml)" = 0 ]; then gh workflow run arvexq-odds-history.yml --ref main && echo "started odds"; else echo "::warning::odds job is running but the odds are stale"; fi ;;
+              static-api) [ "$(busy arvexq-static-api.yml)" = 0 ] && gh workflow run arvexq-static-api.yml --ref main && echo "re-ran static api" ;;
+            esac || true
+          done
+          git config user.name "ARVEXQ Health Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add arvexq/ui/static/api-static/health
+          if ! git diff --cached --quiet; then
+            git commit -q -m "data: daily health $DATE"
+            for t in 1 2 3; do
+              if git pull -q --rebase origin main && git push -q origin HEAD:main; then break; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((t*5))
+            done
+          fi
