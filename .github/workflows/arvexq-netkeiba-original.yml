@@ -120,6 +120,13 @@ jobs:
       - name: Install
         if: steps.gate.outputs.run == 'yes'
         run: python3 -m pip install -q "scikit-learn>=1.7,<2" "numpy>=1.26" "pandas>=2" "lightgbm>=4,<5"
+      - name: 材料の中身チェック (shape of every material; ::error on breakage)
+        if: steps.gate.outputs.run == 'yes'
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          D: ${{ steps.gate.outputs.date }}
+        run: python3 scripts/arvexq_materials_audit.py --date "$D"
       - name: Own-data scores (地方の合体版; the original runs without them if this fails)
         if: steps.gate.outputs.run == 'yes' && inputs.marks_only != true
         continue-on-error: true
