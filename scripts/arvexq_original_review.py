@@ -46,6 +46,16 @@ Outputs (rebuilt in full each run, idempotent):
   rewrite/data/original_review/rows.jsonl
   rewrite/data/original_review/summary.json
 
+印の処置 (2026-12-13, owner-approved): each row also records
+the owner's mark yardsticks — honmeiTop3Hit (the ◎ finished
+in the top 3), the top-5-frame marked horses and how many of
+them finished on the board, the material inserts flagged at
+build time (materialInsert) and how many of them boarded,
+and the dropped base horses recorded by the insert cap and
+how many of them boarded.  The summary aggregates these as
+honmeiTop3Rate / markedTop5Rate / insertTop5Rate /
+droppedBaseTop5Rate on the original side.
+
 Review only: generation, packs and posts are never touched.
 Races with a fourPillar block but no settled result yet are
 listed as pending and kept out of the aggregates.
@@ -217,6 +227,13 @@ def _marks_by_mark(rows) -> dict:
     return out
 
 
+def _coerce_no(value):
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None
+
+
 def _top_horse(by_mark: dict, mark: str, orig: dict):
     """The single horse carrying `mark` (◎ is unique by
     construction).  Deterministic pick by final rank, then
@@ -279,6 +296,31 @@ def review_race(detail: dict):
 
     plan = fp.get("ticketPlan") or {}
     ticket_hit = _ticket_hit(plan, act)
+
+    # 印の処置 (2026-12-13): the owner's yardsticks, recorded
+    # every night — the ◎ is judged on finishing in the top 3,
+    # every marked horse on finishing on the board (top 5).
+    # Material inserts (処置2, flagged materialInsert on the
+    # block's horses at build time) are scored separately
+    # against the base horses they displaced (droppedBase,
+    # recorded on the block by the insert cap).
+    def _fin(no):
+        return (act["byNo"].get(no) or {}).get("finish")
+
+    def _in_top5(no):
+        f = _fin(no)
+        return f is not None and f <= 5
+
+    honmei_top3_hit = orig_top1 is not None \
+        and _fin(orig_top1) is not None and _fin(orig_top1) <= 3
+    insert_nos = sorted(
+        int(h["horseNumber"]) for h in (fp.get("horses") or [])
+        if isinstance(h, dict) and h.get("materialInsert")
+        and h.get("horseNumber") is not None)
+    cap = fp.get("materialInsertCap") or {}
+    dropped_nos = sorted(
+        no for no in (_coerce_no(x) for x in (cap.get("droppedBase") or []))
+        if no is not None)
     passed_winner = plan.get("type") == "見送り" and honmei_hit
 
     pace_notes = _pace_check(fp.get("scenario") or {}, act)
@@ -335,6 +377,20 @@ def review_race(detail: dict):
             # included.  It is recorded for visibility only:
             # the top-5 rates keep the ◎○▲△☆ frame.
             "winnerMarked": winner in orig_marked,
+            # 印の処置 yardsticks (2026-12-13): ◎ top-3 hit,
+            # every top-5-frame marked horse's board rate,
+            # and the insert-vs-dropped-base comparison.
+            "honmeiTop3Hit": honmei_top3_hit,
+            "markedHorses": sorted(orig_top5),
+            "markedCount": len(orig_top5),
+            "markedInTop5": sum(1 for no in orig_top5 if _in_top5(no)),
+            "insertHorses": insert_nos,
+            "insertCount": len(insert_nos),
+            "insertInTop5": sum(1 for no in insert_nos if _in_top5(no)),
+            "droppedBaseHorses": dropped_nos,
+            "droppedBaseCount": len(dropped_nos),
+            "droppedBaseInTop5": sum(
+                1 for no in dropped_nos if _in_top5(no)),
             "winnerProbability": orig_prob,
             "logLoss": round(orig_ll, 4) if orig_ll is not None else None,
             "winnerAbilityRank": ability_rank,
@@ -368,7 +424,11 @@ def review_race(detail: dict):
 def _new_agg() -> dict:
     return {"races": 0,
             "original": {"races": 0, "honmeiHits": 0, "top3": 0,
-                         "top5": 0, "logLossSum": 0.0, "logLossN": 0},
+                         "top5": 0, "logLossSum": 0.0, "logLossN": 0,
+                         "honmeiTop3": 0, "markedHorses": 0,
+                         "markedTop5": 0, "inserts": 0,
+                         "insertTop5": 0, "droppedBase": 0,
+                         "droppedBaseTop5": 0},
             "market": {"races": 0, "honmeiHits": 0, "top3": 0,
                        "top5": 0, "logLossSum": 0.0, "logLossN": 0},
             "tickets": {"placed": 0, "hits": 0},
@@ -386,6 +446,16 @@ def _fold(agg: dict, row: dict) -> None:
     if o["logLoss"] is not None:
         agg["original"]["logLossSum"] += o["logLoss"]
         agg["original"]["logLossN"] += 1
+    # 印の処置 yardsticks (2026-12-13).  .get with defaults so
+    # rows written before these fields existed still fold.
+    agg["original"]["honmeiTop3"] += 1 if o.get("honmeiTop3Hit") else 0
+    agg["original"]["markedHorses"] += o.get("markedCount") or 0
+    agg["original"]["markedTop5"] += o.get("markedInTop5") or 0
+    agg["original"]["inserts"] += o.get("insertCount") or 0
+    agg["original"]["insertTop5"] += o.get("insertInTop5") or 0
+    agg["original"]["droppedBase"] += o.get("droppedBaseCount") or 0
+    agg["original"]["droppedBaseTop5"] += \
+        o.get("droppedBaseInTop5") or 0
     m = row["market"]
     if m["honmeiHit"] is not None:
         agg["market"]["races"] += 1
@@ -415,6 +485,21 @@ def _finish_agg(agg: dict) -> dict:
         s["top5Rate"] = round(s["top5"] / n, 4) if n else None
         s["logLoss"] = round(s.pop("logLossSum") / s["logLossN"], 4) \
             if s["logLossN"] else None
+        if side == "original":
+            # 印の処置 yardsticks (2026-12-13): ◎ top-3 rate,
+            # marked horses' board (top-5) rate, and the
+            # insert vs dropped-base board rates.
+            s["honmeiTop3Rate"] = round(s["honmeiTop3"] / n, 4) \
+                if n else None
+            s["markedTop5Rate"] = round(
+                s["markedTop5"] / s["markedHorses"], 4) \
+                if s["markedHorses"] else None
+            s["insertTop5Rate"] = round(
+                s["insertTop5"] / s["inserts"], 4) \
+                if s["inserts"] else None
+            s["droppedBaseTop5Rate"] = round(
+                s["droppedBaseTop5"] / s["droppedBase"], 4) \
+                if s["droppedBase"] else None
         out[side] = s
     t = agg["tickets"]
     out["tickets"] = {**t, "hitRate": round(t["hits"] / t["placed"], 4)
