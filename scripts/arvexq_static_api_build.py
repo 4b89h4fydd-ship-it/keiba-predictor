@@ -875,14 +875,21 @@ def attach_stable_comments(model: DayModel, out_dir: Path) -> dict:
     """
     report = {"races": 0, "horses": 0}
     # 2026-12-09 (owner): netkeiba's stable comments are its premium
-    # text and the packs are public (GitHub Pages), so they are no
-    # longer grafted, and any already on a detail are removed.
-    for detail in model.details.values():
-        if isinstance(detail, dict):
-            for h in detail.get("horses") or []:
-                if isinstance(h, dict):
-                    h.pop("stableComment", None)
-    if not os.environ.get("ARVEXQ_PUBLISH_STABLE_COMMENTS"):
+    # text and the packs are public (GitHub Pages), so they were no
+    # longer grafted, and any already on a detail were removed.
+    # 2026-12-13 (owner): reversed — the collected materials are to
+    # be used to the fullest as reading material, so the graft is
+    # ON by default again.  Setting ARVEXQ_PUBLISH_STABLE_COMMENTS
+    # to 0 / off / false remains the kill switch: the strip below
+    # then applies and nothing is grafted.
+    if os.environ.get(
+            "ARVEXQ_PUBLISH_STABLE_COMMENTS", "1").strip().lower() \
+            in ("0", "off", "false", "no"):
+        for detail in model.details.values():
+            if isinstance(detail, dict):
+                for h in detail.get("horses") or []:
+                    if isinstance(h, dict):
+                        h.pop("stableComment", None)
         return report
     if not DATE_RE.match(model.date or ""):
         return report
