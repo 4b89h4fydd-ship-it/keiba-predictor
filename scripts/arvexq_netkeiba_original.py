@@ -551,6 +551,13 @@ def _bf_matrix(rec: dict):
         v = sig.get("best_time")  # stored higher-is-better; ours is seconds
         r["best_time"] = -float(v) if isinstance(v, (int, float)) else None
         raws[n] = r
+    # 2026-12-12: the backfill never carried 前走 (0% of 23,841 JRA
+    # runners); the results archive gives it for ~88%. Walk-forward on
+    # 1,272 JRA races: log loss 2.226 -> 2.204.
+    pf = prev_fin_map(str(rec.get("race_id") or ""))
+    for n in field:
+        if raws[n].get("prev_fin") is None and n in pf:
+            raws[n]["prev_fin"] = float(pf[n])
     pcts = {n: {} for n in field}
     for name in FEATURE_NAMES:
         vals = {n: raws[n][name] for n in field if raws[n][name] is not None}
