@@ -19,6 +19,12 @@ below remain in force for the other segments and as the fallback
 whenever v8 extras are unavailable. The frozen v1 seal series is
 unchanged: the sealing lane keeps sealing with this configuration so
 the forward record stays a single consistent series.
+
+STATUS NOTE (2026-12-13): the v8 cutover above is a historical record
+from 2026-11-01, NOT the current publish basis. The live basis is the
+materials-only oddsfree lanes plus the odds-marks stage (see the
+header of scripts/arvexq_rewrite_publish.py). Do not read this file
+as describing what is published today.
 """
 from __future__ import annotations
 
