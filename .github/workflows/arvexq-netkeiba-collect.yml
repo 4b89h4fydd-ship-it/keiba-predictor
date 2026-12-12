@@ -120,7 +120,11 @@ jobs:
       group: arvexq-netkeiba-collect
       cancel-in-progress: false
     runs-on: ubuntu-24.04
-    timeout-minutes: 180
+    # Normal collections finish in 26-38 min. 180 min let one stuck run
+    # hold the shared concurrency group for 3h (2026-12-12 night: the
+    # 00:07 JST run sat in_progress 70+ min while every later collect
+    # queued and was evicted). 75 min frees the group in time to retry.
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v5
 
