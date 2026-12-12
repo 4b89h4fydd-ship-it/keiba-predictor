@@ -57,6 +57,7 @@ research-output/
 # (owner, 2026-12-09; netkeiba terms Art. 14(1)). Workflows pull/push
 # it with .github/actions/nk-private. Never commit these here.
 /rewrite/data/nk_forward/
+/rewrite/data/nar_official/
 /rewrite/data/nk_materials/
 /rewrite/data/nk_results/
 /rewrite/data/original_materials/

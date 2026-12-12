@@ -164,6 +164,27 @@ detail's horses at the same final point, with the same name
 check.  Display material only; NAR races (whose rows in the
 file are empty by construction) stay without.
 
+NAR official attach: the keiba.go.jp data download (the NAR's
+own official CSV service, programmatic use permitted by its
+manual) carries per-horse material the netkeiba collection
+never had for local racing — the pre-race body weight and its
+change, the horse's own record at this course and at this
+distance, its dirt left- / right-handed records and its best
+time — as of before the race.  ``arvexq_nar_official_materials
+_build`` converts a downloaded horselist CSV into
+``rewrite/data/nar_official/<date>/horselist.json``, and
+``attach_nar_official`` grafts the values onto the assembled
+NAR details at the same final point.  The CSV has no horse id,
+so a horse is matched by race (track + race number) and horse
+number, and the row is handed over only when the CSV name
+agrees with the roster name and the CSV age agrees with the
+roster age whenever both are present; the birth date travels
+in the block as the identity evidence.  Display material
+only — these figures were all verified as already priced by
+the market (2026-12-13 signal verification), so they are
+never a forecast input, never touch the marks or the bets.
+A race or horse the CSV does not cover stays without.
+
 Original view: at the same final point, after the comments,
 ``attach_researched_original`` grafts the app's second forecast
 (オリジナル) from the morning's horse-by-horse researched
@@ -893,6 +914,11 @@ def _kb_forward_dir(out_dir: Path) -> Path | None:
     return _forward_dir(out_dir, "kb_forward")
 
 
+def _nar_official_dir(out_dir: Path) -> Path | None:
+    """Locate ``rewrite/data/nar_official`` above the pack tree."""
+    return _forward_dir(out_dir, "nar_official")
+
+
 def attach_stable_comments(model: DayModel, out_dir: Path) -> dict:
     """Graft the day-ahead stable comments onto JRA details.
 
@@ -1193,6 +1219,135 @@ def attach_training(model: DayModel, out_dir: Path) -> dict:
         return {"races": 0, "horses": 0}
     if report["horses"]:
         print("STATIC_API_TRAINING", model.date,
+              "races", report["races"], "horses", report["horses"])
+    return report
+
+
+def _is_nar_detail(rid: Any, detail: dict) -> bool:
+    return str(rid).startswith("nar-") \
+        or detail.get("circuit") == "地方"
+
+
+_NAR_OFFICIAL_RECORD_FIELDS = (
+    "courseRecord", "distanceRecord", "leftRecord", "rightRecord",
+    "bestTime", "bestTimeGood")
+
+
+def attach_nar_official(model: DayModel, out_dir: Path) -> dict:
+    """Graft the keiba.go.jp official NAR material onto NAR details.
+
+    Source of truth is the material file
+    ``nar_official/<date>/horselist.json`` (converted from the
+    official data-download horselist CSV by
+    ``arvexq_nar_official_materials_build``).  A horse receives
+    ``narOfficial = {"bodyWeight": ..., "bodyWeightChange": ...,
+    "courseRecord": ..., "distanceRecord": ..., "leftRecord":
+    ..., "rightRecord": ..., "bestTime": ..., "bestTimeGood":
+    ..., "birthDate": ..., "source": "keiba.go.jp"}`` (only the
+    values the CSV actually carries) when its race (track + race
+    number) and horse number match, the CSV horse name agrees
+    with the roster name when both are present, and the CSV age
+    agrees with the roster age when both are present — the CSV
+    has no horse id, so a row that cannot be tied to the roster
+    horse with certainty is never handed over.  A row carrying
+    no material value at all grafts nothing.  Display material
+    only — never a forecast input: every figure here was
+    verified as already priced by the market (2026-12-13).
+    Fail-soft: any problem leaves the model untouched.  Returns
+    attach counts.
+    """
+    report = {"races": 0, "horses": 0}
+    # Same switch shape as the other grafts (2026-12-13, owner:
+    # collected materials are reading material for the packs):
+    # on by default; ARVEXQ_PUBLISH_NAR_OFFICIAL=0 / off /
+    # false is the kill switch and strips any grafted block.
+    if _graft_disabled("ARVEXQ_PUBLISH_NAR_OFFICIAL"):
+        _strip_horse_key(model, "narOfficial")
+        return report
+    if not DATE_RE.match(model.date or ""):
+        return report
+    try:
+        nar_dir = _nar_official_dir(out_dir)
+        if nar_dir is None:
+            return report
+        path = nar_dir / model.date / "horselist.json"
+        if not path.is_file():
+            return report
+        material = json.loads(path.read_text(encoding="utf-8"))
+        boxes = material.get("races") or {}
+        if not isinstance(boxes, dict):
+            return report
+        for rid, detail in model.details.items():
+            if not isinstance(detail, dict):
+                continue
+            if not _is_nar_detail(rid, detail):
+                continue
+            track = str(detail.get("track") or "").strip()
+            if _is_banei(str(rid), track):
+                continue
+            try:
+                race_no = int(detail.get("raceNumber") or 0)
+            except (TypeError, ValueError):
+                continue
+            if not track or race_no <= 0:
+                continue
+            box = boxes.get(f"{track}|{race_no}")
+            if not isinstance(box, dict):
+                continue
+            entries = box.get("horses") or {}
+            if not isinstance(entries, dict):
+                continue
+            attached = 0
+            for horse in detail.get("horses") or []:
+                no = _horse_number(horse)
+                if no <= 0:
+                    continue
+                entry = entries.get(str(no))
+                if not isinstance(entry, dict):
+                    continue
+                entry_name = str(entry.get("name") or "").strip()
+                if entry_name and _horse_name(horse) \
+                        and entry_name != _horse_name(horse):
+                    # Roster numbering disagrees with the
+                    # material: never hand a horse another
+                    # horse's official row.
+                    continue
+                entry_age = entry.get("age")
+                pack_age = horse.get("age") \
+                    if isinstance(horse, dict) else None
+                if isinstance(entry_age, int) \
+                        and isinstance(pack_age, int) \
+                        and entry_age != pack_age:
+                    # Same name, different horse (the CSV has
+                    # no horse id): without an age agreement the
+                    # identity is not certain, so graft nothing.
+                    continue
+                block: dict[str, Any] = {}
+                for field in ("bodyWeight", "bodyWeightChange"):
+                    value = entry.get(field)
+                    if isinstance(value, int):
+                        block[field] = value
+                for field in _NAR_OFFICIAL_RECORD_FIELDS:
+                    value = entry.get(field)
+                    if isinstance(value, str) and value.strip():
+                        block[field] = value.strip()
+                if not block:
+                    continue
+                birth = str(entry.get("birthDate") or "").strip()
+                if birth:
+                    block["birthDate"] = birth
+                block["source"] = "keiba.go.jp"
+                horse["narOfficial"] = block
+                attached += 1
+            if attached:
+                detail["narOfficialHorses"] = attached
+                report["races"] += 1
+                report["horses"] += attached
+    except Exception as exc:  # the material never blocks a build
+        print("STATIC_API_NAR_OFFICIAL_WARN", repr(exc))
+        return {"races": 0, "horses": 0}
+    if report["horses"]:
+        print("STATIC_API_NAR_OFFICIAL", model.date,
               "races", report["races"], "horses", report["horses"])
     return report
 
@@ -2131,6 +2286,12 @@ def main() -> int:
         # reading the original model used.
         attach_speed_index(model, Path(args.out_dir))
         attach_training(model, Path(args.out_dir))
+        # Same point for the NAR official material: the
+        # keiba.go.jp horselist lives only as a material file,
+        # so graft it onto the assembled NAR details here too,
+        # or the app never sees the weights and records the
+        # official download carries for local racing.
+        attach_nar_official(model, Path(args.out_dir))
         # Same point for the original view: the only original
         # the packs carry is the morning's horse-by-horse
         # researched reading, committed as a data file and
