@@ -1126,6 +1126,10 @@ _NEWSPAPER_FIXED_COLUMNS = (
 )
 
 
+#: 調教評価のセル：短評（かな・漢字）＋評価A〜E（例「伸び上々B」）
+_CHOKYO_RE = re.compile(r"^[^\sA-Za-z0-9]{1,10}\s?[A-E]$")
+
+
 def parse_newspaper(html: str) -> dict | None:
     """新聞ビューの印表 → {"columns": [...], "horses": {馬番:
     {name, marks: {予想家: 印}, chokyo, rating}}}。
@@ -1202,6 +1206,15 @@ def parse_newspaper(html: str) -> dict | None:
                  "rating": None}
         if chokyo_idx is not None and len(texts) > chokyo_idx:
             entry["chokyo"] = texts[chokyo_idx] or None
+        # 2026-12-12: 新馬・特別戦の表は見出しと本文の列がずれ（結合
+        # セル）、調教の位置に馬名が入っていた（中央の約3割の馬：
+        # 毎週5・6Rと9〜11Rで調教評価が全滅）。評価の形（短評＋A〜E）
+        # でなければ、行の中から評価の形のセルを探す。
+        if not _CHOKYO_RE.match(entry["chokyo"] or ""):
+            found = next((t for i, t in enumerate(texts)
+                          if i != name_idx and _CHOKYO_RE.match(t)),
+                         None)
+            entry["chokyo"] = found
         if rating_idx is not None and len(texts) > rating_idx:
             entry["rating"] = to_float(texts[rating_idx])
             if entry["rating"] is None and texts[rating_idx]:
@@ -2133,6 +2146,7 @@ _DEVIATION_RE = re.compile(r"^\s*(\d+(?:\.\d+)?)")
 
 def parse_barometer(html: str) -> dict | None:
     soup = BeautifulSoup(html, "html.parser")
+    best: dict = {}
     for table in soup.find_all("table"):
         rows = table.find_all("tr")
         if len(rows) < 3:
@@ -2160,9 +2174,12 @@ def parse_barometer(html: str) -> dict | None:
             if not m:
                 continue
             out[no_text] = float(m.group(1))
-        if out:
-            return out
-    return None
+        # 2026-12-12: 最初に見つかった表ではなく、一番多く読めた表を
+        # 使う（12/5〜12/12 の中央は全レースで1〜3番の3頭しか値が
+        # 無かった）。
+        if len(out) > len(best):
+            best = out
+    return best or None
 
 
 def parse_stable_comments(html: str) -> dict | None:
@@ -2730,8 +2747,15 @@ def parse_db_result_runs(html: str):
     header = [clean_text(c.get_text(" ", strip=True))
               for c in rows[0].find_all(["th", "td"])]
 
+    # 2026-12-12: 見出しは空白を無視して照合する。実ページの見出しは
+    # 「着<br>順」「馬<br>場」のように改行入りで、get_text(" ") で
+    # 「着 順」になり完全一致しなかった。その結果、保存済みの過去走
+    # 約3万件すべてで着順と馬場が None だった（対戦成績が全頭0、
+    # 前走着順も race-details からは取れていなかった）。
+    squeezed = [h.replace(" ", "") for h in header]
+
     def col(*names):
-        for i, h in enumerate(header):
+        for i, h in enumerate(squeezed):
             if h in names:
                 return i
         return None
@@ -2746,6 +2770,14 @@ def parse_db_result_runs(html: str):
     i_time = col("タイム")
     if i_date is None or i_title is None:
         return None
+    # 標準の成績表（日付・開催・天気・R・レース名…）なら、着順は
+    # 12列目・馬場は16列目。parse_db_results_summary が同じ位置で
+    # 兄弟の勝ち数を読めているので、見出しが読めない時はこの位置を使う。
+    standard = i_date == 0 and i_title == 4 and len(header) >= 16
+    if i_finish is None and standard:
+        i_finish = 11
+    if i_cond is None and standard and squeezed[15].startswith("馬"):
+        i_cond = 15
     runs = []
     for tr in rows[1:]:
         cells = tr.find_all("td")
@@ -4285,6 +4317,14 @@ class DayCollector:
             values = fetch_and_parse(
                 self.session, url, parse_barometer,
                 f"barometer {race_id}")
+            roster = ((self.store["jra"].get("entries") or {})
+                      .get(race_id) or {}).get("horses") or {}
+            if roster and len(values) * 2 < len(roster):
+                # 一部の馬だけの値は、レース内の順位にすると歪む
+                # （1〜3番だけが「調子の良い馬」になる）ので保存しない。
+                raise CollectError(
+                    f"調子偏差値が{len(values)}/{len(roster)}頭しか"
+                    "表示されない（会員表示になっていない可能性）")
             self.store["jra"]["judgements"][race_id] = {
                 "horses": {no: {"nkFormDev": v}
                            for no, v in values.items()}}

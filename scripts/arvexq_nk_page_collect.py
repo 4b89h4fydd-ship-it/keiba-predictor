@@ -131,6 +131,7 @@ def parse_barometer(html: str) -> dict:
     the deviation value. Rows whose cells do not parse are skipped,
     never repaired."""
     soup = BeautifulSoup(html, "html.parser")
+    best: dict = {}
     for table in soup.find_all("table"):
         rows = table.find_all("tr")
         if len(rows) < 3:
@@ -157,9 +158,9 @@ def parse_barometer(html: str) -> dict:
             if not m:
                 continue
             out[no_text] = float(m.group(1))
-        if out:
-            return out
-    return {}
+        if len(out) > len(best):  # the fullest table, not the first
+            best = out
+    return best
 
 
 def parse_stable_comments(html: str) -> dict | None:
