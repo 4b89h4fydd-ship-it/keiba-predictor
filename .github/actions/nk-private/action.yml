@@ -15,7 +15,7 @@ inputs:
     required: false
     default: ""
   recent_days:
-    description: pull only the last N days (and the next 2) of nk_forward / nar_official (0 = all)
+    description: pull only the last N days (and the next 2) of nk_forward / nar_official / kb_forward (0 = all)
     required: false
     default: "0"
   horse_cache:
@@ -45,7 +45,7 @@ runs:
         TOKEN: ${{ inputs.token }}
       run: |
         set -euo pipefail
-        ALL="rewrite/data/nk_forward rewrite/data/nk_materials rewrite/data/nk_results rewrite/data/original_materials rewrite/data/oddsfree_jra rewrite/data/oddsfree_nar rewrite/data/oddsfree_settle rewrite/data/research/equipment rewrite/data/research/horse_news rewrite/data/research/nar_comment_probe rewrite/data/research/training rewrite/data/research/training_oikiri rewrite/data/research/backfill rewrite/data/nk_backfill rewrite/data/research/kochi_comments rewrite/data/nar_official"
+        ALL="rewrite/data/nk_forward rewrite/data/nk_materials rewrite/data/nk_results rewrite/data/original_materials rewrite/data/oddsfree_jra rewrite/data/oddsfree_nar rewrite/data/oddsfree_settle rewrite/data/research/equipment rewrite/data/research/horse_news rewrite/data/research/nar_comment_probe rewrite/data/research/training rewrite/data/research/training_oikiri rewrite/data/research/backfill rewrite/data/nk_backfill rewrite/data/research/kochi_comments rewrite/data/nar_official rewrite/data/kb_forward"
         PATHS="${PATHS_IN:-$ALL}"
         if [ -z "$TOKEN" ]; then
           echo "::warning::NK_PRIVATE_TOKEN is not set: the private netkeiba data is unavailable to this run"
@@ -62,7 +62,7 @@ runs:
         # sparse patterns (pull may narrow nk_forward / nk_materials to recent dates)
         PATS=()
         for p in $PATHS; do
-          if [ "$MODE" = pull ] && [ "$RECENT" != "0" ] && { [ "$p" = rewrite/data/nk_forward ] || [ "$p" = rewrite/data/nar_official ]; }; then
+          if [ "$MODE" = pull ] && [ "$RECENT" != "0" ] && { [ "$p" = rewrite/data/nk_forward ] || [ "$p" = rewrite/data/nar_official ] || [ "$p" = rewrite/data/kb_forward ]; }; then
             for i in $(seq -2 "$RECENT"); do
               d=$(TZ=Asia/Tokyo date -d "-$i day" +%F)
               PATS+=("/$p/$d/")
