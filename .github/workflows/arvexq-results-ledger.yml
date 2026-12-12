@@ -58,13 +58,17 @@ jobs:
           EXTRA=""
           if [ "$IN_RECHECK" = "true" ]; then EXTRA="--recheck"; fi
           python scripts/arvexq_results_ledger_fill.py --from "$FROM" --to "$TO" $EXTRA
+      - name: 危ない人気馬の結果集計
+        if: always()
+        continue-on-error: true
+        run: python scripts/arvexq_danger_settle.py
       - name: Commit
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3 4 5; do
-            git add rewrite/data/research/results rewrite/data/research/results_coverage.json 2>/dev/null || true
+            git add rewrite/data/research/results rewrite/data/research/results_coverage.json rewrite/data/danger 2>/dev/null || true
             git diff --cached --quiet && break
             git commit -q -m "data: results ledger coverage"
             git pull -q --rebase origin main && git push -q origin HEAD:main && break

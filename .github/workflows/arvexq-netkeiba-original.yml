@@ -127,6 +127,13 @@ jobs:
         env:
           D: ${{ steps.gate.outputs.date }}
         run: python3 scripts/arvexq_materials_audit.py --date "$D"
+      - name: 危ない人気馬 (facts-only model; morning favourites ranked 5th or lower)
+        if: steps.gate.outputs.run == 'yes' && inputs.marks_only != true
+        continue-on-error: true
+        timeout-minutes: 20
+        env:
+          D: ${{ steps.gate.outputs.date }}
+        run: python3 scripts/arvexq_danger.py --date "$D"
       - name: Own-data scores (地方の合体版; the original runs without them if this fails)
         if: steps.gate.outputs.run == 'yes' && inputs.marks_only != true
         continue-on-error: true
@@ -214,7 +221,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rewrite/data/owndata_scores rewrite/data/teppan rewrite/data/original_researched rewrite/data/original_scope arvexq/ui/static/api-static/original-scope arvexq/ui/static/api-static/triple-umantan arvexq/ui/static/api-static/race
+          git add rewrite/data/owndata_scores rewrite/data/teppan rewrite/data/danger rewrite/data/original_researched rewrite/data/original_scope arvexq/ui/static/api-static/original-scope arvexq/ui/static/api-static/triple-umantan arvexq/ui/static/api-static/race
           git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
           git commit -q -m "data(original): netkeiba-all original + scope $D"
           for i in 1 2 3 4 5; do
