@@ -2725,7 +2725,10 @@
           tr.appendChild(el('td', 'number' + waku, row.number));
           if (!hasFp) tr.appendChild(el('td', 'mark', marks[row.number] || ''));
           if (hasFp) {
-            var mk = blend && blend[row.number] ? blend[row.number].mark : (fp && fp.mark ? fp.mark : '');
+            /* 印 = the original's own order, no odds (owner 2026-12-12:
+               "中央の印人気順になってるやん" -> new rank model, "今日からな").
+               The mixed 勝率 and 狙い still use the odds. */
+            var mk = fp && fp.mark ? fp.mark : '';
             tr.appendChild(el('td', 'mark mark-original', mk));
           }
           var nameTd = el('td', 'name');

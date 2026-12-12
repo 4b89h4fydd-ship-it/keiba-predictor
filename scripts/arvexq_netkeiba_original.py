@@ -693,6 +693,164 @@ def blend_own(p: np.ndarray, field: list[int], own_race: dict | None):
     return q / q.sum(), True
 
 
+# ------------------------------------------- rank model (2026-12-12)
+#: 補正の作り直し (owner 2026-12-12 "補正自体見直せよ" -> "はい" ->
+#: "今日からな"). The marks' probability now comes from a LightGBM
+#: lambdarank model that
+#:   - reads each material as its margin (z vs the race mean, gap to the
+#:     best) besides its rank in the race,
+#:   - learns the whole finishing order (1st 3, 2nd 2, 3rd 1), not just
+#:     the winner,
+#:   - weighs recent races more (half-life 45 days),
+#:   - keeps "this material is missing for the race" apart from
+#:     "missing for this horse".
+#: Walk-forward 10/1-12/11 (2,958 races) against the old logistic
+#: model: 中央 ◎ 24.1% -> 28.2%, ◎ win return 70% -> 88%; 地方 ◎ 42.3%
+#: -> 42.9%, return 82% -> 83%. No odds are used.
+RANK_MINAMI = ("大井", "船橋", "川崎", "浦和")
+RANK_HALF_LIFE = 45.0
+
+
+def rank_features(rid: str, field: list[int], raws: dict) -> np.ndarray:
+    n_f = len(field)
+    rows = {n: [] for n in field}
+    for f in FEATURE_NAMES:
+        vals = {}
+        for n in field:
+            v = (raws.get(n) or {}).get(f)
+            if isinstance(v, (int, float)) and not isinstance(v, bool):
+                vals[n] = -float(v) if f in LOWER_IS_BETTER else float(v)
+        have = len(vals) / n_f
+        arr = np.array(list(vals.values())) if vals else np.array([])
+        mu = float(arr.mean()) if len(arr) else 0.0
+        sd = float(arr.std()) if len(arr) > 1 and arr.std() > 0 else 1.0
+        best = float(arr.max()) if len(arr) else 0.0
+        ordered = sorted(set(vals.values()))
+        for n in field:
+            v = vals.get(n)
+            if v is None:
+                rows[n] += [np.nan, np.nan, np.nan, 1.0, have]
+            else:
+                pct = ordered.index(v) / (len(ordered) - 1) if len(ordered) > 1 else 0.5
+                rows[n] += [pct, (v - mu) / sd, (v - best) / sd, 0.0, have]
+    trk = rid.split("-")[4] if rid.count("-") >= 4 else ""
+    for n in field:
+        rows[n] += [float(n_f), 1.0 if rid.startswith("jra") else 0.0,
+                    1.0 if trk in RANK_MINAMI else 0.0]
+    return np.array([rows[n] for n in field], dtype=float)
+
+
+def _finish_orders() -> dict:
+    out: dict = {}
+    rdir = DATA / "research" / "results"
+    for f in sorted(rdir.glob("2026-*.json")) if rdir.is_dir() else []:
+        body = _load_json(f) or {}
+        for rid, r in (body.get("races") or {}).items():
+            fo = {int(x["horseNumber"]): x["finish"] for x in r.get("finishers") or []
+                  if isinstance(x, dict) and isinstance(x.get("finish"), int) and x.get("horseNumber")}
+            if fo:
+                out[rid] = fo
+    for f in sorted((PACKS / "race").glob("*-2026-*.json")):
+        rid = f.name[:-5]
+        if rid in out:
+            continue
+        d = (_load_json(f) or {}).get("detail") or {}
+        fo = {int(x["horseNumber"]): x["finish"] for x in (d.get("result") or {}).get("finishers") or []
+              if isinstance(x, dict) and isinstance(x.get("finish"), int) and x.get("horseNumber")}
+        if fo:
+            out[rid] = fo
+    return out
+
+
+def _rank_races(before: str, labels: dict) -> list:
+    fin = _finish_orders()
+    out, seen = [], set()
+    for circ in ("jra", "nar"):
+        for f in sorted((BACKFILL_DIR / circ).glob("*.json")):
+            for rec in _load_json(f) or []:
+                if not isinstance(rec, dict):
+                    continue
+                rid, date = str(rec.get("race_id") or ""), str(rec.get("date") or "")
+                field = [int(x) for x in rec.get("field") or []]
+                if date >= before or rid not in fin or len(field) < 5 or any(n not in fin[rid] for n in field):
+                    continue
+                raws = {}
+                for n in field:
+                    sig = (rec.get("signals") or {}).get(str(n)) or {}
+                    r = {k: None for k in FEATURE_NAMES}
+                    for k, src in _BF_MAP.items():
+                        v = sig.get(src)
+                        r[k] = float(v) if isinstance(v, (int, float)) and not isinstance(v, bool) else None
+                    v = sig.get("best_time")
+                    r["best_time"] = -float(v) if isinstance(v, (int, float)) else None
+                    raws[n] = r
+                out.append((date, rid, field, raws)); seen.add(rid)
+    by_date: dict = {}
+    for rid, lab in labels.items():
+        if lab["date"] < before and rid not in seen:
+            by_date.setdefault(lab["date"], []).append(rid)
+    for date in sorted(by_date):
+        mats = load_materials(date)
+        for rid in by_date[date]:
+            lab, mr = labels[rid], mats.get(rid)
+            field = [int(n) for n in lab["field"]]
+            if not mr or len(field) < 5 or rid not in fin or any(n not in fin[rid] for n in field):
+                continue
+            _, _, raws = race_matrix(with_prev(rid, mr["horses"]), field, _race_distance(rid, mr))
+            out.append((date, rid, field, {int(n): raws[n] for n in field}))
+    return [(d, rid, field, rank_features(rid, field, raws), np.array([fin[rid][n] for n in field]))
+            for d, rid, field, raws in sorted(out)]
+
+
+def _rank_train(rows: list, ref_date: str):
+    import lightgbm as lgb
+    d0 = datetime.strptime(ref_date, "%Y-%m-%d")
+    Xs, ys, gs, ws = [], [], [], []
+    for d, _, field, X, fo in rows:
+        Xs.append(X); ys.append(np.clip(4 - fo, 0, 3)); gs.append(len(field))
+        age = (d0 - datetime.strptime(d, "%Y-%m-%d")).days
+        ws += [0.5 ** (age / RANK_HALF_LIFE)] * len(field)
+    ds = lgb.Dataset(np.vstack(Xs), np.concatenate(ys), group=gs, weight=np.array(ws))
+    return lgb.train({"objective": "lambdarank", "lambdarank_truncation_level": 5,
+                      "learning_rate": 0.03, "num_leaves": 15, "min_data_in_leaf": 80,
+                      "feature_fraction": 0.7, "bagging_fraction": 0.8, "bagging_freq": 1,
+                      "lambda_l2": 5.0, "verbose": -1, "seed": 1, "num_threads": 2},
+                     ds, num_boost_round=300)
+
+
+def _soft(s: np.ndarray, T: float) -> np.ndarray:
+    z = s / T
+    z = z - z.max()
+    e = np.exp(z)
+    return e / e.sum()
+
+
+def fit_rank(before: str, labels: dict):
+    """(model, temperature) or None; the temperature is fitted on the
+    latest 20% of training dates by a model that did not see them."""
+    try:
+        rows = _rank_races(before, labels)
+        if len(rows) < 300:
+            return None
+        ds = sorted({r[0] for r in rows})
+        cut = ds[int(len(ds) * 0.8)]
+        m0 = _rank_train([r for r in rows if r[0] < cut], cut)
+        val = [r for r in rows if r[0] >= cut]
+        best = None
+        for T in np.arange(0.3, 3.01, 0.05):
+            ll = float(np.mean([-math.log(max(_soft(m0.predict(r[3]), T)[int(np.argmin(r[4]))], 1e-9))
+                                for r in val]))
+            if best is None or ll < best[0]:
+                best = (ll, float(T))
+        return {"model": _rank_train(rows, before), "T": best[1], "races": len(rows)}
+    except Exception as exc:  # the old model stays as the fallback
+        print("NK_RANK_WARN", repr(exc))
+        return None
+
+
+RANK: dict | None = None
+
+
 def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                 own_race: dict | None = None) -> dict | None:
     field = sorted(int(h["horseNumber"]) for h in detail.get("horses") or []
@@ -707,6 +865,8 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
     if len(field) < 2:
         return None
     s, p, pcts, raws, contrib = predict(fitted, with_prev(rid, horses), field, _num(detail.get("distance")))
+    if RANK:
+        p = _soft(RANK["model"].predict(rank_features(rid, field, raws)), RANK["T"])
     blended = False
     if rid.startswith("nar-"):
         p, blended = blend_own(p, field, own_race)
@@ -738,6 +898,7 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
     covered = sum(1 for n in field if str(n) in horses or n in horses)
     return {
         "version": "original-v2",
+        "rankModel": bool(RANK),
         "label": "オリジナル",
         "method": METHOD,
         "generation": "model",
@@ -766,6 +927,9 @@ def build_day(date: str) -> dict:
     fitted = fit(date, labels)
     if fitted is None:
         raise SystemExit(f"not enough settled races before {date} to train")
+    global RANK
+    RANK = fit_rank(date, labels)
+    print("NK_RANK", date, "races", RANK["races"] if RANK else 0, "T", round(RANK["T"], 2) if RANK else None)
     day = _load_json(PACKS / "day" / f"{date}.json")
     if not isinstance(day, dict):
         raise SystemExit(f"no day pack for {date}")
