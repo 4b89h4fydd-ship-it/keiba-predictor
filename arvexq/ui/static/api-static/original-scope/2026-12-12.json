@@ -9,10 +9,58 @@
    "inScope": false
   },
   "jra-2026-12-12-中京-02": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "jra",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "混戦",
+    "reason": "◎6番の勝率32%の混戦レース。",
+    "plan": [
+     {
+      "kind": "複勝",
+      "label": "本線",
+      "combos": [
+       [
+        6
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "label": "穴",
+      "combos": [
+       [
+        9
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴",
+      "combos": [
+       [
+        6,
+        9,
+        12
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴押さえ",
+      "combos": [
+       [
+        6,
+        8,
+        12
+       ]
+      ]
+     }
+    ]
+   }
   },
   "jra-2026-12-12-中京-03": {
    "categories": [],
@@ -27,6 +75,12 @@
    "inScope": false
   },
   "jra-2026-12-12-中京-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "jra",
+   "inScope": false
+  },
+  "jra-2026-12-12-中京-06": {
    "categories": [
     "seisen"
    ],
@@ -35,14 +89,14 @@
    "inScope": true,
    "seisen": {
     "category": "混戦",
-    "reason": "◎3番の勝率31%の混戦レース。",
+    "reason": "◎2番の勝率31%の混戦レース。",
     "plan": [
      {
       "kind": "複勝",
       "label": "本線",
       "combos": [
        [
-        3
+        2
        ]
       ]
      },
@@ -51,7 +105,7 @@
       "label": "穴",
       "combos": [
        [
-        4
+        6
        ]
       ]
      },
@@ -61,8 +115,8 @@
       "combos": [
        [
         2,
-        3,
-        4
+        6,
+        8
        ]
       ]
      },
@@ -72,19 +126,13 @@
       "combos": [
        [
         2,
-        3,
-        7
+        4,
+        8
        ]
       ]
      }
     ]
    }
-  },
-  "jra-2026-12-12-中京-06": {
-   "categories": [],
-   "grade": null,
-   "circuit": "jra",
-   "inScope": false
   },
   "jra-2026-12-12-中京-07": {
    "categories": [],
@@ -111,58 +159,10 @@
    "inScope": false
   },
   "jra-2026-12-12-中京-11": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "jra",
-   "inScope": true,
-   "seisen": {
-    "category": "混戦",
-    "reason": "◎17番の勝率30%の混戦レース。",
-    "plan": [
-     {
-      "kind": "複勝",
-      "label": "本線",
-      "combos": [
-       [
-        17
-       ]
-      ]
-     },
-     {
-      "kind": "複勝",
-      "label": "穴",
-      "combos": [
-       [
-        14
-       ]
-      ]
-     },
-     {
-      "kind": "3連複",
-      "label": "穴",
-      "combos": [
-       [
-        6,
-        14,
-        17
-       ]
-      ]
-     },
-     {
-      "kind": "3連複",
-      "label": "穴押さえ",
-      "combos": [
-       [
-        2,
-        6,
-        17
-       ]
-      ]
-     }
-    ]
-   }
+   "inScope": false
   },
   "jra-2026-12-12-中京-12": {
    "categories": [],
@@ -231,58 +231,10 @@
    "inScope": false
   },
   "jra-2026-12-12-中山-11": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "jra",
-   "inScope": true,
-   "seisen": {
-    "category": "混戦",
-    "reason": "◎13番の勝率30%の混戦レース。",
-    "plan": [
-     {
-      "kind": "複勝",
-      "label": "本線",
-      "combos": [
-       [
-        13
-       ]
-      ]
-     },
-     {
-      "kind": "複勝",
-      "label": "穴",
-      "combos": [
-       [
-        4
-       ]
-      ]
-     },
-     {
-      "kind": "3連複",
-      "label": "穴",
-      "combos": [
-       [
-        4,
-        9,
-        13
-       ]
-      ]
-     },
-     {
-      "kind": "3連複",
-      "label": "穴押さえ",
-      "combos": [
-       [
-        9,
-        12,
-        13
-       ]
-      ]
-     }
-    ]
-   }
+   "inScope": false
   },
   "jra-2026-12-12-中山-12": {
    "categories": [],
@@ -321,10 +273,58 @@
    "inScope": false
   },
   "jra-2026-12-12-阪神-06": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "jra",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "混戦",
+    "reason": "◎3番の勝率30%の混戦レース。",
+    "plan": [
+     {
+      "kind": "複勝",
+      "label": "本線",
+      "combos": [
+       [
+        3
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "label": "穴",
+      "combos": [
+       [
+        4
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴",
+      "combos": [
+       [
+        3,
+        4,
+        8
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴押さえ",
+      "combos": [
+       [
+        3,
+        5,
+        8
+       ]
+      ]
+     }
+    ]
+   }
   },
   "jra-2026-12-12-阪神-07": {
    "categories": [],
