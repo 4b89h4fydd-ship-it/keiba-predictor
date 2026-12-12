@@ -81,6 +81,53 @@ DATA_VERSION = "original-researched-v1"
 ORIGINAL_KEYS = ("fourPillar", "recommended", "combinedMarks",
                  "mixedMarks")
 
+# ------------------------------------------------------------------
+# Owner-approved mark measures (2026-12-13, 印の処置 1 and 2).
+#
+# The owner's mark standard: ◎ is the horse most certain to
+# finish in the top 3; the other marks belong on horses that
+# finish on the board (top 5).  Verified on 12,076 NAR races:
+# a materials-only ◎ reached the top 3 at 55.0% against 74.6%
+# for the market favourite, and a materials-only top-5 frame
+# hit the board at 66.1% against 70.4% for the odds frame.
+# So at attach time — never inside the reading itself, and
+# never by changing any probability — two build-side guards
+# keep the researched marks honest to that standard:
+#
+# 1. Honmei top-3 guard (HONMEI_TOP3_BAND).  The reading stays
+#    odds-free: oddsUsed=False is still required and still
+#    means the reading never saw odds.  The guard only reads
+#    the pack horses' top3Probability field — the issued top-3
+#    rate, NOT raw odds (where that rate is engine-derived it
+#    stays stamped uncalibrated upstream; the guard reads the
+#    field and changes no number).  If a horse carrying a
+#    top-5 mark beats the ◎'s top3Probability by more than
+#    the band, the two swap marks: the materials reading may
+#    reorder near-equals — that is what the band is for — but
+#    may not lift a longshot to ◎ on materials alone.  A top-3
+#    leader carrying no top-5 mark is never given one here;
+#    the gap is recorded on the block as honmeiTop3Guard and
+#    left to the reading side.
+#
+# 2. Material-insert cap (MAX_MATERIAL_INSERTS).  A "material
+#    insert" is a horse carrying a top-5 mark (○▲△☆; the ◎ is
+#    guard 1's business) that sits outside the field's top
+#    MATERIAL_INSERT_BASE by top3Probability.  At most
+#    MAX_MATERIAL_INSERTS inserts keep a top-5 mark and carry
+#    materialInsert=True; the rest are demoted to 押 (still
+#    marked, outside the top-5 frame).  The base horses the
+#    inserts displaced are recorded on the block as
+#    materialInsertCap.droppedBase, so the nightly review can
+#    score inserts against the base horses they kept out.
+#
+# Both guards fail soft: without a usable top3Probability for
+# the horses involved they change nothing.
+HONMEI_TOP3_BAND = 0.05
+MAX_MATERIAL_INSERTS = 2
+MATERIAL_INSERT_BASE = 5
+GUARD_TOP5_MARKS = ("○", "▲", "△", "☆")
+INSERT_DEMOTED_MARK = "押"
+
 
 def _data_dir(out_dir: Path):
     here = out_dir.resolve()
@@ -137,12 +184,111 @@ def _usable(block: Any) -> bool:
     return isinstance(horses, list) and len(horses) >= 2
 
 
+def _no(value):
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def _top3_by_no(detail: dict) -> dict:
+    """horseNumber -> the pack's issued top3Probability.
+
+    This reads the probability field only; raw odds are never
+    an input to anything in this module."""
+    out = {}
+    for h in detail.get("horses") or []:
+        if not isinstance(h, dict):
+            continue
+        no = _no(h.get("horseNumber"))
+        v = h.get("top3Probability")
+        if no is not None and isinstance(v, (int, float)) \
+                and 0 < v <= 1:
+            out[no] = float(v)
+    return out
+
+
+def _apply_honmei_top3_guard(block: dict, top3: dict) -> bool:
+    """印の処置1: swap ◎ onto the strongest marked top-3 horse
+    when it beats the reading's ◎ by more than the band.
+    Returns True when a swap happened."""
+    horses = [h for h in (block.get("horses") or [])
+              if isinstance(h, dict)]
+    honmei = next((h for h in horses if h.get("mark") == "◎"), None)
+    if honmei is None:
+        return False
+    hno = _no(honmei.get("horseNumber"))
+    if hno is None or hno not in top3:
+        return False
+    marked = [(top3[_no(h.get("horseNumber"))], _no(h.get("horseNumber")), h)
+              for h in horses
+              if h is not honmei and h.get("mark") in GUARD_TOP5_MARKS
+              and _no(h.get("horseNumber")) in top3]
+    if marked:
+        _, bno, brow = max(marked)
+        if top3[bno] - top3[hno] > HONMEI_TOP3_BAND:
+            brow["mark"], honmei["mark"] = "◎", brow["mark"]
+            block["honmeiTop3Guard"] = {
+                "applied": True, "basis": "pack-top3Probability",
+                "band": HONMEI_TOP3_BAND, "from": hno, "to": bno,
+                "top3From": round(top3[hno], 4),
+                "top3To": round(top3[bno], 4)}
+            return True
+    # No swap: if the field's outright top-3 leader is an
+    # unmarked longshot the reading lifted nothing — record
+    # the gap instead of inventing a mark for it.
+    leader = max(top3, key=lambda no: (top3[no], -no))
+    if leader != hno and top3[leader] - top3[hno] > HONMEI_TOP3_BAND:
+        block["honmeiTop3Guard"] = {
+            "applied": False, "basis": "pack-top3Probability",
+            "band": HONMEI_TOP3_BAND, "from": hno, "leader": leader,
+            "top3From": round(top3[hno], 4),
+            "top3Leader": round(top3[leader], 4),
+            "reason": "top-3 leader carries no top-5 mark; "
+                      "left to the reading"}
+    return False
+
+
+def _apply_material_insert_cap(block: dict, top3: dict) -> int:
+    """印の処置2: cap material inserts at MAX_MATERIAL_INSERTS.
+    Returns the number of demoted inserts."""
+    if len(top3) <= MATERIAL_INSERT_BASE:
+        return 0
+    horses = [h for h in (block.get("horses") or [])
+              if isinstance(h, dict)]
+    ranked = sorted(top3, key=lambda no: (-top3[no], no))
+    base = set(ranked[:MATERIAL_INSERT_BASE])
+    inserts = [h for h in horses
+               if h.get("mark") in GUARD_TOP5_MARKS
+               and _no(h.get("horseNumber")) in top3
+               and _no(h.get("horseNumber")) not in base]
+    inserts.sort(key=lambda h: -top3[_no(h.get("horseNumber"))])
+    kept, excess = inserts[:MAX_MATERIAL_INSERTS], \
+        inserts[MAX_MATERIAL_INSERTS:]
+    for h in kept:
+        h["materialInsert"] = True
+    for h in excess:
+        h["mark"] = INSERT_DEMOTED_MARK
+        h["materialInsertDemoted"] = True
+    marked_nos = {_no(h.get("horseNumber")) for h in horses
+                  if h.get("mark") in GUARD_TOP5_MARKS + ("◎",)}
+    block["materialInsertCap"] = {
+        "maxInserts": MAX_MATERIAL_INSERTS,
+        "baseSize": MATERIAL_INSERT_BASE,
+        "keptInserts": [_no(h.get("horseNumber")) for h in kept],
+        "demoted": [_no(h.get("horseNumber")) for h in excess],
+        "droppedBase": [no for no in ranked[:MATERIAL_INSERT_BASE]
+                        if no not in marked_nos]}
+    return len(excess)
+
+
 def attach_researched_original(model, out_dir: Path) -> dict:
     """Attach the researched reading as the race's original —
     and nothing else.  Races without a reading end up with no
     original keys at all.  Fail-soft: any problem leaves the
     model untouched."""
-    report = {"races": 0, "horses": 0, "stripped": 0, "outOfScope": 0}
+    report = {"races": 0, "horses": 0, "stripped": 0, "outOfScope": 0,
+              "honmeiSwaps": 0, "insertDemotions": 0}
     date = str(getattr(model, "date", "") or "")
     if not (len(date) == 10 and date[4] == "-" and date[7] == "-"):
         return report
@@ -182,6 +328,17 @@ def attach_researched_original(model, out_dir: Path) -> dict:
                         report["stripped"] += 1
                 continue
             block = copy.deepcopy(block)
+            # 印の処置 1 and 2 (2026-12-13): the honmei top-3
+            # guard and the material-insert cap run on the
+            # block before the derived views are built, so
+            # every original-derived view agrees with the
+            # guarded marks.  Probabilities are never changed.
+            top3 = _top3_by_no(detail)
+            if top3:
+                if _apply_honmei_top3_guard(block, top3):
+                    report["honmeiSwaps"] += 1
+                report["insertDemotions"] += \
+                    _apply_material_insert_cap(block, top3)
             detail["fourPillar"] = block
             if isinstance(scope_info, dict):
                 detail["originalScope"] = scope_info.get("categories") or []
@@ -203,10 +360,13 @@ def attach_researched_original(model, out_dir: Path) -> dict:
             detail.pop("mixedMarks", None)
     except Exception as exc:  # the original view never blocks a build
         print("STATIC_API_RESEARCHED_ORIGINAL_WARN", repr(exc))
-        return {"races": 0, "horses": 0, "stripped": 0, "outOfScope": 0}
+        return {"races": 0, "horses": 0, "stripped": 0, "outOfScope": 0,
+                "honmeiSwaps": 0, "insertDemotions": 0}
     if report["races"] or report["stripped"] or report["outOfScope"]:
         print("STATIC_API_RESEARCHED_ORIGINAL", date,
               "races", report["races"], "horses", report["horses"],
               "stripped", report["stripped"],
-              "outOfScope", report["outOfScope"])
+              "outOfScope", report["outOfScope"],
+              "honmeiSwaps", report["honmeiSwaps"],
+              "insertDemotions", report["insertDemotions"])
     return report
