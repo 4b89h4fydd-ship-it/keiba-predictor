@@ -1741,7 +1741,10 @@
      those two tags are not wanted); the おすすめ name is used
      as-is.  A section appears only when the pack carries that
      plan, and the app never builds a plan itself. */
-  var RACE_BETS = false;
+  /* 2026-12-12 (owner: "買い目タグ復活しといて"): the race bets page is
+     back — 単勝・複勝・ワイド by the rule, and 3連複 / 3連単 built from
+     the marks as a small "夢枠". */
+  var RACE_BETS = true;
 
   function betsSections(detail) {
     if (!RACE_BETS) return null;
@@ -1799,19 +1802,94 @@
          no forecast-name labels on the bets themselves).
          (2026-12-04: the late version was removed at the user's
          order — "推移はいらない。消して".) */
-      var box = betsSections(detail);
+      var box = raceBetsBox(detail);
       if (box) {
         slot.appendChild(box);
       } else {
-        slot.appendChild(el('p', 'message', RACE_BETS ? 'このレースの買い目はまだありません（予想の発行前か、見送りのレースです）' : 'レースごとの買い目は出していません（印・展開・全頭診断をご覧ください）'));
+        slot.appendChild(el('p', 'message', 'このレースの買い目はまだありません（印かオッズがそろっていません）'));
       }
     };
-    if (raceCache[id]) { done(raceCache[id]); return; }
-    fetchJson(staticRaceUrl(id)).then(function (body) {
-      var detail = (body && body.detail) || {};
+    loadRaceWithLiveOdds(id).then(function (detail) {
       raceCache[id] = detail;
       done(detail);
     }).catch(function () { renderMessage('レース情報がありません'); });
+  }
+
+  function comb(n, k) {
+    var r = 1;
+    for (var i = 0; i < k; i++) r = r * (n - i) / (i + 1);
+    return Math.round(r);
+  }
+  /* 買い目ページ: the rule bets (betPlan) and the 3連 dream slot. */
+  function raceBetsBox(detail) {
+    var rows = raceRows(detail), fp = fourPillarByNumber(detail);
+    var blend = blendedByNumber(rows, fp, detail);
+    if (!blend) return null;
+    var wrap = el('div', 'bets-page');
+    var plan = betPlan(detail) || { win: [], place: [], wide: [] };
+    var sec = el('section', 'bets-sec');
+    sec.appendChild(el('h3', 'bets-h', '基準で選んだ買い目（確率×オッズが1以上・10倍未満）'));
+    var any = false;
+    function line(label, items) {
+      if (!items.length) return;
+      any = true;
+      sec.appendChild(el('p', 'bets-line', label + '　' + items.join('　') + '（各100円）'));
+    }
+    line('単勝', plan.win.map(function (b) { return b.n + '番（' + b.odds + '倍）'; }));
+    line('複勝', plan.place.map(function (b) { return b.n + '番（' + b.odds + '倍〜）'; }));
+    line('ワイド', plan.wide.map(function (b) { return b.key + '（' + b.odds + '倍〜）'; }));
+    if (!any) sec.appendChild(el('p', 'bets-line none', '見送り（基準を満たす馬券なし）'));
+    if (!detail.wideOdds) sec.appendChild(el('p', 'bets-note', 'ワイドのオッズは発走45分前から入ります'));
+    wrap.appendChild(sec);
+    /* 3連 夢枠: from the marks only; the probability is the mixed
+       勝率 through Harville. 6+ marks = a wide-open race, no 3連. */
+    var marked = rows.filter(function (r) { return fp[r.number] && fp[r.number].mark; })
+      .sort(function (a, b) { return '◎○▲△'.indexOf(fp[a.number].mark) - '◎○▲△'.indexOf(fp[b.number].mark) || fp[b.number].probability - fp[a.number].probability; });
+    var sec3 = el('section', 'bets-sec');
+    sec3.appendChild(el('h3', 'bets-h', '3連複・3連単（夢枠・印の馬から）'));
+    var m = marked.length;
+    if (m < 3) {
+      sec3.appendChild(el('p', 'bets-line none', '印が2頭の堅いレース：3連系は組みません'));
+    } else if (m >= 6) {
+      sec3.appendChild(el('p', 'bets-line none', '印が' + m + '頭の混戦：点数がふくらむので3連系は見送り'));
+    } else {
+      var prob = {}, nums = [];
+      rows.forEach(function (r) { if (blend[r.number]) { prob[r.number] = blend[r.number].prob; nums.push(r.number); } });
+      var top3 = {}, ordered = {};
+      (function rec(chosen, left, p) {
+        if (chosen.length === 3) {
+          var key = chosen.slice().sort(function (a, b) { return a - b; }).join('-');
+          top3[key] = (top3[key] || 0) + p;
+          ordered[chosen.join('>')] = p;
+          return;
+        }
+        var rest = 0;
+        left.forEach(function (n) { rest += prob[n]; });
+        if (rest <= 0) return;
+        left.forEach(function (n) {
+          rec(chosen.concat([n]), left.filter(function (x) { return x !== n; }), p * prob[n] / rest);
+        });
+      })([], nums, 1);
+      var mk = marked.map(function (r) { return r.number; });
+      var hit3 = 0;
+      for (var i = 0; i < m; i++) for (var j = i + 1; j < m; j++) for (var k = j + 1; k < m; k++) {
+        hit3 += top3[[mk[i], mk[j], mk[k]].sort(function (a, b) { return a - b; }).join('-')] || 0;
+      }
+      var pts3 = comb(m, 3);
+      sec3.appendChild(el('p', 'bets-line', '3連複　' + mk.join('・') + ' ボックス　' + pts3 + '点（' + pts3 * 100 + '円）　当たる見込み ' + pct1(hit3)));
+      var head = mk[0], rest = mk.slice(1), hitT = 0, ptsT = 0;
+      rest.forEach(function (b) {
+        rest.forEach(function (c) {
+          if (b === c) return;
+          ptsT++;
+          hitT += ordered[head + '>' + b + '>' + c] || 0;
+        });
+      });
+      sec3.appendChild(el('p', 'bets-line', '3連単　' + head + '番 1着固定 → ' + rest.join('・') + '　' + ptsT + '点（' + ptsT * 100 + '円）　当たる見込み ' + pct1(hitT)));
+      sec3.appendChild(el('p', 'bets-note', '3連系は控除率が高く（JRAで3連複25%・3連単27.5%）、基準で選んだ買い目ではありません。金額は決めた夢枠の中だけで。'));
+    }
+    wrap.appendChild(sec3);
+    return wrap;
   }
 
   function pct1(x) { return (Math.round(x * 1000) / 10).toFixed(1) + '%'; }
