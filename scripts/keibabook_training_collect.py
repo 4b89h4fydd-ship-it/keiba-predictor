@@ -244,14 +244,30 @@ def _filled(v) -> bool:
     return v not in (None, "", {}, [])
 
 
+def _marks_filled(marks) -> bool:
+    """True when a marks dict holds at least one real reporter's mark.
+    Before the tables are published keibabook serves "※" in every
+    marks cell; that placeholder is not a mark (the original engine
+    also drops ※), so a card whose marks are all ※ must not replace
+    real marks saved earlier - on 2026-12-12 the race-day morning run
+    did exactly that and every reporter's mark was lost."""
+    if not isinstance(marks, dict):
+        return False
+    return any(str(m).strip() not in ("", "※") for m in marks.values())
+
+
 def _merge_card(old: dict, new: dict) -> dict:
     """Per horse and per field: a value only replaces an earlier one
     when it is not empty (a later fetch that comes back blank keeps
-    what was already saved)."""
+    what was already saved).  Marks are stricter: an all-※ marks dict
+    (tables not published yet) never replaces real marks."""
     out = {}
     for n in set(old) | set(new):
         h = dict(old.get(n) or {})
         for k, v in (new.get(n) or {}).items():
+            if k == "marks" and not _marks_filled(v) \
+                    and _marks_filled(h.get("marks")):
+                continue
             if _filled(v) or k not in h:
                 h[k] = v
         out[n] = h
@@ -297,6 +313,7 @@ def main() -> int:
     a = ap.parse_args()
     s = session()
     circuits = [c for c in a.circuits.split(",") if c]
+    partial_dates = []
     for date in [d.strip() for d in a.dates.split(",") if d.strip()]:
         path = os.path.join(OUT, date, "training.json")
         if a.skip_existing and os.path.exists(path):
@@ -320,6 +337,28 @@ def main() -> int:
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as f:
             json.dump(body, f, ensure_ascii=False)
+        # Alarm (2026-12-13): a JRA date whose saved tables still have
+        # no training rows and no real marks is the partial pre-publication
+        # shape that withheld every 中央 original on 2026-12-13.  The file
+        # is saved (and pushed by the workflow's always() step); the run
+        # itself is marked failed so the breakage is visible instead of
+        # silently becoming the morning's missing marks.  NAR-only dates
+        # never alarm: keibabook publishes no 地方 training tables.
+        jra_races = [r for rid, r in body["races"].items()
+                     if rid.startswith("jra-")]
+        if jra_races:
+            real_marks = any(
+                _marks_filled(h.get("marks"))
+                for r in jra_races for h in (r.get("card") or {}).values())
+            if not with_rows and not real_marks:
+                partial_dates.append(date)
+                print("KB_PARTIAL", date,
+                      "JRA tables look unpublished (no training rows, "
+                      "no real marks); saved as-is, will re-collect")
+    if partial_dates:
+        print("::error::競馬ブック材料が部分版のまま保存されました:",
+              ",".join(partial_dates))
+        return 2
     return 0
 
 
