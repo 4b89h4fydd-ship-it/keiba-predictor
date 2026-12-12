@@ -292,6 +292,12 @@ def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict,
             continue
         name = names.get(number)
         if not name:
+            # 2026-12-12: a forecast left over from a bigger entry list
+            # (jra-2026-12-12-阪神-11 had 16 runners, the forecast a 17th):
+            # a number outside the card is not a runner, so skip it
+            if number not in names:
+                print(f"arvexq_build_jushoshiki: {race_id}: horse {number} is not on the card; skipped")
+                continue
             raise _fail(f"{race_id}: no name for horse {number}; refusing to guess")
         horses.append(
             {"number": number, "name": name, "winProbability": round(float(prob), 6)}
