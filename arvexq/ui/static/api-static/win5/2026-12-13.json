@@ -531,91 +531,91 @@
     {
      "number": 1,
      "name": "ジーティーマイカ",
-     "winProbability": 0.3038,
+     "winProbability": 0.3043,
      "winOdds": 2.6,
      "marketProbability": 0.304331
     },
     {
      "number": 9,
      "name": "プルヴィナル",
-     "winProbability": 0.2393,
+     "winProbability": 0.2327,
      "winOdds": 3.4,
      "marketProbability": 0.232723
     },
     {
      "number": 7,
      "name": "ルークウォーム",
-     "winProbability": 0.1082,
+     "winProbability": 0.1099,
      "winOdds": 7.2,
      "marketProbability": 0.109897
     },
     {
      "number": 12,
      "name": "リサナウト",
-     "winProbability": 0.0598,
+     "winProbability": 0.0599,
      "winOdds": 13.2,
      "marketProbability": 0.059944
     },
     {
      "number": 17,
      "name": "シティオブドリーム",
-     "winProbability": 0.0585,
+     "winProbability": 0.0599,
      "winOdds": 13.2,
      "marketProbability": 0.059944
     },
     {
      "number": 3,
      "name": "ローズサルーテ",
-     "winProbability": 0.0523,
+     "winProbability": 0.0528,
      "winOdds": 15.0,
      "marketProbability": 0.052751
     },
     {
      "number": 5,
      "name": "シルバーウィル",
-     "winProbability": 0.0403,
+     "winProbability": 0.0404,
      "winOdds": 19.6,
      "marketProbability": 0.04037
     },
     {
      "number": 13,
      "name": "フェリチタ",
-     "winProbability": 0.0376,
+     "winProbability": 0.0392,
      "winOdds": 20.2,
      "marketProbability": 0.039171
     },
     {
      "number": 15,
      "name": "ラムラベイ",
-     "winProbability": 0.0162,
+     "winProbability": 0.0164,
      "winOdds": 48.3,
      "marketProbability": 0.016382
     },
     {
      "number": 16,
      "name": "ビップヴィーナス",
-     "winProbability": 0.0152,
+     "winProbability": 0.0154,
      "winOdds": 51.5,
      "marketProbability": 0.015364
     },
     {
      "number": 6,
      "name": "レイクイーン",
-     "winProbability": 0.0145,
+     "winProbability": 0.0146,
      "winOdds": 54.1,
      "marketProbability": 0.014626
     },
     {
      "number": 18,
      "name": "ワンダフルワールド",
-     "winProbability": 0.0129,
+     "winProbability": 0.013,
      "winOdds": 60.8,
      "marketProbability": 0.013014
     },
     {
      "number": 8,
      "name": "イモージェン",
-     "winProbability": 0.0113,
+     "winProbability": 0.0114,
      "winOdds": 69.6,
      "marketProbability": 0.011369
     },
@@ -636,7 +636,7 @@
     {
      "number": 2,
      "name": "ラプチュラス",
-     "winProbability": 0.0062,
+     "winProbability": 0.0063,
      "winOdds": 125.5,
      "marketProbability": 0.006305
     },
@@ -661,7 +661,7 @@
     "number": 1,
     "name": "ジーティーマイカ",
     "mark": "◎",
-    "winProbability": 0.3038,
+    "winProbability": 0.3043,
     "marketProbability": 0.304331
    },
    "selected": [
@@ -669,21 +669,21 @@
      "number": 1,
      "name": "ジーティーマイカ",
      "mark": "◎",
-     "winProb": 0.3038,
+     "winProb": 0.3043,
      "reason": "1番ジーティーマイカ。単勝2.6倍・市場確率30.4%で、このレースの市場1番手。"
     },
     {
      "number": 9,
      "name": "プルヴィナル",
      "mark": "○",
-     "winProb": 0.2393,
+     "winProb": 0.2327,
      "reason": "9番プルヴィナル。単勝3.4倍・市場確率23.3%で、このレースの市場2番手。"
     },
     {
      "number": 7,
      "name": "ルークウォーム",
      "mark": "▲",
-     "winProb": 0.1082,
+     "winProb": 0.1099,
      "reason": "7番ルークウォーム。単勝7.2倍・市場確率11.0%で、このレースの市場3番手。"
     }
    ]
@@ -815,7 +815,7 @@
      {
       "number": 1,
       "name": "ジーティーマイカ",
-      "winProbability": 0.3038,
+      "winProbability": 0.3043,
       "marketProbability": 0.304331,
       "rank": 1,
       "winOdds": 2.6,
@@ -825,7 +825,7 @@
      {
       "number": 9,
       "name": "プルヴィナル",
-      "winProbability": 0.2393,
+      "winProbability": 0.2327,
       "marketProbability": 0.232723,
       "rank": 2,
       "winOdds": 3.4,
@@ -966,7 +966,7 @@
       {
        "number": 1,
        "name": "ジーティーマイカ",
-       "winProbability": 0.3038,
+       "winProbability": 0.3043,
        "marketProbability": 0.304331,
        "rank": 1,
        "winOdds": 2.6,
@@ -976,7 +976,7 @@
       {
        "number": 9,
        "name": "プルヴィナル",
-       "winProbability": 0.2393,
+       "winProbability": 0.2327,
        "marketProbability": 0.232723,
        "rank": 2,
        "winOdds": 3.4,
@@ -1145,7 +1145,7 @@
       {
        "number": 9,
        "name": "プルヴィナル",
-       "winProbability": 0.2393,
+       "winProbability": 0.2327,
        "marketProbability": 0.232723,
        "rank": 2,
        "winOdds": 3.4,
