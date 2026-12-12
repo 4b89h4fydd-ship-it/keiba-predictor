@@ -25,8 +25,13 @@ on:
         required: false
         type: string
   schedule:
-    - cron: "25 0 * * 6,0"   # Sat/Sun 09:25 JST
-    - cron: "30 3 * * 6,0"   # Sat/Sun 12:30 JST (second start)
+    # Sat/Sun, every 30 min 09:25-19:55 JST. GitHub schedule starts can
+    # lag by hours (2026-12-12: the day's only start was 23:56 JST,
+    # after every race, so zero bands were captured and the verify step
+    # failed the job). Dense starts make a late start still land while
+    # races remain; each pass commits what it captured, and the gate in
+    # the capture script skips bands already saved.
+    - cron: "25,55 0-10 * * 6,0"
 
 permissions:
   contents: write
