@@ -5,8 +5,8 @@
   {
    "horse_no": 1,
    "win_odds": 9.8,
-   "place_odds_min": 1,
-   "place_odds_max": 1.5,
+   "place_odds_min": 1.5,
+   "place_odds_max": 1.9,
    "popularity": 3,
    "scratched": false,
    "horse_status": "",
@@ -15,8 +15,8 @@
   {
    "horse_no": 3,
    "win_odds": 1.6,
-   "place_odds_min": 1,
-   "place_odds_max": 1.5,
+   "place_odds_min": 1.5,
+   "place_odds_max": 1.9,
    "popularity": 1,
    "scratched": false,
    "horse_status": "",
@@ -25,8 +25,8 @@
   {
    "horse_no": 4,
    "win_odds": 14.8,
-   "place_odds_min": 2.4,
-   "place_odds_max": 4.5,
+   "place_odds_min": 1.7,
+   "place_odds_max": 2.4,
    "popularity": 5,
    "scratched": false,
    "horse_status": "",
@@ -36,7 +36,7 @@
    "horse_no": 5,
    "win_odds": 14.8,
    "place_odds_min": 2.4,
-   "place_odds_max": 4.5,
+   "place_odds_max": 3.3,
    "popularity": 5,
    "scratched": false,
    "horse_status": "",
@@ -45,8 +45,8 @@
   {
    "horse_no": 6,
    "win_odds": 14.8,
-   "place_odds_min": null,
-   "place_odds_max": null,
+   "place_odds_min": 4.2,
+   "place_odds_max": 6.1,
    "popularity": 5,
    "scratched": false,
    "horse_status": "",
@@ -55,8 +55,8 @@
   {
    "horse_no": 9,
    "win_odds": 9.8,
-   "place_odds_min": 1.1,
-   "place_odds_max": 1.8,
+   "place_odds_min": 1.7,
+   "place_odds_max": 2.4,
    "popularity": 3,
    "scratched": false,
    "horse_status": "",
@@ -65,8 +65,8 @@
   {
    "horse_no": 11,
    "win_odds": 4.2,
-   "place_odds_min": 2.4,
-   "place_odds_max": 4.5,
+   "place_odds_min": 4.2,
+   "place_odds_max": 6.1,
    "popularity": 2,
    "scratched": false,
    "horse_status": "",
@@ -74,8 +74,8 @@
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-12T03:04:58.752Z",
- "sourcePublishedAt": "2026-12-12T12:04:00+09:00",
+ "oddsUpdatedAt": "2026-12-12T03:08:12.573Z",
+ "sourcePublishedAt": "2026-12-12T12:07:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=31&k_raceDate=2026%2F12%2F12&k_raceNo=10"
 }
