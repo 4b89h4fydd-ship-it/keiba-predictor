@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import copy
 import json
+import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest import TestCase
@@ -452,3 +453,47 @@ class CombinedMarksTest(TestCase):
         self.assertEqual(groups["◎"]["original"], [1])
         self.assertEqual(detail["predictionMarks"], before_marks)
         self.assertEqual(detail["unifiedForecast"], before_uf)
+
+
+class StableCommentGraftChainTest(TestCase):
+    """2026-12-13: the collected stable comments reach the
+    four-pillar evaluation through the pack graft — material file
+    -> attach_stable_comments (on by default) -> evaluate_detail
+    reads the detail horse's stableComment and cites it as a
+    comment-step reason.  Before the graft was re-enabled, the
+    evaluation ran on details whose horses never carried one."""
+
+    def test_material_comment_reaches_four_pillar_reasons(self):
+        tmp = TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        mat = (root / "rewrite" / "data" / "nk_forward" / DATE
+               / "jra" / "stable-comments.json")
+        mat.parent.mkdir(parents=True)
+        mat.write_text(json.dumps({"races": {"202606050201": {
+            "published": True,
+            "horses": {"1": {
+                "comment": "前走から良化してきた。状態は良く絶好調。",
+                "name": "H1"}}}}}, ensure_ascii=False),
+            encoding="utf-8")
+        out_dir = root / "arvexq" / "ui" / "static" / "api-static"
+        out_dir.mkdir(parents=True)
+        horses = [_horse(1, _strong_runs())] + [
+            _horse(i, _weak_runs()) for i in range(2, 5)]
+        detail = _detail(horses)
+        detail["netkeibaRaceId"] = "202606050201"
+        model = build_mod.DayModel(DATE)
+        model.details[detail["id"]] = detail
+        saved = os.environ.pop("ARVEXQ_PUBLISH_STABLE_COMMENTS", None)
+        try:
+            report = build_mod.attach_stable_comments(model, out_dir)
+        finally:
+            if saved is not None:
+                os.environ["ARVEXQ_PUBLISH_STABLE_COMMENTS"] = saved
+        self.assertEqual(report["horses"], 1)
+        self.assertEqual(detail["horses"][0]["stableComment"],
+                         {"text": "前走から良化してきた。状態は良く絶好調。",
+                          "source": "netkeiba"})
+        block = fp.evaluate_detail(detail, fp.build_aggregates([]))
+        steps = [r["step"] for r in _by_no(block)[1]["reasons"]]
+        self.assertIn("comment", steps)
