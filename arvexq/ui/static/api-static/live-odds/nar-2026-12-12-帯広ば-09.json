@@ -1,8 +1,21 @@
 {
- "ok": false,
+ "ok": true,
  "race_id": "nar-2026-12-12-帯広ば-09",
- "odds": [],
- "oddsStatus": "unavailable",
- "refreshFailed": true,
- "error": "official odds unavailable"
+ "odds": [
+  {
+   "horse_no": 2,
+   "win_odds": 1,
+   "place_odds_min": 1,
+   "place_odds_max": 1,
+   "popularity": 1,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  }
+ ],
+ "oddsSource": "NAR公式",
+ "oddsUpdatedAt": "2026-12-12T03:01:46.830Z",
+ "sourcePublishedAt": "2026-12-12T12:01:00+09:00",
+ "popularitySource": "NAR公式単勝オッズ順位",
+ "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=03&k_raceDate=2026%2F12%2F12&k_raceNo=9"
 }
