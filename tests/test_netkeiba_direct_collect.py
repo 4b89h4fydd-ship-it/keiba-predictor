@@ -1401,9 +1401,13 @@ class Run4FixTests(unittest.TestCase):
     def test_speed_past_summary(self):
         summary = nk.parse_speed_past_summary(SPEED_PAST_HTML)
         self.assertEqual(summary["1"],
-                         {"nk_best": 86, "nk_avg5": 81})
+                         {"nk_best": 86, "nk_avg5": 81,
+                          "nk_best_src": {"track": "東京", "surface": "芝",
+                                          "distance": 1400, "value": 86}})
         self.assertEqual(summary["2"],
-                         {"nk_best": 97, "nk_avg5": 85})
+                         {"nk_best": 97, "nk_avg5": 85,
+                          "nk_best_src": {"track": "中京", "surface": "芝",
+                                          "distance": 1400, "value": 97}})
 
     def test_pace_ai_script_positions_jra(self):
         # スクリプトの最初の3局面（チェックなし）が正。
