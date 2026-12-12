@@ -87,10 +87,10 @@ jobs:
           START=$(date +%s); i=0
           while [ "$(TZ=Asia/Tokyo date +%H%M)" -lt 2115 ]; do
             DATE=$(TZ=Asia/Tokyo date +%F)
-            node scripts/arvexq_live_odds_static.mjs --manifest-dir dist-live-relay \
+            timeout 240 node scripts/arvexq_live_odds_static.mjs --manifest-dir dist-live-relay \
               --out-dir arvexq/ui/static/api-static/live-odds --date "$DATE" >/dev/null 2>&1 || true
             rm -f /tmp/arvexq-odds-near-post
-            python scripts/arvexq_wide_odds.py --date "$DATE" --live-dir arvexq/ui/static/api-static/live-odds || true
+            timeout 120 python scripts/arvexq_wide_odds.py --date "$DATE" --live-dir arvexq/ui/static/api-static/live-odds || true
             python scripts/arvexq_odds_history.py --date "$DATE" --live-dir arvexq/ui/static/api-static/live-odds || true
             i=$((i+1))
             # every loop while a race is within 15 minutes of the off
@@ -105,8 +105,12 @@ jobs:
               git add arvexq/ui/static/api-static/live-odds rewrite/data/research/odds_history arvexq/ui/static/api-static/triple-umantan arvexq/ui/static/api-static/triple-carryover
               if ! git diff --cached --quiet; then
                 git commit -q -m "data: live odds + odds history $DATE"
+                # 2026-12-12: a failed rebase left the repo mid-rebase and
+                # every later push failed (odds stuck from 08:57): abort a
+                # failed rebase so the next try starts clean
                 for t in 1 2 3 4 5; do
-                  git -c rebase.autoStash=true pull -q --rebase origin main && git push -q origin HEAD:main && break
+                  if git -c rebase.autoStash=true pull -q --rebase origin main && git push -q origin HEAD:main; then break; fi
+                  git rebase --abort 2>/dev/null || true
                   sleep $((t*3))
                 done
                 gh workflow run arvexq-pages.yml --ref main || true
