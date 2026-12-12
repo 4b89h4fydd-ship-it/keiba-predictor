@@ -1,0 +1,66 @@
+name: arvexq-nar-official-collect
+
+# keiba.go.jp official NAR data download (no auth; programmatic
+# download is officially permitted for this endpoint only).
+# Fetches today's daily race file, converts the horselist into
+# rewrite/data/nar_official/<date>/horselist.json and stores it
+# in the private repo, where the pack lanes pick it up for the
+# attach_nar_official graft (display material only - nothing in
+# it may feed a forecast, a mark or a bet).
+#
+# The daily file is republished about every 2 minutes, but a
+# horse's body weight appears in it only after the venue
+# announces it on the morning of the race day (at 02:40 JST on
+# 2026-12-13 every weight was still empty, while records and
+# best times were already there).  The lane therefore re-fetches
+# through the day, and each run rewrites today's material from
+# the freshest file:
+#   06:41 JST - records / best times, before the morning builds
+#   10:41 JST - day-meeting weights (first races ~10:30-12:00)
+#   14:41 JST - night-meeting weights (first races ~14:30-17:30)
+#   18:41 JST - late cards (Kochi / Obihiro), before the
+#               evening pack builds
+# One download per run, hours apart - far inside the official
+# limit of one download per 2 minutes for daily files.  The
+# fetch step is fail-soft: on a day with no NAR racing, or when
+# the download fails, it writes nothing and this lane stays
+# green; the graft simply finds no (or stale) material.
+
+on:
+  schedule:
+    - cron: "41 21 * * *"   # 06:41 JST: records / best times
+    - cron: "41 1 * * *"    # 10:41 JST: day-meeting weights
+    - cron: "41 5 * * *"    # 14:41 JST: night-meeting weights
+    - cron: "41 9 * * *"    # 18:41 JST: late cards
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nar-official-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          paths: rewrite/data/nar_official
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
+      - name: Fetch today's official file and build the material
+        run: python scripts/arvexq_nar_official_fetch.py
+      - if: always()
+        uses: ./.github/actions/nk-private
+        with:
+          mode: push
+          paths: rewrite/data/nar_official
+          message: "data: nar official materials"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
