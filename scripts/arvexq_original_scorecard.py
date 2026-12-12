@@ -166,6 +166,14 @@ def score_race(rid: str, block: dict, detail: dict, seisen: dict | None, source:
         "favouriteWinPay": win_pay(fav),
         "marketHonmei": mk, "marketHonmeiWin": fin.get(mk) == 1 if mk else None,
         "marketHonmeiWinPay": win_pay(mk),
+        # 2026-12-12 印の成績 (owner: 印がちゃんとつけれてからの問題):
+        # how many of the actual top 3 the ◎○▲ cover, against the three
+        # lowest-odds runners as the yardstick.
+        "favouriteFinish": fin.get(fav) if fav else None,
+        "marksTop3": sum(1 for h in horses if h.get("mark") in ("◎", "○", "▲")
+                         and h.get("horseNumber") and fin.get(int(h["horseNumber"]), 99) <= 3),
+        "pop3Top3": (sum(1 for n in sorted(odds, key=odds.get)[:3] if fin.get(n, 99) <= 3)
+                     if len(odds) >= 3 else None),
     }
     # Half-and-half 勝率 (app racecard since 2026-12-10, owner order
     # "とりあえず半々で混ぜて"): P ∝ sqrt(p_original / win odds) over the
@@ -337,6 +345,32 @@ def _pct(x):
     return "-" if x is None else f"{x * 100:.1f}%"
 
 
+def marks_by_track(rows: list[dict]) -> list[str]:
+    """印の成績, per track: ◎ vs the final favourite, ◎○▲ vs the top-3 in odds."""
+    by: dict[str, list[dict]] = {}
+    for r in rows:
+        parts = r["raceId"].split("-")
+        by.setdefault(f"{'中央' if r['circuit'] == 'jra' else '地方'} {parts[4]}", []).append(r)
+    out = ["| | レース | ◎勝率 | 1番人気 勝率 | ◎3着内 | 1番人気 3着内 | ◎○▲が押さえた3着内（平均頭数） | 人気1-3位が押さえた3着内 | ◎が1番人気と同じ |",
+           "|---|---|---|---|---|---|---|---|---|"]
+    for key in sorted(by, key=lambda k: (-len(by[k]), k)):
+        rs = by[key]
+        n = len(rs)
+        fv = [r for r in rs if r.get("favouriteFinish") is not None]
+        p3 = [r for r in rs if r.get("pop3Top3") is not None]
+        mt = [r for r in rs if r.get("marksTop3") is not None]
+        rate = lambda xs, f: (sum(1 for r in xs if f(r)) / len(xs)) if xs else None
+        avg = lambda xs, k: f"{sum(r[k] for r in xs) / len(xs):.2f}" if xs else "-"
+        out.append(
+            f"| {key} | {n} | {_pct(rate(rs, lambda r: r['honmeiFinish'] == 1))} | "
+            f"{_pct(rate(fv, lambda r: r['favouriteFinish'] == 1))} | "
+            f"{_pct(rate(rs, lambda r: (r['honmeiFinish'] or 99) <= 3))} | "
+            f"{_pct(rate(fv, lambda r: r['favouriteFinish'] <= 3))} | "
+            f"{avg(mt, 'marksTop3')} | {avg(p3, 'pop3Top3')} | "
+            f"{_pct(rate(fv, lambda r: r['honmei'] == r['favourite']))} |")
+    return out
+
+
 def to_markdown(s: dict) -> str:
     lines = ["# オリジナル成績表", "",
              f"更新: {s['generatedAt']}　対象日: {s['dates'][0] if s['dates'] else '-'}〜{s['dates'][-1] if s['dates'] else '-'}",
@@ -429,7 +463,12 @@ def main() -> int:
                          encoding="utf-8")
     s = summarize(rows)
     (OUT / "summary.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
-    (OUT / "summary.md").write_text(to_markdown(s), encoding="utf-8")
+    lo = (today - timedelta(days=30)).isoformat()
+    md = to_markdown(s).replace(
+        "## 直近7日",
+        "## 印の成績（直近30日・競馬場別）\n\n◎は確定オッズの1番人気と、◎○▲は人気1〜3位と比べる。印が人気を超えていなければ、買い方以前の問題。\n\n"
+        + "\n".join(marks_by_track([r for r in rows if r["date"] > lo])) + "\n\n## 直近7日", 1)
+    (OUT / "summary.md").write_text(md, encoding="utf-8")
     return 0
 
 
