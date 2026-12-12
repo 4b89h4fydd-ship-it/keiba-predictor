@@ -32,7 +32,9 @@ every settled race dated BEFORE the target date (labels: the
 settled odds-free datasets rewrite/data/oddsfree_{nar,jra}/
 dataset.json), with a softmax temperature fitted on the latest
 dates of the training side only.  Scenario, bias and the ticket
-shape are the procedure's computed steps from arvexq_four_pillar.
+shape are the procedure's computed steps from arvexq_four_pillar;
+the scenario's pace points also enter the score (x0.25, owner
+2026-12-13) — the bias does not.
 
 Output: rewrite/data/original_researched/<date>.json in the same
 block shape the attach step (arvexq_researched_original) reads,
@@ -926,6 +928,48 @@ def material_gate(rid: str, field: list[int], pcts: dict) -> list[str]:
     return out
 
 
+#: Weight of the pace （展開） points in the score (owner 2026-12-13
+#: "加えよ").  Validated on the settled races of 2026-12-08..12
+#: (231 races, order metrics) and on 2026-12-12 alone (54 races,
+#: the exact current dealing rule): 0.25 left every yardstick
+#: within noise and tilted the 地方 ◎ win rate up, while >= 0.5
+#: cost winner coverage (-9pt on the exact mirror) and hurt 中央.
+PACE_WEIGHT = 0.25
+
+
+def pace_weight() -> float:
+    """PACE_WEIGHT, overridable per run with
+    ARVEXQ_ORIGINAL_PACE_WEIGHT (0 restores the pre-2026-12-13
+    behaviour: scenario computed for display only)."""
+    raw = os.environ.get("ARVEXQ_ORIGINAL_PACE_WEIGHT")
+    if not raw:
+        return PACE_WEIGHT
+    try:
+        return float(raw)
+    except ValueError:
+        return PACE_WEIGHT
+
+
+def _pace_points(base: dict) -> tuple[dict, dict]:
+    """({horse: pace points}, {horse: [pace reasons]}) from a
+    four-pillar evaluation block.  Only the pace step counts: the
+    bias steps stay display-only (the intraday bias refresh has
+    never fed the marks, by design), and the fine step's signals
+    (jockey form, rest, comments) are already regression features
+    here, which is why finePoints stays 0.0 in this model."""
+    pts, reasons = {}, {}
+    for h in (base or {}).get("horses") or []:
+        if not isinstance(h, dict) or not h.get("horseNumber"):
+            continue
+        rs = [r for r in h.get("reasons") or []
+              if isinstance(r, dict) and r.get("step") == "pace"]
+        if rs:
+            n = int(h["horseNumber"])
+            pts[n] = sum(float(r.get("points") or 0) for r in rs)
+            reasons[n] = rs
+    return pts, reasons
+
+
 def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                 own_race: dict | None = None) -> dict | None:
     field = sorted(int(h["horseNumber"]) for h in detail.get("horses") or []
@@ -943,11 +987,40 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
     missing = material_gate(rid, field, pcts)
     if missing:
         return {"_withheld": missing}
+    # scenario / bias: the procedure's computed steps (no odds).
+    # The evaluation runs BEFORE the marks are dealt because its
+    # pace points now enter the score (below); the bias stays
+    # display-only, as the intraday refresh lane treats it.
+    scenario, bias = {}, {}
+    pace_pts, pace_reasons = {}, {}
+    try:
+        tb = fp._today_bias(details, detail.get("track"), detail.get("surface"), rid)
+        base = fp.evaluate_detail(detail, agg, tb)
+        if base:
+            scenario, bias = base.get("scenario") or {}, base.get("bias") or {}
+            pace_pts, pace_reasons = _pace_points(base)
+    except Exception as exc:  # an overlay; never blocks the race
+        print("NK_ORIGINAL_SCENARIO_WARN", rid, repr(exc))
     if RANK:
         p = _soft(RANK["model"].predict(rank_features(rid, field, raws)), RANK["T"])
     blended = False
     if rid.startswith("nar-"):
         p, blended = blend_own(p, field, own_race)
+    # --- pace （展開）: the scenario's pace points enter the
+    # probability in log space, p' ∝ p * exp(W * pace / T) -- for
+    # the base model exactly "add W * pace to the score before its
+    # softmax".  Until now the scenario was computed after the
+    # marks were dealt and used for display only, so
+    # positionPoints was a constant 0.0 and a horse the procedure
+    # itself read as the lone front-runner of a slow pace (the
+    # 2026-12-12 高知12R winner) got no credit for it.
+    w_pace = pace_weight()
+    pos_pts = {n: w_pace * pace_pts.get(n, 0.0) for n in field}
+    pace_applied = bool(w_pace and any(pos_pts.values()))
+    if pace_applied:
+        adj = np.exp(np.array([pos_pts[n] for n in field]) / fitted["T"])
+        p = p * adj
+        p = p / p.sum()
     order = sorted(range(len(field)), key=lambda i: (-p[i], field[i]))
     rank = {field[i]: r + 1 for r, i in enumerate(order)}
     # 印の数をレースに合わせる (owner 2026-12-12 "各レースに合った印を" ->
@@ -965,27 +1038,24 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
     marks_by_rank = {r: (("◎", "○", "▲")[r - 1] if r <= 3 else "△") for r in range(1, n_marks + 1)}
     horses_out = []
     for i, n in enumerate(field):
+        reasons = _reasons(n, pcts, raws, contrib, len(field))
+        if pace_applied:
+            for r in pace_reasons.get(n, []):
+                reasons.append({"step": "pace",
+                                "points": round(w_pace * float(r.get("points") or 0), 2),
+                                "label": r.get("label")})
         horses_out.append({
             "horseNumber": n,
             "abilityScore": round(float(s[i]), 3),
             "abilityRank": rank[n],
-            "positionPoints": 0.0,
+            "positionPoints": round(pos_pts[n], 2),
             "finePoints": 0.0,
-            "score": round(float(s[i]), 3),
+            "score": round(float(s[i]) + pos_pts[n], 3),
             "probability": round(float(p[i]), 4),
             "mark": marks_by_rank.get(rank[n], ""),
-            "reasons": _reasons(n, pcts, raws, contrib, len(field)),
+            "reasons": reasons,
         })
     ranked = sorted(horses_out, key=lambda h: h["abilityRank"])
-    # scenario / bias: the procedure's computed steps (no odds)
-    scenario, bias = {}, {}
-    try:
-        tb = fp._today_bias(details, detail.get("track"), detail.get("surface"), rid)
-        base = fp.evaluate_detail(detail, agg, tb)
-        if base:
-            scenario, bias = base.get("scenario") or {}, base.get("bias") or {}
-    except Exception as exc:  # display-only context; never blocks
-        print("NK_ORIGINAL_SCENARIO_WARN", rid, repr(exc))
     covered = sum(1 for n in field if str(n) in horses or n in horses)
     return {
         "version": "original-v2",
@@ -997,7 +1067,9 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         "probabilityMethod": (f"logistic regression over within-race percentiles of the "
                               f"race materials, softmax T={fitted['T']:.2f}; no odds"
                               + (f"; blended with the own-data model (official results, "
-                                 f"LightGBM) A={BLEND_A} B={BLEND_B}" if blended else "")),
+                                 f"LightGBM) A={BLEND_A} B={BLEND_B}" if blended else "")
+                              + (f"; pace position points x{w_pace:g} in the score"
+                                 if pace_applied else "")),
         "ownDataBlend": blended,
         "aggregateThrough": fitted["through"],
         "trainRaces": fitted["races"],
