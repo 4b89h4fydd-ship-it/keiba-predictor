@@ -83,7 +83,19 @@ jobs:
           fi
           if [ ! -f "arvexq/ui/static/api-static/day/$D.json" ]; then RUN=no; echo "no day pack for $D yet"; fi
           if [ -f "rewrite/data/original_researched/$D.json" ] && [ "${{ inputs.force }}" != "true" ]; then
-            RUN=no; echo "original for $D already generated"
+            # Existence is not enough: the 2026-12-13 03:05 run wrote
+            # the file with every JRA race withheld (the keibabook
+            # tables had not been collected yet) and this gate then
+            # blocked the whole day.  Only a complete file - every
+            # race the generator attempts actually generated, none
+            # withheld, none missing - counts as done; a partial
+            # file regenerates so the missing part can fill in once
+            # its materials arrive.
+            if python3 scripts/arvexq_original_completeness.py --date "$D" --check; then
+              RUN=no; echo "original for $D already generated (complete)"
+            else
+              echo "original for $D is partial (withheld or missing races); regenerating"
+            fi
           fi
           # The time index is the model's strongest material. If the
           # night's collection left it thin, wait for a later run
