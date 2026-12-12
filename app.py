@@ -5131,24 +5131,43 @@ def _merge_trainer_rows(rows:list[dict],pc_rows:list[dict])->list[dict]:
 
     The smartphone layout served to the fast paths has no trainer column at
     all, so JRA cards built from it never carry a trainer. Only empty fields
-    are filled, keyed by horse number; every other field is left exactly as
-    the original path produced it.
+    are filled; every other field is left exactly as the original path
+    produced it.
+
+    2026-12-12: keyed by HORSE NAME, not horse number. The name and the
+    trainer sit in the same PC-layout row, so they always belong together,
+    while the row's horse number was read wrongly: on 12/12 only 117 of
+    481 中央 runners showed their own trainer (the rest showed another
+    runner's). A PC row whose number disagrees with the card is ignored
+    for the number and counted.
     """
-    by_no={}
+    def _key(name):
+        return re.sub(r"[\s　]","",unicodedata.normalize("NFKC",str(name or "")))
+    by_name={};by_no={}
     for pc in pc_rows or []:
-        no=int(pc.get("horseNumber") or 0)
         trainer=str(pc.get("trainer") or "").strip()
-        if no>0 and trainer:
-            by_no[no]={"trainer":trainer,
-                       "affiliation":str(pc.get("affiliation") or "").strip()}
-    if not by_no:return rows
+        if not trainer:continue
+        extra={"trainer":trainer,"affiliation":str(pc.get("affiliation") or "").strip(),
+               "no":int(pc.get("horseNumber") or 0)}
+        k=_key(pc.get("name"))
+        if k:by_name[k]=extra
+        elif extra["no"]>0:by_no[extra["no"]]=extra
+    if not by_name and not by_no:return rows
+    shifted=0
     for row in rows or []:
-        extra=by_no.get(int(row.get("horseNumber") or 0))
+        k=_key(row.get("name"))
+        extra=by_name.get(k) if k else None
+        if extra is None and not k:
+            extra=by_no.get(int(row.get("horseNumber") or 0))
         if not extra:continue
+        if extra["no"] and int(row.get("horseNumber") or 0) and extra["no"]!=int(row.get("horseNumber") or 0):
+            shifted+=1
         if not str(row.get("trainer") or "").strip():
             row["trainer"]=extra["trainer"]
         if extra["affiliation"] and not str(row.get("affiliation") or "").strip():
             row["affiliation"]=extra["affiliation"]
+    if shifted:
+        print("JRA PC trainer rows: horse number differed from the card for",shifted,"runners (matched by name)")
     return rows
 
 
@@ -5203,9 +5222,17 @@ def _merge_card_rows_preserve(base:dict, fresh_rows:list[dict])->dict:
                 continue
             if v not in (None,"",[],{}):z[k]=v
         # preserve rich local data
+        same_horse=bool(old) and str(old.get("name") or "")==str(fresh.get("name") or "")
         for k in ("recentRaces","allPastRuns","precomputedMetrics","integratedEvaluation",
                   "jockeyStats","trainerStats","jockeyProfile","trainerProfile","prizeMoneyAtRace",
                   "pedigree","representativeRun","trainer","affiliation"):
+            if k in ("trainer","affiliation"):
+                # 2026-12-12: an old trainer used to win over a fresh one,
+                # so a wrong value stuck forever. Keep the old one only for
+                # the same horse and only when the fresh card has none.
+                if same_horse and fresh.get(k) in (None,"",[],{}) and old.get(k) not in (None,"",[],{}):
+                    z[k]=old.get(k)
+                continue
             if old.get(k) not in (None,"",[],{}):z[k]=old.get(k)
         z.setdefault("recentRaces",[])
         z.setdefault("jockeyStats",{})

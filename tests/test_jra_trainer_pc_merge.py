@@ -63,6 +63,31 @@ class TrainerPcMergeTest(unittest.TestCase):
         self.assertEqual(by_no[1]["jockey"], "騎手甲")
         self.assertEqual(by_no[3]["name"], "ホースサン")
 
+    def test_wrong_pc_horse_numbers_do_not_move_trainers(self):
+        # 2026-12-12: PC rows carried the wrong horse numbers, so trainers
+        # landed on other runners. Name and trainer share one row, so the
+        # merge goes by name.
+        pc_rows = [
+            {"horseNumber": 2, "name": "ホースイチ", "trainer": "美浦 尾関", "affiliation": "美浦"},
+            {"horseNumber": 1, "name": "ホースニ", "trainer": "美浦 小笠", "affiliation": "美浦"},
+        ]
+        card_rows = [
+            {"horseNumber": 1, "name": "ホースイチ", "trainer": "", "affiliation": ""},
+            {"horseNumber": 2, "name": "ホースニ", "trainer": "", "affiliation": ""},
+        ]
+        by_no = {r["horseNumber"]: r for r in app._merge_trainer_rows(card_rows, pc_rows)}
+        self.assertEqual(by_no[1]["trainer"], "美浦 尾関")
+        self.assertEqual(by_no[2]["trainer"], "美浦 小笠")
+
+    def test_preserve_keeps_old_trainer_only_for_same_horse_and_empty_fresh(self):
+        base = {"horses": [{"horseNumber": 1, "name": "ホースイチ", "trainer": "美浦 間違い"},
+                           {"horseNumber": 2, "name": "ホースニ", "trainer": "美浦 小笠"}]}
+        fresh = [{"horseNumber": 1, "name": "ホースイチ", "trainer": "美浦 尾関"},
+                 {"horseNumber": 2, "name": "ホースニ", "trainer": ""}]
+        out = {h["horseNumber"]: h for h in app._merge_card_rows_preserve(base, fresh)["horses"]}
+        self.assertEqual(out[1]["trainer"], "美浦 尾関")   # fresh wins
+        self.assertEqual(out[2]["trainer"], "美浦 小笠")   # same horse, fresh empty
+
 
 if __name__ == "__main__":
     unittest.main()
