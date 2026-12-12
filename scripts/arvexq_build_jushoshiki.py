@@ -628,8 +628,11 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
                 if blended_any and own_probs.get(n):
                     mk = own_marks.get(n) or "無印"
                     odds_txt = f"・単勝{c['winOdds']}倍" if c.get("winOdds") else ""
-                    reason = (f"{n}番{c.get('name') or ''}。印{mk}（オリジナル勝率{_pct(own_probs[n])}"
-                              f"{odds_txt}）、オッズと合わせた推定{_pct(p)}でこのレースの{rank[n]}番手。")
+                    # owner 2026-12-12: show the mixed estimate, not the
+                    # original's own %
+                    odds_txt = f"単勝{c['winOdds']}倍、" if c.get("winOdds") else ""
+                    reason = (f"{n}番{c.get('name') or ''}。印{mk}・{odds_txt}"
+                              f"オッズと合わせた勝率{_pct(p)}でこのレースの{rank[n]}番手。")
                 if not reason:
                     reason = selected_reasons.get(n)
                 if not reason:
