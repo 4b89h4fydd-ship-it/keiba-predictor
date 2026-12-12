@@ -98,6 +98,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -197,6 +198,30 @@ def _load_pack(packs_dir: Path, race_id: str) -> dict:
     return detail
 
 
+def _fallback_diagnosis(race_id: str, win_odds: dict, scratched: set) -> list:
+    date = race_id[4:14]
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        "rewrite", "data", "original_researched", f"{date}.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            block = (json.load(f).get("races") or {}).get(race_id) or {}
+        rows = [{"horseNumber": h["horseNumber"], "winProbability": h["probability"]}
+                for h in block.get("horses") or []
+                if isinstance(h, dict) and isinstance(h.get("probability"), (int, float))]
+        if len(rows) >= 2:
+            print(f"arvexq_build_jushoshiki: {race_id}: no unified forecast; using the original engine")
+            return rows
+    except (OSError, ValueError):
+        pass
+    live = {n: o for n, o in win_odds.items() if n not in scratched}
+    if len(live) >= 2:
+        inv = {n: 1.0 / o for n, o in live.items()}
+        tot = sum(inv.values())
+        print(f"arvexq_build_jushoshiki: {race_id}: no unified forecast; using the win odds")
+        return [{"horseNumber": n, "winProbability": v / tot} for n, v in inv.items()]
+    return []
+
+
 def _marks_by_name(detail: dict, race_id: str, names: dict[int, str]) -> dict[str, str]:
     """Forecast marks keyed by horse name, from the pack's
     predictionMarks joined through the pack's own name table.
@@ -277,8 +302,14 @@ def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict,
     detail = _overlay_live_odds(race_id, detail, win_odds, scratched)
 
     forecast = detail.get("unifiedForecast") or {}
+    diagnosis = forecast.get("diagnosis") or []
+    if not diagnosis:
+        # 2026-12-12 (WIN5 not built: jra-2026-12-12-中山-11 had no
+        # unified forecast): fall back to the original engine's
+        # probabilities, then to the pack's win odds
+        diagnosis = _fallback_diagnosis(race_id, win_odds, scratched)
     horses = []
-    for diag in forecast.get("diagnosis") or []:
+    for diag in diagnosis:
         if not isinstance(diag, dict):
             continue
         try:
