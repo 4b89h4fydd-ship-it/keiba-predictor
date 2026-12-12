@@ -1,0 +1,820 @@
+{
+"date": "2026-11-29",
+"source": "高知けいば公式 レース後コメント（本文は非公開側に保存）",
+"races": {
+"nar-2026-11-29-高知-01": {
+"1": {
+"name": "リケアジルバ",
+"jockey": "加藤",
+"tags": [
+"start",
+"temperament"
+],
+"trouble": true
+},
+"3": {
+"name": "ルミナスクローム",
+"jockey": "岡",
+"tags": [
+"pace"
+],
+"trouble": true
+},
+"4": {
+"name": "レオピース",
+"jockey": "城野",
+"tags": [],
+"trouble": false
+},
+"5": {
+"name": "トサノミラクル",
+"jockey": "多田羅",
+"tags": [],
+"trouble": false
+},
+"6": {
+"name": "シンメドリーム",
+"jockey": "永森",
+"tags": [],
+"trouble": false
+}
+},
+"nar-2026-11-29-高知-02": {
+"1": {
+"name": "インザマネー",
+"jockey": "岡",
+"tags": [],
+"trouble": false
+},
+"2": {
+"name": "キーソング",
+"jockey": "阿部",
+"tags": [
+"temperament"
+],
+"trouble": false
+},
+"3": {
+"name": "グリンレッド",
+"jockey": "西森",
+"tags": [],
+"trouble": false
+},
+"4": {
+"name": "エナジールミエール",
+"jockey": "濱",
+"tags": [],
+"trouble": false
+},
+"5": {
+"name": "ホーリーオリーブ",
+"jockey": "城野",
+"tags": [],
+"trouble": false
+},
+"6": {
+"name": "リワードシャルワン",
+"jockey": "永森",
+"tags": [],
+"trouble": false
+},
+"7": {
+"name": "ステイヘント",
+"jockey": "大澤",
+"tags": [
+"pace"
+],
+"trouble": true
+},
+"8": {
+"name": "コスモデュアリズム",
+"jockey": "郷間",
+"tags": [],
+"trouble": false
+},
+"9": {
+"name": "メイジョウプラチナ",
+"jockey": "加藤",
+"tags": [
+"going"
+],
+"trouble": false
+},
+"10": {
+"name": "エガオノレシピ",
+"jockey": "木村",
+"tags": [],
+"trouble": false
+},
+"11": {
+"name": "デスティネーション",
+"jockey": "上田",
+"tags": [
+"temperament",
+"going"
+],
+"trouble": false
+},
+"12": {
+"name": "カンタベリートップ",
+"jockey": "山崎",
+"tags": [],
+"trouble": false
+}
+},
+"nar-2026-11-29-高知-03": {
+"1": {
+"name": "グッドフェイス",
+"jockey": "塚本",
+"tags": [],
+"trouble": false
+},
+"2": {
+"name": "ハイクライテリア",
+"jockey": "岡",
+"tags": [],
+"trouble": false
+},
+"3": {
+"name": "トーアグッドラック",
+"jockey": "近藤",
+"tags": [],
+"trouble": false
+},
+"4": {
+"name": "ザビッグマン",
+"jockey": "大澤",
+"tags": [],
+"trouble": false
+},
+"5": {
+"name": "スタークルージング",
+"jockey": "宮川",
+"tags": [],
+"trouble": false
+},
+"6": {
+"name": "スノークルーズ",
+"jockey": "畑中",
+"tags": [],
+"trouble": false
+},
+"7": {
+"name": "トゥルーナイト",
+"jockey": "加藤",
+"tags": [],
+"trouble": false
+},
+"8": {
+"name": "アークオブライフ",
+"jockey": "西森",
+"tags": [],
+"trouble": false
+},
+"9": {
+"name": "クールジャーマン",
+"jockey": "岡村",
+"tags": [
+"start"
+],
+"trouble": true
+},
+"10": {
+"name": "マカオンドール",
+"jockey": "永森",
+"tags": [],
+"trouble": false
+},
+"11": {
+"name": "ナムラルッコラ",
+"jockey": "濱",
+"tags": [
+"temperament",
+"going"
+],
+"trouble": false
+},
+"12": {
+"name": "ハンドレインジ",
+"jockey": "多田羅",
+"tags": [],
+"trouble": false
+}
+},
+"nar-2026-11-29-高知-04": {
+"1": {
+"name": "エルゲルージ",
+"jockey": "宮川",
+"tags": [],
+"trouble": false
+},
+"2": {
+"name": "サプライズビュー",
+"jockey": "加藤",
+"tags": [
+"distance"
+],
+"trouble": false
+},
+"3": {
+"name": "オケイン",
+"jockey": "木村",
+"tags": [],
+"trouble": false
+},
+"4": {
+"name": "アットワンス",
+"jockey": "永森",
+"tags": [],
+"trouble": false
+},
+"5": {
+"name": "グランパリッシュ",
+"jockey": "上田",
+"tags": [
+"pace"
+],
+"trouble": true
+},
+"6": {
+"name": "グリントリッター",
+"jockey": "岡村",
+"tags": [
+"start"
+],
+"trouble": true
+},
+"7": {
+"name": "マロカオブジャガー",
+"jockey": "大澤",
+"tags": [],
+"trouble": false
+},
+"8": {
+"name": "コールイングミー",
+"jockey": "阿部",
+"tags": [
+"condition"
+],
+"trouble": false
+},
+"9": {
+"name": "グッドヴァイブス",
+"jockey": "郷間",
+"tags": [],
+"trouble": false
+},
+"10": {
+"name": "フリントロック",
+"jockey": "城野",
+"tags": [],
+"trouble": false
+}
+},
+"nar-2026-11-29-高知-05": {
+"1": {
+"name": "エレガントウインク",
+"jockey": "上田",
+"tags": [],
+"trouble": false
+},
+"2": {
+"name": "ターニーノーブル",
+"jockey": "城野",
+"tags": [],
+"trouble": false
+},
+"3": {
+"name": "サンマルパトロール",
+"jockey": "加藤",
+"tags": [
+"distance"
+],
+"trouble": false
+},
+"4": {
+"name": "カノンウッドテール",
+"jockey": "木村",
+"tags": [],
+"trouble": false
+},
+"5": {
+"name": "セージグリーン",
+"jockey": "多田羅",
+"tags": [
+"pace"
+],
+"trouble": true
+},
+"6": {
+"name": "クレド",
+"jockey": "永森",
+"tags": [],
+"trouble": false
+},
+"8": {
+"name": "ビッグショータイム",
+"jockey": "郷間",
+"tags": [],
+"trouble": false
+},
+"9": {
+"name": "ダノンペドロ",
+"jockey": "大澤",
+"tags": [],
+"trouble": false
+},
+"10": {
+"name": "チャンピオンリボン",
+"jockey": "阿部",
+"tags": [
+"pace"
+],
+"trouble": true
+},
+"11": {
+"name": "ララハカランダ",
+"jockey": "岡",
+"tags": [
+"start"
+],
+"trouble": true
+}
+},
+"nar-2026-11-29-高知-06": {
+"1": {
+"name": "メルヘンライズ",
+"jockey": "上田",
+"tags": [],
+"trouble": false
+},
+"2": {
+"name": "キーチデッドミラー",
+"jockey": "宮川",
+"tags": [],
+"trouble": false
+},
+"3": {
+"name": "ラージフィールド",
+"jockey": "石本",
+"tags": [
+"distance"
+],
+"trouble": false
+},
+"4": {
+"name": "ショウナンラジョア",
+"jockey": "畑中",
+"tags": [],
+"trouble": false
+},
+"5": {
+"name": "スマラグドス",
+"jockey": "城野",
+"tags": [],
+"trouble": false
+},
+"6": {
+"name": "クワッドマリニン",
+"jockey": "郷間",
+"tags": [
+"pace"
+],
+"trouble": true
+},
+"7": {
+"name": "コムルヴァン",
+"jockey": "多田羅",
+"tags": [],
+"trouble": false
+},
+"8": {
+"name": "ダノンブロッサム",
+"jockey": "山崎",
+"tags": [
+"pace"
+],
+"trouble": true
+},
+"9": {
+"name": "ロードステイタス",
+"jockey": "永森",
+"tags": [
+"distance"
+],
+"trouble": false
+},
+"10": {
+"name": "サミアド",
+"jockey": "近藤",
+"tags": [],
+"trouble": false
+}
+},
+"nar-2026-11-29-高知-07": {
+"1": {
+"name": "ロイヤルタイム",
+"jockey": "岡",
+"tags": [
+"start",
+"distance"
+],
+"trouble": true
+},
+"2": {
+"name": "アルメールヴェント",
+"jockey": "木村",
+"tags": [],
+"trouble": false
+},
+"3": {
+"name": "ヒデノブルースカイ",
+"jockey": "郷間",
+"tags": [
+"distance"
+],
+"trouble": false
+},
+"4": {
+"name": "アウゲンブリック",
+"jockey": "大澤",
+"tags": [
+"distance"
+],
+"trouble": false
+},
+"5": {
+"name": "ドンカルロ",
+"jockey": "加藤",
+"tags": [
+"distance"
+],
+"trouble": false
+},
+"6": {
+"name": "ブラウナイル",
+"jockey": "塚本",
+"tags": [],
+"trouble": false
+},
+"7": {
+"name": "ノアアジレ",
+"jockey": "畑中",
+"tags": [],
+"trouble": false
+},
+"8": {
+"name": "ダルムシュタット",
+"jockey": "城野",
+"tags": [],
+"trouble": false
+},
+"9": {
+"name": "ケーニッヒブルート",
+"jockey": "西森",
+"tags": [
+"distance",
+"going"
+],
+"trouble": false
+}
+},
+"nar-2026-11-29-高知-08": {
+"1": {
+"name": "アイムスティルミー",
+"jockey": "畑中",
+"tags": [],
+"trouble": false
+},
+"2": {
+"name": "ツマヤ",
+"jockey": "近藤",
+"tags": [],
+"trouble": false
+},
+"3": {
+"name": "ミナトノソウタ",
+"jockey": "上田",
+"tags": [],
+"trouble": false
+},
+"4": {
+"name": "クルマトラサン",
+"jockey": "宮川",
+"tags": [
+"keen",
+"distance"
+],
+"trouble": false
+},
+"5": {
+"name": "アソス",
+"jockey": "濱",
+"tags": [],
+"trouble": false
+},
+"6": {
+"name": "マイネルトレマーズ",
+"jockey": "岡村",
+"tags": [],
+"trouble": false
+},
+"7": {
+"name": "フジルバーブ",
+"jockey": "山崎",
+"tags": [],
+"trouble": false
+},
+"8": {
+"name": "ロードオルデン",
+"jockey": "永森",
+"tags": [
+"keen"
+],
+"trouble": false
+}
+},
+"nar-2026-11-29-高知-09": {
+"1": {
+"name": "ワキノクイーン",
+"jockey": "郷間",
+"tags": [
+"pace"
+],
+"trouble": true
+},
+"2": {
+"name": "テンドウ",
+"jockey": "近藤",
+"tags": [],
+"trouble": false
+},
+"3": {
+"name": "バシリス",
+"jockey": "加藤",
+"tags": [
+"start"
+],
+"trouble": true
+},
+"4": {
+"name": "ストームバンガード",
+"jockey": "岡",
+"tags": [
+"condition"
+],
+"trouble": false
+},
+"5": {
+"name": "ワンダフルトゥデイ",
+"jockey": "多田羅",
+"tags": [
+"pace"
+],
+"trouble": true
+},
+"6": {
+"name": "ゼンノソブリン",
+"jockey": "岡村",
+"tags": [],
+"trouble": false
+},
+"7": {
+"name": "イルヴェント",
+"jockey": "永森",
+"tags": [
+"going"
+],
+"trouble": false
+},
+"8": {
+"name": "コールブランド",
+"jockey": "木村",
+"tags": [],
+"trouble": false
+},
+"9": {
+"name": "ノイヤー",
+"jockey": "上田",
+"tags": [],
+"trouble": false
+},
+"10": {
+"name": "ペプチドヒナタ",
+"jockey": "塚本",
+"tags": [],
+"trouble": false
+},
+"11": {
+"name": "モーニングヘイズ",
+"jockey": "多田羅",
+"tags": [],
+"trouble": false
+}
+},
+"nar-2026-11-29-高知-10": {
+"1": {
+"name": "ジーティーハッピー",
+"jockey": "岡",
+"tags": [],
+"trouble": false
+},
+"2": {
+"name": "ドンアチェカ",
+"jockey": "多田羅",
+"tags": [],
+"trouble": false
+},
+"3": {
+"name": "ルクスチェリー",
+"jockey": "近藤",
+"tags": [
+"blocked"
+],
+"trouble": true
+},
+"5": {
+"name": "メイショウハマギク",
+"jockey": "加藤",
+"tags": [],
+"trouble": false
+},
+"6": {
+"name": "ワンリオン",
+"jockey": "西森",
+"tags": [
+"distance"
+],
+"trouble": false
+},
+"7": {
+"name": "スティーロポリス",
+"jockey": "木村",
+"tags": [],
+"trouble": false
+},
+"8": {
+"name": "アリアルブラック",
+"jockey": "阿部",
+"tags": [
+"distance"
+],
+"trouble": false
+}
+},
+"nar-2026-11-29-高知-11": {
+"1": {
+"name": "ジョウショーパワー",
+"jockey": "山崎",
+"tags": [],
+"trouble": false
+},
+"2": {
+"name": "ラインメッセージ",
+"jockey": "濱",
+"tags": [],
+"trouble": false
+},
+"3": {
+"name": "ブーバー",
+"jockey": "郷間",
+"tags": [
+"distance"
+],
+"trouble": false
+},
+"4": {
+"name": "スマイルガーデン",
+"jockey": "城野",
+"tags": [],
+"trouble": false
+},
+"5": {
+"name": "ポッドコンティ",
+"jockey": "宮川",
+"tags": [
+"distance"
+],
+"trouble": false
+},
+"6": {
+"name": "ジェンマ",
+"jockey": "畑中",
+"tags": [],
+"trouble": false
+},
+"7": {
+"name": "パーティーメロディ",
+"jockey": "加藤",
+"tags": [],
+"trouble": false
+},
+"8": {
+"name": "スティーヴバローズ",
+"jockey": "上田",
+"tags": [],
+"trouble": false
+},
+"9": {
+"name": "ケイアイシェルビー",
+"jockey": "岡村",
+"tags": [
+"start"
+],
+"trouble": true
+},
+"10": {
+"name": "ジーティーオウジャ",
+"jockey": "岡",
+"tags": [],
+"trouble": false
+},
+"11": {
+"name": "クロニクル",
+"jockey": "多田羅",
+"tags": [],
+"trouble": false
+},
+"12": {
+"name": "ジャガーノート",
+"jockey": "近藤",
+"tags": [
+"distance"
+],
+"trouble": false
+}
+},
+"nar-2026-11-29-高知-12": {
+"1": {
+"name": "チークタイム",
+"jockey": "城野",
+"tags": [
+"distance"
+],
+"trouble": false
+},
+"2": {
+"name": "ノアプレスリー",
+"jockey": "郷間",
+"tags": [],
+"trouble": false
+},
+"3": {
+"name": "マツリダショパン",
+"jockey": "畑中",
+"tags": [],
+"trouble": false
+},
+"4": {
+"name": "ブランカアンヘル",
+"jockey": "多田羅",
+"tags": [],
+"trouble": false
+},
+"5": {
+"name": "アルデココ",
+"jockey": "阿部",
+"tags": [],
+"trouble": false
+},
+"6": {
+"name": "カズラポニアン",
+"jockey": "山崎",
+"tags": [],
+"trouble": false
+},
+"7": {
+"name": "ダノンルミエール",
+"jockey": "上田",
+"tags": [],
+"trouble": false
+},
+"8": {
+"name": "ヴィクトリーナイト",
+"jockey": "近藤",
+"tags": [],
+"trouble": false
+},
+"9": {
+"name": "ルナヴェローチェ",
+"jockey": "岡",
+"tags": [],
+"trouble": false
+},
+"10": {
+"name": "マイネルサンテ",
+"jockey": "濱",
+"tags": [
+"wide"
+],
+"trouble": true
+},
+"11": {
+"name": "サノノビスケッツ",
+"jockey": "木村",
+"tags": [],
+"trouble": false
+}
+}
+}
+}
