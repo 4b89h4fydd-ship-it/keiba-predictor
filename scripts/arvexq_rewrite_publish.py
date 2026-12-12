@@ -444,6 +444,34 @@ def _oddsfree_coverage_text(coverage) -> str:
     return ", ".join(f"{k}={coverage[k]}" for k in sorted(coverage))
 
 
+def _nar_marks_by_morning_odds(forecast, win_odds: dict, old: dict):
+    """2026-12-13 (owner: 本番の性能をあげる; goal: ◎ in the top 3 and
+    the rest of the top 3 inside the marks).  On 428 NAR races
+    (2026-11-29..12-12) the issued ◎ beat the morning favourite
+    (◎ top-3 74.1% vs 70.8%) but ○▲△☆ covered the top 3 worse than
+    the morning odds order: all-top-3-inside-the-marks 36.2% -> 40.4%
+    with ◎ kept and ○▲△☆ = the four shortest prices at publish time.
+    NAR only (JRA marks were already better than the odds order).
+    Off with ARVEXQ_NAR_MARKS_BY_ODDS=off.  Probabilities and every
+    other field are unchanged; only the mark symbols move."""
+    import dataclasses
+    if os.environ.get("ARVEXQ_NAR_MARKS_BY_ODDS", "on") == "off":
+        return forecast
+    if str(old.get("circuit") or old.get("id", "")[:3]) != "nar":
+        return forecast
+    runners = list(forecast.runners)
+    honmei = next((r.number for r in runners if r.mark == "◎"), None)
+    field = {r.number for r in runners}
+    priced = {n: float(o) for n, o in (win_odds or {}).items()
+              if n in field and o and float(o) > 1}
+    if honmei is None or len(priced) < 5:
+        return forecast
+    rest = [n for n in sorted(priced, key=lambda n: (priced[n], n)) if n != honmei][:4]
+    new = {honmei: "◎", **{n: m for n, m in zip(rest, ("○", "▲", "△", "☆"))}}
+    return dataclasses.replace(forecast, runners=tuple(
+        dataclasses.replace(r, mark=new.get(r.number, "")) for r in runners))
+
+
 def _oddsfree_record_hash(circuit: str, record) -> str | None:
     """Hash of one race's day record, as the lane consumes it.
 
@@ -3198,6 +3226,7 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
     # win odds: carried into the ticket plan as display-only place
     # EV ranges. Runners without an observed range simply have no
     # place estimate; nothing is derived from their win odds.
+    forecast = _nar_marks_by_morning_odds(forecast, win_odds, old)
     place_odds = {}
     for r in race.runners:
         if r.place_odds_low.present and r.place_odds_high.present:
