@@ -579,6 +579,31 @@ def _bf_matrix(rec: dict):
     return np.array(X, dtype=float), field
 
 
+_MATS_CACHE: dict = {}
+
+
+def _bf_or_materials(rec: dict):
+    """2026-12-12: the backfill keeps only part of the materials
+    (父のコース成績・兄弟・調教評価・新聞の◎の数・前走の指数・指数の伸び・
+    厩舎コメント were all 0%, 近5走平均 43% vs 91%). Where the full
+    materials file of that day still has the race with every runner,
+    build the row from it exactly as the live prediction does; else
+    fall back to the backfill signals."""
+    rid = str(rec.get("race_id") or "")
+    date = str(rec.get("date") or rid[4:14])
+    if date not in _MATS_CACHE:
+        try:
+            _MATS_CACHE[date] = load_materials(date)
+        except Exception:
+            _MATS_CACHE[date] = {}
+    mr = _MATS_CACHE[date].get(rid)
+    field = [int(x) for x in rec.get("field") or []]
+    if mr and field and all(str(n) in mr["horses"] or n in mr["horses"] for n in field):
+        X, _, _ = race_matrix(with_prev(rid, mr["horses"]), field, _race_distance(rid, mr))
+        return X, field
+    return _bf_matrix(rec)
+
+
 def _backfill_races() -> list:
     """[(date, X, y)] for every saved backfill race with a winner."""
     global _BF_CACHE
@@ -591,7 +616,7 @@ def _backfill_races() -> list:
                     if not isinstance(rec, dict) or rec.get("winner") is None:
                         continue
                     try:
-                        X, field = _bf_matrix(rec)
+                        X, field = _bf_or_materials(rec)
                     except Exception:
                         continue
                     w = int(rec["winner"])

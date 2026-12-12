@@ -1123,6 +1123,9 @@ def discover_view_url(html: str, *keywords: str):
 _NEWSPAPER_FIXED_COLUMNS = (
     "馬番", "馬名", "枠", "性齢", "斤量", "騎手", "調教師", "厩舎",
     "人気", "オッズ", "馬体重",
+    # 2026-12-12: 特別戦の新聞表は追い切りの欄を同じ表に持つ。これらを
+    # 予想家の列と誤って印を数えていた（「日付: ○」など）。
+    "コース", "乗り役", "位置", "日付", "脚色", "評価", "馬場",
 )
 
 
@@ -1171,7 +1174,15 @@ def parse_newspaper(html: str) -> dict | None:
         if not h or any(h.startswith(f) or f in h
                         for f in _NEWSPAPER_FIXED_COLUMNS):
             continue
-        tipster_cols[i] = h
+        # 2026-12-12: 同じ見出し（例「本紙」が2列）を1人として扱い、
+        # 2人分の印が1列に重なって ◎ が2頭に付いていた。2列目以降は
+        # 番号を付けて別の予想家として残す。
+        name = h
+        k = 2
+        while name in tipster_cols.values():
+            name = f"{h}{k}"
+            k += 1
+        tipster_cols[i] = name
     horses: dict = {}
     for cells in rows[header_at + 1:]:
         texts = [clean_text(c.get_text(" ", strip=True))
@@ -4385,8 +4396,22 @@ class DayCollector:
             raise CollectError("AplFreqSum API response has no data object")
         root = data.get(key)
         if not isinstance(root, dict):
-            raise CollectError(
-                f"AplFreqSum API has no race data for {race_id}")
+            # 2026-12-12: 毎日3〜5の通常レース（チャンピオンズC・中日新聞杯・
+            # 2勝クラス等）がこの形で落ちていた。キーの書式違い（接頭辞なし・
+            # 別名）に備えて race_id を含むキー、または freq_horse を持つ
+            # 唯一の値を探す。見つからなければ従来どおり失敗。
+            cands = [v for k, v in data.items()
+                     if isinstance(v, dict) and str(race_id) in str(k)]
+            if not cands:
+                cands = [v for v in data.values()
+                         if isinstance(v, dict) and "freq_horse" in v]
+            if len(cands) == 1:
+                root = cands[0]
+            else:
+                keys = ",".join(list(map(str, data.keys()))[:5])
+                raise CollectError(
+                    f"AplFreqSum API has no race data for {race_id}"
+                    f" (keys: {keys or 'none'})")
         return root
 
     @staticmethod
@@ -4416,7 +4441,14 @@ class DayCollector:
 
     def _collect_analysis(self, race_id, circuit, aq_id, roster):
         try:
-            root = self._analysis_api_payload(race_id, circuit)
+            try:
+                root = self._analysis_api_payload(race_id, circuit)
+            except CollectError as first:
+                # 一時的な空応答に備えて1回だけ取り直す（2026-12-12）
+                if "no race data" not in str(first):
+                    raise
+                time.sleep(max(self.delay or 0, 5))
+                root = self._analysis_api_payload(race_id, circuit)
             horses, absent, missing = parse_horse_analysis_api(
                 root, roster,
                 self.horse_ids.get(race_id, {}))
