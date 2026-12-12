@@ -970,6 +970,196 @@ def _pace_points(base: dict) -> tuple[dict, dict]:
     return pts, reasons
 
 
+#: Points for the nk_best context overlay (owner-approved
+#: 2026-12-13: "タイム指数の最高値は、出したレースの文脈で
+#: 出し分けろ").  The investigation behind it (2026-12-05..12,
+#: the 132 member-#1 horses whose best race could be traced):
+#: a best set in a JRA race the horse LOST, brought into a NAR
+#: race, won at O/E 1.53 (the <=1.0s losses alone: O/E 1.87);
+#: a best set in a WIN was O/E 0.44; a best set inside the same
+#: circuit was O/E 1.03 — the uniform credit the features give
+#: a member-#1 nk_best mixes a real signal with two dead ones.
+#: Validated as this overlay on 250 settled NAR races of
+#: 2026-12-07..12 (front 143 / back 107), against the same
+#: probabilities re-dealt with no overlay: no yardstick moved
+#: beyond noise in either half (full: ◎ win 0.388 -> 0.392,
+#: ◎ top-3 0.704 -> 0.704, marked top-5 0.711 -> 0.716,
+#: winner coverage 0.784 -> 0.784; back half ◎ win / top-3 /
+#: marked top-5 all up, front half within -0.007).
+BESTCTX_CLOSE = 0.8     # JRA best, lost by <= 1.0 seconds
+BESTCTX_JRA_LOSS = 0.4  # JRA best, lost (any other margin)
+BESTCTX_JRA_UNKNOWN = 0.2  # JRA best, finish not established
+BESTCTX_WON = -0.4      # best set in a race the horse won (JRA)
+BESTCTX_SAME = -0.6     # best set inside the same circuit
+BESTCTX_UNKNOWN = -0.3  # best's origin not traced at all
+
+
+def bestctx_weight() -> float:
+    """Scale for the nk_best context points (1.0 = as validated;
+    ARVEXQ_ORIGINAL_BESTCTX_WEIGHT=0 turns the overlay off)."""
+    raw = os.environ.get("ARVEXQ_ORIGINAL_BESTCTX_WEIGHT")
+    if not raw:
+        return 1.0
+    try:
+        return float(raw)
+    except ValueError:
+        return 1.0
+
+
+_BESTCTX_RESULT_CACHE: dict = {}
+
+
+def _best_margin_from_results(run: dict, horse_name) -> float | None:
+    """Seconds behind the winner in a past race, from the
+    settled pack of that race (globbed by date + track, the
+    finisher matched by name and time).  The materials cannot
+    carry JRA margins (the race-details past runs have none),
+    so the close-loss tier stands on this lookup.  Fail-soft:
+    None whenever anything is missing."""
+    try:
+        date = str(run.get("date") or "")
+        track = str(run.get("track") or "")
+        if not date or not track or not horse_name:
+            return None
+        key = (date, track)
+        if key not in _BESTCTX_RESULT_CACHE:
+            found = []
+            for path in sorted(
+                    PACKS.glob(f"race/jra-{date}-{track}-*.json")):
+                det = (_load_json(path) or {}).get("detail") or {}
+                fins = (det.get("result") or {}).get(
+                    "finishers") or []
+                if fins:
+                    found.append(fins)
+            _BESTCTX_RESULT_CACHE[key] = found
+        own_time = _num(run.get("timeSeconds"))
+        for fins in _BESTCTX_RESULT_CACHE[key]:
+            winner = next(
+                (f for f in fins if f.get("finish") == 1), None)
+            wt = _num((winner or {}).get("timeSeconds"))
+            if wt is None:
+                continue
+            for f in fins:
+                if not str(f.get("name") or "").startswith(
+                        str(horse_name)):
+                    continue
+                t = _num(f.get("timeSeconds"))
+                if t is None or (own_time is not None
+                                 and abs(t - own_time) > 0.051):
+                    continue
+                return round(t - wt, 2)
+        return None
+    except Exception:
+        return None
+
+
+def _detail_runs(horse: dict) -> list:
+    """A pack-detail horse's past runs, newest first (the
+    tab's allPastRuns + recentRaces merge)."""
+    seen, out = set(), []
+    for run in list(horse.get("allPastRuns") or []) \
+            + list(horse.get("recentRaces") or []):
+        if not isinstance(run, dict):
+            continue
+        key = (str(run.get("date") or ""), str(run.get("track")
+               or ""), str(run.get("distance") or ""),
+               str(run.get("raceId") or ""))
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(run)
+    out.sort(key=lambda r: str(r.get("date") or ""), reverse=True)
+    return out
+
+
+def _best_context_points(detail: dict, horses: dict,
+                         field: list[int], raws: dict):
+    """({horse: points}, {horse: [reasons]}) for the nk_best
+    context overlay — member-#1 nk_best horses only; the caller
+    applies it to NAR races only.  The materials' context names
+    the best race by runs-ago; where it could not carry the
+    finish / margin (JRA past runs in the race-details have
+    neither), the pack detail's own past runs fill the finish
+    and the settled pack of that race fills the margin."""
+    bests = {}
+    for n in field:
+        v = (raws.get(n) or {}).get("nk_best")
+        if v is not None:
+            bests[n] = v
+    if not bests:
+        return {}, {}
+    top = max(bests.values())
+    det_horses = {}
+    for h in (detail or {}).get("horses") or []:
+        if isinstance(h, dict) and h.get("horseNumber"):
+            det_horses[int(h["horseNumber"])] = h
+    pts, reasons = {}, {}
+    for n in field:
+        if bests.get(n) != top:
+            continue
+        mat = horses.get(str(n)) or {}
+        ctx = mat.get("nk_best_context") \
+            if isinstance(mat, dict) else None
+        if not isinstance(ctx, dict) or not ctx.get("circuit"):
+            pts[n] = BESTCTX_UNKNOWN
+            reasons[n] = [{"step": "ability",
+                           "points": round(BESTCTX_UNKNOWN, 2),
+                           "label": "タイム指数（最高値）の"
+                                    "出所は特定できず"}]
+            continue
+        finish = ctx.get("finish")
+        margin = ctx.get("marginSeconds")
+        if ctx.get("identified") and ctx.get("runsAgo") \
+                and (finish is None or margin is None):
+            dh = det_horses.get(n) or {}
+            runs = _detail_runs(dh)
+            k = int(ctx["runsAgo"]) - 1
+            if 0 <= k < len(runs) and (
+                    not ctx.get("track")
+                    or runs[k].get("track") == ctx.get("track")):
+                run = runs[k]
+                if finish is None:
+                    fin = _num(run.get("finish"))
+                    finish = int(fin) if fin is not None else None
+                if margin is None:
+                    mt = run.get("marginText")
+                    if isinstance(mt, (int, float)) \
+                            and not isinstance(mt, bool):
+                        margin = float(mt)
+                    elif isinstance(mt, str):
+                        try:
+                            margin = float(mt.strip())
+                        except ValueError:
+                            margin = None
+                if margin is None and ctx.get("circuit") == "jra" \
+                        and finish is not None and finish >= 2:
+                    margin = _best_margin_from_results(
+                        run, dh.get("name"))
+        circuit = ctx.get("circuit")
+        if circuit == "nar":
+            p, label = BESTCTX_SAME, \
+                "タイム指数（最高値）は地方のレースで記録"
+        elif finish is not None and int(finish) == 1:
+            p, label = BESTCTX_WON, \
+                "タイム指数（最高値）は中央で勝ったレースで記録"
+        elif finish is not None and int(finish) >= 2:
+            if margin is not None and margin <= 1.0:
+                p, label = BESTCTX_CLOSE, \
+                    "タイム指数（最高値）は中央の惜敗" \
+                    "（1秒差以内）で記録"
+            else:
+                p, label = BESTCTX_JRA_LOSS, \
+                    "タイム指数（最高値）は中央で負けたレースで記録"
+        else:
+            p, label = BESTCTX_JRA_UNKNOWN, \
+                "タイム指数（最高値）は中央のレースで記録"
+        pts[n] = p
+        if p:
+            reasons[n] = [{"step": "ability",
+                           "points": round(p, 2), "label": label}]
+    return pts, reasons
+
+
 def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                 own_race: dict | None = None) -> dict | None:
     field = sorted(int(h["horseNumber"]) for h in detail.get("horses") or []
@@ -1021,6 +1211,24 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         adj = np.exp(np.array([pos_pts[n] for n in field]) / fitted["T"])
         p = p * adj
         p = p / p.sum()
+    # --- nk_best context （最高値の文脈）: the credit a
+    # member-#1 speed index gets depends on the race that
+    # produced it (see BESTCTX_* above).  NAR races only — the
+    # JRA side had too few traced bests to judge (n=30), so
+    # 中央 is left exactly as it was.  Same log-space form as
+    # the pace points; bestContextPoints carries the amount.
+    ctx_pts, ctx_reasons = {}, {}
+    if rid.startswith("nar-"):
+        ctx_pts, ctx_reasons = _best_context_points(
+            detail, horses, field, raws)
+    w_ctx = bestctx_weight()
+    best_pts = {n: w_ctx * ctx_pts.get(n, 0.0) for n in field}
+    ctx_applied = bool(w_ctx and any(best_pts.values()))
+    if ctx_applied:
+        adj = np.exp(np.array([best_pts[n] for n in field])
+                     / fitted["T"])
+        p = p * adj
+        p = p / p.sum()
     order = sorted(range(len(field)), key=lambda i: (-p[i], field[i]))
     rank = {field[i]: r + 1 for r, i in enumerate(order)}
     # 印の数をレースに合わせる (owner 2026-12-12 "各レースに合った印を" ->
@@ -1044,13 +1252,17 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                 reasons.append({"step": "pace",
                                 "points": round(w_pace * float(r.get("points") or 0), 2),
                                 "label": r.get("label")})
+        if ctx_applied:
+            reasons.extend(ctx_reasons.get(n, []))
         horses_out.append({
             "horseNumber": n,
             "abilityScore": round(float(s[i]), 3),
             "abilityRank": rank[n],
             "positionPoints": round(pos_pts[n], 2),
+            "bestContextPoints": round(best_pts[n], 2),
             "finePoints": 0.0,
-            "score": round(float(s[i]) + pos_pts[n], 3),
+            "score": round(float(s[i]) + pos_pts[n]
+                           + best_pts[n], 3),
             "probability": round(float(p[i]), 4),
             "mark": marks_by_rank.get(rank[n], ""),
             "reasons": reasons,
@@ -1069,7 +1281,9 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                               + (f"; blended with the own-data model (official results, "
                                  f"LightGBM) A={BLEND_A} B={BLEND_B}" if blended else "")
                               + (f"; pace position points x{w_pace:g} in the score"
-                                 if pace_applied else "")),
+                                 if pace_applied else "")
+                              + (f"; nk_best context points x{w_ctx:g} in the score"
+                                 if ctx_applied else "")),
         "ownDataBlend": blended,
         "aggregateThrough": fitted["through"],
         "trainRaces": fitted["races"],

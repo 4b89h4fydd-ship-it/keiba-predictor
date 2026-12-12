@@ -877,6 +877,36 @@ def _speed_run_value(text: str):
     return None
 
 
+def _speed_run_source(text: str):
+    """Past 表の文章形式セル（「東京芝1400 S 86 (-20)」）→
+    その指数を出したレースの出所 {track, surface, distance,
+    value}。指数の値そのものは _speed_run_value と同じ読み。
+    競馬場名で始まらないセル・指数が読めないセルは None
+    （作らない）。"""
+    if not text:
+        return None
+    text = str(text).strip()
+    track = None
+    rest = ""
+    for venue in sorted(ALL_VENUE_NAMES, key=len, reverse=True):
+        if text.startswith(venue):
+            track, rest = venue, text[len(venue):]
+            break
+    if track is None:
+        return None
+    surface = distance = None
+    m = re.match(r"(芝|ダート|ダ|障害|障)\s*(\d{3,4})", rest)
+    if m:
+        surface = {"芝": "芝", "ダート": "ダート", "ダ": "ダート",
+                   "障害": "障害", "障": "障害"}[m.group(1)]
+        distance = int(m.group(2))
+    value = _speed_run_value(text)
+    if value is None:
+        return None
+    return {"track": track, "surface": surface,
+            "distance": distance, "value": value}
+
+
 def _past_table_rows(html: str):
     """Past 表（2段見出し）を探し (データ行リスト, 1段目見出しの
     論理列マップ) を返す。見つからなければ (None, None)。
@@ -928,7 +958,7 @@ def _past_column(columns: dict, *keywords: str):
 
 def parse_speed_past_summary(html: str):
     """Past 表の要約列 → {馬番: {"nk_best": int|None,
-    "nk_avg5": int|None}}。
+    "nk_avg5": int|None, "nk_best_src": {...}|None}}。
 
     過去1年最高のセルは「東京芝1400 S 86 (-20)」の文章形式
     （_speed_run_value で指数だけ抜く）、5走平均は素の整数。
@@ -950,9 +980,12 @@ def parse_speed_past_summary(html: str):
         number = _row_number(texts, no_idx)
         if number is None:
             continue
-        entry = {"nk_best": None, "nk_avg5": None}
+        entry = {"nk_best": None, "nk_avg5": None,
+                 "nk_best_src": None}
         if best_idx is not None and len(texts) > best_idx:
             entry["nk_best"] = _speed_run_value(texts[best_idx])
+            entry["nk_best_src"] = _speed_run_source(
+                texts[best_idx])
         if avg_idx is not None and len(texts) > avg_idx:
             entry["nk_avg5"] = to_int(texts[avg_idx])
         out[str(number)] = entry
@@ -3991,6 +4024,9 @@ class DayCollector:
                     entry["nk_best"] = summary.get("nk_best")
                 if entry.get("nk_avg5") is None:
                     entry["nk_avg5"] = summary.get("nk_avg5")
+                if entry.get("nk_best_src") is None:
+                    entry["nk_best_src"] = summary.get(
+                        "nk_best_src")
                 r5 = entry.get("nk_recent5")
                 if r5 and all(v is None
                               for v in entry.get("nk_recent")

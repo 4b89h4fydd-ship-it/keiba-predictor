@@ -179,9 +179,9 @@ normaliser between the collection side and that file; its inputs:
                       read as a second source, with this file
                       winning on a duplicate.
 
-Output format (version "nk-materials-v14"):
+Output format (version "nk-materials-v15"):
 
-  {"version": "nk-materials-v14", "date": ..., "source": ...,
+  {"version": "nk-materials-v15", "date": ..., "source": ...,
    "generatedAt": ...,
    "fieldCoverage": {<per-field horse counts over the file>},
    "zeroCoverage": [<names of the expected fields whose count
@@ -203,6 +203,10 @@ Output format (version "nk-materials-v14"):
            "nk_dist": int|null, "nk_course": int|null,
            "nk_recent": [int|null, ...] | null,
            "nk_recent5": [int|null, ...] | null,
+           "nk_best_src": {track, surface, distance, value} | null,
+           "nk_best_context": {circuit ("jra"|"nar"), track,
+                    identified (bool), runsAgo, finish,
+                    marginSeconds} | null,
            "nkFormDev": number|null, "nkAiScore": number|null,
            "odds": {"publishWin": number|null,
                     "finalWin": number|null,
@@ -370,6 +374,118 @@ def _past_runs(horse: dict) -> list:
         seen.add(key)
         out.append(run)
     return out
+
+
+JRA_TRACKS = {"札幌", "函館", "福島", "新潟", "東京", "中山",
+              "中京", "京都", "阪神", "小倉"}
+
+
+def _restore_recent_signs(values, avg5):
+    """Sign restoration for the Past view's 近5走 series.
+
+    The 近5走 cells are text ("東京芝1600 S -51 (-20)" loses its
+    minus when only the digits are read), so the collected
+    nk_recent5 holds magnitudes.  nk_avg5 is netkeiba's own mean
+    of the same five runs; the sign assignment whose mean lands
+    closest to it wins.  Returns None when even the best
+    assignment is off by more than a point (the series is then
+    unusable for locating a run)."""
+    vals = []
+    for v in values or []:
+        n = _num(v)
+        vals.append(abs(n) if n is not None else None)
+    idx = [i for i, v in enumerate(vals) if v is not None]
+    if not idx or avg5 is None:
+        return None
+    best = None
+    for mask in range(1 << len(idx)):
+        total = sum(vals[i] if (mask >> j) & 1 else -vals[i]
+                    for j, i in enumerate(idx))
+        err = abs(total / len(idx) - avg5)
+        if best is None or err < best[0]:
+            best = (err, mask)
+    if best is None or best[0] > 1.0:
+        return None
+    out = list(vals)
+    for j, i in enumerate(idx):
+        out[i] = vals[i] if (best[1] >> j) & 1 else -vals[i]
+    return out
+
+
+def _margin_seconds(run):
+    """着差 (seconds behind the winner) from a past run's
+    marginText when it is a plain number; None otherwise
+    (lengths text and 大差 are not converted — never estimated)."""
+    mt = run.get("marginText") if isinstance(run, dict) else None
+    if isinstance(mt, bool):
+        return None
+    if isinstance(mt, (int, float)):
+        return float(mt)
+    if isinstance(mt, str):
+        try:
+            return float(mt.strip())
+        except ValueError:
+            return None
+    return None
+
+
+def _best_context(speed: dict, runs: list):
+    """The context of the race that produced this horse's
+    nk_best (タイム指数の最高値）, as far as the collected
+    material establishes it.
+
+    The Past summary's best cell names the track itself
+    (nk_best_src, captured by the collection), so the circuit
+    is known even when the race is older than the recent-5
+    window.  Inside the window the race is located by matching
+    nk_best against the sign-restored recent series, aligned
+    positionally from the newest past run; a candidate whose
+    track contradicts the source cell is rejected rather than
+    guessed.  Returns None when nothing is established."""
+    if not isinstance(speed, dict):
+        return None
+    nk_best = _num(speed.get("nk_best"))
+    if nk_best is None:
+        return None
+    src = speed.get("nk_best_src")
+    if not isinstance(src, dict) or _num(src.get("value")) != nk_best:
+        src = None
+    src_track = src.get("track") if src else None
+    series5 = speed.get("nk_recent5")
+    series = None
+    if isinstance(series5, list) \
+            and any(v is not None for v in series5):
+        series = _restore_recent_signs(
+            series5, _num(speed.get("nk_avg5"))) or list(series5)
+    elif isinstance(speed.get("nk_recent"), list):
+        series = list(speed["nk_recent"])
+    if series:
+        ordered = sorted(
+            (r for r in runs if isinstance(r, dict)),
+            key=lambda r: str(r.get("date") or ""), reverse=True)
+        for k in range(len(series)):
+            v = _num(series[len(series) - 1 - k])
+            if v is None or v != nk_best or k >= len(ordered):
+                continue
+            run = ordered[k]
+            track = run.get("track")
+            if src_track and track and track != src_track:
+                continue
+            track = track or src_track
+            fin = _num(run.get("finish"))
+            return {"circuit": "jra" if track in JRA_TRACKS
+                    else "nar",
+                    "track": track, "identified": True,
+                    "runsAgo": k + 1,
+                    "finish": int(fin) if fin is not None else None,
+                    "marginSeconds": _margin_seconds(run)}
+    if src_track:
+        return {"circuit": "jra" if src_track in JRA_TRACKS
+                else "nar",
+                "track": src_track, "identified": False,
+                "runsAgo": None, "finish": None,
+                "marginSeconds": None}
+    return None
 
 
 def _best_time(detail: dict, runs: list):
@@ -1207,7 +1323,8 @@ def _classify_zero_coverage(zero_fields, *, jra_present,
                             pace_supplied=True,
                             geometry_supplied=True,
                             pro_index_supplied=True,
-                            pro_unpublished_fields=()):
+                            pro_unpublished_fields=(),
+                            best_src_supplied=True):
     explained: dict = {}
     unexplained: list = []
     for field in zero_fields:
@@ -1244,6 +1361,20 @@ def _classify_zero_coverage(zero_fields, *, jra_present,
                       "this build (the first-corner distances "
                       "ride the standing course-geometry "
                       "records)")
+        elif field == "nkBestContext" and "speed" in zero_fields:
+            # No indices at all in this build: the context of a
+            # best that does not exist cannot be recorded either.
+            reason = ("no speed indices in this build, so no "
+                      "nk_best context can be established")
+        elif field == "nkBestContext" and not best_src_supplied:
+            # Legacy speed inputs (a replayed collection from
+            # before the source capture) name no best race; the
+            # context then stands only on a best inside the
+            # recent-5 window, which a whole day can miss.
+            reason = ("speed inputs predate the nk_best source "
+                      "capture (no nk_best_src in the "
+                      "speed-index file) and no best race fell "
+                      "inside a recent-5 window")
         elif field == "nkAiScore":
             # The AI総合スコア page is gated behind netkeiba's
             # Master course, outside the current plan; the field
@@ -1394,6 +1525,9 @@ def build(date: str, speed_index: dict, course_analysis: dict,
             if not isinstance(values, dict):
                 continue
             horse = {col: values.get(col) for col in SPEED_COLUMNS}
+            src_cell = values.get("nk_best_src")
+            horse["nk_best_src"] = src_cell \
+                if isinstance(src_cell, dict) else None
             if isinstance(values.get("name"), str) \
                     and values["name"].strip():
                 names[str(key)] = values["name"].strip()
@@ -1438,6 +1572,7 @@ def build(date: str, speed_index: dict, course_analysis: dict,
         for number, runner, runs in runners:
             horse = horses.setdefault(str(number), {
                 col: None for col in SPEED_COLUMNS} | {"nk_recent": None})
+            horse["nk_best_context"] = _best_context(horse, runs)
             horse["bestTime"] = _best_time(detail, runs)
             horse["headToHead"] = h2h.get(number)
             horse["pedigree"] = _pedigree(
@@ -1751,6 +1886,13 @@ def build(date: str, speed_index: dict, course_analysis: dict,
     coverage["horses"] = len(all_horses)
     coverage["speed"] = sum(1 for h in all_horses
                             if h.get("nk_avg5") is not None)
+    # 2026-12-13 (builder v15): the nk_best context — how many
+    # horses have the circuit of their best-index race on the
+    # record (identified or not).
+    coverage["nkBestContext"] = sum(
+        1 for h in all_horses
+        if isinstance(h.get("nk_best_context"), dict)
+        and h["nk_best_context"].get("circuit"))
     for field in V2_HORSE_FIELDS:
         coverage[field] = sum(1 for h in all_horses
                               if h.get(field) is not None)
@@ -1866,7 +2008,13 @@ def build(date: str, speed_index: dict, course_analysis: dict,
         pace_supplied=bool(pace_races),
         geometry_supplied=course_geometry is not None,
         pro_index_supplied=pro_index is not None,
-        pro_unpublished_fields=pro_unpublished_fields)
+        pro_unpublished_fields=pro_unpublished_fields,
+        best_src_supplied=any(
+            isinstance(h, dict)
+            and isinstance(h.get("nk_best_src"), dict)
+            for r in (speed_races or {}).values()
+            if isinstance(r, dict)
+            for h in (r.get("horses") or {}).values()))
 
     # Keep every zero in zeroCoverage; promote it to "explained"
     # only when the collected files themselves establish the absence.
@@ -1993,7 +2141,7 @@ def build(date: str, speed_index: dict, course_analysis: dict,
         "no course-level jockey counts were returned; raw AplFreqSum "
         "jockey records remain preserved in horse-analysis.json")
     return {
-        "version": "nk-materials-v14",
+        "version": "nk-materials-v15",
         "date": date,
         "source": "netkeiba-forward-collection",
         "generatedAt": datetime.now(JST).isoformat(timespec="seconds"),
