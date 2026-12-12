@@ -7,6 +7,10 @@ name: arvexq-keibabook-collect
 on:
   schedule:
     - cron: "41 22 * * *"   # 07:41 JST: today and tomorrow
+    - cron: "41 0 * * *"    # 09:41 JST: today only - re-check. Sunday's
+                            # tables were still unpublished at 07:41 on
+                            # 2026-12-13 (and at 05:37); this second pass
+                            # lands them before the 10:47 original run.
     - cron: "11 9 * * *"    # 18:11 JST: tomorrow's tables, once published
   workflow_dispatch:
     inputs:
@@ -52,7 +56,13 @@ jobs:
           KEIBABOOK_COOKIES: ${{ secrets.KEIBABOOK_COOKIES }}
         run: |
           D="${{ inputs.dates }}"
-          if [ -z "$D" ]; then D="$(TZ=Asia/Tokyo date +%F),$(TZ=Asia/Tokyo date -d tomorrow +%F)"; fi
+          if [ -z "$D" ]; then
+            if [ "${{ github.event.schedule }}" = "41 0 * * *" ]; then
+              D="$(TZ=Asia/Tokyo date +%F)"
+            else
+              D="$(TZ=Asia/Tokyo date +%F),$(TZ=Asia/Tokyo date -d tomorrow +%F)"
+            fi
+          fi
           C="${{ inputs.circuits }}"; [ -n "$C" ] || C="nar,jra"
           EX="--extra"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.extra }}" = "false" ]; then EX=""; fi
