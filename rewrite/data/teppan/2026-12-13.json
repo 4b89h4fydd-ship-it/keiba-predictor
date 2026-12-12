@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-13",
+ "method": "teppan-benter-v1",
+ "generatedAt": "2026-12-13T03:04:57+09:00",
+ "trainedRaces": 23612,
+ "marketCoef": 1.047,
+ "threshold": 0.2216,
+ "racesChecked": 31,
+ "minOdds": 1.0,
+ "record": {
+  "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
+  "horses": 1550,
+  "winRate": 0.561,
+  "winROI": 0.92,
+  "placeROI": 0.88
+ },
+ "picks": [
+  {
+   "raceId": "nar-2026-12-13-金沢-04",
+   "track": "金沢",
+   "raceNumber": 4,
+   "startTime": "15:05",
+   "course": "ダート1500m",
+   "horseNumber": 6,
+   "name": "ヤマミアオカゼ",
+   "morningOdds": 1.2,
+   "score": 0.3906,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "近走のスピードが上位",
+    "この距離での時計が上位"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-13-佐賀-01",
+   "track": "佐賀",
+   "raceNumber": 1,
+   "startTime": "15:15",
+   "course": "ダート1300m",
+   "horseNumber": 12,
+   "name": "ニシノマティーニ",
+   "morningOdds": 2.3,
+   "score": 0.2951,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "近走のスピードが上位",
+    "この距離での時計が上位"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-13-佐賀-05",
+   "track": "佐賀",
+   "raceNumber": 5,
+   "startTime": "17:30",
+   "course": "ダート1750m",
+   "horseNumber": 5,
+   "name": "メイショウアイナ",
+   "morningOdds": 2.7,
+   "score": 0.2542,
+   "reasons": [
+    "近走の着順が安定している",
+    "前走の着順が良い",
+    "キャリアが合っている"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-13-高知-07",
+   "track": "高知",
+   "raceNumber": 7,
+   "startTime": "18:10",
+   "course": "ダート1300m",
+   "horseNumber": 2,
+   "name": "アスクドゥラメンテ",
+   "morningOdds": 1.2,
+   "score": 0.2782,
+   "reasons": [
+    "近走のスピードが上位",
+    "この距離での時計が上位",
+    "前に行ける（先行力がある）"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-13-金沢-08",
+   "track": "金沢",
+   "raceNumber": 8,
+   "startTime": "18:15",
+   "course": "ダート2000m",
+   "horseNumber": 10,
+   "name": "シンリミテス",
+   "morningOdds": 3.9,
+   "score": 0.2342,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "このコースでの時計が上位",
+    "厩舎の勝率が高い"
+   ]
+  }
+ ]
+}
