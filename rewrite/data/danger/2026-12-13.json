@@ -7,7 +7,7 @@
    "trainRaces": 6335
   },
   "nar": {
-   "trainRaces": 25432
+   "trainRaces": 25412
   }
  },
  "checks": {
@@ -126,7 +126,7 @@
      "name": "ギムナシオン",
      "popularity": 2,
      "morningOdds": 6.1,
-     "ownRank": 12,
+     "ownRank": 11,
      "jockey": "柴田裕",
      "danger": true,
      "reasons": [
@@ -353,7 +353,7 @@
      "name": "ロザーンジュ",
      "popularity": 1,
      "morningOdds": 3.5,
-     "ownRank": 7,
+     "ownRank": 9,
      "jockey": "今村",
      "danger": true,
      "reasons": [
@@ -382,7 +382,7 @@
      "name": "ダノンアトラス",
      "popularity": 2,
      "morningOdds": 5.6,
-     "ownRank": 2,
+     "ownRank": 3,
      "jockey": "河原田",
      "danger": false
     }
@@ -401,7 +401,7 @@
      "name": "ダイチノナポリ",
      "popularity": 1,
      "morningOdds": 4.7,
-     "ownRank": 6,
+     "ownRank": 5,
      "jockey": "高倉",
      "danger": true,
      "reasons": [
@@ -463,9 +463,29 @@
      "name": "アトモス",
      "popularity": 1,
      "morningOdds": 4.2,
-     "ownRank": 4,
+     "ownRank": 6,
      "jockey": "角田和",
-     "danger": false
+     "danger": true,
+     "reasons": [
+      {
+       "key": "resid_avg3",
+       "text": "位置取り・展開を差し引いた近走の内容がメンバー15頭中12番目",
+       "rank": 12,
+       "of": 15
+      },
+      {
+       "key": "fin_avg3",
+       "text": "近3走の着順がメンバー15頭中11番目",
+       "rank": 11,
+       "of": 15
+      },
+      {
+       "key": "same_fin",
+       "text": "同じ馬場・距離帯での着順がメンバー15頭中10番目",
+       "rank": 10,
+       "of": 15
+      }
+     ]
     },
     {
      "horseNumber": 10,
@@ -491,7 +511,7 @@
      "name": "カウンターセブン",
      "popularity": 1,
      "morningOdds": 3.7,
-     "ownRank": 10,
+     "ownRank": 9,
      "jockey": "荻野琢",
      "danger": true,
      "reasons": [
@@ -514,7 +534,7 @@
      "name": "エイプリルインパリ",
      "popularity": 2,
      "morningOdds": 4.1,
-     "ownRank": 1,
+     "ownRank": 2,
      "jockey": "松本",
      "danger": false
     }
@@ -562,7 +582,7 @@
      "name": "イーブンパー",
      "popularity": 2,
      "morningOdds": 4.0,
-     "ownRank": 3,
+     "ownRank": 4,
      "jockey": "菊沢",
      "danger": false
     }
@@ -591,7 +611,7 @@
      "name": "ドッグズノーズ",
      "popularity": 2,
      "morningOdds": 5.3,
-     "ownRank": 5,
+     "ownRank": 6,
      "jockey": "吉田豊",
      "danger": true,
      "reasons": [
@@ -683,7 +703,7 @@
      "name": "ソヴリンゲート",
      "popularity": 2,
      "morningOdds": 3.2,
-     "ownRank": 3,
+     "ownRank": 4,
      "jockey": "吉田豊",
      "danger": false
     }
@@ -837,7 +857,7 @@
      "name": "フリーヤ",
      "popularity": 2,
      "morningOdds": 6.1,
-     "ownRank": 1,
+     "ownRank": 3,
      "jockey": "横山武",
      "danger": false
     }
@@ -884,7 +904,7 @@
      "name": "ドラゴンウェルズ",
      "popularity": 1,
      "morningOdds": 3.4,
-     "ownRank": 3,
+     "ownRank": 4,
      "jockey": "戸崎圭",
      "danger": false
     },
@@ -912,7 +932,7 @@
      "name": "ウーバーストロング",
      "popularity": 1,
      "morningOdds": 4.2,
-     "ownRank": 11,
+     "ownRank": 12,
      "jockey": "横山和",
      "danger": true,
      "reasons": [
@@ -941,7 +961,7 @@
      "name": "アレクレア",
      "popularity": 2,
      "morningOdds": 6.0,
-     "ownRank": 12,
+     "ownRank": 10,
      "jockey": "プーシャン",
      "danger": true,
      "reasons": [
@@ -989,7 +1009,7 @@
      "name": "メイショウアンブル",
      "popularity": 2,
      "morningOdds": 3.8,
-     "ownRank": 4,
+     "ownRank": 3,
      "jockey": "太宰",
      "danger": false
     }
@@ -1222,17 +1242,9 @@
      "name": "レヴァンテシチー",
      "popularity": 2,
      "morningOdds": 4.1,
-     "ownRank": 5,
+     "ownRank": 4,
      "jockey": "ルメール",
-     "danger": true,
-     "reasons": [
-      {
-       "key": "behind_avg3",
-       "text": "近3走の勝ち馬との差がメンバー12頭中7番目",
-       "rank": 7,
-       "of": 12
-      }
-     ]
+     "danger": false
     }
    ]
   },
@@ -1249,7 +1261,7 @@
      "name": "ジーティーマイカ",
      "popularity": 1,
      "morningOdds": 2.6,
-     "ownRank": 3,
+     "ownRank": 2,
      "jockey": "松山",
      "danger": false
     },
@@ -1410,9 +1422,9 @@
        "of": 9
       },
       {
-       "key": "fig_avg3",
-       "text": "近3走の自前タイム指数がメンバー9頭中5番目",
-       "rank": 5,
+       "key": "jock_trk_wr",
+       "text": "騎手のこのコースの勝率がメンバー9頭中6番目",
+       "rank": 6,
        "of": 9
       }
      ]
@@ -1517,7 +1529,7 @@
      "name": "メイショウアイナ",
      "popularity": 1,
      "morningOdds": 2.7,
-     "ownRank": 6,
+     "ownRank": 7,
      "jockey": "田中純",
      "danger": true,
      "reasons": [
@@ -1639,7 +1651,7 @@
      "name": "テイエムヒショウ",
      "popularity": 2,
      "morningOdds": 4.2,
-     "ownRank": 9,
+     "ownRank": 7,
      "jockey": "川島拓",
      "danger": true,
      "reasons": [
@@ -1656,8 +1668,8 @@
        "of": 10
       },
       {
-       "key": "behind_avg3",
-       "text": "近3走の勝ち馬との差がメンバー10頭中9番目",
+       "key": "same_fin",
+       "text": "同じ馬場・距離帯での着順がメンバー10頭中9番目",
        "rank": 9,
        "of": 10
       }
@@ -2046,7 +2058,7 @@
      "name": "アルアンダルス",
      "popularity": 1,
      "morningOdds": 2.2,
-     "ownRank": 2,
+     "ownRank": 1,
      "jockey": "山崎雅由",
      "danger": false
     },
@@ -2055,7 +2067,7 @@
      "name": "コスモデュアリズム",
      "popularity": 2,
      "morningOdds": 4.5,
-     "ownRank": 6,
+     "ownRank": 5,
      "jockey": "郷間勇太",
      "danger": true,
      "reasons": [
@@ -2193,7 +2205,7 @@
      "name": "ロイヤルタイム",
      "popularity": 1,
      "morningOdds": 2.2,
-     "ownRank": 3,
+     "ownRank": 2,
      "jockey": "岡遼太郎",
      "danger": false
     },
@@ -2202,7 +2214,7 @@
      "name": "ティアップマッハ",
      "popularity": 2,
      "morningOdds": 3.5,
-     "ownRank": 2,
+     "ownRank": 3,
      "jockey": "宮川実",
      "danger": false
     }
@@ -2221,7 +2233,7 @@
      "name": "ソルデマジョ",
      "popularity": 1,
      "morningOdds": 1.9,
-     "ownRank": 3,
+     "ownRank": 1,
      "jockey": "永森大智",
      "danger": false
     },
@@ -2230,7 +2242,7 @@
      "name": "スナークシュンソウ",
      "popularity": 2,
      "morningOdds": 3.7,
-     "ownRank": 1,
+     "ownRank": 2,
      "jockey": "宮川実",
      "danger": false
     }
@@ -2342,7 +2354,7 @@
      "name": "クロニクル",
      "popularity": 2,
      "morningOdds": 3.5,
-     "ownRank": 3,
+     "ownRank": 2,
      "jockey": "多田羅誠",
      "danger": false
     }
@@ -2361,10 +2373,9 @@
      "name": "フォトスフィア",
      "popularity": 1,
      "morningOdds": 4.6,
-     "ownRank": 5,
+     "ownRank": 4,
      "jockey": "多田羅誠",
-     "danger": true,
-     "reasons": []
+     "danger": false
     },
     {
      "horseNumber": 12,
@@ -2399,7 +2410,7 @@
      "name": "ダノンファスト",
      "popularity": 2,
      "morningOdds": 5.7,
-     "ownRank": 2,
+     "ownRank": 3,
      "jockey": "近藤翔月",
      "danger": false
     }

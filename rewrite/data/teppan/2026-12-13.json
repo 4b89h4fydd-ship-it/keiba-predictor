@@ -1,10 +1,10 @@
 {
  "date": "2026-12-13",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-13T05:47:41+09:00",
- "trainedRaces": 23612,
- "marketCoef": 1.047,
- "threshold": 0.2216,
+ "generatedAt": "2026-12-13T08:21:15+09:00",
+ "trainedRaces": 23592,
+ "marketCoef": 1.0472,
+ "threshold": 0.2211,
  "racesChecked": 31,
  "minOdds": 1.0,
  "record": {
@@ -24,7 +24,7 @@
    "horseNumber": 6,
    "name": "ヤマミアオカゼ",
    "morningOdds": 1.2,
-   "score": 0.3906,
+   "score": 0.3845,
    "reasons": [
     "前に行ける（先行力がある）",
     "近走のスピードが上位",
@@ -40,7 +40,7 @@
    "horseNumber": 12,
    "name": "ニシノマティーニ",
    "morningOdds": 2.3,
-   "score": 0.2951,
+   "score": 0.2929,
    "reasons": [
     "前に行ける（先行力がある）",
     "近走のスピードが上位",
@@ -56,7 +56,7 @@
    "horseNumber": 5,
    "name": "メイショウアイナ",
    "morningOdds": 2.7,
-   "score": 0.2542,
+   "score": 0.2509,
    "reasons": [
     "近走の着順が安定している",
     "前走の着順が良い",
@@ -72,7 +72,7 @@
    "horseNumber": 2,
    "name": "アスクドゥラメンテ",
    "morningOdds": 1.2,
-   "score": 0.2782,
+   "score": 0.2703,
    "reasons": [
     "近走のスピードが上位",
     "この距離での時計が上位",
@@ -88,7 +88,7 @@
    "horseNumber": 10,
    "name": "シンリミテス",
    "morningOdds": 3.9,
-   "score": 0.2342,
+   "score": 0.2325,
    "reasons": [
     "前に行ける（先行力がある）",
     "このコースでの時計が上位",
