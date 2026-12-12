@@ -753,7 +753,10 @@
         li.appendChild(jushoshikiRaceLink(race));
         var rows = win5PlanRunners(race, body) || win5Runners(race);
         rows.forEach(function (r) {
-          var pct = formatProb(r.winProbability);
+          /* the big % is the estimate the plan is ordered by
+             (original and odds mixed, as the app's 勝率); the
+             original's own % stays in the reason (owner 2026-12-12) */
+          var pct = formatProb(r.marketProbability != null ? r.marketProbability : r.winProbability);
           li.appendChild(jushoshikiSelBox(
             jushoshikiRunnerMain(r.number, r.name, r.mark,
               pct ? ' ' + pct : ''), r.reason,
