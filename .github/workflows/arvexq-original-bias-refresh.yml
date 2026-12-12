@@ -1,0 +1,108 @@
+name: arvexq-original-bias-refresh
+
+# Intraday bias refresh for the original (オリジナル).
+#
+# The morning generation (arvexq-netkeiba-original) is gated to
+# once per date, so its step-3 bias call — today's finished races
+# at the same course first, history behind them — froze at
+# generation time (2026-12-12: 11:27) and afternoon races never
+# saw the same-day bias measured from the races run after that.
+# This job re-runs ONLY that bias computation during the day
+# (scripts/arvexq_original_bias_refresh.py): for every race that
+# has not started yet it recomputes the bias from the results
+# the packs carry now, updates the researched file and grafts
+# the blocks onto the packs.  Marks, horses, probabilities and
+# the scope are never touched, and a race that has started or
+# finished keeps the bias it was published with.
+#
+# GitHub drops many scheduled runs on this account, so the
+# result/static lanes' completions also trigger this; the
+# script is a no-op when nothing changed, and the commit step
+# below only pushes when the refresh actually moved a bias.
+
+on:
+  workflow_run:
+    workflows: ["ARVEXQ Static API", "ARVEXQ Result Ingest"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: "47 2 * * *"    # 11:47 JST
+    - cron: "47 3 * * *"    # 12:47 JST
+    - cron: "47 4 * * *"    # 13:47 JST
+    - cron: "47 5 * * *"    # 14:47 JST
+    - cron: "47 6 * * *"    # 15:47 JST
+    - cron: "47 7 * * *"    # 16:47 JST
+    - cron: "47 9 * * *"    # 18:47 JST
+    - cron: "17 11 * * *"   # 20:17 JST
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Race date (YYYY-MM-DD); empty = today JST"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: arvexq-original-bias-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Gate (original exists, 11:00-21:59 JST)
+        id: gate
+        run: |
+          D="${{ inputs.date }}"; [ -n "$D" ] || D=$(TZ=Asia/Tokyo date +%F)
+          H=$(TZ=Asia/Tokyo date +%-H)
+          RUN=yes
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ]; then
+            if [ "$H" -lt 11 ] || [ "$H" -gt 21 ]; then RUN=no; echo "outside 11:00-21:59 JST"; fi
+          fi
+          if [ ! -f "rewrite/data/original_researched/$D.json" ]; then RUN=no; echo "no original for $D yet"; fi
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+          echo "date=$D run=$RUN"
+      - name: Set up Python
+        if: steps.gate.outputs.run == 'yes'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh the bias of unstarted races
+        if: steps.gate.outputs.run == 'yes'
+        env:
+          D: ${{ steps.gate.outputs.date }}
+        run: python3 scripts/arvexq_original_bias_refresh.py --date "$D"
+      - name: Commit and push
+        id: commit
+        if: steps.gate.outputs.run == 'yes'
+        env:
+          D: ${{ steps.gate.outputs.date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rewrite/data/original_researched arvexq/ui/static/api-static/race
+          if git diff --cached --quiet; then echo "nothing to commit"; echo "committed=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -q -m "data(original): intraday bias refresh $D"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && { echo "committed=yes" >> "$GITHUB_OUTPUT"; exit 0; }
+            sleep $((i * 10))
+          done
+          echo "::error::push failed"; exit 1
+      - name: Rebuild the static API (deploys Pages)
+        if: steps.commit.outputs.committed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run arvexq-static-api.yml --ref main
+          # the refreshed packs were pushed with the job token, which
+          # starts no workflow by itself: deploy Pages explicitly
+          gh workflow run arvexq-pages.yml --ref main
