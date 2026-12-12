@@ -291,3 +291,37 @@ class BuildTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MarkYardstickTests(unittest.TestCase):
+    """印の処置 (2026-12-13): ◎ top-3 and marked-horse board
+    rates, inserts vs the dropped base horses."""
+
+    def test_row_and_summary_carry_the_yardsticks(self):
+        horses = _field({1: "◎", 2: "○", 3: "▲", 4: "△", 5: "△"})
+        horses[3]["materialInsert"] = True  # horse 4 is an insert
+        det = _detail(horses, {"pace": "平均", "leadHorses": []},
+                      NEUTRAL, NO_BET,
+                      [_fin(1, 2), _fin(2, 1), _fin(3, 6), _fin(4, 3),
+                       _fin(5, 5), _fin(6, 4), _fin(7, 7), _fin(8, 8)])
+        det["fourPillar"]["materialInsertCap"] = {
+            "maxInserts": 2, "baseSize": 5, "keptInserts": [4],
+            "demoted": [], "droppedBase": [6, 7]}
+        row, pending = rev.review_race(det)
+        self.assertFalse(pending)
+        o = row["original"]
+        self.assertTrue(o["honmeiTop3Hit"])       # ◎ ran 2nd
+        self.assertFalse(o["honmeiHit"])
+        self.assertEqual(o["markedCount"], 5)
+        self.assertEqual(o["markedInTop5"], 4)    # 1,2,3,5 boarded
+        self.assertEqual(o["insertHorses"], [4])
+        self.assertEqual(o["insertInTop5"], 0)    # insert ran 6th
+        self.assertEqual(o["droppedBaseHorses"], [6, 7])
+        self.assertEqual(o["droppedBaseInTop5"], 1)  # 6 ran 3rd
+        agg = rev._new_agg()
+        rev._fold(agg, row)
+        total = rev._finish_agg(agg)["original"]
+        self.assertEqual(total["honmeiTop3Rate"], 1.0)
+        self.assertEqual(total["markedTop5Rate"], 0.8)
+        self.assertEqual(total["insertTop5Rate"], 0.0)
+        self.assertEqual(total["droppedBaseTop5Rate"], 0.5)
