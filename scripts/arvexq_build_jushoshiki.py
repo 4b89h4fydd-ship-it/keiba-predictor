@@ -97,6 +97,7 @@ Either product may be omitted; only the requested files are written.
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timedelta, timezone
 import json
 import os
 import sys
@@ -518,13 +519,48 @@ def _original_race_probs(date: str) -> dict:
     return out
 
 
-def _blend(market: dict, original: dict | None) -> tuple[dict, bool]:
-    """sqrt(p_original x p_market) over the leg's candidates; the market
-    alone when the original does not cover every candidate."""
+#: The app's 勝率 mix (owner 2026-12-12: "アプリに揃えて", WIN5 and the
+#: triple too). 地方: half and half, P ∝ sqrt(p_original / odds).
+#: 中央: P ∝ p_original^w / odds, w = 0.4 two hours or more before the
+#: race's own off, falling to 0 at the off (arvexq/ui/static/app.js
+#: JRA_MORNING_WEIGHT / JRA_FADE_MINUTES). The plan is rebuilt until the
+#: sale closes, so the closing plan uses the weights of that moment.
+JRA_MORNING_WEIGHT, JRA_FADE_MINUTES = 0.4, 120.0
+
+
+def rid_is_nar(race: dict | None) -> bool:
+    return not str((race or {}).get("raceId") or "").startswith("jra-")
+
+
+def _app_weight(race: dict | None) -> float:
+    rid = str((race or {}).get("raceId") or "")
+    if not rid.startswith("jra-"):
+        return 0.5
+    start = str((race or {}).get("startTime") or "")[:5]
+    try:
+        now = datetime.now(timezone(timedelta(hours=9)))
+        off = now.replace(hour=int(start[:2]), minute=int(start[3:5]), second=0, microsecond=0)
+        if rid[4:14] != now.strftime("%Y-%m-%d"):
+            return JRA_MORNING_WEIGHT if rid[4:14] > now.strftime("%Y-%m-%d") else 0.0
+        mins = (off - now).total_seconds() / 60
+    except (ValueError, IndexError):
+        return JRA_MORNING_WEIGHT
+    return JRA_MORNING_WEIGHT * max(0.0, min(1.0, mins / JRA_FADE_MINUTES))
+
+
+def _blend(market: dict, original: dict | None, race: dict | None = None) -> tuple[dict, bool]:
+    """The app's mix over the leg's candidates (see _app_weight); the
+    market alone when the original does not cover every candidate.
+    (market is normalised 1/odds, so market x p^w matches the app's
+    p^w / odds after normalising; 地方 w = 0.5 is sqrt(market x p).)"""
     if not original or any(original.get(n, 0) <= 0 for n in market) or \
             any(v <= 0 for v in market.values()):
         return market, False
-    raw = {n: (market[n] * original[n]) ** 0.5 for n in market}
+    w = _app_weight(race)
+    if rid_is_nar(race):
+        raw = {n: (market[n] * original[n]) ** 0.5 for n in market}
+    else:
+        raw = {n: market[n] * original[n] ** w for n in market}
     tot = sum(raw.values())
     return {n: v / tot for n, v in raw.items()}, True
 
@@ -562,7 +598,7 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
     orig_marks = _original_marks(date)
     blended_any = False
     for i, race in enumerate(races):
-        b, ok = _blend(leg_probs[i], orig_all.get(race["raceId"]))
+        b, ok = _blend(leg_probs[i], orig_all.get(race["raceId"]), race)
         if ok:
             leg_probs[i] = b
             blended_any = True
@@ -659,17 +695,15 @@ def _triple_plans(races: list[dict], date: str) -> dict:
     bases = []
     leg_probs = []
     movements = []
+    orig_all = _original_race_probs(date)
     for race in races:
         probs, basis, boosted = _leg_base_probs(race, date)
         bases.append((race["raceId"], basis, boosted))
+        # the app's mix (2026-12-12, owner "アプリに揃えて")
+        probs, _ = _blend(probs, orig_all.get(race["raceId"]), race)
         leg_probs.append(probs)
         movements.append({})
-    raw = planmod.build_triple_plans(
-        [{n: (float(c.get("marketProbability")) if basis == "market"
-              else float(c.get("winProbability") or 0))
-          for n, c in ((int(c["number"]), c) for c in race.get("candidates") or [])}
-         for race, (_, basis, _) in zip(races, bases)],
-        movements)
+    raw = planmod.build_triple_plans(leg_probs, movements)
     meta = _plan_meta(raw, bases, [b for _, _, b in bases])
 
     def render(raw_plan: dict, drop_top: bool) -> dict:
@@ -689,7 +723,7 @@ def _triple_plans(races: list[dict], date: str) -> dict:
             for p, a, b in pair_list[:count]:
                 reason = selected_reasons.get((a, b))
                 if not reason:
-                    reason = f"1着→2着の推定{_pct(p)}（オッズ換算）の組み合わせ。"
+                    reason = f"1着→2着の推定{_pct(p)}（オリジナルとオッズを合わせた数字）の組み合わせ。"
                 pairs.append({
                     "firstNumber": a,
                     "firstName": str(by_number[a].get("name") or ""),
@@ -752,7 +786,7 @@ def _triple_original_plan(races: list[dict], date: str) -> dict | None:
         mt = sum(market.values())
         if mt > 0 and all(v > 0 for v in market.values()):
             market = {n: v / mt for n, v in market.items()}
-            orig, _ = _blend(market, orig)
+            orig, _ = _blend(market, orig, race)
         leg_probs.append(orig)
         by_numbers.append(cands)
     raw = planmod.build_triple_plans(leg_probs, [{}] * len(leg_probs))["honsen"]
