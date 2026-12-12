@@ -257,7 +257,7 @@ def evaluate_open_race(detail: dict, block: dict | None) -> dict | None:
     top = int(hs[0]["horseNumber"])
     partners = [int(h["horseNumber"]) for h in hs[1:5]]
     return {"category": "混戦",
-            "reason": f"◎{top}番の勝率{p0:.0%}の混戦レース。",
+            "reason": f"◎{top}番の勝率{p0:.0%}（未校正）の混戦レース。",
             "plan": ([{"kind": l["kind"], "label": l.get("label"), "combos": l["combos"]}
                       for l in (block.get("ticketPlan") or {}).get("legs") or []]
                      or [{"kind": "馬連", "combos": [[top, x] for x in partners]}]),
@@ -390,7 +390,7 @@ def evaluate_seisen(detail: dict, block: dict | None) -> dict | None:
     if p1 >= 0.35 and (p1 - p2) >= 0.12 \
             and (top_odds is None or top_odds * p1 >= 1.05):
         return finish("A",
-                      f"自前の1番手{top_num}番が2番手と差を開けた堅い形（自前確率{p1:.2f}対{p2:.2f}）",
+                      f"自前の1番手{top_num}番が2番手と差を開けた堅い形（自前確率{p1:.2f}対{p2:.2f}・未校正）",
                       [{"kind": "単勝", "combos": [[top_num]]},
                        {"kind": "複勝", "combos": [[top_num]]}],
                       p1 - p2)
