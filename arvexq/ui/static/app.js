@@ -1250,6 +1250,12 @@
     }
     return kochiFlagCache[m[1]].then(function (races) { return races[id] || null; });
   }
+  /* 2026-12-12 fix: betPlan used isKeshi but it was never shipped, so
+     every race card threw and showed "レース情報がありません". */
+  function isKeshi(detail, num) {
+    var f = detail && detail.kochiFlags && detail.kochiFlags[String(num)];
+    return !!(f && (f.flag === '消し' || !f.flag));
+  }
   function loadRaceWithLiveOdds(id) {
     return fetchJson(staticRaceUrl(id)).then(function (body) {
       var detail = (body && body.detail) || {};
