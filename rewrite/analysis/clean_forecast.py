@@ -1,3 +1,10 @@
+# =====================================================================
+# DEPRECATED — UNUSED (2026-12-13): clean-forecast-v5 was retired from
+# the publish path on 2026-11-30 (see the header of
+# scripts/arvexq_rewrite_publish.py). This module is kept for audit
+# only; nothing in the live publish lane imports it. Do not treat it
+# as the current forecast basis.
+# =====================================================================
 """Netkeiba-foundation forecast (2026-11-28 rebuild, stage 2;
 the v3 corrections are the same day's follow-up measurement
 and the v4 changes at the end of this docstring are the
