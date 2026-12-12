@@ -1,0 +1,1244 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "win5",
+ "date": "2026-12-12",
+ "races": [
+  {
+   "raceId": "jra-2026-12-12-中山-10",
+   "track": "中山",
+   "raceNumber": 10,
+   "title": "アクアライン",
+   "startTime": "14:50",
+   "candidates": [
+    {
+     "number": 14,
+     "name": "アシャカトベ",
+     "winProbability": 0.1762,
+     "winOdds": 4.5,
+     "marketProbability": 0.176795
+    },
+    {
+     "number": 3,
+     "name": "ラインジーク",
+     "winProbability": 0.1652,
+     "winOdds": 5.8,
+     "marketProbability": 0.137168
+    },
+    {
+     "number": 5,
+     "name": "モーゲンセン",
+     "winProbability": 0.13,
+     "winOdds": 7.1,
+     "marketProbability": 0.112053
+    },
+    {
+     "number": 10,
+     "name": "ハヤテノツバサ",
+     "winProbability": 0.0755,
+     "winOdds": 7.1,
+     "marketProbability": 0.112053
+    },
+    {
+     "number": 2,
+     "name": "ワンダラー",
+     "winProbability": 0.0714,
+     "winOdds": 10.5,
+     "marketProbability": 0.075769
+    },
+    {
+     "number": 8,
+     "name": "ポッドソル",
+     "winProbability": 0.0708,
+     "winOdds": 11.7,
+     "marketProbability": 0.067998
+    },
+    {
+     "number": 6,
+     "name": "オカメノコイ",
+     "winProbability": 0.0666,
+     "winOdds": 11.6,
+     "marketProbability": 0.068584
+    },
+    {
+     "number": 7,
+     "name": "トーアジョウトウ",
+     "winProbability": 0.0558,
+     "winOdds": 12.9,
+     "marketProbability": 0.061673
+    },
+    {
+     "number": 12,
+     "name": "ロサンゼルス",
+     "winProbability": 0.0496,
+     "winOdds": 14.7,
+     "marketProbability": 0.054121
+    },
+    {
+     "number": 9,
+     "name": "ショウナンハクウン",
+     "winProbability": 0.0332,
+     "winOdds": 30.8,
+     "marketProbability": 0.02583
+    },
+    {
+     "number": 13,
+     "name": "ジャーヴィス",
+     "winProbability": 0.0317,
+     "winOdds": 20.8,
+     "marketProbability": 0.038249
+    },
+    {
+     "number": 11,
+     "name": "アイアムイチバン",
+     "winProbability": 0.0286,
+     "winOdds": 36.2,
+     "marketProbability": 0.021977
+    },
+    {
+     "number": 1,
+     "name": "クーデール",
+     "winProbability": 0.0229,
+     "winOdds": 34.0,
+     "marketProbability": 0.023399
+    },
+    {
+     "number": 4,
+     "name": "サンドブラスト",
+     "winProbability": 0.0225,
+     "winOdds": 32.7,
+     "marketProbability": 0.02433
+    }
+   ],
+   "oddsUpdatedAt": "09:40:15",
+   "oddsSource": "netkeiba",
+   "honsen": {
+    "number": 14,
+    "name": "アシャカトベ",
+    "mark": "◎",
+    "winProbability": 0.1762,
+    "marketProbability": 0.176795
+   },
+   "selected": [
+    {
+     "number": 14,
+     "name": "アシャカトベ",
+     "mark": "◎",
+     "winProb": 0.1762,
+     "reason": "14番アシャカトベ。単勝4.5倍・市場確率17.7%で、このレースの市場1番手。"
+    },
+    {
+     "number": 3,
+     "name": "ラインジーク",
+     "mark": "○",
+     "winProb": 0.1652,
+     "reason": "3番ラインジーク。単勝5.8倍・市場確率13.7%で、このレースの市場2番手。"
+    },
+    {
+     "number": 5,
+     "name": "モーゲンセン",
+     "mark": "▲",
+     "winProb": 0.13,
+     "reason": "5番モーゲンセン。単勝7.1倍・市場確率11.2%で、このレースの市場3番手。"
+    }
+   ]
+  },
+  {
+   "raceId": "jra-2026-12-12-中京-10",
+   "track": "中京",
+   "raceNumber": 10,
+   "title": "一宮特別",
+   "startTime": "15:00",
+   "candidates": [
+    {
+     "number": 8,
+     "name": "エリプティクカーブ",
+     "winProbability": 0.2736,
+     "winOdds": 4.8,
+     "marketProbability": 0.165649
+    },
+    {
+     "number": 7,
+     "name": "セナスタイル",
+     "winProbability": 0.1889,
+     "winOdds": 7.4,
+     "marketProbability": 0.107448
+    },
+    {
+     "number": 11,
+     "name": "ロイドウェバー",
+     "winProbability": 0.1259,
+     "winOdds": 2.4,
+     "marketProbability": 0.331298
+    },
+    {
+     "number": 13,
+     "name": "プレイザリード",
+     "winProbability": 0.1134,
+     "winOdds": 7.1,
+     "marketProbability": 0.111988
+    },
+    {
+     "number": 1,
+     "name": "ホウオウタイタン",
+     "winProbability": 0.0592,
+     "winOdds": 15.6,
+     "marketProbability": 0.050969
+    },
+    {
+     "number": 3,
+     "name": "アロマフェリス",
+     "winProbability": 0.0571,
+     "winOdds": 13.8,
+     "marketProbability": 0.057617
+    },
+    {
+     "number": 12,
+     "name": "テルヒコウ",
+     "winProbability": 0.047,
+     "winOdds": 21.4,
+     "marketProbability": 0.037155
+    },
+    {
+     "number": 9,
+     "name": "マイネルアズーロ",
+     "winProbability": 0.0429,
+     "winOdds": 20.0,
+     "marketProbability": 0.039756
+    },
+    {
+     "number": 2,
+     "name": "メイショウアイル",
+     "winProbability": 0.029,
+     "winOdds": 25.3,
+     "marketProbability": 0.031427
+    },
+    {
+     "number": 5,
+     "name": "ビップヴォルフ",
+     "winProbability": 0.0235,
+     "winOdds": 27.7,
+     "marketProbability": 0.028705
+    },
+    {
+     "number": 10,
+     "name": "マイネルマスター",
+     "winProbability": 0.0227,
+     "winOdds": 48.9,
+     "marketProbability": 0.01626
+    },
+    {
+     "number": 4,
+     "name": "ロゼル",
+     "winProbability": 0.0127,
+     "winOdds": 49.2,
+     "marketProbability": 0.016161
+    },
+    {
+     "number": 6,
+     "name": "ジェットブレード",
+     "winProbability": 0.0042,
+     "winOdds": 142.8,
+     "marketProbability": 0.005568
+    }
+   ],
+   "oddsUpdatedAt": "09:40:15",
+   "oddsSource": "netkeiba",
+   "honsen": {
+    "number": 11,
+    "name": "ロイドウェバー",
+    "mark": "▲",
+    "winProbability": 0.1259,
+    "marketProbability": 0.331298
+   },
+   "selected": [
+    {
+     "number": 11,
+     "name": "ロイドウェバー",
+     "mark": "▲",
+     "winProb": 0.1259,
+     "reason": "11番ロイドウェバー。単勝2.4倍・市場確率33.1%で、このレースの市場1番手。"
+    },
+    {
+     "number": 8,
+     "name": "エリプティクカーブ",
+     "mark": "◎",
+     "winProb": 0.2736,
+     "reason": "8番エリプティクカーブ。単勝4.8倍・市場確率16.6%で、このレースの市場2番手。"
+    },
+    {
+     "number": 13,
+     "name": "プレイザリード",
+     "mark": "△",
+     "winProb": 0.1134,
+     "reason": "13番プレイザリード。単勝7.1倍・市場確率11.2%で、このレースの市場3番手。"
+    }
+   ]
+  },
+  {
+   "raceId": "jra-2026-12-12-阪神-11",
+   "track": "阪神",
+   "raceNumber": 11,
+   "title": "リゲルS",
+   "startTime": "15:15",
+   "candidates": [
+    {
+     "number": 4,
+     "name": "スマートワイス",
+     "winProbability": 0.1761,
+     "winOdds": 4.5,
+     "marketProbability": 0.176082
+    },
+    {
+     "number": 8,
+     "name": "インヴォーグ",
+     "winProbability": 0.1761,
+     "winOdds": 4.5,
+     "marketProbability": 0.176082
+    },
+    {
+     "number": 6,
+     "name": "ミナデオロ",
+     "winProbability": 0.1441,
+     "winOdds": 5.5,
+     "marketProbability": 0.144067
+    },
+    {
+     "number": 15,
+     "name": "チェルビアット",
+     "winProbability": 0.1071,
+     "winOdds": 7.4,
+     "marketProbability": 0.107077
+    },
+    {
+     "number": 10,
+     "name": "ヤマニンサンパ",
+     "winProbability": 0.0689,
+     "winOdds": 11.5,
+     "marketProbability": 0.068902
+    },
+    {
+     "number": 16,
+     "name": "ファインライン",
+     "winProbability": 0.0639,
+     "winOdds": 12.4,
+     "marketProbability": 0.063901
+    },
+    {
+     "number": 12,
+     "name": "アスミル",
+     "winProbability": 0.0532,
+     "winOdds": 14.9,
+     "marketProbability": 0.053179
+    },
+    {
+     "number": 1,
+     "name": "チェレスタ",
+     "winProbability": 0.0466,
+     "winOdds": 17.0,
+     "marketProbability": 0.04661
+    },
+    {
+     "number": 11,
+     "name": "アルテヴェローチェ",
+     "winProbability": 0.0402,
+     "winOdds": 19.7,
+     "marketProbability": 0.040222
+    },
+    {
+     "number": 3,
+     "name": "ヤマニンアルリフラ",
+     "winProbability": 0.0327,
+     "winOdds": 24.2,
+     "marketProbability": 0.032743
+    },
+    {
+     "number": 2,
+     "name": "ムイ",
+     "winProbability": 0.0287,
+     "winOdds": 27.6,
+     "marketProbability": 0.028709
+    },
+    {
+     "number": 7,
+     "name": "ガロンヌ",
+     "winProbability": 0.0218,
+     "winOdds": 36.3,
+     "marketProbability": 0.021828
+    },
+    {
+     "number": 5,
+     "name": "シャドウフューリー",
+     "winProbability": 0.018,
+     "winOdds": 43.9,
+     "marketProbability": 0.018049
+    },
+    {
+     "number": 14,
+     "name": "アンリーロード",
+     "winProbability": 0.0082,
+     "winOdds": 97.1,
+     "marketProbability": 0.00816
+    },
+    {
+     "number": 9,
+     "name": "ラケマーダ",
+     "winProbability": 0.0077,
+     "winOdds": 103.1,
+     "marketProbability": 0.007685
+    },
+    {
+     "number": 13,
+     "name": "アサヒ",
+     "winProbability": 0.0067,
+     "winOdds": 118.2,
+     "marketProbability": 0.006704
+    }
+   ],
+   "oddsUpdatedAt": "05:02:45",
+   "oddsSource": "netkeiba",
+   "honsen": {
+    "number": 4,
+    "name": "スマートワイス",
+    "mark": "◎",
+    "winProbability": 0.1761,
+    "marketProbability": 0.176082
+   },
+   "selected": [
+    {
+     "number": 4,
+     "name": "スマートワイス",
+     "mark": "◎",
+     "winProb": 0.1761,
+     "reason": "4番スマートワイス。単勝4.5倍・市場確率17.6%で、このレースの市場1番手。"
+    },
+    {
+     "number": 8,
+     "name": "インヴォーグ",
+     "mark": "○",
+     "winProb": 0.1761,
+     "reason": "8番インヴォーグ。単勝4.5倍・市場確率17.6%で、このレースの市場2番手。"
+    },
+    {
+     "number": 6,
+     "name": "ミナデオロ",
+     "mark": "▲",
+     "winProb": 0.1441,
+     "reason": "6番ミナデオロ。単勝5.5倍・市場確率14.4%で、このレースの市場3番手。"
+    }
+   ]
+  },
+  {
+   "raceId": "jra-2026-12-12-中山-11",
+   "track": "中山",
+   "raceNumber": 11,
+   "title": "常総S",
+   "startTime": "15:30",
+   "candidates": [
+    {
+     "number": 9,
+     "name": "カナルサンマルタン",
+     "winProbability": 0.2696,
+     "winOdds": 2.5,
+     "marketProbability": 0.318692
+    },
+    {
+     "number": 5,
+     "name": "ソルトブリーズ",
+     "winProbability": 0.1412,
+     "winOdds": 7.4,
+     "marketProbability": 0.107666
+    },
+    {
+     "number": 13,
+     "name": "ラブリージャブリー",
+     "winProbability": 0.1412,
+     "winOdds": 9.7,
+     "marketProbability": 0.082137
+    },
+    {
+     "number": 12,
+     "name": "ロンギングセリーヌ",
+     "winProbability": 0.0988,
+     "winOdds": 19.4,
+     "marketProbability": 0.041069
+    },
+    {
+     "number": 11,
+     "name": "ホウオウスーペリア",
+     "winProbability": 0.0869,
+     "winOdds": 19.0,
+     "marketProbability": 0.041933
+    },
+    {
+     "number": 10,
+     "name": "アイドクレース",
+     "winProbability": 0.0425,
+     "winOdds": 17.2,
+     "marketProbability": 0.046322
+    },
+    {
+     "number": 1,
+     "name": "ルールーリマ",
+     "winProbability": 0.0417,
+     "winOdds": 8.1,
+     "marketProbability": 0.098362
+    },
+    {
+     "number": 8,
+     "name": "ハニードレス",
+     "winProbability": 0.0406,
+     "winOdds": 16.9,
+     "marketProbability": 0.047144
+    },
+    {
+     "number": 3,
+     "name": "テーオーダグラス",
+     "winProbability": 0.0387,
+     "winOdds": 16.4,
+     "marketProbability": 0.048581
+    },
+    {
+     "number": 2,
+     "name": "トーアライデン",
+     "winProbability": 0.0184,
+     "winOdds": 36.3,
+     "marketProbability": 0.021948
+    },
+    {
+     "number": 7,
+     "name": "ワイドアラジン",
+     "winProbability": 0.0157,
+     "winOdds": 24.1,
+     "marketProbability": 0.033059
+    },
+    {
+     "number": 16,
+     "name": "タイキラフター",
+     "winProbability": 0.0157,
+     "winOdds": 39.7,
+     "marketProbability": 0.020069
+    },
+    {
+     "number": 6,
+     "name": "ユキノロイヤル",
+     "winProbability": 0.0135,
+     "winOdds": 27.9,
+     "marketProbability": 0.028557
+    },
+    {
+     "number": 4,
+     "name": "ホウオウムサシ",
+     "winProbability": 0.0124,
+     "winOdds": 40.5,
+     "marketProbability": 0.019672
+    },
+    {
+     "number": 14,
+     "name": "コンドゥイア",
+     "winProbability": 0.0121,
+     "winOdds": 30.0,
+     "marketProbability": 0.026558
+    },
+    {
+     "number": 15,
+     "name": "ミリオンクラウン",
+     "winProbability": 0.0111,
+     "winOdds": 43.7,
+     "marketProbability": 0.018232
+    }
+   ],
+   "oddsUpdatedAt": "09:40:30",
+   "oddsSource": "netkeiba",
+   "honsen": {
+    "number": 9,
+    "name": "カナルサンマルタン",
+    "winProbability": 0.2696,
+    "marketProbability": 0.318692
+   },
+   "selected": [
+    {
+     "number": 9,
+     "name": "カナルサンマルタン",
+     "winProb": 0.2696,
+     "reason": "9番カナルサンマルタン。単勝2.5倍・市場確率31.9%で、このレースの市場1番手。"
+    },
+    {
+     "number": 5,
+     "name": "ソルトブリーズ",
+     "winProb": 0.1412,
+     "reason": "5番ソルトブリーズ。単勝7.4倍・市場確率10.8%で、このレースの市場2番手。"
+    },
+    {
+     "number": 1,
+     "name": "ルールーリマ",
+     "winProb": 0.0417,
+     "reason": "1番ルールーリマ。単勝8.1倍・市場確率9.8%で、このレースの市場3番手。"
+    }
+   ]
+  },
+  {
+   "raceId": "jra-2026-12-12-中京-11",
+   "track": "中京",
+   "raceNumber": 11,
+   "title": "中日新聞杯",
+   "startTime": "15:45",
+   "candidates": [
+    {
+     "number": 7,
+     "name": "サクラファレル",
+     "winProbability": 0.2461,
+     "winOdds": 3.5,
+     "marketProbability": 0.265043
+    },
+    {
+     "number": 12,
+     "name": "ライヒスアドラー",
+     "winProbability": 0.2227,
+     "winOdds": 4.8,
+     "marketProbability": 0.193261
+    },
+    {
+     "number": 6,
+     "name": "ジーティーアダマン",
+     "winProbability": 0.1231,
+     "winOdds": 7.7,
+     "marketProbability": 0.120474
+    },
+    {
+     "number": 17,
+     "name": "サヴォアフェール",
+     "winProbability": 0.1215,
+     "winOdds": 7.7,
+     "marketProbability": 0.120474
+    },
+    {
+     "number": 2,
+     "name": "ミッキーゴールド",
+     "winProbability": 0.0725,
+     "winOdds": 12.9,
+     "marketProbability": 0.071911
+    },
+    {
+     "number": 3,
+     "name": "グランディア",
+     "winProbability": 0.0534,
+     "winOdds": 16.3,
+     "marketProbability": 0.056911
+    },
+    {
+     "number": 8,
+     "name": "アラタマフェーヴル",
+     "winProbability": 0.0283,
+     "winOdds": 31.3,
+     "marketProbability": 0.029637
+    },
+    {
+     "number": 15,
+     "name": "シャイニングソード",
+     "winProbability": 0.0241,
+     "winOdds": 37.5,
+     "marketProbability": 0.024737
+    },
+    {
+     "number": 13,
+     "name": "マテンロウレオ",
+     "winProbability": 0.0232,
+     "winOdds": 41.4,
+     "marketProbability": 0.022407
+    },
+    {
+     "number": 9,
+     "name": "キングスコール",
+     "winProbability": 0.019,
+     "winOdds": 43.7,
+     "marketProbability": 0.021228
+    },
+    {
+     "number": 14,
+     "name": "ヴェローチェエラ",
+     "winProbability": 0.0186,
+     "winOdds": 41.8,
+     "marketProbability": 0.022193
+    },
+    {
+     "number": 1,
+     "name": "レディーヴァリュー",
+     "winProbability": 0.0176,
+     "winOdds": 47.1,
+     "marketProbability": 0.019695
+    },
+    {
+     "number": 18,
+     "name": "レーゼドラマ",
+     "winProbability": 0.0132,
+     "winOdds": 57.4,
+     "marketProbability": 0.016161
+    },
+    {
+     "number": 10,
+     "name": "キングズパレス",
+     "winProbability": 0.013,
+     "winOdds": 76.1,
+     "marketProbability": 0.01219
+    },
+    {
+     "number": 16,
+     "name": "ナムラエイハブ",
+     "winProbability": 0.0036,
+     "winOdds": 252.3,
+     "marketProbability": 0.003677
+    }
+   ],
+   "oddsUpdatedAt": "09:40:15",
+   "oddsSource": "netkeiba",
+   "honsen": {
+    "number": 7,
+    "name": "サクラファレル",
+    "mark": "◎",
+    "winProbability": 0.2461,
+    "marketProbability": 0.265043
+   },
+   "selected": [
+    {
+     "number": 7,
+     "name": "サクラファレル",
+     "mark": "◎",
+     "winProb": 0.2461,
+     "reason": "7番サクラファレル。単勝3.5倍・市場確率26.5%で、このレースの市場1番手。"
+    },
+    {
+     "number": 12,
+     "name": "ライヒスアドラー",
+     "mark": "○",
+     "winProb": 0.2227,
+     "reason": "12番ライヒスアドラー。単勝4.8倍・市場確率19.3%で、このレースの市場2番手。"
+    },
+    {
+     "number": 6,
+     "name": "ジーティーアダマン",
+     "mark": "▲",
+     "winProb": 0.1231,
+     "reason": "6番ジーティーアダマン。単勝7.7倍・市場確率12.0%で、このレースの市場3番手。"
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "points": 48,
+  "amount": 4800,
+  "unitYen": 100,
+  "hitProbability": 0.019175,
+  "legs": [
+   {
+    "raceId": "jra-2026-12-12-中山-10",
+    "picks": [
+     {
+      "number": 14,
+      "name": "アシャカトベ",
+      "winProbability": 0.1762,
+      "marketProbability": 0.253827,
+      "rank": 1,
+      "winOdds": 4.5,
+      "mark": "◎",
+      "reason": "14番アシャカトベ。単勝4.5倍・市場確率17.7%で、このレースの市場1番手。"
+     },
+     {
+      "number": 5,
+      "name": "モーゲンセン",
+      "winProbability": 0.13,
+      "marketProbability": 0.145536,
+      "rank": 2,
+      "winOdds": 7.1,
+      "mark": "▲",
+      "reason": "5番モーゲンセン。単勝7.1倍・市場確率11.2%で、このレースの市場3番手。"
+     }
+    ],
+    "oddsUpdatedAt": "09:40:15",
+    "oddsSource": "netkeiba"
+   },
+   {
+    "raceId": "jra-2026-12-12-中京-10",
+    "picks": [
+     {
+      "number": 11,
+      "name": "ロイドウェバー",
+      "winProbability": 0.1259,
+      "marketProbability": 0.32285,
+      "rank": 1,
+      "winOdds": 2.4,
+      "mark": "▲",
+      "reason": "11番ロイドウェバー。単勝2.4倍・市場確率33.1%で、このレースの市場1番手。"
+     }
+    ],
+    "oddsUpdatedAt": "09:40:15",
+    "oddsSource": "netkeiba"
+   },
+   {
+    "raceId": "jra-2026-12-12-阪神-11",
+    "picks": [
+     {
+      "number": 6,
+      "name": "ミナデオロ",
+      "winProbability": 0.1441,
+      "marketProbability": 0.171204,
+      "rank": 1,
+      "winOdds": 5.5,
+      "mark": "▲",
+      "reason": "6番ミナデオロ。単勝5.5倍・市場確率14.4%で、このレースの市場3番手。"
+     },
+     {
+      "number": 15,
+      "name": "チェルビアット",
+      "winProbability": 0.1071,
+      "marketProbability": 0.149042,
+      "rank": 2,
+      "winOdds": 7.4,
+      "mark": "△",
+      "reason": "オリジナルとオッズを半々で合わせた推定14.9%で、このレースの2番手。"
+     },
+     {
+      "number": 8,
+      "name": "インヴォーグ",
+      "winProbability": 0.1761,
+      "marketProbability": 0.136664,
+      "rank": 3,
+      "winOdds": 4.5,
+      "mark": "○",
+      "reason": "8番インヴォーグ。単勝4.5倍・市場確率17.6%で、このレースの市場2番手。"
+     },
+     {
+      "number": 10,
+      "name": "ヤマニンサンパ",
+      "winProbability": 0.0689,
+      "marketProbability": 0.096319,
+      "rank": 4,
+      "winOdds": 11.5,
+      "mark": "☆",
+      "reason": "オリジナルとオッズを半々で合わせた推定9.6%で、このレースの4番手。"
+     },
+     {
+      "number": 16,
+      "name": "ファインライン",
+      "winProbability": 0.0639,
+      "marketProbability": 0.096197,
+      "rank": 5,
+      "winOdds": 12.4,
+      "reason": "オリジナルとオッズを半々で合わせた推定9.6%で、このレースの5番手。"
+     },
+     {
+      "number": 4,
+      "name": "スマートワイス",
+      "winProbability": 0.1761,
+      "marketProbability": 0.089948,
+      "rank": 6,
+      "winOdds": 4.5,
+      "mark": "◎",
+      "reason": "4番スマートワイス。単勝4.5倍・市場確率17.6%で、このレースの市場1番手。"
+     }
+    ],
+    "oddsUpdatedAt": "05:02:45",
+    "oddsSource": "netkeiba"
+   },
+   {
+    "raceId": "jra-2026-12-12-中山-11",
+    "picks": [
+     {
+      "number": 9,
+      "name": "カナルサンマルタン",
+      "winProbability": 0.2696,
+      "marketProbability": 0.301646,
+      "rank": 1,
+      "winOdds": 2.5,
+      "reason": "9番カナルサンマルタン。単勝2.5倍・市場確率31.9%で、このレースの市場1番手。"
+     }
+    ],
+    "oddsUpdatedAt": "09:40:30",
+    "oddsSource": "netkeiba"
+   },
+   {
+    "raceId": "jra-2026-12-12-中京-11",
+    "picks": [
+     {
+      "number": 17,
+      "name": "サヴォアフェール",
+      "winProbability": 0.1215,
+      "marketProbability": 0.186607,
+      "rank": 1,
+      "winOdds": 7.7,
+      "mark": "△",
+      "reason": "オリジナルとオッズを半々で合わせた推定18.7%で、このレースの1番手。"
+     },
+     {
+      "number": 12,
+      "name": "ライヒスアドラー",
+      "winProbability": 0.2227,
+      "marketProbability": 0.176406,
+      "rank": 2,
+      "winOdds": 4.8,
+      "mark": "○",
+      "reason": "12番ライヒスアドラー。単勝4.8倍・市場確率19.3%で、このレースの市場2番手。"
+     },
+     {
+      "number": 6,
+      "name": "ジーティーアダマン",
+      "winProbability": 0.1231,
+      "marketProbability": 0.156985,
+      "rank": 3,
+      "winOdds": 7.7,
+      "mark": "▲",
+      "reason": "6番ジーティーアダマン。単勝7.7倍・市場確率12.0%で、このレースの市場3番手。"
+     },
+     {
+      "number": 7,
+      "name": "サクラファレル",
+      "winProbability": 0.2461,
+      "marketProbability": 0.146821,
+      "rank": 4,
+      "winOdds": 3.5,
+      "mark": "◎",
+      "reason": "7番サクラファレル。単勝3.5倍・市場確率26.5%で、このレースの市場1番手。"
+     }
+    ],
+    "oddsUpdatedAt": "09:40:15",
+    "oddsSource": "netkeiba"
+   }
+  ],
+  "basis": "original+market"
+ },
+ "plans": {
+  "honsen": {
+   "points": 48,
+   "amount": 4800,
+   "unitYen": 100,
+   "hitProbability": 0.019175,
+   "legs": [
+    {
+     "raceId": "jra-2026-12-12-中山-10",
+     "picks": [
+      {
+       "number": 14,
+       "name": "アシャカトベ",
+       "winProbability": 0.1762,
+       "marketProbability": 0.253827,
+       "rank": 1,
+       "winOdds": 4.5,
+       "mark": "◎",
+       "reason": "14番アシャカトベ。単勝4.5倍・市場確率17.7%で、このレースの市場1番手。"
+      },
+      {
+       "number": 5,
+       "name": "モーゲンセン",
+       "winProbability": 0.13,
+       "marketProbability": 0.145536,
+       "rank": 2,
+       "winOdds": 7.1,
+       "mark": "▲",
+       "reason": "5番モーゲンセン。単勝7.1倍・市場確率11.2%で、このレースの市場3番手。"
+      }
+     ],
+     "oddsUpdatedAt": "09:40:15",
+     "oddsSource": "netkeiba"
+    },
+    {
+     "raceId": "jra-2026-12-12-中京-10",
+     "picks": [
+      {
+       "number": 11,
+       "name": "ロイドウェバー",
+       "winProbability": 0.1259,
+       "marketProbability": 0.32285,
+       "rank": 1,
+       "winOdds": 2.4,
+       "mark": "▲",
+       "reason": "11番ロイドウェバー。単勝2.4倍・市場確率33.1%で、このレースの市場1番手。"
+      }
+     ],
+     "oddsUpdatedAt": "09:40:15",
+     "oddsSource": "netkeiba"
+    },
+    {
+     "raceId": "jra-2026-12-12-阪神-11",
+     "picks": [
+      {
+       "number": 6,
+       "name": "ミナデオロ",
+       "winProbability": 0.1441,
+       "marketProbability": 0.171204,
+       "rank": 1,
+       "winOdds": 5.5,
+       "mark": "▲",
+       "reason": "6番ミナデオロ。単勝5.5倍・市場確率14.4%で、このレースの市場3番手。"
+      },
+      {
+       "number": 15,
+       "name": "チェルビアット",
+       "winProbability": 0.1071,
+       "marketProbability": 0.149042,
+       "rank": 2,
+       "winOdds": 7.4,
+       "mark": "△",
+       "reason": "オリジナルとオッズを半々で合わせた推定14.9%で、このレースの2番手。"
+      },
+      {
+       "number": 8,
+       "name": "インヴォーグ",
+       "winProbability": 0.1761,
+       "marketProbability": 0.136664,
+       "rank": 3,
+       "winOdds": 4.5,
+       "mark": "○",
+       "reason": "8番インヴォーグ。単勝4.5倍・市場確率17.6%で、このレースの市場2番手。"
+      },
+      {
+       "number": 10,
+       "name": "ヤマニンサンパ",
+       "winProbability": 0.0689,
+       "marketProbability": 0.096319,
+       "rank": 4,
+       "winOdds": 11.5,
+       "mark": "☆",
+       "reason": "オリジナルとオッズを半々で合わせた推定9.6%で、このレースの4番手。"
+      },
+      {
+       "number": 16,
+       "name": "ファインライン",
+       "winProbability": 0.0639,
+       "marketProbability": 0.096197,
+       "rank": 5,
+       "winOdds": 12.4,
+       "reason": "オリジナルとオッズを半々で合わせた推定9.6%で、このレースの5番手。"
+      },
+      {
+       "number": 4,
+       "name": "スマートワイス",
+       "winProbability": 0.1761,
+       "marketProbability": 0.089948,
+       "rank": 6,
+       "winOdds": 4.5,
+       "mark": "◎",
+       "reason": "4番スマートワイス。単勝4.5倍・市場確率17.6%で、このレースの市場1番手。"
+      }
+     ],
+     "oddsUpdatedAt": "05:02:45",
+     "oddsSource": "netkeiba"
+    },
+    {
+     "raceId": "jra-2026-12-12-中山-11",
+     "picks": [
+      {
+       "number": 9,
+       "name": "カナルサンマルタン",
+       "winProbability": 0.2696,
+       "marketProbability": 0.301646,
+       "rank": 1,
+       "winOdds": 2.5,
+       "reason": "9番カナルサンマルタン。単勝2.5倍・市場確率31.9%で、このレースの市場1番手。"
+      }
+     ],
+     "oddsUpdatedAt": "09:40:30",
+     "oddsSource": "netkeiba"
+    },
+    {
+     "raceId": "jra-2026-12-12-中京-11",
+     "picks": [
+      {
+       "number": 17,
+       "name": "サヴォアフェール",
+       "winProbability": 0.1215,
+       "marketProbability": 0.186607,
+       "rank": 1,
+       "winOdds": 7.7,
+       "mark": "△",
+       "reason": "オリジナルとオッズを半々で合わせた推定18.7%で、このレースの1番手。"
+      },
+      {
+       "number": 12,
+       "name": "ライヒスアドラー",
+       "winProbability": 0.2227,
+       "marketProbability": 0.176406,
+       "rank": 2,
+       "winOdds": 4.8,
+       "mark": "○",
+       "reason": "12番ライヒスアドラー。単勝4.8倍・市場確率19.3%で、このレースの市場2番手。"
+      },
+      {
+       "number": 6,
+       "name": "ジーティーアダマン",
+       "winProbability": 0.1231,
+       "marketProbability": 0.156985,
+       "rank": 3,
+       "winOdds": 7.7,
+       "mark": "▲",
+       "reason": "6番ジーティーアダマン。単勝7.7倍・市場確率12.0%で、このレースの市場3番手。"
+      },
+      {
+       "number": 7,
+       "name": "サクラファレル",
+       "winProbability": 0.2461,
+       "marketProbability": 0.146821,
+       "rank": 4,
+       "winOdds": 3.5,
+       "mark": "◎",
+       "reason": "7番サクラファレル。単勝3.5倍・市場確率26.5%で、このレースの市場1番手。"
+      }
+     ],
+     "oddsUpdatedAt": "09:40:15",
+     "oddsSource": "netkeiba"
+    }
+   ],
+   "basis": "original+market"
+  },
+  "highPayout": {
+   "points": 48,
+   "amount": 4800,
+   "unitYen": 100,
+   "hitProbability": 0.001844,
+   "legs": [
+    {
+     "raceId": "jra-2026-12-12-中山-10",
+     "picks": [
+      {
+       "number": 5,
+       "name": "モーゲンセン",
+       "winProbability": 0.13,
+       "marketProbability": 0.145536,
+       "rank": 2,
+       "winOdds": 7.1,
+       "mark": "▲",
+       "reason": "5番モーゲンセン。単勝7.1倍・市場確率11.2%で、このレースの市場3番手。"
+      },
+      {
+       "number": 3,
+       "name": "ラインジーク",
+       "winProbability": 0.1652,
+       "marketProbability": 0.124949,
+       "rank": 3,
+       "winOdds": 5.8,
+       "mark": "○",
+       "reason": "3番ラインジーク。単勝5.8倍・市場確率13.7%で、このレースの市場2番手。"
+      }
+     ],
+     "oddsUpdatedAt": "09:40:15",
+     "oddsSource": "netkeiba"
+    },
+    {
+     "raceId": "jra-2026-12-12-中京-10",
+     "picks": [
+      {
+       "number": 13,
+       "name": "プレイザリード",
+       "winProbability": 0.1134,
+       "marketProbability": 0.110802,
+       "rank": 2,
+       "winOdds": 7.1,
+       "mark": "△",
+       "reason": "13番プレイザリード。単勝7.1倍・市場確率11.2%で、このレースの市場3番手。"
+      },
+      {
+       "number": 7,
+       "name": "セナスタイル",
+       "winProbability": 0.1889,
+       "marketProbability": 0.097332,
+       "rank": 3,
+       "winOdds": 7.4,
+       "mark": "○",
+       "reason": "オリジナルとオッズを半々で合わせた推定9.7%で、このレースの3番手。"
+      },
+      {
+       "number": 8,
+       "name": "エリプティクカーブ",
+       "winProbability": 0.2736,
+       "marketProbability": 0.093002,
+       "rank": 4,
+       "winOdds": 4.8,
+       "mark": "◎",
+       "reason": "8番エリプティクカーブ。単勝4.8倍・市場確率16.6%で、このレースの市場2番手。"
+      }
+     ],
+     "oddsUpdatedAt": "09:40:15",
+     "oddsSource": "netkeiba"
+    },
+    {
+     "raceId": "jra-2026-12-12-阪神-11",
+     "picks": [
+      {
+       "number": 15,
+       "name": "チェルビアット",
+       "winProbability": 0.1071,
+       "marketProbability": 0.149042,
+       "rank": 2,
+       "winOdds": 7.4,
+       "mark": "△",
+       "reason": "オリジナルとオッズを半々で合わせた推定14.9%で、このレースの2番手。"
+      },
+      {
+       "number": 8,
+       "name": "インヴォーグ",
+       "winProbability": 0.1761,
+       "marketProbability": 0.136664,
+       "rank": 3,
+       "winOdds": 4.5,
+       "mark": "○",
+       "reason": "8番インヴォーグ。単勝4.5倍・市場確率17.6%で、このレースの市場2番手。"
+      }
+     ],
+     "oddsUpdatedAt": "05:02:45",
+     "oddsSource": "netkeiba"
+    },
+    {
+     "raceId": "jra-2026-12-12-中山-11",
+     "picks": [
+      {
+       "number": 5,
+       "name": "ソルトブリーズ",
+       "winProbability": 0.1412,
+       "marketProbability": 0.126885,
+       "rank": 2,
+       "winOdds": 7.4,
+       "reason": "5番ソルトブリーズ。単勝7.4倍・市場確率10.8%で、このレースの市場2番手。"
+      },
+      {
+       "number": 13,
+       "name": "ラブリージャブリー",
+       "winProbability": 0.1412,
+       "marketProbability": 0.110825,
+       "rank": 3,
+       "winOdds": 9.7,
+       "reason": "オリジナルとオッズを半々で合わせた推定11.1%で、このレースの3番手。"
+      }
+     ],
+     "oddsUpdatedAt": "09:40:30",
+     "oddsSource": "netkeiba"
+    },
+    {
+     "raceId": "jra-2026-12-12-中京-11",
+     "picks": [
+      {
+       "number": 12,
+       "name": "ライヒスアドラー",
+       "winProbability": 0.2227,
+       "marketProbability": 0.176406,
+       "rank": 2,
+       "winOdds": 4.8,
+       "mark": "○",
+       "reason": "12番ライヒスアドラー。単勝4.8倍・市場確率19.3%で、このレースの市場2番手。"
+      },
+      {
+       "number": 6,
+       "name": "ジーティーアダマン",
+       "winProbability": 0.1231,
+       "marketProbability": 0.156985,
+       "rank": 3,
+       "winOdds": 7.7,
+       "mark": "▲",
+       "reason": "6番ジーティーアダマン。単勝7.7倍・市場確率12.0%で、このレースの市場3番手。"
+      }
+     ],
+     "oddsUpdatedAt": "09:40:15",
+     "oddsSource": "netkeiba"
+    }
+   ],
+   "basis": "original+market"
+  }
+ }
+}
