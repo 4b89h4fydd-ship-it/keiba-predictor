@@ -141,6 +141,29 @@ a race netkeiba published no comment table for, and every NAR
 race (the collection lane does not gather comments there), keeps
 its horses comment-less.
 
+Speed-index attach: the same collection lane stores each JRA
+race's netkeiba speed index table as
+``rewrite/data/nk_forward/<date>/jra/speed-index.json``, and the
+materials build already folds the values into the original
+model's features — but the assembled packs' horses carried none
+of them, so the app could not show the numbers the reading used.
+``attach_speed_index`` therefore grafts the values (nk_best /
+nk_avg5 / nk_dist / nk_course / nk_recent) onto the detail's
+horses at the same final point, with the same keying and name
+check as the stable comments.  Display material only — never a
+forecast input — and a horse whose table row is entirely empty
+keeps no block.
+
+Training attach: the keibabook lane stores the JRA training
+report (final-work arrow and summary, plus the card's stable
+talk) as ``rewrite/data/kb_forward/<date>/training.json``, keyed
+by the pack race id itself.  The original model reads the file
+directly, but again the packs' horses carried none of it.
+``attach_training`` grafts arrow / summary / danwa onto the
+detail's horses at the same final point, with the same name
+check.  Display material only; NAR races (whose rows in the
+file are empty by construction) stay without.
+
 Original view: at the same final point, after the comments,
 ``attach_researched_original`` grafts the app's second forecast
 (オリジナル) from the morning's horse-by-horse researched
@@ -843,8 +866,8 @@ def refresh_career_readiness(model: DayModel) -> list[str]:
     return refreshed
 
 
-def _nk_forward_dir(out_dir: Path) -> Path | None:
-    """Locate ``rewrite/data/nk_forward`` above the pack tree.
+def _forward_dir(out_dir: Path, name: str) -> Path | None:
+    """Locate ``rewrite/data/<name>`` above the pack tree.
 
     Every lane builds with ``--out-dir arvexq/ui/static/api-static``
     inside a full checkout, so the materials tree is a sibling of
@@ -854,10 +877,20 @@ def _nk_forward_dir(out_dir: Path) -> Path | None:
     """
     here = out_dir.resolve()
     for cand in (here, *here.parents):
-        nk = cand / "rewrite" / "data" / "nk_forward"
-        if nk.is_dir():
-            return nk
+        sub = cand / "rewrite" / "data" / name
+        if sub.is_dir():
+            return sub
     return None
+
+
+def _nk_forward_dir(out_dir: Path) -> Path | None:
+    """Locate ``rewrite/data/nk_forward`` above the pack tree."""
+    return _forward_dir(out_dir, "nk_forward")
+
+
+def _kb_forward_dir(out_dir: Path) -> Path | None:
+    """Locate ``rewrite/data/kb_forward`` above the pack tree."""
+    return _forward_dir(out_dir, "kb_forward")
 
 
 def attach_stable_comments(model: DayModel, out_dir: Path) -> dict:
@@ -946,6 +979,220 @@ def attach_stable_comments(model: DayModel, out_dir: Path) -> dict:
         return {"races": 0, "horses": 0}
     if report["horses"]:
         print("STATIC_API_STABLE_COMMENTS", model.date,
+              "races", report["races"], "horses", report["horses"])
+    return report
+
+
+def _graft_disabled(env_name: str) -> bool:
+    """True when a material graft's kill switch is set.
+
+    Same switch shape as the stable comments (on by default;
+    0 / off / false / no disables and strips).
+    """
+    return os.environ.get(env_name, "1").strip().lower() \
+        in ("0", "off", "false", "no")
+
+
+def _strip_horse_key(model: DayModel, key: str) -> None:
+    for detail in model.details.values():
+        if isinstance(detail, dict):
+            for h in detail.get("horses") or []:
+                if isinstance(h, dict):
+                    h.pop(key, None)
+
+
+def _is_jra_detail(rid: Any, detail: dict) -> bool:
+    return str(rid).startswith("jra-") \
+        or detail.get("circuit") == "中央"
+
+
+_SPEED_INDEX_FIELDS = ("nk_best", "nk_avg5", "nk_dist", "nk_course",
+                       "nk_recent")
+
+
+def attach_speed_index(model: DayModel, out_dir: Path) -> dict:
+    """Graft the collected netkeiba speed index onto JRA details.
+
+    Source of truth is the collection lane's material file
+    ``nk_forward/<date>/jra/speed-index.json``.  A horse receives
+    ``speedIndex = {"nk_best": ..., "nk_avg5": ..., "nk_dist":
+    ..., "nk_course": ..., "nk_recent": [...], "source":
+    "netkeiba"}`` (only the values the table actually carries)
+    when its race's table was collected, the horse number
+    matches, and the material's horse name agrees with the
+    roster name when both are present.  A row whose values are
+    all empty grafts nothing.  Display material only — never a
+    forecast input.  Fail-soft: any problem leaves the model
+    untouched.  Returns attach counts.
+    """
+    report = {"races": 0, "horses": 0}
+    # Same switch shape as the stable comments (2026-12-13,
+    # owner: collected materials are reading material for the
+    # packs): on by default; ARVEXQ_PUBLISH_SPEED_INDEX=0 / off /
+    # false is the kill switch and strips any grafted block.
+    if _graft_disabled("ARVEXQ_PUBLISH_SPEED_INDEX"):
+        _strip_horse_key(model, "speedIndex")
+        return report
+    if not DATE_RE.match(model.date or ""):
+        return report
+    try:
+        nk_dir = _nk_forward_dir(out_dir)
+        if nk_dir is None:
+            return report
+        path = nk_dir / model.date / "jra" / "speed-index.json"
+        if not path.is_file():
+            return report
+        material = json.loads(path.read_text(encoding="utf-8"))
+        boxes = material.get("races") or {}
+        if not isinstance(boxes, dict):
+            return report
+        for rid, detail in model.details.items():
+            if not isinstance(detail, dict):
+                continue
+            if not _is_jra_detail(rid, detail):
+                continue
+            nk_id = str(detail.get("netkeibaRaceId") or "")
+            box = boxes.get(nk_id)
+            if not isinstance(box, dict):
+                continue
+            entries = box.get("horses") or {}
+            if not isinstance(entries, dict):
+                continue
+            attached = 0
+            for horse in detail.get("horses") or []:
+                no = _horse_number(horse)
+                if no <= 0:
+                    continue
+                entry = entries.get(str(no))
+                if not isinstance(entry, dict):
+                    continue
+                entry_name = str(entry.get("name") or "").strip()
+                if entry_name and _horse_name(horse) \
+                        and entry_name != _horse_name(horse):
+                    # Roster numbering disagrees with the material:
+                    # never hand a horse another horse's index row.
+                    continue
+                block: dict[str, Any] = {}
+                for field in _SPEED_INDEX_FIELDS:
+                    value = entry.get(field)
+                    if value is None:
+                        continue
+                    if isinstance(value, list) and not any(
+                            v is not None for v in value):
+                        continue
+                    block[field] = value
+                if not block:
+                    continue
+                block["source"] = "netkeiba"
+                horse["speedIndex"] = block
+                attached += 1
+            if attached:
+                detail["speedIndexHorses"] = attached
+                report["races"] += 1
+                report["horses"] += attached
+    except Exception as exc:  # the index never blocks a build
+        print("STATIC_API_SPEED_INDEX_WARN", repr(exc))
+        return {"races": 0, "horses": 0}
+    if report["horses"]:
+        print("STATIC_API_SPEED_INDEX", model.date,
+              "races", report["races"], "horses", report["horses"])
+    return report
+
+
+def attach_training(model: DayModel, out_dir: Path) -> dict:
+    """Graft the collected keibabook training material onto JRA details.
+
+    Source of truth is the keibabook lane's material file
+    ``kb_forward/<date>/training.json``, whose races are keyed by
+    the pack race id itself.  A horse receives ``training =
+    {"arrow": ..., "summary": ..., "danwa": ..., "source":
+    "keibabook"}`` (only the fields the material actually
+    carries: the final-work arrow and summary from the training
+    rows, the stable talk from the race card) when the horse
+    number matches and the training row's horse name agrees with
+    the roster name when both are present.  Display material
+    only — never a forecast input.  Fail-soft: any problem
+    leaves the model untouched.  Returns attach counts.
+    """
+    report = {"races": 0, "horses": 0}
+    # Same switch shape as the stable comments (2026-12-13,
+    # owner: collected materials are reading material for the
+    # packs): on by default; ARVEXQ_PUBLISH_TRAINING=0 / off /
+    # false is the kill switch and strips any grafted block.
+    if _graft_disabled("ARVEXQ_PUBLISH_TRAINING"):
+        _strip_horse_key(model, "training")
+        return report
+    if not DATE_RE.match(model.date or ""):
+        return report
+    try:
+        kb_dir = _kb_forward_dir(out_dir)
+        if kb_dir is None:
+            return report
+        path = kb_dir / model.date / "training.json"
+        if not path.is_file():
+            return report
+        material = json.loads(path.read_text(encoding="utf-8"))
+        boxes = material.get("races") or {}
+        if not isinstance(boxes, dict):
+            return report
+        for rid, detail in model.details.items():
+            if not isinstance(detail, dict):
+                continue
+            if not _is_jra_detail(rid, detail):
+                continue
+            box = boxes.get(str(rid)) \
+                or boxes.get(str(detail.get("id") or ""))
+            if not isinstance(box, dict):
+                continue
+            entries = box.get("horses") or {}
+            if not isinstance(entries, dict):
+                entries = {}
+            card = box.get("card") or {}
+            if not isinstance(card, dict):
+                card = {}
+            attached = 0
+            for horse in detail.get("horses") or []:
+                no = _horse_number(horse)
+                if no <= 0:
+                    continue
+                entry = entries.get(str(no))
+                if not isinstance(entry, dict):
+                    entry = None
+                if entry is not None:
+                    entry_name = str(entry.get("name") or "").strip()
+                    if entry_name and _horse_name(horse) \
+                            and entry_name != _horse_name(horse):
+                        # Roster numbering disagrees with the
+                        # material: never hand a horse another
+                        # horse's training row or stable talk.
+                        continue
+                block: dict[str, Any] = {}
+                if entry is not None:
+                    arrow = str(entry.get("arrow") or "").strip()
+                    if arrow:
+                        block["arrow"] = arrow
+                    summary = str(entry.get("summary") or "").strip()
+                    if summary:
+                        block["summary"] = summary
+                card_entry = card.get(str(no))
+                if isinstance(card_entry, dict):
+                    danwa = str(card_entry.get("danwa") or "").strip()
+                    if danwa:
+                        block["danwa"] = danwa
+                if not block:
+                    continue
+                block["source"] = "keibabook"
+                horse["training"] = block
+                attached += 1
+            if attached:
+                detail["trainingHorses"] = attached
+                report["races"] += 1
+                report["horses"] += attached
+    except Exception as exc:  # training never blocks a build
+        print("STATIC_API_TRAINING_WARN", repr(exc))
+        return {"races": 0, "horses": 0}
+    if report["horses"]:
+        print("STATIC_API_TRAINING", model.date,
               "races", report["races"], "horses", report["horses"])
     return report
 
@@ -1877,6 +2124,13 @@ def main() -> int:
         # the one point every lane's packs pass through — or the
         # app and the per-horse diagnosis never see them.
         attach_stable_comments(model, Path(args.out_dir))
+        # Same point for the speed index and the keibabook
+        # training material: both live only as material files,
+        # so graft them onto the assembled JRA details here too,
+        # or the app never sees the numbers and the training
+        # reading the original model used.
+        attach_speed_index(model, Path(args.out_dir))
+        attach_training(model, Path(args.out_dir))
         # Same point for the original view: the only original
         # the packs carry is the morning's horse-by-horse
         # researched reading, committed as a data file and
