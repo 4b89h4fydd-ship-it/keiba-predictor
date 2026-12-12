@@ -124,3 +124,93 @@ class ResearchedOnlyTest(TestCase):
                 _model({RID: detail}), out)
             self.assertEqual(report["races"], 0)
             self.assertNotIn("fourPillar", detail)
+
+
+def _block8(marks):
+    return {
+        "version": "original-v1", "label": "オリジナル",
+        "method": "owner-procedure-researched-v1",
+        "generation": "researched", "oddsUsed": False,
+        "horses": [{"horseNumber": no, "mark": marks.get(no, "")}
+                   for no in range(1, 9)],
+        "ticketPlan": {"type": "3連複流し"},
+    }
+
+
+_TOP3 = {1: 0.30, 2: 0.55, 3: 0.20, 4: 0.15, 5: 0.10,
+         6: 0.08, 7: 0.05, 8: 0.02}
+
+
+def _detail8(top3=None):
+    top3 = top3 or _TOP3
+    return {
+        "id": RID, "date": DATE,
+        "horses": [{"horseNumber": no, "top3Probability": top3[no]}
+                   for no in range(1, 9)],
+        "predictionMarks": [{"horseNumber": 2, "mark": "◎"}],
+    }
+
+
+def _attach(root, block, detail):
+    out = _out_dir(root)
+    _write_day(root, {RID: block})
+    return ro.attach_researched_original(_model({RID: detail}), out)
+
+
+def _marks(detail):
+    return {h["horseNumber"]: h.get("mark")
+            for h in detail["fourPillar"]["horses"]}
+
+
+class MarkMeasuresTest(TestCase):
+    """印の処置 1 and 2 (2026-12-13, owner-approved)."""
+
+    def test_honmei_swaps_to_strongest_marked_top3(self):
+        with TemporaryDirectory() as td:
+            detail = _detail8()
+            _attach(Path(td), _block8({1: "◎", 2: "○", 3: "▲",
+                                       4: "△", 5: "△", 6: "△"}),
+                    detail)
+            marks = _marks(detail)
+            self.assertEqual(marks[2], "◎")
+            self.assertEqual(marks[1], "○")
+            guard = detail["fourPillar"]["honmeiTop3Guard"]
+            self.assertTrue(guard["applied"])
+            self.assertEqual((guard["from"], guard["to"]), (1, 2))
+
+    def test_honmei_kept_within_band(self):
+        with TemporaryDirectory() as td:
+            top3 = {**_TOP3, 1: 0.50, 2: 0.53}
+            detail = _detail8(top3)
+            _attach(Path(td), _block8({1: "◎", 2: "○", 3: "▲"}),
+                    detail)
+            self.assertEqual(_marks(detail)[1], "◎")
+            self.assertNotIn("honmeiTop3Guard", detail["fourPillar"])
+
+    def test_insert_cap_keeps_two_and_demotes_the_rest(self):
+        with TemporaryDirectory() as td:
+            detail = _detail8()
+            _attach(Path(td), _block8({1: "◎", 2: "○", 3: "▲",
+                                       4: "△", 5: "△", 6: "△",
+                                       7: "△", 8: "△"}), detail)
+            horses = {h["horseNumber"]: h
+                      for h in detail["fourPillar"]["horses"]}
+            # Base by top3 is {2,1,3,4,5}; 6,7,8 are inserts.
+            self.assertTrue(horses[6]["materialInsert"])
+            self.assertTrue(horses[7]["materialInsert"])
+            self.assertEqual(horses[8]["mark"], "押")
+            self.assertTrue(horses[8]["materialInsertDemoted"])
+            cap = detail["fourPillar"]["materialInsertCap"]
+            self.assertEqual(cap["keptInserts"], [6, 7])
+            self.assertEqual(cap["demoted"], [8])
+            self.assertEqual(cap["droppedBase"], [])
+
+    def test_no_top3_data_no_guard(self):
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            out = _out_dir(root)
+            _write_day(root, {RID: _block()})
+            detail = _detail()  # horses carry no top3Probability
+            ro.attach_researched_original(_model({RID: detail}), out)
+            self.assertNotIn("honmeiTop3Guard", detail["fourPillar"])
+            self.assertNotIn("materialInsertCap", detail["fourPillar"])
