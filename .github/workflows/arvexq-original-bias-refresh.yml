@@ -19,6 +19,13 @@ name: arvexq-original-bias-refresh
 # result/static lanes' completions also trigger this; the
 # script is a no-op when nothing changed, and the commit step
 # below only pushes when the refresh actually moved a bias.
+#
+# The hourly :47 cadence runs the full evening (17:47 / 19:47
+# added 2026-12-13) because the auto-publish singles now wait
+# for this refresh: each single is composed only once the pack's
+# bias counts every finished race at its course (the just-before
+# measurement gate), so a missing hour would hold the evening
+# singles — the Kochi final among them — on a stale bias.
 
 on:
   workflow_run:
@@ -32,7 +39,9 @@ on:
     - cron: "47 5 * * *"    # 14:47 JST
     - cron: "47 6 * * *"    # 15:47 JST
     - cron: "47 7 * * *"    # 16:47 JST
+    - cron: "47 8 * * *"    # 17:47 JST
     - cron: "47 9 * * *"    # 18:47 JST
+    - cron: "47 10 * * *"   # 19:47 JST
     - cron: "17 11 * * *"   # 20:17 JST
   workflow_dispatch:
     inputs:
