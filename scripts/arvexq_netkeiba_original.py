@@ -852,6 +852,48 @@ def fit_rank(before: str, labels: dict):
 RANK: dict | None = None
 
 
+#: 材料チェック (owner 2026-12-12 "今からなおせ", after 中央 lost money on
+#: days whose materials were missing: 12/5-12/6 had no 騎手 data, 12/12
+#: lost every 競馬ブック table). A race is withheld - no marks, no
+#: tickets - unless every required group below has a value for at least
+#: half of the runners. Groups are the ones that are normally present
+#: (measured 12/5-12/12); a group that is routinely absent (地方の調教,
+#: 地方の競馬ブック) is not required, so the gate fires on breakage,
+#: not on what the source never had.
+GATE_GROUPS = {
+    "タイム指数": ("nk_best",),
+    "新聞の印": ("press",),
+    "騎手": ("jockey_course",),
+    "前走": ("prev_fin",),
+    "競馬ブック": ("kb_press", "kb_arrow", "kb_danwa"),
+}
+GATE_REQUIRED = {
+    "jra": ("タイム指数", "新聞の印", "騎手", "前走", "競馬ブック"),
+    "nar": ("タイム指数", "新聞の印", "騎手", "前走"),
+}
+GATE_MIN_SHARE = 0.5
+#: Day-level alarm: this share of a circuit's races withheld means a
+#: source broke, not that a few races are thin.
+GATE_DAY_ALARM = 0.3
+
+
+def material_gate(rid: str, field: list[int], pcts: dict) -> list[str]:
+    """Names of the required material groups that fewer than half the
+    runners have. Empty list = the race may be published.
+    ARVEXQ_MATERIAL_GATE=off turns the check off (emergency only)."""
+    if os.environ.get("ARVEXQ_MATERIAL_GATE", "").lower() == "off":
+        return []
+    req = GATE_REQUIRED.get(rid[:3], ())
+    out = []
+    for g in req:
+        feats = GATE_GROUPS[g]
+        have = sum(1 for n in field
+                   if any((pcts.get(n) or {}).get(f) is not None for f in feats))
+        if not field or have / len(field) < GATE_MIN_SHARE:
+            out.append(g)
+    return out
+
+
 def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                 own_race: dict | None = None) -> dict | None:
     field = sorted(int(h["horseNumber"]) for h in detail.get("horses") or []
@@ -866,6 +908,9 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
     if len(field) < 2:
         return None
     s, p, pcts, raws, contrib = predict(fitted, with_prev(rid, horses), field, _num(detail.get("distance")))
+    missing = material_gate(rid, field, pcts)
+    if missing:
+        return {"_withheld": missing}
     if RANK:
         p = _soft(RANK["model"].predict(rank_features(rid, field, raws)), RANK["T"])
     blended = False
@@ -957,7 +1002,7 @@ def build_day(date: str) -> dict:
         det = _detail(rid)
         if isinstance(det, dict):
             details[rid] = det
-    races, skipped = {}, []
+    races, skipped, withheld = {}, [], {}
     for rid, det in details.items():
         if det.get("surface") == "障害" or "帯広" in rid:
             skipped.append(rid)
@@ -967,13 +1012,23 @@ def build_day(date: str) -> dict:
             skipped.append(rid)
             continue
         blk = build_block(rid, det, mr, fitted, agg, details, own.get(rid))
-        if blk:
+        if blk and blk.get("_withheld"):
+            withheld[rid] = {"missing": blk["_withheld"]}
+            print("NK_GATE_WITHHELD", rid, "材料不足:", "・".join(blk["_withheld"]))
+        elif blk:
             races[rid] = blk
-    print("NK_ORIGINAL", date, "races", len(races), "skipped", len(skipped),
+    for c, name in (("jra", "中央"), ("nar", "地方")):
+        held = [r for r in withheld if r.startswith(c)]
+        total = len(held) + sum(1 for r in races if r.startswith(c))
+        if total and len(held) / total >= GATE_DAY_ALARM:
+            groups = sorted({g for r in held for g in withheld[r]["missing"]})
+            print(f"::error::{name}の材料が足りません：{len(held)}/{total}レースを見送り"
+                  f"（欠けている材料：{'・'.join(groups)}）。収集を確認してください")
+    print("NK_ORIGINAL", date, "races", len(races), "withheld", len(withheld), "skipped", len(skipped),
           "ownBlend", sum(1 for b in races.values() if b.get("ownDataBlend")),
           "trainRaces", fitted["races"], "T", round(fitted["T"], 2))
     return {"date": date, "version": "original-researched-v1",
-            "generator": METHOD, "races": races}
+            "generator": METHOD, "races": races, "withheld": withheld}
 
 
 # --------------------------------------------------------- evaluation

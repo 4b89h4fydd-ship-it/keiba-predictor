@@ -73,6 +73,13 @@ def check(date: str, now: dt.datetime) -> dict:
     should = [rid for rid in ids if "帯広" not in rid and surf.get(rid) != "障害"]
     orig = load(os.path.join(ROOT, "rewrite", "data", "original_researched", f"{date}.json")) or {}
     oraces = orig.get("races") or {}
+    # 材料チェックで見送ったレース (2026-12-12): rerunning the marks
+    # cannot fill them, so they are reported, not "fixed".
+    held = orig.get("withheld") or {}
+    if held:
+        groups = sorted({g for v in held.values() if isinstance(v, dict) for g in v.get("missing") or []})
+        problems.append(f"材料不足で予想を見送り：{len(held)}レース（欠けている材料：{'・'.join(groups)}）")
+    should = [rid for rid in should if rid not in held]
     no_mark = [rid for rid in should if not any(
         isinstance(h, dict) and h.get("mark") == "◎" for h in (oraces.get(rid) or {}).get("horses") or [])]
     if no_mark:

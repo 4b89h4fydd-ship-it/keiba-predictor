@@ -240,6 +240,53 @@ def collect_day(s, date: str, circuits: list[str], extra: bool = False) -> dict:
     return out
 
 
+def _filled(v) -> bool:
+    return v not in (None, "", {}, [])
+
+
+def _merge_card(old: dict, new: dict) -> dict:
+    """Per horse and per field: a value only replaces an earlier one
+    when it is not empty (a later fetch that comes back blank keeps
+    what was already saved)."""
+    out = {}
+    for n in set(old) | set(new):
+        h = dict(old.get(n) or {})
+        for k, v in (new.get(n) or {}).items():
+            if _filled(v) or k not in h:
+                h[k] = v
+        out[n] = h
+    return out
+
+
+def merge_day(old: dict, new: dict) -> dict:
+    """2026-12-12: the race-day morning run re-fetched the day and the
+    training pages came back empty, overwriting the full tables saved
+    the evening before (all 36 中央 races lost their 調教 and marks).
+    A race keeps its earlier training table unless the new fetch has at
+    least as many horses with rows, and races missing from the new
+    fetch are kept."""
+    races = dict((old or {}).get("races") or {})
+    for rid, nr in (new.get("races") or {}).items():
+        orace = races.get(rid)
+        if not orace:
+            races[rid] = nr
+            continue
+        def score(r):
+            hs = r.get("horses") or {}
+            return (sum(1 for h in hs.values() if h.get("rows")), len(hs))
+        merged = dict(orace)
+        if score(nr) >= score(orace):
+            merged["horses"] = nr.get("horses") or {}
+        else:
+            print("KB_KEPT", rid, "old", score(orace), "new", score(nr))
+        if "kbId" in nr:
+            merged["kbId"] = nr["kbId"]
+        if "card" in nr or "card" in orace:
+            merged["card"] = _merge_card(orace.get("card") or {}, nr.get("card") or {})
+        races[rid] = merged
+    return {**new, "races": races}
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dates", required=True, help="comma-separated YYYY-MM-DD")
@@ -259,6 +306,13 @@ def main() -> int:
         if not body["races"]:
             print("KB_EMPTY", date)
             continue
+        if os.path.exists(path):
+            try:
+                with open(path, encoding="utf-8") as f:
+                    old = json.load(f)
+                body = merge_day(old, body)
+            except (OSError, ValueError) as exc:
+                print("KB_MERGE_SKIP", date, exc)
         with_rows = sum(1 for r in body["races"].values()
                         for h in r["horses"].values() if h["rows"])
         total = sum(len(r["horses"]) for r in body["races"].values())

@@ -6,6 +6,13 @@
 - 作業の記録として正なのは**コミットとPR**です。このファイルは「現在の状態の要約」であり、履歴の代替ではありません。
 - ユーザー（野中 龍一）が両AIの橋渡しをします。ユーザーの明示指示はこのファイルの記述より優先します。
 
+## 0c. 2026-12-12 更新（Claude）
+
+- **材料チェック（関門）**：`arvexq_netkeiba_original.material_gate`。必須材料（中央＝タイム指数・新聞の印・騎手・前走・競馬ブック、地方＝タイム指数・新聞の印・騎手・前走）のどれかが出走馬の半分未満なら、そのレースは印も買い目も出さず `withheld` に理由を記録。1日の3割以上を見送ると `::error::` を出す。`arvexq_daily_health` は見送りを「材料不足」として報告し、印の作り直しはしない。緊急時のみ `ARVEXQ_MATERIAL_GATE=off`。12/6 に当てると中央・地方とも全レース見送り（騎手が0%だった日）。
+- **競馬ブックの上書きバグ**：レース当日朝の再収集で調教ページが空になり、前夜の完全なデータを上書きしていた（12/12 中央36レース分が消失→非公開リポで復元済み）。`keibabook_training_collect.merge_day` で、新しい取得の方が馬数・行数が少ない場合は前のデータを残す。
+- **未解決の材料**：脚質（styleClass が全頭 null）、対戦成績（duels が常に0）、調子の偏差値（約2割）、学習用過去データ（4〜11月）に前走・調教・競馬ブックなど13項目が無い。
+- **中央の検証（4〜11月 1,272R、日付順）**：モデルの◎はオッズより予想精度が低く（LL 2.23 vs 1.88）、オッズに1割混ぜても悪化。36通りの買い方で100%超えなし（最良は半々の3連複◎○▲1点 91%）。
+
 ## 0b. 2026-12-09 更新（Claude）
 
 - **ネット競馬のデータは非公開リポジトリ `arvexq-nk-private` へ移動**（規約14条1項。本人承認）。公開側では .gitignore 済み：`nk_forward / nk_materials / nk_results / original_materials / oddsfree_* / research/{equipment,horse_news,nar_comment_probe,training,training_oikiri,backfill}`。各ワークフローは `.github/actions/nk-private`（pull/push、secret `NK_PRIVATE_TOKEN`）で読み書き。公開リポの履歴からも削除済み（本人が history-purge を実行）。パックへの厩舎コメント転載は停止。**これらのパスを公開側にコミットしないこと。**
