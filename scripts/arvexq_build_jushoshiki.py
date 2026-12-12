@@ -528,6 +528,20 @@ def _blend(market: dict, original: dict | None) -> tuple[dict, bool]:
     tot = sum(raw.values())
     return {n: v / tot for n, v in raw.items()}, True
 
+def _original_marks(date: str) -> dict:
+    """{race id: {horse number: mark}} from the app's own marks (the
+    original engine, no odds) -- the WIN5 picks show the same marks as
+    the race card (owner 2026-12-12: "ウィン5もちゃんとしてよ")."""
+    path = ROOT / "rewrite" / "data" / "original_researched" / f"{date}.json"
+    try:
+        blocks = json.loads(path.read_text(encoding="utf-8")).get("races") or {}
+    except (OSError, ValueError):
+        return {}
+    return {rid: {int(h["horseNumber"]): str(h.get("mark") or "")
+                  for h in blk.get("horses") or [] if isinstance(h, dict) and h.get("horseNumber")}
+            for rid, blk in blocks.items() if isinstance(blk, dict)}
+
+
 def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
     """The published WIN5 bet plans (2026-12-04 basis): 本線版 and
     高配当版, built by the shared allocator on each race's base
@@ -545,6 +559,7 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
         # builder receives no movements.
         movements.append({})
     orig_all = _original_race_probs(date)
+    orig_marks = _original_marks(date)
     blended_any = False
     for i, race in enumerate(races):
         b, ok = _blend(leg_probs[i], orig_all.get(race["raceId"]))
@@ -568,10 +583,19 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
                 if isinstance(s, dict) and s.get("number") is not None and s.get("reason")
             }
             marks_by_name = marks_by_id.get(race["raceId"], {})
+            own_marks = orig_marks.get(race["raceId"]) or {}
+            own_probs = orig_all.get(race["raceId"]) or {}
             picks = []
             for n, p in order[:count]:
                 c = by_number[n]
-                reason = selected_reasons.get(n)
+                reason = None
+                if blended_any and own_probs.get(n):
+                    mk = own_marks.get(n) or "無印"
+                    odds_txt = f"・単勝{c['winOdds']}倍" if c.get("winOdds") else ""
+                    reason = (f"{n}番{c.get('name') or ''}。印{mk}（オリジナル勝率{_pct(own_probs[n])}"
+                              f"{odds_txt}）、オッズと合わせた推定{_pct(p)}でこのレースの{rank[n]}番手。")
+                if not reason:
+                    reason = selected_reasons.get(n)
                 if not reason:
                     if blended_any:
                         reason = (f"オリジナルとオッズを半々で合わせた推定{_pct(p)}で、"
@@ -586,13 +610,13 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
                 pick = {
                     "number": n,
                     "name": str(c.get("name") or ""),
-                    "winProbability": float(c.get("winProbability") or 0),
+                    "winProbability": float(own_probs.get(n) or c.get("winProbability") or 0),
                     "marketProbability": round(p, 6),
                     "rank": rank[n],
                 }
                 if c.get("winOdds") is not None:
                     pick["winOdds"] = c["winOdds"]
-                mark = marks_by_name.get(str(c.get("name") or ""))
+                mark = own_marks.get(n) if own_marks else marks_by_name.get(str(c.get("name") or ""))
                 if mark:
                     pick["mark"] = mark
                 pick["reason"] = reason
