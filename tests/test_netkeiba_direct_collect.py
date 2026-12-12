@@ -1668,3 +1668,65 @@ class DebutAndVerdictTests(unittest.TestCase):
             failures, self._targets(3),
             premium_confirmed=True, premium_expected=True)
         self.assertEqual(reasons, [])
+
+
+def _head_html(page_title, h1="テストレース"):
+    return ("<html><head><title>" + page_title + "</title></head>"
+            "<body>"
+            '<h1 class="RaceName">' + h1 + "</h1>"
+            '<div class="RaceData01">15:40発走 / 芝1600m / 天候:晴 / '
+            "馬場:良</div></body></html>")
+
+
+class RaceHeadGradeTests(unittest.TestCase):
+    """parse_race_head の grade: ネット競馬の出馬表ページは
+    <title> が「阪神ＪＦ(G1) 出馬表 | …」の形でグレードを
+    レース名の直後に括弧書きする（2026-12-13 実物で確認）。
+    その表記を拾い、無いレースでは None のままにする。"""
+
+    def test_grade_g1_from_page_title(self):
+        head = nk.parse_race_head(_head_html(
+            "阪神ＪＦ(G1) 出馬表 | 2026年12月13日 阪神11R "
+            "レース情報(JRA) - netkeiba", "阪神JF"))
+        self.assertEqual(head["grade"], "G1")
+        self.assertEqual(head["title"], "阪神JF")
+
+    def test_grade_g3_capella(self):
+        head = nk.parse_race_head(_head_html(
+            "カペラＳ(G3) 出馬表 | 2026年12月13日 中山11R "
+            "レース情報(JRA) - netkeiba", "カペラS"))
+        self.assertEqual(head["grade"], "G3")
+
+    def test_grade_g3_chunichi(self):
+        head = nk.parse_race_head(_head_html(
+            "中日新聞杯(G3) 出馬表 | 2026年12月12日 中京11R "
+            "レース情報(JRA) - netkeiba", "中日新聞杯"))
+        self.assertEqual(head["grade"], "G3")
+
+    def test_grade_jpn3(self):
+        head = nk.parse_race_head(_head_html(
+            "クイーン賞(Jpn3) 出馬表 | 2026年12月3日 船橋11R "
+            "レース情報(地方競馬) - netkeiba", "クイーン賞"))
+        self.assertEqual(head["grade"], "Jpn3")
+
+    def test_grade_fullwidth_parens_and_roman_numerals(self):
+        head = nk.parse_race_head(_head_html(
+            "テストＳ（Ｇ２） 出馬表 | レース情報(JRA) - netkeiba",
+            "テストS"))
+        self.assertEqual(head["grade"], "G2")
+        head = nk.parse_race_head(_head_html(
+            "テスト杯(GⅡ) 出馬表 | レース情報(JRA) - netkeiba",
+            "テスト杯"))
+        self.assertEqual(head["grade"], "G2")
+
+    def test_no_grade_for_class_parentheses(self):
+        head = nk.parse_race_head(_head_html(
+            "甲東特別(2勝クラス) 出馬表 | 2026年12月13日 阪神12R "
+            "レース情報(JRA) - netkeiba", "甲東特別"))
+        self.assertIsNone(head["grade"])
+
+    def test_no_grade_without_marker(self):
+        head = nk.parse_race_head(_head_html(
+            "知立S 出馬表 | 2026年12月12日 中京11R "
+            "レース情報(JRA) - netkeiba", "知立S"))
+        self.assertIsNone(head["grade"])

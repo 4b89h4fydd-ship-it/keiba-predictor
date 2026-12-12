@@ -2667,6 +2667,37 @@ def _db_bare_race_name(race_name):
     return n.strip()
 
 
+_HEAD_GRADE_FOLD = str.maketrans({
+    "（": "(", "）": ")", "Ｇ": "G", "Ｊ": "J", "ｐ": "p", "ｎ": "n",
+    "Ⅰ": "I", "Ⅱ": "II", "Ⅲ": "III",
+    "１": "1", "２": "2", "３": "3"})
+_HEAD_GRADE_RE = re.compile(r"\((JG|Jpn|G)(I{1,3}|[123])\)", re.I)
+
+
+def _head_grade_of(text):
+    """見出し文字列（出馬表ページのタイトル等）→ グレード表記。
+
+    ネット競馬の出馬表ページは <title> が
+    「阪神ＪＦ(G1) 出馬表 | …」「カペラＳ(G3) 出馬表 | …」の形で、
+    レース名の直後にグレードを括弧書きする（DB の成績ページの
+    (G1)/(Jpn3) と同じ流儀で、実物で確認済み 2026-12-13）。
+    全角括弧・全角英字・ローマ数字の揺れは半角へ寄せてから
+    _DB_GRADE_RE と同じ括弧形式で拾う。通常レースの
+    「(2勝クラス)」のような括弧はグレード形式に一致しないので
+    拾わない。拾えなければ None（推測で埋めない）。
+    戻り値は "G1" / "Jpn3" / "JG1" の形（_db_grade_of と違い
+    Jpn は Jpn のまま残す。スコープ側の GRADE_RANK が区別する）。
+    """
+    if not text:
+        return None
+    folded = str(text).translate(_HEAD_GRADE_FOLD)
+    m = _HEAD_GRADE_RE.search(folded)
+    if not m:
+        return None
+    kind = {"G": "G", "JPN": "Jpn", "JG": "JG"}[m.group(1).upper()]
+    return f"{kind}{_DB_LVL[m.group(2).upper()]}"
+
+
 def parse_db_results_summary(html: str):
     """db の成績ページ → 兄弟馬の勝ち数集計用の要約（既存
     parse_results の移植）。"""
@@ -3094,18 +3125,26 @@ def parse_shutuba_rich(html: str) -> dict:
 
 
 def parse_race_head(html: str) -> dict:
-    """出馬表の見出し → {title, weather, condition, startTime}
-    （race-details の detail 項目用。取れない項目は None）。"""
+    """出馬表の見出し → {title, weather, condition, startTime, grade}
+    （race-details の detail 項目用。取れない項目は None）。
+
+    grade はページの <title> にあるネット競馬自身のグレード表記
+    （「阪神ＪＦ(G1) 出馬表 | …」）から拾う。タイトルに無ければ
+    h1 の文字列も見る。どちらにも無ければ None のまま（推測で
+    埋めない）。"""
     soup = BeautifulSoup(html, "html.parser")
     out = {"title": None, "weather": None, "condition": None,
-           "startTime": None}
+           "startTime": None, "grade": None}
     h1 = soup.find("h1", class_="RaceName")
+    h1_text = ""
     if h1:
-        out["title"] = clean_text(h1.get_text(" ", strip=True)) \
-            or None
+        h1_text = clean_text(h1.get_text(" ", strip=True))
+        out["title"] = h1_text or None
+    page_title = soup.title.get_text() if soup.title else ""
     if not out["title"]:
-        tt = soup.title.get_text() if soup.title else ""
-        out["title"] = tt.split(" 出馬表")[0].strip() or None
+        out["title"] = page_title.split(" 出馬表")[0].strip() or None
+    out["grade"] = _head_grade_of(page_title) \
+        or _head_grade_of(h1_text)
     rd = soup.find("div", class_="RaceData01")
     if rd:
         rdt = clean_text(rd.get_text(" ", strip=True))
@@ -4768,6 +4807,7 @@ class DayCollector:
                 "track": self.venue_of_race[race_id][1],
                 "race_no": race_no, "raceNumber": race_no,
                 "title": head.get("title"),
+                "grade": head.get("grade"),
                 "start_time": head.get("startTime"),
                 "startTime": head.get("startTime"),
                 "distance": meta.get("distance"),
@@ -4780,6 +4820,7 @@ class DayCollector:
                 "circuit": circuit_ja,
                 "track": self.venue_of_race[race_id][1],
                 "raceNumber": race_no, "title": head.get("title"),
+                "grade": head.get("grade"),
                 "distance": meta.get("distance"),
                 "surface": meta.get("surface"),
                 "condition": head.get("condition"),

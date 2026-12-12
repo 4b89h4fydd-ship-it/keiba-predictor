@@ -18,11 +18,17 @@ date, researched blocks for out-of-scope races are not attached.
 
 Category determination (all from data the packs already carry):
 
-    graded     — the title-based gradeOf() of the posting lane
+    graded     — the pack's raceGrade when it carries the
+                 collected form: netkeiba's own notation, read by
+                 the collector off the race-card page title and
+                 grafted onto the pack by the static build, is the
+                 source of truth (an upstream lane's raceGrade was
+                 once unreliable — ordinary JRA specials carried
+                 "G1" — so the graft owns the field and strips any
+                 value it did not collect).  Without it, the
+                 title-based gradeOf() of the posting lane
                  (arvexq-auto-publish/src/race-data.mjs), mirrored
-                 here verbatim in behaviour: the pack's raceGrade
-                 field is NOT reliable (ordinary JRA specials
-                 carry "G1"), so the title decides — G/Jpn markers,
+                 here verbatim in behaviour, decides — G/Jpn markers,
                  a 重賞 title, or an editioned (第N回) title with no
                  class marker.  準重賞 is excluded.
     kochiFinal — track 高知 and the title carries ファイナルレース
@@ -92,7 +98,20 @@ def _to_han(s: str) -> str:
 
 
 def grade_of(race: dict) -> str | None:
-    """Title-based grade, mirroring the posting lane's gradeOf()."""
+    """Grade of a race.
+
+    The pack's raceGrade — netkeiba's own notation, read by the
+    collector off the race-card page title and grafted onto the
+    pack by the static build — is the source of truth when present
+    in its strict collected form.  The title-based judgment below
+    (mirroring the posting lane's gradeOf()) is only the fallback
+    for packs built before the grade was collected: abbreviated
+    titles like 「阪神JF」「カペラS」 carry no grade marker and
+    slip through it.
+    """
+    g = str(race.get("raceGrade") or "").strip()
+    if re.fullmatch(r"(G|Jpn|JG)[123]", g):
+        return g
     t = _to_han(str(race.get("title") or ""))
     if "準重賞" in t:
         return None

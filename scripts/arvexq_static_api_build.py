@@ -1352,6 +1352,83 @@ def attach_nar_official(model: DayModel, out_dir: Path) -> dict:
     return report
 
 
+_RACE_GRADE_RE = re.compile(r"^(G|Jpn|JG)[123]$")
+
+
+def attach_race_grade(model: DayModel, out_dir: Path) -> dict:
+    """Graft netkeiba's own grade notation onto details + day rows.
+
+    Source of truth is the collection lane's race-details material
+    (``nk_forward/<date>/race-details/<raceId>.json``): the
+    collector reads the grade straight off the race-card page
+    title (``阪神ＪＦ(G1) 出馬表 | …``) and stores it as ``grade``
+    on the material's summary / detail.  When the material carries
+    a grade in the strict collected form, the pack detail and the
+    day row receive ``raceGrade`` with that value; when it does
+    not, any ``raceGrade`` already sitting on the detail / row is
+    removed, so the published field is always the collected one
+    or absent — an upstream lane's value (historically unreliable:
+    ordinary JRA specials carried "G1") never survives into the
+    packs.  The scope builder and the posting lane treat this
+    field as the source of truth for the graded category and fall
+    back to title judgment only when it is absent.  Fail-soft:
+    any problem leaves the model untouched.  Returns attach counts.
+    """
+    report = {"races": 0}
+    # Same switch shape as the other grafts (on by default;
+    # ARVEXQ_PUBLISH_RACE_GRADE=0 / off / false / no is the kill
+    # switch and strips the field).
+    if _graft_disabled("ARVEXQ_PUBLISH_RACE_GRADE"):
+        for detail in model.details.values():
+            if isinstance(detail, dict):
+                detail.pop("raceGrade", None)
+        for row in model.summaries.values():
+            if isinstance(row, dict):
+                row.pop("raceGrade", None)
+        return report
+    if not DATE_RE.match(model.date or ""):
+        return report
+    try:
+        nk_dir = _nk_forward_dir(out_dir)
+        if nk_dir is None:
+            return report
+        details_dir = nk_dir / model.date / "race-details"
+        if not details_dir.is_dir():
+            return report
+        for rid, detail in model.details.items():
+            if not isinstance(detail, dict):
+                continue
+            grade = None
+            path = details_dir / f"{rid}.json"
+            if path.is_file():
+                payload = json.loads(path.read_text(encoding="utf-8"))
+                if isinstance(payload, dict):
+                    for part in ("summary", "detail"):
+                        block = payload.get(part)
+                        if isinstance(block, dict):
+                            g = str(block.get("grade") or "").strip()
+                            if _RACE_GRADE_RE.match(g):
+                                grade = g
+                                break
+            row = model.summaries.get(rid)
+            if grade:
+                detail["raceGrade"] = grade
+                if isinstance(row, dict):
+                    row["raceGrade"] = grade
+                report["races"] += 1
+            else:
+                detail.pop("raceGrade", None)
+                if isinstance(row, dict):
+                    row.pop("raceGrade", None)
+    except Exception as exc:  # the material never blocks a build
+        print("STATIC_API_RACE_GRADE_WARN", repr(exc))
+        return {"races": 0}
+    if report["races"]:
+        print("STATIC_API_RACE_GRADE", model.date,
+              "races", report["races"])
+    return report
+
+
 def attach_four_pillar(model: DayModel, out_dir: Path) -> dict:
     """Attach the computed original forecast block.
 
@@ -2292,6 +2369,13 @@ def main() -> int:
         # or the app never sees the weights and records the
         # official download carries for local racing.
         attach_nar_official(model, Path(args.out_dir))
+        # Same point for the race grade: netkeiba's own grade
+        # notation lives only in the collection lane's race-details
+        # material, so graft it onto the assembled details and day
+        # rows here, or the scope builder and the posting lane keep
+        # guessing the graded category from abbreviated titles and
+        # miss races like 阪神JF / カペラS.
+        attach_race_grade(model, Path(args.out_dir))
         # Same point for the original view: the only original
         # the packs carry is the morning's horse-by-horse
         # researched reading, committed as a data file and
