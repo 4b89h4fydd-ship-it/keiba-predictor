@@ -153,16 +153,20 @@
    "inScope": false
   },
   "jra-2026-12-12-中京-10": {
-   "categories": [],
+   "categories": [
+    "win5"
+   ],
    "grade": null,
    "circuit": "jra",
-   "inScope": false
+   "inScope": true
   },
   "jra-2026-12-12-中京-11": {
-   "categories": [],
+   "categories": [
+    "win5"
+   ],
    "grade": null,
    "circuit": "jra",
-   "inScope": false
+   "inScope": true
   },
   "jra-2026-12-12-中京-12": {
    "categories": [],
@@ -225,16 +229,20 @@
    "inScope": false
   },
   "jra-2026-12-12-中山-10": {
-   "categories": [],
+   "categories": [
+    "win5"
+   ],
    "grade": null,
    "circuit": "jra",
-   "inScope": false
+   "inScope": true
   },
   "jra-2026-12-12-中山-11": {
-   "categories": [],
+   "categories": [
+    "win5"
+   ],
    "grade": null,
    "circuit": "jra",
-   "inScope": false
+   "inScope": true
   },
   "jra-2026-12-12-中山-12": {
    "categories": [],
@@ -351,10 +359,12 @@
    "inScope": false
   },
   "jra-2026-12-12-阪神-11": {
-   "categories": [],
+   "categories": [
+    "win5"
+   ],
    "grade": null,
    "circuit": "jra",
-   "inScope": false
+   "inScope": true
   },
   "jra-2026-12-12-阪神-12": {
    "categories": [],
@@ -517,7 +527,7 @@
     ],
     "horseNumber": 7,
     "horseName": "エルゲルージ",
-    "morningOdds": 1.7,
+    "morningOdds": 2.4,
     "reasons": [
      "この距離での時計が上位",
      "近走の着順が安定している",
