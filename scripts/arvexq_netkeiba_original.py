@@ -71,6 +71,7 @@ PACKS = ROOT / "arvexq" / "ui" / "static" / "api-static"
 OUT_DIR = DATA / "original_researched"
 METHOD = "arvexq-original-model-v1"  # neutral name in public files (2026-12-09)
 MARKS = ("◎", "○", "▲", "△", "☆")
+MARK_CUMULATIVE, MARK_MIN, MARK_MAX = 0.75, 2, 8
 MIN_TRAIN_RACES = 60
 JST = timezone(timedelta(hours=9))
 
@@ -872,6 +873,19 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         p, blended = blend_own(p, field, own_race)
     order = sorted(range(len(field)), key=lambda i: (-p[i], field[i]))
     rank = {field[i]: r + 1 for r, i in enumerate(order)}
+    # 印の数をレースに合わせる (owner 2026-12-12 "各レースに合った印を" ->
+    # "やって"): mark from the top until the probabilities add up to 75%,
+    # at least 2 and at most 8 runners; ◎○▲ then △ for the rest.
+    # Past 2,725 races: 地方 3.9 marks on average with the winner inside
+    # 79%, 中央 5.6 marks / 77%; ◎ itself is unchanged.
+    n_marks, acc = 0, 0.0
+    for i in order:
+        n_marks += 1
+        acc += float(p[i])
+        if acc >= MARK_CUMULATIVE or n_marks >= MARK_MAX:
+            break
+    n_marks = max(MARK_MIN, min(n_marks, len(field)))
+    marks_by_rank = {r: (("◎", "○", "▲")[r - 1] if r <= 3 else "△") for r in range(1, n_marks + 1)}
     horses_out = []
     for i, n in enumerate(field):
         horses_out.append({
@@ -882,7 +896,7 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
             "finePoints": 0.0,
             "score": round(float(s[i]), 3),
             "probability": round(float(p[i]), 4),
-            "mark": MARKS[rank[n] - 1] if rank[n] <= len(MARKS) else "",
+            "mark": marks_by_rank.get(rank[n], ""),
             "reasons": _reasons(n, pcts, raws, contrib, len(field)),
         })
     ranked = sorted(horses_out, key=lambda h: h["abilityRank"])
