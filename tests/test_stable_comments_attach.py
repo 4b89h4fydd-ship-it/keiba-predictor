@@ -23,8 +23,10 @@ import os
 
 
 def setUpModule():
-    # 2026-12-09: the graft is off in production (netkeiba's premium text
-    # must not reach the public packs); these tests keep the mechanics.
+    # 2026-12-09: the graft was off in production (netkeiba's premium
+    # text must not reach the public packs); these tests kept the
+    # mechanics.  2026-12-13 (owner): the graft is on by default
+    # again; the env now only serves as the kill switch (=0 / off).
     os.environ["ARVEXQ_PUBLISH_STABLE_COMMENTS"] = "1"
 
 
@@ -130,3 +132,39 @@ class AttachStableCommentsTest(TestCase):
             self._model(detail), out_dir)
         self.assertEqual(report, {"races": 0, "horses": 0})
         self.assertNotIn("stableComment", detail["horses"][0])
+
+    def test_graft_is_on_by_default_without_env(self):
+        # 2026-12-13 (owner): no env set must still graft — the
+        # collected comments are reading material for the packs.
+        _, out_dir = self._setup(_material({NK_ID: _published_box()}))
+        detail = _detail()
+        saved = os.environ.pop("ARVEXQ_PUBLISH_STABLE_COMMENTS", None)
+        try:
+            report = build_mod.attach_stable_comments(
+                self._model(detail), out_dir)
+        finally:
+            if saved is not None:
+                os.environ["ARVEXQ_PUBLISH_STABLE_COMMENTS"] = saved
+        self.assertEqual(report, {"races": 1, "horses": 2})
+        self.assertIn("stableComment", detail["horses"][0])
+
+    def test_kill_switch_strips_and_grafts_nothing(self):
+        # ARVEXQ_PUBLISH_STABLE_COMMENTS=0: a comment already on a
+        # detail is removed and nothing new is grafted.
+        _, out_dir = self._setup(_material({NK_ID: _published_box()}))
+        detail = _detail()
+        detail["horses"][0]["stableComment"] = {
+            "text": "古いコメント", "source": "netkeiba"}
+        saved = os.environ.get("ARVEXQ_PUBLISH_STABLE_COMMENTS")
+        os.environ["ARVEXQ_PUBLISH_STABLE_COMMENTS"] = "0"
+        try:
+            report = build_mod.attach_stable_comments(
+                self._model(detail), out_dir)
+        finally:
+            if saved is None:
+                os.environ.pop("ARVEXQ_PUBLISH_STABLE_COMMENTS", None)
+            else:
+                os.environ["ARVEXQ_PUBLISH_STABLE_COMMENTS"] = saved
+        self.assertEqual(report, {"races": 0, "horses": 0})
+        self.assertNotIn("stableComment", detail["horses"][0])
+        self.assertNotIn("stableComment", detail["horses"][1])
