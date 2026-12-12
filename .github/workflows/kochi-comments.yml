@@ -1,0 +1,79 @@
+name: 高知 レース後コメント
+
+# 2026-12-12 (owner: 「高知はファイナルだけ」「ファイナル専用のデータが必要」):
+# the Kochi organiser's post-race jockey remarks for every runner
+# (https://www.keiba.or.jp/?postracecomment=YYYYMMDDRR) - the 前走の不利
+# the Final-race newspapers weigh most. Full text goes to the private
+# repo; the public repo gets only the trouble tags.
+
+on:
+  schedule:
+    - cron: "17 13 * * *"   # 22:17 JST, after the night card
+    - cron: "17 22 * * *"   # 07:17 JST, catch-up
+  workflow_dispatch:
+    inputs:
+      from:
+        description: backfill start (YYYY-MM-DD); empty = yesterday and today
+        default: ""
+      to:
+        description: backfill end (YYYY-MM-DD)
+        default: ""
+      budget_minutes:
+        description: stop after this many minutes (rerun to continue)
+        default: "50"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kochi-comments
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -q "requests>=2,<3" "beautifulsoup4>=4,<5"
+      - name: Pull the saved comments (private)
+        uses: ./.github/actions/nk-private
+        with:
+          mode: pull
+          paths: rewrite/data/research/kochi_comments
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
+      - name: Collect
+        env:
+          FROM: ${{ inputs.from }}
+          TO: ${{ inputs.to }}
+          BUDGET: ${{ inputs.budget_minutes || '50' }}
+        run: |
+          if [ -n "$FROM" ]; then
+            python3 scripts/kochi_comments_collect.py --from "$FROM" --to "${TO:-$(TZ=Asia/Tokyo date +%F)}" --budget-minutes "$BUDGET"
+          else
+            python3 scripts/kochi_comments_collect.py --budget-minutes "$BUDGET"
+          fi
+      - name: Save the full text (private)
+        if: always()
+        uses: ./.github/actions/nk-private
+        with:
+          mode: push
+          paths: rewrite/data/research/kochi_comments
+          message: "data: 高知 レース後コメント"
+          token: ${{ secrets.NK_PRIVATE_TOKEN }}
+      - name: Commit the trouble tags (public)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git add rewrite/data/research/kochi_trouble 2>/dev/null || true
+            git diff --cached --quiet && break
+            git commit -q -m "data: 高知 レース後コメントの不利タグ"
+            git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            sleep $((attempt * 5))
+          done
