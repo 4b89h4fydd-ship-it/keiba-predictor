@@ -118,6 +118,12 @@ CORRECTION_REGISTRY = {
 }
 
 
+# Basis stamp (2026-12-13): every generated plan carries this so the
+# generated data itself states that the plans are odds-only and the
+# tracked correction candidates (A/B/C) are NOT applied yet.
+BASIS_NOTE_ODDS_ONLY = "odds-only: 候補A等の補正は未適用（検証判定は2026-12-20）"
+
+
 def formal_post_at(date: str, first_start: str, product: str):
     """When the day's formal bet post goes out (JST): 60 minutes
     before the product's deadline.  The deadline is the first
@@ -414,6 +420,7 @@ def build_win5_plans(leg_probs: list, movements: list = None) -> dict:
         "unitYen": WIN5_UNIT_YEN,
         "hitProbability": hit_probability(pools, counts),
         "corrected": sorted(set(corrected_all)),
+        "basis": "odds-only", "basisNote": BASIS_NOTE_ODDS_ONLY,
     }
     # 高配当版: drop each leg's market favourite, then re-allocate.
     pools_hp = []
@@ -430,6 +437,7 @@ def build_win5_plans(leg_probs: list, movements: list = None) -> dict:
             "unitYen": WIN5_UNIT_YEN,
             "hitProbability": hit_probability(pools_hp, counts_hp),
             "corrected": sorted(set(corrected_all)),
+        "basis": "odds-only", "basisNote": BASIS_NOTE_ODDS_ONLY,
         }
     return plans
 
@@ -455,6 +463,7 @@ def build_triple_plans(leg_probs: list, movements: list = None) -> dict:
         "unitYen": TRIPLE_UNIT_YEN,
         "hitProbability": hit_probability(pair_lists, counts),
         "corrected": sorted(set(corrected_all)),
+        "basis": "odds-only", "basisNote": BASIS_NOTE_ODDS_ONLY,
     }
     pools_hp = [pl[1:] for pl in pair_lists]
     if all(pools_hp):
@@ -467,5 +476,6 @@ def build_triple_plans(leg_probs: list, movements: list = None) -> dict:
             "unitYen": TRIPLE_UNIT_YEN,
             "hitProbability": hit_probability(pools_hp, counts_hp),
             "corrected": sorted(set(corrected_all)),
+        "basis": "odds-only", "basisNote": BASIS_NOTE_ODDS_ONLY,
         }
     return plans
