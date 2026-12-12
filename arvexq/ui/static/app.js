@@ -113,7 +113,11 @@
       if (isFinite(w) && w > 0) { h.winOdds = w; used++; }
       var pop = Number(o.popularity);
       if (isFinite(pop) && pop >= 1) h.popularity = pop;
+      var plo = Number(o.place_odds_min), phi = Number(o.place_odds_max);
+      if (isFinite(plo) && plo > 0) { h.placeOddsMin = plo; h.placeOddsMax = isFinite(phi) ? phi : plo; }
     });
+    /* ワイド odds (arvexq_wide_odds.py, within 45 min of the off) */
+    if (Array.isArray(live.wide) && live.wide.length) detail.wideOdds = live.wide;
     /* 除外・取消 (2026-12-11, owner order after the 船橋 accident):
        the official feed lists only horses still running, so a
        runner with no row in a newer feed is out — the same rule
@@ -1265,12 +1269,84 @@
     return Object.keys(blend).filter(function (k) { return blend[k].aim && !kf[k]; })
       .map(Number).sort(function (a, b) { return a - b; });
   }
+  /* 買い目 (owner 2026-12-12: "買い目は単勝、複勝、ワイドで買いの基準は
+     今と同じで"). The same rule as 狙い — the mixed probability times
+     the odds at least 1, odds under 10 — applied to each bet type:
+       単勝  P(win) x win odds
+       複勝  P(in the money) x the low end of the place odds
+             (top 3, top 2 when 5-7 runners; none under 5)
+       ワイド P(both in the top 3) x the low end of the wide odds
+     P(in the money) and P(pair) come from the mixed win probabilities
+     by the Harville formula. No 消し runner is bought. */
+  function harvilleTop(nums, prob, k) {
+    var inTop = {}, pair = {};
+    nums.forEach(function (n) { inTop[n] = 0; });
+    function rec(chosen, left, p) {
+      if (chosen.length === k) {
+        chosen.forEach(function (a) { inTop[a] += p; });
+        for (var i = 0; i < chosen.length; i++) for (var j = i + 1; j < chosen.length; j++) {
+          var key = Math.min(chosen[i], chosen[j]) + '-' + Math.max(chosen[i], chosen[j]);
+          pair[key] = (pair[key] || 0) + p;
+        }
+        return;
+      }
+      var rest = 0;
+      left.forEach(function (n) { rest += prob[n]; });
+      if (rest <= 0) return;
+      left.forEach(function (n) {
+        rec(chosen.concat([n]), left.filter(function (x) { return x !== n; }), p * prob[n] / rest);
+      });
+    }
+    rec([], nums, 1);
+    return { inTop: inTop, pair: pair };
+  }
+  function betPlan(detail) {
+    var rows = raceRows(detail);
+    var blend = blendedByNumber(rows, fourPillarByNumber(detail), detail);
+    if (!blend) return null;
+    var live = rows.filter(function (r) { return blend[r.number] && !isKeshi(detail, r.number); });
+    var prob = {}, nums = [];
+    rows.forEach(function (r) { if (blend[r.number]) { prob[r.number] = blend[r.number].prob; nums.push(r.number); } });
+    var out = { win: [], place: [], wide: [] };
+    live.forEach(function (r) {
+      var o = Number(r.winOdds);
+      if (blend[r.number].prob * o >= 1 && o < AIM_MAX_ODDS) out.win.push({ n: r.number, odds: o });
+    });
+    var field = nums.length, k = field >= 8 ? 3 : (field >= 5 ? 2 : 0);
+    if (!k) return out;
+    var h3 = harvilleTop(nums, prob, k);
+    var horses = {};
+    (detail.horses || []).forEach(function (h) { horses[h.horseNumber] = h; });
+    live.forEach(function (r) {
+      var h = horses[r.number] || {}, po = Number(h.placeOddsMin);
+      if (isFinite(po) && po > 0 && h3.inTop[r.number] * po >= 1 && po < AIM_MAX_ODDS) {
+        out.place.push({ n: r.number, odds: po });
+      }
+    });
+    if (field >= 8 && Array.isArray(detail.wideOdds)) {
+      var ok = {};
+      live.forEach(function (r) { ok[r.number] = true; });
+      detail.wideOdds.forEach(function (w) {
+        var a = Number(w.a), b = Number(w.b), lo = Number(w.lo);
+        if (!ok[a] || !ok[b] || !(lo > 0)) return;
+        var key = Math.min(a, b) + '-' + Math.max(a, b);
+        if ((h3.pair[key] || 0) * lo >= 1 && lo < AIM_MAX_ODDS) out.wide.push({ key: key, odds: lo });
+      });
+      out.wide.sort(function (x, y) { return x.key < y.key ? -1 : 1; });
+    }
+    return out;
+  }
   function fillAimChip(chip, id) {
     loadRaceWithLiveOdds(id).then(function (detail) {
       var nums = aimNumbers(detail);
       if (!nums) { chip.remove(); return; }
-      chip.textContent = nums.length ? '買い ' + nums.join('・') + '番' : '見送り';
-      chip.className = 'aim-list-chip' + (nums.length ? '' : ' none');
+      var plan = betPlan(detail) || { win: [], place: [], wide: [] };
+      var parts = [];
+      if (plan.win.length) parts.push('単' + plan.win.map(function (b) { return b.n; }).join('・'));
+      if (plan.place.length) parts.push('複' + plan.place.map(function (b) { return b.n; }).join('・'));
+      if (plan.wide.length) parts.push('ワ' + plan.wide.map(function (b) { return b.key; }).join('・'));
+      chip.textContent = parts.length ? '買い ' + parts.join(' ') : '見送り';
+      chip.className = 'aim-list-chip' + (parts.length ? '' : ' none');
       var sk = detail.steam ? Object.keys(detail.steam).map(Number).sort(function (a, b) { return a - b; }) : [];
       if (sk.length) {
         var sc = el('span', 'aim-list-chip steam', '売れてる ' + sk.join('・') + '番');
@@ -2773,16 +2849,16 @@
            the race is settled, nor where the mixed 勝率 cannot be
            drawn. */
         if (blend && !(detail.result && detail.result.status === '確定')) {
-          var aimRows = rows.filter(function (r) {
-            return blend[r.number] && blend[r.number].aim
-              && !(detail.kochiFlags && detail.kochiFlags[String(r.number)]);
-          })
-            .sort(function (a, b) { return a.number - b.number; });
-          var betBox = el('div', 'aim-bets' + (aimRows.length ? '' : ' none'));
+          var plan = betPlan(detail) || { win: [], place: [], wide: [] };
+          var lines = [];
+          if (plan.win.length) lines.push('単勝 ' + plan.win.map(function (b) { return b.n + '番'; }).join('・'));
+          if (plan.place.length) lines.push('複勝 ' + plan.place.map(function (b) { return b.n + '番'; }).join('・'));
+          if (plan.wide.length) lines.push('ワイド ' + plan.wide.map(function (b) { return b.key; }).join('・'));
+          var betBox = el('div', 'aim-bets' + (lines.length ? '' : ' none'));
           betBox.appendChild(el('span', 'aim-bets-label', '買い目'));
-          betBox.appendChild(el('span', 'aim-bets-body', aimRows.length
-            ? '単勝 ' + aimRows.map(function (r) { return r.number + '番'; }).join('・') + '（各100円）'
-            : '見送り（狙いの馬なし）'));
+          betBox.appendChild(el('span', 'aim-bets-body', lines.length
+            ? lines.join(' ／ ') + '（各100円）'
+            : '見送り（基準を満たす馬券なし）'));
           cardBox.appendChild(betBox);
         }
         cardBox.appendChild(table);

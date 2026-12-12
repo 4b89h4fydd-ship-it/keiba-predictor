@@ -76,6 +76,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - run: python -m pip install -q requests
       - run: python scripts/arvexq_build_live_relay_assets.py
       - name: Collect until 21:15 JST (hand over before the job limit)
         env:
@@ -89,6 +90,7 @@ jobs:
             node scripts/arvexq_live_odds_static.mjs --manifest-dir dist-live-relay \
               --out-dir arvexq/ui/static/api-static/live-odds --date "$DATE" >/dev/null 2>&1 || true
             rm -f /tmp/arvexq-odds-near-post
+            python scripts/arvexq_wide_odds.py --date "$DATE" --live-dir arvexq/ui/static/api-static/live-odds || true
             python scripts/arvexq_odds_history.py --date "$DATE" --live-dir arvexq/ui/static/api-static/live-odds || true
             i=$((i+1))
             # every loop while a race is within 15 minutes of the off
