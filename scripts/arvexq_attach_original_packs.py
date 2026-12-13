@@ -48,12 +48,20 @@ def run(date: str, out_dir: Path = OUT_DIR) -> dict:
             continue
         packs[det["id"]] = (f, pack)
         details[det["id"]] = det
-    before = {rid: json.dumps(d.get("fourPillar"), sort_keys=True, ensure_ascii=False)
-              for rid, d in details.items()}
+    def _marks_view(d):
+        # The attach may now change more than the original block
+        # (the Kochi keshi guard also re-deals predictionMarks
+        # and the views derived from them), so the write-back
+        # watches every mark-bearing key.
+        return json.dumps({k: d.get(k) for k in (
+            "fourPillar", "predictionMarks", "combinedMarks",
+            "recommended")}, sort_keys=True, ensure_ascii=False)
+
+    before = {rid: _marks_view(d) for rid, d in details.items()}
     report = ro.attach_researched_original(_Model(date, details), out_dir)
     changed = 0
     for rid, (f, pack) in packs.items():
-        after = json.dumps(details[rid].get("fourPillar"), sort_keys=True, ensure_ascii=False)
+        after = _marks_view(details[rid])
         if after == before[rid]:
             continue
         raw = f.read_text(encoding="utf-8")
