@@ -32,8 +32,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "rewrite", "data")
 CHOKYO_RE = re.compile(r"^[^\sA-Za-z0-9]{1,10}\s?[A-E]$")
 DEBUT_RE = re.compile(r"新馬|デビュー|能力|ルーキー")
-#: 地方 tracks keibabook publishes training tables for
-KB_NAR_TRACKS = ("船橋", "大井", "園田", "川崎", "浦和")
 
 
 def _load(path):
@@ -67,7 +65,8 @@ def _details(date: str) -> dict:
 def audit(date: str) -> list[dict]:
     mats = _materials(date)
     dets = _details(date)
-    kb = (_load(os.path.join(DATA, "kb_forward", date, "training.json")) or {}).get("races") or {}
+    # 競馬ブック is not audited: the source was dropped on
+    # 2026-12-13 (owner decision), so its absence is not a defect.
     checks: list[dict] = []
 
     def check(circ, name, ok, total, need, expect):
@@ -134,13 +133,6 @@ def audit(date: str) -> list[dict]:
             h2h = [h.get("headToHead") for h in horses.values() if h.get("headToHead")]
             c["h2h"] += len(h2h)
             c["h2h_duels"] += sum(1 for x in h2h if (x.get("duels") or 0) > 0)
-            # keibabook
-            track = rid.split("-")[4] if rid.count("-") >= 4 else ""
-            if circ == "jra" or track in KB_NAR_TRACKS:
-                kr = kb.get(rid) or {}
-                c["kb_races"] += 1
-                c["kb_training"] += bool(any((x or {}).get("rows") for x in (kr.get("horses") or {}).values()))
-                c["kb_card"] += bool(any((x or {}).get("marks") for x in (kr.get("card") or {}).values()))
 
         N = c["horses"]
         check(circ, "新聞の印（予想家1人の◎は1頭まで）", c["tipcols_ok"], c["tipcols"], 0.97,
@@ -151,7 +143,6 @@ def audit(date: str) -> list[dict]:
             check(circ, "調教評価の入り具合", c["chokyo_ok"], N, 0.8, "新馬以外の8割以上")
             check(circ, "調子の偏差値（全頭分あるレース）", c["formdev_full"], c["formdev_races"], 0.8,
                   "1〜3番だけでなく全頭")
-            check(circ, "競馬ブックの出馬表の印", c["kb_card"], c["kb_races"], 0.9, "中央の全レース")
         check(circ, "騎手のコース成績", c["jockey"], N, 0.9, "新馬以外の9割以上")
         check(circ, "調教師のコース成績", c["trainer"], N, 0.9, "新馬以外の9割以上")
         check(circ, "タイム指数（近走）", c["speed"], N, 0.85, "新馬以外の85%以上")
@@ -161,8 +152,6 @@ def audit(date: str) -> list[dict]:
               "出会った馬の半分以上で着順比較ができる")
         if circ == "nar":
             check(circ, "脚質", c["style"], N, 0.9, "地方は新聞の脚質表から")
-        check(circ, "競馬ブックの調教", c["kb_training"], c["kb_races"], 0.9,
-              "中央と船橋・大井・園田などの掲載場")
         if doubled:
             checks[-1].setdefault("examples", doubled)
     return checks
