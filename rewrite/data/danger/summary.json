@@ -1,6 +1,8 @@
 {
- "updatedAt": "2026-12-12T20:33:15+09:00",
- "dates": [],
+ "updatedAt": "2026-12-13T14:26:54+09:00",
+ "dates": [
+  "2026-12-13"
+ ],
  "byCircuit": {
   "nar": {
    "pop1": {
@@ -11,16 +13,16 @@
      "win": 0
     },
     "others": {
-     "n": 0,
-     "top3": 0,
-     "top3Rate": null,
-     "win": 0
+     "n": 2,
+     "top3": 2,
+     "top3Rate": 1.0,
+     "win": 2
     },
     "all": {
-     "n": 0,
-     "top3": 0,
-     "top3Rate": null,
-     "win": 0
+     "n": 2,
+     "top3": 2,
+     "top3Rate": 1.0,
+     "win": 2
     }
    },
    "pop2": {
@@ -31,15 +33,15 @@
      "win": 0
     },
     "others": {
-     "n": 0,
-     "top3": 0,
-     "top3Rate": null,
+     "n": 2,
+     "top3": 2,
+     "top3Rate": 1.0,
      "win": 0
     },
     "all": {
-     "n": 0,
-     "top3": 0,
-     "top3Rate": null,
+     "n": 2,
+     "top3": 2,
+     "top3Rate": 1.0,
      "win": 0
     }
    },
@@ -53,49 +55,49 @@
   "jra": {
    "pop1": {
     "danger": {
-     "n": 0,
-     "top3": 0,
-     "top3Rate": null,
-     "win": 0
+     "n": 8,
+     "top3": 2,
+     "top3Rate": 0.25,
+     "win": 1
     },
     "others": {
-     "n": 0,
-     "top3": 0,
-     "top3Rate": null,
-     "win": 0
+     "n": 9,
+     "top3": 7,
+     "top3Rate": 0.778,
+     "win": 2
     },
     "all": {
-     "n": 0,
-     "top3": 0,
-     "top3Rate": null,
-     "win": 0
+     "n": 17,
+     "top3": 9,
+     "top3Rate": 0.529,
+     "win": 3
     }
    },
    "pop2": {
     "danger": {
-     "n": 0,
-     "top3": 0,
-     "top3Rate": null,
-     "win": 0
+     "n": 6,
+     "top3": 3,
+     "top3Rate": 0.5,
+     "win": 1
     },
     "others": {
-     "n": 0,
-     "top3": 0,
-     "top3Rate": null,
-     "win": 0
+     "n": 14,
+     "top3": 4,
+     "top3Rate": 0.286,
+     "win": 1
     },
     "all": {
-     "n": 0,
-     "top3": 0,
-     "top3Rate": null,
-     "win": 0
+     "n": 20,
+     "top3": 7,
+     "top3Rate": 0.35,
+     "win": 2
     }
    },
    "bothDanger": {
-    "n": 0,
-    "top3": 0,
-    "top3Rate": null,
-    "win": 0
+    "n": 14,
+    "top3": 5,
+    "top3Rate": 0.357,
+    "win": 2
    }
   }
  },
