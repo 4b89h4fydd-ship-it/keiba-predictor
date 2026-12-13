@@ -56,6 +56,7 @@ jobs:
                 git diff --cached --quiet && break
                 git commit -q -m "data: research results archive $D"
                 git pull -q --rebase origin main && git push -q origin HEAD:main && break
+                git rebase --abort 2>/dev/null || true
                 sleep $((attempt * 5))
               done
             fi
