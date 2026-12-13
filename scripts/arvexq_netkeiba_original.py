@@ -1435,6 +1435,39 @@ def evaluate(last: int) -> dict:
     return out
 
 
+def carry_over_previous(body: dict, out: Path) -> dict:
+    """Never let a regeneration un-generate a race.
+
+    On 2026-12-13 an emergency gate-off run produced the day's only
+    complete file (every JRA race generated), and a later gate-on
+    force run - meaning only to refresh the NAR context points -
+    overwrote it with a partial file that withheld all of JRA again;
+    the packs rebuilt from it then lost the JRA original.  So a race
+    the previous file has and the new run did not generate (withheld
+    for missing materials, or errored) is carried over from the
+    previous file: a regeneration can add and refresh races, never
+    remove them.  Races the new run did generate always win - their
+    values are the fresh ones.
+    """
+    try:
+        prev = json.loads(out.read_text(encoding="utf-8"))
+    except Exception:
+        return body
+    if not isinstance(prev, dict) or prev.get("date") != body.get("date"):
+        return body
+    carried = []
+    for rid, blk in (prev.get("races") or {}).items():
+        if rid not in body["races"] and isinstance(blk, dict):
+            body["races"][rid] = blk
+            body["withheld"].pop(rid, None)
+            carried.append(rid)
+    if carried:
+        print("NK_ORIGINAL_CARRYOVER", body.get("date"),
+              "carried", len(carried), "races from the previous file:",
+              ",".join(sorted(carried)))
+    return body
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date")
@@ -1449,6 +1482,7 @@ def main() -> int:
         ap.error("--date is required")
     body = build_day(args.date)
     out = Path(args.out) if args.out else OUT_DIR / f"{args.date}.json"
+    body = carry_over_previous(body, out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(body, ensure_ascii=False, indent=1), encoding="utf-8")
     return 0
