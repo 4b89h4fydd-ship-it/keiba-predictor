@@ -214,8 +214,8 @@ def collect_card(s, circ: str, kid: str) -> dict:
     key = "chihou" if circ == "nar" else "cyuou"
     page = get(s, f"/{key}/syutuba/{kid}")
     card = parse_card(page)
-    if any("※" in (h.get("marks") or {}).values()
-           for h in card.values()):
+    if any(v == "※" for h in card.values()
+           for k, v in (h.get("marks") or {}).items() if k != "本紙"):
         # Every marks cell came back as the placeholder: save the raw
         # page once per run so the masking can be inspected later
         # (2026-12-13: collect runs received masked pages while
@@ -293,7 +293,25 @@ def _merge_card(old: dict, new: dict) -> dict:
     """Per horse and per field: a value only replaces an earlier one
     when it is not empty (a later fetch that comes back blank keeps
     what was already saved).  Marks are stricter: an all-※ marks dict
-    (tables not published yet) never replaces real marks."""
+    (tables not published yet) never replaces real marks.
+
+    Keys are normalised to int first: the saved JSON round-trip turns
+    horse numbers into strings while a fresh parse produces ints, and
+    merging "1" with 1 as if they were different horses wrote
+    duplicate keys into training.json - whichever copy a JSON reader
+    kept was arbitrary, so stale all-※ marks survived four
+    re-collects on 2026-12-13 that had actually fetched the real
+    marks (single-page probe fetches of the same URLs were complete
+    all along)."""
+    def norm(d):
+        out = {}
+        for k, v in (d or {}).items():
+            try:
+                out[int(k)] = v
+            except (TypeError, ValueError):
+                out[k] = v
+        return out
+    old, new = norm(old), norm(new)
     out = {}
     for n in set(old) | set(new):
         h = dict(old.get(n) or {})
