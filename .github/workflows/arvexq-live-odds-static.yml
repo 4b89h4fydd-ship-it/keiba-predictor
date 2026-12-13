@@ -110,7 +110,7 @@ jobs:
               break
             fi
             git fetch origin main
-            git -c rebase.autoStash=true pull --rebase origin main
+            git -c rebase.autoStash=true pull --rebase origin main || { git rebase --abort 2>/dev/null || true; }
             git add arvexq/ui/static/api-static/live-odds arvexq/ui/static/api-static/triple-umantan
             if git diff --cached --quiet && git diff origin/main --quiet -- arvexq/ui/static/api-static/live-odds arvexq/ui/static/api-static/triple-umantan; then
               done_push=1
