@@ -1550,7 +1550,10 @@ class BuilderV6Tests(TestCase):
             "3": {"publishWin": None}}}}}
         payload = self._build(nk_judgements=judgements, odds=odds)
         horses = payload["races"][RACE_ID]["horses"]
-        self.assertEqual(horses["1"]["nkFormDev"], 55.5)
+        # 2026-12-13 本人決定: 調子偏差値（nkFormDev）は材料化を
+        # 停止する。入力があっても付与せず、ゼロは恒常説明になる。
+        # nkAiScore は従来どおり付与する。
+        self.assertIsNone(horses["1"]["nkFormDev"])
         self.assertEqual(horses["1"]["nkAiScore"], 0.8)
         self.assertIsNone(horses["2"]["nkFormDev"])
         self.assertEqual(horses["1"]["odds"],
@@ -1558,7 +1561,11 @@ class BuilderV6Tests(TestCase):
                           "placeLow": 1.2, "placeHigh": 1.6})
         self.assertIsNone(horses["3"]["odds"])  # all cells null
         cov = payload["fieldCoverage"]
-        self.assertEqual(cov["nkFormDev"], 1)
+        self.assertEqual(cov["nkFormDev"], 0)
+        self.assertIn("nkFormDev",
+                      payload["zeroCoverageExplained"])
+        self.assertNotIn("nkFormDev",
+                         payload["zeroCoverageUnexplained"])
         self.assertEqual(cov["nkAiScore"], 1)
         self.assertEqual(cov["oddsDrift"], 1)
         self.assertEqual(cov["oddsWpGap"], 1)
