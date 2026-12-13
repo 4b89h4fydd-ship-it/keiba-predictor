@@ -280,12 +280,27 @@ def run(date: str) -> dict:
         ent = entries.get(rid) or {}
         if not ent:
             entry_missing[circ] += 1
+        # 2026-12-13: the app card can carry pre-draw numbers (JRA
+        # 12/13: card #8 カウンターセブン, real #8 ノクナレア) while the
+        # morning odds are keyed by the real numbers - the favourite was
+        # judged on the wrong horse.  netkeiba's race-details carry the
+        # drawn numbers, so a card name found there takes that number; a
+        # race whose names cannot all be placed is not judged.
+        ent_no = {AF._squeeze(e["name"]): n for n, e in ent.items() if e.get("name")}
+        renumbered, unplaced = 0, 0
         for h in det.get("horses") or []:
             if not isinstance(h, dict) or h.get("scratched") or not h.get("name") or not h.get("horseNumber"):
                 continue
+            h = dict(h)
             e = ent.get(int(h["horseNumber"])) or {}
-            if e.get("name") and e["name"] != h["name"]:
-                checks["warnings"].append(f"{rid} {h['horseNumber']}番の馬名が出走表と違う（{h['name']}／{e['name']}）")
+            if e.get("name") and AF._squeeze(e["name"]) != AF._squeeze(h["name"]):
+                real = ent_no.get(AF._squeeze(h["name"]))
+                if real is None:
+                    unplaced += 1
+                    continue
+                h["horseNumber"], h["frameNumber"] = real, None
+                e = ent.get(real) or {}
+                renumbered += 1
             jname = e.get("jockey") or _strip_mark(h.get("jockey"))  # app card: jockeys 98% right, trainers not
             j = nm.map(circ, "jockey", jname) if jname else None
             t = nm.map(circ, "trainer", e.get("trainer")) if e and e.get("trainer") else None
@@ -308,6 +323,11 @@ def run(date: str) -> dict:
             runners.append({"name": h["name"], "horseNumber": int(h["horseNumber"]),
                             "frameNumber": h.get("frameNumber"), "carriedWeight": h.get("carriedWeight"),
                             "jockey": j, "trainer": t, "_card_jockey": e.get("jockey") or h.get("jockey")})
+        if unplaced:
+            checks["warnings"].append(f"{rid} 出走表の{unplaced}頭がnetkeibaの出馬表に無いので判定しない")
+            continue
+        if renumbered:
+            checks["warnings"].append(f"{rid} 出走表の馬番が抽選前のもの（{renumbered}頭）: netkeibaの馬番に直した")
         meta = {"track": det.get("track"), "surface": det.get("surface"),
                 "distance": det.get("distance"), "condition": det.get("condition")}
         pending.append((rid, circ, det, meta, runners))
