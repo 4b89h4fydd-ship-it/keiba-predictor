@@ -249,7 +249,8 @@ class BestContextPointsTest(TestCase):
 
     def test_categories(self):
         raws = {1: {"nk_best": 40}, 2: {"nk_best": 60},
-                3: {"nk_best": 60}, 4: {"nk_best": 60}}
+                3: {"nk_best": 60}, 4: {"nk_best": 60},
+                5: {"nk_best": 60}}
         mats = {
             "2": {"nk_best_context": {
                 "circuit": "jra", "track": "東京",
@@ -260,13 +261,30 @@ class BestContextPointsTest(TestCase):
                 "identified": True, "runsAgo": 2, "finish": 3,
                 "marginSeconds": 1.2}},
             # horse 4: no context on record at all
+            "5": {"nk_best_context": {
+                "circuit": "jra", "track": "中山",
+                "identified": True, "runsAgo": 1, "finish": 4,
+                "marginSeconds": 0.4}},
         }
         pts, reasons = self._points(mats, raws)
         self.assertNotIn(1, pts)  # not a member-#1 best
-        self.assertEqual(pts[2], nk.BESTCTX_CLOSE)
-        self.assertIn("惜敗", reasons[2][0]["label"])
+        # 2nd in the JRA best race: placed, no credit (2026-12-13
+        # revision — the signal is in 4th-or-worse finishes).
+        self.assertEqual(pts[2], nk.BESTCTX_JRA_PLACED)
         self.assertEqual(pts[3], nk.BESTCTX_SAME)
         self.assertEqual(pts[4], nk.BESTCTX_UNKNOWN)
+        self.assertEqual(pts[5], nk.BESTCTX_CLOSE)
+        self.assertIn("惜敗", reasons[5][0]["label"])
+
+    def test_placed_close_loss_gets_no_credit(self):
+        # Even a 3rd by 0.2s in the JRA best race earns nothing:
+        # the 2nd-3rd group measured O/E 0.93 / ROI 40% (n=19).
+        raws = {1: {"nk_best": 60}}
+        mats = {"1": {"nk_best_context": {
+            "circuit": "jra", "identified": True, "runsAgo": 1,
+            "finish": 3, "marginSeconds": 0.2}}}
+        pts, _ = self._points(mats, raws)
+        self.assertEqual(pts[1], 0.0)
 
     def test_won_and_plain_loss(self):
         raws = {1: {"nk_best": 60}, 2: {"nk_best": 60}}
@@ -293,7 +311,7 @@ class BestContextPointsTest(TestCase):
         detail = {"horses": [{
             "horseNumber": 1, "name": "テスト",
             "allPastRuns": [{"date": "2026-11-01", "track": "東京",
-                             "distance": 1400, "finish": 2,
+                             "distance": 1400, "finish": 4,
                              "timeSeconds": 85.0}],
             "recentRaces": []}]}
         with patch.object(nk, "_best_margin_from_results",
@@ -355,7 +373,7 @@ def _build(rid=RID, mat_race=None):
 
 _MAT = {"horses": {"2": {"nk_best_context": {
     "circuit": "jra", "track": "東京", "identified": True,
-    "runsAgo": 1, "finish": 2, "marginSeconds": 0.4}}}}
+    "runsAgo": 1, "finish": 4, "marginSeconds": 0.4}}}}
 
 
 class BestContextBuildTest(TestCase):
