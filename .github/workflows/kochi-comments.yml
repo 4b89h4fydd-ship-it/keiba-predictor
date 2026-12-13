@@ -75,5 +75,6 @@ jobs:
             git diff --cached --quiet && break
             git commit -q -m "data: 高知 レース後コメントの不利タグ"
             git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            git rebase --abort 2>/dev/null || true
             sleep $((attempt * 5))
           done
