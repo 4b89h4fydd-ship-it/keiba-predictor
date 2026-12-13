@@ -986,8 +986,28 @@ def _pace_points(base: dict) -> tuple[dict, dict]:
 #: ◎ top-3 0.704 -> 0.704, marked top-5 0.711 -> 0.716,
 #: winner coverage 0.784 -> 0.784; back half ◎ win / top-3 /
 #: marked top-5 all up, front half within -0.007).
-BESTCTX_CLOSE = 0.8     # JRA best, lost by <= 1.0 seconds
-BESTCTX_JRA_LOSS = 0.4  # JRA best, lost (any other margin)
+#:
+#: Revision (2026-12-13, owner-approved): the "JRA loss" tiers
+#: are split by finish.  The enlarged re-measurement (subset
+#: n=124) showed the signal lives in horses that finished
+#: 4th or worse in the JRA best race (win O/E 1.65, front
+#: 1.63 / back 1.67, ROI 134%), while horses that finished
+#: 2nd-3rd were a reverse effect (n=19, O/E 0.93, ROI 40%)
+#: yet still received +0.8/+0.4 as "losses".  2nd-3rd now
+#: gets no credit (BESTCTX_JRA_PLACED = 0).  Four designs
+#: were compared on the 248 settled NAR races of
+#: 2026-12-07..12 with the overlay re-dealt per design
+#: (front 142 / back 106; 78 traced JRA-best horses, 9 of
+#: them 2nd-3rd): the no-credit design did not degrade any
+#: yardstick in either half (front ◎ top-3 0.669 -> 0.676,
+#: marked top-5 0.697 -> 0.695, coverage 0.754 -> 0.754;
+#: back ◎ top-3 0.689 -> 0.689, marked top-5 0.775 ->
+#: 0.773, coverage 0.736 -> 0.736); a -0.3 penalty design
+#: was indistinguishable on marks and is not supported by
+#: the near-1.0 O/E, so it was not adopted.
+BESTCTX_CLOSE = 0.8     # JRA best, finished 4th or worse by <= 1.0s
+BESTCTX_JRA_LOSS = 0.4  # JRA best, finished 4th or worse (other margin)
+BESTCTX_JRA_PLACED = 0.0  # JRA best, finished 2nd-3rd: no credit
 BESTCTX_JRA_UNKNOWN = 0.2  # JRA best, finish not established
 BESTCTX_WON = -0.4      # best set in a race the horse won (JRA)
 BESTCTX_SAME = -0.6     # best set inside the same circuit
@@ -1142,7 +1162,10 @@ def _best_context_points(detail: dict, horses: dict,
         elif finish is not None and int(finish) == 1:
             p, label = BESTCTX_WON, \
                 "タイム指数（最高値）は中央で勝ったレースで記録"
-        elif finish is not None and int(finish) >= 2:
+        elif finish is not None and int(finish) in (2, 3):
+            p, label = BESTCTX_JRA_PLACED, \
+                "タイム指数（最高値）は中央で2〜3着のレースで記録"
+        elif finish is not None and int(finish) >= 4:
             if margin is not None and margin <= 1.0:
                 p, label = BESTCTX_CLOSE, \
                     "タイム指数（最高値）は中央の惜敗" \
