@@ -12,6 +12,15 @@ on:
                             # 2026-12-13 (and at 05:37); this second pass
                             # lands them before the 10:47 original run.
     - cron: "11 9 * * *"    # 18:11 JST: tomorrow's tables, once published
+    - cron: "41 12 * * *"   # 21:41 JST: today only - final pass for the
+                            # reporters' marks. Keibabook publishes them
+                            # in stages during race day: at the 13:11 pass
+                            # on 2026-12-13 most mark cells were still
+                            # placeholder ※ (243 real of 2,460) and
+                            # the danwa/CPU pages covered only part of
+                            # the field; the same pages were complete by
+                            # the evening. This pass captures the day's
+                            # full marks for the record and review.
   workflow_dispatch:
     inputs:
       dates:
@@ -57,7 +66,7 @@ jobs:
         run: |
           D="${{ inputs.dates }}"
           if [ -z "$D" ]; then
-            if [ "${{ github.event.schedule }}" = "41 0 * * *" ]; then
+            if [ "${{ github.event.schedule }}" = "41 0 * * *" ] || [ "${{ github.event.schedule }}" = "41 12 * * *" ]; then
               D="$(TZ=Asia/Tokyo date +%F)"
             else
               D="$(TZ=Asia/Tokyo date +%F),$(TZ=Asia/Tokyo date -d tomorrow +%F)"
