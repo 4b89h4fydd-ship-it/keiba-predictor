@@ -282,13 +282,186 @@ def _apply_material_insert_cap(block: dict, top3: dict) -> int:
     return len(excess)
 
 
+# ------------------------------------------------------------------
+# Kochi keshi guard (2026-12-13, owner: "消しと判定した馬に、
+# なぜ○の印が入っているのか").
+#
+# The Kochi 「消し」 flag (scripts/arvexq_kochi_flags.py — a
+# runner whose rider ran it down in the official post-race
+# comment at its last Kochi start) is published beside the
+# packs (api-static/kochi-flags/<date>.json) and shown in the
+# app, and it already keeps a runner out of the app's 狙い.
+# But the flags and the marks were dealt by separate lanes
+# that never met, so a flagged runner could still carry a
+# mark (高知12R, 2026-12-13: ダノンファスト 「消し」 with
+# original ○ / market ▲).  At attach time the two are
+# reconciled, in the same spirit as 印の処置 1 and 2: a
+# flagged runner keeps NO mark in either forecast; its mark
+# passes to the next runner in that forecast's own
+# probability order, preserving the exact mark pattern the
+# forecast dealt.  Probabilities are never changed, and the
+# reading itself is never edited — the guard runs on the
+# attached copy only.  Fail-soft: no flags file, no change.
+# ------------------------------------------------------------------
+
+KESHI_FLAG = "消し"
+
+
+def _kochi_flags_dir(out_dir: Path):
+    here = out_dir.resolve()
+    cands = [here / "kochi-flags", here / "api-static" / "kochi-flags"]
+    cands += [cand / "arvexq" / "ui" / "static" / "api-static"
+              / "kochi-flags" for cand in (here, *here.parents)]
+    for cand in cands:
+        if cand.is_dir():
+            return cand
+    return None
+
+
+def _load_kochi_flags(out_dir: Path, date: str) -> dict:
+    """{raceId: {horseNumber, ...}} from the day's published
+    kochi-flags file; {} when there is none."""
+    flags_dir = _kochi_flags_dir(out_dir)
+    if flags_dir is None:
+        return {}
+    try:
+        body = json.loads((flags_dir / f"{date}.json").read_text(
+            encoding="utf-8"))
+    except Exception:
+        return {}
+    races = body.get("races") if isinstance(body, dict) else None
+    out: dict = {}
+    if isinstance(races, dict):
+        for rid, flags in races.items():
+            if isinstance(flags, dict):
+                nos = {no for no in (_no(k) for k in flags)
+                       if no is not None}
+                if nos:
+                    out[str(rid)] = nos
+    return out
+
+
+def _prob_of(entry: dict) -> float:
+    value = entry.get("probability")
+    if not isinstance(value, (int, float)):
+        value = entry.get("score")
+    return float(value) if isinstance(value, (int, float)) else 0.0
+
+
+def _apply_keshi_guard_block(block: dict, flagged: set) -> list:
+    """Strip the original marks off flagged runners and pass
+    them down the block's own probability order.  Returns the
+    horse numbers whose marks were stripped."""
+    horses = [h for h in (block.get("horses") or [])
+              if isinstance(h, dict)]
+    marked = [h for h in horses if str(h.get("mark") or "")]
+    stripped = sorted({no for h in marked
+                       if (no := _no(h.get("horseNumber"))) in flagged})
+    if not stripped:
+        return []
+    pattern = [str(h["mark"]) for h in sorted(
+        marked, key=lambda h: (-_prob_of(h),
+                               _no(h.get("horseNumber")) or 0))]
+    for h in marked:
+        h["mark"] = ""
+    pool = sorted(
+        (h for h in horses
+         if _no(h.get("horseNumber")) not in flagged),
+        key=lambda h: (-_prob_of(h), _no(h.get("horseNumber")) or 0))
+    for h, mark in zip(pool, pattern):
+        h["mark"] = mark
+    block["keshiGuard"] = {"flag": KESHI_FLAG, "stripped": stripped}
+    return stripped
+
+
+def _apply_keshi_guard_prediction(detail: dict, flagged: set) -> list:
+    """Strip the issued forecast's marks off flagged runners
+    and pass them down the issued win-probability order.
+    predictionMarks (both copies), unifiedForecast.marks and
+    the ordered candidates are kept in step.  Returns the
+    horse numbers whose marks were stripped."""
+    pm = [m for m in (detail.get("predictionMarks") or [])
+          if isinstance(m, dict)
+          and _no(m.get("horseNumber")) is not None]
+    stripped = sorted({no for m in pm
+                       if (no := _no(m.get("horseNumber"))) in flagged})
+    if not stripped:
+        return []
+    pred = detail.get("prediction") or {}
+    stages = pred.get("stages") or {}
+    prob = ((stages.get("probability") or {}).get("value") or {})
+    win = {no: float(v) for k, v in (prob.get("win") or {}).items()
+           if (no := _no(k)) is not None
+           and isinstance(v, (int, float))}
+    if not win:
+        return []
+    top3 = {no: float(v) for k, v in (prob.get("top3") or {}).items()
+            if (no := _no(k)) is not None
+            and isinstance(v, (int, float))}
+    ranked = sorted(pm, key=lambda m: (
+        -(m.get("winProbability") or win.get(
+            _no(m.get("horseNumber")), 0.0)),
+        _no(m.get("horseNumber"))))
+    pattern = [(str(m.get("mark") or ""), bool(m.get("attention")))
+               for m in ranked]
+    pool = sorted((no for no in win if no not in flagged),
+                  key=lambda no: (-win[no], no))
+    dealt = []
+    for no, (mark, attention) in zip(pool, pattern):
+        entry = {"horseNumber": no, "mark": mark,
+                 "winProbability": win[no]}
+        if attention:
+            entry["attention"] = True
+        dealt.append(entry)
+    detail["predictionMarks"] = copy.deepcopy(dealt)
+    if isinstance(pred.get("predictionMarks"), list):
+        pred["predictionMarks"] = copy.deepcopy(dealt)
+    marks_stage = ((stages.get("marks") or {}).get("value") or {})
+    if isinstance(marks_stage, dict) \
+            and isinstance(marks_stage.get("orderedWinCandidates"), list):
+        marks_stage["orderedWinCandidates"] = [
+            e["horseNumber"] for e in dealt]
+    uf = detail.get("unifiedForecast") or {}
+    if isinstance(uf.get("marks"), list):
+        old = {_no(m.get("horseNumber")): m
+               for m in uf["marks"] if isinstance(m, dict)}
+        synced = []
+        for e in dealt:
+            no = e["horseNumber"]
+            base = old.get(no)
+            if base is not None:
+                base = copy.deepcopy(base)
+                base["markSymbol"] = e["mark"]
+                if e.get("attention"):
+                    base["attention"] = True
+                else:
+                    base.pop("attention", None)
+                synced.append(base)
+            else:
+                entry = {"horseNumber": no, "markSymbol": e["mark"],
+                         "winProbabilityRange": None,
+                         "top3ProbabilityRange": None,
+                         "winProbability": win[no],
+                         "top3Probability": top3.get(no),
+                         "reason": (f"勝率推定{win[no] * 100:.1f}%・"
+                                    f"3着内推定"
+                                    f"{(top3.get(no) or 0) * 100:.1f}%"
+                                    f"（未校正）")}
+                if e.get("attention"):
+                    entry["attention"] = True
+                synced.append(entry)
+        uf["marks"] = synced
+    return stripped
+
+
 def attach_researched_original(model, out_dir: Path) -> dict:
     """Attach the researched reading as the race's original —
     and nothing else.  Races without a reading end up with no
     original keys at all.  Fail-soft: any problem leaves the
     model untouched."""
     report = {"races": 0, "horses": 0, "stripped": 0, "outOfScope": 0,
-              "honmeiSwaps": 0, "insertDemotions": 0}
+              "honmeiSwaps": 0, "insertDemotions": 0,
+              "keshiOriginal": 0, "keshiPrediction": 0}
     date = str(getattr(model, "date", "") or "")
     if not (len(date) == 10 and date[4] == "-" and date[7] == "-"):
         return report
@@ -298,6 +471,7 @@ def attach_researched_original(model, out_dir: Path) -> dict:
         races = _load_day(data_dir, date) if data_dir else {}
         scope_dir = _scope_dir(out_dir)
         scope = _load_scope(scope_dir, date) if scope_dir else None
+        kochi_flags = _load_kochi_flags(out_dir, date)
         import arvexq_four_pillar as fp
         for rid, detail in details.items():
             if not isinstance(detail, dict):
@@ -318,6 +492,14 @@ def attach_researched_original(model, out_dir: Path) -> dict:
                     # originalScope categories.
                     scope_info = None
                     report["outOfScope"] += 1
+            flagged = kochi_flags.get(str(rid)) or kochi_flags.get(
+                str(detail.get("id") or ""))
+            if flagged:
+                # Kochi keshi guard (2026-12-13): the issued
+                # forecast's marks are reconciled with the
+                # 「消し」 flags for every race, read or not.
+                report["keshiPrediction"] += len(
+                    _apply_keshi_guard_prediction(detail, flagged))
             if not _usable(block):
                 # No reading for this race: no original.  Strip
                 # anything original-shaped so a computed block
@@ -328,6 +510,9 @@ def attach_researched_original(model, out_dir: Path) -> dict:
                         report["stripped"] += 1
                 continue
             block = copy.deepcopy(block)
+            if flagged:
+                report["keshiOriginal"] += len(
+                    _apply_keshi_guard_block(block, flagged))
             # 印の処置 1 and 2 (2026-12-13): the honmei top-3
             # guard and the material-insert cap run on the
             # block before the derived views are built, so
@@ -361,12 +546,16 @@ def attach_researched_original(model, out_dir: Path) -> dict:
     except Exception as exc:  # the original view never blocks a build
         print("STATIC_API_RESEARCHED_ORIGINAL_WARN", repr(exc))
         return {"races": 0, "horses": 0, "stripped": 0, "outOfScope": 0,
-                "honmeiSwaps": 0, "insertDemotions": 0}
-    if report["races"] or report["stripped"] or report["outOfScope"]:
+                "honmeiSwaps": 0, "insertDemotions": 0,
+                "keshiOriginal": 0, "keshiPrediction": 0}
+    if (report["races"] or report["stripped"] or report["outOfScope"]
+            or report["keshiOriginal"] or report["keshiPrediction"]):
         print("STATIC_API_RESEARCHED_ORIGINAL", date,
               "races", report["races"], "horses", report["horses"],
               "stripped", report["stripped"],
               "outOfScope", report["outOfScope"],
               "honmeiSwaps", report["honmeiSwaps"],
-              "insertDemotions", report["insertDemotions"])
+              "insertDemotions", report["insertDemotions"],
+              "keshiOriginal", report["keshiOriginal"],
+              "keshiPrediction", report["keshiPrediction"])
     return report
