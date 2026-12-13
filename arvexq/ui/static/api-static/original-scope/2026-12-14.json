@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-14",
+ "version": "original-scope-v1",
+ "races": {
+  "nar-2026-12-14-川崎-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-川崎-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-川崎-03": {
+   "categories": [
+    "seisen"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走の着順が安定している・近走のスピードが上位・前に行ける（先行力がある）。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        4
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 4,
+    "horseName": "ダスティミラー",
+    "morningOdds": 2.2,
+    "reasons": [
+     "近走の着順が安定している",
+     "近走のスピードが上位",
+     "前に行ける（先行力がある）"
+    ]
+   }
+  },
+  "nar-2026-12-14-川崎-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-川崎-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-川崎-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-川崎-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-川崎-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-川崎-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-川崎-10": {
+   "categories": [
+    "triple"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true
+  },
+  "nar-2026-12-14-川崎-11": {
+   "categories": [
+    "triple"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true
+  },
+  "nar-2026-12-14-川崎-12": {
+   "categories": [
+    "triple"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true
+  },
+  "nar-2026-12-14-水沢-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-水沢-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-水沢-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-水沢-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-水沢-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-水沢-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-水沢-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-水沢-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-水沢-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-水沢-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-水沢-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-水沢-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-金沢-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-金沢-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-金沢-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-金沢-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-金沢-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-金沢-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-金沢-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-金沢-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-金沢-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-金沢-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-14-金沢-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  }
+ }
+}

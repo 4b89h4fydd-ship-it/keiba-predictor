@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-14",
+ "method": "teppan-benter-v1",
+ "generatedAt": "2026-12-14T08:21:21+09:00",
+ "trainedRaces": 23612,
+ "marketCoef": 1.0472,
+ "threshold": 0.2213,
+ "racesChecked": 34,
+ "minOdds": 1.0,
+ "record": {
+  "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
+  "horses": 1550,
+  "winRate": 0.561,
+  "winROI": 0.92,
+  "placeROI": 0.88
+ },
+ "picks": [
+  {
+   "raceId": "nar-2026-12-14-川崎-03",
+   "track": "川崎",
+   "raceNumber": 3,
+   "startTime": "16:00",
+   "course": "ダート1400m",
+   "horseNumber": 4,
+   "name": "ダスティミラー",
+   "morningOdds": 2.2,
+   "score": 0.2282,
+   "reasons": [
+    "近走の着順が安定している",
+    "近走のスピードが上位",
+    "前に行ける（先行力がある）"
+   ]
+  }
+ ]
+}
