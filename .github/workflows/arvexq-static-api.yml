@@ -130,7 +130,7 @@ jobs:
               break
             fi
             git fetch origin main
-            git -c rebase.autoStash=true pull --rebase origin main
+            git -c rebase.autoStash=true pull --rebase origin main || { git rebase --abort 2>/dev/null || true; }
             # Re-check after rebase: another run may have landed the same packs.
             git add arvexq/ui/static/api-static
             if git diff --cached --quiet && git diff origin/main --quiet -- arvexq/ui/static/api-static; then
