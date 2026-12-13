@@ -39,6 +39,7 @@ def session() -> requests.Session:
         raw = raw[7:].strip()
     s = requests.Session()
     s.headers.update({"User-Agent": UA, "Accept-Language": "ja"})
+    kept = dropped = 0
     for part in raw.split(";"):
         if "=" not in part:
             continue
@@ -46,8 +47,12 @@ def session() -> requests.Session:
         try:
             (k + v).encode("latin-1")
         except UnicodeEncodeError:
+            dropped += 1
             continue
         s.cookies.set(k.strip(), v.strip(), domain=".keibabook.co.jp")
+        kept += 1
+    print(f"KB_COOKIES kept={kept} dropped={dropped} "
+          f"names={sorted(c.name for c in s.cookies)}")
     return s
 
 
@@ -202,7 +207,25 @@ def parse_cpu(page: str) -> dict:
 
 def collect_card(s, circ: str, kid: str) -> dict:
     key = "chihou" if circ == "nar" else "cyuou"
-    card = parse_card(get(s, f"/{key}/syutuba/{kid}"))
+    page = get(s, f"/{key}/syutuba/{kid}")
+    card = parse_card(page)
+    if card and not any(_marks_filled(h.get("marks"))
+                        for h in card.values()):
+        # Every marks cell came back as the placeholder: save the raw
+        # page once per run so the masking can be inspected later
+        # (2026-12-13: collect runs received masked pages while
+        # single-page probe fetches of the same URLs were complete).
+        try:
+            dbg = os.path.join(OUT, "probe")
+            os.makedirs(dbg, exist_ok=True)
+            dst = os.path.join(dbg, "collect_masked_syutuba.html")
+            if not globals().get("_MASKED_SAVED"):
+                globals()["_MASKED_SAVED"] = True
+                with open(dst, "w", encoding="utf-8") as f:
+                    f.write(page)
+                print("KB_MASKED_PAGE_SAVED", kid)
+        except OSError as exc:
+            print("KB_MASKED_SAVE_ERR", exc)
     dan = parse_danwa(get(s, f"/{key}/danwa/{1 if circ == 'nar' else 0}/{kid}"))
     cpu = parse_cpu(get(s, f"/cyuou/cpu/{kid}")) if circ == "jra" else {}
     out = {}
