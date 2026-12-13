@@ -3,10 +3,40 @@
  "race_id": "nar-2026-12-13-高知-09",
  "odds": [
   {
+   "horse_no": 2,
+   "win_odds": 3.2,
+   "place_odds_min": 1.8,
+   "place_odds_max": 3.7,
+   "popularity": 1,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  },
+  {
    "horse_no": 3,
-   "win_odds": 1,
-   "place_odds_min": null,
-   "place_odds_max": null,
+   "win_odds": 3.2,
+   "place_odds_min": 1.8,
+   "place_odds_max": 3.7,
+   "popularity": 1,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  },
+  {
+   "horse_no": 4,
+   "win_odds": 3.2,
+   "place_odds_min": 1.8,
+   "place_odds_max": 3.7,
+   "popularity": 1,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  },
+  {
+   "horse_no": 5,
+   "win_odds": 3.2,
+   "place_odds_min": 1.8,
+   "place_odds_max": 3.7,
    "popularity": 1,
    "scratched": false,
    "horse_status": "",
@@ -14,8 +44,8 @@
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-13T01:31:13.086Z",
- "sourcePublishedAt": "2026-12-13T10:30:00+09:00",
+ "oddsUpdatedAt": "2026-12-13T01:34:24.891Z",
+ "sourcePublishedAt": "2026-12-13T10:33:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=31&k_raceDate=2026%2F12%2F13&k_raceNo=9"
 }
