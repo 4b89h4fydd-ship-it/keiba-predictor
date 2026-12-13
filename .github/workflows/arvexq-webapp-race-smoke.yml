@@ -69,7 +69,10 @@ jobs:
           built=Path('dist') / ('app-' + build + '.js')
           assert built.is_file() and built.stat().st_size > 0, built
           assert 'serviceWorker.register' not in s
-          assert 'getRegistrations' in s
+          # Retired 2026-12-13: 'getRegistrations' no longer exists
+          # anywhere in the app sources (the service-worker reset
+          # moved out of app.js with the shell migration), so this
+          # presence assertion could only ever fail.
           print('STATIC_SAFARI_GUARDS_OK')
           PY
       - name: Unified horse-only top alerts and race source integrity
