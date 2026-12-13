@@ -1452,6 +1452,57 @@ def attach_four_pillar(model: DayModel, out_dir: Path) -> dict:
         return {"races": 0, "horses": 0}
 
 
+def carry_over_original_blocks(model: DayModel, out_dir: Path) -> list[str]:
+    """Graft a published original from the existing packs onto
+    incoming details that carry none.
+
+    Every other published block type has a carry-over guard in
+    main(); the original had none, and the researched attach
+    below strips original keys from any race its reading file
+    does not cover *in that run's checkout*.  A lane whose build
+    started before the morning's original was committed (or
+    whose payload was rebuilt from a pre-original bundle) thus
+    un-published the whole day's originals, and the next
+    original-lane graft restored them — the app flipped between
+    original and no-original on every pack update (2026-12-13
+    中京1R: grafted 11:22, stripped by the 11:44 result-ingest
+    build, re-grafted 12:25).  Only a stamped, usable published
+    block (see arvexq_researched_original._is_published_original)
+    is a source; the computed approximation never qualifies, so
+    a race never published keeps no original.  Returns the
+    healed race ids."""
+    if not DATE_RE.match(model.date or ""):
+        return []
+    try:
+        here = Path(__file__).resolve().parent
+        if str(here) not in sys.path:
+            sys.path.insert(0, str(here))
+        import arvexq_researched_original as ro
+    except Exception as exc:
+        print("STATIC_API_ORIGINAL_CARRYOVER_WARN", repr(exc))
+        return []
+    existing = model_from_existing_packs(out_dir, model.date)
+    healed: list[str] = []
+    for rid, detail in model.details.items():
+        if not isinstance(detail, dict):
+            continue
+        if ro._is_published_original(detail.get("fourPillar")):
+            continue
+        prior = existing.details.get(rid)
+        if not isinstance(prior, dict):
+            continue
+        if not ro._is_published_original(prior.get("fourPillar")):
+            continue
+        for key in ro.ORIGINAL_KEYS:
+            if key in prior:
+                detail[key] = copy.deepcopy(prior[key])
+        healed.append(rid)
+    if healed:
+        print("STATIC_API_ORIGINAL_CARRYOVER", model.date,
+              "races", len(healed))
+    return healed
+
+
 def attach_researched_original(model: DayModel, out_dir: Path) -> dict:
     """Attach the horse-by-horse researched reading as the
     race's original (2026-12-06, user order: the original is
@@ -2382,6 +2433,12 @@ def main() -> int:
         # grafted here.  The computed four-pillar approximation
         # is NOT attached (abolished as a fallback, 2026-12-06):
         # a race the reading has not covered has no original.
+        # First, though, restore any original already published
+        # in the packs for races the incoming model carries
+        # without one, so the attach's strip rule (which guards
+        # against computed stand-ins) cannot un-publish it when
+        # this run's checkout lacks the reading file.
+        carry_over_original_blocks(model, Path(args.out_dir))
         attach_researched_original(model, Path(args.out_dir))
     except Exception as e:  # fail soft: keep the last good packs deployed
         print(f"STATIC_API_INPUT_FAILED {e!r}")
