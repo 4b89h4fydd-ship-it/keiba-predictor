@@ -52,7 +52,7 @@ def session() -> requests.Session:
 def get(s, path: str) -> str:
     r = s.get(BASE + path, timeout=30)
     r.encoding = "utf-8"
-    time.sleep(1.5)
+    time.sleep(3.0)
     return r.text
 
 
