@@ -65,6 +65,7 @@ jobs:
             git commit -q -m "data: research horse sex/age ${{ steps.target.outputs.date }}"
             for t in 1 2 3 4 5; do
               git -c rebase.autoStash=true pull -q --rebase origin main && git push -q origin HEAD:main && break
+              git rebase --abort 2>/dev/null || true
               sleep $((t*3))
             done
           fi
