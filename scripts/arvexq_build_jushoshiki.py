@@ -309,6 +309,29 @@ def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict,
         # unified forecast): fall back to the original engine's
         # probabilities, then to the pack's win odds
         diagnosis = _fallback_diagnosis(race_id, win_odds, scratched)
+    # Card sanity (2026-12-13 WIN5 incident): the early packs for
+    # 2026-12-13 carried a roster whose numbering disagreed with
+    # the pack's own field size (numbers up to 18 for a 16-horse
+    # race, names joined from a differently ordered reading), and
+    # the plans built from them pointed at the wrong horses.  A
+    # horse number outside the field can never be a runner, so
+    # refuse to build from such a pack -- the lane keeps the
+    # previous file instead of publishing wrong bets.
+    field_size = detail.get("fieldSize")
+    if isinstance(field_size, int) and not isinstance(field_size, bool) \
+            and field_size > 0:
+        bad = sorted(
+            n for n in set(names) | set(win_odds)
+            if n < 1 or n > field_size
+        )
+        if bad:
+            raise _fail(
+                f"{race_id}: horse numbers {bad} are outside the "
+                f"field of {field_size}; the pack's card is "
+                f"inconsistent, refusing to build")
+        if len(names) < field_size:
+            print(f"arvexq_build_jushoshiki: {race_id}: card lists "
+                  f"{len(names)} of {field_size} runners")
     horses = []
     for diag in diagnosis:
         if not isinstance(diag, dict):
