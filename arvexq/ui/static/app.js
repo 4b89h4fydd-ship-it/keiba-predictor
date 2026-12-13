@@ -309,6 +309,48 @@
     return map;
   }
 
+  /* Display-only calibration of the original's win probability
+     (owner-approved 2026-12-13).  Measured on the current model
+     generation (2026-12-12..13): the original overstates its
+     strong horses (NAR calibration band gap 0.0408; the 50%+
+     band predicted 0.711 vs an actual 0.550), and a power
+     transform p^gamma, renormalised over the field, improved
+     the NAR calibration (band gap 0.0408 -> 0.0137, log loss
+     1.7827 -> 1.7167) at gamma = 0.7.  For JRA the log-loss
+     optimum was gamma = 1.0 (no change), so the JRA factor
+     stays 1.0.  The transform applies ONLY where the original's
+     own probability is printed as a number: the racecard 勝率
+     fallback when no blend is available, and the 全頭診断 page.
+     The pack's probability itself, the marks, the blend, the
+     issued forecast and every bet keep the raw values, and
+     p^gamma is order-preserving, so the 勝率 sort order is
+     unchanged too. */
+  var DISPLAY_CALIB_GAMMA_NAR = 0.7;
+  var DISPLAY_CALIB_GAMMA_JRA = 1.0;
+  function displayProbByNumber(detail) {
+    var fp = (detail && detail.fourPillar) || {};
+    var horses = Array.isArray(fp.horses) ? fp.horses : [];
+    var map = {};
+    if (!horses.length) return map;
+    var c = String((detail && detail.circuit) || '');
+    var gamma = (c === '中央' || c === 'JRA') ? DISPLAY_CALIB_GAMMA_JRA
+      : (c === '地方' || c === 'NAR') ? DISPLAY_CALIB_GAMMA_NAR : 1.0;
+    var weights = {}, total = 0;
+    horses.forEach(function (h) {
+      if (!h || h.horseNumber == null) return;
+      if (typeof h.probability !== 'number') return;
+      var w = gamma === 1.0 ? h.probability
+        : Math.pow(Math.max(h.probability, 0), gamma);
+      weights[Number(h.horseNumber)] = w;
+      total += w;
+    });
+    if (!(total > 0)) return map;
+    Object.keys(weights).forEach(function (k) {
+      map[k] = gamma === 1.0 ? weights[k] : weights[k] / total;
+    });
+    return map;
+  }
+
   /* Combined marks (ミックス): the market and original marks
      laid side by side, each kept exactly as its forecast dealt
      it — never scored, never added, never re-ranked (detail.
@@ -2862,10 +2904,14 @@
         var tbody = el('tbody');
         var rows = raceRows(detail);
         var blend = mode === 'original' ? blendedByNumber(rows, fpByNo, detail) : null;
+        var dispByNo = displayProbByNumber(detail);
         var probOf = function (row) {
           if (blend && blend[row.number]) return blend[row.number].prob;
           var fp = fpByNo[row.number] || null;
-          return (mode === 'original' && fp) ? fp.probability : row.winProb;
+          if (mode === 'original' && fp) {
+            return dispByNo[row.number] != null ? dispByNo[row.number] : fp.probability;
+          }
+          return row.winProb;
         };
         if (sortKey) {
           var keyOf = function (row) {
@@ -2992,6 +3038,7 @@
      race context (pace, track bias) on top. */
   function diagnosisBlock(detail) {
     var fpAll = detail.fourPillar || {};
+    var dispByNo = displayProbByNumber(detail);
     var list = Array.isArray(fpAll.horses) ? fpAll.horses.slice() : [];
     if (!list.length) return null;
     var byNo = {};
@@ -3015,7 +3062,7 @@
       head.appendChild(el('span', 'diag-mark', String(h.mark || '')));
       head.appendChild(el('span', 'diag-no', no + '番'));
       head.appendChild(el('span', 'diag-name', String(src.name || '')));
-      head.appendChild(el('span', 'diag-prob', '勝率 ' + formatProb(h.probability)));
+      head.appendChild(el('span', 'diag-prob', '勝率 ' + formatProb(dispByNo[no] != null ? dispByNo[no] : h.probability)));
       if (src.winOdds) head.appendChild(el('span', 'diag-odds', formatOdds(src.winOdds) + '倍'));
       card.appendChild(head);
       (h.reasons || []).forEach(function (r) {
