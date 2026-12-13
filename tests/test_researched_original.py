@@ -94,6 +94,46 @@ class ResearchedOnlyTest(TestCase):
             for key in ro.ORIGINAL_KEYS:
                 self.assertNotIn(key, detail)
 
+    def test_published_original_carried_over_when_no_reading(self):
+        # 2026-12-13 flip: a build whose checkout lacks the day's
+        # reading file stripped the original the packs already
+        # carried; the next graft restored it.  A published
+        # (stamped, usable) block must survive such a build.
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            out = _out_dir(root)
+            detail = _detail()
+            published = _block()
+            published["generation"] = "model"
+            published["method"] = "arvexq-original-model-v1"
+            detail["fourPillar"] = published
+            detail["recommended"] = {"version": "recommended-v1"}
+            detail["combinedMarks"] = {"version": "combined-marks-v1"}
+            report = ro.attach_researched_original(
+                _model({RID: detail}), out)
+            self.assertEqual(report["carriedOver"], 1)
+            self.assertEqual(report["stripped"], 0)
+            for key in ro.ORIGINAL_KEYS:
+                if key != "mixedMarks":
+                    self.assertIn(key, detail)
+            self.assertIs(detail["fourPillar"], published)
+
+    def test_unstamped_block_is_not_a_carryover_source(self):
+        # The computed approximation carries no generator stamp:
+        # it is still stripped, never carried over.
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            out = _out_dir(root)
+            detail = _detail()
+            detail["fourPillar"] = {
+                "method": "owner-procedure-2026-12-06",
+                "oddsUsed": False,
+                "horses": [{"horseNumber": 1}, {"horseNumber": 2}]}
+            report = ro.attach_researched_original(
+                _model({RID: detail}), out)
+            self.assertEqual(report["carriedOver"], 0)
+            self.assertNotIn("fourPillar", detail)
+
     def test_reading_attaches_with_derived_views(self):
         with TemporaryDirectory() as td:
             root = Path(td)
