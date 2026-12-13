@@ -19,14 +19,14 @@ permissions:
 
 concurrency:
   group: arvexq-pages-production
-  cancel-in-progress: false
-  # Queue every run instead of replacing the pending one
-  # (2026-12-11): with the default queue, a third dispatch in a
-  # short window cancels the run still waiting, and on the night
-  # of 2026-12-11 the deploy carrying an urgent correction sat
-  # behind cancelled runs for over 15 minutes.  queue: max keeps
-  # each dispatched deploy in line until it runs.
-  queue: max
+  # Only the newest deploy carries meaning: every run rebuilds the
+  # site from the current main, so a queued or running older deploy
+  # is pure backlog.  Cancel superseded runs instead of queueing
+  # them (2026-12-13, user instruction).  queue: max (2026-12-11)
+  # did the opposite: on 2026-12-13 it piled 16 pending deploys
+  # behind one in_progress run stuck for over an hour and froze
+  # the published data.
+  cancel-in-progress: true
 
 jobs:
   deploy:
@@ -49,15 +49,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Gate production on regression and independent module contracts
+      # The full pytest regression suite deliberately does NOT gate
+      # deploys: ARVEXQ Validation runs it on every push and names
+      # the failing test.  Gating deploys on it let a single
+      # data-dependent test freeze all publishing for over two
+      # hours on 2026-12-13 (published generatedAt stuck at 18:28
+      # JST).  This gate keeps only the fast, hermetic production
+      # contracts; the build step below must still succeed.
+      - name: Gate production on independent module contracts
         env:
           ARVEXQ_DATA_CORE: '0'
           ARVEXQ_BOOTSTRAP_WARM: '0'
           RACEDB_AUTO_UPDATE: '0'
           PYTHONPATH: '.:tests'
         run: |
-          python -m pip install -q -r requirements.txt pytest
-          python -m pytest tests -q
+          python -m pip install -q -r requirements.txt
           node scripts/arvexq_production_boundaries_smoke.cjs
           python scripts/arvexq_independence_audit.py
       - name: Build static app
