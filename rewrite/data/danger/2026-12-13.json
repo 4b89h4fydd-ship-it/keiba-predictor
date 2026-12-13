@@ -525,7 +525,7 @@
    "raceNumber": 2,
    "postTime": "10:20",
    "title": "2歳未勝利",
-   "field": 16,
+   "field": 15,
    "oddsSource": "morning-materials",
    "favourites": [
     {
@@ -539,15 +539,15 @@
      "reasons": [
       {
        "key": "behind_avg3",
-       "text": "近3走の勝ち馬との差がメンバー16頭中12番目",
-       "rank": 12,
-       "of": 16
+       "text": "近3走の勝ち馬との差がメンバー15頭中11番目",
+       "rank": 11,
+       "of": 15
       },
       {
        "key": "fig_vs_field",
-       "text": "メンバー内での指数の位置がメンバー16頭中9番目",
-       "rank": 9,
-       "of": 16
+       "text": "メンバー内での指数の位置がメンバー15頭中8番目",
+       "rank": 8,
+       "of": 15
       }
      ]
     },
@@ -556,10 +556,9 @@
      "name": "アウアリイ",
      "popularity": 2,
      "morningOdds": 4.4,
-     "ownRank": 5,
+     "ownRank": 3,
      "jockey": "マーカンド",
-     "danger": true,
-     "reasons": []
+     "danger": false
     }
    ]
   },
