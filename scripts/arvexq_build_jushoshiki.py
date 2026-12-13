@@ -249,6 +249,74 @@ def _marks_by_name(detail: dict, race_id: str, names: dict[int, str]) -> dict[st
     return marks
 
 
+def _identity_maps(detail: dict) -> dict[str, dict[int, str]]:
+    """Per-source {horse number: name} maps for every roster-shaped
+    reading the pack carries: the race card view, the horse list,
+    the odds view and the unified forecast's own roster.  These are
+    independent readings of the same racecard, so wherever two of
+    them carry the same number they must name the same horse."""
+    maps: dict[str, dict[int, str]] = {}
+
+    def collect(label: str, rows, num_key: str) -> None:
+        out: dict[int, str] = {}
+        for row in rows or []:
+            if not isinstance(row, dict):
+                continue
+            try:
+                number = int(row.get(num_key))
+            except (TypeError, ValueError):
+                continue
+            name = str(row.get("name") or "")
+            if not name:
+                continue
+            if number in out and out[number] != name:
+                raise _fail(
+                    f"identity check: {label} carries number {number} "
+                    f"as both {out[number]!r} and {name!r}")
+            out[number] = name
+        if out:
+            maps[label] = out
+
+    collect("raceCardView", detail.get("raceCardView"), "number")
+    collect("horses", detail.get("horses"), "horseNumber")
+    collect("oddsView", detail.get("oddsView"), "number")
+    forecast = detail.get("unifiedForecast") or {}
+    collect("unifiedForecast.roster", forecast.get("roster"), "horseNumber")
+    return maps
+
+
+def _check_identity_agreement(race_id: str, detail: dict) -> None:
+    """Refuse to build from a pack whose own readings disagree on
+    which horse carries which number (2026-12-13 WIN5 incident,
+    second half): the early packs' roster was a differently ordered
+    reading, so joining name (card), odds (horse list) and
+    probability (forecast) by number alone silently attached one
+    horse's figures to another horse's name -- every number stayed
+    inside the field, so the field-size guard could not see it.
+    The joins in _race_entry are by number across these readings,
+    so any disagreement -- the same number naming different horses
+    in two readings, or the same name under two numbers -- fails
+    the build and the lane keeps the previous file instead of
+    publishing wrong bets."""
+    maps = _identity_maps(detail)
+    by_number: dict[int, dict[str, str]] = {}
+    by_name: dict[str, dict[str, int]] = {}
+    for label, m in maps.items():
+        for number, name in m.items():
+            by_number.setdefault(number, {})[label] = name
+            by_name.setdefault(name, {})[label] = number
+    for number, named in sorted(by_number.items()):
+        if len(set(named.values())) > 1:
+            raise _fail(
+                f"{race_id}: horse {number} is named differently "
+                f"across the pack's readings {named}; refusing to build")
+    for name, numbered in sorted(by_name.items()):
+        if len(set(numbered.values())) > 1:
+            raise _fail(
+                f"{race_id}: {name} carries different numbers across "
+                f"the pack's readings {numbered}; refusing to build")
+
+
 def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict, dict]:
     if f"-{date}-" not in race_id:
         raise _fail(f"race id {race_id} does not belong to {date}")
@@ -301,6 +369,14 @@ def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict,
     # becomes the plan's oddsUpdatedAt.  The odds job rebuilds the
     # triple until the formal post is due (then the file is frozen).
     detail = _overlay_live_odds(race_id, detail, win_odds, scratched)
+
+    # Identity agreement (2026-12-13 WIN5 incident): the name, odds
+    # and probability joined below come from different readings of
+    # the pack (card / horse list / odds view / forecast roster);
+    # if those readings disagree on a horse's number the join is
+    # wrong even when every number is inside the field, so check
+    # before anything is joined.
+    _check_identity_agreement(race_id, detail)
 
     forecast = detail.get("unifiedForecast") or {}
     diagnosis = forecast.get("diagnosis") or []
@@ -832,6 +908,56 @@ def _triple_original_plan(races: list[dict], date: str) -> dict | None:
             "basis": "original+market", "method": "arvexq-original-model-v1"}
 
 
+def verify_plans_against_candidates(races: list[dict], plans: dict) -> None:
+    """Final gate before a file is written (2026-12-13 WIN5
+    incident): every pick / pair in every published plan must
+    resolve, by horse number, to the candidate of the same leg
+    carrying the same name (and the same win odds where both carry
+    them).  A mismatch means a join slipped somewhere between the
+    pack and the plan, and the file is refused rather than
+    published with one horse's name on another horse's figures."""
+    cand = {
+        race["raceId"]: {int(c["number"]): c for c in race.get("candidates") or []}
+        for race in races
+    }
+    for plan_name, plan in (plans or {}).items():
+        for leg in plan.get("legs") or []:
+            pool = cand.get(leg.get("raceId")) or {}
+            for pick in leg.get("picks") or []:
+                c = pool.get(int(pick.get("number") or 0))
+                if c is None:
+                    raise _fail(
+                        f"plan check: {plan_name} pick {pick.get('number')} "
+                        f"is not a candidate of {leg.get('raceId')}")
+                if str(pick.get("name") or "") != str(c.get("name") or ""):
+                    raise _fail(
+                        f"plan check: {plan_name} {leg.get('raceId')} "
+                        f"number {pick.get('number')} is {pick.get('name')!r} "
+                        f"in the plan but {c.get('name')!r} in the candidates")
+                if pick.get("winOdds") is not None and c.get("winOdds") is not None \
+                        and float(pick["winOdds"]) != float(c["winOdds"]):
+                    raise _fail(
+                        f"plan check: {plan_name} {leg.get('raceId')} "
+                        f"number {pick.get('number')} carries odds "
+                        f"{pick.get('winOdds')} in the plan but "
+                        f"{c.get('winOdds')} in the candidates")
+            for pair in leg.get("pairs") or []:
+                for num_key, name_key in (("firstNumber", "firstName"),
+                                          ("secondNumber", "secondName")):
+                    c = pool.get(int(pair.get(num_key) or 0))
+                    if c is None:
+                        raise _fail(
+                            f"plan check: {plan_name} pair horse "
+                            f"{pair.get(num_key)} is not a candidate of "
+                            f"{leg.get('raceId')}")
+                    if str(pair.get(name_key) or "") != str(c.get("name") or ""):
+                        raise _fail(
+                            f"plan check: {plan_name} {leg.get('raceId')} "
+                            f"number {pair.get(num_key)} is "
+                            f"{pair.get(name_key)!r} in the plan but "
+                            f"{c.get('name')!r} in the candidates")
+
+
 def _build(
     date: str, race_ids: list[str], packs_dir: Path, kind: str
 ) -> tuple[list[dict], dict]:
@@ -884,6 +1010,7 @@ def main(argv: list[str] | None = None) -> int:
         races, marks_by_id = _build(date, win5_ids, args.packs_dir, "win5")
         consumed_selected |= _apply_selected(races, selected_map, "win5", marks_by_id, date)
         plans = _win5_plans(races, marks_by_id, date)
+        verify_plans_against_candidates(races, plans)
         for name, plan in plans.items():
             if plan["points"] > planmod.WIN5_CAP_POINTS or plan["amount"] > planmod.BUDGET_YEN:
                 raise _fail(
@@ -916,6 +1043,7 @@ def main(argv: list[str] | None = None) -> int:
         races, _marks = _build(date, triple_ids, args.packs_dir, "triple-umantan")
         consumed_selected |= _apply_selected(races, selected_map, "triple-umantan", date=date)
         plans = _triple_plans(races, date)
+        verify_plans_against_candidates(races, plans)
         for name, plan in plans.items():
             if plan["points"] > planmod.TRIPLE_CAP_POINTS or plan["amount"] > planmod.BUDGET_YEN:
                 raise _fail(
