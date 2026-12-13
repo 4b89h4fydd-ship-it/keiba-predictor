@@ -82,9 +82,16 @@ class ProIndexBuilderTests(TestCase):
         payload = build_materials(DATE, self.SPEED, {}, self.TARGETS,
                                   pro_index=self.PRO)
         horses = payload["races"][RACE_ID]["horses"]
-        self.assertEqual(horses["1"]["mariaIndex"], 41.0)
+        # 2026-12-13 本人決定: マリア指数は材料化を停止する
+        # （入力があっても付与せず、ゼロは恒常説明になる）。
+        # baba は対象外で従来どおり付与する。
+        self.assertIsNone(horses["1"]["mariaIndex"])
         self.assertEqual(horses["5"]["babaIndex"], 55.0)
-        self.assertEqual(payload["fieldCoverage"]["mariaIndex"], 5)
+        self.assertEqual(payload["fieldCoverage"]["mariaIndex"], 0)
+        self.assertIn("mariaIndex",
+                      payload["zeroCoverageExplained"])
+        self.assertNotIn("mariaIndex",
+                         payload["zeroCoverageUnexplained"])
         self.assertEqual(payload["fieldCoverage"]["babaIndex"], 5)
 
     def test_builder_without_pro_index_records_explained_zero(self):
@@ -106,7 +113,9 @@ class ProIndexBuilderTests(TestCase):
         payload = build_materials(
             DATE, self.SPEED, {}, self.TARGETS, pro_index=pro)
         explained = payload["zeroCoverageExplained"]
-        self.assertIn("Maria opinion as unpublished",
+        # マリア指数は 2026-12-13 の廃止が恒常説明として優先する
+        # （未公開の説明より先に廃止理由が付く）。
+        self.assertIn("retired on 2026-12-13",
                       explained["mariaIndex"])
         self.assertIn("track-aptitude opinion as unpublished",
                       explained["babaIndex"])
