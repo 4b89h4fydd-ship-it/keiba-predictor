@@ -45,10 +45,58 @@
    "inScope": false
   },
   "jra-2026-12-13-中京-08": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "jra",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "混戦",
+    "reason": "◎8番の勝率30%（未校正）の混戦レース。",
+    "plan": [
+     {
+      "kind": "複勝",
+      "label": "本線",
+      "combos": [
+       [
+        8
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "label": "穴",
+      "combos": [
+       [
+        14
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴",
+      "combos": [
+       [
+        8,
+        12,
+        14
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴押さえ",
+      "combos": [
+       [
+        8,
+        12,
+        16
+       ]
+      ]
+     }
+    ]
+   }
   },
   "jra-2026-12-13-中京-09": {
    "categories": [],
@@ -89,10 +137,58 @@
    "inScope": false
   },
   "jra-2026-12-13-中山-03": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "jra",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "混戦",
+    "reason": "◎16番の勝率30%（未校正）の混戦レース。",
+    "plan": [
+     {
+      "kind": "複勝",
+      "label": "本線",
+      "combos": [
+       [
+        16
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "label": "穴",
+      "combos": [
+       [
+        8
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴",
+      "combos": [
+       [
+        4,
+        8,
+        16
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴押さえ",
+      "combos": [
+       [
+        4,
+        9,
+        16
+       ]
+      ]
+     }
+    ]
+   }
   },
   "jra-2026-12-13-中山-04": {
    "categories": [],
@@ -113,10 +209,58 @@
    "inScope": false
   },
   "jra-2026-12-13-中山-07": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "jra",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "混戦",
+    "reason": "◎1番の勝率30%（未校正）の混戦レース。",
+    "plan": [
+     {
+      "kind": "複勝",
+      "label": "本線",
+      "combos": [
+       [
+        1
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "label": "穴",
+      "combos": [
+       [
+        13
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴",
+      "combos": [
+       [
+        1,
+        12,
+        13
+       ]
+      ]
+     },
+     {
+      "kind": "3連複",
+      "label": "穴押さえ",
+      "combos": [
+       [
+        1,
+        12,
+        15
+       ]
+      ]
+     }
+    ]
+   }
   },
   "jra-2026-12-13-中山-08": {
    "categories": [],
