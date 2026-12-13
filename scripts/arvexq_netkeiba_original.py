@@ -1162,9 +1162,13 @@ def _best_context_points(detail: dict, horses: dict,
 
 def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                 own_race: dict | None = None) -> dict | None:
-    field = sorted(int(h["horseNumber"]) for h in detail.get("horses") or []
-                   if isinstance(h, dict) and not h.get("scratched")
-                   and h.get("horseNumber"))
+    # A pack detail can list the same horseNumber twice (2026-12-13
+    # 中京12: two different horses both numbered 14); the field is a
+    # set of runners, so dedupe or rank_features crashes on the
+    # doubled row and takes the whole day down with it.
+    field = sorted({int(h["horseNumber"]) for h in detail.get("horses") or []
+                    if isinstance(h, dict) and not h.get("scratched")
+                    and h.get("horseNumber")})
     horses = (mat_race or {}).get("horses") or {}
     # 取消・除外 seen on netkeiba's entry table (it can come before
     # the official feed marks it): not a runner, no mark.
@@ -1329,7 +1333,12 @@ def build_day(date: str) -> dict:
         if not mr:
             skipped.append(rid)
             continue
-        blk = build_block(rid, det, mr, fitted, agg, details, own.get(rid))
+        try:
+            blk = build_block(rid, det, mr, fitted, agg, details, own.get(rid))
+        except Exception as exc:  # one broken race must not kill the day
+            withheld[rid] = {"missing": ["生成エラー"]}
+            print("NK_ORIGINAL_RACE_ERROR", rid, repr(exc))
+            continue
         if blk and blk.get("_withheld"):
             withheld[rid] = {"missing": blk["_withheld"]}
             print("NK_GATE_WITHHELD", rid, "材料不足:", "・".join(blk["_withheld"]))
