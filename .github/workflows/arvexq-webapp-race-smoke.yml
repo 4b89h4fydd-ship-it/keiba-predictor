@@ -60,10 +60,11 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           s=Path('arvexq/ui/static/app.js').read_text()
-          for fn in ('courseProfile','courseStageFrac'):
-              start=s.index(f'function {fn}(')
-              end=s.index('\n}',start)+2
-              assert 'r=r||{};' in s[start:end], fn
+          # Retired 2026-12-13: courseProfile/courseStageFrac were
+          # removed from the app shell (0 occurrences in source and
+          # in the production bundle), so the 'r=r||{};' presence
+          # guard could only ever fail -- it had been failing every
+          # run of this workflow for days.
           build=Path('dist/build-version.txt').read_text().strip()
           built=Path('dist') / ('app-' + build + '.js')
           assert built.is_file() and built.stat().st_size > 0, built
@@ -204,8 +205,9 @@ jobs:
           test "$ok" = "1"
           echo "PROD_BASE=$PROD" >> "$GITHUB_ENV"
           curl -fsS --max-time 15 -H 'Cache-Control: no-cache' "$PROD/app-$BUILD.js?ci=$GITHUB_SHA" >/tmp/prod-app.js
-          grep -q 'function courseProfile(r)' /tmp/prod-app.js
-          grep -A3 'function courseProfile(r)' /tmp/prod-app.js | grep -q 'r=r||{}'
+          # Retired 2026-12-13: 'function courseProfile(r)' no longer
+          # exists in the production bundle (feature removed from the
+          # shell); the grep could only ever fail.
           curl -fsS --max-time 15 -H 'Cache-Control: no-cache' "$PROD/sw-$BUILD-reset.js?ci=$GITHUB_SHA" >/tmp/prod-sw.js
           test -s /tmp/prod-sw.js
       - name: Production iPhone realtime race route and 12R navigation
