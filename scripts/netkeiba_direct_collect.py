@@ -4223,6 +4223,7 @@ class DayCollector:
         last_error = "no candidate produced positions"
         best = None
         best_phases = -1
+        best_score = (-1, -1, -1)
         style_donor = None
         probes = []
         # 2026-12-10 (owner: "出走表の下にあるやろ"): the 出馬表 page
@@ -4260,9 +4261,27 @@ class DayCollector:
                 debug(f"pace {race_id}: phases="
                       f"{sorted(result['positions_groups'])} "
                       f"from {url}")
-                if phases > best_phases:
-                    best, best_phases = result, phases
-                if best_phases >= 3 and style_donor is not None:
+                # 2026-12-13: rank candidates by how many runners
+                # the diagrams actually place, not by phase count
+                # alone.  A 3-phase diagram that places only half
+                # the field (阪神12R on 2026-12-13: pace_start /
+                # pace_c3 coverage 0.5, issuance gate failed) used
+                # to win over fuller candidates and, once a style
+                # donor existed, stopped the search entirely.
+                groups = result["positions_groups"]
+                per_phase = []
+                for phase_groups in groups.values():
+                    placed = {n for g in phase_groups
+                              if isinstance(g, list) for n in g}
+                    per_phase.append(len(placed))
+                roster_n = len(roster) if roster else 0
+                score = (min(per_phase) if per_phase else 0,
+                         sum(per_phase), phases)
+                if best is None or score > best_score:
+                    best, best_phases, best_score = result, phases, score
+                if roster_n and per_phase and \
+                        min(per_phase) >= roster_n and \
+                        style_donor is not None:
                     break
                 # 局面が欠ける候補（例：地方PC新聞は静的図の
                 # スタート後しか持たない）で打ち切らず、残りの

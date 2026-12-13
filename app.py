@@ -1507,6 +1507,57 @@ def _jra_card_rows_are_clean(rows:list[dict])->bool:
     return True
 
 
+def _nar_frame_expected(field_size:int, no:int)->int:
+    """Standard 8-frame map shared by JRA and NAR cards."""
+    n = int(field_size or 0)
+    if n <= 8:
+        return no
+    base, rem = divmod(n, 8)
+    small_frames = 8 - rem
+    small_horses = small_frames * base
+    return (no - 1) // base + 1 if no <= small_horses else \
+        small_frames + (no - small_horses - 1) // (base + 1) + 1
+
+
+def _nar_card_rows_are_clean(rows:list[dict], field_size:int=0)->bool:
+    """Fail-closed roster check for NAR card parses (2026-12-13).
+
+    The NAR twin of _jra_card_rows_are_clean.  NAR official card
+    rows carry body weights keyed by horse number and are merged
+    into the stored roster by number, so a layout-shifted parse
+    (duplicated numbers, numbers beyond the field, frame 0) would
+    pour one runner's weight onto another.  A parse is usable only
+    when its numbers are unique and inside the field; when the
+    parse claims the whole field (or carries frames at all), the
+    numbers must form a clean 1..N set and every frame must match
+    the standard frame map — frame 0 never passes.  Partial weight
+    publications (a subset of the field, unique in-range numbers,
+    no frames) stay usable, exactly as before.
+    """
+    if not rows:return False
+    try:numbers=[int(h.get("horseNumber") or 0) for h in rows]
+    except (TypeError,ValueError,AttributeError):return False
+    if any(n<=0 for n in numbers):return False
+    if len(set(numbers))!=len(numbers):return False
+    limit=int(field_size or 0)
+    if limit and max(numbers)>limit:return False
+    framed=[h for h in rows if h.get("frameNumber") not in (None,"")]
+    if framed and len(framed)!=len(rows):return False
+    complete = sorted(numbers)==list(range(1,len(rows)+1)) and \
+        (not limit or len(rows)==limit)
+    if framed:
+        n=limit or len(rows)
+        if not complete and limit and len(rows)!=limit:return False
+        for h in rows:
+            try:
+                no=int(h.get("horseNumber") or 0)
+                frame=int(h.get("frameNumber") or 0)
+            except (TypeError,ValueError):return False
+            if frame<1 or frame>8:return False
+            if frame!=_nar_frame_expected(n,no):return False
+    return True
+
+
 def _netkeiba_detail_rows(detail:dict)->list[dict]:
     rid=str(detail.get("netkeibaRaceId") or "") or _netkeiba_race_id(str(detail.get("date") or ""),str(detail.get("track") or ""),int(detail.get("raceNumber") or 0))
     if not rid:return []
@@ -1737,6 +1788,9 @@ def _nar_netkeiba_preview_rows(detail:dict,force:bool=False)->dict:
                     z['placeOddsLow']=z0['placeOddsLow'];z['placeOddsHigh']=z0['placeOddsHigh']
         except Exception as exc:
             print('NAR netkeiba b1 place fallback failed',rid,exc)
+    field=int(detail.get('fieldSize') or 0) or len(detail.get('horses') or [])
+    if field:
+        out={no:z for no,z in out.items() if 1<=int(no)<=field}
     return out
 
 _nar_odds_cache_lock=threading.Lock()
@@ -4844,7 +4898,15 @@ def _nar_official_card_rows_fast(detail:dict)->list[dict]:
                     if existing.get(k) in (None,"") and v not in (None,""):
                         existing[k]=v
         if out_by_no and (not target or len(out_by_no)>=target):break
-    return [out_by_no[k] for k in sorted(out_by_no)]
+    rows=[out_by_no[k] for k in sorted(out_by_no)]
+    if rows:
+        roster={int(h.get("horseNumber") or 0) for h in detail.get("horses",[]) or [] if int(h.get("horseNumber") or 0)>0}
+        field=int(detail.get("fieldSize") or 0) or len(roster)
+        if roster and any(int(r.get("horseNumber") or 0) not in roster for r in rows):
+            print("NAR official card rejected (number outside roster)",detail.get("id"));return []
+        if not _nar_card_rows_are_clean(rows,field):
+            print("NAR official card rejected (numbering/frame garble)",detail.get("id"));return []
+    return rows
 
 
 def _merge_current_card_fields(detail:dict, rows:list[dict])->dict:
