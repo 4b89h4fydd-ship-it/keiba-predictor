@@ -184,6 +184,25 @@ def _usable(block: Any) -> bool:
     return isinstance(horses, list) and len(horses) >= 2
 
 
+# Generation / method stamps of an original block that was
+# actually generated and published (the researched reading or
+# the netkeiba-model original).  A block carrying neither stamp
+# is the abolished computed approximation (or a test stand-in)
+# and is never a carry-over source.
+PUBLISHED_ORIGINAL_GENERATIONS = ("researched", "model",
+                                   "netkeiba-model")
+PUBLISHED_ORIGINAL_METHODS = ("arvexq-original-model-v1",)
+
+
+def _is_published_original(block: Any) -> bool:
+    """True when a detail's existing fourPillar is a published
+    original (usable, odds-free, and stamped by a real generator)."""
+    if not _usable(block):
+        return False
+    return (block.get("generation") in PUBLISHED_ORIGINAL_GENERATIONS
+            or block.get("method") in PUBLISHED_ORIGINAL_METHODS)
+
+
 def _no(value):
     try:
         return int(value)
@@ -461,7 +480,8 @@ def attach_researched_original(model, out_dir: Path) -> dict:
     model untouched."""
     report = {"races": 0, "horses": 0, "stripped": 0, "outOfScope": 0,
               "honmeiSwaps": 0, "insertDemotions": 0,
-              "keshiOriginal": 0, "keshiPrediction": 0}
+              "keshiOriginal": 0, "keshiPrediction": 0,
+              "carriedOver": 0}
     date = str(getattr(model, "date", "") or "")
     if not (len(date) == 10 and date[4] == "-" and date[7] == "-"):
         return report
@@ -501,6 +521,20 @@ def attach_researched_original(model, out_dir: Path) -> dict:
                 report["keshiPrediction"] += len(
                     _apply_keshi_guard_prediction(detail, flagged))
             if not _usable(block):
+                if _is_published_original(detail.get("fourPillar")):
+                    # Carry-over guard (2026-12-14): a build whose
+                    # checkout lacks the day's reading file (a lane
+                    # that started before the original was committed,
+                    # or a payload rebuilt from a pre-original bundle)
+                    # must not un-publish an original the packs
+                    # already carry — 2026-12-13 中京1R: grafted
+                    # 11:22, stripped by the 11:44 result-ingest
+                    # build, re-grafted 12:25, flipping all day.
+                    # The published block and its derived views stay
+                    # exactly as published; the next build with the
+                    # reading file present re-attaches it fresh.
+                    report["carriedOver"] += 1
+                    continue
                 # No reading for this race: no original.  Strip
                 # anything original-shaped so a computed block
                 # can never reach the pack as a stand-in.
@@ -547,9 +581,11 @@ def attach_researched_original(model, out_dir: Path) -> dict:
         print("STATIC_API_RESEARCHED_ORIGINAL_WARN", repr(exc))
         return {"races": 0, "horses": 0, "stripped": 0, "outOfScope": 0,
                 "honmeiSwaps": 0, "insertDemotions": 0,
-                "keshiOriginal": 0, "keshiPrediction": 0}
+                "keshiOriginal": 0, "keshiPrediction": 0,
+                "carriedOver": 0}
     if (report["races"] or report["stripped"] or report["outOfScope"]
-            or report["keshiOriginal"] or report["keshiPrediction"]):
+            or report["keshiOriginal"] or report["keshiPrediction"]
+            or report["carriedOver"]):
         print("STATIC_API_RESEARCHED_ORIGINAL", date,
               "races", report["races"], "horses", report["horses"],
               "stripped", report["stripped"],
@@ -557,5 +593,6 @@ def attach_researched_original(model, out_dir: Path) -> dict:
               "honmeiSwaps", report["honmeiSwaps"],
               "insertDemotions", report["insertDemotions"],
               "keshiOriginal", report["keshiOriginal"],
-              "keshiPrediction", report["keshiPrediction"])
+              "keshiPrediction", report["keshiPrediction"],
+              "carriedOver", report["carriedOver"])
     return report
