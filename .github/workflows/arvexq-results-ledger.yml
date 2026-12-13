@@ -7,9 +7,23 @@ name: arvexq-results-ledger
 # Proof per date: rewrite/data/research/results_coverage.json
 
 on:
-  schedule:
-    - cron: "47 13 * * *"   # 22:47 JST: today's results
-    - cron: "47 21 * * *"   # 06:47 JST: yesterday's late races
+  # 2026-12-14 (owner-approved): the 22:47 / 06:47 JST schedule
+  # slots were dropped or delayed for hours by GitHub's scheduler
+  # (the Saturday check finished Sunday midday), so the morning
+  # generation could not confirm the previous day's archive was
+  # complete.  The ledger now chains off the results collection
+  # instead: arvexq-netkeiba-results runs every 30 minutes from
+  # the evening on, and each completed run re-checks the same
+  # window this job always used (today back to 3 days ago), so
+  # the target dates need no hand-off.  workflow_run completions
+  # are not subject to schedule delays, and the concurrency
+  # group below serializes chained runs (no double execution);
+  # this workflow's own name is not in the trigger list, so it
+  # cannot loop on itself.
+  workflow_run:
+    workflows: ["arvexq-netkeiba-results"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       from:
@@ -35,6 +49,10 @@ concurrency:
 
 jobs:
   ledger:
+    # A cancelled upstream run collected nothing new; every other
+    # conclusion (success or failure) still leaves newly collected
+    # results in the private repo that this check must verify.
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 340
     steps:
