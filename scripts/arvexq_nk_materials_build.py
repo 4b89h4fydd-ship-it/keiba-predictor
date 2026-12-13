@@ -1327,9 +1327,25 @@ def _classify_zero_coverage(zero_fields, *, jra_present,
                             best_src_supplied=True):
     explained: dict = {}
     unexplained: list = []
+    # 2026-12-13 本人決定で廃止した3材料は、ゼロカバレッジを恒常
+    # 説明として登録する（中央・地方とも未説明ゼロ＝ビルド失敗に
+    # ならないようにする。再開時はこの登録を外す）。
+    retired_reasons = {
+        "mariaIndex": ("retired on 2026-12-13 by the owner's "
+                       "decision: the Maria index is no longer "
+                       "collected or materialised"),
+        "pressRating": ("retired on 2026-12-13 by the owner's "
+                        "decision: the newspaper rating is no "
+                        "longer collected or materialised"),
+        "nkFormDev": ("retired on 2026-12-13 by the owner's "
+                      "decision: the form deviation value is no "
+                      "longer collected or materialised"),
+    }
     for field in zero_fields:
         reason = None
-        if field in ("styleClass", "stretch") and not pace_supplied:
+        if field in retired_reasons:
+            reason = retired_reasons[field]
+        elif field in ("styleClass", "stretch") and not pace_supplied:
             # The style / stretch values ride the pace-forecast
             # file's horses_extra block; a build given no pace
             # forecast has no source for them.
@@ -1646,9 +1662,11 @@ def build(date: str, speed_index: dict, course_analysis: dict,
         # below) — not collected, never estimated.
         pro_cell = pro_races.get(nk_id) or {}
         for key, horse in horses.items():
-            maria = (pro_cell.get("maria") or {}).get(key)
-            if maria is not None:
-                horse["mariaIndex"] = maria
+            # 2026-12-13 本人決定: マリア指数は廃止し材料化を停止
+            # する（現行本番のどこにも接続がない）。フィールドは
+            # null のまま残し、ゼロカバレッジは恒常説明で処理する
+            # （_classify_zero_coverage）。baba は対象外なので従来
+            # どおり付与する。再開する場合は maria の付与を戻す。
             baba = (pro_cell.get("baba") or {}).get(key)
             if baba is not None:
                 horse["babaIndex"] = baba
@@ -1664,7 +1682,12 @@ def build(date: str, speed_index: dict, course_analysis: dict,
         for key, horse in horses.items():
             entry_j = judged.get(key)
             if isinstance(entry_j, dict):
-                horse["nkFormDev"] = _num(entry_j.get("nkFormDev"))
+                # 2026-12-13 本人決定: 調子偏差値（nkFormDev）は
+                # 廃止し材料化を停止する。フィールドは null の
+                # まま残し、入力が無くても生成は落ちず、欠け・
+                # 欠陥のアラーム対象にもしない（ゼロカバレッジは
+                # 恒常説明で処理する）。nkAiScore は従来どおり。
+                # 再開する場合は nkFormDev の付与を戻す。
                 horse["nkAiScore"] = _num(entry_j.get("nkAiScore"))
             entry_o = odds_horses.get(key)
             if isinstance(entry_o, dict):
@@ -1697,9 +1720,12 @@ def build(date: str, speed_index: dict, course_analysis: dict,
                 grade = _press_grade(press)
                 if grade is not None:
                     horse["grade"] = grade
-                rating = _press_rating(press)
-                if rating is not None:
-                    horse["pressRating"] = rating
+                # 2026-12-13 本人決定: 新聞レーティング
+                # （pressRating）は廃止し材料化を停止する（旧
+                # アダプタ専用で現行本番に接続がない）。フィールド
+                # は null のまま残し、ゼロカバレッジは恒常説明で
+                # 処理する。grade・comment_text は別材料なので
+                # 従来どおり。再開する場合は rating の付与を戻す。
                 short = _press_comment(press)
                 if short is not None:
                     horse["comment_text"] = short
