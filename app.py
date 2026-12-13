@@ -1479,6 +1479,34 @@ from arvexq.ingest.entry_fields.netkeiba import parse_row as _nk_row_horse
 
 
 
+def _jra_card_rows_are_clean(rows:list[dict])->bool:
+    """Fail-closed roster check for netkeiba JRA card parses (2026-12-13).
+
+    The 2026-12-13 Nakayama/Hanshin 12R cards reached the published packs
+    with permuted horse numbers and frame 0 on every runner while the
+    names and jockeys looked complete, so completeness checks alone
+    passed them.  A JRA card parse is usable only when the numbers form
+    a clean 1..N field and every frame matches the standard frame map
+    for the field size; anything else is a layout-shifted reading and
+    must be discarded whole, never merged into a stored card.
+    """
+    if not rows:return False
+    try:numbers=sorted(int(h.get("horseNumber") or 0) for h in rows)
+    except (TypeError,ValueError,AttributeError):return False
+    if numbers!=list(range(1,len(rows)+1)):return False
+    n=len(rows)
+    for h in rows:
+        try:
+            no=int(h.get("horseNumber") or 0);frame=int(h.get("frameNumber") or 0)
+        except (TypeError,ValueError):return False
+        if n<=8:expected=no
+        else:
+            base,rem=divmod(n,8);small_frames=8-rem;small_horses=small_frames*base
+            expected=(no-1)//base+1 if no<=small_horses else small_frames+(no-small_horses-1)//(base+1)+1
+        if frame!=expected:return False
+    return True
+
+
 def _netkeiba_detail_rows(detail:dict)->list[dict]:
     rid=str(detail.get("netkeibaRaceId") or "") or _netkeiba_race_id(str(detail.get("date") or ""),str(detail.get("track") or ""),int(detail.get("raceNumber") or 0))
     if not rid:return []
@@ -1515,7 +1543,7 @@ def _netkeiba_detail_rows(detail:dict)->list[dict]:
             if not horse:continue
             key=str(horse.get("name") or "").strip()
             if not key:continue
-            if key not in rows:rows[key]=horse
+            if key not in rows:continue
             rr=[]
             for td in tr.find_all("td"):
                 z=_parse_recent_cell(td.get_text(" ",strip=True))
@@ -1523,6 +1551,8 @@ def _netkeiba_detail_rows(detail:dict)->list[dict]:
                 if len(rr)>=5:break
             if rr:rows[key]["recentRaces"]=rr[:5]
     out=list(rows.values())
+    if out and not _jra_card_rows_are_clean(out):
+        print("netkeiba detail card rejected (numbering/frame garble)",rid);return []
     _fill_trainer_from_pc_layout(detail,out)
     return out
 
@@ -5122,6 +5152,8 @@ def _netkeiba_card_rows_fast(detail:dict)->list[dict]:
         if not horse:continue
         horse["source"]="netkeiba高速出走表"
         rows.append(horse)
+    if rows and not _jra_card_rows_are_clean(rows):
+        print("netkeiba fast card rejected (numbering/frame garble)",rid);return []
     _fill_trainer_from_pc_layout(detail,rows)
     return rows
 
