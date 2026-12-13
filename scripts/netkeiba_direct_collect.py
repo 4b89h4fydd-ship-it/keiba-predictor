@@ -3517,8 +3517,14 @@ def parse_horse_analysis_api(api_root: dict, roster: dict,
 # 収集オーケストレーション
 # ------------------------------------------------------------------
 
+# 2026-12-13 本人決定: 調子偏差値（judgements）は「ポイントを使う
+# からいらん」ため収集を停止する。ALL_MATERIALS から外すことで
+# barometer フェーズは走らず nk-judgements.json は新規に書かれない。
+# _collect_judgements 本体と出力コードは再開可能な形で残してあり、
+# 再開する場合はここへ "judgements" を戻すか、実行時に
+# --materials で明示指定する。
 ALL_MATERIALS = ("speed", "newspaper", "pace", "course",
-                 "odds", "judgements", "comments", "analysis",
+                 "odds", "comments", "analysis",
                  "details", "profiles")
 
 # 各馬評価（データ分析タブ）のセクション名。ビルダーは「判定を
