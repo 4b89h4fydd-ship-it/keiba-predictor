@@ -1,60 +1,60 @@
 {
  "version": "arvexq-live-odds-static-v1",
  "date": "2026-12-13",
- "generatedAt": "2026-12-13T03:51:52.086Z",
+ "generatedAt": "2026-12-13T03:55:06.058Z",
  "races": {
   "jra-2026-12-13-中京-01": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.599Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.386Z",
    "sourcePublishedAt": "2026-12-13T09:48:03+09:00"
   },
   "jra-2026-12-13-中京-02": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.597Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.388Z",
    "sourcePublishedAt": "2026-12-13T10:17:18+09:00"
   },
   "jra-2026-12-13-中京-04": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.600Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.390Z",
    "sourcePublishedAt": "2026-12-13T11:17:48+09:00"
   },
   "jra-2026-12-13-中京-03": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.611Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.392Z",
    "sourcePublishedAt": "2026-12-13T10:47:33+09:00"
   },
   "jra-2026-12-13-中京-06": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.631Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.504Z",
    "sourcePublishedAt": "2026-12-13T12:36:03+09:00"
-  },
-  "jra-2026-12-13-中京-07": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.661Z",
-   "sourcePublishedAt": "2026-12-13T11:56:08+09:00"
   },
   "jra-2026-12-13-中京-05": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.751Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.515Z",
    "sourcePublishedAt": "2026-12-13T12:07:13+09:00"
   },
   "jra-2026-12-13-中京-08": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.758Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.531Z",
    "sourcePublishedAt": "2026-12-13T12:26:28+09:00"
+  },
+  "jra-2026-12-13-中京-12": {
+   "ok": false,
+   "oddsStatus": "unavailable",
+   "oddsUpdatedAt": "",
+   "sourcePublishedAt": ""
   },
   "jra-2026-12-13-中京-09": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.789Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.558Z",
    "sourcePublishedAt": "2026-12-13T11:56:53+09:00"
   },
   "jra-2026-12-13-中京-11": {
@@ -63,41 +63,59 @@
    "oddsUpdatedAt": "",
    "sourcePublishedAt": ""
   },
-  "jra-2026-12-13-中京-12": {
-   "ok": false,
-   "oddsStatus": "unavailable",
-   "oddsUpdatedAt": "",
-   "sourcePublishedAt": ""
-  },
-  "jra-2026-12-13-中山-02": {
+  "jra-2026-12-13-中京-07": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.907Z",
-   "sourcePublishedAt": "2026-12-13T10:26:38+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:02.572Z",
+   "sourcePublishedAt": "2026-12-13T11:56:08+09:00"
   },
   "jra-2026-12-13-中山-01": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.910Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.643Z",
    "sourcePublishedAt": "2026-12-13T09:56:13+09:00"
   },
   "jra-2026-12-13-中山-03": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.913Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.677Z",
    "sourcePublishedAt": "2026-12-13T10:58:38+09:00"
-  },
-  "jra-2026-12-13-中山-05": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.928Z",
-   "sourcePublishedAt": "2026-12-13T12:17:58+09:00"
   },
   "jra-2026-12-13-中山-04": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:49.984Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.692Z",
    "sourcePublishedAt": "2026-12-13T11:27:58+09:00"
+  },
+  "jra-2026-12-13-中山-02": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.704Z",
+   "sourcePublishedAt": "2026-12-13T10:26:38+09:00"
+  },
+  "jra-2026-12-13-中山-08": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.741Z",
+   "sourcePublishedAt": "2026-12-13T12:35:43+09:00"
+  },
+  "jra-2026-12-13-中山-05": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.846Z",
+   "sourcePublishedAt": "2026-12-13T12:17:58+09:00"
+  },
+  "jra-2026-12-13-阪神-01": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.859Z",
+   "sourcePublishedAt": "2026-12-13T10:09:23+09:00"
+  },
+  "jra-2026-12-13-中山-09": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.932Z",
+   "sourcePublishedAt": "2026-12-13T12:06:13+09:00"
   },
   "jra-2026-12-13-中山-12": {
    "ok": false,
@@ -105,89 +123,77 @@
    "oddsUpdatedAt": "",
    "sourcePublishedAt": ""
   },
-  "jra-2026-12-13-中山-07": {
+  "jra-2026-12-13-阪神-02": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.270Z",
-   "sourcePublishedAt": "2026-12-13T12:05:28+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:02.980Z",
+   "sourcePublishedAt": "2026-12-13T10:39:43+09:00"
   },
   "jra-2026-12-13-中山-06": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.271Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:02.982Z",
    "sourcePublishedAt": "2026-12-13T12:47:33+09:00"
   },
-  "jra-2026-12-13-阪神-02": {
+  "jra-2026-12-13-中山-07": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.303Z",
-   "sourcePublishedAt": "2026-12-13T10:39:43+09:00"
-  },
-  "jra-2026-12-13-中山-08": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.307Z",
-   "sourcePublishedAt": "2026-12-13T12:35:43+09:00"
-  },
-  "jra-2026-12-13-阪神-01": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.382Z",
-   "sourcePublishedAt": "2026-12-13T10:09:23+09:00"
-  },
-  "jra-2026-12-13-中山-11": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.385Z",
-   "sourcePublishedAt": "2026-12-13T12:16:08+09:00"
-  },
-  "jra-2026-12-13-中山-09": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.392Z",
-   "sourcePublishedAt": "2026-12-13T12:06:13+09:00"
-  },
-  "jra-2026-12-13-阪神-03": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.423Z",
-   "sourcePublishedAt": "2026-12-13T11:08:18+09:00"
-  },
-  "jra-2026-12-13-阪神-04": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.439Z",
-   "sourcePublishedAt": "2026-12-13T11:37:48+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:02.983Z",
+   "sourcePublishedAt": "2026-12-13T12:05:28+09:00"
   },
   "jra-2026-12-13-阪神-05": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.461Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:03.087Z",
    "sourcePublishedAt": "2026-12-13T12:31:03+09:00"
   },
-  "jra-2026-12-13-阪神-07": {
+  "jra-2026-12-13-中山-11": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.491Z",
-   "sourcePublishedAt": "2026-12-13T12:17:08+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:03.092Z",
+   "sourcePublishedAt": "2026-12-13T12:16:08+09:00"
+  },
+  "jra-2026-12-13-阪神-03": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:03.124Z",
+   "sourcePublishedAt": "2026-12-13T11:08:18+09:00"
   },
   "jra-2026-12-13-阪神-06": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.542Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:03.135Z",
    "sourcePublishedAt": "2026-12-13T12:45:43+09:00"
   },
-  "jra-2026-12-13-阪神-09": {
+  "jra-2026-12-13-阪神-07": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.556Z",
-   "sourcePublishedAt": "2026-12-13T12:15:33+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:03.234Z",
+   "sourcePublishedAt": "2026-12-13T12:17:08+09:00"
   },
   "jra-2026-12-13-阪神-08": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.562Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:03.257Z",
    "sourcePublishedAt": "2026-12-13T12:45:03+09:00"
+  },
+  "jra-2026-12-13-阪神-04": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:03.270Z",
+   "sourcePublishedAt": "2026-12-13T11:37:48+09:00"
+  },
+  "jra-2026-12-13-阪神-09": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:03.282Z",
+   "sourcePublishedAt": "2026-12-13T12:15:33+09:00"
+  },
+  "jra-2026-12-13-阪神-11": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:03.400Z",
+   "sourcePublishedAt": "2026-12-13T12:36:48+09:00"
   },
   "jra-2026-12-13-阪神-10": {
    "ok": false,
@@ -195,191 +201,179 @@
    "oddsUpdatedAt": "",
    "sourcePublishedAt": ""
   },
-  "jra-2026-12-13-阪神-11": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.599Z",
-   "sourcePublishedAt": "2026-12-13T12:36:48+09:00"
-  },
   "jra-2026-12-13-阪神-12": {
    "ok": false,
    "oddsStatus": "unavailable",
    "oddsUpdatedAt": "",
    "sourcePublishedAt": ""
   },
-  "nar-2026-12-13-佐賀-01": {
+  "nar-2026-12-13-佐賀-06": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.946Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-佐賀-02": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.947Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-佐賀-05": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:50.989Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:03.602Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
   "nar-2026-12-13-佐賀-07": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.019Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:03.669Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
-  "nar-2026-12-13-佐賀-08": {
+  "nar-2026-12-13-佐賀-01": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.020Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:03.851Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
-  "nar-2026-12-13-金沢-02": {
+  "nar-2026-12-13-佐賀-02": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.033Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-金沢-03": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.046Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:03.862Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
   "nar-2026-12-13-金沢-01": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.205Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:03.874Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
-  "nar-2026-12-13-佐賀-09": {
+  "nar-2026-12-13-金沢-02": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.212Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-金沢-04": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.218Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-金沢-06": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.223Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-佐賀-10": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.226Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-金沢-07": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.230Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-高知-01": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.242Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-佐賀-06": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.260Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-高知-03": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.271Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-高知-04": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.282Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-佐賀-03": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.323Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-高知-06": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.336Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:03.887Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
   "nar-2026-12-13-佐賀-04": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.343Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:03.983Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
-  "nar-2026-12-13-高知-07": {
+  "nar-2026-12-13-金沢-04": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.348Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:03.997Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
-  "nar-2026-12-13-高知-08": {
+  "nar-2026-12-13-佐賀-03": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.355Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:04.024Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
-  "nar-2026-12-13-金沢-05": {
+  "nar-2026-12-13-佐賀-09": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.487Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:04.068Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
-  "nar-2026-12-13-金沢-08": {
+  "nar-2026-12-13-佐賀-08": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.490Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:04.130Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-金沢-06": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:04.213Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
   "nar-2026-12-13-金沢-09": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.607Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:04.225Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
-  "nar-2026-12-13-高知-05": {
+  "nar-2026-12-13-佐賀-05": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.713Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:04.256Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
-  "nar-2026-12-13-高知-02": {
+  "nar-2026-12-13-佐賀-11": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.755Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:04.371Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-金沢-03": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:04.516Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-佐賀-10": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:04.560Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-金沢-08": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:04.564Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-高知-06": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:04.577Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-金沢-05": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:04.597Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-高知-08": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:04.610Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-金沢-07": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:04.858Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-高知-10": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:04.873Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-高知-03": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:04.909Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-高知-04": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:04.968Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-高知-07": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:05.018Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-高知-01": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:05.073Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
   "jra-2026-12-13-中京-10": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.774Z",
+   "oddsUpdatedAt": "2026-12-13T03:55:05.144Z",
    "sourcePublishedAt": "2026-12-13T12:31:43+09:00"
-  },
-  "nar-2026-12-13-高知-09": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.774Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
   },
   "jra-2026-12-13-中山-10": {
    "ok": false,
@@ -387,41 +381,47 @@
    "oddsUpdatedAt": "",
    "sourcePublishedAt": ""
   },
-  "nar-2026-12-13-佐賀-11": {
+  "nar-2026-12-13-帯広ば-01": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.777Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-高知-11": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.874Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
-  },
-  "nar-2026-12-13-高知-12": {
-   "ok": true,
-   "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:51.909Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:05.338Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
   "nar-2026-12-13-帯広ば-02": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:52.031Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:05.368Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
-  "nar-2026-12-13-高知-10": {
+  "nar-2026-12-13-高知-09": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:52.053Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:05.539Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   },
-  "nar-2026-12-13-帯広ば-01": {
+  "nar-2026-12-13-高知-05": {
    "ok": true,
    "oddsStatus": "live",
-   "oddsUpdatedAt": "2026-12-13T03:51:52.084Z",
-   "sourcePublishedAt": "2026-12-13T12:51:00+09:00"
+   "oddsUpdatedAt": "2026-12-13T03:55:05.547Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-高知-02": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:05.584Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-高知-12": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:06.026Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
+  },
+  "nar-2026-12-13-高知-11": {
+   "ok": true,
+   "oddsStatus": "live",
+   "oddsUpdatedAt": "2026-12-13T03:55:06.056Z",
+   "sourcePublishedAt": "2026-12-13T12:54:00+09:00"
   }
  }
 }
