@@ -81,9 +81,16 @@ class PressGradeAndCommentTests(TestCase):
         payload = _build(newspaper=newspaper)
         horse = _horses(payload)["1"]
         self.assertEqual(horse["grade"], "A")
-        self.assertEqual(horse["pressRating"], 82)
+        # 2026-12-13 本人決定: 新聞レーティング（pressRating）は
+        # 材料化を停止する。入力があっても付与せず、ゼロは恒常
+        # 説明になる。grade・comment_text は従来どおり。
+        self.assertIsNone(horse["pressRating"])
         self.assertEqual(horse["comment_text"], "好仕上がり")
-        self.assertEqual(payload["fieldCoverage"]["pressRating"], 1)
+        self.assertEqual(payload["fieldCoverage"]["pressRating"], 0)
+        self.assertIn("pressRating",
+                      payload["zeroCoverageExplained"])
+        self.assertNotIn("pressRating",
+                         payload["zeroCoverageUnexplained"])
         self.assertEqual(payload["fieldCoverage"]["commentText"], 1)
 
     def test_without_press_inputs_grade_is_null_and_named(self):
