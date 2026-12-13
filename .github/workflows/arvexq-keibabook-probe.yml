@@ -4,6 +4,9 @@ name: arvexq-keibabook-probe
 # training tables. Pages go to the private repo only; the log prints counts.
 
 on:
+  schedule:
+    - cron: "35 21 * * *"   # 06:35 JST: before the 07:41 collect
+    - cron: "35 11 * * *"   # 20:35 JST: evening session health check
   workflow_dispatch:
     inputs:
       chihou_date:
@@ -35,6 +38,7 @@ jobs:
           ARGS=""
           if [ -n "${{ inputs.chihou_date }}" ]; then ARGS="--chihou-date ${{ inputs.chihou_date }}"; fi
           if [ -n "${{ inputs.paths }}" ]; then ARGS="$ARGS --paths ${{ inputs.paths }}"; fi
+          if [ "${{ github.event_name }}" = "schedule" ]; then ARGS="$ARGS --require-login"; fi
           python scripts/keibabook_probe.py $ARGS
       - uses: ./.github/actions/nk-private
         with:
