@@ -79,6 +79,53 @@ class SpeedRunSourceTest(TestCase):
         self.assertEqual(entry["nk_best_src"]["track"], "中山")
         self.assertEqual(entry["nk_best_src"]["value"], 62)
 
+    def test_past_summary_with_hidden_sort_spans(self):
+        # Production cells carry a Sort_Function_Data_Hidden
+        # span (sort key = value + 1000) ahead of the visible
+        # text; the best cell is prose ("東京芝1400 S 86 (-20)").
+        # The source must survive that shape — this is the page
+        # shape the 2026-12-13 production investigation checked
+        # the capture against.
+        hid = '<span class="Sort_Function_Data_Hidden">{}</span>'
+        html = f"""
+        <table class="SpeedIndex_Table Past">
+          <tr><th>馬番</th><th>チェック</th><th>馬名</th>
+              <th>過去1年最高</th><th colspan="5">近走成績</th>
+              <th>5走平均</th></tr>
+          <tr><th></th><th></th><th></th><th></th>
+              <th>5走前</th><th>4走前</th><th>3走前</th>
+              <th>2走前</th><th>前走</th><th></th></tr>
+          <tr><td>1</td><td></td><td>テストホース</td>
+              <td>{hid.format(1086)}東京芝1400 S 86 (-20)</td>
+              <td>{hid.format(1018)}高知ダ1400 H 18 (-5)</td>
+              <td></td><td></td><td></td><td></td>
+              <td>{hid.format(1040)}40</td></tr>
+          <tr><td>2</td><td></td><td>ベツバ</td>
+              <td>{hid.format(1062)}中山ダ1800 M 62 (-9)</td>
+              <td></td><td></td><td></td><td></td><td></td>
+              <td>{hid.format(1035)}35</td></tr>
+        </table>"""
+        out = dc.parse_speed_past_summary(html)
+        self.assertIsNotNone(out)
+        entry = out["1"]
+        self.assertEqual(entry["nk_best"], 86)
+        self.assertEqual(entry["nk_avg5"], 40)
+        self.assertEqual(entry["nk_best_src"],
+                         {"track": "東京", "surface": "芝",
+                          "distance": 1400, "value": 86})
+
+
+class BestSrcZeroCoverageTest(TestCase):
+    def test_zero_best_src_with_speed_present_is_named(self):
+        # Speed indices reached the build but no nk_best_src:
+        # the zero is explained on the record (named, with the
+        # reason), not silently passed and not a false alarm.
+        explained, unexplained = mb._classify_zero_coverage(
+            ["nkBestSrc"], jra_present=False, odds_snapshots=0,
+            stable_unpublished_only=False, best_src_supplied=False)
+        self.assertIn("nkBestSrc", explained)
+        self.assertEqual(unexplained, [])
+
 
 # ------------------------------------------------------------ builder
 

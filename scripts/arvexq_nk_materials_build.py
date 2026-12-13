@@ -1375,6 +1375,15 @@ def _classify_zero_coverage(zero_fields, *, jra_present,
                       "capture (no nk_best_src in the "
                       "speed-index file) and no best race fell "
                       "inside a recent-5 window")
+        elif field == "nkBestSrc" and "speed" not in zero_fields:
+            # Speed indices reached the build, but no horse's
+            # best carried its source. The count itself is the
+            # on-the-record signal; the collection side stamps
+            # the same count in the speed-index coverage.
+            reason = ("speed indices are present but the speed "
+                      "inputs carry no nk_best_src (the inputs "
+                      "predate the nk_best source capture, or "
+                      "the capture regressed)")
         elif field == "nkAiScore":
             # The AI総合スコア page is gated behind netkeiba's
             # Master course, outside the current plan; the field
@@ -1893,6 +1902,16 @@ def build(date: str, speed_index: dict, course_analysis: dict,
         1 for h in all_horses
         if isinstance(h.get("nk_best_context"), dict)
         and h["nk_best_context"].get("circuit"))
+    # 2026-12-13: how many horses' speed inputs carried the
+    # best-index source (nk_best_src) at all. Zero here while
+    # speed indices are present means the context above could
+    # stand only on the recent-5 window — the absence is named
+    # in the coverage instead of passing silently (the first
+    # v15 day was collected before the capture shipped, and
+    # nobody could see that from the materials).
+    coverage["nkBestSrc"] = sum(
+        1 for h in all_horses
+        if isinstance(h.get("nk_best_src"), dict))
     for field in V2_HORSE_FIELDS:
         coverage[field] = sum(1 for h in all_horses
                               if h.get(field) is not None)

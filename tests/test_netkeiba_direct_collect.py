@@ -555,6 +555,39 @@ class FinalsFormatTests(unittest.TestCase):
             # part ファイルも会場別に書かれている
             self.assertTrue((box / "speed-part-tokyo.json").exists())
 
+    def test_speed_coverage_counts_best_src(self):
+        # 2026-12-13: the speed-index coverage names how many
+        # horses carry an nk_best and how many of those carry
+        # its source, so a whole day collected without the
+        # source capture is visible in the file itself.
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            collector = make_collector(tmp)
+            horses = collector.store["jra"]["speed"][
+                "202605050801"]["horses"]
+            horses["1"]["nk_best_src"] = {
+                "track": "東京", "surface": "芝",
+                "distance": 1400, "value": 70}
+            collector.write_finals("jra")
+            box = tmp / "2026-11-29" / "jra"
+            speed = json.loads((box / "speed-index.json").read_text())
+            self.assertEqual(speed["coverage"]["horses_with_best"],
+                             len(ROSTER))
+            self.assertEqual(
+                speed["coverage"]["horses_with_best_src"], 1)
+
+    def test_speed_coverage_zero_best_src_is_visible(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            collector = make_collector(tmp)
+            collector.write_finals("jra")
+            box = tmp / "2026-11-29" / "jra"
+            speed = json.loads((box / "speed-index.json").read_text())
+            self.assertEqual(speed["coverage"]["horses_with_best"],
+                             len(ROSTER))
+            self.assertEqual(
+                speed["coverage"]["horses_with_best_src"], 0)
+
     @unittest.skipUnless(REF_BOX.is_dir(), "reference box not found")
     def test_reference_schema_parity(self):
         """実保存データ（2026-11-29）のトップレベル構造と一致する

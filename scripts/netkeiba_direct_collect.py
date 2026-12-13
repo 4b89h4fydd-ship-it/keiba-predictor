@@ -5116,6 +5116,14 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
             "races": races})
     if "speed" in self.materials:
         races = merged("speed", "speed-index.json")
+        speed_horses = [h for r in races.values()
+                        for h in (r.get("horses") or {}).values()
+                        if isinstance(h, dict)]
+        with_best = sum(1 for h in speed_horses
+                        if h.get("nk_best") is not None)
+        with_best_src = sum(
+            1 for h in speed_horses
+            if isinstance(h.get("nk_best_src"), dict))
         _atomic_write(box / "speed-index.json", {
             "date": date, "material": "speed index",
             "coverage": {
@@ -5123,8 +5131,19 @@ def _write_finals(self: DayCollector, circuit: str) -> None:
                              if r.get("horses")),
                 "horses": sum(len(r.get("horses") or {})
                               for r in races.values()),
+                "horses_with_best": with_best,
+                "horses_with_best_src": with_best_src,
                 "races_total_entries": len(races)},
             "races": races})
+        if with_best and not with_best_src:
+            # 2026-12-13: the nk_best source capture (materials
+            # v15) reached production only after a full day had
+            # been collected without it, and the absence passed
+            # silently until the context build came up short.
+            # Keep a whole-day absence on the record.
+            log(f"BEST_SRC_MISSING circuit={circuit} date={date} "
+                f"horses_with_best={with_best} "
+                "horses_with_best_src=0")
     if "newspaper" in self.materials:
         races = merged("newspaper", "newspaper.json")
         _atomic_write(box / "newspaper.json", {
