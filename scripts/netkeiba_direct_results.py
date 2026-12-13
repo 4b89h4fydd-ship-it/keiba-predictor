@@ -862,6 +862,46 @@ def parse_race_meta(html: str) -> dict:
     return out
 
 
+def has_finisher_evidence(html: str) -> bool:
+    """結果表の中に「確定した着順」を持つ行が1行でもあるか。
+
+    地方（nar.netkeiba.com）の結果ページは未発走でも出馬表形式の
+    表（着順・馬番・馬名の見出し付き）を返すため、表の有無だけでは
+    未掲載とパース失敗を切り分けられない（2026-12-13 修理：
+    未発走の地方全レースが parse-empty で failed になり、ジョブが
+    毎回失敗扱いになっていた）。着順列に数字が入った行が1つも
+    無ければ、まだ結果が出ていない＝未掲載として扱う。"""
+    if not html:
+        return False
+    soup = BeautifulSoup(html, "html.parser")
+    for tb in soup.find_all("table"):
+        headers: list[str] = []
+        i_fin = -1
+        for tr in tb.find_all("tr")[:4]:
+            vals = [re.sub(r"\s+", "", _clean(c.get_text(" ", strip=True)))
+                    for c in tr.find_all(["th", "td"])]
+            if any("着順" in v for v in vals) \
+                    and any("馬番" in v for v in vals) \
+                    and any("馬名" in v for v in vals):
+                headers = vals
+                for i, v in enumerate(headers):
+                    if "着順" in v:
+                        i_fin = i
+                        break
+                break
+        if not headers or i_fin < 0:
+            continue
+        for tr in tb.find_all("tr"):
+            tds = tr.find_all("td")
+            if not tds or i_fin >= len(tds):
+                continue
+            cell = _clean(tds[i_fin].get_text(" ", strip=True))
+            if re.fullmatch(r"\d{1,2}", cell or ""):
+                return True
+        return False
+    return False
+
+
 def classify_page(html: str) -> tuple[str, dict | None, str | None]:
     """取得済み HTML の状態判定（純関数・テスト対象）。"""
     if not has_result_table(html):
@@ -871,6 +911,10 @@ def classify_page(html: str) -> tuple[str, dict | None, str | None]:
         _PERSONS[id(result)] = parse_persons(html)
         _META[id(result)] = parse_race_meta(html)
     if result is None:
+        if not has_finisher_evidence(html):
+            # 結果表の枠はあるが着順が1行も入っていない＝未発走・
+            # 結果未掲載。パース失敗ではないので pending に倒す。
+            return "pending", None, "result-not-published"
         return "failed", None, "parse-empty: result table present " \
                                "but fewer than 3 finishers parsed"
     if result.get("status") == "確定":
