@@ -165,6 +165,7 @@ jobs:
         env:
           D: ${{ steps.gate.outputs.date }}
           MARKS_ONLY: ${{ inputs.marks_only }}
+          ARVEXQ_MATERIAL_GATE: "off"
         run: |
           python3 scripts/arvexq_netkeiba_original.py --date "$D"
           if [ "$MARKS_ONLY" = "true" ]; then
