@@ -69,23 +69,25 @@ SIGNALS = ['nk_recent5', 'nk_avg5', 'nk_best', 'nk_dist', 'nk_course',
            'pace_c3_pct', 'pace_c4_pct', 'stretch', 'form_dev',
            'best_time', 'siblings_wr', 'course_jockey', 'course_trainer',
            'ha_overall', 'ha_sections', 'grade', 'jock_wr',
-           # candidates from the nk materials (2026-12-02); kept out of
-           # the model (NAR_CANDIDATES) until the nightly research adopts them
-           'sire_course_wr', 'style_ord',
            # last start's finish percentile (2026-12-10, see
            # scripts/arvexq_oddsfree_nar_build.py _prev_fin)
            'prev_fin']
 #: Signals the v2 NAR model drops (measured no-contribution; baba
 #: removed 2026-12-01 by user order with its collection — the pro
 #: track-aptitude opinion is not collectable on the account).
-NAR_CANDIDATES = ('sire_course_wr', 'style_ord')
 # form_dev / grade removed 2026-12-10 (owner order "いらんくない？邪魔やん"):
 # netkeiba has no NAR source for either (the barometer page is JRA-only;
 # NAR newspapers carry no 調教 column or workout table), so both were
 # empty for every NAR runner. Walk-forward 12/02-12/09, 281 races: log
 # loss 1.7739 -> 1.7739, ◎ 39.9% -> 39.9% (identical).
+# The 2026-12-02 candidates sire_course_wr / style_ord were removed
+# entirely 2026-12-13 (owner order "いらん。消して"): their first
+# validation (2026-12-02..11, 364 NAR races) failed the house rule —
+# both broke down in the second half (sire_course_wr O/E 1.27 -> 1.03,
+# return 129% -> 41%; style_ord likewise), so they are no longer
+# built or recorded.
 NAR_DROP = ('maria', 'baba', 'best_time', 'siblings_wr', 'form_dev',
-            'grade') + NAR_CANDIDATES
+            'grade')
 #: Signals exempt from the serving-coverage drop: jock_wr is
 #: present only for proven debutants by design (a few percent of
 #: runners), in training exactly as at serving, so its sparsity is
