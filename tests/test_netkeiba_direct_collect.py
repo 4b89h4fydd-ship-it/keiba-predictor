@@ -621,8 +621,13 @@ class GateTests(unittest.TestCase):
             failures = nk.run_gate(
                 "2026-11-29", tmp / "2026-11-29", self._targets(),
                 0.90, {"speed", "newspaper", "pace",
-                       "judgements", "comments", "odds", "course"})
+                       "comments", "odds", "course"})
             self.assertEqual(failures, [])
+
+    def test_judgements_retired_from_default_materials(self):
+        # 2026-12-13 本人決定: 調子偏差値は収集を停止する。
+        # 既定の材料集合に含めない（明示指定での再開は可能）。
+        self.assertNotIn("judgements", nk.ALL_MATERIALS)
 
     def test_gate_flags_missing_roster(self):
         with tempfile.TemporaryDirectory() as td:
