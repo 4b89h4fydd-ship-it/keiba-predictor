@@ -32,10 +32,17 @@ on:
         default: "jra,nar"
         type: string
   # 定時実行（2026-11-30 有効化）：結果は夕方から夜に確定して
-  # いくため、15分間隔で当日分を回す（JST 15:00-23:45 =
+  # いくため、30分間隔で当日分を回す（JST 15:00-23:45 =
   # UTC 06:00-14:45）。
+  # 2026-12-13 凍結修理：GitHub の schedule は数時間〜半日遅れ・
+  # 欠落が常態化し、着地が翌朝06時台（レース前）だけになる日が
+  # 続いた。窓を深夜01:45（UTC 16:45）まで広げ、朝の回収便
+  # （UTC 21:15/23:15 = JST 翌06:15/08:15）も足す。回収便は
+  # 「前日・前々日も対象にする」変更とセットで効く：朝に着地
+  # しても前日の未確定分を取り直して確定させられる。
   schedule:
-    - cron: "*/30 6-14 * * *"
+    - cron: "*/30 6-16 * * *"
+    - cron: "15 21,23 * * *"
 
 permissions:
   contents: write
@@ -95,11 +102,29 @@ jobs:
               --date "${{ steps.target.outputs.date }}" \
               --out-root rewrite/data/nk_results \
               --race-ids "${{ inputs.race_ids }}"
-          else
+          elif [ -n "${{ inputs.date }}" ]; then
             python scripts/netkeiba_direct_results.py \
               --date "${{ steps.target.outputs.date }}" \
               --out-root rewrite/data/nk_results \
               --circuits "$CIRCUITS"
+          else
+            # 定時実行は当日だけでなく前日・前々日も取り直す
+            # （2026-12-13 凍結修理）。GitHub schedule の大幅な
+            # 遅延で夕方の回が着地しない日でも、翌朝の回が前日分を
+            # 確定させられるようにするため。確定済みレースは
+            # スクリプト側で再取得をスキップするので、追加の取得は
+            # 未確定分だけに限られる。1日分が失敗しても残りの日は
+            # 続行し、最後にまとめて失敗を返す。
+            status=0
+            for offset in 0 1 2; do
+              D=$(TZ=Asia/Tokyo date -d "-${offset} day" +%F)
+              echo "collecting results for $D (offset $offset)"
+              python scripts/netkeiba_direct_results.py \
+                --date "$D" \
+                --out-root rewrite/data/nk_results \
+                --circuits "$CIRCUITS" || status=1
+            done
+            exit $status
           fi
 
       - name: Push the private netkeiba data
