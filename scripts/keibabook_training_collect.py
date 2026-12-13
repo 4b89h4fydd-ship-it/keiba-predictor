@@ -56,10 +56,15 @@ def session() -> requests.Session:
     return s
 
 
+_LAST_HEADERS = {}
+
+
 def get(s, path: str) -> str:
     for attempt in range(3):
         try:
             r = s.get(BASE + path, timeout=30)
+            _LAST_HEADERS.clear()
+            _LAST_HEADERS.update(r.headers)
             r.encoding = "utf-8"
             time.sleep(DELAY)
             if r.status_code == 200:
@@ -209,8 +214,8 @@ def collect_card(s, circ: str, kid: str) -> dict:
     key = "chihou" if circ == "nar" else "cyuou"
     page = get(s, f"/{key}/syutuba/{kid}")
     card = parse_card(page)
-    if card and not any(_marks_filled(h.get("marks"))
-                        for h in card.values()):
+    if any("※" in (h.get("marks") or {}).values()
+           for h in card.values()):
         # Every marks cell came back as the placeholder: save the raw
         # page once per run so the masking can be inspected later
         # (2026-12-13: collect runs received masked pages while
@@ -223,7 +228,12 @@ def collect_card(s, circ: str, kid: str) -> dict:
                 globals()["_MASKED_SAVED"] = True
                 with open(dst, "w", encoding="utf-8") as f:
                     f.write(page)
-                print("KB_MASKED_PAGE_SAVED", kid)
+                with open(os.path.join(
+                        dbg, "collect_masked_headers.json"),
+                        "w", encoding="utf-8") as f:
+                    json.dump(dict(_LAST_HEADERS), f, ensure_ascii=False)
+                print("KB_MASKED_PAGE_SAVED", kid, "bytes", len(page),
+                      "hoshi", page.count("※"))
         except OSError as exc:
             print("KB_MASKED_SAVE_ERR", exc)
     dan = parse_danwa(get(s, f"/{key}/danwa/{1 if circ == 'nar' else 0}/{kid}"))
