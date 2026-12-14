@@ -146,137 +146,74 @@
      "number": 12,
      "name": "ファリードゥーン",
      "winProbability": 0.3462,
-     "winOdds": 2.3,
-     "marketProbability": 0.346237
+     "winOdds": 1.6,
+     "marketProbability": 0.5
     },
     {
      "number": 1,
      "name": "メイショウマヒロ",
      "winProbability": 0.3185,
-     "winOdds": 2.5,
-     "marketProbability": 0.318538
-    },
-    {
-     "number": 6,
-     "name": "チェリスト",
-     "winProbability": 0.1305,
-     "winOdds": 6.1,
-     "marketProbability": 0.130548
-    },
-    {
-     "number": 10,
-     "name": "ビップソリオ",
-     "winProbability": 0.0681,
-     "winOdds": 11.7,
-     "marketProbability": 0.068064
+     "winOdds": 2.4,
+     "marketProbability": 0.333333
     },
     {
      "number": 7,
      "name": "モネ",
      "winProbability": 0.0359,
-     "winOdds": 22.2,
-     "marketProbability": 0.035871
-    },
-    {
-     "number": 9,
-     "name": "ソウルストライク",
-     "winProbability": 0.0259,
-     "winOdds": 30.7,
-     "marketProbability": 0.02594
-    },
-    {
-     "number": 3,
-     "name": "ヴィブエアー",
-     "winProbability": 0.0254,
-     "winOdds": 31.3,
-     "marketProbability": 0.025442
-    },
-    {
-     "number": 5,
-     "name": "オングライドパス",
-     "winProbability": 0.0152,
-     "winOdds": 52.3,
-     "marketProbability": 0.015226
-    },
-    {
-     "number": 2,
-     "name": "ネライウチ",
-     "winProbability": 0.0109,
-     "winOdds": 72.8,
-     "marketProbability": 0.010939
-    },
-    {
-     "number": 4,
-     "name": "ワチュゴナドゥ",
-     "winProbability": 0.0097,
-     "winOdds": 82.3,
-     "marketProbability": 0.009676
-    },
-    {
-     "number": 11,
-     "name": "バックビート",
-     "winProbability": 0.0069,
-     "winOdds": 115.8,
-     "marketProbability": 0.006877
-    },
-    {
-     "number": 8,
-     "name": "ラムテリオス",
-     "winProbability": 0.0066,
-     "winOdds": 119.9,
-     "marketProbability": 0.006642
+     "winOdds": 4.8,
+     "marketProbability": 0.166667
     }
    ],
-   "oddsUpdatedAt": "06:24:00",
-   "oddsSource": "netkeiba実オッズ",
+   "oddsUpdatedAt": "12:08:22",
+   "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
      "firstNumber": 12,
      "firstName": "ファリードゥーン",
      "secondNumber": 1,
      "secondName": "メイショウマヒロ",
-     "prob": 0.128735,
-     "reason": "本線。12番ファリードゥーンが勝ち、1番メイショウマヒロが2着に来る組み合わせ（1着→2着の推定11.8%・オッズ換算）。"
+     "prob": 0.313557,
+     "reason": "本線。12番ファリードゥーンが勝ち、1番メイショウマヒロが2着に来る組み合わせ（1着→2着の推定37.0%・オッズ換算）。"
     },
     {
      "firstNumber": 12,
      "firstName": "ファリードゥーン",
-     "secondNumber": 6,
-     "secondName": "チェリスト",
-     "prob": 0.065941,
-     "reason": "押さえ。12番ファリードゥーンが勝ち、6番チェリストが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
+     "secondNumber": 7,
+     "secondName": "モネ",
+     "prob": 0.186443,
+     "reason": "押さえ。12番ファリードゥーンが勝ち、7番モネが2着に来る組み合わせ（1着→2着の推定21.9%・オッズ換算）。"
     },
     {
      "firstNumber": 1,
      "firstName": "メイショウマヒロ",
      "secondNumber": 12,
      "secondName": "ファリードゥーン",
-     "prob": 0.123125,
-     "reason": "押さえ。1番メイショウマヒロが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
+     "prob": 0.231692,
+     "reason": "押さえ。1番メイショウマヒロが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定20.6%・オッズ換算）。"
     },
     {
-     "firstNumber": 6,
-     "firstName": "チェリスト",
+     "firstNumber": 7,
+     "firstName": "モネ",
      "secondNumber": 12,
      "secondName": "ファリードゥーン",
-     "prob": 0.042868,
-     "reason": "押さえ。6番チェリストが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定5.8%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 12,
-     "firstName": "ファリードゥーン",
-     "secondNumber": 10,
-     "secondName": "ビップソリオ",
-     "prob": 0.040459,
-     "reason": "押さえ。12番ファリードゥーンが勝ち、10番ビップソリオが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+     "prob": 0.095908,
+     "reason": "押さえ。7番モネが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
     },
     {
      "firstNumber": 1,
      "firstName": "メイショウマヒロ",
-     "secondNumber": 6,
-     "secondName": "チェリスト",
-     "prob": 0.059244,
-     "reason": "押さえ。1番メイショウマヒロが勝ち、6番チェリストが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+     "secondNumber": 7,
+     "secondName": "モネ",
+     "prob": 0.101641,
+     "reason": "押さえ。1番メイショウマヒロが勝ち、7番モネが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "モネ",
+     "secondNumber": 1,
+     "secondName": "メイショウマヒロ",
+     "prob": 0.070759,
+     "reason": "押さえ。7番モネが勝ち、1番メイショウマヒロが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
     }
    ]
   },
@@ -302,7 +239,7 @@
      "marketProbability": 0.5
     }
    ],
-   "oddsUpdatedAt": "12:05:13",
+   "oddsUpdatedAt": "12:08:22",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -329,7 +266,7 @@
    "points": 72,
    "amount": 3600,
    "unitYen": 50,
-   "hitProbability": 0.175797,
+   "hitProbability": 0.395831,
    "legs": [
     {
      "raceId": "nar-2026-12-14-川崎-10",
@@ -394,52 +331,52 @@
        "firstName": "ファリードゥーン",
        "secondNumber": 1,
        "secondName": "メイショウマヒロ",
-       "prob": 0.118459,
-       "reason": "本線。12番ファリードゥーンが勝ち、1番メイショウマヒロが2着に来る組み合わせ（1着→2着の推定11.8%・オッズ換算）。"
+       "prob": 0.369839,
+       "reason": "本線。12番ファリードゥーンが勝ち、1番メイショウマヒロが2着に来る組み合わせ（1着→2着の推定37.0%・オッズ換算）。"
       },
       {
        "firstNumber": 12,
        "firstName": "ファリードゥーン",
-       "secondNumber": 6,
-       "secondName": "チェリスト",
-       "prob": 0.091428,
-       "reason": "押さえ。12番ファリードゥーンが勝ち、6番チェリストが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
+       "secondNumber": 7,
+       "secondName": "モネ",
+       "prob": 0.219106,
+       "reason": "押さえ。12番ファリードゥーンが勝ち、7番モネが2着に来る組み合わせ（1着→2着の推定21.9%・オッズ換算）。"
       },
       {
        "firstNumber": 1,
        "firstName": "メイショウマヒロ",
        "secondNumber": 12,
        "secondName": "ファリードゥーン",
-       "prob": 0.087266,
-       "reason": "押さえ。1番メイショウマヒロが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
+       "prob": 0.205732,
+       "reason": "押さえ。1番メイショウマヒロが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定20.6%・オッズ換算）。"
       },
       {
-       "firstNumber": 6,
-       "firstName": "チェリスト",
+       "firstNumber": 7,
+       "firstName": "モネ",
        "secondNumber": 12,
        "secondName": "ファリードゥーン",
-       "prob": 0.05843,
-       "reason": "押さえ。6番チェリストが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定5.8%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 12,
-       "firstName": "ファリードゥーン",
-       "secondNumber": 10,
-       "secondName": "ビップソリオ",
-       "prob": 0.045667,
-       "reason": "押さえ。12番ファリードゥーンが勝ち、10番ビップソリオが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+       "prob": 0.08732,
+       "reason": "押さえ。7番モネが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
       },
       {
        "firstNumber": 1,
        "firstName": "メイショウマヒロ",
-       "secondNumber": 6,
-       "secondName": "チェリスト",
-       "prob": 0.042869,
-       "reason": "押さえ。1番メイショウマヒロが勝ち、6番チェリストが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+       "secondNumber": 7,
+       "secondName": "モネ",
+       "prob": 0.06875,
+       "reason": "押さえ。1番メイショウマヒロが勝ち、7番モネが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "モネ",
+       "secondNumber": 1,
+       "secondName": "メイショウマヒロ",
+       "prob": 0.049254,
+       "reason": "押さえ。7番モネが勝ち、1番メイショウマヒロが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "06:24:00",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "12:08:22",
+     "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-14-川崎-12",
@@ -461,17 +398,17 @@
        "reason": "押さえ。6番モンドが勝ち、8番カズヤが2着に来る組み合わせ（1着→2着の推定30.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "12:05:13",
+     "oddsUpdatedAt": "12:08:22",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
    "basis": "market"
   },
   "highPayout": {
-   "points": 36,
-   "amount": 1800,
+   "points": 30,
+   "amount": 1500,
    "unitYen": 50,
-   "hitProbability": 0.039084,
+   "hitProbability": 0.067331,
    "legs": [
     {
      "raceId": "nar-2026-12-14-川崎-10",
@@ -534,54 +471,46 @@
       {
        "firstNumber": 12,
        "firstName": "ファリードゥーン",
-       "secondNumber": 6,
-       "secondName": "チェリスト",
-       "prob": 0.091428,
-       "reason": "押さえ。12番ファリードゥーンが勝ち、6番チェリストが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "メイショウマヒロ",
-       "secondNumber": 12,
-       "secondName": "ファリードゥーン",
-       "prob": 0.087266,
-       "reason": "押さえ。1番メイショウマヒロが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "チェリスト",
-       "secondNumber": 12,
-       "secondName": "ファリードゥーン",
-       "prob": 0.05843,
-       "reason": "押さえ。6番チェリストが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定5.8%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 12,
-       "firstName": "ファリードゥーン",
-       "secondNumber": 10,
-       "secondName": "ビップソリオ",
-       "prob": 0.045667,
-       "reason": "押さえ。12番ファリードゥーンが勝ち、10番ビップソリオが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "メイショウマヒロ",
-       "secondNumber": 6,
-       "secondName": "チェリスト",
-       "prob": 0.042869,
-       "reason": "押さえ。1番メイショウマヒロが勝ち、6番チェリストが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 12,
-       "firstName": "ファリードゥーン",
        "secondNumber": 7,
        "secondName": "モネ",
-       "prob": 0.040127,
-       "reason": "1着→2着の推定4.0%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.219106,
+       "reason": "押さえ。12番ファリードゥーンが勝ち、7番モネが2着に来る組み合わせ（1着→2着の推定21.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "メイショウマヒロ",
+       "secondNumber": 12,
+       "secondName": "ファリードゥーン",
+       "prob": 0.205732,
+       "reason": "押さえ。1番メイショウマヒロが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定20.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "モネ",
+       "secondNumber": 12,
+       "secondName": "ファリードゥーン",
+       "prob": 0.08732,
+       "reason": "押さえ。7番モネが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "メイショウマヒロ",
+       "secondNumber": 7,
+       "secondName": "モネ",
+       "prob": 0.06875,
+       "reason": "押さえ。1番メイショウマヒロが勝ち、7番モネが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "モネ",
+       "secondNumber": 1,
+       "secondName": "メイショウマヒロ",
+       "prob": 0.049254,
+       "reason": "押さえ。7番モネが勝ち、1番メイショウマヒロが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "06:24:00",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "12:08:22",
+     "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-14-川崎-12",
@@ -595,7 +524,7 @@
        "reason": "押さえ。6番モンドが勝ち、8番カズヤが2着に来る組み合わせ（1着→2着の推定30.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "12:05:13",
+     "oddsUpdatedAt": "12:08:22",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -605,7 +534,7 @@
    "points": 72,
    "amount": 3600,
    "unitYen": 50,
-   "hitProbability": 0.175797,
+   "hitProbability": 0.395831,
    "legs": [
     {
      "raceId": "nar-2026-12-14-川崎-10",
@@ -668,48 +597,48 @@
        "firstName": "ファリードゥーン",
        "secondNumber": 1,
        "secondName": "メイショウマヒロ",
-       "prob": 0.118459,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着11.8%の組み合わせ。"
+       "prob": 0.369839,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着37.0%の組み合わせ。"
       },
       {
        "firstNumber": 12,
        "firstName": "ファリードゥーン",
-       "secondNumber": 6,
-       "secondName": "チェリスト",
-       "prob": 0.091428,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.1%の組み合わせ。"
+       "secondNumber": 7,
+       "secondName": "モネ",
+       "prob": 0.219106,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着21.9%の組み合わせ。"
       },
       {
        "firstNumber": 1,
        "firstName": "メイショウマヒロ",
        "secondNumber": 12,
        "secondName": "ファリードゥーン",
-       "prob": 0.087266,
+       "prob": 0.205732,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着20.6%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "モネ",
+       "secondNumber": 12,
+       "secondName": "ファリードゥーン",
+       "prob": 0.08732,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.7%の組み合わせ。"
       },
       {
-       "firstNumber": 6,
-       "firstName": "チェリスト",
-       "secondNumber": 12,
-       "secondName": "ファリードゥーン",
-       "prob": 0.05843,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.8%の組み合わせ。"
-      },
-      {
-       "firstNumber": 12,
-       "firstName": "ファリードゥーン",
-       "secondNumber": 10,
-       "secondName": "ビップソリオ",
-       "prob": 0.045667,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.6%の組み合わせ。"
-      },
-      {
        "firstNumber": 1,
        "firstName": "メイショウマヒロ",
-       "secondNumber": 6,
-       "secondName": "チェリスト",
-       "prob": 0.042869,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.3%の組み合わせ。"
+       "secondNumber": 7,
+       "secondName": "モネ",
+       "prob": 0.06875,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.9%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "モネ",
+       "secondNumber": 1,
+       "secondName": "メイショウマヒロ",
+       "prob": 0.049254,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.9%の組み合わせ。"
       }
      ]
     },
