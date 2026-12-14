@@ -1,0 +1,711 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "triple-umantan",
+ "date": "2026-12-15",
+ "venue": "川崎",
+ "races": [
+  {
+   "raceId": "nar-2026-12-15-川崎-10",
+   "track": "川崎",
+   "raceNumber": 10,
+   "title": "ＲＵＮＮＩＮＧ ＨＯＭＥＴＯＷＮ はだの賞Ｂ３選定馬",
+   "startTime": "19:40",
+   "candidates": [
+    {
+     "number": 4,
+     "name": "カルダモンロール",
+     "winProbability": 0.4638,
+     "winOdds": 1.7,
+     "marketProbability": 0.463762
+    },
+    {
+     "number": 7,
+     "name": "エンゲルリート",
+     "winProbability": 0.2543,
+     "winOdds": 3.1,
+     "marketProbability": 0.254321
+    },
+    {
+     "number": 8,
+     "name": "ヴィトーリアヘーザ",
+     "winProbability": 0.1792,
+     "winOdds": 4.4,
+     "marketProbability": 0.179181
+    },
+    {
+     "number": 1,
+     "name": "ゴールデンカガヤ",
+     "winProbability": 0.0276,
+     "winOdds": 28.6,
+     "marketProbability": 0.027566
+    },
+    {
+     "number": 10,
+     "name": "サダージ",
+     "winProbability": 0.0265,
+     "winOdds": 29.7,
+     "marketProbability": 0.026545
+    },
+    {
+     "number": 9,
+     "name": "タッカーバリアント",
+     "winProbability": 0.0136,
+     "winOdds": 57.9,
+     "marketProbability": 0.013617
+    },
+    {
+     "number": 3,
+     "name": "ミスフォルテ",
+     "winProbability": 0.0096,
+     "winOdds": 81.9,
+     "marketProbability": 0.009626
+    },
+    {
+     "number": 2,
+     "name": "サベージラヴ",
+     "winProbability": 0.009,
+     "winOdds": 87.4,
+     "marketProbability": 0.009021
+    },
+    {
+     "number": 6,
+     "name": "ファイアトーチ",
+     "winProbability": 0.0086,
+     "winOdds": 91.5,
+     "marketProbability": 0.008616
+    },
+    {
+     "number": 5,
+     "name": "アイノセンシ",
+     "winProbability": 0.0077,
+     "winOdds": 101.8,
+     "marketProbability": 0.007745
+    }
+   ],
+   "oddsUpdatedAt": "04:56:30",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 4,
+     "firstName": "カルダモンロール",
+     "secondNumber": 7,
+     "secondName": "エンゲルリート",
+     "prob": 0.180293,
+     "reason": "本線。4番カルダモンロールが勝ち、7番エンゲルリートが2着に来る組み合わせ（1着→2着の推定18.0%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 4,
+     "firstName": "カルダモンロール",
+     "secondNumber": 8,
+     "secondName": "ヴィトーリアヘーザ",
+     "prob": 0.138647,
+     "reason": "押さえ。4番カルダモンロールが勝ち、8番ヴィトーリアヘーザが2着に来る組み合わせ（1着→2着の推定13.9%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "エンゲルリート",
+     "secondNumber": 4,
+     "secondName": "カルダモンロール",
+     "prob": 0.127037,
+     "reason": "押さえ。7番エンゲルリートが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定12.7%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "ヴィトーリアヘーザ",
+     "secondNumber": 4,
+     "secondName": "カルダモンロール",
+     "prob": 0.083373,
+     "reason": "押さえ。8番ヴィトーリアヘーザが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定8.3%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-15-川崎-11",
+   "track": "川崎",
+   "raceNumber": 11,
+   "title": "スパーキングマイラーズチャレンジ（川崎マイラーズＴＲ）３歳上オープン",
+   "startTime": "20:15",
+   "candidates": [
+    {
+     "number": 11,
+     "name": "マイケルマキシマス",
+     "winProbability": 0.25,
+     "winOdds": 3.2,
+     "marketProbability": 0.249966
+    },
+    {
+     "number": 12,
+     "name": "アランバローズ",
+     "winProbability": 0.1905,
+     "winOdds": 4.2,
+     "marketProbability": 0.19045
+    },
+    {
+     "number": 7,
+     "name": "アームズレイン",
+     "winProbability": 0.1194,
+     "winOdds": 6.7,
+     "marketProbability": 0.119387
+    },
+    {
+     "number": 5,
+     "name": "ゴールドレガシー",
+     "winProbability": 0.1067,
+     "winOdds": 7.5,
+     "marketProbability": 0.106652
+    },
+    {
+     "number": 1,
+     "name": "ナイトオブファイア",
+     "winProbability": 0.1039,
+     "winOdds": 7.7,
+     "marketProbability": 0.103882
+    },
+    {
+     "number": 9,
+     "name": "パッションクライ",
+     "winProbability": 0.0879,
+     "winOdds": 9.1,
+     "marketProbability": 0.0879
+    },
+    {
+     "number": 14,
+     "name": "バハルダール",
+     "winProbability": 0.0385,
+     "winOdds": 20.8,
+     "marketProbability": 0.038456
+    },
+    {
+     "number": 2,
+     "name": "ミラクルヴォイス",
+     "winProbability": 0.0356,
+     "winOdds": 22.5,
+     "marketProbability": 0.035551
+    },
+    {
+     "number": 6,
+     "name": "リコールガー",
+     "winProbability": 0.0326,
+     "winOdds": 24.5,
+     "marketProbability": 0.032649
+    },
+    {
+     "number": 4,
+     "name": "ヴィヴィアンエイト",
+     "winProbability": 0.0145,
+     "winOdds": 55.3,
+     "marketProbability": 0.014465
+    },
+    {
+     "number": 13,
+     "name": "ベラール",
+     "winProbability": 0.01,
+     "winOdds": 80.0,
+     "marketProbability": 0.009999
+    },
+    {
+     "number": 10,
+     "name": "ヴェールトゥマラン",
+     "winProbability": 0.0066,
+     "winOdds": 120.3,
+     "marketProbability": 0.006649
+    },
+    {
+     "number": 3,
+     "name": "サンヨウテイオウ",
+     "winProbability": 0.0028,
+     "winOdds": 287.3,
+     "marketProbability": 0.002784
+    },
+    {
+     "number": 8,
+     "name": "ノットリグレット",
+     "winProbability": 0.0012,
+     "winOdds": 660.9,
+     "marketProbability": 0.00121
+    }
+   ],
+   "oddsUpdatedAt": "04:57:00",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 11,
+     "firstName": "マイケルマキシマス",
+     "secondNumber": 12,
+     "secondName": "アランバローズ",
+     "prob": 0.0521,
+     "reason": "本線。11番マイケルマキシマスが勝ち、12番アランバローズが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 12,
+     "firstName": "アランバローズ",
+     "secondNumber": 11,
+     "secondName": "マイケルマキシマス",
+     "prob": 0.046484,
+     "reason": "押さえ。12番アランバローズが勝ち、11番マイケルマキシマスが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 11,
+     "firstName": "マイケルマキシマス",
+     "secondNumber": 7,
+     "secondName": "アームズレイン",
+     "prob": 0.036705,
+     "reason": "押さえ。11番マイケルマキシマスが勝ち、7番アームズレインが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 11,
+     "firstName": "マイケルマキシマス",
+     "secondNumber": 5,
+     "secondName": "ゴールドレガシー",
+     "prob": 0.033727,
+     "reason": "押さえ。11番マイケルマキシマスが勝ち、5番ゴールドレガシーが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 11,
+     "firstName": "マイケルマキシマス",
+     "secondNumber": 1,
+     "secondName": "ナイトオブファイア",
+     "prob": 0.033068,
+     "reason": "押さえ。11番マイケルマキシマスが勝ち、1番ナイトオブファイアが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-15-川崎-12",
+   "track": "川崎",
+   "raceNumber": 12,
+   "title": "アケルナル特別Ｂ３Ｃ１選定馬",
+   "startTime": "20:50",
+   "candidates": [
+    {
+     "number": 2,
+     "name": "ワタシデイイデスカ",
+     "winProbability": 0.2355,
+     "winOdds": 3.4,
+     "marketProbability": 0.235465
+    },
+    {
+     "number": 12,
+     "name": "マイネルボス",
+     "winProbability": 0.174,
+     "winOdds": 4.6,
+     "marketProbability": 0.174039
+    },
+    {
+     "number": 5,
+     "name": "ハクシュ",
+     "winProbability": 0.104,
+     "winOdds": 7.7,
+     "marketProbability": 0.103972
+    },
+    {
+     "number": 6,
+     "name": "エスプリアキラサン",
+     "winProbability": 0.0988,
+     "winOdds": 8.1,
+     "marketProbability": 0.098837
+    },
+    {
+     "number": 10,
+     "name": "クロウソング",
+     "winProbability": 0.0834,
+     "winOdds": 9.6,
+     "marketProbability": 0.083394
+    },
+    {
+     "number": 9,
+     "name": "ディオスパーダ",
+     "winProbability": 0.0576,
+     "winOdds": 13.9,
+     "marketProbability": 0.057596
+    },
+    {
+     "number": 3,
+     "name": "ビルドラポール",
+     "winProbability": 0.0504,
+     "winOdds": 15.9,
+     "marketProbability": 0.050351
+    },
+    {
+     "number": 1,
+     "name": "ミノリクン",
+     "winProbability": 0.0491,
+     "winOdds": 16.3,
+     "marketProbability": 0.049115
+    },
+    {
+     "number": 14,
+     "name": "ガルバナム",
+     "winProbability": 0.0372,
+     "winOdds": 21.5,
+     "marketProbability": 0.037236
+    },
+    {
+     "number": 4,
+     "name": "ルトネール",
+     "winProbability": 0.0312,
+     "winOdds": 25.7,
+     "marketProbability": 0.031151
+    },
+    {
+     "number": 13,
+     "name": "キタサンシデン",
+     "winProbability": 0.0286,
+     "winOdds": 28.0,
+     "marketProbability": 0.028592
+    },
+    {
+     "number": 8,
+     "name": "ヘニーズネフュー",
+     "winProbability": 0.0242,
+     "winOdds": 33.1,
+     "marketProbability": 0.024187
+    },
+    {
+     "number": 11,
+     "name": "ベルノレイズ",
+     "winProbability": 0.0199,
+     "winOdds": 40.2,
+     "marketProbability": 0.019915
+    },
+    {
+     "number": 7,
+     "name": "ウインキララ",
+     "winProbability": 0.0061,
+     "winOdds": 130.2,
+     "marketProbability": 0.006149
+    }
+   ],
+   "oddsUpdatedAt": "04:57:00",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 2,
+     "firstName": "ワタシデイイデスカ",
+     "secondNumber": 12,
+     "secondName": "マイネルボス",
+     "prob": 0.042958,
+     "reason": "本線。2番ワタシデイイデスカが勝ち、12番マイネルボスが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 12,
+     "firstName": "マイネルボス",
+     "secondNumber": 2,
+     "secondName": "ワタシデイイデスカ",
+     "prob": 0.038064,
+     "reason": "押さえ。12番マイネルボスが勝ち、2番ワタシデイイデスカが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "ワタシデイイデスカ",
+     "secondNumber": 5,
+     "secondName": "ハクシュ",
+     "prob": 0.029191,
+     "reason": "押さえ。2番ワタシデイイデスカが勝ち、5番ハクシュが2着に来る組み合わせ（1着→2着の推定2.9%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "ワタシデイイデスカ",
+     "secondNumber": 6,
+     "secondName": "エスプリアキラサン",
+     "prob": 0.028103,
+     "reason": "押さえ。2番ワタシデイイデスカが勝ち、6番エスプリアキラサンが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "ワタシデイイデスカ",
+     "secondNumber": 10,
+     "secondName": "クロウソング",
+     "prob": 0.024741,
+     "reason": "押さえ。2番ワタシデイイデスカが勝ち、10番クロウソングが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "honsen": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.017443,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-15-川崎-10",
+     "pairs": [
+      {
+       "firstNumber": 4,
+       "firstName": "カルダモンロール",
+       "secondNumber": 7,
+       "secondName": "エンゲルリート",
+       "prob": 0.180293,
+       "reason": "本線。4番カルダモンロールが勝ち、7番エンゲルリートが2着に来る組み合わせ（1着→2着の推定18.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "カルダモンロール",
+       "secondNumber": 8,
+       "secondName": "ヴィトーリアヘーザ",
+       "prob": 0.138647,
+       "reason": "押さえ。4番カルダモンロールが勝ち、8番ヴィトーリアヘーザが2着に来る組み合わせ（1着→2着の推定13.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "エンゲルリート",
+       "secondNumber": 4,
+       "secondName": "カルダモンロール",
+       "prob": 0.127037,
+       "reason": "押さえ。7番エンゲルリートが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定12.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ヴィトーリアヘーザ",
+       "secondNumber": 4,
+       "secondName": "カルダモンロール",
+       "prob": 0.083373,
+       "reason": "押さえ。8番ヴィトーリアヘーザが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定8.3%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "04:56:30",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-15-川崎-11",
+     "pairs": [
+      {
+       "firstNumber": 11,
+       "firstName": "マイケルマキシマス",
+       "secondNumber": 12,
+       "secondName": "アランバローズ",
+       "prob": 0.0521,
+       "reason": "本線。11番マイケルマキシマスが勝ち、12番アランバローズが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "アランバローズ",
+       "secondNumber": 11,
+       "secondName": "マイケルマキシマス",
+       "prob": 0.046484,
+       "reason": "押さえ。12番アランバローズが勝ち、11番マイケルマキシマスが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "マイケルマキシマス",
+       "secondNumber": 7,
+       "secondName": "アームズレイン",
+       "prob": 0.036705,
+       "reason": "押さえ。11番マイケルマキシマスが勝ち、7番アームズレインが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "マイケルマキシマス",
+       "secondNumber": 5,
+       "secondName": "ゴールドレガシー",
+       "prob": 0.033727,
+       "reason": "押さえ。11番マイケルマキシマスが勝ち、5番ゴールドレガシーが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "マイケルマキシマス",
+       "secondNumber": 1,
+       "secondName": "ナイトオブファイア",
+       "prob": 0.033068,
+       "reason": "押さえ。11番マイケルマキシマスが勝ち、1番ナイトオブファイアが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "04:57:00",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-15-川崎-12",
+     "pairs": [
+      {
+       "firstNumber": 2,
+       "firstName": "ワタシデイイデスカ",
+       "secondNumber": 12,
+       "secondName": "マイネルボス",
+       "prob": 0.042958,
+       "reason": "本線。2番ワタシデイイデスカが勝ち、12番マイネルボスが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "マイネルボス",
+       "secondNumber": 2,
+       "secondName": "ワタシデイイデスカ",
+       "prob": 0.038064,
+       "reason": "押さえ。12番マイネルボスが勝ち、2番ワタシデイイデスカが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ワタシデイイデスカ",
+       "secondNumber": 5,
+       "secondName": "ハクシュ",
+       "prob": 0.029191,
+       "reason": "押さえ。2番ワタシデイイデスカが勝ち、5番ハクシュが2着に来る組み合わせ（1着→2着の推定2.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ワタシデイイデスカ",
+       "secondNumber": 6,
+       "secondName": "エスプリアキラサン",
+       "prob": 0.028103,
+       "reason": "押さえ。2番ワタシデイイデスカが勝ち、6番エスプリアキラサンが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ワタシデイイデスカ",
+       "secondNumber": 10,
+       "secondName": "クロウソング",
+       "prob": 0.024741,
+       "reason": "押さえ。2番ワタシデイイデスカが勝ち、10番クロウソングが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "04:57:00",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  },
+  "highPayout": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.010437,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-15-川崎-10",
+     "pairs": [
+      {
+       "firstNumber": 4,
+       "firstName": "カルダモンロール",
+       "secondNumber": 8,
+       "secondName": "ヴィトーリアヘーザ",
+       "prob": 0.138647,
+       "reason": "押さえ。4番カルダモンロールが勝ち、8番ヴィトーリアヘーザが2着に来る組み合わせ（1着→2着の推定13.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "エンゲルリート",
+       "secondNumber": 4,
+       "secondName": "カルダモンロール",
+       "prob": 0.127037,
+       "reason": "押さえ。7番エンゲルリートが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定12.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ヴィトーリアヘーザ",
+       "secondNumber": 4,
+       "secondName": "カルダモンロール",
+       "prob": 0.083373,
+       "reason": "押さえ。8番ヴィトーリアヘーザが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定8.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "エンゲルリート",
+       "secondNumber": 8,
+       "secondName": "ヴィトーリアヘーザ",
+       "prob": 0.062256,
+       "reason": "1着→2着の推定6.2%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "04:56:30",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-15-川崎-11",
+     "pairs": [
+      {
+       "firstNumber": 12,
+       "firstName": "アランバローズ",
+       "secondNumber": 11,
+       "secondName": "マイケルマキシマス",
+       "prob": 0.046484,
+       "reason": "押さえ。12番アランバローズが勝ち、11番マイケルマキシマスが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "マイケルマキシマス",
+       "secondNumber": 7,
+       "secondName": "アームズレイン",
+       "prob": 0.036705,
+       "reason": "押さえ。11番マイケルマキシマスが勝ち、7番アームズレインが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "マイケルマキシマス",
+       "secondNumber": 5,
+       "secondName": "ゴールドレガシー",
+       "prob": 0.033727,
+       "reason": "押さえ。11番マイケルマキシマスが勝ち、5番ゴールドレガシーが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "マイケルマキシマス",
+       "secondNumber": 1,
+       "secondName": "ナイトオブファイア",
+       "prob": 0.033068,
+       "reason": "押さえ。11番マイケルマキシマスが勝ち、1番ナイトオブファイアが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "マイケルマキシマス",
+       "secondNumber": 9,
+       "secondName": "パッションクライ",
+       "prob": 0.029174,
+       "reason": "1着→2着の推定2.9%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "04:57:00",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-15-川崎-12",
+     "pairs": [
+      {
+       "firstNumber": 12,
+       "firstName": "マイネルボス",
+       "secondNumber": 2,
+       "secondName": "ワタシデイイデスカ",
+       "prob": 0.038064,
+       "reason": "押さえ。12番マイネルボスが勝ち、2番ワタシデイイデスカが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ワタシデイイデスカ",
+       "secondNumber": 5,
+       "secondName": "ハクシュ",
+       "prob": 0.029191,
+       "reason": "押さえ。2番ワタシデイイデスカが勝ち、5番ハクシュが2着に来る組み合わせ（1着→2着の推定2.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ワタシデイイデスカ",
+       "secondNumber": 6,
+       "secondName": "エスプリアキラサン",
+       "prob": 0.028103,
+       "reason": "押さえ。2番ワタシデイイデスカが勝ち、6番エスプリアキラサンが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ワタシデイイデスカ",
+       "secondNumber": 10,
+       "secondName": "クロウソング",
+       "prob": 0.024741,
+       "reason": "押さえ。2番ワタシデイイデスカが勝ち、10番クロウソングが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ハクシュ",
+       "secondNumber": 2,
+       "secondName": "ワタシデイイデスカ",
+       "prob": 0.021536,
+       "reason": "1着→2着の推定2.2%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "04:57:00",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  }
+ }
+}
