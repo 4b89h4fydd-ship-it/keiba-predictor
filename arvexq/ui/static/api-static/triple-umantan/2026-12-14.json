@@ -124,6 +124,14 @@
      "secondName": "フエルテコラソン",
      "prob": 0.059548,
      "reason": "押さえ。7番フィールドアピールが勝ち、4番フエルテコラソンが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "フィールドアピール",
+     "secondNumber": 5,
+     "secondName": "マオノボルケーノ",
+     "prob": 0.054851,
+     "reason": "押さえ。7番フィールドアピールが勝ち、5番マオノボルケーノが2着に来る組み合わせ（1着→2着の推定5.0%・オッズ換算）。"
     }
    ]
   },
@@ -253,6 +261,22 @@
      "secondName": "ファリードゥーン",
      "prob": 0.042868,
      "reason": "押さえ。6番チェリストが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定5.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 12,
+     "firstName": "ファリードゥーン",
+     "secondNumber": 10,
+     "secondName": "ビップソリオ",
+     "prob": 0.040459,
+     "reason": "押さえ。12番ファリードゥーンが勝ち、10番ビップソリオが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 1,
+     "firstName": "メイショウマヒロ",
+     "secondNumber": 6,
+     "secondName": "チェリスト",
+     "prob": 0.059244,
+     "reason": "押さえ。1番メイショウマヒロが勝ち、6番チェリストが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
     }
    ]
   },
@@ -264,121 +288,48 @@
    "startTime": "20:50",
    "candidates": [
     {
-     "number": 1,
-     "name": "ペッパーミル",
-     "winProbability": 0.3498,
-     "winOdds": 2.3,
-     "marketProbability": 0.349808
-    },
-    {
-     "number": 7,
-     "name": "フランキングライン",
-     "winProbability": 0.3498,
-     "winOdds": 2.3,
-     "marketProbability": 0.349808
-    },
-    {
      "number": 8,
      "name": "カズヤ",
      "winProbability": 0.0925,
-     "winOdds": 8.7,
-     "marketProbability": 0.092478
-    },
-    {
-     "number": 9,
-     "name": "ジュンフカリ",
-     "winProbability": 0.0838,
-     "winOdds": 9.6,
-     "marketProbability": 0.083808
-    },
-    {
-     "number": 4,
-     "name": "アイルプロテクト",
-     "winProbability": 0.0567,
-     "winOdds": 14.2,
-     "marketProbability": 0.056659
-    },
-    {
-     "number": 5,
-     "name": "タケノロイヤル",
-     "winProbability": 0.0279,
-     "winOdds": 28.8,
-     "marketProbability": 0.027936
-    },
-    {
-     "number": 2,
-     "name": "スノーランス",
-     "winProbability": 0.015,
-     "winOdds": 53.5,
-     "marketProbability": 0.015038
+     "winOdds": 1.6,
+     "marketProbability": 0.5
     },
     {
      "number": 6,
      "name": "モンド",
      "winProbability": 0.0125,
-     "winOdds": 64.5,
-     "marketProbability": 0.012474
-    },
-    {
-     "number": 3,
-     "name": "デーレーシトロン",
-     "winProbability": 0.012,
-     "winOdds": 67.1,
-     "marketProbability": 0.01199
+     "winOdds": 1.6,
+     "marketProbability": 0.5
     }
    ],
-   "oddsUpdatedAt": "01:20:30",
-   "oddsSource": "netkeiba実オッズ",
+   "oddsUpdatedAt": "12:02:02",
+   "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
-     "firstNumber": 7,
-     "firstName": "フランキングライン",
-     "secondNumber": 1,
-     "secondName": "ペッパーミル",
-     "prob": 0.147424,
-     "reason": "本線。7番フランキングラインが勝ち、1番ペッパーミルが2着に来る組み合わせ（1着→2着の推定17.5%・オッズ換算）。"
+     "firstNumber": 8,
+     "firstName": "カズヤ",
+     "secondNumber": 6,
+     "secondName": "モンド",
+     "prob": 0.5,
+     "reason": "本線。8番カズヤが勝ち、6番モンドが2着に来る組み合わせ（1着→2着の推定69.3%・オッズ換算）。"
     },
     {
-     "firstNumber": 1,
-     "firstName": "ペッパーミル",
-     "secondNumber": 7,
-     "secondName": "フランキングライン",
-     "prob": 0.147424,
-     "reason": "押さえ。1番ペッパーミルが勝ち、7番フランキングラインが2着に来る組み合わせ（1着→2着の推定11.0%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 7,
-     "firstName": "フランキングライン",
+     "firstNumber": 6,
+     "firstName": "モンド",
      "secondNumber": 8,
      "secondName": "カズヤ",
-     "prob": 0.054353,
-     "reason": "押さえ。7番フランキングラインが勝ち、8番カズヤが2着に来る組み合わせ（1着→2着の推定9.4%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 7,
-     "firstName": "フランキングライン",
-     "secondNumber": 4,
-     "secondName": "アイルプロテクト",
-     "prob": 0.03764,
-     "reason": "押さえ。7番フランキングラインが勝ち、4番アイルプロテクトが2着に来る組み合わせ（1着→2着の推定7.2%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 7,
-     "firstName": "フランキングライン",
-     "secondNumber": 9,
-     "secondName": "ジュンフカリ",
-     "prob": 0.050485,
-     "reason": "押さえ。7番フランキングラインが勝ち、9番ジュンフカリが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+     "prob": 0.5,
+     "reason": "押さえ。6番モンドが勝ち、8番カズヤが2着に来る組み合わせ（1着→2着の推定30.7%・オッズ換算）。"
     }
    ]
   }
  ],
  "plans": {
   "honsen": {
-   "points": 100,
-   "amount": 5000,
+   "points": 72,
+   "amount": 3600,
    "unitYen": 50,
-   "hitProbability": 0.06397,
+   "hitProbability": 0.175797,
    "legs": [
     {
      "raceId": "nar-2026-12-14-川崎-10",
@@ -422,6 +373,14 @@
        "secondName": "フエルテコラソン",
        "prob": 0.051592,
        "reason": "押さえ。7番フィールドアピールが勝ち、4番フエルテコラソンが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "フィールドアピール",
+       "secondNumber": 5,
+       "secondName": "マオノボルケーノ",
+       "prob": 0.050241,
+       "reason": "押さえ。7番フィールドアピールが勝ち、5番マオノボルケーノが2着に来る組み合わせ（1着→2着の推定5.0%・オッズ換算）。"
       }
      ],
      "oddsUpdatedAt": "01:20:30",
@@ -461,6 +420,22 @@
        "secondName": "ファリードゥーン",
        "prob": 0.05843,
        "reason": "押さえ。6番チェリストが勝ち、12番ファリードゥーンが2着に来る組み合わせ（1着→2着の推定5.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "ファリードゥーン",
+       "secondNumber": 10,
+       "secondName": "ビップソリオ",
+       "prob": 0.045667,
+       "reason": "押さえ。12番ファリードゥーンが勝ち、10番ビップソリオが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "メイショウマヒロ",
+       "secondNumber": 6,
+       "secondName": "チェリスト",
+       "prob": 0.042869,
+       "reason": "押さえ。1番メイショウマヒロが勝ち、6番チェリストが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
       }
      ],
      "oddsUpdatedAt": "06:24:00",
@@ -470,57 +445,33 @@
      "raceId": "nar-2026-12-14-川崎-12",
      "pairs": [
       {
-       "firstNumber": 7,
-       "firstName": "フランキングライン",
-       "secondNumber": 1,
-       "secondName": "ペッパーミル",
-       "prob": 0.17498,
-       "reason": "本線。7番フランキングラインが勝ち、1番ペッパーミルが2着に来る組み合わせ（1着→2着の推定17.5%・オッズ換算）。"
+       "firstNumber": 8,
+       "firstName": "カズヤ",
+       "secondNumber": 6,
+       "secondName": "モンド",
+       "prob": 0.693045,
+       "reason": "本線。8番カズヤが勝ち、6番モンドが2着に来る組み合わせ（1着→2着の推定69.3%・オッズ換算）。"
       },
       {
-       "firstNumber": 1,
-       "firstName": "ペッパーミル",
-       "secondNumber": 7,
-       "secondName": "フランキングライン",
-       "prob": 0.110416,
-       "reason": "押さえ。1番ペッパーミルが勝ち、7番フランキングラインが2着に来る組み合わせ（1着→2着の推定11.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "フランキングライン",
+       "firstNumber": 6,
+       "firstName": "モンド",
        "secondNumber": 8,
        "secondName": "カズヤ",
-       "prob": 0.093619,
-       "reason": "押さえ。7番フランキングラインが勝ち、8番カズヤが2着に来る組み合わせ（1着→2着の推定9.4%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "フランキングライン",
-       "secondNumber": 4,
-       "secondName": "アイルプロテクト",
-       "prob": 0.072418,
-       "reason": "押さえ。7番フランキングラインが勝ち、4番アイルプロテクトが2着に来る組み合わせ（1着→2着の推定7.2%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "フランキングライン",
-       "secondNumber": 9,
-       "secondName": "ジュンフカリ",
-       "prob": 0.06913,
-       "reason": "押さえ。7番フランキングラインが勝ち、9番ジュンフカリが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+       "prob": 0.306955,
+       "reason": "押さえ。6番モンドが勝ち、8番カズヤが2着に来る組み合わせ（1着→2着の推定30.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "01:20:30",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "12:02:02",
+     "oddsSource": "公式オッズ（直近）"
     }
    ],
    "basis": "market"
   },
   "highPayout": {
-   "points": 96,
-   "amount": 4800,
+   "points": 36,
+   "amount": 1800,
    "unitYen": 50,
-   "hitProbability": 0.034018,
+   "hitProbability": 0.039084,
    "legs": [
     {
      "raceId": "nar-2026-12-14-川崎-10",
@@ -563,7 +514,7 @@
        "secondNumber": 5,
        "secondName": "マオノボルケーノ",
        "prob": 0.050241,
-       "reason": "1着→2着の推定5.0%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "reason": "押さえ。7番フィールドアピールが勝ち、5番マオノボルケーノが2着に来る組み合わせ（1着→2着の推定5.0%・オッズ換算）。"
       },
       {
        "firstNumber": 7,
@@ -610,7 +561,23 @@
        "secondNumber": 10,
        "secondName": "ビップソリオ",
        "prob": 0.045667,
-       "reason": "1着→2着の推定4.6%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "reason": "押さえ。12番ファリードゥーンが勝ち、10番ビップソリオが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "メイショウマヒロ",
+       "secondNumber": 6,
+       "secondName": "チェリスト",
+       "prob": 0.042869,
+       "reason": "押さえ。1番メイショウマヒロが勝ち、6番チェリストが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "ファリードゥーン",
+       "secondNumber": 7,
+       "secondName": "モネ",
+       "prob": 0.040127,
+       "reason": "1着→2着の推定4.0%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
      "oddsUpdatedAt": "06:24:00",
@@ -620,49 +587,25 @@
      "raceId": "nar-2026-12-14-川崎-12",
      "pairs": [
       {
-       "firstNumber": 1,
-       "firstName": "ペッパーミル",
-       "secondNumber": 7,
-       "secondName": "フランキングライン",
-       "prob": 0.110416,
-       "reason": "押さえ。1番ペッパーミルが勝ち、7番フランキングラインが2着に来る組み合わせ（1着→2着の推定11.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "フランキングライン",
+       "firstNumber": 6,
+       "firstName": "モンド",
        "secondNumber": 8,
        "secondName": "カズヤ",
-       "prob": 0.093619,
-       "reason": "押さえ。7番フランキングラインが勝ち、8番カズヤが2着に来る組み合わせ（1着→2着の推定9.4%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "フランキングライン",
-       "secondNumber": 4,
-       "secondName": "アイルプロテクト",
-       "prob": 0.072418,
-       "reason": "押さえ。7番フランキングラインが勝ち、4番アイルプロテクトが2着に来る組み合わせ（1着→2着の推定7.2%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "フランキングライン",
-       "secondNumber": 9,
-       "secondName": "ジュンフカリ",
-       "prob": 0.06913,
-       "reason": "押さえ。7番フランキングラインが勝ち、9番ジュンフカリが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
+       "prob": 0.306955,
+       "reason": "押さえ。6番モンドが勝ち、8番カズヤが2着に来る組み合わせ（1着→2着の推定30.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "01:20:30",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "12:02:02",
+     "oddsSource": "公式オッズ（直近）"
     }
    ],
    "basis": "market"
   },
   "original": {
-   "points": 100,
-   "amount": 5000,
+   "points": 72,
+   "amount": 3600,
    "unitYen": 50,
-   "hitProbability": 0.06397,
+   "hitProbability": 0.175797,
    "legs": [
     {
      "raceId": "nar-2026-12-14-川崎-10",
@@ -706,6 +649,14 @@
        "secondName": "フエルテコラソン",
        "prob": 0.051592,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "フィールドアピール",
+       "secondNumber": 5,
+       "secondName": "マオノボルケーノ",
+       "prob": 0.050241,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.0%の組み合わせ。"
       }
      ]
     },
@@ -743,6 +694,22 @@
        "secondName": "ファリードゥーン",
        "prob": 0.05843,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.8%の組み合わせ。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "ファリードゥーン",
+       "secondNumber": 10,
+       "secondName": "ビップソリオ",
+       "prob": 0.045667,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.6%の組み合わせ。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "メイショウマヒロ",
+       "secondNumber": 6,
+       "secondName": "チェリスト",
+       "prob": 0.042869,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.3%の組み合わせ。"
       }
      ]
     },
@@ -750,44 +717,20 @@
      "raceId": "nar-2026-12-14-川崎-12",
      "pairs": [
       {
-       "firstNumber": 7,
-       "firstName": "フランキングライン",
-       "secondNumber": 1,
-       "secondName": "ペッパーミル",
-       "prob": 0.17498,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着17.5%の組み合わせ。"
+       "firstNumber": 8,
+       "firstName": "カズヤ",
+       "secondNumber": 6,
+       "secondName": "モンド",
+       "prob": 0.693045,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着69.3%の組み合わせ。"
       },
       {
-       "firstNumber": 1,
-       "firstName": "ペッパーミル",
-       "secondNumber": 7,
-       "secondName": "フランキングライン",
-       "prob": 0.110416,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着11.0%の組み合わせ。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "フランキングライン",
+       "firstNumber": 6,
+       "firstName": "モンド",
        "secondNumber": 8,
        "secondName": "カズヤ",
-       "prob": 0.093619,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.4%の組み合わせ。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "フランキングライン",
-       "secondNumber": 4,
-       "secondName": "アイルプロテクト",
-       "prob": 0.072418,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.2%の組み合わせ。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "フランキングライン",
-       "secondNumber": 9,
-       "secondName": "ジュンフカリ",
-       "prob": 0.06913,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.9%の組み合わせ。"
+       "prob": 0.306955,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着30.7%の組み合わせ。"
       }
      ]
     }
