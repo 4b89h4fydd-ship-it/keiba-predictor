@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T18:20:16+09:00",
+ "updatedAt": "2026-12-14T09:39:08+09:00",
  "dates": [
   "2026-12-13"
  ],
@@ -7,49 +7,49 @@
   "nar": {
    "pop1": {
     "danger": {
-     "n": 3,
-     "top3": 1,
-     "top3Rate": 0.333,
-     "win": 0
+     "n": 5,
+     "top3": 3,
+     "top3Rate": 0.6,
+     "win": 1
     },
     "others": {
-     "n": 16,
-     "top3": 13,
-     "top3Rate": 0.812,
-     "win": 10
+     "n": 26,
+     "top3": 20,
+     "top3Rate": 0.769,
+     "win": 14
     },
     "all": {
-     "n": 19,
-     "top3": 14,
-     "top3Rate": 0.737,
-     "win": 10
+     "n": 31,
+     "top3": 23,
+     "top3Rate": 0.742,
+     "win": 15
     }
    },
    "pop2": {
     "danger": {
-     "n": 4,
-     "top3": 2,
-     "top3Rate": 0.5,
+     "n": 5,
+     "top3": 3,
+     "top3Rate": 0.6,
      "win": 0
     },
     "others": {
-     "n": 14,
-     "top3": 10,
-     "top3Rate": 0.714,
+     "n": 25,
+     "top3": 16,
+     "top3Rate": 0.64,
      "win": 2
     },
     "all": {
-     "n": 18,
-     "top3": 12,
-     "top3Rate": 0.667,
+     "n": 30,
+     "top3": 19,
+     "top3Rate": 0.633,
      "win": 2
     }
    },
    "bothDanger": {
-    "n": 7,
-    "top3": 3,
-    "top3Rate": 0.429,
-    "win": 0
+    "n": 10,
+    "top3": 6,
+    "top3Rate": 0.6,
+    "win": 1
    }
   },
   "jra": {
