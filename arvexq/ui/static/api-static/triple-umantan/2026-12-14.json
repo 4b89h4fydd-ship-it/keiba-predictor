@@ -82,7 +82,7 @@
      "marketProbability": 0.012535
     }
    ],
-   "oddsUpdatedAt": "12:48:54",
+   "oddsUpdatedAt": "12:55:07",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -212,7 +212,7 @@
      "marketProbability": 0.016944
     }
    ],
-   "oddsUpdatedAt": "12:48:53",
+   "oddsUpdatedAt": "12:55:07",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -268,67 +268,67 @@
      "number": 1,
      "name": "ペッパーミル",
      "winProbability": 0.3498,
-     "winOdds": 7.8,
-     "marketProbability": 0.10016
+     "winOdds": 7.6,
+     "marketProbability": 0.102412
     },
     {
      "number": 7,
      "name": "フランキングライン",
      "winProbability": 0.3498,
-     "winOdds": 7.5,
-     "marketProbability": 0.104167
+     "winOdds": 7.4,
+     "marketProbability": 0.10518
     },
     {
      "number": 8,
      "name": "カズヤ",
      "winProbability": 0.0925,
-     "winOdds": 5.6,
-     "marketProbability": 0.139509
+     "winOdds": 5.5,
+     "marketProbability": 0.141515
     },
     {
      "number": 9,
      "name": "ジュンフカリ",
      "winProbability": 0.0838,
-     "winOdds": 14.6,
-     "marketProbability": 0.05351
+     "winOdds": 14.8,
+     "marketProbability": 0.05259
     },
     {
      "number": 4,
      "name": "アイルプロテクト",
      "winProbability": 0.0567,
      "winOdds": 1.7,
-     "marketProbability": 0.459559
+     "marketProbability": 0.457842
     },
     {
      "number": 5,
      "name": "タケノロイヤル",
      "winProbability": 0.0279,
-     "winOdds": 21.9,
-     "marketProbability": 0.035673
+     "winOdds": 22.2,
+     "marketProbability": 0.03506
     },
     {
      "number": 2,
      "name": "スノーランス",
      "winProbability": 0.015,
-     "winOdds": 109.6,
-     "marketProbability": 0.007128
+     "winOdds": 111.2,
+     "marketProbability": 0.006999
     },
     {
      "number": 6,
      "name": "モンド",
      "winProbability": 0.0125,
-     "winOdds": 12.8,
-     "marketProbability": 0.061035
+     "winOdds": 13.0,
+     "marketProbability": 0.059872
     },
     {
      "number": 3,
      "name": "デーレーシトロン",
      "winProbability": 0.012,
-     "winOdds": 19.9,
-     "marketProbability": 0.039259
+     "winOdds": 20.2,
+     "marketProbability": 0.038531
     }
    ],
-   "oddsUpdatedAt": "12:48:53",
+   "oddsUpdatedAt": "12:55:07",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -336,7 +336,7 @@
      "firstName": "フランキングライン",
      "secondNumber": 4,
      "secondName": "アイルプロテクト",
-     "prob": 0.041728,
+     "prob": 0.042074,
      "reason": "本線。7番フランキングラインが勝ち、4番アイルプロテクトが2着に来る組み合わせ（1着→2着の推定9.4%・オッズ換算）。"
     },
     {
@@ -344,7 +344,7 @@
      "firstName": "アイルプロテクト",
      "secondNumber": 7,
      "secondName": "フランキングライン",
-     "prob": 0.08273,
+     "prob": 0.082943,
      "reason": "押さえ。4番アイルプロテクトが勝ち、7番フランキングラインが2着に来る組み合わせ（1着→2着の推定8.0%・オッズ換算）。"
     },
     {
@@ -352,15 +352,15 @@
      "firstName": "フランキングライン",
      "secondNumber": 1,
      "secondName": "ペッパーミル",
-     "prob": 0.013311,
-     "reason": "押さえ。7番フランキングラインが勝ち、1番ペッパーミルが2着に来る組み合わせ（1着→2着の推定6.5%・オッズ換算）。"
+     "prob": 0.013685,
+     "reason": "押さえ。7番フランキングラインが勝ち、1番ペッパーミルが2着に来る組み合わせ（1着→2着の推定6.6%・オッズ換算）。"
     },
     {
      "firstNumber": 7,
      "firstName": "フランキングライン",
      "secondNumber": 8,
      "secondName": "カズヤ",
-     "prob": 0.017066,
+     "prob": 0.017441,
      "reason": "押さえ。7番フランキングラインが勝ち、8番カズヤが2着に来る組み合わせ（1着→2着の推定6.5%・オッズ換算）。"
     }
    ]
@@ -371,7 +371,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.036971,
+   "hitProbability": 0.037102,
    "legs": [
     {
      "raceId": "nar-2026-12-14-川崎-10",
@@ -417,7 +417,7 @@
        "reason": "押さえ。7番フィールドアピールが勝ち、2番ラックナシェードが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "12:48:54",
+     "oddsUpdatedAt": "12:55:07",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -464,7 +464,7 @@
        "reason": "押さえ。12番ファリードゥーンが勝ち、7番モネが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "12:48:53",
+     "oddsUpdatedAt": "12:55:07",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -475,7 +475,7 @@
        "firstName": "フランキングライン",
        "secondNumber": 4,
        "secondName": "アイルプロテクト",
-       "prob": 0.09427,
+       "prob": 0.094352,
        "reason": "本線。7番フランキングラインが勝ち、4番アイルプロテクトが2着に来る組み合わせ（1着→2着の推定9.4%・オッズ換算）。"
       },
       {
@@ -483,7 +483,7 @@
        "firstName": "アイルプロテクト",
        "secondNumber": 7,
        "secondName": "フランキングライン",
-       "prob": 0.080144,
+       "prob": 0.079951,
        "reason": "押さえ。4番アイルプロテクトが勝ち、7番フランキングラインが2着に来る組み合わせ（1着→2着の推定8.0%・オッズ換算）。"
       },
       {
@@ -491,19 +491,19 @@
        "firstName": "フランキングライン",
        "secondNumber": 1,
        "secondName": "ペッパーミル",
-       "prob": 0.065003,
-       "reason": "押さえ。7番フランキングラインが勝ち、1番ペッパーミルが2着に来る組み合わせ（1着→2着の推定6.5%・オッズ換算）。"
+       "prob": 0.065697,
+       "reason": "押さえ。7番フランキングラインが勝ち、1番ペッパーミルが2着に来る組み合わせ（1着→2着の推定6.6%・オッズ換算）。"
       },
       {
        "firstNumber": 7,
        "firstName": "フランキングライン",
        "secondNumber": 8,
        "secondName": "カズヤ",
-       "prob": 0.064855,
+       "prob": 0.065352,
        "reason": "押さえ。7番フランキングラインが勝ち、8番カズヤが2着に来る組み合わせ（1着→2着の推定6.5%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "12:48:53",
+     "oddsUpdatedAt": "12:55:07",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -513,7 +513,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.023549,
+   "hitProbability": 0.0237,
    "legs": [
     {
      "raceId": "nar-2026-12-14-川崎-10",
@@ -551,7 +551,7 @@
        "reason": "押さえ。7番フィールドアピールが勝ち、2番ラックナシェードが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "12:48:54",
+     "oddsUpdatedAt": "12:55:07",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -598,7 +598,7 @@
        "reason": "1着→2着の推定5.0%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "12:48:53",
+     "oddsUpdatedAt": "12:55:07",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -609,7 +609,7 @@
        "firstName": "アイルプロテクト",
        "secondNumber": 7,
        "secondName": "フランキングライン",
-       "prob": 0.080144,
+       "prob": 0.079951,
        "reason": "押さえ。4番アイルプロテクトが勝ち、7番フランキングラインが2着に来る組み合わせ（1着→2着の推定8.0%・オッズ換算）。"
       },
       {
@@ -617,15 +617,15 @@
        "firstName": "フランキングライン",
        "secondNumber": 1,
        "secondName": "ペッパーミル",
-       "prob": 0.065003,
-       "reason": "押さえ。7番フランキングラインが勝ち、1番ペッパーミルが2着に来る組み合わせ（1着→2着の推定6.5%・オッズ換算）。"
+       "prob": 0.065697,
+       "reason": "押さえ。7番フランキングラインが勝ち、1番ペッパーミルが2着に来る組み合わせ（1着→2着の推定6.6%・オッズ換算）。"
       },
       {
        "firstNumber": 7,
        "firstName": "フランキングライン",
        "secondNumber": 8,
        "secondName": "カズヤ",
-       "prob": 0.064855,
+       "prob": 0.065352,
        "reason": "押さえ。7番フランキングラインが勝ち、8番カズヤが2着に来る組み合わせ（1着→2着の推定6.5%・オッズ換算）。"
       },
       {
@@ -633,19 +633,19 @@
        "firstName": "ペッパーミル",
        "secondNumber": 7,
        "secondName": "フランキングライン",
-       "prob": 0.045076,
-       "reason": "1着→2着の推定4.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.045643,
+       "reason": "1着→2着の推定4.6%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       },
       {
        "firstNumber": 8,
        "firstName": "カズヤ",
        "secondNumber": 7,
        "secondName": "フランキングライン",
-       "prob": 0.044922,
+       "prob": 0.045283,
        "reason": "1着→2着の推定4.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "12:48:53",
+     "oddsUpdatedAt": "12:55:07",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -655,7 +655,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.036971,
+   "hitProbability": 0.037102,
    "legs": [
     {
      "raceId": "nar-2026-12-14-川崎-10",
@@ -755,7 +755,7 @@
        "firstName": "フランキングライン",
        "secondNumber": 4,
        "secondName": "アイルプロテクト",
-       "prob": 0.09427,
+       "prob": 0.094352,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.4%の組み合わせ。"
       },
       {
@@ -763,7 +763,7 @@
        "firstName": "アイルプロテクト",
        "secondNumber": 7,
        "secondName": "フランキングライン",
-       "prob": 0.080144,
+       "prob": 0.079951,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.0%の組み合わせ。"
       },
       {
@@ -771,15 +771,15 @@
        "firstName": "フランキングライン",
        "secondNumber": 1,
        "secondName": "ペッパーミル",
-       "prob": 0.065003,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.5%の組み合わせ。"
+       "prob": 0.065697,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.6%の組み合わせ。"
       },
       {
        "firstNumber": 7,
        "firstName": "フランキングライン",
        "secondNumber": 8,
        "secondName": "カズヤ",
-       "prob": 0.064855,
+       "prob": 0.065352,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.5%の組み合わせ。"
       }
      ]
