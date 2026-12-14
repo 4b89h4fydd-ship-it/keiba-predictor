@@ -1,55 +1,56 @@
 {
- "updatedAt": "2026-12-14T09:39:08+09:00",
+ "updatedAt": "2026-12-14T18:37:10+09:00",
  "dates": [
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "byCircuit": {
   "nar": {
    "pop1": {
     "danger": {
-     "n": 5,
-     "top3": 3,
-     "top3Rate": 0.6,
-     "win": 1
+     "n": 11,
+     "top3": 5,
+     "top3Rate": 0.455,
+     "win": 2
     },
     "others": {
-     "n": 26,
-     "top3": 20,
-     "top3Rate": 0.769,
-     "win": 14
+     "n": 45,
+     "top3": 32,
+     "top3Rate": 0.711,
+     "win": 21
     },
     "all": {
-     "n": 31,
-     "top3": 23,
-     "top3Rate": 0.742,
-     "win": 15
+     "n": 56,
+     "top3": 37,
+     "top3Rate": 0.661,
+     "win": 23
     }
    },
    "pop2": {
     "danger": {
-     "n": 5,
-     "top3": 3,
-     "top3Rate": 0.6,
-     "win": 0
+     "n": 12,
+     "top3": 8,
+     "top3Rate": 0.667,
+     "win": 1
     },
     "others": {
-     "n": 25,
-     "top3": 16,
-     "top3Rate": 0.64,
-     "win": 2
+     "n": 44,
+     "top3": 24,
+     "top3Rate": 0.545,
+     "win": 4
     },
     "all": {
-     "n": 30,
-     "top3": 19,
-     "top3Rate": 0.633,
-     "win": 2
+     "n": 56,
+     "top3": 32,
+     "top3Rate": 0.571,
+     "win": 5
     }
    },
    "bothDanger": {
-    "n": 10,
-    "top3": 6,
-    "top3Rate": 0.6,
-    "win": 1
+    "n": 23,
+    "top3": 13,
+    "top3Rate": 0.565,
+    "win": 3
    }
   },
   "jra": {
