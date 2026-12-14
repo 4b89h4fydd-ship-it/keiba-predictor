@@ -16,73 +16,73 @@
      "name": "フィールドアピール",
      "winProbability": 0.4201,
      "winOdds": 1.1,
-     "marketProbability": 0.724834
+     "marketProbability": 0.724573
     },
     {
      "number": 6,
      "name": "パルクールチェコ",
      "winProbability": 0.0998,
      "winOdds": 32.1,
-     "marketProbability": 0.024839
+     "marketProbability": 0.02483
     },
     {
      "number": 10,
      "name": "フェイティアン",
      "winProbability": 0.0907,
-     "winOdds": 15.6,
-     "marketProbability": 0.05111
+     "winOdds": 15.7,
+     "marketProbability": 0.050766
     },
     {
      "number": 9,
      "name": "ハーイバービー",
      "winProbability": 0.0877,
      "winOdds": 21.7,
-     "marketProbability": 0.036743
+     "marketProbability": 0.036729
     },
     {
      "number": 4,
      "name": "フエルテコラソン",
      "winProbability": 0.084,
      "winOdds": 29.3,
-     "marketProbability": 0.027212
+     "marketProbability": 0.027202
     },
     {
      "number": 2,
      "name": "ラックナシェード",
      "winProbability": 0.0831,
-     "winOdds": 13.4,
-     "marketProbability": 0.059501
+     "winOdds": 13.5,
+     "marketProbability": 0.059039
     },
     {
      "number": 5,
      "name": "マオノボルケーノ",
      "winProbability": 0.0753,
      "winOdds": 19.8,
-     "marketProbability": 0.040269
+     "marketProbability": 0.040254
     },
     {
      "number": 3,
      "name": "マロンデプティ",
      "winProbability": 0.049,
-     "winOdds": 48.1,
-     "marketProbability": 0.016576
+     "winOdds": 48.2,
+     "marketProbability": 0.016536
     },
     {
      "number": 8,
      "name": "ミリオンフライト",
      "winProbability": 0.0056,
-     "winOdds": 84.3,
-     "marketProbability": 0.009458
+     "winOdds": 75.0,
+     "marketProbability": 0.010627
     },
     {
      "number": 1,
      "name": "フォーマイディア",
      "winProbability": 0.0046,
-     "winOdds": 84.3,
-     "marketProbability": 0.009458
+     "winOdds": 84.4,
+     "marketProbability": 0.009443
     }
    ],
-   "oddsUpdatedAt": "13:54:21",
+   "oddsUpdatedAt": "13:57:32",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -90,7 +90,7 @@
      "firstName": "フィールドアピール",
      "secondNumber": 9,
      "secondName": "ハーイバービー",
-     "prob": 0.095315,
+     "prob": 0.095057,
      "reason": "本線。7番フィールドアピールが勝ち、9番ハーイバービーが2着に来る組み合わせ（1着→2着の推定13.0%・オッズ換算）。"
     },
     {
@@ -98,7 +98,7 @@
      "firstName": "フィールドアピール",
      "secondNumber": 2,
      "secondName": "ラックナシェード",
-     "prob": 0.136827,
+     "prob": 0.1357,
      "reason": "押さえ。7番フィールドアピールが勝ち、2番ラックナシェードが2着に来る組み合わせ（1着→2着の推定9.8%・オッズ換算）。"
     },
     {
@@ -106,7 +106,7 @@
      "firstName": "フィールドアピール",
      "secondNumber": 6,
      "secondName": "パルクールチェコ",
-     "prob": 0.071061,
+     "prob": 0.070869,
      "reason": "押さえ。7番フィールドアピールが勝ち、6番パルクールチェコが2着に来る組み合わせ（1着→2着の推定8.6%・オッズ換算）。"
     },
     {
@@ -114,7 +114,7 @@
      "firstName": "フィールドアピール",
      "secondNumber": 10,
      "secondName": "フェイティアン",
-     "prob": 0.122084,
+     "prob": 0.121173,
      "reason": "押さえ。7番フィールドアピールが勝ち、10番フェイティアンが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
     },
     {
@@ -122,7 +122,7 @@
      "firstName": "フィールドアピール",
      "secondNumber": 5,
      "secondName": "マオノボルケーノ",
-     "prob": 0.102096,
+     "prob": 0.10182,
      "reason": "押さえ。7番フィールドアピールが勝ち、5番マオノボルケーノが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
     }
    ]
@@ -212,7 +212,7 @@
      "marketProbability": 0.012652
     }
    ],
-   "oddsUpdatedAt": "13:54:21",
+   "oddsUpdatedAt": "13:57:32",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -320,7 +320,7 @@
      "marketProbability": 0.083601
     }
    ],
-   "oddsUpdatedAt": "13:54:21",
+   "oddsUpdatedAt": "13:57:32",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -371,7 +371,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.069625,
+   "hitProbability": 0.069532,
    "legs": [
     {
      "raceId": "nar-2026-12-14-川崎-10",
@@ -381,7 +381,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 9,
        "secondName": "ハーイバービー",
-       "prob": 0.130122,
+       "prob": 0.130075,
        "reason": "本線。7番フィールドアピールが勝ち、9番ハーイバービーが2着に来る組み合わせ（1着→2着の推定13.0%・オッズ換算）。"
       },
       {
@@ -389,7 +389,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 2,
        "secondName": "ラックナシェード",
-       "prob": 0.098089,
+       "prob": 0.097781,
        "reason": "押さえ。7番フィールドアピールが勝ち、2番ラックナシェードが2着に来る組み合わせ（1着→2着の推定9.8%・オッズ換算）。"
       },
       {
@@ -397,7 +397,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 6,
        "secondName": "パルクールチェコ",
-       "prob": 0.08567,
+       "prob": 0.085639,
        "reason": "押さえ。7番フィールドアピールが勝ち、6番パルクールチェコが2着に来る組み合わせ（1着→2着の推定8.6%・オッズ換算）。"
       },
       {
@@ -405,7 +405,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 10,
        "secondName": "フェイティアン",
-       "prob": 0.074155,
+       "prob": 0.073951,
        "reason": "押さえ。7番フィールドアピールが勝ち、10番フェイティアンが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
       },
       {
@@ -413,11 +413,11 @@
        "firstName": "フィールドアピール",
        "secondNumber": 5,
        "secondName": "マオノボルケーノ",
-       "prob": 0.073543,
+       "prob": 0.073517,
        "reason": "押さえ。7番フィールドアピールが勝ち、5番マオノボルケーノが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "13:54:21",
+     "oddsUpdatedAt": "13:57:32",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -456,7 +456,7 @@
        "reason": "押さえ。12番ファリードゥーンが勝ち、7番モネが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "13:54:21",
+     "oddsUpdatedAt": "13:57:32",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -503,7 +503,7 @@
        "reason": "押さえ。7番フランキングラインが勝ち、9番ジュンフカリが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "13:54:21",
+     "oddsUpdatedAt": "13:57:32",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -513,7 +513,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.036043,
+   "hitProbability": 0.035989,
    "legs": [
     {
      "raceId": "nar-2026-12-14-川崎-10",
@@ -523,7 +523,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 2,
        "secondName": "ラックナシェード",
-       "prob": 0.098089,
+       "prob": 0.097781,
        "reason": "押さえ。7番フィールドアピールが勝ち、2番ラックナシェードが2着に来る組み合わせ（1着→2着の推定9.8%・オッズ換算）。"
       },
       {
@@ -531,7 +531,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 6,
        "secondName": "パルクールチェコ",
-       "prob": 0.08567,
+       "prob": 0.085639,
        "reason": "押さえ。7番フィールドアピールが勝ち、6番パルクールチェコが2着に来る組み合わせ（1着→2着の推定8.6%・オッズ換算）。"
       },
       {
@@ -539,7 +539,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 10,
        "secondName": "フェイティアン",
-       "prob": 0.074155,
+       "prob": 0.073951,
        "reason": "押さえ。7番フィールドアピールが勝ち、10番フェイティアンが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
       },
       {
@@ -547,7 +547,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 5,
        "secondName": "マオノボルケーノ",
-       "prob": 0.073543,
+       "prob": 0.073517,
        "reason": "押さえ。7番フィールドアピールが勝ち、5番マオノボルケーノが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
       },
       {
@@ -555,11 +555,11 @@
        "firstName": "フィールドアピール",
        "secondNumber": 4,
        "secondName": "フエルテコラソン",
-       "prob": 0.062574,
+       "prob": 0.062552,
        "reason": "1着→2着の推定6.3%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "13:54:21",
+     "oddsUpdatedAt": "13:57:32",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -606,7 +606,7 @@
        "reason": "1着→2着の推定4.6%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "13:54:21",
+     "oddsUpdatedAt": "13:57:32",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -645,7 +645,7 @@
        "reason": "押さえ。7番フランキングラインが勝ち、9番ジュンフカリが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "13:54:21",
+     "oddsUpdatedAt": "13:57:32",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -655,7 +655,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.069625,
+   "hitProbability": 0.069532,
    "legs": [
     {
      "raceId": "nar-2026-12-14-川崎-10",
@@ -665,7 +665,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 9,
        "secondName": "ハーイバービー",
-       "prob": 0.130122,
+       "prob": 0.130075,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着13.0%の組み合わせ。"
       },
       {
@@ -673,7 +673,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 2,
        "secondName": "ラックナシェード",
-       "prob": 0.098089,
+       "prob": 0.097781,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.8%の組み合わせ。"
       },
       {
@@ -681,7 +681,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 6,
        "secondName": "パルクールチェコ",
-       "prob": 0.08567,
+       "prob": 0.085639,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.6%の組み合わせ。"
       },
       {
@@ -689,7 +689,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 10,
        "secondName": "フェイティアン",
-       "prob": 0.074155,
+       "prob": 0.073951,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.4%の組み合わせ。"
       },
       {
@@ -697,7 +697,7 @@
        "firstName": "フィールドアピール",
        "secondNumber": 5,
        "secondName": "マオノボルケーノ",
-       "prob": 0.073543,
+       "prob": 0.073517,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.4%の組み合わせ。"
       }
      ]
