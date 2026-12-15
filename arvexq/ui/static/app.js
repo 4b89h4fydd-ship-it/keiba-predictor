@@ -593,7 +593,7 @@
      frame appears, one short line says what the mark means —
      注 is the mark for a horse the odds price too cheap; 単 is
      win-oriented, 単・紐 is for both win and place (紐). */
-  var SIGNAL_NOTE_TEXT = '注は、オッズが安く付きすぎている馬に出る印です。「単」は単勝向き、「単・紐」は単勝と紐の両方向きです。';
+  var SIGNAL_NOTE_TEXT = '注は、期待値のある馬に出る印です。「単」は単勝向き、「単・紐」は単勝と紐の両方向きです。';
   function signalNote() {
     var p = el('p', 'signal-note', SIGNAL_NOTE_TEXT);
     p.style.fontSize = '12px';
