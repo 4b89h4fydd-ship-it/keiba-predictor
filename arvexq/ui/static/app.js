@@ -3037,6 +3037,10 @@
       var marks = marksByNumber(detail);
       var fpByNo = fourPillarByNumber(detail);
       var hasFp = Object.keys(fpByNo).length > 0;
+      /* 期待値馬 on this race, by horse number; filled in when the
+         signals file lands (see the loadSignals call under
+         drawCard below), then the card redraws with the badges. */
+      var sigByNo = {};
       /* The marks are always on the card — the issued marks
          and the four-pillar marks side by side; under the
          card, the ミックス list pairs the two mark sets by
@@ -3149,6 +3153,13 @@
           if (st && !(detail.result && detail.result.status === '確定')) {
             hn.insertBefore(el('span', 'steam-chip', '売れてる ' + st.from + '→' + st.to), hn.firstChild);
           }
+          /* 期待値馬 badge on the horse's own row (owner,
+             2026-12-15: the 注 was nowhere on the racecard, the
+             screen the owner actually reads).  Every signal horse
+             carries it here, inside the 買い目 or not, so the role
+             (単 / 単・紐) reads at a glance next to the name. */
+          var sig = sigByNo[row.number];
+          if (sig) hn.insertBefore(signalBadge(sig), hn.firstChild);
           var srcH = horseByNo[row.number];
           if (srcH && srcH.scratched) {
             hn.insertBefore(el('span', 'scratch-chip', '除外・取消'), hn.firstChild);
@@ -3199,6 +3210,14 @@
       };
       drawCard();
       app.appendChild(cardBox);
+      /* Signals arrive async; when this race has any, redraw the
+         card once so their badges land on the horse rows. */
+      loadSignals().then(function (signals) {
+        var entries = signalEntries(signals, id);
+        if (!entries.length) return;
+        entries.forEach(function (e) { sigByNo[Number(e.number)] = e; });
+        if (app.contains(cardBox)) drawCard();
+      }).catch(function () { /* no signals file: card stays as drawn */ });
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     loadRaceWithLiveOdds(id).then(function (detail) {
