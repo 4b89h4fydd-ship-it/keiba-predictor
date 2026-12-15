@@ -49,7 +49,16 @@ for attempt in 1 2 3 4; do
     echo "::warning::STATIC_API_LANE build failed; keeping last packs"
     exit 0
   fi
-  git add arvexq/ui/static/api-static
+  # Regenerate the day's 期待値馬 (signals) from the fresh packs on
+  # every pack update, so the same-day bias-shift entries are added
+  # as soon as the venue's early races settle (2026-12-15: the file
+  # otherwise stayed at its morning state all day).  Fail-soft.
+  SIG_DATE=$(python3 -c "import json; print(json.load(open('/tmp/arvexq-static-api-payload.json')).get('date') or '')" 2>/dev/null || true)
+  if [ -n "$SIG_DATE" ]; then
+    python scripts/arvexq_signals_build.py --date "$SIG_DATE" --update-history || \
+      echo "::warning::STATIC_API_LANE signals build failed; keeping last signals"
+  fi
+  git add arvexq/ui/static/api-static rewrite/data/signals_history
   if git diff --cached --quiet; then
     echo "STATIC_API_LANE_UNCHANGED"
     exit 0
