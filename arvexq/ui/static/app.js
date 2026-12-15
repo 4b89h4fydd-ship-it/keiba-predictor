@@ -586,14 +586,18 @@
       });
     }).catch(function () { /* no signals file: nothing to add */ });
   }
-  /* One glanceable badge per signal horse: red 単 for win-only,
-     blue 単・紐 for win-and-place.  Inline styles follow the
-     next-race chip precedent, so styles.css stays untouched. */
-  /* The 注 explanation (owner, 2026-12-15): wherever the signal
+  /* One glanceable badge per signal horse: purple 単 for
+     win-only, magenta 単・紐 for win-and-place.  (Owner,
+     2026-12-15: the first colours — red and blue — read as the
+     買い chip and the 売れてる chip sitting next to them, so
+     the badge family moved to purple / magenta, which no other
+     list chip uses.)  Inline styles follow the next-race chip
+     precedent, so styles.css stays untouched. */
+  /* The 期待値馬 explanation (owner, 2026-12-15): wherever the
      frame appears, one short line says what the mark means —
-     注 is the mark for a horse the odds price too cheap; 単 is
+     the mark is for a horse with positive expected value; 単 is
      win-oriented, 単・紐 is for both win and place (紐). */
-  var SIGNAL_NOTE_TEXT = '注は、期待値のある馬に出る印です。「単」は単勝向き、「単・紐」は単勝と紐の両方向きです。';
+  var SIGNAL_NOTE_TEXT = '期待値馬は、期待値のある馬に出る印です。「単」は単勝向き、「単・紐」は単勝と紐の両方向きです。';
   function signalNote() {
     var p = el('p', 'signal-note', SIGNAL_NOTE_TEXT);
     p.style.fontSize = '12px';
@@ -606,9 +610,9 @@
     var both = entry && entry.role === 'winPlace';
     var label = both ? '単・紐' : '単';
     var b = el('span', null, compact ? String(entry.number) + ' ' + label
-      : '信号 ' + String(entry.number) + '番 ' + label);
+      : '期待値 ' + String(entry.number) + '番 ' + label);
     b.style.display = 'inline-block';
-    b.style.background = both ? '#1565c0' : '#c62828';
+    b.style.background = both ? '#c2185b' : '#7b1fa2';
     b.style.color = '#ffffff';
     b.style.fontWeight = '700';
     b.style.fontSize = '11px';
@@ -1244,7 +1248,7 @@
         });
       }
       if (signalCount) {
-        var s = el('a', 'home-chip home-chip-signal', '信号馬（' + signalCount + '）');
+        var s = el('a', 'home-chip home-chip-signal', '期待値馬（' + signalCount + '）');
         s.href = '#/signals';
         nav.appendChild(s);
       }
@@ -1301,7 +1305,7 @@
       var back = el('a', 'back', '← ホーム');
       back.href = '#/';
       app.appendChild(back);
-      app.appendChild(el('h2', 'race-title', '信号馬'));
+      app.appendChild(el('h2', 'race-title', '期待値馬'));
       app.appendChild(signalNote());
       var byId = {};
       (day.races || []).forEach(function (r) { byId[String(r.id || '')] = r; });
