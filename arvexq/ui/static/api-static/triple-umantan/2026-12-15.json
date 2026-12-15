@@ -15,67 +15,67 @@
      "number": 4,
      "name": "カルダモンロール",
      "winProbability": 0.4638,
-     "winOdds": 2.1,
-     "marketProbability": 0.375926
+     "winOdds": 1.6,
+     "marketProbability": 0.496524
     },
     {
      "number": 7,
      "name": "エンゲルリート",
      "winProbability": 0.2543,
-     "winOdds": 6.1,
-     "marketProbability": 0.129417
+     "winOdds": 7.6,
+     "marketProbability": 0.104531
     },
     {
      "number": 8,
      "name": "ヴィトーリアヘーザ",
      "winProbability": 0.1792,
-     "winOdds": 4.9,
-     "marketProbability": 0.161111
+     "winOdds": 6.2,
+     "marketProbability": 0.128135
     },
     {
      "number": 1,
      "name": "ゴールデンカガヤ",
      "winProbability": 0.0276,
-     "winOdds": 5.6,
-     "marketProbability": 0.140972
+     "winOdds": 6.9,
+     "marketProbability": 0.115136
     },
     {
      "number": 10,
      "name": "サダージ",
      "winProbability": 0.0265,
-     "winOdds": 21.9,
-     "marketProbability": 0.036048
+     "winOdds": 27.2,
+     "marketProbability": 0.029207
     },
     {
      "number": 9,
      "name": "タッカーバリアント",
      "winProbability": 0.0136,
-     "winOdds": 12.6,
-     "marketProbability": 0.062654
+     "winOdds": 15.7,
+     "marketProbability": 0.050601
     },
     {
      "number": 3,
      "name": "ミスフォルテ",
      "winProbability": 0.0096,
-     "winOdds": 18.2,
-     "marketProbability": 0.043376
+     "winOdds": 22.7,
+     "marketProbability": 0.034997
     },
     {
      "number": 6,
      "name": "ファイアトーチ",
      "winProbability": 0.0086,
-     "winOdds": 82.3,
-     "marketProbability": 0.009592
+     "winOdds": 102.3,
+     "marketProbability": 0.007766
     },
     {
      "number": 5,
      "name": "アイノセンシ",
      "winProbability": 0.0077,
-     "winOdds": 19.3,
-     "marketProbability": 0.040904
+     "winOdds": 24.0,
+     "marketProbability": 0.033102
     }
    ],
-   "oddsUpdatedAt": "13:49:01",
+   "oddsUpdatedAt": "13:52:12",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -83,31 +83,31 @@
      "firstName": "カルダモンロール",
      "secondNumber": 8,
      "secondName": "ヴィトーリアヘーザ",
-     "prob": 0.084995,
-     "reason": "本線。4番カルダモンロールが勝ち、8番ヴィトーリアヘーザが2着に来る組み合わせ（1着→2着の推定16.3%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 8,
-     "firstName": "ヴィトーリアヘーザ",
-     "secondNumber": 4,
-     "secondName": "カルダモンロール",
-     "prob": 0.057272,
-     "reason": "押さえ。8番ヴィトーリアヘーザが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定12.7%・オッズ換算）。"
+     "prob": 0.111038,
+     "reason": "本線。4番カルダモンロールが勝ち、8番ヴィトーリアヘーザが2着に来る組み合わせ（1着→2着の推定18.6%・オッズ換算）。"
     },
     {
      "firstNumber": 4,
      "firstName": "カルダモンロール",
      "secondNumber": 7,
      "secondName": "エンゲルリート",
-     "prob": 0.072118,
-     "reason": "押さえ。4番カルダモンロールが勝ち、7番エンゲルリートが2着に来る組み合わせ（1着→2着の推定12.1%・オッズ換算）。"
+     "prob": 0.095314,
+     "reason": "押さえ。4番カルダモンロールが勝ち、7番エンゲルリートが2着に来る組み合わせ（1着→2着の推定13.9%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "ヴィトーリアヘーザ",
+     "secondNumber": 4,
+     "secondName": "カルダモンロール",
+     "prob": 0.056772,
+     "reason": "押さえ。8番ヴィトーリアヘーザが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定12.4%・オッズ換算）。"
     },
     {
      "firstNumber": 7,
      "firstName": "エンゲルリート",
      "secondNumber": 4,
      "secondName": "カルダモンロール",
-     "prob": 0.04473,
+     "prob": 0.045285,
      "reason": "押さえ。7番エンゲルリートが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定7.8%・オッズ換算）。"
     }
    ]
@@ -218,7 +218,7 @@
      "marketProbability": 0.005072
     }
    ],
-   "oddsUpdatedAt": "13:49:01",
+   "oddsUpdatedAt": "13:52:13",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -267,101 +267,101 @@
      "name": "ワタシデイイデスカ",
      "winProbability": 0.2355,
      "winOdds": 5.3,
-     "marketProbability": 0.149311
+     "marketProbability": 0.149173
     },
     {
      "number": 12,
      "name": "マイネルボス",
      "winProbability": 0.174,
      "winOdds": 3.4,
-     "marketProbability": 0.232749
+     "marketProbability": 0.232535
     },
     {
      "number": 5,
      "name": "ハクシュ",
      "winProbability": 0.104,
-     "winOdds": 9.0,
-     "marketProbability": 0.087928
+     "winOdds": 8.9,
+     "marketProbability": 0.088834
     },
     {
      "number": 6,
      "name": "エスプリアキラサン",
      "winProbability": 0.0988,
      "winOdds": 14.5,
-     "marketProbability": 0.054576
+     "marketProbability": 0.054525
     },
     {
      "number": 10,
      "name": "クロウソング",
      "winProbability": 0.0834,
-     "winOdds": 42.8,
-     "marketProbability": 0.018489
+     "winOdds": 42.9,
+     "marketProbability": 0.018429
     },
     {
      "number": 9,
      "name": "ディオスパーダ",
      "winProbability": 0.0576,
      "winOdds": 23.9,
-     "marketProbability": 0.033111
+     "marketProbability": 0.03308
     },
     {
      "number": 3,
      "name": "ビルドラポール",
      "winProbability": 0.0504,
      "winOdds": 8.3,
-     "marketProbability": 0.095343
+     "marketProbability": 0.095255
     },
     {
      "number": 1,
      "name": "ミノリクン",
      "winProbability": 0.0491,
      "winOdds": 7.9,
-     "marketProbability": 0.100171
+     "marketProbability": 0.100078
     },
     {
      "number": 14,
      "name": "ガルバナム",
      "winProbability": 0.0372,
      "winOdds": 30.1,
-     "marketProbability": 0.026291
+     "marketProbability": 0.026266
     },
     {
      "number": 4,
      "name": "ルトネール",
      "winProbability": 0.0312,
      "winOdds": 10.8,
-     "marketProbability": 0.073273
+     "marketProbability": 0.073206
     },
     {
      "number": 13,
      "name": "キタサンシデン",
      "winProbability": 0.0286,
      "winOdds": 47.9,
-     "marketProbability": 0.016521
+     "marketProbability": 0.016506
     },
     {
      "number": 8,
      "name": "ヘニーズネフュー",
      "winProbability": 0.0242,
      "winOdds": 27.1,
-     "marketProbability": 0.029201
+     "marketProbability": 0.029174
     },
     {
      "number": 11,
      "name": "ベルノレイズ",
      "winProbability": 0.0199,
      "winOdds": 11.4,
-     "marketProbability": 0.069416
+     "marketProbability": 0.069353
     },
     {
      "number": 7,
      "name": "ウインキララ",
      "winProbability": 0.0061,
-     "winOdds": 58.1,
-     "marketProbability": 0.01362
+     "winOdds": 58.2,
+     "marketProbability": 0.013585
     }
    ],
-   "oddsUpdatedAt": "13:49:01",
+   "oddsUpdatedAt": "13:52:12",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -369,7 +369,7 @@
      "firstName": "マイネルボス",
      "secondNumber": 2,
      "secondName": "ワタシデイイデスカ",
-     "prob": 0.037522,
+     "prob": 0.037457,
      "reason": "本線。12番マイネルボスが勝ち、2番ワタシデイイデスカが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
     },
     {
@@ -377,7 +377,7 @@
      "firstName": "ワタシデイイデスカ",
      "secondNumber": 12,
      "secondName": "マイネルボス",
-     "prob": 0.03157,
+     "prob": 0.031517,
      "reason": "押さえ。2番ワタシデイイデスカが勝ち、12番マイネルボスが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
     },
     {
@@ -385,7 +385,7 @@
      "firstName": "マイネルボス",
      "secondNumber": 5,
      "secondName": "ハクシュ",
-     "prob": 0.025224,
+     "prob": 0.025392,
      "reason": "押さえ。12番マイネルボスが勝ち、5番ハクシュが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
     },
     {
@@ -393,7 +393,7 @@
      "firstName": "ワタシデイイデスカ",
      "secondNumber": 5,
      "secondName": "ハクシュ",
-     "prob": 0.015213,
+     "prob": 0.015315,
      "reason": "押さえ。2番ワタシデイイデスカが勝ち、5番ハクシュが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
     },
     {
@@ -401,7 +401,7 @@
      "firstName": "ハクシュ",
      "secondNumber": 12,
      "secondName": "マイネルボス",
-     "prob": 0.017712,
+     "prob": 0.017896,
      "reason": "押さえ。5番ハクシュが勝ち、12番マイネルボスが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
     },
     {
@@ -409,7 +409,7 @@
      "firstName": "ハクシュ",
      "secondNumber": 2,
      "secondName": "ワタシデイイデスカ",
-     "prob": 0.012696,
+     "prob": 0.012828,
      "reason": "押さえ。5番ハクシュが勝ち、2番ワタシデイイデスカが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
     }
    ]
@@ -420,7 +420,7 @@
    "points": 96,
    "amount": 4800,
    "unitYen": 50,
-   "hitProbability": 0.021609,
+   "hitProbability": 0.023302,
    "legs": [
     {
      "raceId": "nar-2026-12-15-川崎-10",
@@ -430,35 +430,35 @@
        "firstName": "カルダモンロール",
        "secondNumber": 8,
        "secondName": "ヴィトーリアヘーザ",
-       "prob": 0.163218,
-       "reason": "本線。4番カルダモンロールが勝ち、8番ヴィトーリアヘーザが2着に来る組み合わせ（1着→2着の推定16.3%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 8,
-       "firstName": "ヴィトーリアヘーザ",
-       "secondNumber": 4,
-       "secondName": "カルダモンロール",
-       "prob": 0.127125,
-       "reason": "押さえ。8番ヴィトーリアヘーザが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定12.7%・オッズ換算）。"
+       "prob": 0.186312,
+       "reason": "本線。4番カルダモンロールが勝ち、8番ヴィトーリアヘーザが2着に来る組み合わせ（1着→2着の推定18.6%・オッズ換算）。"
       },
       {
        "firstNumber": 4,
        "firstName": "カルダモンロール",
        "secondNumber": 7,
        "secondName": "エンゲルリート",
-       "prob": 0.120865,
-       "reason": "押さえ。4番カルダモンロールが勝ち、7番エンゲルリートが2着に来る組み合わせ（1着→2着の推定12.1%・オッズ換算）。"
+       "prob": 0.138768,
+       "reason": "押さえ。4番カルダモンロールが勝ち、7番エンゲルリートが2着に来る組み合わせ（1着→2着の推定13.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ヴィトーリアヘーザ",
+       "secondNumber": 4,
+       "secondName": "カルダモンロール",
+       "prob": 0.124156,
+       "reason": "押さえ。8番ヴィトーリアヘーザが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定12.4%・オッズ換算）。"
       },
       {
        "firstNumber": 7,
        "firstName": "エンゲルリート",
        "secondNumber": 4,
        "secondName": "カルダモンロール",
-       "prob": 0.07833,
+       "prob": 0.077763,
        "reason": "押さえ。7番エンゲルリートが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定7.8%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "13:49:01",
+     "oddsUpdatedAt": "13:52:12",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -497,7 +497,7 @@
        "reason": "押さえ。12番アランバローズが勝ち、1番ナイトオブファイアが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "13:49:01",
+     "oddsUpdatedAt": "13:52:13",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -508,7 +508,7 @@
        "firstName": "マイネルボス",
        "secondNumber": 2,
        "secondName": "ワタシデイイデスカ",
-       "prob": 0.039277,
+       "prob": 0.039229,
        "reason": "本線。12番マイネルボスが勝ち、2番ワタシデイイデスカが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
       },
       {
@@ -516,7 +516,7 @@
        "firstName": "ワタシデイイデスカ",
        "secondNumber": 12,
        "secondName": "マイネルボス",
-       "prob": 0.038932,
+       "prob": 0.038885,
        "reason": "押さえ。2番ワタシデイイデスカが勝ち、12番マイネルボスが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
       },
       {
@@ -524,7 +524,7 @@
        "firstName": "マイネルボス",
        "secondNumber": 5,
        "secondName": "ハクシュ",
-       "prob": 0.028361,
+       "prob": 0.028446,
        "reason": "押さえ。12番マイネルボスが勝ち、5番ハクシュが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
       },
       {
@@ -532,7 +532,7 @@
        "firstName": "ワタシデイイデスカ",
        "secondNumber": 5,
        "secondName": "ハクシュ",
-       "prob": 0.027648,
+       "prob": 0.02773,
        "reason": "押さえ。2番ワタシデイイデスカが勝ち、5番ハクシュが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
       },
       {
@@ -540,7 +540,7 @@
        "firstName": "ハクシュ",
        "secondNumber": 12,
        "secondName": "マイネルボス",
-       "prob": 0.023931,
+       "prob": 0.02405,
        "reason": "押さえ。5番ハクシュが勝ち、12番マイネルボスが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
       },
       {
@@ -548,11 +548,11 @@
        "firstName": "ハクシュ",
        "secondNumber": 2,
        "secondName": "ワタシデイイデスカ",
-       "prob": 0.023535,
+       "prob": 0.023653,
        "reason": "押さえ。5番ハクシュが勝ち、2番ワタシデイイデスカが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "13:49:01",
+     "oddsUpdatedAt": "13:52:12",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -562,33 +562,33 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.012525,
+   "hitProbability": 0.012609,
    "legs": [
     {
      "raceId": "nar-2026-12-15-川崎-10",
      "pairs": [
       {
-       "firstNumber": 8,
-       "firstName": "ヴィトーリアヘーザ",
-       "secondNumber": 4,
-       "secondName": "カルダモンロール",
-       "prob": 0.127125,
-       "reason": "押さえ。8番ヴィトーリアヘーザが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定12.7%・オッズ換算）。"
-      },
-      {
        "firstNumber": 4,
        "firstName": "カルダモンロール",
        "secondNumber": 7,
        "secondName": "エンゲルリート",
-       "prob": 0.120865,
-       "reason": "押さえ。4番カルダモンロールが勝ち、7番エンゲルリートが2着に来る組み合わせ（1着→2着の推定12.1%・オッズ換算）。"
+       "prob": 0.138768,
+       "reason": "押さえ。4番カルダモンロールが勝ち、7番エンゲルリートが2着に来る組み合わせ（1着→2着の推定13.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ヴィトーリアヘーザ",
+       "secondNumber": 4,
+       "secondName": "カルダモンロール",
+       "prob": 0.124156,
+       "reason": "押さえ。8番ヴィトーリアヘーザが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定12.4%・オッズ換算）。"
       },
       {
        "firstNumber": 7,
        "firstName": "エンゲルリート",
        "secondNumber": 4,
        "secondName": "カルダモンロール",
-       "prob": 0.07833,
+       "prob": 0.077763,
        "reason": "押さえ。7番エンゲルリートが勝ち、4番カルダモンロールが2着に来る組み合わせ（1着→2着の推定7.8%・オッズ換算）。"
       },
       {
@@ -596,11 +596,11 @@
        "firstName": "ヴィトーリアヘーザ",
        "secondNumber": 7,
        "secondName": "エンゲルリート",
-       "prob": 0.067761,
-       "reason": "1着→2着の推定6.8%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.055033,
+       "reason": "1着→2着の推定5.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "13:49:01",
+     "oddsUpdatedAt": "13:52:12",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -647,7 +647,7 @@
        "reason": "1着→2着の推定3.2%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "13:49:01",
+     "oddsUpdatedAt": "13:52:13",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -658,7 +658,7 @@
        "firstName": "ワタシデイイデスカ",
        "secondNumber": 12,
        "secondName": "マイネルボス",
-       "prob": 0.038932,
+       "prob": 0.038885,
        "reason": "押さえ。2番ワタシデイイデスカが勝ち、12番マイネルボスが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
       },
       {
@@ -666,7 +666,7 @@
        "firstName": "マイネルボス",
        "secondNumber": 5,
        "secondName": "ハクシュ",
-       "prob": 0.028361,
+       "prob": 0.028446,
        "reason": "押さえ。12番マイネルボスが勝ち、5番ハクシュが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
       },
       {
@@ -674,7 +674,7 @@
        "firstName": "ワタシデイイデスカ",
        "secondNumber": 5,
        "secondName": "ハクシュ",
-       "prob": 0.027648,
+       "prob": 0.02773,
        "reason": "押さえ。2番ワタシデイイデスカが勝ち、5番ハクシュが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
       },
       {
@@ -682,7 +682,7 @@
        "firstName": "ハクシュ",
        "secondNumber": 12,
        "secondName": "マイネルボス",
-       "prob": 0.023931,
+       "prob": 0.02405,
        "reason": "押さえ。5番ハクシュが勝ち、12番マイネルボスが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
       },
       {
@@ -690,11 +690,11 @@
        "firstName": "ハクシュ",
        "secondNumber": 2,
        "secondName": "ワタシデイイデスカ",
-       "prob": 0.023535,
+       "prob": 0.023653,
        "reason": "押さえ。5番ハクシュが勝ち、2番ワタシデイイデスカが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "13:49:01",
+     "oddsUpdatedAt": "13:52:12",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -704,7 +704,7 @@
    "points": 96,
    "amount": 4800,
    "unitYen": 50,
-   "hitProbability": 0.021609,
+   "hitProbability": 0.023302,
    "legs": [
     {
      "raceId": "nar-2026-12-15-川崎-10",
@@ -714,31 +714,31 @@
        "firstName": "カルダモンロール",
        "secondNumber": 8,
        "secondName": "ヴィトーリアヘーザ",
-       "prob": 0.163218,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着16.3%の組み合わせ。"
-      },
-      {
-       "firstNumber": 8,
-       "firstName": "ヴィトーリアヘーザ",
-       "secondNumber": 4,
-       "secondName": "カルダモンロール",
-       "prob": 0.127125,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着12.7%の組み合わせ。"
+       "prob": 0.186312,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着18.6%の組み合わせ。"
       },
       {
        "firstNumber": 4,
        "firstName": "カルダモンロール",
        "secondNumber": 7,
        "secondName": "エンゲルリート",
-       "prob": 0.120865,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着12.1%の組み合わせ。"
+       "prob": 0.138768,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着13.9%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ヴィトーリアヘーザ",
+       "secondNumber": 4,
+       "secondName": "カルダモンロール",
+       "prob": 0.124156,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着12.4%の組み合わせ。"
       },
       {
        "firstNumber": 7,
        "firstName": "エンゲルリート",
        "secondNumber": 4,
        "secondName": "カルダモンロール",
-       "prob": 0.07833,
+       "prob": 0.077763,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.8%の組み合わせ。"
       }
      ]
@@ -788,7 +788,7 @@
        "firstName": "マイネルボス",
        "secondNumber": 2,
        "secondName": "ワタシデイイデスカ",
-       "prob": 0.039277,
+       "prob": 0.039229,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.9%の組み合わせ。"
       },
       {
@@ -796,7 +796,7 @@
        "firstName": "ワタシデイイデスカ",
        "secondNumber": 12,
        "secondName": "マイネルボス",
-       "prob": 0.038932,
+       "prob": 0.038885,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.9%の組み合わせ。"
       },
       {
@@ -804,7 +804,7 @@
        "firstName": "マイネルボス",
        "secondNumber": 5,
        "secondName": "ハクシュ",
-       "prob": 0.028361,
+       "prob": 0.028446,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
       },
       {
@@ -812,7 +812,7 @@
        "firstName": "ワタシデイイデスカ",
        "secondNumber": 5,
        "secondName": "ハクシュ",
-       "prob": 0.027648,
+       "prob": 0.02773,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
       },
       {
@@ -820,7 +820,7 @@
        "firstName": "ハクシュ",
        "secondNumber": 12,
        "secondName": "マイネルボス",
-       "prob": 0.023931,
+       "prob": 0.02405,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.4%の組み合わせ。"
       },
       {
@@ -828,7 +828,7 @@
        "firstName": "ハクシュ",
        "secondNumber": 2,
        "secondName": "ワタシデイイデスカ",
-       "prob": 0.023535,
+       "prob": 0.023653,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.4%の組み合わせ。"
       }
      ]
