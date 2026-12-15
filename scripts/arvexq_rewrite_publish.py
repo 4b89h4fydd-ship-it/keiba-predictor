@@ -770,6 +770,21 @@ def _restore_pristine_sidecar(new: dict):
     own digest verifies. Anything else fails and the caller
     fails the write closed (retryable) rather than post a
     sidecar whose bytes cannot be verified.
+
+    Seal-absent shortcut (2026-12-15): when NO sealed snapshot
+    exists for the race, an incoming sidecar whose own digest
+    already verifies needs no restore — a surgical re-issue is
+    built on a deep copy of the stored detail, and for the
+    local-input lane that input IS the committed pack, whose
+    sidecar bytes are intact. Without the shortcut, every
+    surgical upgrade of a sidecar-carrying race failed in CI
+    with local-snapshot-not-found, because the seal store is
+    per-run and the race was sealed by an earlier run's
+    workspace (first hit by the original-plan upgrade's six
+    NAR races, 2026-12-15). When a seal DOES exist it stays
+    the authority: the adopt path below runs unchanged (its
+    identity chain and stored-digest checks decide), and a
+    mangled incoming sidecar with no seal still fails closed.
     """
     sidecar = new.get("masterAnalysis")
     if not isinstance(sidecar, dict):
@@ -785,6 +800,10 @@ def _restore_pristine_sidecar(new: dict):
     except Exception as exc:
         return False, f"local-snapshot-read: {type(exc).__name__}: {exc}"
     if not isinstance(local_stored, dict):
+        from arvexq.prediction.unified_product import (
+            master_sidecar_verified)
+        if master_sidecar_verified(sidecar):
+            return True, "sidecar-already-verified"
         return False, "local-snapshot-not-found"
     reason = _adopt_stored_sidecar(new, local_stored)
     if reason is not None:
