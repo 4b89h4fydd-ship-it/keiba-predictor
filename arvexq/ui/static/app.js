@@ -589,6 +589,19 @@
   /* One glanceable badge per signal horse: red 単 for win-only,
      blue 単・紐 for win-and-place.  Inline styles follow the
      next-race chip precedent, so styles.css stays untouched. */
+  /* The 注 explanation (owner, 2026-12-15): wherever the signal
+     frame appears, one short line says what the mark means —
+     注 is the mark for a horse the odds price too cheap; 単 is
+     win-oriented, 単・紐 is for both win and place (紐). */
+  var SIGNAL_NOTE_TEXT = '注は、オッズが安く付きすぎている馬に出る印です。「単」は単勝向き、「単・紐」は単勝と紐の両方向きです。';
+  function signalNote() {
+    var p = el('p', 'signal-note', SIGNAL_NOTE_TEXT);
+    p.style.fontSize = '12px';
+    p.style.color = '#555';
+    p.style.margin = '4px 0 8px';
+    p.style.lineHeight = '1.5';
+    return p;
+  }
   function signalBadge(entry, compact) {
     var both = entry && entry.role === 'winPlace';
     var label = both ? '単・紐' : '単';
@@ -1236,6 +1249,7 @@
         nav.appendChild(s);
       }
       app.appendChild(nav);
+      if (signalCount) app.appendChild(signalNote());
       app.appendChild(el('h2', 'section-title', '開催場一覧'));
       appendVenueSections(day);
       if (!day.races.length) renderMessage('本日のレース情報がありません');
@@ -1288,6 +1302,7 @@
       back.href = '#/';
       app.appendChild(back);
       app.appendChild(el('h2', 'race-title', '信号馬'));
+      app.appendChild(signalNote());
       var byId = {};
       (day.races || []).forEach(function (r) { byId[String(r.id || '')] = r; });
       var rows = [];
