@@ -4,7 +4,7 @@
  "odds": [
   {
    "horse_no": 1,
-   "win_odds": 7.1,
+   "win_odds": 7.3,
    "place_odds_min": 1,
    "place_odds_max": 2.2,
    "popularity": 3,
@@ -14,9 +14,9 @@
   },
   {
    "horse_no": 3,
-   "win_odds": 22.2,
-   "place_odds_min": 8.8,
-   "place_odds_max": 29,
+   "win_odds": 22.1,
+   "place_odds_min": 8.3,
+   "place_odds_max": 27.2,
    "popularity": 8,
    "scratched": false,
    "horse_status": "",
@@ -34,19 +34,19 @@
   },
   {
    "horse_no": 5,
-   "win_odds": 17.8,
-   "place_odds_min": 9.4,
-   "place_odds_max": 31.4,
-   "popularity": 6,
+   "win_odds": 18.2,
+   "place_odds_min": 9.2,
+   "place_odds_max": 30.4,
+   "popularity": 7,
    "scratched": false,
    "horse_status": "",
    "oddsSource": "NAR公式"
   },
   {
    "horse_no": 6,
-   "win_odds": 90.9,
-   "place_odds_min": 10.7,
-   "place_odds_max": 35.8,
+   "win_odds": 84.9,
+   "place_odds_min": 10.9,
+   "place_odds_max": 36,
    "popularity": 9,
    "scratched": false,
    "horse_status": "",
@@ -54,7 +54,7 @@
   },
   {
    "horse_no": 7,
-   "win_odds": 7.6,
+   "win_odds": 7.8,
    "place_odds_min": 1,
    "place_odds_max": 2.2,
    "popularity": 4,
@@ -64,7 +64,7 @@
   },
   {
    "horse_no": 8,
-   "win_odds": 5.7,
+   "win_odds": 5.6,
    "place_odds_min": 1.9,
    "place_odds_max": 5.4,
    "popularity": 2,
@@ -74,9 +74,9 @@
   },
   {
    "horse_no": 9,
-   "win_odds": 15.1,
+   "win_odds": 15.4,
    "place_odds_min": 4.9,
-   "place_odds_max": 15.6,
+   "place_odds_max": 15.7,
    "popularity": 5,
    "scratched": false,
    "horse_status": "",
@@ -85,8 +85,8 @@
   {
    "horse_no": 10,
    "win_odds": 17.8,
-   "place_odds_min": 2.4,
-   "place_odds_max": 7.1,
+   "place_odds_min": 2.3,
+   "place_odds_max": 6.8,
    "popularity": 6,
    "scratched": false,
    "horse_status": "",
@@ -94,8 +94,8 @@
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-15T05:40:16.446Z",
- "sourcePublishedAt": "2026-12-15T14:39:00+09:00",
+ "oddsUpdatedAt": "2026-12-15T05:43:29.081Z",
+ "sourcePublishedAt": "2026-12-15T14:43:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=21&k_raceDate=2026%2F12%2F15&k_raceNo=10"
 }
