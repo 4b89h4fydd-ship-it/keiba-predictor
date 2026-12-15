@@ -48,10 +48,16 @@ name: ARVEXQ Result Ingest
       # cross-checks / fills from the snapshot in the same run.
       - rewrite/data/nk_results/**
   workflow_run:
-    # Follow the two lanes that run all through racing hours; each
+    # Follow the lanes that run all through racing hours; each
     # completion queues one ingest attempt (the concurrency group
     # keeps at most one pending run, so bursts collapse).
-    workflows: ["ARVEXQ Realtime Sync", "arvexq-rewrite-publish"]
+    # 2026-12-15: on degraded-scheduler evenings Realtime Sync and
+    # rewrite-publish can both stall for hours together with this
+    # lane's own schedule (last ingest 19:20 JST, evening results
+    # unpublished for 3+ hours).  The collect and odds-history lanes
+    # demonstrably kept firing on the same evening, so follow their
+    # completions as additional attempts.
+    workflows: ["ARVEXQ Realtime Sync", "arvexq-rewrite-publish", "arvexq-netkeiba-collect", "arvexq-odds-history"]
     types: [completed]
     branches: [main]
   schedule:
