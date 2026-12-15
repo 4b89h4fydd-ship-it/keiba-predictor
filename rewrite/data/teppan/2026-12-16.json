@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-16",
+ "method": "teppan-benter-v1",
+ "generatedAt": "2026-12-16T02:07:31+09:00",
+ "trainedRaces": 23629,
+ "marketCoef": 1.0467,
+ "threshold": 0.2208,
+ "racesChecked": 47,
+ "minOdds": 1.0,
+ "record": {
+  "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
+  "horses": 1550,
+  "winRate": 0.561,
+  "winROI": 0.92,
+  "placeROI": 0.88
+ },
+ "picks": [
+  {
+   "raceId": "nar-2026-12-16-水沢-01",
+   "track": "水沢",
+   "raceNumber": 1,
+   "startTime": "10:30",
+   "course": "ダート1400m",
+   "horseNumber": 7,
+   "name": "カラーウィール",
+   "morningOdds": 2.4,
+   "score": 0.2331,
+   "reasons": [
+    "近走のスピードが上位",
+    "近走の最高スピードが上位",
+    "上がりの脚が使える"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-16-笠松-05",
+   "track": "笠松",
+   "raceNumber": 5,
+   "startTime": "13:00",
+   "course": "ダート1580m",
+   "horseNumber": 2,
+   "name": "スキピオ",
+   "morningOdds": 2.2,
+   "score": 0.3836,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "近走の着順が安定している",
+    "前走の着順が良い"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-16-川崎-11",
+   "track": "川崎",
+   "raceNumber": 11,
+   "startTime": "20:10",
+   "course": "ダート1600m",
+   "horseNumber": 5,
+   "name": "ウィンターブリーズ",
+   "morningOdds": 1.1,
+   "score": 0.2446,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "近走のスピードが上位",
+    "騎手の勝率が高い"
+   ]
+  }
+ ]
+}
