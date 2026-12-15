@@ -29,7 +29,7 @@ from rewrite.output.api_shape import MODEL_VERSION
 from scripts.arvexq_rewrite_publish import (
     _apply_original_plan_upgrade, _canonical_receipt,
     _original_plan_probabilities, _original_plan_upgrade_info,
-    _recommended_plan, build_publish_detail)
+    _recommended_plan, _restore_pristine_sidecar, build_publish_detail)
 
 JST = ZoneInfo("Asia/Tokyo")
 RACE_ID = "nar-2026-12-16-川崎-01"
@@ -249,6 +249,48 @@ class OriginalPlanApplyTests(TestCase):
         del detail["unifiedForecast"]
         self.assertIsNone(_apply_original_plan_upgrade(
             detail, info, NOW.isoformat(timespec="seconds")))
+
+
+def _sidecar(*, mangled=False):
+    from hashlib import sha256
+    import json as _json
+    sidecar = {"version": "master-18-factor-shadow-v1",
+               "status": "ok",
+               "capturedAt": "2026-12-16T09:05:00+09:00",
+               "runners": [{"horseNumber": 2, "score100": 55.5}],
+               "ticketStyles": []}
+    sidecar["contentSha256"] = sha256(_json.dumps(
+        sidecar, sort_keys=True, separators=(",", ":"),
+        ensure_ascii=False).encode("utf-8")).hexdigest()
+    if mangled:
+        sidecar["runners"] = [{"horseNumber": 2, "score100": 55.6}]
+    return sidecar
+
+
+class OriginalPlanSidecarRestoreTests(TestCase):
+    """The publish loop's pristine-sidecar restore must not strand
+    an original-plan re-issue whose sidecar is intact: the seal
+    store is per-run in CI, so consulting it for a sidecar whose
+    own digest already verifies failed every qualifying race
+    with local-snapshot-not-found (production, 2026-12-15)."""
+
+    def _upgraded_with_sidecar(self, sidecar):
+        _old, upgraded = OriginalPlanApplyTests()._upgrade()
+        new, _receipt = upgraded
+        new["masterAnalysis"] = sidecar
+        return new
+
+    def test_verified_sidecar_needs_no_snapshot(self):
+        new = self._upgraded_with_sidecar(_sidecar())
+        ok, reason = _restore_pristine_sidecar(new)
+        self.assertTrue(ok)
+        self.assertEqual(reason, "sidecar-already-verified")
+
+    def test_mangled_sidecar_still_fails_closed(self):
+        new = self._upgraded_with_sidecar(_sidecar(mangled=True))
+        ok, reason = _restore_pristine_sidecar(new)
+        self.assertFalse(ok)
+        self.assertEqual(reason, "local-snapshot-not-found")
 
 
 class OriginalPlanBuildGateTests(TestCase):
