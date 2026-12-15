@@ -24,9 +24,9 @@
   },
   {
    "horse_no": 3,
-   "win_odds": 79.1,
+   "win_odds": 79.2,
    "place_odds_min": 8.6,
-   "place_odds_max": 15.9,
+   "place_odds_max": 16,
    "popularity": 12,
    "scratched": false,
    "horse_status": "",
@@ -34,7 +34,7 @@
   },
   {
    "horse_no": 4,
-   "win_odds": 72.2,
+   "win_odds": 72.3,
    "place_odds_min": 12.7,
    "place_odds_max": 23.8,
    "popularity": 11,
@@ -54,7 +54,7 @@
   },
   {
    "horse_no": 6,
-   "win_odds": 15,
+   "win_odds": 15.1,
    "place_odds_min": 2.5,
    "place_odds_max": 4.4,
    "popularity": 7,
@@ -74,7 +74,7 @@
   },
   {
    "horse_no": 8,
-   "win_odds": 147,
+   "win_odds": 142.1,
    "place_odds_min": 14.5,
    "place_odds_max": 27.2,
    "popularity": 14,
@@ -94,7 +94,7 @@
   },
   {
    "horse_no": 10,
-   "win_odds": 95.7,
+   "win_odds": 95.8,
    "place_odds_min": 9.8,
    "place_odds_max": 18.4,
    "popularity": 13,
@@ -124,7 +124,7 @@
   },
   {
    "horse_no": 13,
-   "win_odds": 47.3,
+   "win_odds": 46.8,
    "place_odds_min": 3.7,
    "place_odds_max": 6.6,
    "popularity": 9,
@@ -134,7 +134,7 @@
   },
   {
    "horse_no": 14,
-   "win_odds": 53.4,
+   "win_odds": 53.5,
    "place_odds_min": 5.1,
    "place_odds_max": 9.3,
    "popularity": 10,
@@ -144,8 +144,8 @@
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-15T05:49:55.060Z",
- "sourcePublishedAt": "2026-12-15T14:49:00+09:00",
+ "oddsUpdatedAt": "2026-12-15T05:51:30.494Z",
+ "sourcePublishedAt": "2026-12-15T14:51:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=21&k_raceDate=2026%2F12%2F15&k_raceNo=11"
 }
