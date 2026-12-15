@@ -1,15 +1,7 @@
 {
  "date": "2026-12-15",
- "updatedAt": "2026-12-15T16:15:48+09:00",
+ "updatedAt": "2026-12-15T16:34:02+09:00",
  "races": {
-  "nar-2026-12-15-川崎-04": [
-   {
-    "number": 12,
-    "name": "エコロルキナ",
-    "winOdds": 10.7,
-    "role": "win"
-   }
-  ],
   "nar-2026-12-15-笠松-01": [
    {
     "number": 7,
@@ -38,7 +30,7 @@
    {
     "number": 8,
     "name": "プレストバローズ",
-    "winOdds": 10.9,
+    "winOdds": 12,
     "role": "winPlace"
    }
   ],
@@ -46,7 +38,15 @@
    {
     "number": 2,
     "name": "ユイノコキュウ",
-    "winOdds": 13.4,
+    "winOdds": 13.2,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-15-金沢-10": [
+   {
+    "number": 8,
+    "name": "ジェッディンデデン",
+    "winOdds": 17.6,
     "role": "winPlace"
    }
   ]
