@@ -10,6 +10,12 @@ and stopped when its tokens ran out).  It is now "ネット競馬のデータ
   * marks (◎○▲△☆) = which horse is strongest, from the netkeiba
     materials ONLY.  Odds are never an input to the marks
     ("オッズは買い目のとこに入れる" — the owner, 2026-12-08).
+    Revision (owner, 2026-12-15): the probability the marks are
+    dealt from is now the average of this model's probability and
+    the market's (normalised inverse win odds from the pack);
+    netkeiba's index stays out of the marks and feeds only the
+    期待値馬 (注) side.  Races whose pack odds do not cover every
+    runner keep the model probability alone (marketBlend=false).
   * the bet decision keeps using odds downstream, as before:
     arvexq_original_scope.evaluate_seisen compares this view with
     the market (A: the standout is priced above its fair price,
@@ -39,7 +45,8 @@ the scenario's pace points also enter the score (x0.25, owner
 Output: rewrite/data/original_researched/<date>.json in the same
 block shape the attach step (arvexq_researched_original) reads,
 with generation="netkeiba-model" and method
-"netkeiba-all-model-v1" on its face, oddsUsed=false.
+"netkeiba-all-model-v1" on its face; oddsUsed=true and
+marketBlend=true on races where the market average was applied.
 
     python scripts/arvexq_netkeiba_original.py --date 2026-12-09
     python scripts/arvexq_netkeiba_original.py --eval --last 7
@@ -191,6 +198,24 @@ def pack_odds(rid: str) -> dict:
         if isinstance(h, dict) and _num(h.get("winOdds")) and h.get("horseNumber"):
             out[int(h["horseNumber"])] = float(h["winOdds"])
     return out
+
+
+def market_probability(detail: dict, field: list[int]):
+    """The market probability vector aligned with `field`
+    (normalised inverse win odds from the pack detail), or None
+    when any runner lacks odds — the caller then keeps the
+    model's probability alone."""
+    odds = {}
+    for h in (detail or {}).get("horses") or []:
+        if isinstance(h, dict) and h.get("horseNumber") \
+                and not h.get("scratched"):
+            v = _num(h.get("winOdds"))
+            if v and v > 0:
+                odds[int(h["horseNumber"])] = float(v)
+    if any(n not in odds for n in field):
+        return None
+    inv = np.array([1.0 / odds[n] for n in field], dtype=float)
+    return inv / inv.sum()
 
 
 # ---------------------------------------------------------- features
@@ -1204,6 +1229,19 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                      / fitted["T"])
         p = p * adj
         p = p / p.sum()
+    # --- market average (owner 2026-12-15): the probability the
+    # marks are dealt from is the average of the model's
+    # probability (above) and the market's.  Re-measured on the
+    # production probabilities of 2026-12-07..14 (341 settled
+    # races, pack final odds): the blend's #1 top-3 rate 0.689
+    # vs the market alone 0.689 and the model alone 0.648
+    # (地方 0.730 vs 0.726; 中央 top-3 0.522 vs 0.537 with the
+    # win rate up 0.239 -> 0.299).  The app's printed win rate
+    # shows this same blended probability as-is.
+    mkt_p = market_probability(detail, field)
+    market_blended = mkt_p is not None
+    if market_blended:
+        p = 0.5 * p + 0.5 * mkt_p
     order = sorted(range(len(field)), key=lambda i: (-p[i], field[i]))
     rank = {field[i]: r + 1 for r, i in enumerate(order)}
     # 印の数をレースに合わせる (owner 2026-12-12 "各レースに合った印を" ->
@@ -1250,9 +1288,13 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         "label": "オリジナル",
         "method": METHOD,
         "generation": "model",
-        "oddsUsed": False,
+        "oddsUsed": market_blended,
+        "marketBlend": market_blended,
         "probabilityMethod": (f"logistic regression over within-race percentiles of the "
-                              f"race materials, softmax T={fitted['T']:.2f}; no odds"
+                              f"race materials, softmax T={fitted['T']:.2f}"
+                              + ("; averaged with the market probability "
+                                 "(normalised inverse win odds)"
+                                 if market_blended else "; no odds")
                               + (f"; blended with the own-data model (official results, "
                                  f"LightGBM) A={BLEND_A} B={BLEND_B}" if blended else "")
                               + (f"; pace position points x{w_pace:g} in the score"
