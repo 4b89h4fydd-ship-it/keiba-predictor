@@ -49,7 +49,16 @@
    Picking a race in the list opens the normal racecard above
    via #/r/<raceId>.
    A missing data file simply means the product is not on sale
-   that day. */
+   that day.
+   The 信号馬 frame (2026-12-15, owner decision) is fed by
+   api-static/signals/<date>.json (scripts/arvexq_signals_build.py):
+   horses from two validated signals in the 10-20x win band, shown
+   under one name with a role badge — red 単 (win only) or blue
+   単・紐 (win and place).  The home chip and frame render only
+   on days that have signal horses.  On the venue race list, a
+   signal horse that is already inside the race's 買い目 is not
+   listed again: its number in the plan is drawn as the badge
+   itself.  Signals never appear in the note / X posts. */
 (function () {
   'use strict';
 
@@ -147,6 +156,9 @@
   }
   function staticScopeUrl(date) {
     return arvexqBasePath() + 'api-static/original-scope/' + encodeURIComponent(String(date || '')) + '.json';
+  }
+  function staticSignalsUrl(date) {
+    return arvexqBasePath() + 'api-static/signals/' + encodeURIComponent(String(date || '')) + '.json';
   }
 
   function todayJst() {
@@ -490,6 +502,7 @@
   var dayCache = null; // {date, races}
   var scopeCache = null; // {date, body}
   var tripleCache = null; // {date, body|null}
+  var signalsCache = null; // {date, body|null}
   var raceCache = {};  // id -> detail
 
   function loadDay() {
@@ -535,6 +548,62 @@
       tripleCache = { date: date, body: null };
       return null;
     });
+  }
+
+  /* The day's 信号馬 file (api-static/signals/<date>.json, built
+     by scripts/arvexq_signals_build.py from two validated signals:
+     a lone front-runner, and front-running types on a day whose
+     early races swung sharply front-favouring).  Only horses in
+     the validated 10-20x win band are listed, each with a role:
+     "win" (単勝向き) or "winPlace" (単勝・紐向き).  A missing
+     file simply means no signal horses today.  The card-based
+     entries are there from the morning; the bias-shift entries
+     join once the venue's early races are settled. */
+  function loadSignals() {
+    var date = todayJst();
+    if (signalsCache && signalsCache.date === date) return Promise.resolve(signalsCache.body);
+    return fetchJson(staticSignalsUrl(date)).then(function (body) {
+      var ok = body && typeof body === 'object' && body.races ? body : null;
+      signalsCache = { date: date, body: ok };
+      return ok;
+    }).catch(function () {
+      signalsCache = { date: date, body: null };
+      return null;
+    });
+  }
+  function signalEntries(signals, id) {
+    var rows = signals && signals.races && signals.races[String(id || '')];
+    return Array.isArray(rows) ? rows : [];
+  }
+  /* Append the race's signal badges (full form) to a list row.
+     Used on rows that carry no 買い目 of their own; the venue
+     race list instead goes through fillAimChip, which keeps a
+     signal horse inside the plan from being shown twice. */
+  function fillSignalBadges(container, id) {
+    loadSignals().then(function (signals) {
+      signalEntries(signals, id).forEach(function (e) {
+        container.appendChild(signalBadge(e));
+      });
+    }).catch(function () { /* no signals file: nothing to add */ });
+  }
+  /* One glanceable badge per signal horse: red 単 for win-only,
+     blue 単・紐 for win-and-place.  Inline styles follow the
+     next-race chip precedent, so styles.css stays untouched. */
+  function signalBadge(entry, compact) {
+    var both = entry && entry.role === 'winPlace';
+    var label = both ? '単・紐' : '単';
+    var b = el('span', null, compact ? String(entry.number) + ' ' + label
+      : '信号 ' + String(entry.number) + '番 ' + label);
+    b.style.display = 'inline-block';
+    b.style.background = both ? '#1565c0' : '#c62828';
+    b.style.color = '#ffffff';
+    b.style.fontWeight = '700';
+    b.style.fontSize = '11px';
+    b.style.borderRadius = '10px';
+    b.style.padding = '1px 8px';
+    b.style.marginLeft = compact ? '2px' : '6px';
+    if (compact) b.style.marginRight = '2px';
+    return b;
   }
 
   function renderMessage(text) {
@@ -1127,8 +1196,8 @@
   }
   function renderVenues() {
     var win5 = fetchJson(staticWin5Url(todayJst())).catch(function () { return null; });
-    Promise.all([loadDay(), loadScope(), loadTriple(), win5]).then(function (pair) {
-      var day = pair[0], scope = pair[1], triple = pair[2], w5 = pair[3];
+    Promise.all([loadDay(), loadScope(), loadTriple(), win5, loadSignals()]).then(function (pair) {
+      var day = pair[0], scope = pair[1], triple = pair[2], w5 = pair[3], signals = pair[4];
       var tripleOnSale = !!(triple && triple.venue
         && Array.isArray(triple.races) && triple.races.length === 3);
       var win5Day = !!(w5 && Array.isArray(w5.races) && w5.races.length);
@@ -1151,6 +1220,20 @@
         var t = el('a', 'home-chip home-chip-triple', 'トリプル馬単');
         t.href = '#/triple';
         nav.appendChild(t);
+      }
+      /* 信号馬 frame: only on days that actually have signal
+         horses (owner, 2026-12-15); the count is horses, and the
+         list itself shows each horse's role badge. */
+      var signalCount = 0;
+      if (signals && signals.races) {
+        Object.keys(signals.races).forEach(function (k) {
+          signalCount += (signals.races[k] || []).length;
+        });
+      }
+      if (signalCount) {
+        var s = el('a', 'home-chip home-chip-signal', '信号馬（' + signalCount + '）');
+        s.href = '#/signals';
+        nav.appendChild(s);
       }
       app.appendChild(nav);
       app.appendChild(el('h2', 'section-title', '開催場一覧'));
@@ -1184,12 +1267,63 @@
         a.appendChild(el('span', 'pick-main',
           String(r.track || '') + ' ' + String(r.raceNumber) + 'R ' + String(r.title || '')));
         a.appendChild(el('span', 'pick-sub', String(r.startTime || '')));
+        fillSignalBadges(a, r.id);
         var li = el('li');
         li.appendChild(a);
         list.appendChild(li);
       });
       app.appendChild(list);
     }).catch(function () { renderMessage('本日のレース情報がありません'); });
+  }
+
+  /* The day's 信号馬 list (#/signals): every signal horse, by
+     post time, with its role badge and current win odds.  Reached
+     from the home chip, which renders only when the day has
+     signal horses at all. */
+  function renderSignalList() {
+    Promise.all([loadDay(), loadSignals()]).then(function (pair) {
+      var day = pair[0], signals = pair[1];
+      app.textContent = '';
+      var back = el('a', 'back', '← ホーム');
+      back.href = '#/';
+      app.appendChild(back);
+      app.appendChild(el('h2', 'race-title', '信号馬'));
+      var byId = {};
+      (day.races || []).forEach(function (r) { byId[String(r.id || '')] = r; });
+      var rows = [];
+      if (signals && signals.races) {
+        Object.keys(signals.races).forEach(function (id) {
+          (signals.races[id] || []).forEach(function (e) {
+            rows.push({ race: byId[id] || { id: id }, entry: e });
+          });
+        });
+      }
+      rows.sort(function (x, y) {
+        return String(x.race.startTime || '').localeCompare(String(y.race.startTime || ''));
+      });
+      if (!rows.length) {
+        app.appendChild(el('p', 'jushoshiki-none', '本日該当なし'));
+        return;
+      }
+      var list = el('ul', 'pick-list');
+      rows.forEach(function (row) {
+        var r = row.race, e = row.entry;
+        var a = el('a');
+        a.href = '#/r/' + encodeURIComponent(String(r.id || ''));
+        a.appendChild(el('span', 'pick-main',
+          String(r.track || '') + ' ' + String(r.raceNumber) + 'R ' + String(r.title || '')));
+        var sub = el('span', 'pick-sub', String(r.startTime || ''));
+        a.appendChild(sub);
+        a.appendChild(signalBadge(e));
+        a.appendChild(el('span', 'pick-main',
+          ' ' + String(e.number) + '番 ' + String(e.name || '') +
+          (e.winOdds ? '（単勝' + String(e.winOdds) + '倍）' : '')));
+        var li = el('li');
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      app.appendChild(list);
+    }).catch(function () { renderMessage('レース情報がありません'); });
   }
 
   /* Every venue of the day, grouped by circuit (中央 first). */
@@ -1390,14 +1524,59 @@
   function fillAimChip(chip, id) {
     loadRaceWithLiveOdds(id).then(function (detail) {
       var nums = aimNumbers(detail);
-      if (!nums) { chip.remove(); return; }
+      if (!nums) { chip.remove(); return null; }
       var plan = betPlan(detail) || { win: [], place: [], wide: [] };
-      var parts = [];
-      if (plan.win.length) parts.push('単' + plan.win.map(function (b) { return b.n; }).join('・'));
-      if (plan.place.length) parts.push('複' + plan.place.map(function (b) { return b.n; }).join('・'));
-      if (plan.wide.length) parts.push('ワ' + plan.wide.map(function (b) { return b.key; }).join('・'));
-      chip.textContent = parts.length ? '買い ' + parts.join(' ') : '見送り';
-      chip.className = 'aim-list-chip' + (parts.length ? '' : ' none');
+      return loadSignals().then(function (signals) {
+        var entries = signalEntries(signals, id);
+        var byNumber = {};
+        entries.forEach(function (e) { byNumber[Number(e.number)] = e; });
+        /* 信号馬 already inside this race's 買い目 are not listed
+           again: their number inside the plan is drawn as the
+           signal badge itself, so the role reads at the place the
+           horse already appears (owner, 2026-12-15: no double
+           display).  Signal horses outside the plan get their
+           badge beside the chip, like the 売れてる / 消し chips. */
+        var inPlan = {};
+        function numNode(n) {
+          var e = byNumber[Number(n)];
+          if (!e) return document.createTextNode(String(n));
+          inPlan[Number(n)] = true;
+          return signalBadge({ number: n, role: e.role }, true);
+        }
+        function joinNodes(nodes, sep) {
+          var frag = document.createDocumentFragment();
+          nodes.forEach(function (nd, i) {
+            if (i) frag.appendChild(document.createTextNode(sep));
+            frag.appendChild(nd);
+          });
+          return frag;
+        }
+        var groups = [];
+        if (plan.win.length) groups.push(['単', plan.win.map(function (b) { return numNode(b.n); })]);
+        if (plan.place.length) groups.push(['複', plan.place.map(function (b) { return numNode(b.n); })]);
+        if (plan.wide.length) groups.push(['ワ', plan.wide.map(function (b) {
+          return joinNodes(String(b.key).split('-').map(numNode), '-');
+        })]);
+        chip.textContent = '';
+        if (!groups.length) {
+          chip.textContent = '見送り';
+        } else {
+          chip.appendChild(document.createTextNode('買い '));
+          groups.forEach(function (g, gi) {
+            if (gi) chip.appendChild(document.createTextNode(' '));
+            chip.appendChild(document.createTextNode(g[0]));
+            chip.appendChild(joinNodes(g[1], '・'));
+          });
+        }
+        chip.className = 'aim-list-chip' + (groups.length ? '' : ' none');
+        entries.forEach(function (e) {
+          if (inPlan[Number(e.number)] || !chip.parentNode) return;
+          chip.parentNode.appendChild(signalBadge(e));
+        });
+        return detail;
+      });
+    }).then(function (detail) {
+      if (!detail) return;
       var sk = detail.steam ? Object.keys(detail.steam).map(Number).sort(function (a, b) { return a - b; }) : [];
       if (sk.length) {
         var sc = el('span', 'aim-list-chip steam', '売れてる ' + sk.join('・') + '番');
@@ -3103,6 +3282,7 @@
     else if (seg[0] === 'b' && seg.length >= 2) renderRaceBets(seg.slice(1).join('/'));
     else if (seg[0] === 't' && seg.length >= 2) renderTenkai(seg.slice(1).join('/'));
     else if (seg[0] === 'd' && seg.length >= 2) renderDiagnosis(seg.slice(1).join('/'));
+    else if (seg[0] === 'signals') renderSignalList();
     else if (seg[0] === 'p' && seg.length >= 2) renderPickList(seg[1]);
     else if (seg[0] === 'r' && seg.length >= 2) renderRace(seg.slice(1).join('/'));
     else renderVenues();
@@ -3117,6 +3297,7 @@
       dayCache = null;
       scopeCache = null;
       tripleCache = null;
+      signalsCache = null;
       raceCache = {};
       checkForUpdate();
       btn.textContent = '更新中…';
