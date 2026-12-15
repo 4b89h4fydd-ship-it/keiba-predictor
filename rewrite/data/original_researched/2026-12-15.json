@@ -3635,7 +3635,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -4203,7 +4203,7 @@
    },
    "researchedAt": "2026-12-15T15:39:54+09:00",
    "marketBlend": true,
-   "biasRefreshedAt": "2026-12-15T16:38:14+09:00"
+   "biasRefreshedAt": "2026-12-15T18:35:01+09:00"
   },
   "nar-2026-12-15-川崎-10": {
    "version": "original-v2",
@@ -4231,7 +4231,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -4597,7 +4597,7 @@
    },
    "researchedAt": "2026-12-15T15:39:54+09:00",
    "marketBlend": true,
-   "biasRefreshedAt": "2026-12-15T16:38:14+09:00"
+   "biasRefreshedAt": "2026-12-15T18:35:01+09:00"
   },
   "nar-2026-12-15-川崎-11": {
    "version": "original-v2",
@@ -4628,7 +4628,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -5166,7 +5166,7 @@
    },
    "researchedAt": "2026-12-15T15:39:54+09:00",
    "marketBlend": true,
-   "biasRefreshedAt": "2026-12-15T16:38:14+09:00"
+   "biasRefreshedAt": "2026-12-15T18:35:01+09:00"
   },
   "nar-2026-12-15-川崎-12": {
    "version": "original-v2",
@@ -5194,7 +5194,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -5697,7 +5697,7 @@
    },
    "researchedAt": "2026-12-15T15:39:54+09:00",
    "marketBlend": true,
-   "biasRefreshedAt": "2026-12-15T16:38:14+09:00"
+   "biasRefreshedAt": "2026-12-15T18:35:01+09:00"
   },
   "nar-2026-12-15-水沢-01": {
    "version": "original-v2",
@@ -18077,9 +18077,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 4
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 8
    },
    "horses": [
     {
@@ -18492,7 +18492,7 @@
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
    "researchedAt": "2026-12-15T15:39:54+09:00",
-   "biasRefreshedAt": "2026-12-15T16:38:14+09:00",
+   "biasRefreshedAt": "2026-12-15T18:35:01+09:00",
    "marketBlend": true
   },
   "nar-2026-12-15-金沢-10": {
@@ -18518,9 +18518,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 4
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 8
    },
    "horses": [
     {
@@ -18981,7 +18981,7 @@
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
    "researchedAt": "2026-12-15T15:39:54+09:00",
-   "biasRefreshedAt": "2026-12-15T16:38:14+09:00",
+   "biasRefreshedAt": "2026-12-15T18:35:01+09:00",
    "marketBlend": true
   },
   "nar-2026-12-15-金沢-11": {
@@ -19006,9 +19006,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 4
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 8
    },
    "horses": [
     {
@@ -19466,7 +19466,7 @@
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
    "researchedAt": "2026-12-15T15:39:54+09:00",
-   "biasRefreshedAt": "2026-12-15T16:38:14+09:00",
+   "biasRefreshedAt": "2026-12-15T18:35:01+09:00",
    "marketBlend": true
   },
   "nar-2026-12-15-金沢-12": {
@@ -19492,9 +19492,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 4
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 8
    },
    "horses": [
     {
@@ -19907,7 +19907,7 @@
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
    "researchedAt": "2026-12-15T15:39:54+09:00",
-   "biasRefreshedAt": "2026-12-15T16:38:14+09:00",
+   "biasRefreshedAt": "2026-12-15T18:35:01+09:00",
    "marketBlend": true
   }
  },
