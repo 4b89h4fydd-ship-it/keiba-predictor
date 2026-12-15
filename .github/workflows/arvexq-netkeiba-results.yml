@@ -31,6 +31,15 @@ on:
         required: false
         default: "jra,nar"
         type: string
+  workflow_run:
+    # 2026-12-15 冗長化：GitHub の schedule が落ちる夜はこのレーンの
+    # 定時実行も数時間発火しない（2026-12-15 は 09:37 JST が最後）。
+    # 同じ夜でも発火し続けた収集レーンの完了に連動させ、スナップ
+    # ショットの鮮度を保つ。コミット（rewrite/data/nk_results/**）
+    # が Result Ingest の push トリガーにもなる。
+    workflows: ["arvexq-netkeiba-collect"]
+    types: [completed]
+    branches: [main]
   # 定時実行（2026-11-30 有効化）：結果は夕方から夜に確定して
   # いくため、30分間隔で当日分を回す（JST 15:00-23:45 =
   # UTC 06:00-14:45）。
