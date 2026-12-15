@@ -1,0 +1,709 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "triple-umantan",
+ "date": "2026-12-16",
+ "venue": "川崎",
+ "races": [
+  {
+   "raceId": "nar-2026-12-16-川崎-10",
+   "track": "川崎",
+   "raceNumber": 10,
+   "title": "チャーチルダウンズ特別Ｂ３一 二",
+   "startTime": "19:30",
+   "candidates": [
+    {
+     "number": 6,
+     "name": "ジーベンファルベン",
+     "winProbability": 0.4819,
+     "winOdds": 2.2,
+     "marketProbability": 0.363357
+    },
+    {
+     "number": 7,
+     "name": "ファイヤーウィップ",
+     "winProbability": 0.1905,
+     "winOdds": 4.9,
+     "marketProbability": 0.16314
+    },
+    {
+     "number": 9,
+     "name": "サヨノマックスラブ",
+     "winProbability": 0.1819,
+     "winOdds": 3.2,
+     "marketProbability": 0.249808
+    },
+    {
+     "number": 2,
+     "name": "ルパピヨンブラン",
+     "winProbability": 0.049,
+     "winOdds": 8.4,
+     "marketProbability": 0.095165
+    },
+    {
+     "number": 10,
+     "name": "ライヴドライバー",
+     "winProbability": 0.0455,
+     "winOdds": 10.5,
+     "marketProbability": 0.076132
+    },
+    {
+     "number": 3,
+     "name": "マインドブロン",
+     "winProbability": 0.0148,
+     "winOdds": 66.7,
+     "marketProbability": 0.011985
+    },
+    {
+     "number": 4,
+     "name": "トウマ",
+     "winProbability": 0.0148,
+     "winOdds": 29.9,
+     "marketProbability": 0.026735
+    },
+    {
+     "number": 1,
+     "name": "パーフェクト",
+     "winProbability": 0.0126
+    },
+    {
+     "number": 8,
+     "name": "ノッテストラータ",
+     "winProbability": 0.0062,
+     "winOdds": 89.8,
+     "marketProbability": 0.008902
+    },
+    {
+     "number": 5,
+     "name": "シナジーエフェクト",
+     "winProbability": 0.0029,
+     "winOdds": 167.4,
+     "marketProbability": 0.004775
+    }
+   ],
+   "oddsUpdatedAt": "00:22:45",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 6,
+     "firstName": "ジーベンファルベン",
+     "secondNumber": 7,
+     "secondName": "ファイヤーウィップ",
+     "prob": 0.149962,
+     "reason": "本線。6番ジーベンファルベンが勝ち、7番ファイヤーウィップが2着に来る組み合わせ（1着→2着の推定15.0%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 6,
+     "firstName": "ジーベンファルベン",
+     "secondNumber": 9,
+     "secondName": "サヨノマックスラブ",
+     "prob": 0.144855,
+     "reason": "押さえ。6番ジーベンファルベンが勝ち、9番サヨノマックスラブが2着に来る組み合わせ（1着→2着の推定14.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "ファイヤーウィップ",
+     "secondNumber": 6,
+     "secondName": "ジーベンファルベン",
+     "prob": 0.090563,
+     "reason": "押さえ。7番ファイヤーウィップが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 9,
+     "firstName": "サヨノマックスラブ",
+     "secondNumber": 6,
+     "secondName": "ジーベンファルベン",
+     "prob": 0.085782,
+     "reason": "押さえ。9番サヨノマックスラブが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定8.6%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-16-川崎-11",
+   "track": "川崎",
+   "raceNumber": 11,
+   "title": "第７７回 全日本２歳優駿【国際交流】JpnＩオープン",
+   "startTime": "20:10",
+   "candidates": [
+    {
+     "number": 5,
+     "name": "ウィンターブリーズ",
+     "winProbability": 0.7068,
+     "winOdds": 1.1,
+     "marketProbability": 0.706817
+    },
+    {
+     "number": 11,
+     "name": "マルカルーカス",
+     "winProbability": 0.081,
+     "winOdds": 9.6,
+     "marketProbability": 0.080989
+    },
+    {
+     "number": 2,
+     "name": "ホットロッドハート",
+     "winProbability": 0.0598,
+     "winOdds": 13.0,
+     "marketProbability": 0.059808
+    },
+    {
+     "number": 10,
+     "name": "エランヴィータ",
+     "winProbability": 0.0572,
+     "winOdds": 13.6,
+     "marketProbability": 0.057169
+    },
+    {
+     "number": 13,
+     "name": "ルースアグレッシブ",
+     "winProbability": 0.0353,
+     "winOdds": 22.0,
+     "marketProbability": 0.035341
+    },
+    {
+     "number": 3,
+     "name": "ドラゴンジョルノ",
+     "winProbability": 0.0285,
+     "winOdds": 27.3,
+     "marketProbability": 0.02848
+    },
+    {
+     "number": 7,
+     "name": "エイシンフロイデ",
+     "winProbability": 0.0069,
+     "winOdds": 112.3,
+     "marketProbability": 0.006923
+    },
+    {
+     "number": 4,
+     "name": "アペリティーヴォ",
+     "winProbability": 0.0054,
+     "winOdds": 143.4,
+     "marketProbability": 0.005422
+    },
+    {
+     "number": 1,
+     "name": "タルマエドン",
+     "winProbability": 0.0044,
+     "winOdds": 175.7,
+     "marketProbability": 0.004425
+    },
+    {
+     "number": 6,
+     "name": "ニュースタンダード",
+     "winProbability": 0.0039,
+     "winOdds": 198.1,
+     "marketProbability": 0.003925
+    },
+    {
+     "number": 8,
+     "name": "ナイトムーブ",
+     "winProbability": 0.0029,
+     "winOdds": 265.8,
+     "marketProbability": 0.002925
+    },
+    {
+     "number": 14,
+     "name": "アンサラー",
+     "winProbability": 0.0029,
+     "winOdds": 265.8,
+     "marketProbability": 0.002925
+    },
+    {
+     "number": 9,
+     "name": "プライベートセクタ",
+     "winProbability": 0.0026,
+     "winOdds": 302.7,
+     "marketProbability": 0.002569
+    },
+    {
+     "number": 12,
+     "name": "ソルデイスター",
+     "winProbability": 0.0023,
+     "winOdds": 340.6,
+     "marketProbability": 0.002283
+    }
+   ],
+   "oddsUpdatedAt": "00:04:30",
+   "oddsSource": "NAR公式",
+   "selected": [
+    {
+     "firstNumber": 5,
+     "firstName": "ウィンターブリーズ",
+     "secondNumber": 11,
+     "secondName": "マルカルーカス",
+     "prob": 0.161524,
+     "reason": "本線。5番ウィンターブリーズが勝ち、11番マルカルーカスが2着に来る組み合わせ（1着→2着の推定16.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 5,
+     "firstName": "ウィンターブリーズ",
+     "secondNumber": 2,
+     "secondName": "ホットロッドハート",
+     "prob": 0.128673,
+     "reason": "押さえ。5番ウィンターブリーズが勝ち、2番ホットロッドハートが2着に来る組み合わせ（1着→2着の推定12.9%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 5,
+     "firstName": "ウィンターブリーズ",
+     "secondNumber": 10,
+     "secondName": "エランヴィータ",
+     "prob": 0.124391,
+     "reason": "押さえ。5番ウィンターブリーズが勝ち、10番エランヴィータが2着に来る組み合わせ（1着→2着の推定12.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 5,
+     "firstName": "ウィンターブリーズ",
+     "secondNumber": 13,
+     "secondName": "ルースアグレッシブ",
+     "prob": 0.086721,
+     "reason": "押さえ。5番ウィンターブリーズが勝ち、13番ルースアグレッシブが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-16-川崎-12",
+   "track": "川崎",
+   "raceNumber": 12,
+   "title": "２０２６ 川崎ジョッキーズカップ ファイナルＣ１選定馬",
+   "startTime": "20:50",
+   "candidates": [
+    {
+     "number": 2,
+     "name": "ジーカンピオーネ",
+     "winProbability": 0.1818,
+     "winOdds": 4.4,
+     "marketProbability": 0.181782
+    },
+    {
+     "number": 1,
+     "name": "シエルラビクトア",
+     "winProbability": 0.1454,
+     "winOdds": 5.5,
+     "marketProbability": 0.145426
+    },
+    {
+     "number": 4,
+     "name": "アウェイクサード",
+     "winProbability": 0.129,
+     "winOdds": 6.2,
+     "marketProbability": 0.129007
+    },
+    {
+     "number": 5,
+     "name": "キクノルタ",
+     "winProbability": 0.1111,
+     "winOdds": 7.2,
+     "marketProbability": 0.111089
+    },
+    {
+     "number": 9,
+     "name": "テルケンレンタワー",
+     "winProbability": 0.086,
+     "winOdds": 9.3,
+     "marketProbability": 0.086005
+    },
+    {
+     "number": 12,
+     "name": "オニノタマゴ",
+     "winProbability": 0.0784,
+     "winOdds": 10.2,
+     "marketProbability": 0.078416
+    },
+    {
+     "number": 11,
+     "name": "アトラスライズ",
+     "winProbability": 0.0611,
+     "winOdds": 13.1,
+     "marketProbability": 0.061057
+    },
+    {
+     "number": 7,
+     "name": "クリスタルアロー",
+     "winProbability": 0.0584,
+     "winOdds": 13.7,
+     "marketProbability": 0.058383
+    },
+    {
+     "number": 13,
+     "name": "ユーヴェル",
+     "winProbability": 0.0435,
+     "winOdds": 18.4,
+     "marketProbability": 0.04347
+    },
+    {
+     "number": 8,
+     "name": "シトロンヴェール",
+     "winProbability": 0.0369,
+     "winOdds": 21.7,
+     "marketProbability": 0.036859
+    },
+    {
+     "number": 14,
+     "name": "ボルドーダゲール",
+     "winProbability": 0.0275,
+     "winOdds": 29.1,
+     "marketProbability": 0.027486
+    },
+    {
+     "number": 6,
+     "name": "フィリグラン",
+     "winProbability": 0.021,
+     "winOdds": 38.0,
+     "marketProbability": 0.021048
+    },
+    {
+     "number": 3,
+     "name": "ネヴァーノウズ",
+     "winProbability": 0.0106,
+     "winOdds": 75.8,
+     "marketProbability": 0.010552
+    },
+    {
+     "number": 10,
+     "name": "ホシニネガイヲ",
+     "winProbability": 0.0094,
+     "winOdds": 84.9,
+     "marketProbability": 0.009421
+    }
+   ],
+   "oddsUpdatedAt": "00:22:45",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 2,
+     "firstName": "ジーカンピオーネ",
+     "secondNumber": 1,
+     "secondName": "シエルラビクトア",
+     "prob": 0.027494,
+     "reason": "本線。2番ジーカンピオーネが勝ち、1番シエルラビクトアが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 1,
+     "firstName": "シエルラビクトア",
+     "secondNumber": 2,
+     "secondName": "ジーカンピオーネ",
+     "prob": 0.025305,
+     "reason": "押さえ。1番シエルラビクトアが勝ち、2番ジーカンピオーネが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "ジーカンピオーネ",
+     "secondNumber": 4,
+     "secondName": "アウェイクサード",
+     "prob": 0.025131,
+     "reason": "押さえ。2番ジーカンピオーネが勝ち、4番アウェイクサードが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "ジーカンピオーネ",
+     "secondNumber": 5,
+     "secondName": "キクノルタ",
+     "prob": 0.022465,
+     "reason": "押さえ。2番ジーカンピオーネが勝ち、5番キクノルタが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 4,
+     "firstName": "アウェイクサード",
+     "secondNumber": 2,
+     "secondName": "ジーカンピオーネ",
+     "prob": 0.022168,
+     "reason": "押さえ。4番アウェイクサードが勝ち、2番ジーカンピオーネが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 1,
+     "firstName": "シエルラビクトア",
+     "secondNumber": 4,
+     "secondName": "アウェイクサード",
+     "prob": 0.019566,
+     "reason": "押さえ。1番シエルラビクトアが勝ち、4番アウェイクサードが2着に来る組み合わせ（1着→2着の推定2.0%・オッズ換算）。"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "honsen": {
+   "points": 96,
+   "amount": 4800,
+   "unitYen": 50,
+   "hitProbability": 0.03357,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-16-川崎-10",
+     "pairs": [
+      {
+       "firstNumber": 6,
+       "firstName": "ジーベンファルベン",
+       "secondNumber": 7,
+       "secondName": "ファイヤーウィップ",
+       "prob": 0.149962,
+       "reason": "本線。6番ジーベンファルベンが勝ち、7番ファイヤーウィップが2着に来る組み合わせ（1着→2着の推定15.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "ジーベンファルベン",
+       "secondNumber": 9,
+       "secondName": "サヨノマックスラブ",
+       "prob": 0.144855,
+       "reason": "押さえ。6番ジーベンファルベンが勝ち、9番サヨノマックスラブが2着に来る組み合わせ（1着→2着の推定14.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ファイヤーウィップ",
+       "secondNumber": 6,
+       "secondName": "ジーベンファルベン",
+       "prob": 0.090563,
+       "reason": "押さえ。7番ファイヤーウィップが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "サヨノマックスラブ",
+       "secondNumber": 6,
+       "secondName": "ジーベンファルベン",
+       "prob": 0.085782,
+       "reason": "押さえ。9番サヨノマックスラブが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定8.6%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "00:22:45",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-16-川崎-11",
+     "pairs": [
+      {
+       "firstNumber": 5,
+       "firstName": "ウィンターブリーズ",
+       "secondNumber": 11,
+       "secondName": "マルカルーカス",
+       "prob": 0.161524,
+       "reason": "本線。5番ウィンターブリーズが勝ち、11番マルカルーカスが2着に来る組み合わせ（1着→2着の推定16.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ウィンターブリーズ",
+       "secondNumber": 2,
+       "secondName": "ホットロッドハート",
+       "prob": 0.128673,
+       "reason": "押さえ。5番ウィンターブリーズが勝ち、2番ホットロッドハートが2着に来る組み合わせ（1着→2着の推定12.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ウィンターブリーズ",
+       "secondNumber": 10,
+       "secondName": "エランヴィータ",
+       "prob": 0.124391,
+       "reason": "押さえ。5番ウィンターブリーズが勝ち、10番エランヴィータが2着に来る組み合わせ（1着→2着の推定12.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ウィンターブリーズ",
+       "secondNumber": 13,
+       "secondName": "ルースアグレッシブ",
+       "prob": 0.086721,
+       "reason": "押さえ。5番ウィンターブリーズが勝ち、13番ルースアグレッシブが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "00:04:30",
+     "oddsSource": "NAR公式"
+    },
+    {
+     "raceId": "nar-2026-12-16-川崎-12",
+     "pairs": [
+      {
+       "firstNumber": 2,
+       "firstName": "ジーカンピオーネ",
+       "secondNumber": 1,
+       "secondName": "シエルラビクトア",
+       "prob": 0.027494,
+       "reason": "本線。2番ジーカンピオーネが勝ち、1番シエルラビクトアが2着に来る組み合わせ（1着→2着の推定2.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "シエルラビクトア",
+       "secondNumber": 2,
+       "secondName": "ジーカンピオーネ",
+       "prob": 0.025305,
+       "reason": "押さえ。1番シエルラビクトアが勝ち、2番ジーカンピオーネが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ジーカンピオーネ",
+       "secondNumber": 4,
+       "secondName": "アウェイクサード",
+       "prob": 0.025131,
+       "reason": "押さえ。2番ジーカンピオーネが勝ち、4番アウェイクサードが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ジーカンピオーネ",
+       "secondNumber": 5,
+       "secondName": "キクノルタ",
+       "prob": 0.022465,
+       "reason": "押さえ。2番ジーカンピオーネが勝ち、5番キクノルタが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "アウェイクサード",
+       "secondNumber": 2,
+       "secondName": "ジーカンピオーネ",
+       "prob": 0.022168,
+       "reason": "押さえ。4番アウェイクサードが勝ち、2番ジーカンピオーネが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "シエルラビクトア",
+       "secondNumber": 4,
+       "secondName": "アウェイクサード",
+       "prob": 0.019566,
+       "reason": "押さえ。1番シエルラビクトアが勝ち、4番アウェイクサードが2着に来る組み合わせ（1着→2着の推定2.0%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "00:22:45",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "engine-fallback"
+  },
+  "highPayout": {
+   "points": 96,
+   "amount": 4800,
+   "unitYen": 50,
+   "hitProbability": 0.020717,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-16-川崎-10",
+     "pairs": [
+      {
+       "firstNumber": 6,
+       "firstName": "ジーベンファルベン",
+       "secondNumber": 9,
+       "secondName": "サヨノマックスラブ",
+       "prob": 0.144855,
+       "reason": "押さえ。6番ジーベンファルベンが勝ち、9番サヨノマックスラブが2着に来る組み合わせ（1着→2着の推定14.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ファイヤーウィップ",
+       "secondNumber": 6,
+       "secondName": "ジーベンファルベン",
+       "prob": 0.090563,
+       "reason": "押さえ。7番ファイヤーウィップが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "サヨノマックスラブ",
+       "secondNumber": 6,
+       "secondName": "ジーベンファルベン",
+       "prob": 0.085782,
+       "reason": "押さえ。9番サヨノマックスラブが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定8.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "ジーベンファルベン",
+       "secondNumber": 2,
+       "secondName": "ルパピヨンブラン",
+       "prob": 0.054164,
+       "reason": "1着→2着の推定5.4%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "00:22:45",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-16-川崎-11",
+     "pairs": [
+      {
+       "firstNumber": 5,
+       "firstName": "ウィンターブリーズ",
+       "secondNumber": 2,
+       "secondName": "ホットロッドハート",
+       "prob": 0.128673,
+       "reason": "押さえ。5番ウィンターブリーズが勝ち、2番ホットロッドハートが2着に来る組み合わせ（1着→2着の推定12.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ウィンターブリーズ",
+       "secondNumber": 10,
+       "secondName": "エランヴィータ",
+       "prob": 0.124391,
+       "reason": "押さえ。5番ウィンターブリーズが勝ち、10番エランヴィータが2着に来る組み合わせ（1着→2着の推定12.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ウィンターブリーズ",
+       "secondNumber": 13,
+       "secondName": "ルースアグレッシブ",
+       "prob": 0.086721,
+       "reason": "押さえ。5番ウィンターブリーズが勝ち、13番ルースアグレッシブが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ウィンターブリーズ",
+       "secondNumber": 3,
+       "secondName": "ドラゴンジョルノ",
+       "prob": 0.07376,
+       "reason": "1着→2着の推定7.4%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "00:04:30",
+     "oddsSource": "NAR公式"
+    },
+    {
+     "raceId": "nar-2026-12-16-川崎-12",
+     "pairs": [
+      {
+       "firstNumber": 1,
+       "firstName": "シエルラビクトア",
+       "secondNumber": 2,
+       "secondName": "ジーカンピオーネ",
+       "prob": 0.025305,
+       "reason": "押さえ。1番シエルラビクトアが勝ち、2番ジーカンピオーネが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ジーカンピオーネ",
+       "secondNumber": 4,
+       "secondName": "アウェイクサード",
+       "prob": 0.025131,
+       "reason": "押さえ。2番ジーカンピオーネが勝ち、4番アウェイクサードが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ジーカンピオーネ",
+       "secondNumber": 5,
+       "secondName": "キクノルタ",
+       "prob": 0.022465,
+       "reason": "押さえ。2番ジーカンピオーネが勝ち、5番キクノルタが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "アウェイクサード",
+       "secondNumber": 2,
+       "secondName": "ジーカンピオーネ",
+       "prob": 0.022168,
+       "reason": "押さえ。4番アウェイクサードが勝ち、2番ジーカンピオーネが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "シエルラビクトア",
+       "secondNumber": 4,
+       "secondName": "アウェイクサード",
+       "prob": 0.019566,
+       "reason": "押さえ。1番シエルラビクトアが勝ち、4番アウェイクサードが2着に来る組み合わせ（1着→2着の推定2.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "キクノルタ",
+       "secondNumber": 2,
+       "secondName": "ジーカンピオーネ",
+       "prob": 0.018823,
+       "reason": "1着→2着の推定1.9%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "00:22:45",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "engine-fallback"
+  }
+ }
+}
