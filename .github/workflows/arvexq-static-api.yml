@@ -110,12 +110,27 @@ jobs:
             echo "::warning::No lane payload available; static packs unchanged (read-back generation was retired in migration block A)"
           fi
           echo "generated_any=$ok" >> "$GITHUB_ENV"
+      - name: Regenerate signals for payload dates
+        if: env.generated_any == '1'
+        run: |
+          # Keep the day's 期待値馬 (signals) in step with the packs:
+          # the bias-shift entries only stand once the venue's early
+          # races settle, so every pack regeneration re-runs the
+          # signals build for the payload's date.  Fail-soft.
+          for f in $(ls payload-in/*.json 2>/dev/null | sort); do
+            base="$(basename "$f")"
+            sdate="$(echo "$base" | sed -n 's/.*payload-\([0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\}\)\.json/\1/p')"
+            if [ -n "$sdate" ]; then
+              python scripts/arvexq_signals_build.py --date "$sdate" --update-history || \
+                echo "::warning::Signals build failed for $sdate; keeping last signals"
+            fi
+          done
       - name: Commit packs and dispatch web deploy
         if: env.generated_any == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add arvexq/ui/static/api-static
+          git add arvexq/ui/static/api-static rewrite/data/signals_history
           if git diff --cached --quiet; then
             echo "STATIC_API_UNCHANGED"
             exit 0
@@ -132,7 +147,7 @@ jobs:
             git fetch origin main
             git -c rebase.autoStash=true pull --rebase origin main || { git rebase --abort 2>/dev/null || true; }
             # Re-check after rebase: another run may have landed the same packs.
-            git add arvexq/ui/static/api-static
+            git add arvexq/ui/static/api-static rewrite/data/signals_history
             if git diff --cached --quiet && git diff origin/main --quiet -- arvexq/ui/static/api-static; then
               done_push=1
               break
