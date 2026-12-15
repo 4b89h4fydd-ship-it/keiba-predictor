@@ -61,11 +61,6 @@
      "marketProbability": 0.026735
     },
     {
-     "number": 1,
-     "name": "パーフェクト",
-     "winProbability": 0.0126
-    },
-    {
      "number": 8,
      "name": "ノッテストラータ",
      "winProbability": 0.0062,
@@ -80,40 +75,40 @@
      "marketProbability": 0.004775
     }
    ],
-   "oddsUpdatedAt": "00:22:45",
+   "oddsUpdatedAt": "01:00:45",
    "oddsSource": "netkeiba実オッズ",
    "selected": [
     {
      "firstNumber": 6,
      "firstName": "ジーベンファルベン",
-     "secondNumber": 7,
-     "secondName": "ファイヤーウィップ",
-     "prob": 0.149962,
-     "reason": "本線。6番ジーベンファルベンが勝ち、7番ファイヤーウィップが2着に来る組み合わせ（1着→2着の推定15.0%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 6,
-     "firstName": "ジーベンファルベン",
      "secondNumber": 9,
      "secondName": "サヨノマックスラブ",
-     "prob": 0.144855,
-     "reason": "押さえ。6番ジーベンファルベンが勝ち、9番サヨノマックスラブが2着に来る組み合わせ（1着→2着の推定14.5%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 7,
-     "firstName": "ファイヤーウィップ",
-     "secondNumber": 6,
-     "secondName": "ジーベンファルベン",
-     "prob": 0.090563,
-     "reason": "押さえ。7番ファイヤーウィップが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
+     "prob": 0.119345,
+     "reason": "本線。6番ジーベンファルベンが勝ち、9番サヨノマックスラブが2着に来る組み合わせ（1着→2着の推定11.9%・オッズ換算）。"
     },
     {
      "firstNumber": 9,
      "firstName": "サヨノマックスラブ",
      "secondNumber": 6,
      "secondName": "ジーベンファルベン",
-     "prob": 0.085782,
-     "reason": "押さえ。9番サヨノマックスラブが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定8.6%・オッズ換算）。"
+     "prob": 0.098207,
+     "reason": "押さえ。9番サヨノマックスラブが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定9.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 6,
+     "firstName": "ジーベンファルベン",
+     "secondNumber": 7,
+     "secondName": "ファイヤーウィップ",
+     "prob": 0.0867,
+     "reason": "押さえ。6番ジーベンファルベンが勝ち、7番ファイヤーウィップが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "ファイヤーウィップ",
+     "secondNumber": 6,
+     "secondName": "ジーベンファルベン",
+     "prob": 0.059319,
+     "reason": "押さえ。7番ファイヤーウィップが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定5.9%・オッズ換算）。"
     }
    ]
   },
@@ -223,8 +218,8 @@
      "marketProbability": 0.002283
     }
    ],
-   "oddsUpdatedAt": "00:04:30",
-   "oddsSource": "NAR公式",
+   "oddsUpdatedAt": "00:58:46",
+   "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
      "firstNumber": 5,
@@ -425,7 +420,7 @@
    "points": 96,
    "amount": 4800,
    "unitYen": 50,
-   "hitProbability": 0.03357,
+   "hitProbability": 0.025905,
    "legs": [
     {
      "raceId": "nar-2026-12-16-川崎-10",
@@ -433,37 +428,37 @@
       {
        "firstNumber": 6,
        "firstName": "ジーベンファルベン",
-       "secondNumber": 7,
-       "secondName": "ファイヤーウィップ",
-       "prob": 0.149962,
-       "reason": "本線。6番ジーベンファルベンが勝ち、7番ファイヤーウィップが2着に来る組み合わせ（1着→2着の推定15.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "ジーベンファルベン",
        "secondNumber": 9,
        "secondName": "サヨノマックスラブ",
-       "prob": 0.144855,
-       "reason": "押さえ。6番ジーベンファルベンが勝ち、9番サヨノマックスラブが2着に来る組み合わせ（1着→2着の推定14.5%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ファイヤーウィップ",
-       "secondNumber": 6,
-       "secondName": "ジーベンファルベン",
-       "prob": 0.090563,
-       "reason": "押さえ。7番ファイヤーウィップが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
+       "prob": 0.119345,
+       "reason": "本線。6番ジーベンファルベンが勝ち、9番サヨノマックスラブが2着に来る組み合わせ（1着→2着の推定11.9%・オッズ換算）。"
       },
       {
        "firstNumber": 9,
        "firstName": "サヨノマックスラブ",
        "secondNumber": 6,
        "secondName": "ジーベンファルベン",
-       "prob": 0.085782,
-       "reason": "押さえ。9番サヨノマックスラブが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定8.6%・オッズ換算）。"
+       "prob": 0.098207,
+       "reason": "押さえ。9番サヨノマックスラブが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定9.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "ジーベンファルベン",
+       "secondNumber": 7,
+       "secondName": "ファイヤーウィップ",
+       "prob": 0.0867,
+       "reason": "押さえ。6番ジーベンファルベンが勝ち、7番ファイヤーウィップが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ファイヤーウィップ",
+       "secondNumber": 6,
+       "secondName": "ジーベンファルベン",
+       "prob": 0.059319,
+       "reason": "押さえ。7番ファイヤーウィップが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定5.9%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "00:22:45",
+     "oddsUpdatedAt": "01:00:45",
      "oddsSource": "netkeiba実オッズ"
     },
     {
@@ -502,8 +497,8 @@
        "reason": "押さえ。5番ウィンターブリーズが勝ち、13番ルースアグレッシブが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "00:04:30",
-     "oddsSource": "NAR公式"
+     "oddsUpdatedAt": "00:58:46",
+     "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-16-川崎-12",
@@ -561,51 +556,59 @@
      "oddsSource": "netkeiba実オッズ"
     }
    ],
-   "basis": "engine-fallback"
+   "basis": "market"
   },
   "highPayout": {
-   "points": 96,
-   "amount": 4800,
+   "points": 100,
+   "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.020717,
+   "hitProbability": 0.016875,
    "legs": [
     {
      "raceId": "nar-2026-12-16-川崎-10",
      "pairs": [
       {
+       "firstNumber": 9,
+       "firstName": "サヨノマックスラブ",
+       "secondNumber": 6,
+       "secondName": "ジーベンファルベン",
+       "prob": 0.098207,
+       "reason": "押さえ。9番サヨノマックスラブが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定9.8%・オッズ換算）。"
+      },
+      {
        "firstNumber": 6,
        "firstName": "ジーベンファルベン",
-       "secondNumber": 9,
-       "secondName": "サヨノマックスラブ",
-       "prob": 0.144855,
-       "reason": "押さえ。6番ジーベンファルベンが勝ち、9番サヨノマックスラブが2着に来る組み合わせ（1着→2着の推定14.5%・オッズ換算）。"
+       "secondNumber": 7,
+       "secondName": "ファイヤーウィップ",
+       "prob": 0.0867,
+       "reason": "押さえ。6番ジーベンファルベンが勝ち、7番ファイヤーウィップが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
       },
       {
        "firstNumber": 7,
        "firstName": "ファイヤーウィップ",
        "secondNumber": 6,
        "secondName": "ジーベンファルベン",
-       "prob": 0.090563,
-       "reason": "押さえ。7番ファイヤーウィップが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 9,
-       "firstName": "サヨノマックスラブ",
-       "secondNumber": 6,
-       "secondName": "ジーベンファルベン",
-       "prob": 0.085782,
-       "reason": "押さえ。9番サヨノマックスラブが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定8.6%・オッズ換算）。"
+       "prob": 0.059319,
+       "reason": "押さえ。7番ファイヤーウィップが勝ち、6番ジーベンファルベンが2着に来る組み合わせ（1着→2着の推定5.9%・オッズ換算）。"
       },
       {
        "firstNumber": 6,
        "firstName": "ジーベンファルベン",
        "secondNumber": 2,
        "secondName": "ルパピヨンブラン",
-       "prob": 0.054164,
+       "prob": 0.05787,
+       "reason": "1着→2着の推定5.8%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "サヨノマックスラブ",
+       "secondNumber": 7,
+       "secondName": "ファイヤーウィップ",
+       "prob": 0.053866,
        "reason": "1着→2着の推定5.4%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "00:22:45",
+     "oddsUpdatedAt": "01:00:45",
      "oddsSource": "netkeiba実オッズ"
     },
     {
@@ -644,8 +647,8 @@
        "reason": "1着→2着の推定7.4%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "00:04:30",
-     "oddsSource": "NAR公式"
+     "oddsUpdatedAt": "00:58:46",
+     "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-16-川崎-12",
@@ -689,21 +692,13 @@
        "secondName": "アウェイクサード",
        "prob": 0.019566,
        "reason": "押さえ。1番シエルラビクトアが勝ち、4番アウェイクサードが2着に来る組み合わせ（1着→2着の推定2.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 5,
-       "firstName": "キクノルタ",
-       "secondNumber": 2,
-       "secondName": "ジーカンピオーネ",
-       "prob": 0.018823,
-       "reason": "1着→2着の推定1.9%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
      "oddsUpdatedAt": "00:22:45",
      "oddsSource": "netkeiba実オッズ"
     }
    ],
-   "basis": "engine-fallback"
+   "basis": "market"
   }
  }
 }
