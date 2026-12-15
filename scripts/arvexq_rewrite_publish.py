@@ -705,6 +705,23 @@ TICKET_R24_UPGRADE_MIN_LEAD = timedelta(minutes=60)
 NAR_TRIFECTA_FORMATION = "P4A2"
 TICKET_POOL4_UPGRADE_MIN_LEAD = timedelta(minutes=60)
 
+# Original-plan upgrade (2026-12-15, user order: the recommended
+# plan is built from the ORIGINAL marks' probability — the
+# fourPillar block's stored probability, i.e. the original
+# model's probability averaged with the market where the
+# original dealt its marks from that blend — not from the issued
+# probability the plan was first built with). New publications
+# source the plan from the stored original block whenever the
+# incoming detail already carries one (see build_publish_detail);
+# a race frozen with the issued-probability plan is re-issued
+# ONCE under the surgical pattern of the ticket upgrades (see
+# _original_plan_upgrade_info / _apply_original_plan_upgrade):
+# only recommendedBets and preRaceBet move; the forecast,
+# probabilities, marks and the unified product are the stored
+# ones. The same 60-minute guard as the other ticket upgrades
+# keeps the plan stable in the final hour before post.
+ORIGINAL_PLAN_UPGRADE_MIN_LEAD = timedelta(minutes=60)
+
 
 
 # Surgical ticket revisions (the one-time formation narrowings)
@@ -731,7 +748,8 @@ SURGICAL_TICKET_REVISION_KINDS = ("ticket-r24-upgrade",
 # cleared, and the two stuck races failed every publish run's
 # exit code (Tokyo 6R/7R, 2026-11-15).
 SURGICAL_SIDECAR_RESTORE_KINDS = (
-    SURGICAL_TICKET_REVISION_KINDS + ("place-ev-upgrade",))
+    SURGICAL_TICKET_REVISION_KINDS + ("place-ev-upgrade",
+                                       "original-plan-upgrade"))
 
 
 def _restore_pristine_sidecar(new: dict):
@@ -1978,6 +1996,238 @@ def _recommended_plan(race_id: str, win: dict) -> list:
     return plan
 
 
+def _original_plan_probabilities(old: dict) -> dict | None:
+    """The ORIGINAL marks' win-probability vector stored on this
+    detail's fourPillar block, keyed by horse number, or None when
+    the block cannot supply one for the whole active roster.
+
+    The stored probability is the one the original dealt its
+    marks from: the model's own probability, averaged with the
+    market's where the market covered the field (the block's
+    marketBlend stamp records which). Runners no longer active
+    (scratched / withdrawn) are excluded and the rest
+    renormalised, exactly as a fresh dealing over the current
+    roster would read it. Anything unreadable — no block, a
+    withheld block, a missing or non-positive probability —
+    returns None (fail-closed: the caller keeps the
+    issued-probability plan).
+    """
+    block = old.get("fourPillar")
+    if not isinstance(block, dict):
+        return None
+    stored: dict[int, float] = {}
+    for entry in block.get("horses") or []:
+        if not isinstance(entry, dict):
+            continue
+        try:
+            number = int(entry["horseNumber"])
+            value = float(entry["probability"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if value > 0:
+            stored[number] = value
+    roster = _active_roster(old)
+    if len(roster) < 3:
+        return None
+    win: dict[int, float] = {}
+    for number, _name in roster:
+        value = stored.get(number)
+        if value is None:
+            return None
+        win[number] = value
+    total = sum(win.values())
+    if total <= 0:
+        return None
+    return {n: v / total for n, v in win.items()}
+
+
+def _plan_signature(bets) -> list | None:
+    """The (kind, combos) skeleton of a recommended-bets list —
+    the part the plan construction decides. Points and reason
+    texts are presentation and are not compared. None when the
+    list is not readable as a plan at all."""
+    if not isinstance(bets, list):
+        return None
+    signature = []
+    for entry in bets:
+        if not isinstance(entry, dict):
+            return None
+        combos = []
+        for combo in entry.get("combos") or []:
+            try:
+                combos.append([int(n) for n in combo])
+            except (TypeError, ValueError):
+                return None
+        signature.append((str(entry.get("kind") or ""), combos))
+    return signature
+
+
+def _stored_issued_win(old: dict) -> dict | None:
+    """The issued win-probability vector a frozen publication's
+    plan was built from, read back from its stored prediction
+    stages. Keys arrive as strings after a JSON round trip and
+    are normalised to ints. None when unreadable."""
+    prediction = old.get("prediction")
+    if not isinstance(prediction, dict):
+        return None
+    stages = prediction.get("stages")
+    if not isinstance(stages, dict):
+        return None
+    prob = stages.get("probability")
+    if not isinstance(prob, dict):
+        return None
+    value = prob.get("value")
+    if not isinstance(value, dict):
+        return None
+    raw = value.get("win")
+    if not isinstance(raw, dict):
+        return None
+    win: dict[int, float] = {}
+    for key, val in raw.items():
+        try:
+            win[int(key)] = float(val)
+        except (TypeError, ValueError):
+            return None
+    return win or None
+
+
+def _original_plan_upgrade_info(old: dict, now: datetime) -> dict | None:
+    """Facts for the one-time original-plan upgrade of a frozen race.
+
+    A stored forecast qualifies only when ALL of these hold:
+
+    - it carries this lane's publish marker and does not already
+      carry an original-plan-upgrade revision (the upgrade is
+      exactly-once);
+    - the post is still at least ORIGINAL_PLAN_UPGRADE_MIN_LEAD
+      away;
+    - the detail carries a fourPillar block whose stored
+      probability covers the whole active roster (see
+      _original_plan_probabilities);
+    - the stored recommendation is still exactly the plain
+      issued-probability construction (_recommended_plan over
+      the stored issued win vector): a plan any other process
+      has reshaped (a formation narrowing, a hand edit) is
+      final and is never re-based here;
+    - the plan the original probability builds differs from
+      the stored recommendation (a race already standing on
+      the original basis never qualifies).
+
+    Anything unreadable simply does not qualify; the caller keeps
+    the frozen forecast (fail-closed).
+    """
+    marker = (old.get("preparedMeta") or {}).get("rewritePublish")
+    if not isinstance(marker, dict):
+        return None
+    revision = marker.get("revision")
+    if isinstance(revision, dict) and (
+            revision.get("kind") == "original-plan-upgrade"
+            or revision.get("reason") == "original-plan-upgrade"):
+        return None
+    post = _post_at(old)
+    if post is None or post - now < ORIGINAL_PLAN_UPGRADE_MIN_LEAD:
+        return None
+    race_id = str(old.get("id") or "")
+    if not race_id:
+        return None
+    fp_win = _original_plan_probabilities(old)
+    if fp_win is None:
+        return None
+    stored = _plan_signature(old.get("recommendedBets"))
+    if stored is None:
+        return None
+    issued_win = _stored_issued_win(old)
+    if issued_win is None:
+        return None
+    if stored != _plan_signature(_recommended_plan(race_id, issued_win)):
+        return None
+    plan = _recommended_plan(race_id, fp_win)
+    if _plan_signature(plan) == stored:
+        return None
+    return {"publishedAt": marker.get("publishedAt"),
+            "firstPublishedAt": marker.get("firstPublishedAt"),
+            "previousAbilityLane": marker.get("abilityLane"),
+            "reason": "original-plan-upgrade",
+            "plan": plan,
+            "minutes": int((post - now).total_seconds() // 60)}
+
+
+def _apply_original_plan_upgrade(old: dict, info: dict, captured: str):
+    """Build the original-plan upgrade re-issue of a frozen forecast.
+
+    Surgical by construction: the stored forecast — probabilities,
+    marks, diagnosis and the unified product (and with it the
+    receipt) — is kept exactly as published. Only the recommended
+    plan moves: recommendedBets (top level and the prediction
+    mirror) and preRaceBet are rebuilt from the ORIGINAL marks'
+    stored probability via the standing construction
+    (_recommended_plan), and preRaceBet is re-fixed at the upgrade
+    time, exactly as a fresh build at that moment would write it.
+    Returns (new_detail, receipt), or None when the stored product
+    cannot support the rebuild (fail-closed: the caller keeps the
+    frozen forecast).
+    """
+    import copy
+
+    unified = old.get("unifiedForecast")
+    if not isinstance(unified, dict) or not unified.get("receiptSha256"):
+        return None
+    plan = info["plan"]
+    new = copy.deepcopy(old)
+    new["recommendedBets"] = copy.deepcopy(plan)
+    prediction = new.get("prediction")
+    if isinstance(prediction, dict):
+        prediction["recommendedBets"] = copy.deepcopy(plan)
+    bet = copy.deepcopy(old.get("preRaceBet") or {})
+    bet.update({
+        "raceId": str(old.get("id") or ""),
+        "fixedAt": captured,
+        "fixedBeforePost": True,
+        "fixedMinutesBeforePost": info["minutes"],
+        "decision": "推奨" if plan else "見送り",
+        "items": copy.deepcopy(plan),
+        "modelVersion": bet.get("modelVersion") or MODEL_VERSION,
+        "lockPolicy": bet.get("lockPolicy")
+        or "arvexq-rewrite-preoff-original-v1",
+        "captureStatus": bet.get("captureStatus") or "captured",
+    })
+    new["preRaceBet"] = bet
+    previous = (old.get("preparedMeta") or {}).get("rewritePublish") or {}
+    prev_revision = previous.get("revision")
+    prev_count = (prev_revision.get("revisionCount")
+                  if isinstance(prev_revision, dict) else None)
+    meta = dict(old.get("preparedMeta") or {})
+    marker = dict(previous)
+    marker["publishedAt"] = captured
+    marker["receiptSha256"] = unified["receiptSha256"]
+    marker["firstPublishedAt"] = (
+        info.get("firstPublishedAt") or info.get("publishedAt") or captured)
+    marker["revision"] = {
+        "kind": "original-plan-upgrade",
+        "reason": "original-plan-upgrade",
+        "revisedAt": captured,
+        "revisionCount": (prev_count if isinstance(prev_count, int)
+                          else 0) + 1,
+        "previousReceiptSha256": info.get("receipt")
+        or previous.get("receiptSha256"),
+        "previousAbilityLane": info.get("previousAbilityLane"),
+        "abilityLane": info.get("previousAbilityLane"),
+        "note": ("one-time original-plan upgrade (user order "
+                 "2026-12-15): the recommended plan is built "
+                 "from the ORIGINAL marks' probability (the "
+                 "fourPillar block's stored probability — the "
+                 "original model's, averaged with the market "
+                 "where the original dealt from the blend), not "
+                 "from the issued probability; probabilities, "
+                 "marks and the unified product are the stored "
+                 "ones, only recommendedBets and preRaceBet "
+                 "were rebuilt"),
+    }
+    meta["rewritePublish"] = marker
+    new["preparedMeta"] = meta
+    return new, unified["receiptSha256"]
+
+
 def _ticket_r24_upgrade_info(old: dict, now: datetime) -> dict | None:
     """Facts for the one-time ticket-R24 upgrade of a frozen race.
 
@@ -2761,6 +3011,37 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
                     # carrying the B form takes the R24 step
                     # first and the pool4 step on a later pass.
                     # Anything else stays frozen.
+                    # Before the formation narrowings, the
+                    # original-plan re-basing (2026-12-15): a
+                    # forecast frozen with the issued-probability
+                    # plan is re-issued once on the ORIGINAL
+                    # marks' probability when the pack carries
+                    # the original block (see
+                    # _original_plan_upgrade_info).
+                    original_plan_upgrade = \
+                        _original_plan_upgrade_info(old, now)
+                    if original_plan_upgrade is not None:
+                        if _projection_tombstone(old):
+                            return None, (
+                                f"frozen: already published ready "
+                                f"(receipt {str(freeze[1])[:12]}…); "
+                                f"original-plan upgrade deferred: "
+                                f"the API projection does not carry "
+                                f"the stored prediction blocks for "
+                                f"this race")
+                        original_plan_upgrade["receipt"] = freeze[1]
+                        upgraded = _apply_original_plan_upgrade(
+                            old, original_plan_upgrade,
+                            now.isoformat(timespec="seconds"))
+                        if upgraded is None:
+                            return None, (
+                                f"frozen: already published ready "
+                                f"(receipt {str(freeze[1])[:12]}…); "
+                                f"original-plan upgrade could not "
+                                f"be computed from the stored "
+                                f"product; keeping the frozen "
+                                f"forecast")
+                        return upgraded
                     ticket_upgrade = _ticket_r24_upgrade_info(old, now)
                     upgrade_apply = _apply_ticket_r24_upgrade
                     upgrade_label = "ticket-R24"
@@ -3423,7 +3704,18 @@ def build_publish_detail(old_detail: dict, summary: dict, now: datetime,
          "reason": "同一モデルの結合確率上位。期待値は券種別実オッズ不足と確率校正未検証のため表示しない"}
         for kind, combos in grouped.items()]
     if win:
-        recommended = _recommended_plan(str(old.get("id") or ""), win)
+        # Plan basis (2026-12-15, user order): the recommended
+        # plan follows the ORIGINAL marks' probability — the
+        # fourPillar block's stored probability — whenever the
+        # incoming detail already carries that block. The issued
+        # probability above stays the market-basis vector it has
+        # always been and still drives the marks and the stages;
+        # only the plan's basis changes. A race built before its
+        # original block lands keeps the issued-probability plan
+        # until the one-time original-plan upgrade re-issues it
+        # (see _original_plan_upgrade_info).
+        plan_win = _original_plan_probabilities(old) or win
+        recommended = _recommended_plan(str(old.get("id") or ""), plan_win)
     minutes = int((post - now).total_seconds() // 60)
     prediction = {
         "raceId": old["id"], "date": old["date"],
