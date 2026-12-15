@@ -321,23 +321,19 @@
     return map;
   }
 
-  /* Display-only calibration of the original's win probability
-     (owner-approved 2026-12-13).  Measured on the current model
-     generation (2026-12-12..13): the original overstates its
-     strong horses (NAR calibration band gap 0.0408; the 50%+
-     band predicted 0.711 vs an actual 0.550), and a power
-     transform p^gamma, renormalised over the field, improved
-     the NAR calibration (band gap 0.0408 -> 0.0137, log loss
-     1.7827 -> 1.7167) at gamma = 0.7.  For JRA the log-loss
-     optimum was gamma = 1.0 (no change), so the JRA factor
-     stays 1.0.  The transform applies ONLY where the original's
-     own probability is printed as a number: the racecard 勝率
-     fallback when no blend is available, and the 全頭診断 page.
-     The pack's probability itself, the marks, the blend, the
-     issued forecast and every bet keep the raw values, and
-     p^gamma is order-preserving, so the 勝率 sort order is
-     unchanged too. */
-  var DISPLAY_CALIB_GAMMA_NAR = 0.7;
+  /* Display of the original's win probability.  A display-only
+     power calibration (owner-approved 2026-12-13: NAR p^0.7,
+     renormalised) applied here until 2026-12-15, when the owner
+     replaced the original's probability itself with the average
+     of the market probability and the model's own — the same
+     probability the marks are dealt from.  The printed number
+     is now that blended probability as-is, so the transform is
+     retired (both gammas 1.0) and the 勝率 shown always equals
+     the probability behind the marks.  The transform applied
+     ONLY where the original's own probability is printed as a
+     number: the racecard 勝率 fallback when no blend is
+     available, and the 全頭診断 page. */
+  var DISPLAY_CALIB_GAMMA_NAR = 1.0;
   var DISPLAY_CALIB_GAMMA_JRA = 1.0;
   function displayProbByNumber(detail) {
     var fp = (detail && detail.fourPillar) || {};
