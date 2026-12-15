@@ -45,7 +45,8 @@ removed, so no computed block can reach a pack even if one
 arrives on an input payload.  A researched block carries
 generation="researched" and method
 "owner-procedure-researched-v1" on its face.  A block that
-claims odds were used, or has no horses, is refused.
+claims odds were used outside the one stamped model form
+(marketBlend, owner 2026-12-15), or has no horses, is refused.
 
 Odds are never an input to the reading.  The block is
 display-only: it never feeds back into the issued forecast, the
@@ -94,9 +95,12 @@ ORIGINAL_KEYS = ("fourPillar", "recommended", "combinedMarks",
 # never by changing any probability — two build-side guards
 # keep the researched marks honest to that standard:
 #
-# 1. Honmei top-3 guard (HONMEI_TOP3_BAND).  The reading stays
-#    odds-free: oddsUsed=False is still required and still
-#    means the reading never saw odds.  The guard only reads
+# 1. Honmei top-3 guard (HONMEI_TOP3_BAND).  A researched
+#    reading stays odds-free: for it, oddsUsed=False is still
+#    required and still means the reading never saw odds.  A
+#    model block may carry the stamped market average since
+#    2026-12-15 (see _usable); the guard is unaffected either
+#    way.  The guard only reads
 #    the pack horses' top3Probability field — the issued top-3
 #    rate, NOT raw odds (where that rate is engine-derived it
 #    stays stamped uncalibrated upstream; the guard reads the
@@ -175,11 +179,20 @@ def _load_scope(scope_dir: Path, date: str) -> dict | None:
 
 def _usable(block: Any) -> bool:
     """A researched block is used only if it is plainly what it
-    claims to be: a full field of read horses, odds never used."""
+    claims to be: a full field of read horses, and odds used
+    only in the one stamped way (below)."""
     if not isinstance(block, dict):
         return False
     if block.get("oddsUsed") is not False:
-        return False
+        # 2026-12-15 (owner): the model original's marks are
+        # dealt from the average of the market probability and
+        # the model's own, so a model block stamped
+        # marketBlend legitimately carries oddsUsed=True.  A
+        # researched reading (the owner's procedure) still may
+        # never use odds, and any other odds claim is refused.
+        if not (block.get("marketBlend") is True
+                and block.get("method") in PUBLISHED_ORIGINAL_METHODS):
+            return False
     horses = block.get("horses")
     return isinstance(horses, list) and len(horses) >= 2
 
