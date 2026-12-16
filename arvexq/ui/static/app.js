@@ -539,6 +539,42 @@
   function loadSeisenPick(id) {
     return loadScope().then(function (scope) { return seisenPickOf(scope, id); });
   }
+  /* The race's ◎ as a place bet (owner order 2026-12-16:
+     "複勝をだして" — "全てのレース"): every race shows the
+     ◎'s 複勝 wherever the app shows bets (the racecard's
+     買い目 line and the bets page), whether the race is a
+     厳選 pick or not.  The ◎ is the one the card itself
+     shows: the original's when the pack carries a fourPillar
+     block, the issued marks otherwise.  A scratched ◎, and a
+     高知 "消し" ◎, show nothing.  A plan that already
+     carries a 複勝 is left as-is — the place bet is never
+     shown twice (see seisenHasPlace). */
+  function honmeiPlace(detail) {
+    var names = {}, scratched = {};
+    (detail.horses || []).forEach(function (h) {
+      if (!h) return;
+      names[Number(h.horseNumber)] = String(h.name || '');
+      if (h.scratched) scratched[Number(h.horseNumber)] = true;
+    });
+    var fp = fourPillarByNumber(detail);
+    var num = null;
+    Object.keys(fp).forEach(function (k) {
+      if (fp[k] && fp[k].mark === '◎') num = Number(k);
+    });
+    if (num == null) {
+      var marks = marksByNumber(detail);
+      Object.keys(marks).forEach(function (k) {
+        if (marks[k] === '◎') num = Number(k);
+      });
+    }
+    if (num == null || scratched[num] || isKeshi(detail, num)) return null;
+    return { number: num, name: names[num] || '' };
+  }
+  function seisenHasPlace(pick) {
+    return (Array.isArray(pick && pick.plan) ? pick.plan : [])
+      .some(function (p) { return String((p && p.kind) || '') === '複勝'; });
+  }
+
   /* A 厳選 pick's plan as text lines: "単勝 5番". */
   function seisenPlanText(pick) {
     var lines = [];
@@ -2004,12 +2040,27 @@
     for (var i = 0; i < k; i++) r = r * (n - i) / (i + 1);
     return Math.round(r);
   }
-  /* 買い目ページ: the 厳選 pick and the 3連 dream slot. */
+  /* 買い目ページ: the ◎'s 複勝 (every race), the 厳選 pick
+     and the 3連 dream slot. */
   function raceBetsBox(detail) {
     var rows = raceRows(detail), fp = fourPillarByNumber(detail);
     var blend = blendedByNumber(rows, fp, detail);
-    if (!blend) return null;
     var wrap = el('div', 'bets-page');
+    /* 複勝 (owner order 2026-12-16: "複勝をだして" —
+       "全てのレース"): the ◎'s place bet heads the page for
+       every race, 厳選 or not, unless the 厳選 plan below
+       already carries a 複勝.  It reads the marks alone, so
+       it shows even when the blend (and with it the 3連
+       section) cannot be built. */
+    var hp = honmeiPlace(detail);
+    if (hp && !(detail.seisenPick && seisenHasPlace(detail.seisenPick))) {
+      var secP = el('section', 'bets-sec');
+      secP.appendChild(el('h3', 'bets-h', '複勝'));
+      secP.appendChild(el('p', 'bets-line',
+        '複勝　' + hp.number + '番' + (hp.name ? ' ' + hp.name : '') + '（100円）'));
+      wrap.appendChild(secP);
+    }
+    if (!blend) return wrap.children.length ? wrap : null;
     /* 厳選の買い目 (2026-12-16): the day's 厳選 pick for this
        race, nothing else — the old rule bets (確率×オッズが1以上・
        10倍未満) are retired, see fillAimChip. */
@@ -3122,11 +3173,16 @@
         table.appendChild(tbody);
         /* 買い目 (owner, 2026-12-10: "やぱ買い目出してー"): one
            line above the card.  Since 2026-12-16 it carries the
-           day's 厳選 pick for this race and nothing else (see
-           fillAimChip); no pick → 見送り.  Not shown once the
-           race is settled. */
+           day's 厳選 pick for this race (see fillAimChip); the
+           same day the owner added the ◎'s 複勝 on every race
+           ("複勝をだして" — "全てのレース"), so a race with no
+           pick shows the place bet instead of 見送り.  Not
+           shown once the race is settled. */
         if (!(detail.result && detail.result.status === '確定')) {
           var lines = detail.seisenPick ? seisenPlanText(detail.seisenPick) : [];
+          var hp = honmeiPlace(detail);
+          if (hp && !(detail.seisenPick && seisenHasPlace(detail.seisenPick)))
+            lines = lines.concat(['複勝 ' + hp.number + '番']);
           var betBox = el('div', 'aim-bets' + (lines.length ? '' : ' none'));
           betBox.appendChild(el('span', 'aim-bets-label', '買い目'));
           betBox.appendChild(el('span', 'aim-bets-body', lines.length
