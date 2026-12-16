@@ -129,14 +129,14 @@
      "name": "ウィンターブリーズ",
      "winProbability": 0.7068,
      "winOdds": 1.1,
-     "marketProbability": 0.706817
+     "marketProbability": 0.706827
     },
     {
      "number": 11,
      "name": "マルカルーカス",
      "winProbability": 0.081,
      "winOdds": 9.6,
-     "marketProbability": 0.080989
+     "marketProbability": 0.080991
     },
     {
      "number": 2,
@@ -150,7 +150,7 @@
      "name": "エランヴィータ",
      "winProbability": 0.0572,
      "winOdds": 13.6,
-     "marketProbability": 0.057169
+     "marketProbability": 0.05717
     },
     {
      "number": 13,
@@ -170,8 +170,8 @@
      "number": 7,
      "name": "エイシンフロイデ",
      "winProbability": 0.0069,
-     "winOdds": 112.3,
-     "marketProbability": 0.006923
+     "winOdds": 112.4,
+     "marketProbability": 0.006917
     },
     {
      "number": 4,
@@ -184,46 +184,46 @@
      "number": 1,
      "name": "タルマエドン",
      "winProbability": 0.0044,
-     "winOdds": 175.7,
-     "marketProbability": 0.004425
+     "winOdds": 175.8,
+     "marketProbability": 0.004423
     },
     {
      "number": 6,
      "name": "ニュースタンダード",
      "winProbability": 0.0039,
-     "winOdds": 198.1,
-     "marketProbability": 0.003925
+     "winOdds": 198.2,
+     "marketProbability": 0.003923
     },
     {
      "number": 8,
      "name": "ナイトムーブ",
      "winProbability": 0.0029,
-     "winOdds": 265.8,
-     "marketProbability": 0.002925
+     "winOdds": 265.9,
+     "marketProbability": 0.002924
     },
     {
      "number": 14,
      "name": "アンサラー",
      "winProbability": 0.0029,
-     "winOdds": 265.8,
-     "marketProbability": 0.002925
+     "winOdds": 265.9,
+     "marketProbability": 0.002924
     },
     {
      "number": 9,
      "name": "プライベートセクタ",
      "winProbability": 0.0026,
-     "winOdds": 302.7,
-     "marketProbability": 0.002569
+     "winOdds": 302.8,
+     "marketProbability": 0.002568
     },
     {
      "number": 12,
      "name": "ソルデイスター",
      "winProbability": 0.0023,
-     "winOdds": 340.6,
-     "marketProbability": 0.002283
+     "winOdds": 340.7,
+     "marketProbability": 0.002282
     }
    ],
-   "oddsUpdatedAt": "10:59:56",
+   "oddsUpdatedAt": "11:03:12",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -231,7 +231,7 @@
      "firstName": "ウィンターブリーズ",
      "secondNumber": 11,
      "secondName": "マルカルーカス",
-     "prob": 0.161524,
+     "prob": 0.161538,
      "reason": "本線。5番ウィンターブリーズが勝ち、11番マルカルーカスが2着に来る組み合わせ（1着→2着の推定16.2%・オッズ換算）。"
     },
     {
@@ -239,7 +239,7 @@
      "firstName": "ウィンターブリーズ",
      "secondNumber": 2,
      "secondName": "ホットロッドハート",
-     "prob": 0.128673,
+     "prob": 0.128682,
      "reason": "押さえ。5番ウィンターブリーズが勝ち、2番ホットロッドハートが2着に来る組み合わせ（1着→2着の推定12.9%・オッズ換算）。"
     },
     {
@@ -247,7 +247,7 @@
      "firstName": "ウィンターブリーズ",
      "secondNumber": 10,
      "secondName": "エランヴィータ",
-     "prob": 0.124391,
+     "prob": 0.124401,
      "reason": "押さえ。5番ウィンターブリーズが勝ち、10番エランヴィータが2着に来る組み合わせ（1着→2着の推定12.4%・オッズ換算）。"
     },
     {
@@ -255,7 +255,7 @@
      "firstName": "ウィンターブリーズ",
      "secondNumber": 13,
      "secondName": "ルースアグレッシブ",
-     "prob": 0.086721,
+     "prob": 0.086727,
      "reason": "押さえ。5番ウィンターブリーズが勝ち、13番ルースアグレッシブが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
     }
    ]
@@ -425,7 +425,7 @@
    "points": 96,
    "amount": 4800,
    "unitYen": 50,
-   "hitProbability": 0.03357,
+   "hitProbability": 0.033572,
    "legs": [
     {
      "raceId": "nar-2026-12-16-川崎-10",
@@ -474,7 +474,7 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 11,
        "secondName": "マルカルーカス",
-       "prob": 0.161524,
+       "prob": 0.161538,
        "reason": "本線。5番ウィンターブリーズが勝ち、11番マルカルーカスが2着に来る組み合わせ（1着→2着の推定16.2%・オッズ換算）。"
       },
       {
@@ -482,7 +482,7 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 2,
        "secondName": "ホットロッドハート",
-       "prob": 0.128673,
+       "prob": 0.128682,
        "reason": "押さえ。5番ウィンターブリーズが勝ち、2番ホットロッドハートが2着に来る組み合わせ（1着→2着の推定12.9%・オッズ換算）。"
       },
       {
@@ -490,7 +490,7 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 10,
        "secondName": "エランヴィータ",
-       "prob": 0.124391,
+       "prob": 0.124401,
        "reason": "押さえ。5番ウィンターブリーズが勝ち、10番エランヴィータが2着に来る組み合わせ（1着→2着の推定12.4%・オッズ換算）。"
       },
       {
@@ -498,11 +498,11 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 13,
        "secondName": "ルースアグレッシブ",
-       "prob": 0.086721,
+       "prob": 0.086727,
        "reason": "押さえ。5番ウィンターブリーズが勝ち、13番ルースアグレッシブが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "10:59:56",
+     "oddsUpdatedAt": "11:03:12",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -567,7 +567,7 @@
    "points": 96,
    "amount": 4800,
    "unitYen": 50,
-   "hitProbability": 0.020714,
+   "hitProbability": 0.020716,
    "legs": [
     {
      "raceId": "nar-2026-12-16-川崎-10",
@@ -616,7 +616,7 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 2,
        "secondName": "ホットロッドハート",
-       "prob": 0.128673,
+       "prob": 0.128682,
        "reason": "押さえ。5番ウィンターブリーズが勝ち、2番ホットロッドハートが2着に来る組み合わせ（1着→2着の推定12.9%・オッズ換算）。"
       },
       {
@@ -624,7 +624,7 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 10,
        "secondName": "エランヴィータ",
-       "prob": 0.124391,
+       "prob": 0.124401,
        "reason": "押さえ。5番ウィンターブリーズが勝ち、10番エランヴィータが2着に来る組み合わせ（1着→2着の推定12.4%・オッズ換算）。"
       },
       {
@@ -632,7 +632,7 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 13,
        "secondName": "ルースアグレッシブ",
-       "prob": 0.086721,
+       "prob": 0.086727,
        "reason": "押さえ。5番ウィンターブリーズが勝ち、13番ルースアグレッシブが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
       },
       {
@@ -640,11 +640,11 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 3,
        "secondName": "ドラゴンジョルノ",
-       "prob": 0.07376,
+       "prob": 0.073765,
        "reason": "1着→2着の推定7.4%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "10:59:56",
+     "oddsUpdatedAt": "11:03:12",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -709,7 +709,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.018906,
+   "hitProbability": 0.018907,
    "legs": [
     {
      "raceId": "nar-2026-12-16-川崎-10",
@@ -756,7 +756,7 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 2,
        "secondName": "ホットロッドハート",
-       "prob": 0.108602,
+       "prob": 0.108607,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着10.9%の組み合わせ。"
       },
       {
@@ -764,7 +764,7 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 11,
        "secondName": "マルカルーカス",
-       "prob": 0.107708,
+       "prob": 0.107715,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着10.8%の組み合わせ。"
       },
       {
@@ -772,7 +772,7 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 10,
        "secondName": "エランヴィータ",
-       "prob": 0.0921,
+       "prob": 0.092105,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.2%の組み合わせ。"
       },
       {
@@ -780,7 +780,7 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 3,
        "secondName": "ドラゴンジョルノ",
-       "prob": 0.074302,
+       "prob": 0.074306,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.4%の組み合わせ。"
       },
       {
@@ -788,7 +788,7 @@
        "firstName": "ウィンターブリーズ",
        "secondNumber": 13,
        "secondName": "ルースアグレッシブ",
-       "prob": 0.072525,
+       "prob": 0.072528,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.3%の組み合わせ。"
       }
      ]
