@@ -4,7 +4,7 @@
  "odds": [
   {
    "horse_no": 1,
-   "win_odds": 170.5,
+   "win_odds": 170.9,
    "place_odds_min": 6.9,
    "place_odds_max": 10.7,
    "popularity": 10,
@@ -14,7 +14,7 @@
   },
   {
    "horse_no": 2,
-   "win_odds": 9.8,
+   "win_odds": 9.7,
    "place_odds_min": 1.6,
    "place_odds_max": 2.3,
    "popularity": 3,
@@ -34,9 +34,9 @@
   },
   {
    "horse_no": 4,
-   "win_odds": 137.2,
-   "place_odds_min": 4.2,
-   "place_odds_max": 6.4,
+   "win_odds": 137.5,
+   "place_odds_min": 4.3,
+   "place_odds_max": 6.5,
    "popularity": 9,
    "scratched": false,
    "horse_status": "",
@@ -54,9 +54,9 @@
   },
   {
    "horse_no": 6,
-   "win_odds": 205.8,
-   "place_odds_min": 12.9,
-   "place_odds_max": 20.2,
+   "win_odds": 202.8,
+   "place_odds_min": 12.2,
+   "place_odds_max": 19.1,
    "popularity": 11,
    "scratched": false,
    "horse_status": "",
@@ -64,7 +64,7 @@
   },
   {
    "horse_no": 7,
-   "win_odds": 57.4,
+   "win_odds": 57.5,
    "place_odds_min": 3.1,
    "place_odds_max": 4.6,
    "popularity": 7,
@@ -74,9 +74,9 @@
   },
   {
    "horse_no": 8,
-   "win_odds": 238.8,
-   "place_odds_min": 6.6,
-   "place_odds_max": 10.1,
+   "win_odds": 239.3,
+   "place_odds_min": 6.2,
+   "place_odds_max": 9.5,
    "popularity": 12,
    "scratched": false,
    "horse_status": "",
@@ -84,9 +84,9 @@
   },
   {
    "horse_no": 9,
-   "win_odds": 132.6,
-   "place_odds_min": 25.4,
-   "place_odds_max": 39.7,
+   "win_odds": 132.9,
+   "place_odds_min": 25.6,
+   "place_odds_max": 40,
    "popularity": 8,
    "scratched": false,
    "horse_status": "",
@@ -114,9 +114,9 @@
   },
   {
    "horse_no": 12,
-   "win_odds": 322.7,
+   "win_odds": 323.5,
    "place_odds_min": 8.7,
-   "place_odds_max": 13.4,
+   "place_odds_max": 13.6,
    "popularity": 14,
    "scratched": false,
    "horse_status": "",
@@ -124,9 +124,9 @@
   },
   {
    "horse_no": 13,
-   "win_odds": 23,
-   "place_odds_min": 4.8,
-   "place_odds_max": 7.3,
+   "win_odds": 22.8,
+   "place_odds_min": 4.7,
+   "place_odds_max": 7.1,
    "popularity": 6,
    "scratched": false,
    "horse_status": "",
@@ -134,9 +134,9 @@
   },
   {
    "horse_no": 14,
-   "win_odds": 271.3,
-   "place_odds_min": 14.2,
-   "place_odds_max": 22.3,
+   "win_odds": 272,
+   "place_odds_min": 14.4,
+   "place_odds_max": 22.5,
    "popularity": 13,
    "scratched": false,
    "horse_status": "",
@@ -144,8 +144,8 @@
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-16T03:14:12.154Z",
- "sourcePublishedAt": "2026-12-16T12:13:00+09:00",
+ "oddsUpdatedAt": "2026-12-16T03:17:23.210Z",
+ "sourcePublishedAt": "2026-12-16T12:16:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=21&k_raceDate=2026%2F12%2F16&k_raceNo=11"
 }
