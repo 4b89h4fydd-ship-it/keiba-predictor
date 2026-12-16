@@ -426,11 +426,11 @@
      Walk-forward on 2026-12-07..09 (NAR, 143 races) this was closer
      to the actual win rates than either side alone (log loss lower
      than the odds alone on all three days).  It follows the live
-     odds, so it moves with them.  狙い = mixed 勝率 × odds ≥ 1 at
-     under 10x odds, the best-looking rule in that test (110 bets,
-     win return 105%, too few races to call it an edge).  Returns
-     null when any runner lacks odds or an original probability. */
-  var AIM_MAX_ODDS = 10;
+     odds, so it moves with them.  Returns null when any runner
+     lacks odds or an original probability.  (The 狙い rule that
+     used to read this mix — mixed 勝率 × odds ≥ 1 at under 10x
+     odds — was retired on 2026-12-16: the 買い / 狙い displays
+     now follow the day's 厳選 pick, see loadSeisenPick.) */
   var BLEND_MARKS = ['◎', '○', '▲', '△', '☆'];
   /* 中央 mix by time to the off (owner, 2026-12-11: "はい").  Checked on
      past 中央 races the same day: against the 8-10 a.m. odds the
@@ -472,7 +472,7 @@
     rows.forEach(function (row) {
       var o = typeof row.winOdds === 'number' ? row.winOdds : parseFloat(row.winOdds);
       var b = scores[row.number] / total;
-      out[row.number] = { prob: b, aim: b * o >= 1 && o < AIM_MAX_ODDS, mark: '' };
+      out[row.number] = { prob: b, mark: '' };
     });
     /* Marks follow the mixed 勝率 too (owner, 2026-12-10: "半々のやつ
        反映してよ"): ◎○▲△☆ by its order, the same five marks the
@@ -524,6 +524,31 @@
       scopeCache = { date: date, body: body };
       return body;
     }).catch(function () { return null; });
+  }
+
+  /* The day's 厳選 pick for one race (2026-12-16, owner order:
+     the 買い / 狙い displays follow the 厳選 standard).  The
+     scope file's seisen block carries the pick ({horseNumber,
+     horseName, category, plan}); a race without one gets no
+     買い anywhere in the app. */
+  function seisenPickOf(scope, id) {
+    var e = scope && scope.races && scope.races[String(id || '')];
+    if (!e || !e.seisen || !(Number(e.seisen.horseNumber) > 0)) return null;
+    return e.seisen;
+  }
+  function loadSeisenPick(id) {
+    return loadScope().then(function (scope) { return seisenPickOf(scope, id); });
+  }
+  /* A 厳選 pick's plan as text lines: "単勝 5番". */
+  function seisenPlanText(pick) {
+    var lines = [];
+    (Array.isArray(pick.plan) ? pick.plan : []).forEach(function (p) {
+      var combos = (Array.isArray(p.combos) ? p.combos : []).map(function (c) {
+        return (Array.isArray(c) ? c : [c]).map(String).join('-') + '番';
+      });
+      if (combos.length) lines.push(String(p.kind || '') + ' ' + combos.join('・'));
+    });
+    return lines;
   }
 
   /* The day's triple-umantan product file, or null when the
@@ -1421,12 +1446,7 @@
     }
   }
 
-  /* 買い目 / 見送り on the venue race list (owner, 2026-12-10:
-     "見送りとか一覧に出してよ").  Each row's race pack and live odds
-     are read after the list is drawn and the same rule as the race
-     card is applied (狙い = half-and-half 勝率 × odds ≥ 1 under 10x):
-     "買い 5・6番" or "見送り".  Nothing for a settled race or one
-     whose mixed 勝率 cannot be drawn. */
+  /* 買い / 見送り on the venue race list: see fillAimChip. */
   /* 高知の「消し」(2026-12-11, owner "はい"): runners whose rider
      ran down their last Kochi start in the official post-race comment
      (scripts/arvexq_kochi_flags.py).  detail.kochiFlags = {number:
@@ -1461,96 +1481,30 @@
       }, function () { return detail; });
     });
   }
-  function aimNumbers(detail) {
-    if (!detail || (detail.result && detail.result.status === '確定')) return null;
-    var blend = blendedByNumber(raceRows(detail), fourPillarByNumber(detail), detail);
-    if (!blend) return null;
-    var kf = detail.kochiFlags || {};
-    return Object.keys(blend).filter(function (k) { return blend[k].aim && !kf[k]; })
-      .map(Number).sort(function (a, b) { return a - b; });
-  }
-  /* 買い目 (owner 2026-12-12: "買い目は単勝、複勝、ワイドで買いの基準は
-     今と同じで"). The same rule as 狙い — the mixed probability times
-     the odds at least 1, odds under 10 — applied to each bet type:
-       単勝  P(win) x win odds
-       複勝  P(in the money) x the low end of the place odds
-             (top 3, top 2 when 5-7 runners; none under 5)
-       ワイド P(both in the top 3) x the low end of the wide odds
-     P(in the money) and P(pair) come from the mixed win probabilities
-     by the Harville formula. No 消し runner is bought. */
-  function harvilleTop(nums, prob, k) {
-    var inTop = {}, pair = {};
-    nums.forEach(function (n) { inTop[n] = 0; });
-    function rec(chosen, left, p) {
-      if (chosen.length === k) {
-        chosen.forEach(function (a) { inTop[a] += p; });
-        for (var i = 0; i < chosen.length; i++) for (var j = i + 1; j < chosen.length; j++) {
-          var key = Math.min(chosen[i], chosen[j]) + '-' + Math.max(chosen[i], chosen[j]);
-          pair[key] = (pair[key] || 0) + p;
-        }
-        return;
-      }
-      var rest = 0;
-      left.forEach(function (n) { rest += prob[n]; });
-      if (rest <= 0) return;
-      left.forEach(function (n) {
-        rec(chosen.concat([n]), left.filter(function (x) { return x !== n; }), p * prob[n] / rest);
-      });
-    }
-    rec([], nums, 1);
-    return { inTop: inTop, pair: pair };
-  }
-  function betPlan(detail) {
-    var rows = raceRows(detail);
-    var blend = blendedByNumber(rows, fourPillarByNumber(detail), detail);
-    if (!blend) return null;
-    var live = rows.filter(function (r) { return blend[r.number] && !isKeshi(detail, r.number); });
-    var prob = {}, nums = [];
-    rows.forEach(function (r) { if (blend[r.number]) { prob[r.number] = blend[r.number].prob; nums.push(r.number); } });
-    var out = { win: [], place: [], wide: [] };
-    live.forEach(function (r) {
-      var o = Number(r.winOdds);
-      if (blend[r.number].prob * o >= 1 && o < AIM_MAX_ODDS) out.win.push({ n: r.number, odds: o });
-    });
-    var field = nums.length, k = field >= 8 ? 3 : (field >= 5 ? 2 : 0);
-    if (!k) return out;
-    var h3 = harvilleTop(nums, prob, k);
-    var horses = {};
-    (detail.horses || []).forEach(function (h) { horses[h.horseNumber] = h; });
-    live.forEach(function (r) {
-      var h = horses[r.number] || {}, po = Number(h.placeOddsMin);
-      if (isFinite(po) && po > 0 && h3.inTop[r.number] * po >= 1 && po < AIM_MAX_ODDS) {
-        out.place.push({ n: r.number, odds: po });
-      }
-    });
-    if (field >= 8 && Array.isArray(detail.wideOdds)) {
-      var ok = {};
-      live.forEach(function (r) { ok[r.number] = true; });
-      detail.wideOdds.forEach(function (w) {
-        var a = Number(w.a), b = Number(w.b), lo = Number(w.lo);
-        if (!ok[a] || !ok[b] || !(lo > 0)) return;
-        var key = Math.min(a, b) + '-' + Math.max(a, b);
-        if ((h3.pair[key] || 0) * lo >= 1 && lo < AIM_MAX_ODDS) out.wide.push({ key: key, odds: lo });
-      });
-      out.wide.sort(function (x, y) { return x.key < y.key ? -1 : 1; });
-    }
-    return out;
-  }
+  /* 買い / 見送り on the venue race list (owner, 2026-12-16:
+     "厳選みたいにだせよ").  The chip follows the day's 厳選
+     pick: a race the scope file carries a seisen pick for shows
+     "買い N番" with the pick's number; every other unsettled
+     race shows "見送り", and a settled race without a pick shows
+     nothing.  Until today the chip read the 狙い rule (mixed
+     勝率 × odds ≥ 1 at under 10x odds, the same rule as the
+     racecard's 狙い chip and the bets page); measured on
+     2026-12-07..16 (447 settled races), the races that flag
+     marked returned worse on every bet type than the races
+     without it, so the rule is retired everywhere.  期待値馬
+     badges keep their own rule (the signals file): a signal
+     horse that is the 厳選 pick is drawn as the badge itself
+     inside the chip, so it is not listed twice; the other
+     signal horses sit beside the chip. */
   function fillAimChip(chip, id) {
-    loadRaceWithLiveOdds(id).then(function (detail) {
-      var nums = aimNumbers(detail);
-      if (!nums) { chip.remove(); return null; }
-      var plan = betPlan(detail) || { win: [], place: [], wide: [] };
+    Promise.all([loadRaceWithLiveOdds(id), loadSeisenPick(id)]).then(function (pair) {
+      var detail = pair[0], pick = pair[1];
+      var settled = detail.result && detail.result.status === '確定';
+      if (!pick && settled) { chip.remove(); return null; }
       return loadSignals().then(function (signals) {
         var entries = signalEntries(signals, id);
         var byNumber = {};
         entries.forEach(function (e) { byNumber[Number(e.number)] = e; });
-        /* 信号馬 already inside this race's 買い目 are not listed
-           again: their number inside the plan is drawn as the
-           signal badge itself, so the role reads at the place the
-           horse already appears (owner, 2026-12-15: no double
-           display).  Signal horses outside the plan get their
-           badge beside the chip, like the 売れてる / 消し chips. */
         var inPlan = {};
         function numNode(n) {
           var e = byNumber[Number(n)];
@@ -1558,32 +1512,16 @@
           inPlan[Number(n)] = true;
           return signalBadge({ number: n, role: e.role }, true);
         }
-        function joinNodes(nodes, sep) {
-          var frag = document.createDocumentFragment();
-          nodes.forEach(function (nd, i) {
-            if (i) frag.appendChild(document.createTextNode(sep));
-            frag.appendChild(nd);
-          });
-          return frag;
-        }
-        var groups = [];
-        if (plan.win.length) groups.push(['単', plan.win.map(function (b) { return numNode(b.n); })]);
-        if (plan.place.length) groups.push(['複', plan.place.map(function (b) { return numNode(b.n); })]);
-        if (plan.wide.length) groups.push(['ワ', plan.wide.map(function (b) {
-          return joinNodes(String(b.key).split('-').map(numNode), '-');
-        })]);
         chip.textContent = '';
-        if (!groups.length) {
+        if (!pick) {
           chip.textContent = '見送り';
+          chip.className = 'aim-list-chip none';
         } else {
           chip.appendChild(document.createTextNode('買い '));
-          groups.forEach(function (g, gi) {
-            if (gi) chip.appendChild(document.createTextNode(' '));
-            chip.appendChild(document.createTextNode(g[0]));
-            chip.appendChild(joinNodes(g[1], '・'));
-          });
+          chip.appendChild(numNode(Number(pick.horseNumber)));
+          chip.appendChild(document.createTextNode('番'));
+          chip.className = 'aim-list-chip';
         }
-        chip.className = 'aim-list-chip' + (groups.length ? '' : ' none');
         entries.forEach(function (e) {
           if (inPlan[Number(e.number)] || !chip.parentNode) return;
           chip.parentNode.appendChild(signalBadge(e));
@@ -1604,7 +1542,6 @@
       }
     }).catch(function () { chip.remove(); });
   }
-
   function renderRaceList(circuit, track) {
     loadDay().then(function (day) {
       var races = day.races.filter(function (r) {
@@ -2054,8 +1991,10 @@
         slot.appendChild(el('p', 'message', 'このレースの買い目はまだありません（印かオッズがそろっていません）'));
       }
     };
-    loadRaceWithLiveOdds(id).then(function (detail) {
+    Promise.all([loadRaceWithLiveOdds(id), loadSeisenPick(id)]).then(function (pair) {
+      var detail = pair[0];
       raceCache[id] = detail;
+      if (pair[1]) detail.seisenPick = pair[1];
       done(detail);
     }).catch(function () { renderMessage('レース情報がありません'); });
   }
@@ -2065,26 +2004,25 @@
     for (var i = 0; i < k; i++) r = r * (n - i) / (i + 1);
     return Math.round(r);
   }
-  /* 買い目ページ: the rule bets (betPlan) and the 3連 dream slot. */
+  /* 買い目ページ: the 厳選 pick and the 3連 dream slot. */
   function raceBetsBox(detail) {
     var rows = raceRows(detail), fp = fourPillarByNumber(detail);
     var blend = blendedByNumber(rows, fp, detail);
     if (!blend) return null;
     var wrap = el('div', 'bets-page');
-    var plan = betPlan(detail) || { win: [], place: [], wide: [] };
+    /* 厳選の買い目 (2026-12-16): the day's 厳選 pick for this
+       race, nothing else — the old rule bets (確率×オッズが1以上・
+       10倍未満) are retired, see fillAimChip. */
     var sec = el('section', 'bets-sec');
-    sec.appendChild(el('h3', 'bets-h', '基準で選んだ買い目（確率×オッズが1以上・10倍未満）'));
-    var any = false;
-    function line(label, items) {
-      if (!items.length) return;
-      any = true;
-      sec.appendChild(el('p', 'bets-line', label + '　' + items.join('　') + '（各100円）'));
+    sec.appendChild(el('h3', 'bets-h', '厳選の買い目'));
+    var pickLines = detail.seisenPick ? seisenPlanText(detail.seisenPick) : [];
+    if (pickLines.length) {
+      pickLines.forEach(function (t) {
+        sec.appendChild(el('p', 'bets-line', t + '（各100円）'));
+      });
+    } else {
+      sec.appendChild(el('p', 'bets-line none', '見送り（厳選の対象外）'));
     }
-    line('単勝', plan.win.map(function (b) { return b.n + '番（' + b.odds + '倍）'; }));
-    line('複勝', plan.place.map(function (b) { return b.n + '番（' + b.odds + '倍〜）'; }));
-    line('ワイド', plan.wide.map(function (b) { return b.key + '（' + b.odds + '倍〜）'; }));
-    if (!any) sec.appendChild(el('p', 'bets-line none', '見送り（基準を満たす馬券なし）'));
-    if (!detail.wideOdds) sec.appendChild(el('p', 'bets-note', 'ワイドのオッズは発走45分前から入ります'));
     wrap.appendChild(sec);
     /* 3連 夢枠: from the marks only; the probability is the mixed
        勝率 through Harville. 6+ marks = a wide-open race, no 3連. */
@@ -3134,14 +3072,16 @@
           if (hasFp) {
             /* 印 = the original's own order, no odds (owner 2026-12-12:
                "中央の印人気順になってるやん" -> new rank model, "今日からな").
-               The mixed 勝率 and 狙い still use the odds. */
+               The mixed 勝率 still uses the odds. */
             var mk = fp && fp.mark ? fp.mark : '';
             tr.appendChild(el('td', 'mark mark-original', mk));
           }
           var nameTd = el('td', 'name');
           var hn = el('div', 'hname', row.name);
           var kfl = detail.kochiFlags && detail.kochiFlags[String(row.number)];
-          if (blend && blend[row.number] && blend[row.number].aim && !kfl) {
+          /* 狙い = the day's 厳選 pick only (2026-12-16, see
+             fillAimChip); the old mixed-勝率 rule is retired. */
+          if (detail.seisenPick && Number(detail.seisenPick.horseNumber) === Number(row.number) && !kfl) {
             hn.insertBefore(el('span', 'aim-chip', '狙い'), hn.firstChild);
           }
           if (kfl) {
@@ -3180,23 +3120,18 @@
           tbody.appendChild(tr);
         });
         table.appendChild(tbody);
-        /* 買い目 (owner, 2026-12-10: "やぱ買い目出してー"): the 狙い
-           horses' 単勝, 100 yen each, in one line above the card —
-           the rule the half-and-half test liked best (12/07-12/09,
-           104 bets, win return 104%).  None → 見送り.  Not shown once
-           the race is settled, nor where the mixed 勝率 cannot be
-           drawn. */
-        if (blend && !(detail.result && detail.result.status === '確定')) {
-          var plan = betPlan(detail) || { win: [], place: [], wide: [] };
-          var lines = [];
-          if (plan.win.length) lines.push('単勝 ' + plan.win.map(function (b) { return b.n + '番'; }).join('・'));
-          if (plan.place.length) lines.push('複勝 ' + plan.place.map(function (b) { return b.n + '番'; }).join('・'));
-          if (plan.wide.length) lines.push('ワイド ' + plan.wide.map(function (b) { return b.key; }).join('・'));
+        /* 買い目 (owner, 2026-12-10: "やぱ買い目出してー"): one
+           line above the card.  Since 2026-12-16 it carries the
+           day's 厳選 pick for this race and nothing else (see
+           fillAimChip); no pick → 見送り.  Not shown once the
+           race is settled. */
+        if (!(detail.result && detail.result.status === '確定')) {
+          var lines = detail.seisenPick ? seisenPlanText(detail.seisenPick) : [];
           var betBox = el('div', 'aim-bets' + (lines.length ? '' : ' none'));
           betBox.appendChild(el('span', 'aim-bets-label', '買い目'));
           betBox.appendChild(el('span', 'aim-bets-body', lines.length
             ? lines.join(' ／ ') + '（各100円）'
-            : '見送り（基準を満たす馬券なし）'));
+            : '見送り（厳選の対象外）'));
           cardBox.appendChild(betBox);
         }
         cardBox.appendChild(table);
@@ -3218,6 +3153,14 @@
         entries.forEach(function (e) { sigByNo[Number(e.number)] = e; });
         if (app.contains(cardBox)) drawCard();
       }).catch(function () { /* no signals file: card stays as drawn */ });
+      /* The 厳選 pick arrives with the scope file; when this race
+         carries one, redraw once so the 狙い chip and the 買い目
+         box land (2026-12-16). */
+      loadSeisenPick(id).then(function (pick) {
+        if (!pick) return;
+        detail.seisenPick = pick;
+        if (app.contains(cardBox)) drawCard();
+      }).catch(function () { /* no scope file: card stays as drawn */ });
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     loadRaceWithLiveOdds(id).then(function (detail) {
