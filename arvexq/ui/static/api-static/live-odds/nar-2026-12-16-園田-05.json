@@ -14,7 +14,7 @@
   },
   {
    "horse_no": 2,
-   "win_odds": 49.7,
+   "win_odds": 49.8,
    "place_odds_min": 2.4,
    "place_odds_max": 4,
    "popularity": 9,
@@ -24,7 +24,7 @@
   },
   {
    "horse_no": 3,
-   "win_odds": 116.1,
+   "win_odds": 116.4,
    "place_odds_min": 1.2,
    "place_odds_max": 1.8,
    "popularity": 10,
@@ -34,7 +34,7 @@
   },
   {
    "horse_no": 4,
-   "win_odds": 116.1,
+   "win_odds": 116.4,
    "place_odds_min": 9.4,
    "place_odds_max": 17,
    "popularity": 10,
@@ -44,7 +44,7 @@
   },
   {
    "horse_no": 5,
-   "win_odds": 24.8,
+   "win_odds": 24.9,
    "place_odds_min": 7.6,
    "place_odds_max": 13.7,
    "popularity": 4,
@@ -54,17 +54,17 @@
   },
   {
    "horse_no": 6,
-   "win_odds": 40.9,
+   "win_odds": 41,
    "place_odds_min": 3.4,
    "place_odds_max": 6,
-   "popularity": 6,
+   "popularity": 7,
    "scratched": false,
    "horse_status": "",
    "oddsSource": "NAR公式"
   },
   {
    "horse_no": 7,
-   "win_odds": 46.4,
+   "win_odds": 46.5,
    "place_odds_min": 6.4,
    "place_odds_max": 11.5,
    "popularity": 8,
@@ -74,10 +74,10 @@
   },
   {
    "horse_no": 8,
-   "win_odds": 43.5,
+   "win_odds": 38.8,
    "place_odds_min": 9.4,
    "place_odds_max": 17,
-   "popularity": 7,
+   "popularity": 6,
    "scratched": false,
    "horse_status": "",
    "oddsSource": "NAR公式"
@@ -104,7 +104,7 @@
   },
   {
    "horse_no": 11,
-   "win_odds": 34.8,
+   "win_odds": 34.9,
    "place_odds_min": 4.4,
    "place_odds_max": 7.8,
    "popularity": 5,
@@ -114,7 +114,7 @@
   },
   {
    "horse_no": 12,
-   "win_odds": 116.1,
+   "win_odds": 116.4,
    "place_odds_min": 7.6,
    "place_odds_max": 13.7,
    "popularity": 10,
@@ -124,8 +124,8 @@
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-16T02:12:52.786Z",
- "sourcePublishedAt": "2026-12-16T11:12:00+09:00",
+ "oddsUpdatedAt": "2026-12-16T02:16:08.316Z",
+ "sourcePublishedAt": "2026-12-16T11:15:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=27&k_raceDate=2026%2F12%2F16&k_raceNo=5"
 }
