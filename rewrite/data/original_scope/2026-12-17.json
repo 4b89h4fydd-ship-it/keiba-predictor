@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-17",
+ "version": "original-scope-v1",
+ "races": {
+  "nar-2026-12-17-園田-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-園田-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-園田-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-園田-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-園田-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-園田-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-園田-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-園田-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-園田-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-園田-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-園田-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-園田-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-川崎-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-川崎-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-川崎-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-川崎-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-川崎-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-川崎-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-川崎-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-川崎-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-川崎-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-川崎-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-川崎-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-川崎-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-笠松-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-笠松-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-笠松-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-笠松-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-笠松-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-笠松-06": {
+   "categories": [
+    "seisen"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・キャリアが合っている・近走のスピードが上位。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        3
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 3,
+    "horseName": "エヴァンスベイ",
+    "morningOdds": 1.9,
+    "reasons": [
+     "前に行ける（先行力がある）",
+     "キャリアが合っている",
+     "近走のスピードが上位"
+    ]
+   }
+  },
+  "nar-2026-12-17-笠松-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-笠松-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-笠松-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-笠松-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-17-笠松-11": {
+   "categories": [
+    "seisen"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・近走のスピードが上位・この距離での時計が上位。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        8
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 8,
+    "horseName": "トゥレイス",
+    "morningOdds": 1.7,
+    "reasons": [
+     "前に行ける（先行力がある）",
+     "近走のスピードが上位",
+     "この距離での時計が上位"
+    ]
+   }
+  }
+ }
+}
