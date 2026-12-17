@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "updatedAt": "2026-12-17T11:14:40+09:00",
+ "updatedAt": "2026-12-17T11:52:11+09:00",
  "races": {
   "nar-2026-12-17-園田-03": [
    {
@@ -40,6 +40,36 @@
     "name": "アヤサンホープ",
     "winOdds": 11.3,
     "role": "win"
+   }
+  ],
+  "nar-2026-12-17-笠松-04": [
+   {
+    "number": 9,
+    "name": "クリチャーシシー",
+    "winOdds": 15.8,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-17-笠松-06": [
+   {
+    "number": 3,
+    "name": "エヴァンスベイ",
+    "winOdds": 15.8,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-17-笠松-11": [
+   {
+    "number": 3,
+    "name": "パレットフレイバー",
+    "winOdds": 11.9,
+    "role": "winPlace"
+   },
+   {
+    "number": 4,
+    "name": "ワナカ",
+    "winOdds": 10.5,
+    "role": "winPlace"
    }
   ]
  }
