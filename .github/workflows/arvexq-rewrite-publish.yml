@@ -46,7 +46,16 @@ on:
     # before post, and the upgrade guard closes at post-60min — an
     # hourly schedule alone structurally loses that race (2026-11-04
     # morning: several mid-card races missed exactly this way).
-    workflows: ["ARVEXQ Full Prefetch", "ARVEXQ Realtime Sync"]
+    # 2026-12-17: the same starvation recurred in the early morning —
+    # scheduled runs 06:05-10:05 JST never fired and no Prefetch/Sync
+    # completion landed either, so the day's forecasts were not issued
+    # until 10:11 JST and the auto-publish morning slot failed its
+    # completeness gate until 10:37. The netkeiba collection lane and
+    # the odds-history lane kept completing through that window (the
+    # collection lane is also what lands the next day's materials this
+    # publish consumes), so follow their completions too — the same
+    # remedy applied to Result Ingest on 2026-12-15.
+    workflows: ["ARVEXQ Full Prefetch", "ARVEXQ Realtime Sync", "arvexq-netkeiba-collect", "arvexq-odds-history"]
     types: [completed]
     branches: [main]
   workflow_dispatch:
