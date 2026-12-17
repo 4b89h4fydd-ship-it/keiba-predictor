@@ -1,0 +1,1119 @@
+{
+ "date": "2026-12-18",
+ "version": "danger-v1",
+ "method": "facts-only LightGBM (results archive only; no odds, marks or body weight); 1st/2nd favourite by morning odds with own rank >= 5",
+ "model": {
+  "nar": {
+   "trainRaces": 25399
+  }
+ },
+ "checks": {
+  "archiveThrough": "2026-12-17",
+  "errors": [
+   "地方の21/33レースで朝の材料のオッズが無く、アプリの出馬表のオッズを使用"
+  ],
+  "warnings": []
+ },
+ "races": {
+  "nar-2026-12-18-園田-01": {
+   "track": "園田",
+   "raceNumber": 1,
+   "postTime": "10:40",
+   "title": "Ｃ３三３歳以上",
+   "field": 10,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 5,
+     "name": "クァンタムリープ",
+     "popularity": 1,
+     "morningOdds": 2.3,
+     "ownRank": 1,
+     "jockey": "吉村智洋",
+     "danger": false
+    },
+    {
+     "horseNumber": 3,
+     "name": "フロストシティ",
+     "popularity": 2,
+     "morningOdds": 4.3,
+     "ownRank": 4,
+     "jockey": "笹田知宏",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-園田-02": {
+   "track": "園田",
+   "raceNumber": 2,
+   "postTime": "11:10",
+   "title": "ＮｅｗＢｅｇｉｎｎｉｎｇ ２歳初出走",
+   "field": 5,
+   "skipped": "新馬・未出走馬が多いレース"
+  },
+  "nar-2026-12-18-園田-03": {
+   "track": "園田",
+   "raceNumber": 3,
+   "postTime": "11:40",
+   "title": "Ｃ２三３歳以上",
+   "field": 9,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 5,
+     "name": "ヤクジンミョウオウ",
+     "popularity": 1,
+     "morningOdds": 3.0,
+     "ownRank": 6,
+     "jockey": "吉村智洋",
+     "danger": true,
+     "reasons": [
+      {
+       "key": "fig_avg3",
+       "text": "近3走の自前タイム指数がメンバー9頭中9番目",
+       "rank": 9,
+       "of": 9
+      },
+      {
+       "key": "track_fig",
+       "text": "このコースでの自前タイム指数がメンバー9頭中7番目",
+       "rank": 7,
+       "of": 9
+      },
+      {
+       "key": "fig_vs_field",
+       "text": "メンバー内での指数の位置がメンバー9頭中7番目",
+       "rank": 7,
+       "of": 9
+      }
+     ]
+    },
+    {
+     "horseNumber": 9,
+     "name": "デルマサターン",
+     "popularity": 2,
+     "morningOdds": 3.2,
+     "ownRank": 2,
+     "jockey": "竹村達也",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-園田-04": {
+   "track": "園田",
+   "raceNumber": 4,
+   "postTime": "12:10",
+   "title": "ガニメデ賞Ｃ３二３歳以上",
+   "field": 10,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 1,
+     "name": "エイシンサイネリア",
+     "popularity": 1,
+     "morningOdds": 3.5,
+     "ownRank": 5,
+     "jockey": "笹田知宏",
+     "danger": true,
+     "reasons": [
+      {
+       "key": "fig_avg3",
+       "text": "近3走の自前タイム指数がメンバー10頭中10番目",
+       "rank": 10,
+       "of": 10
+      },
+      {
+       "key": "h2h",
+       "text": "今回の相手との対戦成績がメンバー9頭中9番目",
+       "rank": 9,
+       "of": 9
+      },
+      {
+       "key": "behind_avg3",
+       "text": "近3走の勝ち馬との差がメンバー10頭中9番目",
+       "rank": 9,
+       "of": 10
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "name": "フドウミョウオウ",
+     "popularity": 2,
+     "morningOdds": 4.3,
+     "ownRank": 3,
+     "jockey": "吉村智洋",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-園田-05": {
+   "track": "園田",
+   "raceNumber": 5,
+   "postTime": "12:40",
+   "title": "ステップアップ２０２６ ２歳２歳特別",
+   "field": 10,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 7,
+     "name": "スマイルブロック",
+     "popularity": 1,
+     "morningOdds": 2.1,
+     "ownRank": 1,
+     "jockey": "吉村智洋",
+     "danger": false,
+     "note": "未出走のため判定なし"
+    },
+    {
+     "horseNumber": 5,
+     "name": "モーモーインパクト",
+     "popularity": 2,
+     "morningOdds": 3.5,
+     "ownRank": 2,
+     "jockey": "下原理",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-園田-06": {
+   "track": "園田",
+   "raceNumber": 6,
+   "postTime": "13:10",
+   "title": "Ｃ３ ３歳以上",
+   "field": 12,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 1,
+     "name": "ククナジンク",
+     "popularity": 1,
+     "morningOdds": 1.8,
+     "ownRank": 2,
+     "jockey": "廣瀬航",
+     "danger": false
+    },
+    {
+     "horseNumber": 4,
+     "name": "モズセンピロ",
+     "popularity": 2,
+     "morningOdds": 3.6,
+     "ownRank": 4,
+     "jockey": "南部楓馬",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-園田-07": {
+   "track": "園田",
+   "raceNumber": 7,
+   "postTime": "13:40",
+   "title": "Ｃ３一３歳以上",
+   "field": 10,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 10,
+     "name": "ユナピンクゴールド",
+     "popularity": 1,
+     "morningOdds": 2.8,
+     "ownRank": 3,
+     "jockey": "大山真吾",
+     "danger": false
+    },
+    {
+     "horseNumber": 2,
+     "name": "グティ",
+     "popularity": 2,
+     "morningOdds": 3.7,
+     "ownRank": 4,
+     "jockey": "吉村智洋",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-園田-08": {
+   "track": "園田",
+   "raceNumber": 8,
+   "postTime": "14:15",
+   "title": "Ｃ２二３歳以上",
+   "field": 9,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 9,
+     "name": "プシュパ",
+     "popularity": 1,
+     "morningOdds": 1.7,
+     "ownRank": 2,
+     "jockey": "小谷哲平",
+     "danger": false
+    },
+    {
+     "horseNumber": 5,
+     "name": "ダイシンパルス",
+     "popularity": 2,
+     "morningOdds": 2.9,
+     "ownRank": 1,
+     "jockey": "吉村智洋",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-園田-09": {
+   "track": "園田",
+   "raceNumber": 9,
+   "postTime": "14:55",
+   "title": "Ｃ２一３歳以上",
+   "field": 9,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 9,
+     "name": "クロスボーダー",
+     "popularity": 1,
+     "morningOdds": 1.2,
+     "ownRank": 1,
+     "jockey": "小牧太",
+     "danger": false
+    },
+    {
+     "horseNumber": 4,
+     "name": "ノリウッドテール",
+     "popularity": 2,
+     "morningOdds": 8.7,
+     "ownRank": 3,
+     "jockey": "下原理",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-園田-10": {
+   "track": "園田",
+   "raceNumber": 10,
+   "postTime": "15:26",
+   "title": "モミノキ賞Ｃ１ ３歳以上特別",
+   "field": 12,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 1,
+     "name": "ブラックジャック",
+     "popularity": 1,
+     "morningOdds": 2.1,
+     "ownRank": 1,
+     "jockey": "杉浦健太",
+     "danger": false
+    },
+    {
+     "horseNumber": 4,
+     "name": "キミガスキダ",
+     "popularity": 2,
+     "morningOdds": 2.9,
+     "ownRank": 3,
+     "jockey": "廣瀬航",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-園田-11": {
+   "track": "園田",
+   "raceNumber": 11,
+   "postTime": "16:00",
+   "title": "近江米特別Ｂ１Ｂ２ ３歳以上",
+   "field": 12,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 9,
+     "name": "ジェイエルバース",
+     "popularity": 1,
+     "morningOdds": 1.5,
+     "ownRank": 9,
+     "jockey": "南部楓馬",
+     "danger": true,
+     "reasons": [
+      {
+       "key": "fig_avg3",
+       "text": "近3走の自前タイム指数がメンバー12頭中11番目",
+       "rank": 11,
+       "of": 12
+      },
+      {
+       "key": "fig_vs_field",
+       "text": "メンバー内での指数の位置がメンバー12頭中11番目",
+       "rank": 11,
+       "of": 12
+      },
+      {
+       "key": "jock_trk_wr",
+       "text": "騎手のこのコースの勝率がメンバー12頭中11番目",
+       "rank": 11,
+       "of": 12
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "name": "スマートビビット",
+     "popularity": 2,
+     "morningOdds": 7.6,
+     "ownRank": 2,
+     "jockey": "廣瀬航",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-園田-12": {
+   "track": "園田",
+   "raceNumber": 12,
+   "postTime": "16:35",
+   "title": "プリンセチア賞Ｃ２ ３歳以上",
+   "field": 12,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 1,
+     "name": "スノーガーネット",
+     "popularity": 1,
+     "morningOdds": 3.2,
+     "ownRank": 3,
+     "jockey": "吉村智洋",
+     "danger": false
+    },
+    {
+     "horseNumber": 8,
+     "name": "アークブリッツ",
+     "popularity": 2,
+     "morningOdds": 3.6,
+     "ownRank": 8,
+     "jockey": "山本屋太",
+     "danger": true,
+     "reasons": [
+      {
+       "key": "jock_trk_wr",
+       "text": "騎手のこのコースの勝率がメンバー12頭中12番目",
+       "rank": 12,
+       "of": 12
+      }
+     ]
+    }
+   ]
+  },
+  "nar-2026-12-18-川崎-01": {
+   "track": "川崎",
+   "raceNumber": 1,
+   "postTime": "14:45",
+   "title": "スパーキングデビュー新馬２歳９ロ",
+   "field": 10,
+   "skipped": "新馬・未出走馬が多いレース"
+  },
+  "nar-2026-12-18-川崎-02": {
+   "track": "川崎",
+   "raceNumber": 2,
+   "postTime": "15:15",
+   "title": "スパーキングデビュー新馬２歳８イ",
+   "field": 10,
+   "skipped": "新馬・未出走馬が多いレース"
+  },
+  "nar-2026-12-18-川崎-03": {
+   "track": "川崎",
+   "raceNumber": 3,
+   "postTime": "15:45",
+   "title": "ジングルベル賞２歳２",
+   "field": 9,
+   "oddsSource": "morning-materials",
+   "favourites": [
+    {
+     "horseNumber": 2,
+     "name": "ワタボウ",
+     "popularity": 1,
+     "morningOdds": 1.9,
+     "ownRank": 2,
+     "jockey": "笹川翼",
+     "danger": false,
+     "note": "未出走のため判定なし"
+    },
+    {
+     "horseNumber": 7,
+     "name": "ララソレイユ",
+     "popularity": 2,
+     "morningOdds": 3.2,
+     "ownRank": 1,
+     "jockey": "矢野貴之",
+     "danger": false,
+     "note": "未出走のため判定なし"
+    }
+   ]
+  },
+  "nar-2026-12-18-川崎-04": {
+   "track": "川崎",
+   "raceNumber": 4,
+   "postTime": "16:15",
+   "title": "パネトーネ賞２歳選定牝馬",
+   "field": 10,
+   "oddsSource": "morning-materials",
+   "favourites": [
+    {
+     "horseNumber": 7,
+     "name": "アーキフェザー",
+     "popularity": 1,
+     "morningOdds": 2.0,
+     "ownRank": 2,
+     "jockey": "矢野貴之",
+     "danger": false
+    },
+    {
+     "horseNumber": 5,
+     "name": "シャンハイハニー",
+     "popularity": 2,
+     "morningOdds": 4.8,
+     "ownRank": 4,
+     "jockey": "野畑凌",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-川崎-05": {
+   "track": "川崎",
+   "raceNumber": 5,
+   "postTime": "16:45",
+   "title": "ティング賞３歳３",
+   "field": 9,
+   "oddsSource": "morning-materials",
+   "favourites": [
+    {
+     "horseNumber": 5,
+     "name": "リバーブレーション",
+     "popularity": 1,
+     "morningOdds": 1.3,
+     "ownRank": 1,
+     "jockey": "野畑凌",
+     "danger": false
+    },
+    {
+     "horseNumber": 4,
+     "name": "コッシーブリリアン",
+     "popularity": 2,
+     "morningOdds": 3.3,
+     "ownRank": 3,
+     "jockey": "笹川翼",
+     "danger": false,
+     "note": "未出走のため判定なし"
+    }
+   ]
+  },
+  "nar-2026-12-18-川崎-06": {
+   "track": "川崎",
+   "raceNumber": 6,
+   "postTime": "17:15",
+   "title": "寒雷（かんらい）賞Ｃ２選定馬",
+   "field": 11,
+   "oddsSource": "morning-materials",
+   "favourites": [
+    {
+     "horseNumber": 2,
+     "name": "トラステッド",
+     "popularity": 1,
+     "morningOdds": 1.3,
+     "ownRank": 1,
+     "jockey": "笹川翼",
+     "danger": false
+    },
+    {
+     "horseNumber": 3,
+     "name": "ポートエレン",
+     "popularity": 2,
+     "morningOdds": 5.7,
+     "ownRank": 2,
+     "jockey": "小野楓馬",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-川崎-07": {
+   "track": "川崎",
+   "raceNumber": 7,
+   "postTime": "17:45",
+   "title": "Ｃ２五 六",
+   "field": 12,
+   "oddsSource": "morning-materials",
+   "favourites": [
+    {
+     "horseNumber": 10,
+     "name": "ルナティックブルー",
+     "popularity": 1,
+     "morningOdds": 2.9,
+     "ownRank": 8,
+     "jockey": "古岡勇樹",
+     "danger": true,
+     "reasons": [
+      {
+       "key": "resid_avg3",
+       "text": "位置取り・展開を差し引いた近走の内容がメンバー12頭中10番目",
+       "rank": 10,
+       "of": 12
+      },
+      {
+       "key": "behind_avg3",
+       "text": "近3走の勝ち馬との差がメンバー12頭中9番目",
+       "rank": 9,
+       "of": 12
+      },
+      {
+       "key": "fin_avg3",
+       "text": "近3走の着順がメンバー12頭中9番目",
+       "rank": 9,
+       "of": 12
+      }
+     ]
+    },
+    {
+     "horseNumber": 11,
+     "name": "ヤマニントレモロ",
+     "popularity": 2,
+     "morningOdds": 3.1,
+     "ownRank": 1,
+     "jockey": "伊藤裕人",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-川崎-08": {
+   "track": "川崎",
+   "raceNumber": 8,
+   "postTime": "18:20",
+   "title": "長きに亘りご声援ありがとうございました賞Ｃ２五 六",
+   "field": 12,
+   "oddsSource": "morning-materials",
+   "favourites": [
+    {
+     "horseNumber": 11,
+     "name": "マイブリッジ",
+     "popularity": 1,
+     "morningOdds": 1.6,
+     "ownRank": 1,
+     "jockey": "野畑凌",
+     "danger": false
+    },
+    {
+     "horseNumber": 5,
+     "name": "モリインビクタス",
+     "popularity": 2,
+     "morningOdds": 4.0,
+     "ownRank": 4,
+     "jockey": "藤本現暉",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-川崎-09": {
+   "track": "川崎",
+   "raceNumber": 9,
+   "postTime": "18:55",
+   "title": "今まで応援ありがとうございました！賞Ｃ１選定馬",
+   "field": 13,
+   "oddsSource": "morning-materials",
+   "favourites": [
+    {
+     "horseNumber": 5,
+     "name": "ナリノボガート",
+     "popularity": 1,
+     "morningOdds": 5.3,
+     "ownRank": 1,
+     "jockey": "町田直希",
+     "danger": false
+    },
+    {
+     "horseNumber": 9,
+     "name": "ロジキセキ",
+     "popularity": 2,
+     "morningOdds": 5.6,
+     "ownRank": 7,
+     "jockey": "野畑凌",
+     "danger": true,
+     "reasons": [
+      {
+       "key": "track_fig",
+       "text": "このコースでの自前タイム指数がメンバー13頭中13番目",
+       "rank": 13,
+       "of": 13
+      },
+      {
+       "key": "fig_avg3",
+       "text": "近3走の自前タイム指数がメンバー13頭中11番目",
+       "rank": 11,
+       "of": 13
+      },
+      {
+       "key": "h2h",
+       "text": "今回の相手との対戦成績がメンバー10頭中8番目",
+       "rank": 8,
+       "of": 10
+      }
+     ]
+    }
+   ]
+  },
+  "nar-2026-12-18-川崎-10": {
+   "track": "川崎",
+   "raceNumber": 10,
+   "postTime": "19:30",
+   "title": "山林堂信彦・藤江渉引退記念Ｂ３選定馬",
+   "field": 10,
+   "oddsSource": "morning-materials",
+   "favourites": [
+    {
+     "horseNumber": 9,
+     "name": "ディセプティコン",
+     "popularity": 1,
+     "morningOdds": 2.4,
+     "ownRank": 1,
+     "jockey": "町田直希",
+     "danger": false
+    },
+    {
+     "horseNumber": 8,
+     "name": "ロッカバイベイビー",
+     "popularity": 2,
+     "morningOdds": 2.6,
+     "ownRank": 3,
+     "jockey": "野畑凌",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-川崎-11": {
+   "track": "川崎",
+   "raceNumber": 11,
+   "postTime": "20:10",
+   "title": "やまなし畜産特別Ｂ１二Ｂ２一",
+   "field": 14,
+   "oddsSource": "morning-materials",
+   "favourites": [
+    {
+     "horseNumber": 8,
+     "name": "フェスタリア",
+     "popularity": 1,
+     "morningOdds": 3.6,
+     "ownRank": 4,
+     "jockey": "笹川翼",
+     "danger": false
+    },
+    {
+     "horseNumber": 2,
+     "name": "ホッコーソムニウム",
+     "popularity": 2,
+     "morningOdds": 4.2,
+     "ownRank": 2,
+     "jockey": "佐野遥久",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-川崎-12": {
+   "track": "川崎",
+   "raceNumber": 12,
+   "postTime": "20:50",
+   "title": "４８ｔｈ ホワイトクリスマス賞Ｃ１Ｃ２白毛芦毛選定馬",
+   "field": 10,
+   "oddsSource": "morning-materials",
+   "favourites": [
+    {
+     "horseNumber": 7,
+     "name": "リコータロス",
+     "popularity": 1,
+     "morningOdds": 2.0,
+     "ownRank": 2,
+     "jockey": "藤本現暉",
+     "danger": false
+    },
+    {
+     "horseNumber": 8,
+     "name": "フルミネビアンコ",
+     "popularity": 2,
+     "morningOdds": 2.5,
+     "ownRank": 1,
+     "jockey": "櫻井光輔",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-笠松-01": {
+   "track": "笠松",
+   "raceNumber": 1,
+   "postTime": "10:25",
+   "title": "Ｃ６組",
+   "field": 7,
+   "oddsSource": "morning-materials",
+   "favourites": [
+    {
+     "horseNumber": 2,
+     "name": "オセアフェアモント",
+     "popularity": 1,
+     "morningOdds": 1.5,
+     "ownRank": 1,
+     "jockey": "筒井勇介",
+     "danger": false
+    },
+    {
+     "horseNumber": 7,
+     "name": "レディソフィア",
+     "popularity": 2,
+     "morningOdds": 2.3,
+     "ownRank": 2,
+     "jockey": "渡辺竜也",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-笠松-02": {
+   "track": "笠松",
+   "raceNumber": 2,
+   "postTime": "10:55",
+   "title": "マリステラさんいつもありがとうＣ５",
+   "field": 7,
+   "oddsSource": "morning-materials",
+   "favourites": [
+    {
+     "horseNumber": 5,
+     "name": "ファインブライト",
+     "popularity": 1,
+     "morningOdds": 1.3,
+     "ownRank": 2,
+     "jockey": "加藤聡一",
+     "danger": false
+    },
+    {
+     "horseNumber": 7,
+     "name": "テンカラットレター",
+     "popularity": 2,
+     "morningOdds": 5.3,
+     "ownRank": 1,
+     "jockey": "東川慎",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-笠松-03": {
+   "track": "笠松",
+   "raceNumber": 3,
+   "postTime": "11:25",
+   "title": "はるき２才誕生おめでとうレースＣ４",
+   "field": 7,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 1,
+     "name": "タイセイフリーデン",
+     "popularity": 1,
+     "morningOdds": 1.5,
+     "ownRank": 2,
+     "jockey": "渡辺竜也",
+     "danger": false
+    },
+    {
+     "horseNumber": 7,
+     "name": "アンヘリート",
+     "popularity": 2,
+     "morningOdds": 2.8,
+     "ownRank": 1,
+     "jockey": "横川怜央",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-笠松-04": {
+   "track": "笠松",
+   "raceNumber": 4,
+   "postTime": "11:55",
+   "title": "山口優輔☆京大１４年完走記念Ｃ３",
+   "field": 7,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 2,
+     "name": "ショウリュウアサヒ",
+     "popularity": 1,
+     "morningOdds": 1.9,
+     "ownRank": 2,
+     "jockey": "塚本征吾",
+     "danger": false
+    },
+    {
+     "horseNumber": 4,
+     "name": "ペプチドエレノア",
+     "popularity": 2,
+     "morningOdds": 3.0,
+     "ownRank": 3,
+     "jockey": "筒井勇介",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-笠松-05": {
+   "track": "笠松",
+   "raceNumber": 5,
+   "postTime": "12:25",
+   "title": "還暦第６０回オグリン生誕祭Ｃ２",
+   "field": 8,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 5,
+     "name": "エルモサカスターノ",
+     "popularity": 1,
+     "morningOdds": 2.1,
+     "ownRank": 1,
+     "jockey": "丸野勝虎",
+     "danger": false
+    },
+    {
+     "horseNumber": 8,
+     "name": "ココナッツコースト",
+     "popularity": 2,
+     "morningOdds": 2.8,
+     "ownRank": 4,
+     "jockey": "渡辺竜也",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-笠松-06": {
+   "track": "笠松",
+   "raceNumber": 6,
+   "postTime": "12:55",
+   "title": "Ｂ７組",
+   "field": 7,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 3,
+     "name": "ケルティックハーツ",
+     "popularity": 1,
+     "morningOdds": 1.9,
+     "ownRank": 1,
+     "jockey": "加藤聡一",
+     "danger": false
+    },
+    {
+     "horseNumber": 7,
+     "name": "シャンデリュイーズ",
+     "popularity": 2,
+     "morningOdds": 2.5,
+     "ownRank": 4,
+     "jockey": "深澤杏花",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-笠松-07": {
+   "track": "笠松",
+   "raceNumber": 7,
+   "postTime": "13:25",
+   "title": "Ｂ６組",
+   "field": 8,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 4,
+     "name": "レイノルズナンバー",
+     "popularity": 1,
+     "morningOdds": 1.2,
+     "ownRank": 1,
+     "jockey": "渡辺竜也",
+     "danger": false
+    },
+    {
+     "horseNumber": 3,
+     "name": "ヴェルメイユドール",
+     "popularity": 2,
+     "morningOdds": 15.8,
+     "ownRank": 2,
+     "jockey": "東川慎",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-笠松-08": {
+   "track": "笠松",
+   "raceNumber": 8,
+   "postTime": "13:55",
+   "title": "Ｂ５組",
+   "field": 7,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 5,
+     "name": "グランシャン",
+     "popularity": 1,
+     "morningOdds": 1.4,
+     "ownRank": 1,
+     "jockey": "塚本征吾",
+     "danger": false
+    },
+    {
+     "horseNumber": 1,
+     "name": "グレートジーンズ",
+     "popularity": 2,
+     "morningOdds": 5.0,
+     "ownRank": 5,
+     "jockey": "加藤聡一",
+     "danger": true,
+     "reasons": [
+      {
+       "key": "track_fig",
+       "text": "このコースでの自前タイム指数がメンバー7頭中6番目",
+       "rank": 6,
+       "of": 7
+      },
+      {
+       "key": "h2h",
+       "text": "今回の相手との対戦成績がメンバー6頭中5番目",
+       "rank": 5,
+       "of": 6
+      },
+      {
+       "key": "fig_avg3",
+       "text": "近3走の自前タイム指数がメンバー7頭中4番目",
+       "rank": 4,
+       "of": 7
+      }
+     ]
+    }
+   ]
+  },
+  "nar-2026-12-18-笠松-09": {
+   "track": "笠松",
+   "raceNumber": 9,
+   "postTime": "14:25",
+   "title": "Ｂ４組",
+   "field": 8,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 1,
+     "name": "バルフルール",
+     "popularity": 1,
+     "morningOdds": 1.6,
+     "ownRank": 1,
+     "jockey": "渡辺竜也",
+     "danger": false
+    },
+    {
+     "horseNumber": 5,
+     "name": "テーオーウィルソン",
+     "popularity": 2,
+     "morningOdds": 4.3,
+     "ownRank": 4,
+     "jockey": "望月洵輝",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-笠松-10": {
+   "track": "笠松",
+   "raceNumber": 10,
+   "postTime": "15:00",
+   "title": "アイスチューリップ特別Ｃ１－２",
+   "field": 8,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 3,
+     "name": "オラロア",
+     "popularity": 1,
+     "morningOdds": 1.6,
+     "ownRank": 1,
+     "jockey": "渡辺竜也",
+     "danger": false
+    },
+    {
+     "horseNumber": 2,
+     "name": "サンモリッツ",
+     "popularity": 2,
+     "morningOdds": 3.0,
+     "ownRank": 2,
+     "jockey": "松本一心",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-笠松-11": {
+   "track": "笠松",
+   "raceNumber": 11,
+   "postTime": "15:35",
+   "title": "スノードロップ特別Ｃ１－１",
+   "field": 8,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 7,
+     "name": "クールチェンジ",
+     "popularity": 1,
+     "morningOdds": 1.4,
+     "ownRank": 1,
+     "jockey": "明星晴大",
+     "danger": false
+    },
+    {
+     "horseNumber": 1,
+     "name": "リュウジンマル",
+     "popularity": 2,
+     "morningOdds": 7.3,
+     "ownRank": 2,
+     "jockey": "横川怜央",
+     "danger": false
+    }
+   ]
+  },
+  "nar-2026-12-18-笠松-12": {
+   "track": "笠松",
+   "raceNumber": 12,
+   "postTime": "16:10",
+   "title": "Ｂ級サバイバル選抜",
+   "field": 10,
+   "oddsSource": "app-card",
+   "favourites": [
+    {
+     "horseNumber": 2,
+     "name": "リオサラ",
+     "popularity": 1,
+     "morningOdds": 3.8,
+     "ownRank": 1,
+     "jockey": "筒井勇介",
+     "danger": false
+    },
+    {
+     "horseNumber": 10,
+     "name": "ミカエル",
+     "popularity": 2,
+     "morningOdds": 3.8,
+     "ownRank": 5,
+     "jockey": "望月洵輝",
+     "danger": true,
+     "reasons": [
+      {
+       "key": "track_fig",
+       "text": "このコースでの自前タイム指数がメンバー10頭中10番目",
+       "rank": 10,
+       "of": 10
+      },
+      {
+       "key": "resid_avg3",
+       "text": "位置取り・展開を差し引いた近走の内容がメンバー10頭中10番目",
+       "rank": 10,
+       "of": 10
+      },
+      {
+       "key": "fig_avg3",
+       "text": "近3走の自前タイム指数がメンバー10頭中9番目",
+       "rank": 9,
+       "of": 10
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

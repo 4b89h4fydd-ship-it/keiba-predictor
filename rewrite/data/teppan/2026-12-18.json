@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-18",
+ "method": "teppan-benter-v1",
+ "generatedAt": "2026-12-18T08:14:51+09:00",
+ "trainedRaces": 23586,
+ "marketCoef": 1.0462,
+ "threshold": 0.2197,
+ "racesChecked": 35,
+ "minOdds": 1.0,
+ "record": {
+  "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
+  "horses": 1550,
+  "winRate": 0.561,
+  "winROI": 0.92,
+  "placeROI": 0.88
+ },
+ "picks": [
+  {
+   "raceId": "nar-2026-12-18-笠松-01",
+   "track": "笠松",
+   "raceNumber": 1,
+   "startTime": "10:25",
+   "course": "ダート1580m",
+   "horseNumber": 2,
+   "name": "オセアフェアモント",
+   "morningOdds": 1.5,
+   "score": 0.3449,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "近走のスピードが上位",
+    "この距離での時計が上位"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-18-園田-01",
+   "track": "園田",
+   "raceNumber": 1,
+   "startTime": "10:40",
+   "course": "ダート1400m",
+   "horseNumber": 5,
+   "name": "クァンタムリープ",
+   "morningOdds": 2.3,
+   "score": 0.3854,
+   "reasons": [
+    "近走の着順が安定している",
+    "この距離での時計が上位",
+    "このコースでの時計が上位"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-18-笠松-12",
+   "track": "笠松",
+   "raceNumber": 12,
+   "startTime": "16:10",
+   "course": "ダート1400m",
+   "horseNumber": 2,
+   "name": "リオサラ",
+   "morningOdds": 3.8,
+   "score": 0.353,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "近走の着順が安定している",
+    "前走の着順が良い"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-18-川崎-06",
+   "track": "川崎",
+   "raceNumber": 6,
+   "startTime": "17:15",
+   "course": "ダート900m",
+   "horseNumber": 2,
+   "name": "トラステッド",
+   "morningOdds": 1.3,
+   "score": 0.2661,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "近走のスピードが上位",
+    "この距離での時計が上位"
+   ]
+  }
+ ]
+}

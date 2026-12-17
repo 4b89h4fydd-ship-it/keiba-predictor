@@ -1,0 +1,820 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "triple-umantan",
+ "date": "2026-12-18",
+ "venue": "川崎",
+ "races": [
+  {
+   "raceId": "nar-2026-12-18-川崎-10",
+   "track": "川崎",
+   "raceNumber": 10,
+   "title": "山林堂信彦・藤江渉引退記念Ｂ３選定馬",
+   "startTime": "19:30",
+   "candidates": [
+    {
+     "number": 9,
+     "name": "ディセプティコン",
+     "winProbability": 0.3307,
+     "winOdds": 2.4,
+     "marketProbability": 0.330748
+    },
+    {
+     "number": 8,
+     "name": "ロッカバイベイビー",
+     "winProbability": 0.3053,
+     "winOdds": 2.6,
+     "marketProbability": 0.305306
+    },
+    {
+     "number": 5,
+     "name": "ポッドデューク",
+     "winProbability": 0.1654,
+     "winOdds": 4.8,
+     "marketProbability": 0.165374
+    },
+    {
+     "number": 3,
+     "name": "ラタランテラ",
+     "winProbability": 0.0696,
+     "winOdds": 11.4,
+     "marketProbability": 0.069631
+    },
+    {
+     "number": 10,
+     "name": "ムーランアルザン",
+     "winProbability": 0.0301,
+     "winOdds": 26.4,
+     "marketProbability": 0.030068
+    },
+    {
+     "number": 6,
+     "name": "モントーク",
+     "winProbability": 0.0259,
+     "winOdds": 30.7,
+     "marketProbability": 0.025857
+    },
+    {
+     "number": 2,
+     "name": "ビターメロン",
+     "winProbability": 0.0238,
+     "winOdds": 33.3,
+     "marketProbability": 0.023838
+    },
+    {
+     "number": 1,
+     "name": "タイセイフランク",
+     "winProbability": 0.0215,
+     "winOdds": 36.9,
+     "marketProbability": 0.021512
+    },
+    {
+     "number": 4,
+     "name": "トリプルアクセル",
+     "winProbability": 0.0143,
+     "winOdds": 55.5,
+     "marketProbability": 0.014303
+    },
+    {
+     "number": 7,
+     "name": "ランラン",
+     "winProbability": 0.0134,
+     "winOdds": 59.4,
+     "marketProbability": 0.013364
+    }
+   ],
+   "oddsUpdatedAt": "07:58:45",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 9,
+     "firstName": "ディセプティコン",
+     "secondNumber": 8,
+     "secondName": "ロッカバイベイビー",
+     "prob": 0.119185,
+     "reason": "本線。9番ディセプティコンが勝ち、8番ロッカバイベイビーが2着に来る組み合わせ（1着→2着の推定11.9%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "ロッカバイベイビー",
+     "secondNumber": 9,
+     "secondName": "ディセプティコン",
+     "prob": 0.114276,
+     "reason": "押さえ。8番ロッカバイベイビーが勝ち、9番ディセプティコンが2着に来る組み合わせ（1着→2着の推定11.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 9,
+     "firstName": "ディセプティコン",
+     "secondNumber": 5,
+     "secondName": "ポッドデューク",
+     "prob": 0.075252,
+     "reason": "押さえ。9番ディセプティコンが勝ち、5番ポッドデュークが2着に来る組み合わせ（1着→2着の推定7.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "ロッカバイベイビー",
+     "secondNumber": 5,
+     "secondName": "ポッドデューク",
+     "prob": 0.067949,
+     "reason": "押さえ。8番ロッカバイベイビーが勝ち、5番ポッドデュークが2着に来る組み合わせ（1着→2着の推定6.8%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-18-川崎-11",
+   "track": "川崎",
+   "raceNumber": 11,
+   "title": "やまなし畜産特別Ｂ１二Ｂ２一",
+   "startTime": "20:10",
+   "candidates": [
+    {
+     "number": 8,
+     "name": "フェスタリア",
+     "winProbability": 0.2226,
+     "winOdds": 3.6,
+     "marketProbability": 0.222633
+    },
+    {
+     "number": 2,
+     "name": "ホッコーソムニウム",
+     "winProbability": 0.1908,
+     "winOdds": 4.2,
+     "marketProbability": 0.190828
+    },
+    {
+     "number": 5,
+     "name": "ヤギリアイビス",
+     "winProbability": 0.1406,
+     "winOdds": 5.7,
+     "marketProbability": 0.14061
+    },
+    {
+     "number": 7,
+     "name": "ピーターライズ",
+     "winProbability": 0.1252,
+     "winOdds": 6.4,
+     "marketProbability": 0.125231
+    },
+    {
+     "number": 12,
+     "name": "スメラギ",
+     "winProbability": 0.0891,
+     "winOdds": 9.0,
+     "marketProbability": 0.089053
+    },
+    {
+     "number": 3,
+     "name": "ミーヴァトン",
+     "winProbability": 0.0626,
+     "winOdds": 12.8,
+     "marketProbability": 0.062616
+    },
+    {
+     "number": 9,
+     "name": "ドウザンワン",
+     "winProbability": 0.0355,
+     "winOdds": 22.6,
+     "marketProbability": 0.035464
+    },
+    {
+     "number": 6,
+     "name": "メンタイマヨ",
+     "winProbability": 0.0353,
+     "winOdds": 22.7,
+     "marketProbability": 0.035307
+    },
+    {
+     "number": 4,
+     "name": "ミスマルゴー",
+     "winProbability": 0.028,
+     "winOdds": 28.6,
+     "marketProbability": 0.028024
+    },
+    {
+     "number": 13,
+     "name": "レグノ",
+     "winProbability": 0.0263,
+     "winOdds": 30.5,
+     "marketProbability": 0.026278
+    },
+    {
+     "number": 1,
+     "name": "キエティスム",
+     "winProbability": 0.0181,
+     "winOdds": 44.3,
+     "marketProbability": 0.018092
+    },
+    {
+     "number": 11,
+     "name": "シュガーコルト",
+     "winProbability": 0.0161,
+     "winOdds": 49.9,
+     "marketProbability": 0.016062
+    },
+    {
+     "number": 10,
+     "name": "ナガタエース",
+     "winProbability": 0.0087,
+     "winOdds": 91.6,
+     "marketProbability": 0.00875
+    },
+    {
+     "number": 14,
+     "name": "サポーズドトゥキル",
+     "winProbability": 0.0011,
+     "winOdds": 762.2,
+     "marketProbability": 0.001052
+    }
+   ],
+   "oddsUpdatedAt": "07:58:45",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 8,
+     "firstName": "フェスタリア",
+     "secondNumber": 2,
+     "secondName": "ホッコーソムニウム",
+     "prob": 0.044549,
+     "reason": "本線。8番フェスタリアが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "ホッコーソムニウム",
+     "secondNumber": 8,
+     "secondName": "フェスタリア",
+     "prob": 0.041839,
+     "reason": "押さえ。2番ホッコーソムニウムが勝ち、8番フェスタリアが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "フェスタリア",
+     "secondNumber": 5,
+     "secondName": "ヤギリアイビス",
+     "prob": 0.03543,
+     "reason": "押さえ。8番フェスタリアが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "フェスタリア",
+     "secondNumber": 7,
+     "secondName": "ピーターライズ",
+     "prob": 0.032482,
+     "reason": "押さえ。8番フェスタリアが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 5,
+     "firstName": "ヤギリアイビス",
+     "secondNumber": 8,
+     "secondName": "フェスタリア",
+     "prob": 0.029643,
+     "reason": "押さえ。5番ヤギリアイビスが勝ち、8番フェスタリアが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "ホッコーソムニウム",
+     "secondNumber": 5,
+     "secondName": "ヤギリアイビス",
+     "prob": 0.029641,
+     "reason": "押さえ。2番ホッコーソムニウムが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-18-川崎-12",
+   "track": "川崎",
+   "raceNumber": 12,
+   "title": "４８ｔｈ ホワイトクリスマス賞Ｃ１Ｃ２白毛芦毛選定馬",
+   "startTime": "20:50",
+   "candidates": [
+    {
+     "number": 7,
+     "name": "リコータロス",
+     "winProbability": 0.4041,
+     "winOdds": 2.0,
+     "marketProbability": 0.4041
+    },
+    {
+     "number": 8,
+     "name": "フルミネビアンコ",
+     "winProbability": 0.3233,
+     "winOdds": 2.5,
+     "marketProbability": 0.32328
+    },
+    {
+     "number": 6,
+     "name": "ノベンバーステップ",
+     "winProbability": 0.1206,
+     "winOdds": 6.7,
+     "marketProbability": 0.120627
+    },
+    {
+     "number": 9,
+     "name": "ビジューメファ",
+     "winProbability": 0.0459,
+     "winOdds": 17.6,
+     "marketProbability": 0.04592
+    },
+    {
+     "number": 4,
+     "name": "マイネルイージス",
+     "winProbability": 0.043,
+     "winOdds": 18.8,
+     "marketProbability": 0.042989
+    },
+    {
+     "number": 2,
+     "name": "スノーエルヴァ",
+     "winProbability": 0.0292,
+     "winOdds": 27.7,
+     "marketProbability": 0.029177
+    },
+    {
+     "number": 1,
+     "name": "シュヴァイゲン",
+     "winProbability": 0.0126,
+     "winOdds": 64.3,
+     "marketProbability": 0.012569
+    },
+    {
+     "number": 5,
+     "name": "ヒロイックバイオ",
+     "winProbability": 0.0076,
+     "winOdds": 106.1,
+     "marketProbability": 0.007617
+    },
+    {
+     "number": 10,
+     "name": "ストロンゲスト",
+     "winProbability": 0.0076,
+     "winOdds": 106.0,
+     "marketProbability": 0.007625
+    },
+    {
+     "number": 3,
+     "name": "キミトユメヲカケル",
+     "winProbability": 0.0061,
+     "winOdds": 132.6,
+     "marketProbability": 0.006095
+    }
+   ],
+   "oddsUpdatedAt": "07:01:15",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 7,
+     "firstName": "リコータロス",
+     "secondNumber": 8,
+     "secondName": "フルミネビアンコ",
+     "prob": 0.17178,
+     "reason": "本線。7番リコータロスが勝ち、8番フルミネビアンコが2着に来る組み合わせ（1着→2着の推定17.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "フルミネビアンコ",
+     "secondNumber": 7,
+     "secondName": "リコータロス",
+     "prob": 0.150783,
+     "reason": "押さえ。8番フルミネビアンコが勝ち、7番リコータロスが2着に来る組み合わせ（1着→2着の推定15.1%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "リコータロス",
+     "secondNumber": 6,
+     "secondName": "ノベンバーステップ",
+     "prob": 0.082011,
+     "reason": "押さえ。7番リコータロスが勝ち、6番ノベンバーステップが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "フルミネビアンコ",
+     "secondNumber": 6,
+     "secondName": "ノベンバーステップ",
+     "prob": 0.060893,
+     "reason": "押さえ。8番フルミネビアンコが勝ち、6番ノベンバーステップが2着に来る組み合わせ（1着→2着の推定6.1%・オッズ換算）。"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "honsen": {
+   "points": 96,
+   "amount": 4800,
+   "unitYen": 50,
+   "hitProbability": 0.037447,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-18-川崎-10",
+     "pairs": [
+      {
+       "firstNumber": 9,
+       "firstName": "ディセプティコン",
+       "secondNumber": 8,
+       "secondName": "ロッカバイベイビー",
+       "prob": 0.119185,
+       "reason": "本線。9番ディセプティコンが勝ち、8番ロッカバイベイビーが2着に来る組み合わせ（1着→2着の推定11.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ロッカバイベイビー",
+       "secondNumber": 9,
+       "secondName": "ディセプティコン",
+       "prob": 0.114276,
+       "reason": "押さえ。8番ロッカバイベイビーが勝ち、9番ディセプティコンが2着に来る組み合わせ（1着→2着の推定11.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "ディセプティコン",
+       "secondNumber": 5,
+       "secondName": "ポッドデューク",
+       "prob": 0.075252,
+       "reason": "押さえ。9番ディセプティコンが勝ち、5番ポッドデュークが2着に来る組み合わせ（1着→2着の推定7.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ロッカバイベイビー",
+       "secondNumber": 5,
+       "secondName": "ポッドデューク",
+       "prob": 0.067949,
+       "reason": "押さえ。8番ロッカバイベイビーが勝ち、5番ポッドデュークが2着に来る組み合わせ（1着→2着の推定6.8%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "07:58:45",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-18-川崎-11",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "フェスタリア",
+       "secondNumber": 2,
+       "secondName": "ホッコーソムニウム",
+       "prob": 0.044549,
+       "reason": "本線。8番フェスタリアが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ホッコーソムニウム",
+       "secondNumber": 8,
+       "secondName": "フェスタリア",
+       "prob": 0.041839,
+       "reason": "押さえ。2番ホッコーソムニウムが勝ち、8番フェスタリアが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "フェスタリア",
+       "secondNumber": 5,
+       "secondName": "ヤギリアイビス",
+       "prob": 0.03543,
+       "reason": "押さえ。8番フェスタリアが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "フェスタリア",
+       "secondNumber": 7,
+       "secondName": "ピーターライズ",
+       "prob": 0.032482,
+       "reason": "押さえ。8番フェスタリアが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ヤギリアイビス",
+       "secondNumber": 8,
+       "secondName": "フェスタリア",
+       "prob": 0.029643,
+       "reason": "押さえ。5番ヤギリアイビスが勝ち、8番フェスタリアが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ホッコーソムニウム",
+       "secondNumber": 5,
+       "secondName": "ヤギリアイビス",
+       "prob": 0.029641,
+       "reason": "押さえ。2番ホッコーソムニウムが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "07:58:45",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-18-川崎-12",
+     "pairs": [
+      {
+       "firstNumber": 7,
+       "firstName": "リコータロス",
+       "secondNumber": 8,
+       "secondName": "フルミネビアンコ",
+       "prob": 0.17178,
+       "reason": "本線。7番リコータロスが勝ち、8番フルミネビアンコが2着に来る組み合わせ（1着→2着の推定17.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "フルミネビアンコ",
+       "secondNumber": 7,
+       "secondName": "リコータロス",
+       "prob": 0.150783,
+       "reason": "押さえ。8番フルミネビアンコが勝ち、7番リコータロスが2着に来る組み合わせ（1着→2着の推定15.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "リコータロス",
+       "secondNumber": 6,
+       "secondName": "ノベンバーステップ",
+       "prob": 0.082011,
+       "reason": "押さえ。7番リコータロスが勝ち、6番ノベンバーステップが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "フルミネビアンコ",
+       "secondNumber": 6,
+       "secondName": "ノベンバーステップ",
+       "prob": 0.060893,
+       "reason": "押さえ。8番フルミネビアンコが勝ち、6番ノベンバーステップが2着に来る組み合わせ（1着→2着の推定6.1%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "07:01:15",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  },
+  "highPayout": {
+   "points": 90,
+   "amount": 4500,
+   "unitYen": 50,
+   "hitProbability": 0.020967,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-18-川崎-10",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "ロッカバイベイビー",
+       "secondNumber": 9,
+       "secondName": "ディセプティコン",
+       "prob": 0.114276,
+       "reason": "押さえ。8番ロッカバイベイビーが勝ち、9番ディセプティコンが2着に来る組み合わせ（1着→2着の推定11.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "ディセプティコン",
+       "secondNumber": 5,
+       "secondName": "ポッドデューク",
+       "prob": 0.075252,
+       "reason": "押さえ。9番ディセプティコンが勝ち、5番ポッドデュークが2着に来る組み合わせ（1着→2着の推定7.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ロッカバイベイビー",
+       "secondNumber": 5,
+       "secondName": "ポッドデューク",
+       "prob": 0.067949,
+       "reason": "押さえ。8番ロッカバイベイビーが勝ち、5番ポッドデュークが2着に来る組み合わせ（1着→2着の推定6.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ポッドデューク",
+       "secondNumber": 9,
+       "secondName": "ディセプティコン",
+       "prob": 0.054782,
+       "reason": "1着→2着の推定5.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ポッドデューク",
+       "secondNumber": 8,
+       "secondName": "ロッカバイベイビー",
+       "prob": 0.05159,
+       "reason": "1着→2着の推定5.2%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "07:58:45",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-18-川崎-11",
+     "pairs": [
+      {
+       "firstNumber": 2,
+       "firstName": "ホッコーソムニウム",
+       "secondNumber": 8,
+       "secondName": "フェスタリア",
+       "prob": 0.041839,
+       "reason": "押さえ。2番ホッコーソムニウムが勝ち、8番フェスタリアが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "フェスタリア",
+       "secondNumber": 5,
+       "secondName": "ヤギリアイビス",
+       "prob": 0.03543,
+       "reason": "押さえ。8番フェスタリアが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "フェスタリア",
+       "secondNumber": 7,
+       "secondName": "ピーターライズ",
+       "prob": 0.032482,
+       "reason": "押さえ。8番フェスタリアが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ヤギリアイビス",
+       "secondNumber": 8,
+       "secondName": "フェスタリア",
+       "prob": 0.029643,
+       "reason": "押さえ。5番ヤギリアイビスが勝ち、8番フェスタリアが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ホッコーソムニウム",
+       "secondNumber": 5,
+       "secondName": "ヤギリアイビス",
+       "prob": 0.029641,
+       "reason": "押さえ。2番ホッコーソムニウムが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ホッコーソムニウム",
+       "secondNumber": 7,
+       "secondName": "ピーターライズ",
+       "prob": 0.027175,
+       "reason": "1着→2着の推定2.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "07:58:45",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-18-川崎-12",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "フルミネビアンコ",
+       "secondNumber": 7,
+       "secondName": "リコータロス",
+       "prob": 0.150783,
+       "reason": "押さえ。8番フルミネビアンコが勝ち、7番リコータロスが2着に来る組み合わせ（1着→2着の推定15.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "リコータロス",
+       "secondNumber": 6,
+       "secondName": "ノベンバーステップ",
+       "prob": 0.082011,
+       "reason": "押さえ。7番リコータロスが勝ち、6番ノベンバーステップが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "フルミネビアンコ",
+       "secondNumber": 6,
+       "secondName": "ノベンバーステップ",
+       "prob": 0.060893,
+       "reason": "押さえ。8番フルミネビアンコが勝ち、6番ノベンバーステップが2着に来る組み合わせ（1着→2着の推定6.1%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "07:01:15",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  },
+  "original": {
+   "points": 96,
+   "amount": 4800,
+   "unitYen": 50,
+   "hitProbability": 0.044004,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-18-川崎-10",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "ロッカバイベイビー",
+       "secondNumber": 9,
+       "secondName": "ディセプティコン",
+       "prob": 0.123212,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着12.3%の組み合わせ。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "ディセプティコン",
+       "secondNumber": 8,
+       "secondName": "ロッカバイベイビー",
+       "prob": 0.121541,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着12.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ロッカバイベイビー",
+       "secondNumber": 5,
+       "secondName": "ポッドデューク",
+       "prob": 0.074416,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.4%の組み合わせ。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "ディセプティコン",
+       "secondNumber": 5,
+       "secondName": "ポッドデューク",
+       "prob": 0.072009,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.2%の組み合わせ。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-18-川崎-11",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "フェスタリア",
+       "secondNumber": 2,
+       "secondName": "ホッコーソムニウム",
+       "prob": 0.049927,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.0%の組み合わせ。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ホッコーソムニウム",
+       "secondNumber": 8,
+       "secondName": "フェスタリア",
+       "prob": 0.045537,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.6%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "フェスタリア",
+       "secondNumber": 7,
+       "secondName": "ピーターライズ",
+       "prob": 0.037082,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "フェスタリア",
+       "secondNumber": 5,
+       "secondName": "ヤギリアイビス",
+       "prob": 0.035077,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.5%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ピーターライズ",
+       "secondNumber": 8,
+       "secondName": "フェスタリア",
+       "prob": 0.029138,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.9%の組み合わせ。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ホッコーソムニウム",
+       "secondNumber": 7,
+       "secondName": "ピーターライズ",
+       "prob": 0.02864,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.9%の組み合わせ。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-18-川崎-12",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "フルミネビアンコ",
+       "secondNumber": 7,
+       "secondName": "リコータロス",
+       "prob": 0.178423,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着17.8%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "リコータロス",
+       "secondNumber": 8,
+       "secondName": "フルミネビアンコ",
+       "prob": 0.174296,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着17.4%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "フルミネビアンコ",
+       "secondNumber": 6,
+       "secondName": "ノベンバーステップ",
+       "prob": 0.0751,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.5%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "リコータロス",
+       "secondNumber": 6,
+       "secondName": "ノベンバーステップ",
+       "prob": 0.071257,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.1%の組み合わせ。"
+      }
+     ]
+    }
+   ],
+   "basis": "original+market",
+   "method": "arvexq-original-model-v1"
+  }
+ }
+}
