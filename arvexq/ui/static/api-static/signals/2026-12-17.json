@@ -1,36 +1,28 @@
 {
  "date": "2026-12-17",
- "updatedAt": "2026-12-17T11:58:08+09:00",
+ "updatedAt": "2026-12-17T13:48:34+09:00",
  "races": {
-  "nar-2026-12-17-園田-03": [
-   {
-    "number": 8,
-    "name": "クライオブジアース",
-    "winOdds": 17,
-    "role": "win"
-   }
-  ],
   "nar-2026-12-17-園田-08": [
    {
     "number": 5,
     "name": "ハピネスサンライズ",
-    "winOdds": 10.5,
+    "winOdds": 14.8,
     "role": "win"
    }
   ],
-  "nar-2026-12-17-川崎-01": [
+  "nar-2026-12-17-川崎-06": [
    {
-    "number": 4,
-    "name": "クリップクロップ",
-    "winOdds": 11.4,
+    "number": 1,
+    "name": "スーパーアイシー",
+    "winOdds": 12.2,
     "role": "win"
    }
   ],
-  "nar-2026-12-17-川崎-08": [
+  "nar-2026-12-17-川崎-12": [
    {
-    "number": 4,
-    "name": "カレンメラメーラ",
-    "winOdds": 13.9,
+    "number": 11,
+    "name": "ブルーオーシャン",
+    "winOdds": 13.4,
     "role": "win"
    }
   ],
@@ -42,19 +34,19 @@
     "role": "win"
    }
   ],
-  "nar-2026-12-17-笠松-04": [
-   {
-    "number": 9,
-    "name": "クリチャーシシー",
-    "winOdds": 15.8,
-    "role": "winPlace"
-   }
-  ],
   "nar-2026-12-17-笠松-06": [
    {
-    "number": 3,
-    "name": "エヴァンスベイ",
-    "winOdds": 15.8,
+    "number": 4,
+    "name": "オパールグリーン",
+    "winOdds": 10.4,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-17-笠松-10": [
+   {
+    "number": 7,
+    "name": "ウィステリアベル",
+    "winOdds": 10.5,
     "role": "winPlace"
    }
   ],
@@ -62,13 +54,13 @@
    {
     "number": 3,
     "name": "パレットフレイバー",
-    "winOdds": 11.9,
+    "winOdds": 17.5,
     "role": "winPlace"
    },
    {
     "number": 4,
     "name": "ワナカ",
-    "winOdds": 10.5,
+    "winOdds": 12.1,
     "role": "winPlace"
    }
   ]
