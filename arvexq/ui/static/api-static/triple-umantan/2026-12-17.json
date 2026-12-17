@@ -1,0 +1,820 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "triple-umantan",
+ "date": "2026-12-17",
+ "venue": "川崎",
+ "races": [
+  {
+   "raceId": "nar-2026-12-17-川崎-10",
+   "track": "川崎",
+   "raceNumber": 10,
+   "title": "ＹＪＳファイナルラウンド川崎 第３戦Ｃ２選定馬",
+   "startTime": "19:30",
+   "candidates": [
+    {
+     "number": 8,
+     "name": "ホッコームジカ",
+     "winProbability": 0.3329,
+     "winOdds": 2.4,
+     "marketProbability": 0.332925
+    },
+    {
+     "number": 9,
+     "name": "ユイノスレチガイ",
+     "winProbability": 0.1998,
+     "winOdds": 4.0,
+     "marketProbability": 0.199755
+    },
+    {
+     "number": 5,
+     "name": "ゴーゴーマンゴー",
+     "winProbability": 0.1737,
+     "winOdds": 4.6,
+     "marketProbability": 0.1737
+    },
+    {
+     "number": 1,
+     "name": "ドーサンドーサン",
+     "winProbability": 0.111,
+     "winOdds": 7.2,
+     "marketProbability": 0.110975
+    },
+    {
+     "number": 4,
+     "name": "バオシェテンシ",
+     "winProbability": 0.0398,
+     "winOdds": 20.1,
+     "marketProbability": 0.039752
+    },
+    {
+     "number": 11,
+     "name": "グリミスティ",
+     "winProbability": 0.033,
+     "winOdds": 24.2,
+     "marketProbability": 0.033017
+    },
+    {
+     "number": 3,
+     "name": "ルゼンチ",
+     "winProbability": 0.0312,
+     "winOdds": 25.6,
+     "marketProbability": 0.031212
+    },
+    {
+     "number": 6,
+     "name": "セイウンパイオニア",
+     "winProbability": 0.0246,
+     "winOdds": 32.5,
+     "marketProbability": 0.024585
+    },
+    {
+     "number": 7,
+     "name": "タカノドリーム",
+     "winProbability": 0.0236,
+     "winOdds": 33.8,
+     "marketProbability": 0.02364
+    },
+    {
+     "number": 10,
+     "name": "キアラボヌール",
+     "winProbability": 0.0206,
+     "winOdds": 38.7,
+     "marketProbability": 0.020647
+    },
+    {
+     "number": 2,
+     "name": "フライエフェクト",
+     "winProbability": 0.0098,
+     "winOdds": 81.6,
+     "marketProbability": 0.009792
+    }
+   ],
+   "oddsUpdatedAt": "10:01:15",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 8,
+     "firstName": "ホッコームジカ",
+     "secondNumber": 9,
+     "secondName": "ユイノスレチガイ",
+     "prob": 0.082291,
+     "reason": "本線。8番ホッコームジカが勝ち、9番ユイノスレチガイが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "ホッコームジカ",
+     "secondNumber": 5,
+     "secondName": "ゴーゴーマンゴー",
+     "prob": 0.074102,
+     "reason": "押さえ。8番ホッコームジカが勝ち、5番ゴーゴーマンゴーが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 9,
+     "firstName": "ユイノスレチガイ",
+     "secondNumber": 8,
+     "secondName": "ホッコームジカ",
+     "prob": 0.064932,
+     "reason": "押さえ。9番ユイノスレチガイが勝ち、8番ホッコームジカが2着に来る組み合わせ（1着→2着の推定6.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 5,
+     "firstName": "ゴーゴーマンゴー",
+     "secondNumber": 8,
+     "secondName": "ホッコームジカ",
+     "prob": 0.055244,
+     "reason": "押さえ。5番ゴーゴーマンゴーが勝ち、8番ホッコームジカが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "ホッコームジカ",
+     "secondNumber": 1,
+     "secondName": "ドーサンドーサン",
+     "prob": 0.052954,
+     "reason": "押さえ。8番ホッコームジカが勝ち、1番ドーサンドーサンが2着に来る組み合わせ（1着→2着の推定5.3%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-17-川崎-11",
+   "track": "川崎",
+   "raceNumber": 11,
+   "title": "リゲル特別Ｂ１Ｂ２選定馬",
+   "startTime": "20:10",
+   "candidates": [
+    {
+     "number": 6,
+     "name": "コスモギガンティア",
+     "winProbability": 0.4969,
+     "winOdds": 1.6,
+     "marketProbability": 0.496897
+    },
+    {
+     "number": 3,
+     "name": "レルアバド",
+     "winProbability": 0.1728,
+     "winOdds": 4.6,
+     "marketProbability": 0.172834
+    },
+    {
+     "number": 5,
+     "name": "ルトンワージ",
+     "winProbability": 0.1262,
+     "winOdds": 6.3,
+     "marketProbability": 0.126196
+    },
+    {
+     "number": 8,
+     "name": "カレンアルカンタラ",
+     "winProbability": 0.047,
+     "winOdds": 16.9,
+     "marketProbability": 0.047044
+    },
+    {
+     "number": 4,
+     "name": "リジン",
+     "winProbability": 0.0462,
+     "winOdds": 17.2,
+     "marketProbability": 0.046223
+    },
+    {
+     "number": 2,
+     "name": "フィフティズ",
+     "winProbability": 0.0457,
+     "winOdds": 17.4,
+     "marketProbability": 0.045692
+    },
+    {
+     "number": 7,
+     "name": "ハナノウタゲ",
+     "winProbability": 0.0337,
+     "winOdds": 23.6,
+     "marketProbability": 0.033688
+    },
+    {
+     "number": 1,
+     "name": "グロリオサ",
+     "winProbability": 0.0246,
+     "winOdds": 32.3,
+     "marketProbability": 0.024614
+    },
+    {
+     "number": 9,
+     "name": "ヒロシゲジャック",
+     "winProbability": 0.0068,
+     "winOdds": 116.7,
+     "marketProbability": 0.006813
+    }
+   ],
+   "oddsUpdatedAt": "08:02:45",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 6,
+     "firstName": "コスモギガンティア",
+     "secondNumber": 3,
+     "secondName": "レルアバド",
+     "prob": 0.141126,
+     "reason": "本線。6番コスモギガンティアが勝ち、3番レルアバドが2着に来る組み合わせ（1着→2着の推定14.1%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 6,
+     "firstName": "コスモギガンティア",
+     "secondNumber": 5,
+     "secondName": "ルトンワージ",
+     "prob": 0.111473,
+     "reason": "押さえ。6番コスモギガンティアが勝ち、5番ルトンワージが2着に来る組み合わせ（1着→2着の推定11.1%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 3,
+     "firstName": "レルアバド",
+     "secondNumber": 6,
+     "secondName": "コスモギガンティア",
+     "prob": 0.080696,
+     "reason": "押さえ。3番レルアバドが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定8.1%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 5,
+     "firstName": "ルトンワージ",
+     "secondNumber": 6,
+     "secondName": "コスモギガンティア",
+     "prob": 0.056414,
+     "reason": "押さえ。5番ルトンワージが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-17-川崎-12",
+   "track": "川崎",
+   "raceNumber": 12,
+   "title": "湯河原梅林「梅の宴」特別Ｂ３一 二",
+   "startTime": "20:50",
+   "candidates": [
+    {
+     "number": 12,
+     "name": "パワポケカノン",
+     "winProbability": 0.3066,
+     "winOdds": 2.6,
+     "marketProbability": 0.306608
+    },
+    {
+     "number": 13,
+     "name": "リコーテリア",
+     "winProbability": 0.1898,
+     "winOdds": 4.2,
+     "marketProbability": 0.189805
+    },
+    {
+     "number": 1,
+     "name": "ハネダブライアン",
+     "winProbability": 0.119,
+     "winOdds": 6.7,
+     "marketProbability": 0.118982
+    },
+    {
+     "number": 3,
+     "name": "ジーティーカイソク",
+     "winProbability": 0.1172,
+     "winOdds": 6.8,
+     "marketProbability": 0.117233
+    },
+    {
+     "number": 11,
+     "name": "ブルーオーシャン",
+     "winProbability": 0.1035,
+     "winOdds": 7.7,
+     "marketProbability": 0.10353
+    },
+    {
+     "number": 14,
+     "name": "ベアアスムイ",
+     "winProbability": 0.0514,
+     "winOdds": 15.5,
+     "marketProbability": 0.051431
+    },
+    {
+     "number": 10,
+     "name": "アイビーガオー",
+     "winProbability": 0.0429,
+     "winOdds": 18.6,
+     "marketProbability": 0.042859
+    },
+    {
+     "number": 7,
+     "name": "クロームウルフ",
+     "winProbability": 0.0155,
+     "winOdds": 51.4,
+     "marketProbability": 0.015509
+    },
+    {
+     "number": 9,
+     "name": "コパノモンタナ",
+     "winProbability": 0.0136,
+     "winOdds": 58.7,
+     "marketProbability": 0.013581
+    },
+    {
+     "number": 2,
+     "name": "サヨノビッグホープ",
+     "winProbability": 0.013,
+     "winOdds": 61.3,
+     "marketProbability": 0.013005
+    },
+    {
+     "number": 8,
+     "name": "コスタデラルス",
+     "winProbability": 0.0093,
+     "winOdds": 85.7,
+     "marketProbability": 0.009302
+    },
+    {
+     "number": 5,
+     "name": "ソリスレガーロ",
+     "winProbability": 0.0092,
+     "winOdds": 86.8,
+     "marketProbability": 0.009184
+    },
+    {
+     "number": 4,
+     "name": "ルナフォルトゥーナ",
+     "winProbability": 0.0056,
+     "winOdds": 142.8,
+     "marketProbability": 0.005583
+    },
+    {
+     "number": 6,
+     "name": "ヤプシ",
+     "winProbability": 0.0034,
+     "winOdds": 235.3,
+     "marketProbability": 0.003388
+    }
+   ],
+   "oddsUpdatedAt": "10:01:15",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 12,
+     "firstName": "パワポケカノン",
+     "secondNumber": 13,
+     "secondName": "リコーテリア",
+     "prob": 0.068267,
+     "reason": "本線。12番パワポケカノンが勝ち、13番リコーテリアが2着に来る組み合わせ（1着→2着の推定6.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 13,
+     "firstName": "リコーテリア",
+     "secondNumber": 12,
+     "secondName": "パワポケカノン",
+     "prob": 0.05523,
+     "reason": "押さえ。13番リコーテリアが勝ち、12番パワポケカノンが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 12,
+     "firstName": "パワポケカノン",
+     "secondNumber": 1,
+     "secondName": "ハネダブライアン",
+     "prob": 0.048094,
+     "reason": "押さえ。12番パワポケカノンが勝ち、1番ハネダブライアンが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 12,
+     "firstName": "パワポケカノン",
+     "secondNumber": 3,
+     "secondName": "ジーティーカイソク",
+     "prob": 0.047562,
+     "reason": "押さえ。12番パワポケカノンが勝ち、3番ジーティーカイソクが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 12,
+     "firstName": "パワポケカノン",
+     "secondNumber": 11,
+     "secondName": "ブルーオーシャン",
+     "prob": 0.043329,
+     "reason": "押さえ。12番パワポケカノンが勝ち、11番ブルーオーシャンが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "honsen": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.033707,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-17-川崎-10",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "ホッコームジカ",
+       "secondNumber": 9,
+       "secondName": "ユイノスレチガイ",
+       "prob": 0.082291,
+       "reason": "本線。8番ホッコームジカが勝ち、9番ユイノスレチガイが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ホッコームジカ",
+       "secondNumber": 5,
+       "secondName": "ゴーゴーマンゴー",
+       "prob": 0.074102,
+       "reason": "押さえ。8番ホッコームジカが勝ち、5番ゴーゴーマンゴーが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "ユイノスレチガイ",
+       "secondNumber": 8,
+       "secondName": "ホッコームジカ",
+       "prob": 0.064932,
+       "reason": "押さえ。9番ユイノスレチガイが勝ち、8番ホッコームジカが2着に来る組み合わせ（1着→2着の推定6.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ゴーゴーマンゴー",
+       "secondNumber": 8,
+       "secondName": "ホッコームジカ",
+       "prob": 0.055244,
+       "reason": "押さえ。5番ゴーゴーマンゴーが勝ち、8番ホッコームジカが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ホッコームジカ",
+       "secondNumber": 1,
+       "secondName": "ドーサンドーサン",
+       "prob": 0.052954,
+       "reason": "押さえ。8番ホッコームジカが勝ち、1番ドーサンドーサンが2着に来る組み合わせ（1着→2着の推定5.3%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "10:01:15",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-17-川崎-11",
+     "pairs": [
+      {
+       "firstNumber": 6,
+       "firstName": "コスモギガンティア",
+       "secondNumber": 3,
+       "secondName": "レルアバド",
+       "prob": 0.141126,
+       "reason": "本線。6番コスモギガンティアが勝ち、3番レルアバドが2着に来る組み合わせ（1着→2着の推定14.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "コスモギガンティア",
+       "secondNumber": 5,
+       "secondName": "ルトンワージ",
+       "prob": 0.111473,
+       "reason": "押さえ。6番コスモギガンティアが勝ち、5番ルトンワージが2着に来る組み合わせ（1着→2着の推定11.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "レルアバド",
+       "secondNumber": 6,
+       "secondName": "コスモギガンティア",
+       "prob": 0.080696,
+       "reason": "押さえ。3番レルアバドが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定8.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ルトンワージ",
+       "secondNumber": 6,
+       "secondName": "コスモギガンティア",
+       "prob": 0.056414,
+       "reason": "押さえ。5番ルトンワージが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "08:02:45",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-17-川崎-12",
+     "pairs": [
+      {
+       "firstNumber": 12,
+       "firstName": "パワポケカノン",
+       "secondNumber": 13,
+       "secondName": "リコーテリア",
+       "prob": 0.068267,
+       "reason": "本線。12番パワポケカノンが勝ち、13番リコーテリアが2着に来る組み合わせ（1着→2着の推定6.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "リコーテリア",
+       "secondNumber": 12,
+       "secondName": "パワポケカノン",
+       "prob": 0.05523,
+       "reason": "押さえ。13番リコーテリアが勝ち、12番パワポケカノンが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "パワポケカノン",
+       "secondNumber": 1,
+       "secondName": "ハネダブライアン",
+       "prob": 0.048094,
+       "reason": "押さえ。12番パワポケカノンが勝ち、1番ハネダブライアンが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "パワポケカノン",
+       "secondNumber": 3,
+       "secondName": "ジーティーカイソク",
+       "prob": 0.047562,
+       "reason": "押さえ。12番パワポケカノンが勝ち、3番ジーティーカイソクが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "パワポケカノン",
+       "secondNumber": 11,
+       "secondName": "ブルーオーシャン",
+       "prob": 0.043329,
+       "reason": "押さえ。12番パワポケカノンが勝ち、11番ブルーオーシャンが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "10:01:15",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  },
+  "highPayout": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.01987,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-17-川崎-10",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "ホッコームジカ",
+       "secondNumber": 5,
+       "secondName": "ゴーゴーマンゴー",
+       "prob": 0.074102,
+       "reason": "押さえ。8番ホッコームジカが勝ち、5番ゴーゴーマンゴーが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "ユイノスレチガイ",
+       "secondNumber": 8,
+       "secondName": "ホッコームジカ",
+       "prob": 0.064932,
+       "reason": "押さえ。9番ユイノスレチガイが勝ち、8番ホッコームジカが2着に来る組み合わせ（1着→2着の推定6.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ゴーゴーマンゴー",
+       "secondNumber": 8,
+       "secondName": "ホッコームジカ",
+       "prob": 0.055244,
+       "reason": "押さえ。5番ゴーゴーマンゴーが勝ち、8番ホッコームジカが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ホッコームジカ",
+       "secondNumber": 1,
+       "secondName": "ドーサンドーサン",
+       "prob": 0.052954,
+       "reason": "押さえ。8番ホッコームジカが勝ち、1番ドーサンドーサンが2着に来る組み合わせ（1着→2着の推定5.3%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "10:01:15",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-17-川崎-11",
+     "pairs": [
+      {
+       "firstNumber": 6,
+       "firstName": "コスモギガンティア",
+       "secondNumber": 5,
+       "secondName": "ルトンワージ",
+       "prob": 0.111473,
+       "reason": "押さえ。6番コスモギガンティアが勝ち、5番ルトンワージが2着に来る組み合わせ（1着→2着の推定11.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "レルアバド",
+       "secondNumber": 6,
+       "secondName": "コスモギガンティア",
+       "prob": 0.080696,
+       "reason": "押さえ。3番レルアバドが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定8.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ルトンワージ",
+       "secondNumber": 6,
+       "secondName": "コスモギガンティア",
+       "prob": 0.056414,
+       "reason": "押さえ。5番ルトンワージが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "コスモギガンティア",
+       "secondNumber": 8,
+       "secondName": "カレンアルカンタラ",
+       "prob": 0.053182,
+       "reason": "1着→2着の推定5.3%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "コスモギガンティア",
+       "secondNumber": 4,
+       "secondName": "リジン",
+       "prob": 0.052484,
+       "reason": "1着→2着の推定5.2%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "08:02:45",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-17-川崎-12",
+     "pairs": [
+      {
+       "firstNumber": 13,
+       "firstName": "リコーテリア",
+       "secondNumber": 12,
+       "secondName": "パワポケカノン",
+       "prob": 0.05523,
+       "reason": "押さえ。13番リコーテリアが勝ち、12番パワポケカノンが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "パワポケカノン",
+       "secondNumber": 1,
+       "secondName": "ハネダブライアン",
+       "prob": 0.048094,
+       "reason": "押さえ。12番パワポケカノンが勝ち、1番ハネダブライアンが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "パワポケカノン",
+       "secondNumber": 3,
+       "secondName": "ジーティーカイソク",
+       "prob": 0.047562,
+       "reason": "押さえ。12番パワポケカノンが勝ち、3番ジーティーカイソクが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "パワポケカノン",
+       "secondNumber": 11,
+       "secondName": "ブルーオーシャン",
+       "prob": 0.043329,
+       "reason": "押さえ。12番パワポケカノンが勝ち、11番ブルーオーシャンが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "ハネダブライアン",
+       "secondNumber": 12,
+       "secondName": "パワポケカノン",
+       "prob": 0.032662,
+       "reason": "1着→2着の推定3.3%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "10:01:15",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  },
+  "original": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.026408,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-17-川崎-10",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "ホッコームジカ",
+       "secondNumber": 5,
+       "secondName": "ゴーゴーマンゴー",
+       "prob": 0.068632,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.9%の組み合わせ。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ゴーゴーマンゴー",
+       "secondNumber": 8,
+       "secondName": "ホッコームジカ",
+       "prob": 0.061184,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.1%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ホッコームジカ",
+       "secondNumber": 9,
+       "secondName": "ユイノスレチガイ",
+       "prob": 0.057364,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "ユイノスレチガイ",
+       "secondNumber": 8,
+       "secondName": "ホッコームジカ",
+       "prob": 0.046395,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.6%の組み合わせ。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ゴーゴーマンゴー",
+       "secondNumber": 9,
+       "secondName": "ユイノスレチガイ",
+       "prob": 0.042187,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.2%の組み合わせ。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-17-川崎-11",
+     "pairs": [
+      {
+       "firstNumber": 6,
+       "firstName": "コスモギガンティア",
+       "secondNumber": 3,
+       "secondName": "レルアバド",
+       "prob": 0.141703,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着14.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "レルアバド",
+       "secondNumber": 6,
+       "secondName": "コスモギガンティア",
+       "prob": 0.097497,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "コスモギガンティア",
+       "secondNumber": 5,
+       "secondName": "ルトンワージ",
+       "prob": 0.088382,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.8%の組み合わせ。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "コスモギガンティア",
+       "secondNumber": 4,
+       "secondName": "リジン",
+       "prob": 0.053929,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.4%の組み合わせ。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-17-川崎-12",
+     "pairs": [
+      {
+       "firstNumber": 12,
+       "firstName": "パワポケカノン",
+       "secondNumber": 13,
+       "secondName": "リコーテリア",
+       "prob": 0.059162,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.9%の組み合わせ。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "パワポケカノン",
+       "secondNumber": 3,
+       "secondName": "ジーティーカイソク",
+       "prob": 0.051928,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "パワポケカノン",
+       "secondNumber": 11,
+       "secondName": "ブルーオーシャン",
+       "prob": 0.049971,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.0%の組み合わせ。"
+      },
+      {
+       "firstNumber": 13,
+       "firstName": "リコーテリア",
+       "secondNumber": 12,
+       "secondName": "パワポケカノン",
+       "prob": 0.045745,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.6%の組み合わせ。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "パワポケカノン",
+       "secondNumber": 1,
+       "secondName": "ハネダブライアン",
+       "prob": 0.044203,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.4%の組み合わせ。"
+      }
+     ]
+    }
+   ],
+   "basis": "original+market",
+   "method": "arvexq-original-model-v1"
+  }
+ }
+}
