@@ -15,81 +15,81 @@
      "number": 8,
      "name": "ホッコームジカ",
      "winProbability": 0.3329,
-     "winOdds": 11.7,
-     "marketProbability": 0.067878
+     "winOdds": 10.6,
+     "marketProbability": 0.074899
     },
     {
      "number": 9,
      "name": "ユイノスレチガイ",
      "winProbability": 0.1998,
-     "winOdds": 5.6,
-     "marketProbability": 0.141816
+     "winOdds": 5.5,
+     "marketProbability": 0.144351
     },
     {
      "number": 5,
      "name": "ゴーゴーマンゴー",
      "winProbability": 0.1737,
-     "winOdds": 5.3,
-     "marketProbability": 0.149844
+     "winOdds": 5.4,
+     "marketProbability": 0.147024
     },
     {
      "number": 1,
      "name": "ドーサンドーサン",
      "winProbability": 0.111,
-     "winOdds": 7.7,
-     "marketProbability": 0.103139
+     "winOdds": 7.9,
+     "marketProbability": 0.100497
     },
     {
      "number": 4,
      "name": "バオシェテンシ",
      "winProbability": 0.0398,
-     "winOdds": 20.2,
-     "marketProbability": 0.039315
+     "winOdds": 20.6,
+     "marketProbability": 0.03854
     },
     {
      "number": 11,
      "name": "グリミスティ",
      "winProbability": 0.033,
-     "winOdds": 5.0,
-     "marketProbability": 0.158834
+     "winOdds": 4.8,
+     "marketProbability": 0.165402
     },
     {
      "number": 3,
      "name": "ルゼンチ",
      "winProbability": 0.0312,
      "winOdds": 13.8,
-     "marketProbability": 0.057549
+     "marketProbability": 0.057531
     },
     {
      "number": 6,
      "name": "セイウンパイオニア",
      "winProbability": 0.0246,
-     "winOdds": 7.2,
-     "marketProbability": 0.110302
+     "winOdds": 7.4,
+     "marketProbability": 0.107288
     },
     {
      "number": 7,
      "name": "タカノドリーム",
      "winProbability": 0.0236,
-     "winOdds": 8.7,
-     "marketProbability": 0.091284
+     "winOdds": 9.1,
+     "marketProbability": 0.087245
     },
     {
      "number": 10,
      "name": "キアラボヌール",
      "winProbability": 0.0206,
-     "winOdds": 21.4,
-     "marketProbability": 0.037111
+     "winOdds": 22.0,
+     "marketProbability": 0.036088
     },
     {
      "number": 2,
      "name": "フライエフェクト",
      "winProbability": 0.0098,
-     "winOdds": 18.5,
-     "marketProbability": 0.042928
+     "winOdds": 19.3,
+     "marketProbability": 0.041136
     }
    ],
-   "oddsUpdatedAt": "18:17:45",
+   "oddsUpdatedAt": "18:20:53",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -97,48 +97,40 @@
      "firstName": "グリミスティ",
      "secondNumber": 5,
      "secondName": "ゴーゴーマンゴー",
-     "prob": 0.025018,
-     "reason": "本線。11番グリミスティが勝ち、5番ゴーゴーマンゴーが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 5,
-     "firstName": "ゴーゴーマンゴー",
-     "secondNumber": 11,
-     "secondName": "グリミスティ",
-     "prob": 0.024484,
-     "reason": "押さえ。5番ゴーゴーマンゴーが勝ち、11番グリミスティが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
+     "prob": 0.025839,
+     "reason": "本線。11番グリミスティが勝ち、5番ゴーゴーマンゴーが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
     },
     {
      "firstNumber": 11,
      "firstName": "グリミスティ",
      "secondNumber": 9,
      "secondName": "ユイノスレチガイ",
-     "prob": 0.024006,
-     "reason": "押さえ。11番グリミスティが勝ち、9番ユイノスレチガイが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
+     "prob": 0.025486,
+     "reason": "押さえ。11番グリミスティが勝ち、9番ユイノスレチガイが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 5,
+     "firstName": "ゴーゴーマンゴー",
+     "secondNumber": 11,
+     "secondName": "グリミスティ",
+     "prob": 0.024732,
+     "reason": "押さえ。5番ゴーゴーマンゴーが勝ち、11番グリミスティが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
     },
     {
      "firstNumber": 9,
      "firstName": "ユイノスレチガイ",
      "secondNumber": 11,
      "secondName": "グリミスティ",
-     "prob": 0.023027,
-     "reason": "押さえ。9番ユイノスレチガイが勝ち、11番グリミスティが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+     "prob": 0.024232,
+     "reason": "押さえ。9番ユイノスレチガイが勝ち、11番グリミスティが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
     },
     {
      "firstNumber": 5,
      "firstName": "ゴーゴーマンゴー",
      "secondNumber": 9,
      "secondName": "ユイノスレチガイ",
-     "prob": 0.022489,
+     "prob": 0.022332,
      "reason": "押さえ。5番ゴーゴーマンゴーが勝ち、9番ユイノスレチガイが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 9,
-     "firstName": "ユイノスレチガイ",
-     "secondNumber": 5,
-     "secondName": "ゴーゴーマンゴー",
-     "prob": 0.022042,
-     "reason": "押さえ。9番ユイノスレチガイが勝ち、5番ゴーゴーマンゴーが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
     }
    ]
   },
@@ -153,67 +145,67 @@
      "number": 6,
      "name": "コスモギガンティア",
      "winProbability": 0.4969,
-     "winOdds": 2.5,
-     "marketProbability": 0.314113
+     "winOdds": 2.4,
+     "marketProbability": 0.327309
     },
     {
      "number": 3,
      "name": "レルアバド",
      "winProbability": 0.1728,
-     "winOdds": 3.4,
-     "marketProbability": 0.230965
+     "winOdds": 3.5,
+     "marketProbability": 0.22444
     },
     {
      "number": 5,
      "name": "ルトンワージ",
      "winProbability": 0.1262,
-     "winOdds": 4.4,
-     "marketProbability": 0.178473
+     "winOdds": 4.5,
+     "marketProbability": 0.174565
     },
     {
      "number": 8,
      "name": "カレンアルカンタラ",
      "winProbability": 0.047,
-     "winOdds": 37.4,
-     "marketProbability": 0.020997
+     "winOdds": 37.1,
+     "marketProbability": 0.021174
     },
     {
      "number": 4,
      "name": "リジン",
      "winProbability": 0.0462,
-     "winOdds": 13.7,
-     "marketProbability": 0.05732
+     "winOdds": 14.0,
+     "marketProbability": 0.05611
     },
     {
      "number": 2,
      "name": "フィフティズ",
      "winProbability": 0.0457,
-     "winOdds": 8.4,
-     "marketProbability": 0.093486
+     "winOdds": 8.5,
+     "marketProbability": 0.092417
     },
     {
      "number": 7,
      "name": "ハナノウタゲ",
      "winProbability": 0.0337,
-     "winOdds": 42.5,
-     "marketProbability": 0.018477
+     "winOdds": 40.9,
+     "marketProbability": 0.019206
     },
     {
      "number": 1,
      "name": "グロリオサ",
      "winProbability": 0.0246,
-     "winOdds": 16.1,
-     "marketProbability": 0.048775
+     "winOdds": 16.4,
+     "marketProbability": 0.047899
     },
     {
      "number": 9,
      "name": "ヒロシゲジャック",
      "winProbability": 0.0068,
-     "winOdds": 21.0,
-     "marketProbability": 0.037394
+     "winOdds": 21.3,
+     "marketProbability": 0.03688
     }
    ],
-   "oddsUpdatedAt": "18:17:45",
+   "oddsUpdatedAt": "18:20:54",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -221,15 +213,15 @@
      "firstName": "コスモギガンティア",
      "secondNumber": 3,
      "secondName": "レルアバド",
-     "prob": 0.088086,
-     "reason": "本線。6番コスモギガンティアが勝ち、3番レルアバドが2着に来る組み合わせ（1着→2着の推定8.8%・オッズ換算）。"
+     "prob": 0.091012,
+     "reason": "本線。6番コスモギガンティアが勝ち、3番レルアバドが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
     },
     {
      "firstNumber": 3,
      "firstName": "レルアバド",
      "secondNumber": 6,
      "secondName": "コスモギガンティア",
-     "prob": 0.076038,
+     "prob": 0.075916,
      "reason": "押さえ。3番レルアバドが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定7.6%・オッズ換算）。"
     },
     {
@@ -237,16 +229,16 @@
      "firstName": "コスモギガンティア",
      "secondNumber": 5,
      "secondName": "ルトンワージ",
-     "prob": 0.072598,
-     "reason": "押さえ。6番コスモギガンティアが勝ち、5番ルトンワージが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
+     "prob": 0.075378,
+     "reason": "押さえ。6番コスモギガンティアが勝ち、5番ルトンワージが2着に来る組み合わせ（1着→2着の推定7.5%・オッズ換算）。"
     },
     {
      "firstNumber": 5,
      "firstName": "ルトンワージ",
      "secondNumber": 6,
      "secondName": "コスモギガンティア",
-     "prob": 0.056174,
-     "reason": "押さえ。5番ルトンワージが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+     "prob": 0.056569,
+     "reason": "押さえ。5番ルトンワージが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
     }
    ]
   },
@@ -261,102 +253,102 @@
      "number": 3,
      "name": "ジーティーカイソク",
      "winProbability": 0.2217,
-     "winOdds": 5.0,
-     "marketProbability": 0.158682
+     "winOdds": 4.9,
+     "marketProbability": 0.161491
     },
     {
      "number": 1,
      "name": "ハネダブライアン",
      "winProbability": 0.21,
      "winOdds": 6.5,
-     "marketProbability": 0.122063
+     "marketProbability": 0.12174
     },
     {
      "number": 4,
      "name": "ルナフォルトゥーナ",
      "winProbability": 0.1191,
-     "winOdds": 16.2,
-     "marketProbability": 0.048976
+     "winOdds": 16.0,
+     "marketProbability": 0.049457
     },
     {
      "number": 14,
      "name": "ベアアスムイ",
      "winProbability": 0.0798,
      "winOdds": 13.9,
-     "marketProbability": 0.05708
+     "marketProbability": 0.056929
     },
     {
      "number": 10,
      "name": "アイビーガオー",
      "winProbability": 0.0739,
-     "winOdds": 12.3,
-     "marketProbability": 0.064505
+     "winOdds": 12.2,
+     "marketProbability": 0.064861
     },
     {
      "number": 12,
      "name": "パワポケカノン",
      "winProbability": 0.0739,
      "winOdds": 3.3,
-     "marketProbability": 0.240428
+     "marketProbability": 0.23979
     },
     {
      "number": 7,
      "name": "クロームウルフ",
      "winProbability": 0.057,
-     "winOdds": 26.3,
-     "marketProbability": 0.030168
+     "winOdds": 26.5,
+     "marketProbability": 0.029861
     },
     {
      "number": 11,
      "name": "ブルーオーシャン",
      "winProbability": 0.0397,
      "winOdds": 9.7,
-     "marketProbability": 0.081795
+     "marketProbability": 0.081578
     },
     {
      "number": 8,
      "name": "コスタデラルス",
      "winProbability": 0.0341,
-     "winOdds": 17.5,
-     "marketProbability": 0.045338
+     "winOdds": 17.6,
+     "marketProbability": 0.044961
     },
     {
      "number": 6,
      "name": "ヤプシ",
      "winProbability": 0.0284,
-     "winOdds": 55.5,
-     "marketProbability": 0.014296
+     "winOdds": 55.9,
+     "marketProbability": 0.014156
     },
     {
      "number": 5,
      "name": "ソリスレガーロ",
      "winProbability": 0.0227,
-     "winOdds": 46.3,
-     "marketProbability": 0.017136
+     "winOdds": 46.7,
+     "marketProbability": 0.016944
     },
     {
      "number": 13,
      "name": "リコーテリア",
      "winProbability": 0.017,
-     "winOdds": 11.5,
-     "marketProbability": 0.068992
+     "winOdds": 11.6,
+     "marketProbability": 0.068216
     },
     {
      "number": 2,
      "name": "サヨノビッグホープ",
      "winProbability": 0.0113,
-     "winOdds": 29.7,
-     "marketProbability": 0.026714
+     "winOdds": 29.9,
+     "marketProbability": 0.026465
     },
     {
      "number": 9,
      "name": "コパノモンタナ",
      "winProbability": 0.0113,
-     "winOdds": 33.3,
-     "marketProbability": 0.023826
+     "winOdds": 33.6,
+     "marketProbability": 0.023551
     }
    ],
-   "oddsUpdatedAt": "18:17:44",
+   "oddsUpdatedAt": "18:20:53",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -364,7 +356,7 @@
      "firstName": "パワポケカノン",
      "secondNumber": 3,
      "secondName": "ジーティーカイソク",
-     "prob": 0.040831,
+     "prob": 0.041271,
      "reason": "本線。12番パワポケカノンが勝ち、3番ジーティーカイソクが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
     },
     {
@@ -372,7 +364,7 @@
      "firstName": "ジーティーカイソク",
      "secondNumber": 12,
      "secondName": "パワポケカノン",
-     "prob": 0.034651,
+     "prob": 0.035291,
      "reason": "押さえ。3番ジーティーカイソクが勝ち、12番パワポケカノンが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
     },
     {
@@ -380,26 +372,34 @@
      "firstName": "パワポケカノン",
      "secondNumber": 1,
      "secondName": "ハネダブライアン",
-     "prob": 0.033538,
-     "reason": "押さえ。12番パワポケカノンが勝ち、1番ハネダブライアンが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+     "prob": 0.033389,
+     "reason": "押さえ。12番パワポケカノンが勝ち、1番ハネダブライアンが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
     },
     {
      "firstNumber": 1,
      "firstName": "ハネダブライアン",
      "secondNumber": 12,
      "secondName": "パワポケカノン",
-     "prob": 0.025914,
+     "prob": 0.025803,
      "reason": "押さえ。1番ハネダブライアンが勝ち、12番パワポケカノンが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 12,
+     "firstName": "パワポケカノン",
+     "secondNumber": 11,
+     "secondName": "ブルーオーシャン",
+     "prob": 0.024729,
+     "reason": "押さえ。12番パワポケカノンが勝ち、11番ブルーオーシャンが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
     }
    ]
   }
  ],
  "plans": {
   "honsen": {
-   "points": 96,
-   "amount": 4800,
+   "points": 100,
+   "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.005575,
+   "hitProbability": 0.005881,
    "legs": [
     {
      "raceId": "nar-2026-12-17-川崎-10",
@@ -409,51 +409,43 @@
        "firstName": "グリミスティ",
        "secondNumber": 5,
        "secondName": "ゴーゴーマンゴー",
-       "prob": 0.025018,
-       "reason": "本線。11番グリミスティが勝ち、5番ゴーゴーマンゴーが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 5,
-       "firstName": "ゴーゴーマンゴー",
-       "secondNumber": 11,
-       "secondName": "グリミスティ",
-       "prob": 0.024484,
-       "reason": "押さえ。5番ゴーゴーマンゴーが勝ち、11番グリミスティが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
+       "prob": 0.025839,
+       "reason": "本線。11番グリミスティが勝ち、5番ゴーゴーマンゴーが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
       },
       {
        "firstNumber": 11,
        "firstName": "グリミスティ",
        "secondNumber": 9,
        "secondName": "ユイノスレチガイ",
-       "prob": 0.024006,
-       "reason": "押さえ。11番グリミスティが勝ち、9番ユイノスレチガイが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
+       "prob": 0.025486,
+       "reason": "押さえ。11番グリミスティが勝ち、9番ユイノスレチガイが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ゴーゴーマンゴー",
+       "secondNumber": 11,
+       "secondName": "グリミスティ",
+       "prob": 0.024732,
+       "reason": "押さえ。5番ゴーゴーマンゴーが勝ち、11番グリミスティが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
       },
       {
        "firstNumber": 9,
        "firstName": "ユイノスレチガイ",
        "secondNumber": 11,
        "secondName": "グリミスティ",
-       "prob": 0.023027,
-       "reason": "押さえ。9番ユイノスレチガイが勝ち、11番グリミスティが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+       "prob": 0.024232,
+       "reason": "押さえ。9番ユイノスレチガイが勝ち、11番グリミスティが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
       },
       {
        "firstNumber": 5,
        "firstName": "ゴーゴーマンゴー",
        "secondNumber": 9,
        "secondName": "ユイノスレチガイ",
-       "prob": 0.022489,
+       "prob": 0.022332,
        "reason": "押さえ。5番ゴーゴーマンゴーが勝ち、9番ユイノスレチガイが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 9,
-       "firstName": "ユイノスレチガイ",
-       "secondNumber": 5,
-       "secondName": "ゴーゴーマンゴー",
-       "prob": 0.022042,
-       "reason": "押さえ。9番ユイノスレチガイが勝ち、5番ゴーゴーマンゴーが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "18:17:45",
+     "oddsUpdatedAt": "18:20:53",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -464,15 +456,15 @@
        "firstName": "コスモギガンティア",
        "secondNumber": 3,
        "secondName": "レルアバド",
-       "prob": 0.088086,
-       "reason": "本線。6番コスモギガンティアが勝ち、3番レルアバドが2着に来る組み合わせ（1着→2着の推定8.8%・オッズ換算）。"
+       "prob": 0.091012,
+       "reason": "本線。6番コスモギガンティアが勝ち、3番レルアバドが2着に来る組み合わせ（1着→2着の推定9.1%・オッズ換算）。"
       },
       {
        "firstNumber": 3,
        "firstName": "レルアバド",
        "secondNumber": 6,
        "secondName": "コスモギガンティア",
-       "prob": 0.076038,
+       "prob": 0.075916,
        "reason": "押さえ。3番レルアバドが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定7.6%・オッズ換算）。"
       },
       {
@@ -480,19 +472,19 @@
        "firstName": "コスモギガンティア",
        "secondNumber": 5,
        "secondName": "ルトンワージ",
-       "prob": 0.072598,
-       "reason": "押さえ。6番コスモギガンティアが勝ち、5番ルトンワージが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
+       "prob": 0.075378,
+       "reason": "押さえ。6番コスモギガンティアが勝ち、5番ルトンワージが2着に来る組み合わせ（1着→2着の推定7.5%・オッズ換算）。"
       },
       {
        "firstNumber": 5,
        "firstName": "ルトンワージ",
        "secondNumber": 6,
        "secondName": "コスモギガンティア",
-       "prob": 0.056174,
-       "reason": "押さえ。5番ルトンワージが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+       "prob": 0.056569,
+       "reason": "押さえ。5番ルトンワージが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "18:17:45",
+     "oddsUpdatedAt": "18:20:54",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -503,7 +495,7 @@
        "firstName": "パワポケカノン",
        "secondNumber": 3,
        "secondName": "ジーティーカイソク",
-       "prob": 0.040831,
+       "prob": 0.041271,
        "reason": "本線。12番パワポケカノンが勝ち、3番ジーティーカイソクが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
       },
       {
@@ -511,7 +503,7 @@
        "firstName": "ジーティーカイソク",
        "secondNumber": 12,
        "secondName": "パワポケカノン",
-       "prob": 0.034651,
+       "prob": 0.035291,
        "reason": "押さえ。3番ジーティーカイソクが勝ち、12番パワポケカノンが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
       },
       {
@@ -519,19 +511,27 @@
        "firstName": "パワポケカノン",
        "secondNumber": 1,
        "secondName": "ハネダブライアン",
-       "prob": 0.033538,
-       "reason": "押さえ。12番パワポケカノンが勝ち、1番ハネダブライアンが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+       "prob": 0.033389,
+       "reason": "押さえ。12番パワポケカノンが勝ち、1番ハネダブライアンが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
       },
       {
        "firstNumber": 1,
        "firstName": "ハネダブライアン",
        "secondNumber": 12,
        "secondName": "パワポケカノン",
-       "prob": 0.025914,
+       "prob": 0.025803,
        "reason": "押さえ。1番ハネダブライアンが勝ち、12番パワポケカノンが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "パワポケカノン",
+       "secondNumber": 11,
+       "secondName": "ブルーオーシャン",
+       "prob": 0.024729,
+       "reason": "押さえ。12番パワポケカノンが勝ち、11番ブルーオーシャンが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "18:17:44",
+     "oddsUpdatedAt": "18:20:53",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -541,41 +541,41 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.00416,
+   "hitProbability": 0.004283,
    "legs": [
     {
      "raceId": "nar-2026-12-17-川崎-10",
      "pairs": [
       {
-       "firstNumber": 5,
-       "firstName": "ゴーゴーマンゴー",
-       "secondNumber": 11,
-       "secondName": "グリミスティ",
-       "prob": 0.024484,
-       "reason": "押さえ。5番ゴーゴーマンゴーが勝ち、11番グリミスティが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
-      },
-      {
        "firstNumber": 11,
        "firstName": "グリミスティ",
        "secondNumber": 9,
        "secondName": "ユイノスレチガイ",
-       "prob": 0.024006,
-       "reason": "押さえ。11番グリミスティが勝ち、9番ユイノスレチガイが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
+       "prob": 0.025486,
+       "reason": "押さえ。11番グリミスティが勝ち、9番ユイノスレチガイが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ゴーゴーマンゴー",
+       "secondNumber": 11,
+       "secondName": "グリミスティ",
+       "prob": 0.024732,
+       "reason": "押さえ。5番ゴーゴーマンゴーが勝ち、11番グリミスティが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
       },
       {
        "firstNumber": 9,
        "firstName": "ユイノスレチガイ",
        "secondNumber": 11,
        "secondName": "グリミスティ",
-       "prob": 0.023027,
-       "reason": "押さえ。9番ユイノスレチガイが勝ち、11番グリミスティが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+       "prob": 0.024232,
+       "reason": "押さえ。9番ユイノスレチガイが勝ち、11番グリミスティが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
       },
       {
        "firstNumber": 5,
        "firstName": "ゴーゴーマンゴー",
        "secondNumber": 9,
        "secondName": "ユイノスレチガイ",
-       "prob": 0.022489,
+       "prob": 0.022332,
        "reason": "押さえ。5番ゴーゴーマンゴーが勝ち、9番ユイノスレチガイが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
       },
       {
@@ -583,11 +583,11 @@
        "firstName": "ユイノスレチガイ",
        "secondNumber": 5,
        "secondName": "ゴーゴーマンゴー",
-       "prob": 0.022042,
-       "reason": "押さえ。9番ユイノスレチガイが勝ち、5番ゴーゴーマンゴーが2着に来る組み合わせ（1着→2着の推定2.2%・オッズ換算）。"
+       "prob": 0.022183,
+       "reason": "1着→2着の推定2.2%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "18:17:45",
+     "oddsUpdatedAt": "18:20:53",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -598,7 +598,7 @@
        "firstName": "レルアバド",
        "secondNumber": 6,
        "secondName": "コスモギガンティア",
-       "prob": 0.076038,
+       "prob": 0.075916,
        "reason": "押さえ。3番レルアバドが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定7.6%・オッズ換算）。"
       },
       {
@@ -606,27 +606,35 @@
        "firstName": "コスモギガンティア",
        "secondNumber": 5,
        "secondName": "ルトンワージ",
-       "prob": 0.072598,
-       "reason": "押さえ。6番コスモギガンティアが勝ち、5番ルトンワージが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
+       "prob": 0.075378,
+       "reason": "押さえ。6番コスモギガンティアが勝ち、5番ルトンワージが2着に来る組み合わせ（1着→2着の推定7.5%・オッズ換算）。"
       },
       {
        "firstNumber": 5,
        "firstName": "ルトンワージ",
        "secondNumber": 6,
        "secondName": "コスモギガンティア",
-       "prob": 0.056174,
-       "reason": "押さえ。5番ルトンワージが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+       "prob": 0.056569,
+       "reason": "押さえ。5番ルトンワージが勝ち、6番コスモギガンティアが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
       },
       {
        "firstNumber": 3,
        "firstName": "レルアバド",
        "secondNumber": 5,
        "secondName": "ルトンワージ",
-       "prob": 0.049761,
-       "reason": "1着→2着の推定5.0%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.047379,
+       "reason": "1着→2着の推定4.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "コスモギガンティア",
+       "secondNumber": 2,
+       "secondName": "フィフティズ",
+       "prob": 0.046783,
+       "reason": "1着→2着の推定4.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "18:17:45",
+     "oddsUpdatedAt": "18:20:54",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -637,7 +645,7 @@
        "firstName": "ジーティーカイソク",
        "secondNumber": 12,
        "secondName": "パワポケカノン",
-       "prob": 0.034651,
+       "prob": 0.035291,
        "reason": "押さえ。3番ジーティーカイソクが勝ち、12番パワポケカノンが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
       },
       {
@@ -645,15 +653,15 @@
        "firstName": "パワポケカノン",
        "secondNumber": 1,
        "secondName": "ハネダブライアン",
-       "prob": 0.033538,
-       "reason": "押さえ。12番パワポケカノンが勝ち、1番ハネダブライアンが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+       "prob": 0.033389,
+       "reason": "押さえ。12番パワポケカノンが勝ち、1番ハネダブライアンが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
       },
       {
        "firstNumber": 1,
        "firstName": "ハネダブライアン",
        "secondNumber": 12,
        "secondName": "パワポケカノン",
-       "prob": 0.025914,
+       "prob": 0.025803,
        "reason": "押さえ。1番ハネダブライアンが勝ち、12番パワポケカノンが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
       },
       {
@@ -661,19 +669,11 @@
        "firstName": "パワポケカノン",
        "secondNumber": 11,
        "secondName": "ブルーオーシャン",
-       "prob": 0.024839,
-       "reason": "1着→2着の推定2.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
-      },
-      {
-       "firstNumber": 12,
-       "firstName": "パワポケカノン",
-       "secondNumber": 13,
-       "secondName": "リコーテリア",
-       "prob": 0.021862,
-       "reason": "1着→2着の推定2.2%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.024729,
+       "reason": "押さえ。12番パワポケカノンが勝ち、11番ブルーオーシャンが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "18:17:44",
+     "oddsUpdatedAt": "18:20:53",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -683,7 +683,7 @@
    "points": 90,
    "amount": 4500,
    "unitYen": 50,
-   "hitProbability": 0.010827,
+   "hitProbability": 0.010985,
    "legs": [
     {
      "raceId": "nar-2026-12-17-川崎-10",
@@ -693,31 +693,39 @@
        "firstName": "ゴーゴーマンゴー",
        "secondNumber": 9,
        "secondName": "ユイノスレチガイ",
-       "prob": 0.035753,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.6%の組み合わせ。"
+       "prob": 0.035405,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.5%の組み合わせ。"
       },
       {
        "firstNumber": 5,
        "firstName": "ゴーゴーマンゴー",
        "secondNumber": 8,
        "secondName": "ホッコームジカ",
-       "prob": 0.032477,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.2%の組み合わせ。"
+       "prob": 0.033149,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.3%の組み合わせ。"
       },
       {
        "firstNumber": 9,
        "firstName": "ユイノスレチガイ",
        "secondNumber": 5,
        "secondName": "ゴーゴーマンゴー",
-       "prob": 0.031355,
+       "prob": 0.031276,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.1%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ホッコームジカ",
+       "secondNumber": 5,
+       "secondName": "ゴーゴーマンゴー",
+       "prob": 0.028357,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
       },
       {
        "firstNumber": 5,
        "firstName": "ゴーゴーマンゴー",
        "secondNumber": 11,
        "secondName": "グリミスティ",
-       "prob": 0.028267,
+       "prob": 0.028232,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
       },
       {
@@ -725,15 +733,7 @@
        "firstName": "ゴーゴーマンゴー",
        "secondNumber": 1,
        "secondName": "ドーサンドーサン",
-       "prob": 0.028057,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
-      },
-      {
-       "firstNumber": 8,
-       "firstName": "ホッコームジカ",
-       "secondNumber": 5,
-       "secondName": "ゴーゴーマンゴー",
-       "prob": 0.027184,
+       "prob": 0.027333,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.7%の組み合わせ。"
       }
      ]
@@ -746,15 +746,15 @@
        "firstName": "コスモギガンティア",
        "secondNumber": 3,
        "secondName": "レルアバド",
-       "prob": 0.114344,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着11.4%の組み合わせ。"
+       "prob": 0.11607,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着11.6%の組み合わせ。"
       },
       {
        "firstNumber": 3,
        "firstName": "レルアバド",
        "secondNumber": 6,
        "secondName": "コスモギガンティア",
-       "prob": 0.09682,
+       "prob": 0.096503,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.7%の組み合わせ。"
       },
       {
@@ -762,8 +762,8 @@
        "firstName": "コスモギガンティア",
        "secondNumber": 5,
        "secondName": "ルトンワージ",
-       "prob": 0.072849,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.3%の組み合わせ。"
+       "prob": 0.07413,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.4%の組み合わせ。"
       }
      ]
     },
@@ -775,15 +775,15 @@
        "firstName": "パワポケカノン",
        "secondNumber": 3,
        "secondName": "ジーティーカイソク",
-       "prob": 0.05126,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.1%の組み合わせ。"
+       "prob": 0.051538,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.2%の組み合わせ。"
       },
       {
        "firstNumber": 3,
        "firstName": "ジーティーカイソク",
        "secondNumber": 12,
        "secondName": "パワポケカノン",
-       "prob": 0.041642,
+       "prob": 0.042032,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.2%の組み合わせ。"
       },
       {
@@ -791,7 +791,7 @@
        "firstName": "パワポケカノン",
        "secondNumber": 11,
        "secondName": "ブルーオーシャン",
-       "prob": 0.04031,
+       "prob": 0.040222,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
       },
       {
@@ -799,7 +799,7 @@
        "firstName": "パワポケカノン",
        "secondNumber": 1,
        "secondName": "ハネダブライアン",
-       "prob": 0.039326,
+       "prob": 0.039241,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.9%の組み合わせ。"
       },
       {
@@ -807,8 +807,8 @@
        "firstName": "パワポケカノン",
        "secondNumber": 13,
        "secondName": "リコーテリア",
-       "prob": 0.035669,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.6%の組み合わせ。"
+       "prob": 0.035477,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.5%の組み合わせ。"
       }
      ]
     }
