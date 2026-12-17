@@ -1446,15 +1446,30 @@ def carry_over_previous(body: dict, out: Path) -> dict:
     if not isinstance(prev, dict) or prev.get("date") != body.get("date"):
         return body
     carried = []
+    kept = []
     for rid, blk in (prev.get("races") or {}).items():
-        if rid not in body["races"] and isinstance(blk, dict):
+        if not isinstance(blk, dict):
+            continue
+        if rid not in body["races"]:
             body["races"][rid] = blk
             body["withheld"].pop(rid, None)
             carried.append(rid)
+        elif blk.get("generation") == "researched":
+            # A researched reading (the owner's procedure, read horse by
+            # horse) is never overwritten by a model regeneration
+            # (2026-12-18: the researched lane was restored by owner
+            # order; this generator refreshes the file intraday and
+            # must not un-read a race the reading has covered).
+            body["races"][rid] = blk
+            kept.append(rid)
     if carried:
         print("NK_ORIGINAL_CARRYOVER", body.get("date"),
               "carried", len(carried), "races from the previous file:",
               ",".join(sorted(carried)))
+    if kept:
+        print("NK_ORIGINAL_RESEARCHED_KEPT", body.get("date"),
+              "kept", len(kept), "researched races over regeneration:",
+              ",".join(sorted(kept)))
     return body
 
 
