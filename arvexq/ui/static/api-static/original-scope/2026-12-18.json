@@ -3,35 +3,10 @@
  "version": "original-scope-v1",
  "races": {
   "nar-2026-12-18-園田-01": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走の着順が安定している・この距離での時計が上位・このコースでの時計が上位。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        5
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 5,
-    "horseName": "クァンタムリープ",
-    "morningOdds": 2.3,
-    "reasons": [
-     "近走の着順が安定している",
-     "この距離での時計が上位",
-     "このコースでの時計が上位"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-18-園田-02": {
    "categories": [],
@@ -130,35 +105,10 @@
    "inScope": false
   },
   "nar-2026-12-18-川崎-06": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・近走のスピードが上位・この距離での時計が上位。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        2
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 2,
-    "horseName": "トラステッド",
-    "morningOdds": 1.3,
-    "reasons": [
-     "前に行ける（先行力がある）",
-     "近走のスピードが上位",
-     "この距離での時計が上位"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-18-川崎-07": {
    "categories": [],
@@ -203,35 +153,10 @@
    "inScope": true
   },
   "nar-2026-12-18-笠松-01": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・近走のスピードが上位・この距離での時計が上位。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        2
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 2,
-    "horseName": "オセアフェアモント",
-    "morningOdds": 1.5,
-    "reasons": [
-     "前に行ける（先行力がある）",
-     "近走のスピードが上位",
-     "この距離での時計が上位"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-18-笠松-02": {
    "categories": [],
@@ -294,35 +219,10 @@
    "inScope": false
   },
   "nar-2026-12-18-笠松-12": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・近走の着順が安定している・前走の着順が良い。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        2
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 2,
-    "horseName": "リオサラ",
-    "morningOdds": 3.8,
-    "reasons": [
-     "前に行ける（先行力がある）",
-     "近走の着順が安定している",
-     "前走の着順が良い"
-    ]
-   }
+   "inScope": false
   }
  }
 }
