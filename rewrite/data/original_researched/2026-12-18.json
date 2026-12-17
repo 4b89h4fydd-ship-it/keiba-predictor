@@ -14,7 +14,7 @@
    "probabilityMethod": "logistic regression over within-race percentiles of the race materials, softmax T=1.10; averaged with the market probability (normalised inverse win odds); blended with the own-data model (official results, LightGBM) A=0.6 B=0.89; nk_best context points x1 in the score",
    "ownDataBlend": true,
    "aggregateThrough": "2026-12-17",
-   "trainRaces": 8687,
+   "trainRaces": 8710,
    "materialsCoverage": "9/9",
    "scenario": {
     "pace": "平均",
@@ -35,68 +35,68 @@
    "horses": [
     {
      "horseNumber": 1,
-     "abilityScore": -3.938,
+     "abilityScore": -3.93,
      "abilityRank": 7,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.938,
+     "score": -3.93,
      "probability": 0.0277,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 2,
-     "abilityScore": -0.984,
+     "abilityScore": -0.987,
      "abilityRank": 1,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -0.984,
+     "score": -0.987,
      "probability": 0.3339,
      "mark": "◎",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.26,
+       "points": 0.25,
        "label": "タイム指数（近5走平均）がメンバー上位"
       },
       {
        "step": "ability",
-       "points": -0.09,
+       "points": -0.1,
        "label": "調教師のこのコース成績が下位"
       }
      ]
     },
     {
      "horseNumber": 3,
-     "abilityScore": -1.469,
+     "abilityScore": -1.503,
      "abilityRank": 5,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.469,
+     "score": -1.503,
      "probability": 0.0611,
      "mark": "",
      "reasons": [
@@ -108,12 +108,12 @@
       {
        "step": "ability",
        "points": 0.22,
-       "label": "タイム指数（最高値）がメンバー中位以上"
+       "label": "前走の着順がメンバー上位"
       },
       {
        "step": "ability",
        "points": 0.22,
-       "label": "前走の着順がメンバー上位"
+       "label": "タイム指数（最高値）がメンバー中位以上"
       },
       {
        "step": "ability",
@@ -124,18 +124,18 @@
     },
     {
      "horseNumber": 4,
-     "abilityScore": -2.389,
+     "abilityScore": -2.33,
      "abilityRank": 4,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.389,
+     "score": -2.33,
      "probability": 0.0612,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
@@ -150,19 +150,19 @@
       },
       {
        "step": "ability",
-       "points": -0.39,
+       "points": -0.38,
        "label": "タイム指数（近5走平均）が下位"
       }
      ]
     },
     {
      "horseNumber": 5,
-     "abilityScore": -3.035,
+     "abilityScore": -2.958,
      "abilityRank": 8,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.035,
+     "score": -2.958,
      "probability": 0.0244,
      "mark": "",
      "reasons": [
@@ -178,7 +178,7 @@
       },
       {
        "step": "ability",
-       "points": 0.15,
+       "points": 0.11,
        "label": "対戦成績がメンバー1位"
       },
       {
@@ -190,18 +190,18 @@
     },
     {
      "horseNumber": 6,
-     "abilityScore": -0.519,
+     "abilityScore": -0.551,
      "abilityRank": 3,
      "positionPoints": 0.0,
      "bestContextPoints": -0.6,
      "finePoints": 0.0,
-     "score": -1.119,
+     "score": -1.151,
      "probability": 0.2096,
      "mark": "▲",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.52,
+       "points": 0.51,
        "label": "タイム指数（最高値）がメンバー1位"
       },
       {
@@ -211,7 +211,7 @@
       },
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
@@ -228,18 +228,18 @@
     },
     {
      "horseNumber": 7,
-     "abilityScore": -1.772,
+     "abilityScore": -1.779,
      "abilityRank": 2,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.772,
+     "score": -1.779,
      "probability": 0.2366,
      "mark": "○",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
@@ -254,19 +254,19 @@
       },
       {
        "step": "ability",
-       "points": -0.37,
+       "points": -0.36,
        "label": "タイム指数（最高値）が下位"
       }
      ]
     },
     {
      "horseNumber": 8,
-     "abilityScore": -3.048,
+     "abilityScore": -3.055,
      "abilityRank": 6,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.048,
+     "score": -3.055,
      "probability": 0.0331,
      "mark": "",
      "reasons": [
@@ -277,7 +277,7 @@
       },
       {
        "step": "ability",
-       "points": 0.07,
+       "points": 0.06,
        "label": "父のこのコース成績がメンバー上位"
       },
       {
@@ -287,30 +287,30 @@
       },
       {
        "step": "ability",
-       "points": -0.43,
+       "points": -0.44,
        "label": "前走の着順が下位"
       }
      ]
     },
     {
      "horseNumber": 9,
-     "abilityScore": -3.474,
+     "abilityScore": -3.435,
      "abilityRank": 9,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.474,
+     "score": -3.435,
      "probability": 0.0123,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.37,
+       "points": 0.36,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
        "step": "ability",
-       "points": 0.17,
+       "points": 0.16,
        "label": "この距離の持ち時計がメンバー1位"
       },
       {
@@ -401,7 +401,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-18T08:15:41+09:00"
+   "researchedAt": "2026-12-18T08:30:25+09:00"
   },
   "nar-2026-12-18-川崎-04": {
    "version": "original-v2",
@@ -414,7 +414,7 @@
    "probabilityMethod": "logistic regression over within-race percentiles of the race materials, softmax T=1.10; averaged with the market probability (normalised inverse win odds); blended with the own-data model (official results, LightGBM) A=0.6 B=0.89; nk_best context points x1 in the score",
    "ownDataBlend": true,
    "aggregateThrough": "2026-12-17",
-   "trainRaces": 8687,
+   "trainRaces": 8710,
    "materialsCoverage": "10/10",
    "scenario": {
     "pace": "平均",
@@ -434,35 +434,35 @@
    "horses": [
     {
      "horseNumber": 1,
-     "abilityScore": -3.531,
+     "abilityScore": -3.509,
      "abilityRank": 5,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.531,
+     "score": -3.509,
      "probability": 0.0645,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 2,
-     "abilityScore": -3.705,
+     "abilityScore": -3.641,
      "abilityRank": 7,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.705,
+     "score": -3.641,
      "probability": 0.016,
      "mark": "",
      "reasons": [
@@ -473,7 +473,7 @@
       },
       {
        "step": "ability",
-       "points": 0.15,
+       "points": 0.11,
        "label": "対戦成績がメンバー1位"
       },
       {
@@ -483,30 +483,30 @@
       },
       {
        "step": "ability",
-       "points": -0.39,
+       "points": -0.38,
        "label": "タイム指数（近5走平均）が下位"
       }
      ]
     },
     {
      "horseNumber": 3,
-     "abilityScore": -0.756,
+     "abilityScore": -0.727,
      "abilityRank": 4,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -0.756,
+     "score": -0.727,
      "probability": 0.0687,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.39,
+       "points": 0.38,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -523,18 +523,18 @@
     },
     {
      "horseNumber": 4,
-     "abilityScore": -4.784,
+     "abilityScore": -4.637,
      "abilityRank": 10,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.784,
+     "score": -4.637,
      "probability": 0.0037,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.1,
+       "points": 0.09,
        "label": "タイム指数（近5走平均）がメンバー中位以上"
       },
       {
@@ -544,19 +544,19 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 5,
-     "abilityScore": -1.657,
+     "abilityScore": -1.705,
      "abilityRank": 3,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.657,
+     "score": -1.705,
      "probability": 0.1406,
      "mark": "▲",
      "reasons": [
@@ -584,18 +584,18 @@
     },
     {
      "horseNumber": 6,
-     "abilityScore": -3.484,
+     "abilityScore": -3.414,
      "abilityRank": 8,
      "positionPoints": 0.0,
      "bestContextPoints": -0.6,
      "finePoints": 0.0,
-     "score": -4.084,
+     "score": -4.014,
      "probability": 0.0157,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.52,
+       "points": 0.51,
        "label": "タイム指数（最高値）がメンバー1位"
       },
       {
@@ -617,23 +617,23 @@
     },
     {
      "horseNumber": 7,
-     "abilityScore": -0.274,
+     "abilityScore": -0.267,
      "abilityRank": 1,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -0.274,
+     "score": -0.267,
      "probability": 0.418,
      "mark": "◎",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.39,
+       "points": 0.38,
        "label": "タイム指数（近5走平均）がメンバー1位"
       },
       {
@@ -650,18 +650,18 @@
     },
     {
      "horseNumber": 8,
-     "abilityScore": -3.848,
+     "abilityScore": -3.801,
      "abilityRank": 6,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.848,
+     "score": -3.801,
      "probability": 0.0167,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.26,
+       "points": 0.25,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -676,37 +676,37 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 9,
-     "abilityScore": -4.175,
+     "abilityScore": -4.171,
      "abilityRank": 9,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.175,
+     "score": -4.171,
      "probability": 0.0112,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 10,
-     "abilityScore": -0.985,
+     "abilityScore": -1.045,
      "abilityRank": 2,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -0.985,
+     "score": -1.045,
      "probability": 0.245,
      "mark": "○",
      "reasons": [
@@ -722,7 +722,7 @@
       },
       {
        "step": "ability",
-       "points": 0.29,
+       "points": 0.28,
        "label": "タイム指数（近5走平均）がメンバー上位"
       },
       {
@@ -808,7 +808,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-18T08:15:41+09:00"
+   "researchedAt": "2026-12-18T08:30:25+09:00"
   },
   "nar-2026-12-18-川崎-05": {
    "version": "original-v2",
@@ -821,7 +821,7 @@
    "probabilityMethod": "logistic regression over within-race percentiles of the race materials, softmax T=1.10; averaged with the market probability (normalised inverse win odds); blended with the own-data model (official results, LightGBM) A=0.6 B=0.89; nk_best context points x1 in the score",
    "ownDataBlend": true,
    "aggregateThrough": "2026-12-17",
-   "trainRaces": 8687,
+   "trainRaces": 8710,
    "materialsCoverage": "9/9",
    "scenario": {
     "pace": "平均",
@@ -842,12 +842,12 @@
    "horses": [
     {
      "horseNumber": 1,
-     "abilityScore": -1.425,
+     "abilityScore": -1.393,
      "abilityRank": 4,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.425,
+     "score": -1.393,
      "probability": 0.0383,
      "mark": "",
      "reasons": [
@@ -875,23 +875,23 @@
     },
     {
      "horseNumber": 2,
-     "abilityScore": -3.284,
+     "abilityScore": -3.235,
      "abilityRank": 5,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.284,
+     "score": -3.235,
      "probability": 0.0214,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.37,
+       "points": 0.36,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
        "step": "ability",
-       "points": 0.1,
+       "points": 0.08,
        "label": "父のこのコース成績がメンバー1位"
       },
       {
@@ -903,13 +903,13 @@
     },
     {
      "horseNumber": 3,
-     "abilityScore": -2.078,
+     "abilityScore": -2.053,
      "abilityRank": 3,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.078,
-     "probability": 0.0477,
+     "score": -2.053,
+     "probability": 0.0478,
      "mark": "",
      "reasons": [
       {
@@ -936,13 +936,13 @@
     },
     {
      "horseNumber": 4,
-     "abilityScore": -1.682,
+     "abilityScore": -1.702,
      "abilityRank": 2,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.682,
-     "probability": 0.2565,
+     "score": -1.702,
+     "probability": 0.256,
      "mark": "○",
      "reasons": [
       {
@@ -952,7 +952,7 @@
       },
       {
        "step": "ability",
-       "points": 0.16,
+       "points": 0.17,
        "label": "調教師のこのコース成績がメンバー上位"
       },
       {
@@ -964,28 +964,28 @@
     },
     {
      "horseNumber": 5,
-     "abilityScore": -0.54,
+     "abilityScore": -0.548,
      "abilityRank": 1,
      "positionPoints": 0.0,
      "bestContextPoints": 0.4,
      "finePoints": 0.0,
-     "score": -0.14,
-     "probability": 0.6067,
+     "score": -0.148,
+     "probability": 0.6071,
      "mark": "◎",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.52,
+       "points": 0.51,
        "label": "タイム指数（最高値）がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
@@ -1002,23 +1002,23 @@
     },
     {
      "horseNumber": 6,
-     "abilityScore": -3.872,
+     "abilityScore": -3.77,
      "abilityRank": 6,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.872,
+     "score": -3.77,
      "probability": 0.0125,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.26,
+       "points": 0.25,
        "label": "タイム指数（近5走平均）がメンバー上位"
       },
       {
        "step": "ability",
-       "points": 0.05,
+       "points": 0.06,
        "label": "調教師のこのコース成績がメンバー中位以上"
       },
       {
@@ -1028,19 +1028,19 @@
       },
       {
        "step": "ability",
-       "points": -0.43,
+       "points": -0.44,
        "label": "前走の着順が下位"
       }
      ]
     },
     {
      "horseNumber": 7,
-     "abilityScore": -3.582,
+     "abilityScore": -3.577,
      "abilityRank": 7,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.582,
+     "score": -3.577,
      "probability": 0.0076,
      "mark": "",
      "reasons": [
@@ -1051,19 +1051,19 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 8,
-     "abilityScore": -2.788,
+     "abilityScore": -2.763,
      "abilityRank": 8,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.788,
+     "score": -2.763,
      "probability": 0.0066,
      "mark": "",
      "reasons": [
@@ -1074,7 +1074,7 @@
       },
       {
        "step": "ability",
-       "points": 0.15,
+       "points": 0.11,
        "label": "対戦成績がメンバー1位"
       },
       {
@@ -1091,12 +1091,12 @@
     },
     {
      "horseNumber": 9,
-     "abilityScore": -5.249,
+     "abilityScore": -5.101,
      "abilityRank": 9,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -5.249,
+     "score": -5.101,
      "probability": 0.0028,
      "mark": "",
      "reasons": [
@@ -1112,7 +1112,7 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
@@ -1193,7 +1193,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-18T08:15:41+09:00"
+   "researchedAt": "2026-12-18T08:30:25+09:00"
   },
   "nar-2026-12-18-川崎-06": {
    "version": "original-v2",
@@ -1206,7 +1206,7 @@
    "probabilityMethod": "logistic regression over within-race percentiles of the race materials, softmax T=1.10; averaged with the market probability (normalised inverse win odds); blended with the own-data model (official results, LightGBM) A=0.6 B=0.89; pace position points x0.25 in the score; nk_best context points x1 in the score",
    "ownDataBlend": true,
    "aggregateThrough": "2026-12-17",
-   "trainRaces": 8687,
+   "trainRaces": 8710,
    "materialsCoverage": "11/11",
    "scenario": {
     "pace": "ハイ",
@@ -1228,12 +1228,12 @@
    "horses": [
     {
      "horseNumber": 1,
-     "abilityScore": -3.338,
+     "abilityScore": -3.32,
      "abilityRank": 7,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.088,
+     "score": -3.07,
      "probability": 0.0067,
      "mark": "",
      "reasons": [
@@ -1244,12 +1244,12 @@
       },
       {
        "step": "ability",
-       "points": 0.06,
+       "points": 0.05,
        "label": "タイム指数（近5走平均）がメンバー中位以上"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       },
       {
@@ -1261,28 +1261,28 @@
     },
     {
      "horseNumber": 2,
-     "abilityScore": 0.242,
+     "abilityScore": 0.234,
      "abilityRank": 1,
      "positionPoints": -0.25,
      "bestContextPoints": 0.8,
      "finePoints": 0.0,
-     "score": 0.792,
+     "score": 0.784,
      "probability": 0.7397,
      "mark": "◎",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.52,
+       "points": 0.51,
        "label": "タイム指数（最高値）がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
@@ -1304,23 +1304,23 @@
     },
     {
      "horseNumber": 3,
-     "abilityScore": -1.351,
+     "abilityScore": -1.308,
      "abilityRank": 2,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.351,
+     "score": -1.308,
      "probability": 0.1143,
      "mark": "○",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.39,
+       "points": 0.38,
        "label": "タイム指数（近5走平均）がメンバー1位"
       },
       {
@@ -1330,30 +1330,30 @@
       },
       {
        "step": "ability",
-       "points": -0.26,
+       "points": -0.25,
        "label": "タイム指数（最高値）が下位"
       }
      ]
     },
     {
      "horseNumber": 4,
-     "abilityScore": -1.087,
+     "abilityScore": -1.091,
      "abilityRank": 3,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.087,
+     "score": -1.091,
      "probability": 0.045,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.39,
+       "points": 0.38,
        "label": "タイム指数（近5走平均）がメンバー1位"
       },
       {
@@ -1370,12 +1370,12 @@
     },
     {
      "horseNumber": 5,
-     "abilityScore": -3.37,
+     "abilityScore": -3.316,
      "abilityRank": 8,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.37,
+     "score": -3.316,
      "probability": 0.0039,
      "mark": "",
      "reasons": [
@@ -1391,24 +1391,24 @@
       },
       {
        "step": "ability",
-       "points": 0.17,
+       "points": 0.16,
        "label": "この距離の持ち時計がメンバー1位"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 6,
-     "abilityScore": -4.528,
+     "abilityScore": -4.403,
      "abilityRank": 10,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.528,
+     "score": -4.403,
      "probability": 0.0029,
      "mark": "",
      "reasons": [
@@ -1424,19 +1424,19 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 7,
-     "abilityScore": -2.943,
+     "abilityScore": -2.897,
      "abilityRank": 5,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.943,
+     "score": -2.897,
      "probability": 0.0277,
      "mark": "",
      "reasons": [
@@ -1452,24 +1452,24 @@
       },
       {
        "step": "ability",
-       "points": 0.17,
+       "points": 0.16,
        "label": "タイム指数（近5走平均）がメンバー中位以上"
       },
       {
        "step": "ability",
-       "points": -0.39,
+       "points": -0.38,
        "label": "タイム指数（最高値）が下位"
       }
      ]
     },
     {
      "horseNumber": 8,
-     "abilityScore": -4.978,
+     "abilityScore": -4.877,
      "abilityRank": 11,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.978,
+     "score": -4.877,
      "probability": 0.002,
      "mark": "",
      "reasons": [
@@ -1481,67 +1481,67 @@
       {
        "step": "ability",
        "points": 0.05,
-       "label": "タイム指数の上昇傾向がメンバー中位以上"
-      },
-      {
-       "step": "ability",
-       "points": 0.05,
        "label": "兄弟の勝ち上がりがメンバー1位"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": 0.05,
+       "label": "タイム指数の上昇傾向がメンバー中位以上"
+      },
+      {
+       "step": "ability",
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 9,
-     "abilityScore": -3.393,
+     "abilityScore": -3.297,
      "abilityRank": 9,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.393,
+     "score": -3.297,
      "probability": 0.0032,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.28,
+       "points": 0.27,
        "label": "タイム指数（近5走平均）がメンバー上位"
       },
       {
        "step": "ability",
-       "points": 0.26,
+       "points": 0.25,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
        "step": "ability",
-       "points": 0.17,
+       "points": 0.16,
        "label": "この距離の持ち時計がメンバー1位"
       },
       {
        "step": "ability",
-       "points": -0.4,
+       "points": -0.39,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 10,
-     "abilityScore": -3.334,
+     "abilityScore": -3.298,
      "abilityRank": 4,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.584,
+     "score": -3.548,
      "probability": 0.0284,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.26,
+       "points": 0.25,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -1556,7 +1556,7 @@
       },
       {
        "step": "ability",
-       "points": -0.43,
+       "points": -0.44,
        "label": "前走の着順が下位"
       },
       {
@@ -1568,28 +1568,28 @@
     },
     {
      "horseNumber": 11,
-     "abilityScore": -0.789,
+     "abilityScore": -0.807,
      "abilityRank": 6,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -0.789,
+     "score": -0.807,
      "probability": 0.0261,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.4,
+       "points": 0.39,
        "label": "新聞の印がメンバー上位"
       },
       {
        "step": "ability",
-       "points": 0.39,
+       "points": 0.38,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
        "step": "ability",
-       "points": 0.28,
+       "points": 0.27,
        "label": "タイム指数（近5走平均）がメンバー上位"
       },
       {
@@ -1675,7 +1675,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-18T08:15:41+09:00"
+   "researchedAt": "2026-12-18T08:30:25+09:00"
   },
   "nar-2026-12-18-川崎-07": {
    "version": "original-v2",
@@ -1688,7 +1688,7 @@
    "probabilityMethod": "logistic regression over within-race percentiles of the race materials, softmax T=1.10; averaged with the market probability (normalised inverse win odds); blended with the own-data model (official results, LightGBM) A=0.6 B=0.89; nk_best context points x1 in the score",
    "ownDataBlend": true,
    "aggregateThrough": "2026-12-17",
-   "trainRaces": 8687,
+   "trainRaces": 8710,
    "materialsCoverage": "12/12",
    "scenario": {
     "pace": "平均",
@@ -1708,12 +1708,12 @@
    "horses": [
     {
      "horseNumber": 1,
-     "abilityScore": -3.847,
+     "abilityScore": -3.865,
      "abilityRank": 12,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.847,
+     "score": -3.865,
      "probability": 0.003,
      "mark": "",
      "reasons": [
@@ -1724,7 +1724,7 @@
       },
       {
        "step": "ability",
-       "points": 0.15,
+       "points": 0.11,
        "label": "対戦成績がメンバー1位"
       },
       {
@@ -1734,43 +1734,43 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 2,
-     "abilityScore": -5.139,
+     "abilityScore": -5.074,
      "abilityRank": 11,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -5.139,
+     "score": -5.074,
      "probability": 0.004,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 3,
-     "abilityScore": -4.429,
+     "abilityScore": -4.325,
      "abilityRank": 9,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.429,
+     "score": -4.325,
      "probability": 0.0127,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.1,
+       "points": 0.08,
        "label": "父のこのコース成績がメンバー1位"
       },
       {
@@ -1780,25 +1780,25 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 4,
-     "abilityScore": -2.718,
+     "abilityScore": -2.66,
      "abilityRank": 4,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.718,
+     "score": -2.66,
      "probability": 0.1069,
      "mark": "△",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.4,
+       "points": 0.39,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -1820,12 +1820,12 @@
     },
     {
      "horseNumber": 5,
-     "abilityScore": -2.921,
+     "abilityScore": -2.867,
      "abilityRank": 8,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.921,
+     "score": -2.867,
      "probability": 0.0302,
      "mark": "",
      "reasons": [
@@ -1853,12 +1853,12 @@
     },
     {
      "horseNumber": 6,
-     "abilityScore": -3.959,
+     "abilityScore": -3.928,
      "abilityRank": 7,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.959,
+     "score": -3.928,
      "probability": 0.0341,
      "mark": "",
      "reasons": [
@@ -1869,24 +1869,24 @@
       },
       {
        "step": "ability",
-       "points": 0.18,
+       "points": 0.19,
        "label": "騎手のこのコース成績がメンバー上位"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 7,
-     "abilityScore": -4.574,
+     "abilityScore": -4.448,
      "abilityRank": 10,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.574,
+     "score": -4.448,
      "probability": 0.0066,
      "mark": "",
      "reasons": [
@@ -1897,30 +1897,30 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 8,
-     "abilityScore": -1.718,
+     "abilityScore": -1.761,
      "abilityRank": 5,
      "positionPoints": 0.0,
      "bestContextPoints": 0.8,
      "finePoints": 0.0,
-     "score": -0.918,
+     "score": -0.961,
      "probability": 0.0959,
      "mark": "△",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.52,
+       "points": 0.51,
        "label": "タイム指数（最高値）がメンバー1位"
       },
       {
@@ -1930,7 +1930,7 @@
       },
       {
        "step": "ability",
-       "points": -0.43,
+       "points": -0.44,
        "label": "前走の着順が下位"
       },
       {
@@ -1942,12 +1942,12 @@
     },
     {
      "horseNumber": 9,
-     "abilityScore": -1.57,
+     "abilityScore": -1.554,
      "abilityRank": 6,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.57,
+     "score": -1.554,
      "probability": 0.0744,
      "mark": "",
      "reasons": [
@@ -1958,7 +1958,7 @@
       },
       {
        "step": "ability",
-       "points": 0.29,
+       "points": 0.28,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -1975,18 +1975,18 @@
     },
     {
      "horseNumber": 10,
-     "abilityScore": -2.72,
+     "abilityScore": -2.74,
      "abilityRank": 3,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.72,
+     "score": -2.74,
      "probability": 0.1549,
      "mark": "▲",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.39,
+       "points": 0.38,
        "label": "タイム指数（近5走平均）がメンバー1位"
       },
       {
@@ -2001,19 +2001,19 @@
       },
       {
        "step": "ability",
-       "points": -0.4,
+       "points": -0.39,
        "label": "タイム指数（最高値）が下位"
       }
      ]
     },
     {
      "horseNumber": 11,
-     "abilityScore": -0.566,
+     "abilityScore": -0.543,
      "abilityRank": 1,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -0.566,
+     "score": -0.543,
      "probability": 0.2929,
      "mark": "◎",
      "reasons": [
@@ -2024,35 +2024,35 @@
       },
       {
        "step": "ability",
-       "points": 0.4,
+       "points": 0.39,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
        "step": "ability",
-       "points": 0.31,
+       "points": 0.3,
        "label": "タイム指数（近5走平均）がメンバー上位"
       },
       {
        "step": "ability",
-       "points": -0.08,
+       "points": -0.07,
        "label": "父のこのコース成績が下位"
       }
      ]
     },
     {
      "horseNumber": 12,
-     "abilityScore": -1.516,
+     "abilityScore": -1.48,
      "abilityRank": 2,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.516,
+     "score": -1.48,
      "probability": 0.1844,
      "mark": "○",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
@@ -2067,7 +2067,7 @@
       },
       {
        "step": "ability",
-       "points": -0.29,
+       "points": -0.28,
        "label": "タイム指数（最高値）が下位"
       }
      ]
@@ -2148,7 +2148,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-18T08:15:41+09:00"
+   "researchedAt": "2026-12-18T08:30:25+09:00"
   },
   "nar-2026-12-18-川崎-08": {
    "version": "original-v2",
@@ -2161,7 +2161,7 @@
    "probabilityMethod": "logistic regression over within-race percentiles of the race materials, softmax T=1.10; averaged with the market probability (normalised inverse win odds); blended with the own-data model (official results, LightGBM) A=0.6 B=0.89; pace position points x0.25 in the score; nk_best context points x1 in the score",
    "ownDataBlend": true,
    "aggregateThrough": "2026-12-17",
-   "trainRaces": 8687,
+   "trainRaces": 8710,
    "materialsCoverage": "12/12",
    "scenario": {
     "pace": "ハイ",
@@ -2183,12 +2183,12 @@
    "horses": [
     {
      "horseNumber": 1,
-     "abilityScore": -2.815,
+     "abilityScore": -2.701,
      "abilityRank": 5,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.815,
+     "score": -2.701,
      "probability": 0.0343,
      "mark": "",
      "reasons": [
@@ -2199,29 +2199,29 @@
       },
       {
        "step": "ability",
-       "points": 0.39,
+       "points": 0.38,
        "label": "タイム指数（近5走平均）がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.18,
+       "points": 0.19,
        "label": "騎手のこのコース成績がメンバー上位"
       },
       {
        "step": "ability",
-       "points": -0.52,
+       "points": -0.51,
        "label": "タイム指数（最高値）が下位"
       }
      ]
     },
     {
      "horseNumber": 2,
-     "abilityScore": -4.223,
+     "abilityScore": -4.121,
      "abilityRank": 10,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.223,
+     "score": -4.121,
      "probability": 0.0066,
      "mark": "",
      "reasons": [
@@ -2232,19 +2232,19 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 3,
-     "abilityScore": -4.446,
+     "abilityScore": -4.36,
      "abilityRank": 11,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.196,
+     "score": -4.11,
      "probability": 0.006,
      "mark": "",
      "reasons": [
@@ -2255,7 +2255,7 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       },
       {
@@ -2267,12 +2267,12 @@
     },
     {
      "horseNumber": 4,
-     "abilityScore": -3.888,
+     "abilityScore": -3.847,
      "abilityRank": 8,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.138,
+     "score": -4.097,
      "probability": 0.0089,
      "mark": "",
      "reasons": [
@@ -2288,12 +2288,12 @@
       },
       {
        "step": "ability",
-       "points": 0.08,
-       "label": "対戦成績がメンバー上位"
+       "points": 0.07,
+       "label": "父のこのコース成績がメンバー上位"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       },
       {
@@ -2305,23 +2305,23 @@
     },
     {
      "horseNumber": 5,
-     "abilityScore": -1.534,
+     "abilityScore": -1.539,
      "abilityRank": 3,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.784,
+     "score": -1.789,
      "probability": 0.1273,
      "mark": "▲",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.33,
+       "points": 0.32,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -2343,18 +2343,18 @@
     },
     {
      "horseNumber": 6,
-     "abilityScore": -2.18,
+     "abilityScore": -2.137,
      "abilityRank": 4,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.93,
+     "score": -1.887,
      "probability": 0.0541,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.42,
+       "points": 0.41,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -2381,18 +2381,18 @@
     },
     {
      "horseNumber": 7,
-     "abilityScore": -4.413,
+     "abilityScore": -4.28,
      "abilityRank": 12,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.163,
+     "score": -4.03,
      "probability": 0.0048,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       },
       {
@@ -2404,29 +2404,29 @@
     },
     {
      "horseNumber": 8,
-     "abilityScore": -2.707,
+     "abilityScore": -2.674,
      "abilityRank": 6,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.707,
+     "score": -2.674,
      "probability": 0.0333,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.17,
+       "points": 0.16,
        "label": "この距離の持ち時計がメンバー1位"
       },
       {
        "step": "ability",
        "points": 0.15,
-       "label": "対戦成績がメンバー1位"
+       "label": "前走の着順がメンバー中位以上"
       },
       {
        "step": "ability",
-       "points": 0.14,
-       "label": "前走の着順がメンバー中位以上"
+       "points": 0.13,
+       "label": "調教師のこのコース成績がメンバー上位"
       },
       {
        "step": "ability",
@@ -2437,23 +2437,23 @@
     },
     {
      "horseNumber": 9,
-     "abilityScore": -1.506,
+     "abilityScore": -1.459,
      "abilityRank": 2,
      "positionPoints": 0.0,
      "bestContextPoints": 0.4,
      "finePoints": 0.0,
-     "score": -1.106,
+     "score": -1.059,
      "probability": 0.1662,
      "mark": "○",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.52,
+       "points": 0.51,
        "label": "タイム指数（最高値）がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.31,
+       "points": 0.3,
        "label": "タイム指数（近5走平均）がメンバー上位"
       },
       {
@@ -2475,12 +2475,12 @@
     },
     {
      "horseNumber": 10,
-     "abilityScore": -4.612,
+     "abilityScore": -4.571,
      "abilityRank": 7,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.862,
+     "score": -4.821,
      "probability": 0.009,
      "mark": "",
      "reasons": [
@@ -2496,12 +2496,12 @@
       },
       {
        "step": "ability",
-       "points": 0.08,
+       "points": 0.06,
        "label": "対戦成績がメンバー上位"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       },
       {
@@ -2513,23 +2513,23 @@
     },
     {
      "horseNumber": 11,
-     "abilityScore": -0.393,
+     "abilityScore": -0.387,
      "abilityRank": 1,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -0.643,
+     "score": -0.637,
      "probability": 0.5426,
      "mark": "◎",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
@@ -2551,12 +2551,12 @@
     },
     {
      "horseNumber": 12,
-     "abilityScore": -3.552,
+     "abilityScore": -3.46,
      "abilityRank": 9,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.302,
+     "score": -3.21,
      "probability": 0.0068,
      "mark": "",
      "reasons": [
@@ -2658,7 +2658,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-18T08:15:41+09:00"
+   "researchedAt": "2026-12-18T08:30:25+09:00"
   },
   "nar-2026-12-18-川崎-09": {
    "version": "original-v2",
@@ -2671,7 +2671,7 @@
    "probabilityMethod": "logistic regression over within-race percentiles of the race materials, softmax T=1.10; averaged with the market probability (normalised inverse win odds); blended with the own-data model (official results, LightGBM) A=0.6 B=0.89; pace position points x0.25 in the score; nk_best context points x1 in the score",
    "ownDataBlend": true,
    "aggregateThrough": "2026-12-17",
-   "trainRaces": 8687,
+   "trainRaces": 8710,
    "materialsCoverage": "13/13",
    "scenario": {
     "pace": "ハイ",
@@ -2693,23 +2693,23 @@
    "horses": [
     {
      "horseNumber": 1,
-     "abilityScore": -4.185,
+     "abilityScore": -4.087,
      "abilityRank": 9,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.435,
+     "score": -4.337,
      "probability": 0.056,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.17,
+       "points": 0.16,
        "label": "この距離の持ち時計がメンバー1位"
       },
       {
        "step": "ability",
-       "points": -0.39,
+       "points": -0.38,
        "label": "タイム指数（近5走平均）が下位"
       },
       {
@@ -2721,12 +2721,12 @@
     },
     {
      "horseNumber": 2,
-     "abilityScore": -3.599,
+     "abilityScore": -3.54,
      "abilityRank": 8,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.349,
+     "score": -3.29,
      "probability": 0.059,
      "mark": "",
      "reasons": [
@@ -2747,7 +2747,7 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       },
       {
@@ -2759,12 +2759,12 @@
     },
     {
      "horseNumber": 3,
-     "abilityScore": -4.22,
+     "abilityScore": -4.126,
      "abilityRank": 13,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.97,
+     "score": -3.876,
      "probability": 0.0083,
      "mark": "",
      "reasons": [
@@ -2780,7 +2780,12 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": 0.05,
+       "label": "タイム指数（同コース）がメンバー1位"
+      },
+      {
+       "step": "ability",
+       "points": -0.65,
        "label": "新聞の印が下位"
       },
       {
@@ -2792,23 +2797,23 @@
     },
     {
      "horseNumber": 4,
-     "abilityScore": -4.178,
+     "abilityScore": -4.132,
      "abilityRank": 7,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.428,
+     "score": -4.382,
      "probability": 0.074,
      "mark": "△",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.14,
+       "points": 0.15,
        "label": "騎手のこのコース成績がメンバー上位"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       },
       {
@@ -2820,18 +2825,18 @@
     },
     {
      "horseNumber": 5,
-     "abilityScore": -1.475,
+     "abilityScore": -1.459,
      "abilityRank": 1,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.725,
+     "score": -1.709,
      "probability": 0.2267,
      "mark": "◎",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
@@ -2858,18 +2863,18 @@
     },
     {
      "horseNumber": 6,
-     "abilityScore": -1.687,
+     "abilityScore": -1.675,
      "abilityRank": 4,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.937,
+     "score": -1.925,
      "probability": 0.0942,
      "mark": "△",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.33,
+       "points": 0.32,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -2884,7 +2889,7 @@
       },
       {
        "step": "ability",
-       "points": -0.12,
+       "points": -0.11,
        "label": "この距離の持ち時計が下位"
       },
       {
@@ -2896,12 +2901,12 @@
     },
     {
      "horseNumber": 7,
-     "abilityScore": -2.576,
+     "abilityScore": -2.539,
      "abilityRank": 6,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.576,
+     "score": -2.539,
      "probability": 0.0776,
      "mark": "△",
      "reasons": [
@@ -2929,12 +2934,12 @@
     },
     {
      "horseNumber": 8,
-     "abilityScore": -2.437,
+     "abilityScore": -2.389,
      "abilityRank": 3,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.437,
+     "score": -2.389,
      "probability": 0.1034,
      "mark": "▲",
      "reasons": [
@@ -2955,58 +2960,58 @@
       },
       {
        "step": "ability",
-       "points": -0.33,
+       "points": -0.32,
        "label": "タイム指数（最高値）が下位"
       }
      ]
     },
     {
      "horseNumber": 9,
-     "abilityScore": -2.029,
+     "abilityScore": -1.963,
      "abilityRank": 2,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.029,
+     "score": -1.963,
      "probability": 0.125,
      "mark": "○",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.42,
+       "points": 0.41,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
        "step": "ability",
-       "points": 0.4,
+       "points": 0.39,
        "label": "新聞の印がメンバー上位"
       },
       {
        "step": "ability",
-       "points": 0.26,
+       "points": 0.25,
        "label": "タイム指数（近5走平均）がメンバー上位"
       },
       {
        "step": "ability",
-       "points": -0.43,
+       "points": -0.44,
        "label": "前走の着順が下位"
       }
      ]
     },
     {
      "horseNumber": 10,
-     "abilityScore": -3.214,
+     "abilityScore": -3.161,
      "abilityRank": 5,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.214,
+     "score": -3.161,
      "probability": 0.0928,
      "mark": "△",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
@@ -3021,19 +3026,19 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 11,
-     "abilityScore": -3.143,
+     "abilityScore": -3.137,
      "abilityRank": 10,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.893,
+     "score": -2.887,
      "probability": 0.0445,
      "mark": "",
      "reasons": [
@@ -3054,7 +3059,7 @@
       },
       {
        "step": "ability",
-       "points": -0.52,
+       "points": -0.51,
        "label": "タイム指数（最高値）が下位"
       },
       {
@@ -3066,18 +3071,18 @@
     },
     {
      "horseNumber": 12,
-     "abilityScore": -2.353,
+     "abilityScore": -2.319,
      "abilityRank": 11,
      "positionPoints": 0.0,
      "bestContextPoints": 0.4,
      "finePoints": 0.0,
-     "score": -1.953,
+     "score": -1.919,
      "probability": 0.0238,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.52,
+       "points": 0.51,
        "label": "タイム指数（最高値）がメンバー1位"
       },
       {
@@ -3099,23 +3104,23 @@
     },
     {
      "horseNumber": 13,
-     "abilityScore": -3.826,
+     "abilityScore": -3.82,
      "abilityRank": 12,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.826,
+     "score": -3.82,
      "probability": 0.0148,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.39,
+       "points": 0.38,
        "label": "タイム指数（近5走平均）がメンバー1位"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
@@ -3196,7 +3201,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-18T08:15:41+09:00"
+   "researchedAt": "2026-12-18T08:30:25+09:00"
   },
   "nar-2026-12-18-川崎-10": {
    "version": "original-v2",
@@ -3209,7 +3214,7 @@
    "probabilityMethod": "logistic regression over within-race percentiles of the race materials, softmax T=1.10; averaged with the market probability (normalised inverse win odds); blended with the own-data model (official results, LightGBM) A=0.6 B=0.89; pace position points x0.25 in the score; nk_best context points x1 in the score",
    "ownDataBlend": true,
    "aggregateThrough": "2026-12-17",
-   "trainRaces": 8687,
+   "trainRaces": 8710,
    "materialsCoverage": "10/10",
    "scenario": {
     "pace": "ハイ",
@@ -3232,24 +3237,24 @@
    "horses": [
     {
      "horseNumber": 1,
-     "abilityScore": -3.663,
+     "abilityScore": -3.605,
      "abilityRank": 7,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.663,
+     "score": -3.605,
      "probability": 0.0191,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.1,
-       "label": "対戦成績がメンバー上位"
+       "points": 0.09,
+       "label": "新聞の印がメンバー中位以上"
       },
       {
        "step": "ability",
-       "points": 0.09,
-       "label": "新聞の印がメンバー中位以上"
+       "points": 0.08,
+       "label": "対戦成績がメンバー上位"
       },
       {
        "step": "ability",
@@ -3265,12 +3270,12 @@
     },
     {
      "horseNumber": 2,
-     "abilityScore": -4.35,
+     "abilityScore": -4.229,
      "abilityRank": 8,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.35,
+     "score": -4.229,
      "probability": 0.0148,
      "mark": "",
      "reasons": [
@@ -3286,25 +3291,25 @@
       },
       {
        "step": "ability",
-       "points": -0.43,
+       "points": -0.44,
        "label": "前走の着順が下位"
       }
      ]
     },
     {
      "horseNumber": 3,
-     "abilityScore": -2.773,
+     "abilityScore": -2.673,
      "abilityRank": 4,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.773,
+     "score": -2.673,
      "probability": 0.0529,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.4,
+       "points": 0.39,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -3326,12 +3331,12 @@
     },
     {
      "horseNumber": 4,
-     "abilityScore": -4.124,
+     "abilityScore": -4.016,
      "abilityRank": 9,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.124,
+     "score": -4.016,
      "probability": 0.0143,
      "mark": "",
      "reasons": [
@@ -3342,7 +3347,7 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
@@ -3360,7 +3365,7 @@
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
@@ -3374,11 +3379,6 @@
        "label": "騎手のこのコース成績がメンバー1位"
       },
       {
-       "step": "ability",
-       "points": -0.05,
-       "label": "タイム指数の上昇傾向が下位"
-      },
-      {
        "step": "pace",
        "points": -0.25,
        "label": "ハイ想定で先行は競り合いが不利"
@@ -3387,18 +3387,18 @@
     },
     {
      "horseNumber": 6,
-     "abilityScore": -2.069,
+     "abilityScore": -2.083,
      "abilityRank": 5,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.319,
+     "score": -2.333,
      "probability": 0.0423,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.29,
+       "points": 0.28,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -3408,7 +3408,7 @@
       },
       {
        "step": "ability",
-       "points": 0.26,
+       "points": 0.25,
        "label": "タイム指数（近5走平均）がメンバー上位"
       },
       {
@@ -3425,33 +3425,33 @@
     },
     {
      "horseNumber": 7,
-     "abilityScore": -4.206,
+     "abilityScore": -4.108,
      "abilityRank": 10,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.956,
+     "score": -3.858,
      "probability": 0.0139,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.17,
+       "points": 0.16,
        "label": "この距離の持ち時計がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.14,
+       "points": 0.15,
        "label": "前走の着順がメンバー中位以上"
       },
       {
        "step": "ability",
        "points": 0.05,
-       "label": "タイム指数の上昇傾向がメンバー中位以上"
+       "label": "タイム指数（同コース）がメンバー1位"
       },
       {
        "step": "ability",
-       "points": -0.52,
+       "points": -0.51,
        "label": "タイム指数（最高値）が下位"
       },
       {
@@ -3463,18 +3463,18 @@
     },
     {
      "horseNumber": 8,
-     "abilityScore": -0.762,
+     "abilityScore": -0.791,
      "abilityRank": 1,
      "positionPoints": 0.0,
      "bestContextPoints": 0.4,
      "finePoints": 0.0,
-     "score": -0.362,
+     "score": -0.391,
      "probability": 0.3511,
      "mark": "◎",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.52,
+       "points": 0.51,
        "label": "タイム指数（最高値）がメンバー1位"
       },
       {
@@ -3484,7 +3484,7 @@
       },
       {
        "step": "ability",
-       "points": 0.39,
+       "points": 0.38,
        "label": "タイム指数（近5走平均）がメンバー1位"
       },
       {
@@ -3501,23 +3501,23 @@
     },
     {
      "horseNumber": 9,
-     "abilityScore": -1.053,
+     "abilityScore": -1.038,
      "abilityRank": 2,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.303,
+     "score": -1.288,
      "probability": 0.3079,
      "mark": "○",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
@@ -3539,12 +3539,12 @@
     },
     {
      "horseNumber": 10,
-     "abilityScore": -3.212,
+     "abilityScore": -3.155,
      "abilityRank": 6,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.462,
+     "score": -3.405,
      "probability": 0.0232,
      "mark": "",
      "reasons": [
@@ -3560,7 +3560,7 @@
       },
       {
        "step": "ability",
-       "points": 0.1,
+       "points": 0.08,
        "label": "父のこのコース成績がメンバー1位"
       },
       {
@@ -3651,7 +3651,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-18T08:15:41+09:00"
+   "researchedAt": "2026-12-18T08:30:25+09:00"
   },
   "nar-2026-12-18-川崎-11": {
    "version": "original-v2",
@@ -3664,7 +3664,7 @@
    "probabilityMethod": "logistic regression over within-race percentiles of the race materials, softmax T=1.10; averaged with the market probability (normalised inverse win odds); blended with the own-data model (official results, LightGBM) A=0.6 B=0.89; pace position points x0.25 in the score; nk_best context points x1 in the score",
    "ownDataBlend": true,
    "aggregateThrough": "2026-12-17",
-   "trainRaces": 8687,
+   "trainRaces": 8710,
    "materialsCoverage": "14/14",
    "scenario": {
     "pace": "ハイ",
@@ -3686,12 +3686,12 @@
    "horses": [
     {
      "horseNumber": 1,
-     "abilityScore": -3.613,
+     "abilityScore": -3.626,
      "abilityRank": 12,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.863,
+     "score": -3.876,
      "probability": 0.0142,
      "mark": "",
      "reasons": [
@@ -3702,12 +3702,12 @@
       },
       {
        "step": "ability",
-       "points": 0.06,
+       "points": 0.05,
        "label": "父のこのコース成績がメンバー上位"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       },
       {
@@ -3719,12 +3719,12 @@
     },
     {
      "horseNumber": 2,
-     "abilityScore": -1.196,
+     "abilityScore": -1.179,
      "abilityRank": 2,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.196,
+     "score": -1.179,
      "probability": 0.1938,
      "mark": "○",
      "reasons": [
@@ -3740,7 +3740,7 @@
       },
       {
        "step": "ability",
-       "points": 0.26,
+       "points": 0.25,
        "label": "タイム指数（近5走平均）がメンバー上位"
       },
       {
@@ -3752,12 +3752,12 @@
     },
     {
      "horseNumber": 3,
-     "abilityScore": -4.136,
+     "abilityScore": -4.036,
      "abilityRank": 7,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.136,
+     "score": -4.036,
      "probability": 0.0378,
      "mark": "",
      "reasons": [
@@ -3773,19 +3773,19 @@
       },
       {
        "step": "ability",
-       "points": -0.52,
+       "points": -0.51,
        "label": "タイム指数（最高値）が下位"
       }
      ]
     },
     {
      "horseNumber": 4,
-     "abilityScore": -3.664,
+     "abilityScore": -3.596,
      "abilityRank": 10,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.914,
+     "score": -3.846,
      "probability": 0.0266,
      "mark": "",
      "reasons": [
@@ -3813,23 +3813,23 @@
     },
     {
      "horseNumber": 5,
-     "abilityScore": -1.045,
+     "abilityScore": -1.071,
      "abilityRank": 4,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.045,
+     "score": -1.071,
      "probability": 0.1026,
      "mark": "△",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.42,
+       "points": 0.41,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -3846,12 +3846,12 @@
     },
     {
      "horseNumber": 6,
-     "abilityScore": -3.961,
+     "abilityScore": -3.908,
      "abilityRank": 11,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.961,
+     "score": -3.908,
      "probability": 0.0201,
      "mark": "",
      "reasons": [
@@ -3863,40 +3863,40 @@
       {
        "step": "ability",
        "points": 0.17,
-       "label": "この距離の持ち時計がメンバー1位"
-      },
-      {
-       "step": "ability",
-       "points": 0.16,
        "label": "調教師のこのコース成績がメンバー上位"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": 0.16,
+       "label": "この距離の持ち時計がメンバー1位"
+      },
+      {
+       "step": "ability",
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 7,
-     "abilityScore": -2.197,
+     "abilityScore": -2.153,
      "abilityRank": 3,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.947,
+     "score": -1.903,
      "probability": 0.1336,
      "mark": "▲",
      "reasons": [
       {
        "step": "ability",
        "points": 0.44,
-       "label": "新聞の印がメンバー上位"
+       "label": "前走の着順がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.43,
-       "label": "前走の着順がメンバー1位"
+       "points": 0.44,
+       "label": "新聞の印がメンバー上位"
       },
       {
        "step": "ability",
@@ -3905,7 +3905,7 @@
       },
       {
        "step": "ability",
-       "points": -0.33,
+       "points": -0.32,
        "label": "タイム指数（最高値）が下位"
       },
       {
@@ -3917,23 +3917,23 @@
     },
     {
      "horseNumber": 8,
-     "abilityScore": -0.598,
+     "abilityScore": -0.609,
      "abilityRank": 1,
      "positionPoints": 0.0,
      "bestContextPoints": 0.4,
      "finePoints": 0.0,
-     "score": -0.198,
+     "score": -0.209,
      "probability": 0.2588,
      "mark": "◎",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.52,
+       "points": 0.51,
        "label": "タイム指数（最高値）がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.39,
+       "points": 0.38,
        "label": "タイム指数（近5走平均）がメンバー1位"
       },
       {
@@ -3955,12 +3955,12 @@
     },
     {
      "horseNumber": 9,
-     "abilityScore": -2.97,
+     "abilityScore": -2.869,
      "abilityRank": 6,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.72,
+     "score": -2.619,
      "probability": 0.0594,
      "mark": "",
      "reasons": [
@@ -3981,7 +3981,7 @@
       },
       {
        "step": "ability",
-       "points": -0.33,
+       "points": -0.32,
        "label": "タイム指数（最高値）が下位"
       },
       {
@@ -3993,23 +3993,23 @@
     },
     {
      "horseNumber": 10,
-     "abilityScore": -5.803,
+     "abilityScore": -5.657,
      "abilityRank": 13,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -5.553,
+     "score": -5.407,
      "probability": 0.0053,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.06,
+       "points": 0.05,
        "label": "この距離の持ち時計がメンバー中位以上"
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       },
       {
@@ -4021,18 +4021,18 @@
     },
     {
      "horseNumber": 11,
-     "abilityScore": -2.46,
+     "abilityScore": -2.463,
      "abilityRank": 8,
      "positionPoints": 0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.21,
+     "score": -2.213,
      "probability": 0.0331,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.33,
+       "points": 0.32,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -4042,8 +4042,8 @@
       },
       {
        "step": "ability",
-       "points": 0.11,
-       "label": "対戦成績がメンバー上位"
+       "points": 0.09,
+       "label": "タイム指数の上昇傾向がメンバー中位以上"
       },
       {
        "step": "ability",
@@ -4059,12 +4059,12 @@
     },
     {
      "horseNumber": 12,
-     "abilityScore": -3.541,
+     "abilityScore": -3.471,
      "abilityRank": 5,
      "positionPoints": -0.25,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.791,
+     "score": -3.721,
      "probability": 0.0841,
      "mark": "△",
      "reasons": [
@@ -4080,7 +4080,7 @@
       },
       {
        "step": "ability",
-       "points": 0.08,
+       "points": 0.07,
        "label": "タイム指数の上昇傾向がメンバー中位以上"
       },
       {
@@ -4097,12 +4097,12 @@
     },
     {
      "horseNumber": 13,
-     "abilityScore": -2.819,
+     "abilityScore": -2.761,
      "abilityRank": 9,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -2.819,
+     "score": -2.761,
      "probability": 0.0291,
      "mark": "",
      "reasons": [
@@ -4118,7 +4118,7 @@
       },
       {
        "step": "ability",
-       "points": 0.17,
+       "points": 0.16,
        "label": "この距離の持ち時計がメンバー1位"
       },
       {
@@ -4130,12 +4130,12 @@
     },
     {
      "horseNumber": 14,
-     "abilityScore": -5.154,
+     "abilityScore": -5.14,
      "abilityRank": 14,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -5.154,
+     "score": -5.14,
      "probability": 0.0015,
      "mark": "",
      "reasons": [
@@ -4146,7 +4146,7 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
@@ -4227,7 +4227,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-18T08:15:41+09:00"
+   "researchedAt": "2026-12-18T08:30:25+09:00"
   },
   "nar-2026-12-18-川崎-12": {
    "version": "original-v2",
@@ -4240,7 +4240,7 @@
    "probabilityMethod": "logistic regression over within-race percentiles of the race materials, softmax T=1.10; averaged with the market probability (normalised inverse win odds); blended with the own-data model (official results, LightGBM) A=0.6 B=0.89; nk_best context points x1 in the score",
    "ownDataBlend": true,
    "aggregateThrough": "2026-12-17",
-   "trainRaces": 8687,
+   "trainRaces": 8710,
    "materialsCoverage": "10/10",
    "scenario": {
     "pace": "平均",
@@ -4260,12 +4260,12 @@
    "horses": [
     {
      "horseNumber": 1,
-     "abilityScore": -4.658,
+     "abilityScore": -4.561,
      "abilityRank": 7,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.658,
+     "score": -4.561,
      "probability": 0.0104,
      "mark": "",
      "reasons": [
@@ -4276,13 +4276,8 @@
       },
       {
        "step": "ability",
-       "points": 0.07,
+       "points": 0.06,
        "label": "父のこのコース成績がメンバー上位"
-      },
-      {
-       "step": "ability",
-       "points": 0.05,
-       "label": "タイム指数の上昇傾向がメンバー中位以上"
       },
       {
        "step": "ability",
@@ -4319,25 +4314,25 @@
       },
       {
        "step": "ability",
-       "points": -0.52,
+       "points": -0.51,
        "label": "タイム指数（最高値）が下位"
       }
      ]
     },
     {
      "horseNumber": 3,
-     "abilityScore": -4.353,
+     "abilityScore": -4.266,
      "abilityRank": 10,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.353,
+     "score": -4.266,
      "probability": 0.0052,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.14,
+       "points": 0.15,
        "label": "騎手のこのコース成績がメンバー上位"
       },
       {
@@ -4352,19 +4347,19 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 4,
-     "abilityScore": -3.102,
+     "abilityScore": -3.047,
      "abilityRank": 4,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.102,
+     "score": -3.047,
      "probability": 0.0332,
      "mark": "",
      "reasons": [
@@ -4380,8 +4375,8 @@
       },
       {
        "step": "ability",
-       "points": 0.15,
-       "label": "対戦成績がメンバー1位"
+       "points": 0.13,
+       "label": "タイム指数（近5走平均）がメンバー中位以上"
       },
       {
        "step": "ability",
@@ -4392,12 +4387,12 @@
     },
     {
      "horseNumber": 5,
-     "abilityScore": -3.088,
+     "abilityScore": -3.11,
      "abilityRank": 8,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.088,
+     "score": -3.11,
      "probability": 0.0059,
      "mark": "",
      "reasons": [
@@ -4408,7 +4403,7 @@
       },
       {
        "step": "ability",
-       "points": 0.1,
+       "points": 0.08,
        "label": "父のこのコース成績がメンバー1位"
       },
       {
@@ -4418,25 +4413,25 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 6,
-     "abilityScore": -1.049,
+     "abilityScore": -1.037,
      "abilityRank": 3,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.049,
+     "score": -1.037,
      "probability": 0.1098,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.4,
+       "points": 0.39,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -4448,22 +4443,17 @@
        "step": "ability",
        "points": 0.28,
        "label": "新聞の印がメンバー中位以上"
-      },
-      {
-       "step": "ability",
-       "points": -0.05,
-       "label": "タイム指数の上昇傾向が下位"
       }
      ]
     },
     {
      "horseNumber": 7,
-     "abilityScore": -1.321,
+     "abilityScore": -1.338,
      "abilityRank": 2,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.321,
+     "score": -1.338,
      "probability": 0.3294,
      "mark": "○",
      "reasons": [
@@ -4474,12 +4464,12 @@
       },
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.29,
+       "points": 0.28,
        "label": "タイム指数（最高値）がメンバー上位"
       },
       {
@@ -4491,28 +4481,28 @@
     },
     {
      "horseNumber": 8,
-     "abilityScore": -0.035,
+     "abilityScore": -0.046,
      "abilityRank": 1,
      "positionPoints": 0.0,
      "bestContextPoints": -0.6,
      "finePoints": 0.0,
-     "score": -0.635,
+     "score": -0.646,
      "probability": 0.445,
      "mark": "◎",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.52,
+       "points": 0.51,
        "label": "タイム指数（最高値）がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.39,
+       "points": 0.38,
        "label": "タイム指数（近5走平均）がメンバー1位"
       },
       {
@@ -4529,12 +4519,12 @@
     },
     {
      "horseNumber": 9,
-     "abilityScore": -3.468,
+     "abilityScore": -3.444,
      "abilityRank": 5,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.468,
+     "score": -3.444,
      "probability": 0.0304,
      "mark": "",
      "reasons": [
@@ -4545,19 +4535,19 @@
       },
       {
        "step": "ability",
-       "points": -0.4,
+       "points": -0.39,
        "label": "タイム指数（最高値）が下位"
       }
      ]
     },
     {
      "horseNumber": 10,
-     "abilityScore": -4.336,
+     "abilityScore": -4.259,
      "abilityRank": 9,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.336,
+     "score": -4.259,
      "probability": 0.0057,
      "mark": "",
      "reasons": [
@@ -4568,7 +4558,7 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
@@ -4649,7 +4639,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-18T08:15:41+09:00"
+   "researchedAt": "2026-12-18T08:30:25+09:00"
   },
   "nar-2026-12-18-笠松-01": {
    "version": "original-v2",
@@ -4662,7 +4652,7 @@
    "probabilityMethod": "logistic regression over within-race percentiles of the race materials, softmax T=1.10; averaged with the market probability (normalised inverse win odds); blended with the own-data model (official results, LightGBM) A=0.6 B=0.89; nk_best context points x1 in the score",
    "ownDataBlend": true,
    "aggregateThrough": "2026-12-17",
-   "trainRaces": 8687,
+   "trainRaces": 8710,
    "materialsCoverage": "7/7",
    "scenario": {
     "pace": "平均",
@@ -4682,12 +4672,12 @@
    "horses": [
     {
      "horseNumber": 1,
-     "abilityScore": -4.55,
+     "abilityScore": -4.421,
      "abilityRank": 7,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.55,
+     "score": -4.421,
      "probability": 0.0036,
      "mark": "",
      "reasons": [
@@ -4698,40 +4688,40 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 2,
-     "abilityScore": -0.98,
+     "abilityScore": -0.982,
      "abilityRank": 1,
      "positionPoints": 0.0,
      "bestContextPoints": -0.6,
      "finePoints": 0.0,
-     "score": -1.58,
-     "probability": 0.4572,
+     "score": -1.582,
+     "probability": 0.4519,
      "mark": "◎",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.66,
+       "points": 0.65,
        "label": "新聞の印がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.52,
+       "points": 0.51,
        "label": "タイム指数（最高値）がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.39,
+       "points": 0.38,
        "label": "タイム指数（近5走平均）がメンバー1位"
       },
       {
        "step": "ability",
-       "points": -0.43,
+       "points": -0.44,
        "label": "前走の着順が下位"
       },
       {
@@ -4743,12 +4733,12 @@
     },
     {
      "horseNumber": 3,
-     "abilityScore": -4.611,
+     "abilityScore": -4.508,
      "abilityRank": 6,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.611,
+     "score": -4.508,
      "probability": 0.0043,
      "mark": "",
      "reasons": [
@@ -4759,20 +4749,20 @@
       },
       {
        "step": "ability",
-       "points": -0.66,
+       "points": -0.65,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 4,
-     "abilityScore": -3.207,
+     "abilityScore": -3.104,
      "abilityRank": 5,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.207,
-     "probability": 0.0137,
+     "score": -3.104,
+     "probability": 0.0135,
      "mark": "",
      "reasons": [
       {
@@ -4787,30 +4777,30 @@
       },
       {
        "step": "ability",
-       "points": -0.4,
+       "points": -0.39,
        "label": "新聞の印が下位"
       }
      ]
     },
     {
      "horseNumber": 5,
-     "abilityScore": -1.647,
+     "abilityScore": -1.643,
      "abilityRank": 3,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.647,
-     "probability": 0.0656,
+     "score": -1.643,
+     "probability": 0.0646,
      "mark": "",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.43,
+       "points": 0.44,
        "label": "前走の着順がメンバー1位"
       },
       {
        "step": "ability",
-       "points": 0.26,
+       "points": 0.25,
        "label": "タイム指数（近5走平均）がメンバー上位"
       },
       {
@@ -4827,13 +4817,13 @@
     },
     {
      "horseNumber": 6,
-     "abilityScore": -3.097,
+     "abilityScore": -3.046,
      "abilityRank": 4,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.097,
-     "probability": 0.0174,
+     "score": -3.046,
+     "probability": 0.0172,
      "mark": "",
      "reasons": [
       {
@@ -4843,30 +4833,30 @@
       },
       {
        "step": "ability",
-       "points": 0.14,
+       "points": 0.15,
        "label": "前走の着順がメンバー中位以上"
       },
       {
        "step": "ability",
-       "points": -0.52,
+       "points": -0.51,
        "label": "タイム指数（最高値）が下位"
       }
      ]
     },
     {
      "horseNumber": 7,
-     "abilityScore": -1.077,
+     "abilityScore": -1.069,
      "abilityRank": 2,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.077,
-     "probability": 0.4382,
+     "score": -1.069,
+     "probability": 0.4449,
      "mark": "○",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.4,
+       "points": 0.39,
        "label": "新聞の印がメンバー上位"
       },
       {
@@ -4962,7 +4952,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-18T08:15:41+09:00"
+   "researchedAt": "2026-12-18T08:30:25+09:00"
   }
  },
  "withheld": {
