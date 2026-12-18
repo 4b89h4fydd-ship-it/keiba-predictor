@@ -15,74 +15,74 @@
      "number": 9,
      "name": "ディセプティコン",
      "winProbability": 0.3307,
-     "winOdds": 3.8,
-     "marketProbability": 0.209232
+     "winOdds": 3.7,
+     "marketProbability": 0.21419
     },
     {
      "number": 8,
      "name": "ロッカバイベイビー",
      "winProbability": 0.3053,
-     "winOdds": 7.7,
-     "marketProbability": 0.103257
+     "winOdds": 7.8,
+     "marketProbability": 0.101603
     },
     {
      "number": 5,
      "name": "ポッドデューク",
      "winProbability": 0.1654,
      "winOdds": 3.8,
-     "marketProbability": 0.209232
+     "marketProbability": 0.208554
     },
     {
      "number": 3,
      "name": "ラタランテラ",
      "winProbability": 0.0696,
      "winOdds": 7.2,
-     "marketProbability": 0.110428
+     "marketProbability": 0.11007
     },
     {
      "number": 10,
      "name": "ムーランアルザン",
      "winProbability": 0.0301,
-     "winOdds": 19.1,
-     "marketProbability": 0.041627
+     "winOdds": 19.3,
+     "marketProbability": 0.041062
     },
     {
      "number": 6,
      "name": "モントーク",
      "winProbability": 0.0259,
      "winOdds": 9.1,
-     "marketProbability": 0.087372
+     "marketProbability": 0.087088
     },
     {
      "number": 2,
      "name": "ビターメロン",
      "winProbability": 0.0238,
-     "winOdds": 31.3,
-     "marketProbability": 0.025402
+     "winOdds": 31.5,
+     "marketProbability": 0.025159
     },
     {
      "number": 1,
      "name": "タイセイフランク",
      "winProbability": 0.0215,
      "winOdds": 6.3,
-     "marketProbability": 0.126204
+     "marketProbability": 0.125794
     },
     {
      "number": 4,
      "name": "トリプルアクセル",
      "winProbability": 0.0143,
-     "winOdds": 21.0,
-     "marketProbability": 0.037861
+     "winOdds": 21.1,
+     "marketProbability": 0.037559
     },
     {
      "number": 7,
      "name": "ランラン",
      "winProbability": 0.0134,
-     "winOdds": 16.1,
-     "marketProbability": 0.049384
+     "winOdds": 16.2,
+     "marketProbability": 0.04892
     }
    ],
-   "oddsUpdatedAt": "16:28:36",
+   "oddsUpdatedAt": "16:31:46",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -90,15 +90,15 @@
      "firstName": "ディセプティコン",
      "secondNumber": 5,
      "secondName": "ポッドデューク",
-     "prob": 0.046172,
-     "reason": "本線。9番ディセプティコンが勝ち、5番ポッドデュークが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
+     "prob": 0.047387,
+     "reason": "本線。9番ディセプティコンが勝ち、5番ポッドデュークが2着に来る組み合わせ（1着→2着の推定7.5%・オッズ換算）。"
     },
     {
      "firstNumber": 5,
      "firstName": "ポッドデューク",
      "secondNumber": 9,
      "secondName": "ディセプティコン",
-     "prob": 0.046172,
+     "prob": 0.046863,
      "reason": "押さえ。5番ポッドデュークが勝ち、9番ディセプティコンが2着に来る組み合わせ（1着→2着の推定6.8%・オッズ換算）。"
     },
     {
@@ -106,16 +106,16 @@
      "firstName": "ディセプティコン",
      "secondNumber": 3,
      "secondName": "ラタランテラ",
-     "prob": 0.02859,
-     "reason": "押さえ。9番ディセプティコンが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定5.0%・オッズ換算）。"
+     "prob": 0.029343,
+     "reason": "押さえ。9番ディセプティコンが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定5.1%・オッズ換算）。"
     },
     {
      "firstNumber": 5,
      "firstName": "ポッドデューク",
      "secondNumber": 3,
      "secondName": "ラタランテラ",
-     "prob": 0.02859,
-     "reason": "押さえ。5番ポッドデュークが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+     "prob": 0.028443,
+     "reason": "押さえ。5番ポッドデュークが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
     }
    ]
   },
@@ -131,101 +131,101 @@
      "name": "フェスタリア",
      "winProbability": 0.2226,
      "winOdds": 6.7,
-     "marketProbability": 0.118204
+     "marketProbability": 0.118191
     },
     {
      "number": 2,
      "name": "ホッコーソムニウム",
      "winProbability": 0.1908,
      "winOdds": 3.6,
-     "marketProbability": 0.219991
+     "marketProbability": 0.219967
     },
     {
      "number": 5,
      "name": "ヤギリアイビス",
      "winProbability": 0.1406,
      "winOdds": 5.4,
-     "marketProbability": 0.14666
+     "marketProbability": 0.146644
     },
     {
      "number": 7,
      "name": "ピーターライズ",
      "winProbability": 0.1252,
      "winOdds": 8.5,
-     "marketProbability": 0.093173
+     "marketProbability": 0.093162
     },
     {
      "number": 12,
      "name": "スメラギ",
      "winProbability": 0.0891,
      "winOdds": 12.6,
-     "marketProbability": 0.062854
+     "marketProbability": 0.062848
     },
     {
      "number": 3,
      "name": "ミーヴァトン",
      "winProbability": 0.0626,
-     "winOdds": 30.5,
-     "marketProbability": 0.025966
+     "winOdds": 30.3,
+     "marketProbability": 0.026135
     },
     {
      "number": 9,
      "name": "ドウザンワン",
      "winProbability": 0.0355,
      "winOdds": 6.1,
-     "marketProbability": 0.129831
+     "marketProbability": 0.129816
     },
     {
      "number": 6,
      "name": "メンタイマヨ",
      "winProbability": 0.0353,
      "winOdds": 17.7,
-     "marketProbability": 0.044744
+     "marketProbability": 0.044739
     },
     {
      "number": 4,
      "name": "ミスマルゴー",
      "winProbability": 0.028,
      "winOdds": 16.0,
-     "marketProbability": 0.049498
+     "marketProbability": 0.049493
     },
     {
      "number": 13,
      "name": "レグノ",
      "winProbability": 0.0263,
-     "winOdds": 35.6,
-     "marketProbability": 0.022246
+     "winOdds": 35.3,
+     "marketProbability": 0.022433
     },
     {
      "number": 1,
      "name": "キエティスム",
      "winProbability": 0.0181,
      "winOdds": 33.8,
-     "marketProbability": 0.023431
+     "marketProbability": 0.023428
     },
     {
      "number": 11,
      "name": "シュガーコルト",
      "winProbability": 0.0161,
-     "winOdds": 18.8,
-     "marketProbability": 0.042126
+     "winOdds": 18.9,
+     "marketProbability": 0.041898
     },
     {
      "number": 10,
      "name": "ナガタエース",
      "winProbability": 0.0087,
-     "winOdds": 78.0,
-     "marketProbability": 0.010153
+     "winOdds": 78.1,
+     "marketProbability": 0.010139
     },
     {
      "number": 14,
      "name": "サポーズドトゥキル",
      "winProbability": 0.0011,
-     "winOdds": 71.2,
-     "marketProbability": 0.011123
+     "winOdds": 71.3,
+     "marketProbability": 0.011106
     }
    ],
-   "oddsUpdatedAt": "16:28:36",
+   "oddsUpdatedAt": "16:31:46",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -233,7 +233,7 @@
      "firstName": "ホッコーソムニウム",
      "secondNumber": 5,
      "secondName": "ヤギリアイビス",
-     "prob": 0.034928,
+     "prob": 0.034918,
      "reason": "本線。2番ホッコーソムニウムが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
     },
     {
@@ -241,7 +241,7 @@
      "firstName": "ヤギリアイビス",
      "secondNumber": 2,
      "secondName": "ホッコーソムニウム",
-     "prob": 0.029875,
+     "prob": 0.029867,
      "reason": "押さえ。5番ヤギリアイビスが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
     },
     {
@@ -249,7 +249,7 @@
      "firstName": "ホッコーソムニウム",
      "secondNumber": 7,
      "secondName": "ピーターライズ",
-     "prob": 0.024855,
+     "prob": 0.024848,
      "reason": "押さえ。2番ホッコーソムニウムが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
     },
     {
@@ -257,7 +257,7 @@
      "firstName": "ヤギリアイビス",
      "secondNumber": 7,
      "secondName": "ピーターライズ",
-     "prob": 0.015685,
+     "prob": 0.01568,
      "reason": "押さえ。5番ヤギリアイビスが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
     },
     {
@@ -265,7 +265,7 @@
      "firstName": "ピーターライズ",
      "secondNumber": 2,
      "secondName": "ホッコーソムニウム",
-     "prob": 0.018191,
+     "prob": 0.018186,
      "reason": "押さえ。7番ピーターライズが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
     }
    ]
@@ -348,7 +348,7 @@
      "marketProbability": 0.034511
     }
    ],
-   "oddsUpdatedAt": "16:28:36",
+   "oddsUpdatedAt": "16:31:47",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -399,7 +399,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.016329,
+   "hitProbability": 0.016439,
    "legs": [
     {
      "raceId": "nar-2026-12-18-川崎-10",
@@ -409,15 +409,15 @@
        "firstName": "ディセプティコン",
        "secondNumber": 5,
        "secondName": "ポッドデューク",
-       "prob": 0.074274,
-       "reason": "本線。9番ディセプティコンが勝ち、5番ポッドデュークが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
+       "prob": 0.075132,
+       "reason": "本線。9番ディセプティコンが勝ち、5番ポッドデュークが2着に来る組み合わせ（1着→2着の推定7.5%・オッズ換算）。"
       },
       {
        "firstNumber": 5,
        "firstName": "ポッドデューク",
        "secondNumber": 9,
        "secondName": "ディセプティコン",
-       "prob": 0.067786,
+       "prob": 0.068138,
        "reason": "押さえ。5番ポッドデュークが勝ち、9番ディセプティコンが2着に来る組み合わせ（1着→2着の推定6.8%・オッズ換算）。"
       },
       {
@@ -425,19 +425,19 @@
        "firstName": "ディセプティコン",
        "secondNumber": 3,
        "secondName": "ラタランテラ",
-       "prob": 0.050307,
-       "reason": "押さえ。9番ディセプティコンが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定5.0%・オッズ換算）。"
+       "prob": 0.050887,
+       "reason": "押さえ。9番ディセプティコンが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定5.1%・オッズ換算）。"
       },
       {
        "firstNumber": 5,
        "firstName": "ポッドデューク",
        "secondNumber": 3,
        "secondName": "ラタランテラ",
-       "prob": 0.039517,
-       "reason": "押さえ。5番ポッドデュークが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+       "prob": 0.039327,
+       "reason": "押さえ。5番ポッドデュークが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:28:36",
+     "oddsUpdatedAt": "16:31:46",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -448,7 +448,7 @@
        "firstName": "ホッコーソムニウム",
        "secondNumber": 5,
        "secondName": "ヤギリアイビス",
-       "prob": 0.0412,
+       "prob": 0.041194,
        "reason": "本線。2番ホッコーソムニウムが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
       },
       {
@@ -456,7 +456,7 @@
        "firstName": "ヤギリアイビス",
        "secondNumber": 2,
        "secondName": "ホッコーソムニウム",
-       "prob": 0.041153,
+       "prob": 0.041147,
        "reason": "押さえ。5番ヤギリアイビスが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
       },
       {
@@ -464,7 +464,7 @@
        "firstName": "ホッコーソムニウム",
        "secondNumber": 7,
        "secondName": "ピーターライズ",
-       "prob": 0.040379,
+       "prob": 0.040373,
        "reason": "押さえ。2番ホッコーソムニウムが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
       },
       {
@@ -472,7 +472,7 @@
        "firstName": "ヤギリアイビス",
        "secondNumber": 7,
        "secondName": "ピーターライズ",
-       "prob": 0.040249,
+       "prob": 0.040243,
        "reason": "押さえ。5番ヤギリアイビスが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
       },
       {
@@ -480,11 +480,11 @@
        "firstName": "ピーターライズ",
        "secondNumber": 2,
        "secondName": "ホッコーソムニウム",
-       "prob": 0.039901,
+       "prob": 0.039895,
        "reason": "押さえ。7番ピーターライズが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:28:36",
+     "oddsUpdatedAt": "16:31:46",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -531,7 +531,7 @@
        "reason": "押さえ。8番フルミネビアンコが勝ち、4番マイネルイージスが2着に来る組み合わせ（1着→2着の推定6.1%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:28:36",
+     "oddsUpdatedAt": "16:31:47",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -541,7 +541,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.011495,
+   "hitProbability": 0.01156,
    "legs": [
     {
      "raceId": "nar-2026-12-18-川崎-10",
@@ -551,7 +551,7 @@
        "firstName": "ポッドデューク",
        "secondNumber": 9,
        "secondName": "ディセプティコン",
-       "prob": 0.067786,
+       "prob": 0.068138,
        "reason": "押さえ。5番ポッドデュークが勝ち、9番ディセプティコンが2着に来る組み合わせ（1着→2着の推定6.8%・オッズ換算）。"
       },
       {
@@ -559,35 +559,35 @@
        "firstName": "ディセプティコン",
        "secondNumber": 3,
        "secondName": "ラタランテラ",
-       "prob": 0.050307,
-       "reason": "押さえ。9番ディセプティコンが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定5.0%・オッズ換算）。"
+       "prob": 0.050887,
+       "reason": "押さえ。9番ディセプティコンが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定5.1%・オッズ換算）。"
       },
       {
        "firstNumber": 5,
        "firstName": "ポッドデューク",
        "secondNumber": 3,
        "secondName": "ラタランテラ",
-       "prob": 0.039517,
-       "reason": "押さえ。5番ポッドデュークが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+       "prob": 0.039327,
+       "reason": "押さえ。5番ポッドデュークが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
       },
       {
        "firstNumber": 3,
        "firstName": "ラタランテラ",
        "secondNumber": 9,
        "secondName": "ディセプティコン",
-       "prob": 0.037303,
-       "reason": "1着→2着の推定3.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.037502,
+       "reason": "1着→2着の推定3.8%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       },
       {
        "firstNumber": 9,
        "firstName": "ディセプティコン",
        "secondNumber": 1,
        "secondName": "タイセイフランク",
-       "prob": 0.03371,
+       "prob": 0.034099,
        "reason": "1着→2着の推定3.4%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "16:28:36",
+     "oddsUpdatedAt": "16:31:46",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -598,7 +598,7 @@
        "firstName": "ヤギリアイビス",
        "secondNumber": 2,
        "secondName": "ホッコーソムニウム",
-       "prob": 0.041153,
+       "prob": 0.041147,
        "reason": "押さえ。5番ヤギリアイビスが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
       },
       {
@@ -606,7 +606,7 @@
        "firstName": "ホッコーソムニウム",
        "secondNumber": 7,
        "secondName": "ピーターライズ",
-       "prob": 0.040379,
+       "prob": 0.040373,
        "reason": "押さえ。2番ホッコーソムニウムが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
       },
       {
@@ -614,7 +614,7 @@
        "firstName": "ヤギリアイビス",
        "secondNumber": 7,
        "secondName": "ピーターライズ",
-       "prob": 0.040249,
+       "prob": 0.040243,
        "reason": "押さえ。5番ヤギリアイビスが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
       },
       {
@@ -622,7 +622,7 @@
        "firstName": "ピーターライズ",
        "secondNumber": 2,
        "secondName": "ホッコーソムニウム",
-       "prob": 0.039901,
+       "prob": 0.039895,
        "reason": "押さえ。7番ピーターライズが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
       },
       {
@@ -630,11 +630,11 @@
        "firstName": "ピーターライズ",
        "secondNumber": 5,
        "secondName": "ヤギリアイビス",
-       "prob": 0.039817,
+       "prob": 0.039811,
        "reason": "1着→2着の推定4.0%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "16:28:36",
+     "oddsUpdatedAt": "16:31:46",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -673,7 +673,7 @@
        "reason": "押さえ。8番フルミネビアンコが勝ち、4番マイネルイージスが2着に来る組み合わせ（1着→2着の推定6.1%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:28:36",
+     "oddsUpdatedAt": "16:31:47",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -683,7 +683,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.016329,
+   "hitProbability": 0.016439,
    "legs": [
     {
      "raceId": "nar-2026-12-18-川崎-10",
@@ -693,15 +693,15 @@
        "firstName": "ディセプティコン",
        "secondNumber": 5,
        "secondName": "ポッドデューク",
-       "prob": 0.074274,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.4%の組み合わせ。"
+       "prob": 0.075132,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.5%の組み合わせ。"
       },
       {
        "firstNumber": 5,
        "firstName": "ポッドデューク",
        "secondNumber": 9,
        "secondName": "ディセプティコン",
-       "prob": 0.067786,
+       "prob": 0.068138,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.8%の組み合わせ。"
       },
       {
@@ -709,16 +709,16 @@
        "firstName": "ディセプティコン",
        "secondNumber": 3,
        "secondName": "ラタランテラ",
-       "prob": 0.050307,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.0%の組み合わせ。"
+       "prob": 0.050887,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.1%の組み合わせ。"
       },
       {
        "firstNumber": 5,
        "firstName": "ポッドデューク",
        "secondNumber": 3,
        "secondName": "ラタランテラ",
-       "prob": 0.039517,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
+       "prob": 0.039327,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.9%の組み合わせ。"
       }
      ]
     },
@@ -730,7 +730,7 @@
        "firstName": "ホッコーソムニウム",
        "secondNumber": 5,
        "secondName": "ヤギリアイビス",
-       "prob": 0.0412,
+       "prob": 0.041194,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.1%の組み合わせ。"
       },
       {
@@ -738,7 +738,7 @@
        "firstName": "ヤギリアイビス",
        "secondNumber": 2,
        "secondName": "ホッコーソムニウム",
-       "prob": 0.041153,
+       "prob": 0.041147,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.1%の組み合わせ。"
       },
       {
@@ -746,7 +746,7 @@
        "firstName": "ホッコーソムニウム",
        "secondNumber": 7,
        "secondName": "ピーターライズ",
-       "prob": 0.040379,
+       "prob": 0.040373,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
       },
       {
@@ -754,7 +754,7 @@
        "firstName": "ヤギリアイビス",
        "secondNumber": 7,
        "secondName": "ピーターライズ",
-       "prob": 0.040249,
+       "prob": 0.040243,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
       },
       {
@@ -762,7 +762,7 @@
        "firstName": "ピーターライズ",
        "secondNumber": 2,
        "secondName": "ホッコーソムニウム",
-       "prob": 0.039901,
+       "prob": 0.039895,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
       }
      ]
