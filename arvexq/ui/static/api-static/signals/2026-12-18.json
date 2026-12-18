@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updatedAt": "2026-12-18T17:50:13+09:00",
+ "updatedAt": "2026-12-18T19:07:52+09:00",
  "races": {
   "nar-2026-12-18-園田-04": [
    {
@@ -28,10 +28,22 @@
   ],
   "nar-2026-12-18-川崎-09": [
    {
+    "number": 1,
+    "name": "ミヤビクライ",
+    "winOdds": 14.8,
+    "role": "winPlace"
+   },
+   {
     "number": 6,
     "name": "キタノホウセキ",
-    "winOdds": 12.3,
+    "winOdds": 11.2,
     "role": "winPlace"
+   },
+   {
+    "number": 8,
+    "name": "ベアトゥース",
+    "winOdds": 17.7,
+    "role": "win"
    }
   ]
  }
