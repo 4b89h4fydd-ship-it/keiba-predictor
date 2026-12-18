@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T15:30:21+09:00",
+ "updatedAt": "2026-12-18T19:33:13+09:00",
  "dates": [
   "2026-12-13",
   "2026-12-14",
@@ -12,48 +12,48 @@
   "nar": {
    "pop1": {
     "danger": {
-     "n": 20,
+     "n": 21,
      "top3": 10,
-     "top3Rate": 0.5,
+     "top3Rate": 0.476,
      "win": 4
     },
     "others": {
-     "n": 167,
-     "top3": 130,
-     "top3Rate": 0.778,
-     "win": 74
+     "n": 172,
+     "top3": 135,
+     "top3Rate": 0.785,
+     "win": 76
     },
     "all": {
-     "n": 187,
-     "top3": 140,
-     "top3Rate": 0.749,
-     "win": 78
+     "n": 193,
+     "top3": 145,
+     "top3Rate": 0.751,
+     "win": 80
     }
    },
    "pop2": {
     "danger": {
-     "n": 34,
+     "n": 35,
      "top3": 16,
-     "top3Rate": 0.471,
+     "top3Rate": 0.457,
      "win": 4
     },
     "others": {
-     "n": 154,
-     "top3": 95,
-     "top3Rate": 0.617,
-     "win": 32
+     "n": 158,
+     "top3": 99,
+     "top3Rate": 0.627,
+     "win": 34
     },
     "all": {
-     "n": 188,
-     "top3": 111,
-     "top3Rate": 0.59,
-     "win": 36
+     "n": 193,
+     "top3": 115,
+     "top3Rate": 0.596,
+     "win": 38
     }
    },
    "bothDanger": {
-    "n": 54,
+    "n": 56,
     "top3": 26,
-    "top3Rate": 0.481,
+    "top3Rate": 0.464,
     "win": 8
    }
   },
@@ -106,5 +106,5 @@
    }
   }
  },
- "appCardOddsRows": 32
+ "appCardOddsRows": 42
 }
