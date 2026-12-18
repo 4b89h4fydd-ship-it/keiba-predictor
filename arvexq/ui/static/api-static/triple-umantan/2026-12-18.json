@@ -82,7 +82,7 @@
      "marketProbability": 0.044868
     }
    ],
-   "oddsUpdatedAt": "16:34:57",
+   "oddsUpdatedAt": "16:38:09",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -122,151 +122,151 @@
      "number": 8,
      "name": "フェスタリア",
      "winProbability": 0.2226,
-     "winOdds": 6.7,
-     "marketProbability": 0.118263
+     "winOdds": 7.0,
+     "marketProbability": 0.113212
     },
     {
      "number": 2,
      "name": "ホッコーソムニウム",
      "winProbability": 0.1908,
      "winOdds": 3.6,
-     "marketProbability": 0.220101
+     "marketProbability": 0.220135
     },
     {
      "number": 5,
      "name": "ヤギリアイビス",
      "winProbability": 0.1406,
      "winOdds": 5.4,
-     "marketProbability": 0.146734
+     "marketProbability": 0.146757
     },
     {
      "number": 7,
      "name": "ピーターライズ",
      "winProbability": 0.1252,
-     "winOdds": 8.5,
-     "marketProbability": 0.093219
+     "winOdds": 7.3,
+     "marketProbability": 0.10856
     },
     {
      "number": 12,
      "name": "スメラギ",
      "winProbability": 0.0891,
-     "winOdds": 12.6,
-     "marketProbability": 0.062886
+     "winOdds": 12.9,
+     "marketProbability": 0.061433
     },
     {
      "number": 3,
      "name": "ミーヴァトン",
      "winProbability": 0.0626,
-     "winOdds": 30.4,
-     "marketProbability": 0.026065
+     "winOdds": 31.2,
+     "marketProbability": 0.0254
     },
     {
      "number": 9,
      "name": "ドウザンワン",
      "winProbability": 0.0355,
-     "winOdds": 6.1,
-     "marketProbability": 0.129895
+     "winOdds": 6.4,
+     "marketProbability": 0.123826
     },
     {
      "number": 6,
      "name": "メンタイマヨ",
      "winProbability": 0.0353,
-     "winOdds": 17.8,
-     "marketProbability": 0.044515
+     "winOdds": 18.0,
+     "marketProbability": 0.044027
     },
     {
      "number": 4,
      "name": "ミスマルゴー",
      "winProbability": 0.028,
-     "winOdds": 16.0,
-     "marketProbability": 0.049523
+     "winOdds": 16.3,
+     "marketProbability": 0.048619
     },
     {
      "number": 13,
      "name": "レグノ",
      "winProbability": 0.0263,
-     "winOdds": 35.4,
-     "marketProbability": 0.022383
+     "winOdds": 35.7,
+     "marketProbability": 0.022198
     },
     {
      "number": 1,
      "name": "キエティスム",
      "winProbability": 0.0181,
-     "winOdds": 34.0,
-     "marketProbability": 0.023305
+     "winOdds": 33.1,
+     "marketProbability": 0.023942
     },
     {
      "number": 11,
      "name": "シュガーコルト",
      "winProbability": 0.0161,
-     "winOdds": 18.9,
-     "marketProbability": 0.041924
+     "winOdds": 19.6,
+     "marketProbability": 0.040433
     },
     {
      "number": 10,
      "name": "ナガタエース",
      "winProbability": 0.0087,
-     "winOdds": 78.4,
-     "marketProbability": 0.010107
+     "winOdds": 77.2,
+     "marketProbability": 0.010265
     },
     {
      "number": 14,
      "name": "サポーズドトゥキル",
      "winProbability": 0.0011,
-     "winOdds": 71.5,
-     "marketProbability": 0.011082
+     "winOdds": 70.8,
+     "marketProbability": 0.011193
     }
    ],
-   "oddsUpdatedAt": "16:34:58",
+   "oddsUpdatedAt": "16:38:09",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
+     "firstNumber": 7,
+     "firstName": "ピーターライズ",
+     "secondNumber": 2,
+     "secondName": "ホッコーソムニウム",
+     "prob": 0.02148,
+     "reason": "本線。7番ピーターライズが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "ピーターライズ",
+     "secondNumber": 5,
+     "secondName": "ヤギリアイビス",
+     "prob": 0.015847,
+     "reason": "押さえ。7番ピーターライズが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "ホッコーソムニウム",
+     "secondNumber": 7,
+     "secondName": "ピーターライズ",
+     "prob": 0.027904,
+     "reason": "押さえ。2番ホッコーソムニウムが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 5,
+     "firstName": "ヤギリアイビス",
+     "secondNumber": 7,
+     "secondName": "ピーターライズ",
+     "prob": 0.017608,
+     "reason": "押さえ。5番ヤギリアイビスが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+    },
+    {
      "firstNumber": 2,
      "firstName": "ホッコーソムニウム",
      "secondNumber": 5,
      "secondName": "ヤギリアイビス",
-     "prob": 0.034966,
-     "reason": "本線。2番ホッコーソムニウムが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
+     "prob": 0.034983,
+     "reason": "押さえ。2番ホッコーソムニウムが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
     },
     {
      "firstNumber": 5,
      "firstName": "ヤギリアイビス",
      "secondNumber": 2,
      "secondName": "ホッコーソムニウム",
-     "prob": 0.029907,
+     "prob": 0.029921,
      "reason": "押さえ。5番ヤギリアイビスが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 2,
-     "firstName": "ホッコーソムニウム",
-     "secondNumber": 7,
-     "secondName": "ピーターライズ",
-     "prob": 0.024881,
-     "reason": "押さえ。2番ホッコーソムニウムが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 5,
-     "firstName": "ヤギリアイビス",
-     "secondNumber": 7,
-     "secondName": "ピーターライズ",
-     "prob": 0.015701,
-     "reason": "押さえ。5番ヤギリアイビスが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 7,
-     "firstName": "ピーターライズ",
-     "secondNumber": 2,
-     "secondName": "ホッコーソムニウム",
-     "prob": 0.01821,
-     "reason": "押さえ。7番ピーターライズが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 7,
-     "firstName": "ピーターライズ",
-     "secondNumber": 5,
-     "secondName": "ヤギリアイビス",
-     "prob": 0.013435,
-     "reason": "押さえ。7番ピーターライズが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
     }
    ]
   },
@@ -281,74 +281,74 @@
      "number": 7,
      "name": "リコータロス",
      "winProbability": 0.4041,
-     "winOdds": 7.3,
-     "marketProbability": 0.109186
+     "winOdds": 7.2,
+     "marketProbability": 0.110467
     },
     {
      "number": 8,
      "name": "フルミネビアンコ",
      "winProbability": 0.3233,
      "winOdds": 1.8,
-     "marketProbability": 0.442812
+     "marketProbability": 0.44187
     },
     {
      "number": 6,
      "name": "ノベンバーステップ",
      "winProbability": 0.1206,
      "winOdds": 15.5,
-     "marketProbability": 0.051423
+     "marketProbability": 0.051314
     },
     {
      "number": 9,
      "name": "ビジューメファ",
      "winProbability": 0.0459,
-     "winOdds": 20.8,
-     "marketProbability": 0.03832
+     "winOdds": 20.7,
+     "marketProbability": 0.038423
     },
     {
      "number": 4,
      "name": "マイネルイージス",
      "winProbability": 0.043,
      "winOdds": 11.3,
-     "marketProbability": 0.070536
+     "marketProbability": 0.070386
     },
     {
      "number": 2,
      "name": "スノーエルヴァ",
      "winProbability": 0.0292,
      "winOdds": 4.7,
-     "marketProbability": 0.169587
+     "marketProbability": 0.169227
     },
     {
      "number": 1,
      "name": "シュヴァイゲン",
      "winProbability": 0.0126,
-     "winOdds": 23.6,
-     "marketProbability": 0.033774
+     "winOdds": 23.7,
+     "marketProbability": 0.03356
     },
     {
      "number": 5,
      "name": "ヒロイックバイオ",
      "winProbability": 0.0076,
-     "winOdds": 41.5,
-     "marketProbability": 0.019206
+     "winOdds": 41.2,
+     "marketProbability": 0.019305
     },
     {
      "number": 10,
      "name": "ストロンゲスト",
      "winProbability": 0.0076,
-     "winOdds": 27.1,
-     "marketProbability": 0.029412
+     "winOdds": 27.0,
+     "marketProbability": 0.029458
     },
     {
      "number": 3,
      "name": "キミトユメヲカケル",
      "winProbability": 0.0061,
-     "winOdds": 22.3,
-     "marketProbability": 0.035743
+     "winOdds": 22.1,
+     "marketProbability": 0.035989
     }
    ],
-   "oddsUpdatedAt": "16:34:57",
+   "oddsUpdatedAt": "16:38:09",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -356,7 +356,7 @@
      "firstName": "フルミネビアンコ",
      "secondNumber": 7,
      "secondName": "リコータロス",
-     "prob": 0.07866,
+     "prob": 0.079081,
      "reason": "本線。8番フルミネビアンコが勝ち、7番リコータロスが2着に来る組み合わせ（1着→2着の推定9.6%・オッズ換算）。"
     },
     {
@@ -364,15 +364,15 @@
      "firstName": "リコータロス",
      "secondNumber": 8,
      "secondName": "フルミネビアンコ",
-     "prob": 0.041676,
-     "reason": "押さえ。7番リコータロスが勝ち、8番フルミネビアンコが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
+     "prob": 0.042132,
+     "reason": "押さえ。7番リコータロスが勝ち、8番フルミネビアンコが2着に来る組み合わせ（1着→2着の推定6.3%・オッズ換算）。"
     },
     {
      "firstNumber": 8,
      "firstName": "フルミネビアンコ",
      "secondNumber": 6,
      "secondName": "ノベンバーステップ",
-     "prob": 0.044719,
+     "prob": 0.044497,
      "reason": "押さえ。8番フルミネビアンコが勝ち、6番ノベンバーステップが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
     },
     {
@@ -380,7 +380,7 @@
      "firstName": "フルミネビアンコ",
      "secondNumber": 2,
      "secondName": "スノーエルヴァ",
-     "prob": 0.109439,
+     "prob": 0.108893,
      "reason": "押さえ。8番フルミネビアンコが勝ち、2番スノーエルヴァが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
     },
     {
@@ -388,7 +388,7 @@
      "firstName": "フルミネビアンコ",
      "secondNumber": 4,
      "secondName": "マイネルイージス",
-     "prob": 0.056681,
+     "prob": 0.056398,
      "reason": "押さえ。8番フルミネビアンコが勝ち、4番マイネルイージスが2着に来る組み合わせ（1着→2着の推定6.0%・オッズ換算）。"
     }
    ]
@@ -399,7 +399,7 @@
    "points": 90,
    "amount": 4500,
    "unitYen": 50,
-   "hitProbability": 0.017016,
+   "hitProbability": 0.017586,
    "legs": [
     {
      "raceId": "nar-2026-12-18-川崎-10",
@@ -429,62 +429,62 @@
        "reason": "押さえ。9番ディセプティコンが勝ち、3番ラタランテラが2着に来る組み合わせ（1着→2着の推定5.4%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:34:57",
+     "oddsUpdatedAt": "16:38:09",
      "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-18-川崎-11",
      "pairs": [
       {
+       "firstNumber": 7,
+       "firstName": "ピーターライズ",
+       "secondNumber": 2,
+       "secondName": "ホッコーソムニウム",
+       "prob": 0.042918,
+       "reason": "本線。7番ピーターライズが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ピーターライズ",
+       "secondNumber": 5,
+       "secondName": "ヤギリアイビス",
+       "prob": 0.042828,
+       "reason": "押さえ。7番ピーターライズが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ホッコーソムニウム",
+       "secondNumber": 7,
+       "secondName": "ピーターライズ",
+       "prob": 0.042114,
+       "reason": "押さえ。2番ホッコーソムニウムが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ヤギリアイビス",
+       "secondNumber": 7,
+       "secondName": "ピーターライズ",
+       "prob": 0.041978,
+       "reason": "押さえ。5番ヤギリアイビスが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+      },
+      {
        "firstNumber": 2,
        "firstName": "ホッコーソムニウム",
        "secondNumber": 5,
        "secondName": "ヤギリアイビス",
-       "prob": 0.041213,
-       "reason": "本線。2番ホッコーソムニウムが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
+       "prob": 0.040586,
+       "reason": "押さえ。2番ホッコーソムニウムが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
       },
       {
        "firstNumber": 5,
        "firstName": "ヤギリアイビス",
        "secondNumber": 2,
        "secondName": "ホッコーソムニウム",
-       "prob": 0.041166,
+       "prob": 0.04054,
        "reason": "押さえ。5番ヤギリアイビスが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "ホッコーソムニウム",
-       "secondNumber": 7,
-       "secondName": "ピーターライズ",
-       "prob": 0.040392,
-       "reason": "押さえ。2番ホッコーソムニウムが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 5,
-       "firstName": "ヤギリアイビス",
-       "secondNumber": 7,
-       "secondName": "ピーターライズ",
-       "prob": 0.040261,
-       "reason": "押さえ。5番ヤギリアイビスが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ピーターライズ",
-       "secondNumber": 2,
-       "secondName": "ホッコーソムニウム",
-       "prob": 0.039914,
-       "reason": "押さえ。7番ピーターライズが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ピーターライズ",
-       "secondNumber": 5,
-       "secondName": "ヤギリアイビス",
-       "prob": 0.03983,
-       "reason": "押さえ。7番ピーターライズが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:34:58",
+     "oddsUpdatedAt": "16:38:09",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -495,7 +495,7 @@
        "firstName": "フルミネビアンコ",
        "secondNumber": 7,
        "secondName": "リコータロス",
-       "prob": 0.095531,
+       "prob": 0.095724,
        "reason": "本線。8番フルミネビアンコが勝ち、7番リコータロスが2着に来る組み合わせ（1着→2着の推定9.6%・オッズ換算）。"
       },
       {
@@ -503,15 +503,15 @@
        "firstName": "リコータロス",
        "secondNumber": 8,
        "secondName": "フルミネビアンコ",
-       "prob": 0.062259,
-       "reason": "押さえ。7番リコータロスが勝ち、8番フルミネビアンコが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
+       "prob": 0.062574,
+       "reason": "押さえ。7番リコータロスが勝ち、8番フルミネビアンコが2着に来る組み合わせ（1着→2着の推定6.3%・オッズ換算）。"
       },
       {
        "firstNumber": 8,
        "firstName": "フルミネビアンコ",
        "secondNumber": 6,
        "secondName": "ノベンバーステップ",
-       "prob": 0.061999,
+       "prob": 0.061804,
        "reason": "押さえ。8番フルミネビアンコが勝ち、6番ノベンバーステップが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
       },
       {
@@ -519,7 +519,7 @@
        "firstName": "フルミネビアンコ",
        "secondNumber": 2,
        "secondName": "スノーエルヴァ",
-       "prob": 0.061817,
+       "prob": 0.061623,
        "reason": "押さえ。8番フルミネビアンコが勝ち、2番スノーエルヴァが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
       },
       {
@@ -527,11 +527,11 @@
        "firstName": "フルミネビアンコ",
        "secondNumber": 4,
        "secondName": "マイネルイージス",
-       "prob": 0.060088,
+       "prob": 0.059899,
        "reason": "押さえ。8番フルミネビアンコが勝ち、4番マイネルイージスが2着に来る組み合わせ（1着→2着の推定6.0%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:34:57",
+     "oddsUpdatedAt": "16:38:09",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -541,7 +541,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.011693,
+   "hitProbability": 0.012056,
    "legs": [
     {
      "raceId": "nar-2026-12-18-川崎-10",
@@ -587,54 +587,54 @@
        "reason": "1着→2着の推定3.6%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "16:34:57",
+     "oddsUpdatedAt": "16:38:09",
      "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-18-川崎-11",
      "pairs": [
       {
-       "firstNumber": 5,
-       "firstName": "ヤギリアイビス",
-       "secondNumber": 2,
-       "secondName": "ホッコーソムニウム",
-       "prob": 0.041166,
-       "reason": "押さえ。5番ヤギリアイビスが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
+       "firstNumber": 7,
+       "firstName": "ピーターライズ",
+       "secondNumber": 5,
+       "secondName": "ヤギリアイビス",
+       "prob": 0.042828,
+       "reason": "押さえ。7番ピーターライズが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
       },
       {
        "firstNumber": 2,
        "firstName": "ホッコーソムニウム",
        "secondNumber": 7,
        "secondName": "ピーターライズ",
-       "prob": 0.040392,
-       "reason": "押さえ。2番ホッコーソムニウムが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+       "prob": 0.042114,
+       "reason": "押さえ。2番ホッコーソムニウムが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
       },
       {
        "firstNumber": 5,
        "firstName": "ヤギリアイビス",
        "secondNumber": 7,
        "secondName": "ピーターライズ",
-       "prob": 0.040261,
-       "reason": "押さえ。5番ヤギリアイビスが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+       "prob": 0.041978,
+       "reason": "押さえ。5番ヤギリアイビスが勝ち、7番ピーターライズが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
       },
       {
-       "firstNumber": 7,
-       "firstName": "ピーターライズ",
-       "secondNumber": 2,
-       "secondName": "ホッコーソムニウム",
-       "prob": 0.039914,
-       "reason": "押さえ。7番ピーターライズが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ピーターライズ",
+       "firstNumber": 2,
+       "firstName": "ホッコーソムニウム",
        "secondNumber": 5,
        "secondName": "ヤギリアイビス",
-       "prob": 0.03983,
-       "reason": "押さえ。7番ピーターライズが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+       "prob": 0.040586,
+       "reason": "押さえ。2番ホッコーソムニウムが勝ち、5番ヤギリアイビスが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ヤギリアイビス",
+       "secondNumber": 2,
+       "secondName": "ホッコーソムニウム",
+       "prob": 0.04054,
+       "reason": "押さえ。5番ヤギリアイビスが勝ち、2番ホッコーソムニウムが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:34:58",
+     "oddsUpdatedAt": "16:38:09",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -645,15 +645,15 @@
        "firstName": "リコータロス",
        "secondNumber": 8,
        "secondName": "フルミネビアンコ",
-       "prob": 0.062259,
-       "reason": "押さえ。7番リコータロスが勝ち、8番フルミネビアンコが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
+       "prob": 0.062574,
+       "reason": "押さえ。7番リコータロスが勝ち、8番フルミネビアンコが2着に来る組み合わせ（1着→2着の推定6.3%・オッズ換算）。"
       },
       {
        "firstNumber": 8,
        "firstName": "フルミネビアンコ",
        "secondNumber": 6,
        "secondName": "ノベンバーステップ",
-       "prob": 0.061999,
+       "prob": 0.061804,
        "reason": "押さえ。8番フルミネビアンコが勝ち、6番ノベンバーステップが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
       },
       {
@@ -661,7 +661,7 @@
        "firstName": "フルミネビアンコ",
        "secondNumber": 2,
        "secondName": "スノーエルヴァ",
-       "prob": 0.061817,
+       "prob": 0.061623,
        "reason": "押さえ。8番フルミネビアンコが勝ち、2番スノーエルヴァが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
       },
       {
@@ -669,11 +669,11 @@
        "firstName": "フルミネビアンコ",
        "secondNumber": 4,
        "secondName": "マイネルイージス",
-       "prob": 0.060088,
+       "prob": 0.059899,
        "reason": "押さえ。8番フルミネビアンコが勝ち、4番マイネルイージスが2着に来る組み合わせ（1着→2着の推定6.0%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:34:57",
+     "oddsUpdatedAt": "16:38:09",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -683,7 +683,7 @@
    "points": 90,
    "amount": 4500,
    "unitYen": 50,
-   "hitProbability": 0.017016,
+   "hitProbability": 0.017586,
    "legs": [
     {
      "raceId": "nar-2026-12-18-川崎-10",
@@ -718,11 +718,43 @@
      "raceId": "nar-2026-12-18-川崎-11",
      "pairs": [
       {
+       "firstNumber": 7,
+       "firstName": "ピーターライズ",
+       "secondNumber": 2,
+       "secondName": "ホッコーソムニウム",
+       "prob": 0.042918,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.3%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ピーターライズ",
+       "secondNumber": 5,
+       "secondName": "ヤギリアイビス",
+       "prob": 0.042828,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.3%の組み合わせ。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ホッコーソムニウム",
+       "secondNumber": 7,
+       "secondName": "ピーターライズ",
+       "prob": 0.042114,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "ヤギリアイビス",
+       "secondNumber": 7,
+       "secondName": "ピーターライズ",
+       "prob": 0.041978,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.2%の組み合わせ。"
+      },
+      {
        "firstNumber": 2,
        "firstName": "ホッコーソムニウム",
        "secondNumber": 5,
        "secondName": "ヤギリアイビス",
-       "prob": 0.041213,
+       "prob": 0.040586,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.1%の組み合わせ。"
       },
       {
@@ -730,40 +762,8 @@
        "firstName": "ヤギリアイビス",
        "secondNumber": 2,
        "secondName": "ホッコーソムニウム",
-       "prob": 0.041166,
+       "prob": 0.04054,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.1%の組み合わせ。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "ホッコーソムニウム",
-       "secondNumber": 7,
-       "secondName": "ピーターライズ",
-       "prob": 0.040392,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
-      },
-      {
-       "firstNumber": 5,
-       "firstName": "ヤギリアイビス",
-       "secondNumber": 7,
-       "secondName": "ピーターライズ",
-       "prob": 0.040261,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ピーターライズ",
-       "secondNumber": 2,
-       "secondName": "ホッコーソムニウム",
-       "prob": 0.039914,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ピーターライズ",
-       "secondNumber": 5,
-       "secondName": "ヤギリアイビス",
-       "prob": 0.03983,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
       }
      ]
     },
@@ -775,7 +775,7 @@
        "firstName": "フルミネビアンコ",
        "secondNumber": 7,
        "secondName": "リコータロス",
-       "prob": 0.095531,
+       "prob": 0.095724,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.6%の組み合わせ。"
       },
       {
@@ -783,15 +783,15 @@
        "firstName": "リコータロス",
        "secondNumber": 8,
        "secondName": "フルミネビアンコ",
-       "prob": 0.062259,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.2%の組み合わせ。"
+       "prob": 0.062574,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.3%の組み合わせ。"
       },
       {
        "firstNumber": 8,
        "firstName": "フルミネビアンコ",
        "secondNumber": 6,
        "secondName": "ノベンバーステップ",
-       "prob": 0.061999,
+       "prob": 0.061804,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.2%の組み合わせ。"
       },
       {
@@ -799,7 +799,7 @@
        "firstName": "フルミネビアンコ",
        "secondNumber": 2,
        "secondName": "スノーエルヴァ",
-       "prob": 0.061817,
+       "prob": 0.061623,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.2%の組み合わせ。"
       },
       {
@@ -807,7 +807,7 @@
        "firstName": "フルミネビアンコ",
        "secondNumber": 4,
        "secondName": "マイネルイージス",
-       "prob": 0.060088,
+       "prob": 0.059899,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.0%の組み合わせ。"
       }
      ]
