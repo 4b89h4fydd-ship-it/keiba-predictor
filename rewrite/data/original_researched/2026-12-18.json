@@ -172,12 +172,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料に無く不明",
-    "frameNote": "1〜3枠の内枠が履歴でやや有利",
-    "note": "当日同コース結果なし。川崎ダート履歴は前残り率82.5%・差し届く率6.3%で前有利、内外は内1.063対外0.942で内やや有利。900mはスタート直後の位置取りがほぼ決着に直結する"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -360,7 +357,8 @@
     "combos": [],
     "note": "全馬デビューで近走材料が皆無、甲乙を付ける根拠が騎手と枠しかないため見送り"
    },
-   "researchedAt": "2026-12-18T08:44:51+09:00"
+   "researchedAt": "2026-12-18T08:44:51+09:00",
+   "biasRefreshedAt": "2026-12-18T11:46:23+09:00"
   },
   "nar-2026-12-18-川崎-02": {
    "version": "original-v2",
@@ -383,12 +381,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料に無く不明",
-    "frameNote": "内枠が履歴でやや有利",
-    "note": "当日同コース結果なし。川崎ダート履歴は前残り率82.5%・差し届く率6.3%で前有利、内外は内1.063対外0.942で内やや有利。1400mでも先行有利は変わらない"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -624,7 +619,8 @@
     ],
     "note": "デビュー戦で抜けた馬は作れない。騎手成績のある8・4と内枠1・2・5の5頭ボックス"
    },
-   "researchedAt": "2026-12-18T08:44:51+09:00"
+   "researchedAt": "2026-12-18T08:44:51+09:00",
+   "biasRefreshedAt": "2026-12-18T11:46:23+09:00"
   },
   "nar-2026-12-18-川崎-03": {
    "version": "original-v2",
@@ -647,12 +643,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料に無く不明",
-    "frameNote": "内枠が履歴でやや有利で、3・4枠の先行馬に追い風",
-    "note": "当日同コース結果なし。川崎ダート履歴は前残り率82.5%・差し届く率6.3%で前有利、内外は内1.063対外0.942で内やや有利。1500mでも差しは届きにくい"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -929,7 +922,8 @@
     ],
     "note": "デビュー勝ち同士でも2番の上がり39.0が抜けており軸は堅い。相手は混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-18T08:44:51+09:00"
+   "researchedAt": "2026-12-18T08:44:51+09:00",
+   "biasRefreshedAt": "2026-12-18T11:46:23+09:00"
   },
   "nar-2026-12-18-川崎-04": {
    "version": "original-v2",
@@ -952,12 +946,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料に無く不明",
-    "frameNote": "内枠が履歴でやや有利",
-    "note": "当日同コース結果なし。川崎ダート履歴は前残り率82.5%・差し届く率6.3%で前有利、内外は内1.063対外0.942で内やや有利。牝馬限定でも傾向は同じで先行有利"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -1254,7 +1245,8 @@
     ],
     "note": "3番は距離実績と前走内容で抜けており軸向き。相手は先行馬と軽量馬まで混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-18T08:44:51+09:00"
+   "researchedAt": "2026-12-18T08:44:51+09:00",
+   "biasRefreshedAt": "2026-12-18T11:46:23+09:00"
   },
   "nar-2026-12-18-川崎-05": {
    "version": "original-v2",
@@ -1276,12 +1268,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料に無く不明",
-    "frameNote": "内枠が履歴でやや有利で、内枠の先行馬に追い風",
-    "note": "当日同コース結果なし。川崎ダート履歴は前残り率82.5%・差し届く率6.3%で前有利、内外は内1.063対外0.942で内やや有利。スローならなおさら前が残る"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -1559,7 +1548,8 @@
     ],
     "note": "5番の近走内容が一枚上で軸。相手は単騎逃げの2番から未知数の4番まで混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-18T08:44:51+09:00"
+   "researchedAt": "2026-12-18T08:44:51+09:00",
+   "biasRefreshedAt": "2026-12-18T11:46:23+09:00"
   },
   "nar-2026-12-18-川崎-06": {
    "version": "original-v2",
@@ -1582,12 +1572,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料に無く不明",
-    "frameNote": "内枠が履歴でやや有利で、2・3枠の先行馬に追い風",
-    "note": "当日同コース結果なし。川崎ダート履歴は前残り率82.5%・差し届く率6.3%で前有利、内外は内1.063対外0.942で内やや有利。900mは位置取りがそのまま着順に響く"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -1905,7 +1892,8 @@
     ],
     "note": "2番は900で4連勝中と軸は堅い。相手は惜敗続きの4番や逃げの10番まで混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-18T08:44:51+09:00"
+   "researchedAt": "2026-12-18T08:44:51+09:00",
+   "biasRefreshedAt": "2026-12-18T11:46:23+09:00"
   },
   "nar-2026-12-18-川崎-07": {
    "version": "original-v2",
@@ -1928,12 +1916,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は不明。距離1400の履歴でも前残り率84.1%と前有利が強い",
-    "frameNote": "内枠〜中枠の先行が有利。外枠の後方馬は届きにくい",
-    "note": "川崎ダート履歴は前残り率82.5%・差し届く率6.3%で前有利、内率1.063で内やや有利。当日同コース結果なしのため履歴判定"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -2247,7 +2232,8 @@
     ],
     "note": "軸の12番は距離で安定し堅いが相手は混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-18T08:44:51+09:00"
+   "researchedAt": "2026-12-18T08:44:51+09:00",
+   "biasRefreshedAt": "2026-12-18T11:46:23+09:00"
   },
   "nar-2026-12-18-川崎-08": {
    "version": "original-v2",
@@ -2270,12 +2256,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は不明。1400の履歴は前残り率84.1%で先行有利",
-    "frameNote": "内〜中枠の先行有利。後方一気は届きにくい",
-    "note": "川崎ダート履歴は前残り率82.5%・差し届く率6.3%で前有利、内率1.063で内やや有利。当日同コース結果なしのため履歴判定"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -2590,7 +2573,8 @@
     ],
     "note": "軸11番が近5走の実績で抜けて堅く、相手混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-18T08:44:51+09:00"
+   "researchedAt": "2026-12-18T08:44:51+09:00",
+   "biasRefreshedAt": "2026-12-18T11:46:23+09:00"
   },
   "nar-2026-12-18-川崎-09": {
    "version": "original-v2",
@@ -2614,12 +2598,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は不明。1600帯の履歴も前残り率83.6%で前有利だが、ペースが速くなれば好位差しまで届く",
-    "frameNote": "内率1.063で内やや有利。内枠の先行馬が残りやすい",
-    "note": "川崎ダート履歴は前残り率82.5%・差し届く率6.3%で前有利、内率1.063で内やや有利。当日同コース結果なしのため履歴判定"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -2945,7 +2926,8 @@
     ],
     "note": "軸5番の先行力と安定感が最も堅く、相手混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-18T08:44:51+09:00"
+   "researchedAt": "2026-12-18T08:44:51+09:00",
+   "biasRefreshedAt": "2026-12-18T11:46:23+09:00"
   },
   "nar-2026-12-18-川崎-10": {
    "version": "original-v2",
@@ -2969,12 +2951,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は不明。当日のタイム傾向は判定不能（比較可能レース0）のため履歴で判定。900でも前残りが基本",
-    "frameNote": "内やや有利で、内枠から出脚が付けば大きな利点",
-    "note": "川崎ダート履歴は前残り率82.5%・差し届く率6.3%で前有利、内率1.063で内やや有利。当日同コース結果なしのため履歴判定"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -3248,7 +3227,8 @@
     ],
     "note": "軸9番は川崎900で3連勝中と堅く、相手混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-18T08:44:51+09:00"
+   "researchedAt": "2026-12-18T08:44:51+09:00",
+   "biasRefreshedAt": "2026-12-18T11:46:23+09:00"
   },
   "nar-2026-12-18-川崎-11": {
    "version": "original-v2",
@@ -3272,12 +3252,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は不明。当日のタイム傾向は判定不能のため履歴判定。1500帯も前残り率が高く先行有利",
-    "frameNote": "内やや有利。内枠の先行・好位が有利",
-    "note": "川崎ダート履歴は前残り率82.5%・差し届く率6.3%で前有利、内率1.063で内やや有利。当日同コース結果なしのため履歴判定"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -3624,7 +3601,8 @@
     ],
     "note": "軸7番は標準時計で抜けて堅く、相手混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-18T08:44:51+09:00"
+   "researchedAt": "2026-12-18T08:44:51+09:00",
+   "biasRefreshedAt": "2026-12-18T11:46:23+09:00"
   },
   "nar-2026-12-18-川崎-12": {
    "version": "original-v2",
@@ -3647,12 +3625,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は不明。当日のタイム傾向は判定不能のため履歴判定。1600帯は前残り率83.6%で先行有利",
-    "frameNote": "内やや有利だが、この2頭の先行馬は中〜外枠でも出脚で補える",
-    "note": "川崎ダート履歴は前残り率82.5%・差し届く率6.3%で前有利、内率1.063で内やや有利。当日同コース結果なしのため履歴判定"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -3930,7 +3905,8 @@
     ],
     "note": "軸8番は着差0.0秒続きで堅く、相手混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-18T08:44:51+09:00"
+   "researchedAt": "2026-12-18T08:44:51+09:00",
+   "biasRefreshedAt": "2026-12-18T11:46:23+09:00"
   },
   "nar-2026-12-18-笠松-01": {
    "version": "original-v2",
