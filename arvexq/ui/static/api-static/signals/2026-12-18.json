@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updatedAt": "2026-12-18T14:46:38+09:00",
+ "updatedAt": "2026-12-18T15:33:36+09:00",
  "races": {
   "nar-2026-12-18-園田-04": [
    {
@@ -14,24 +14,32 @@
    {
     "number": 8,
     "name": "ミリオングローリー",
-    "winOdds": 14,
+    "winOdds": 13.6,
     "role": "win"
+   }
+  ],
+  "nar-2026-12-18-川崎-06": [
+   {
+    "number": 10,
+    "name": "タカラバディウス",
+    "winOdds": 18.9,
+    "role": "winPlace"
    }
   ],
   "nar-2026-12-18-川崎-08": [
    {
     "number": 5,
     "name": "モリインビクタス",
-    "winOdds": 15.9,
-    "role": "win"
+    "winOdds": 12.8,
+    "role": "winPlace"
    }
   ],
-  "nar-2026-12-18-川崎-12": [
+  "nar-2026-12-18-川崎-09": [
    {
-    "number": 7,
-    "name": "リコータロス",
-    "winOdds": 10,
-    "role": "win"
+    "number": 1,
+    "name": "ミヤビクライ",
+    "winOdds": 14.1,
+    "role": "winPlace"
    }
   ]
  }
