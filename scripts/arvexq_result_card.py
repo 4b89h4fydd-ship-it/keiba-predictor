@@ -135,6 +135,19 @@ def picks_for(date: str, circuit: str) -> dict:
             d = {**d, "predictionMarks": posted[d["id"]]["predictionMarks"]}
         marks = {m["mark"]: int(m["horseNumber"]) for m in d.get("predictionMarks") or [] if m.get("mark") in MARKS}
         if "◎" not in marks:
+            # Fall back to the original (fourPillar) marks: on days when the
+            # market marks were never attached to the race file (e.g.
+            # 2026-12-19 NAR, predictionStatus=disabled all day), the
+            # researched/original marks are the only marks that were ever
+            # published for the race, and the card must still come out.
+            grouped: dict = {}
+            for h in (d.get("fourPillar") or {}).get("horses") or []:
+                m = h.get("mark")
+                if m in MARKS and h.get("horseNumber") is not None:
+                    grouped.setdefault(m, []).append(int(h["horseNumber"]))
+            marks = {m: (nums[0] if len(nums) == 1 else "・".join(str(n) for n in nums))
+                     for m, nums in grouped.items()}
+        if "◎" not in marks:
             continue
         title = str(d.get("title") or "")
         import re
@@ -247,6 +260,16 @@ def main() -> int:
         render(a.date, by_venue, path, picks=a.picks)
         made.append({"circuit": circuit, "venues": list(by_venue), "races": sum(len(v) for v in by_venue.values()), "path": path})
     print(json.dumps(made, ensure_ascii=False))
+    # Never skip a circuit silently: if race files for the date exist but
+    # no card came out, the night post attaches a dead URL and nobody
+    # notices (2026-12-19 NAR). Fail loudly instead.
+    made_circuits = {m["circuit"] for m in made}
+    missing = [c for c in ("nar", "jra")
+               if c not in made_circuits
+               and glob.glob(os.path.join(API, "race", f"{c}-{a.date}-*.json"))]
+    if missing:
+        print(json.dumps({"error": "no card produced for circuits with races", "circuits": missing}, ensure_ascii=False))
+        return 1
     return 0
 
 
