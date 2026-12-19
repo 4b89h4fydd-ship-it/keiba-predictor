@@ -123,3 +123,34 @@ jobs:
                   sys.exit(1)
               print("WIN5_CHECK " + date + ": packs not all published yet - a later slot can still build it")
           PY
+      - name: Verify the day's picks cards exist
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+        run: |
+          DATE="${INPUT_DATE:-$(TZ=Asia/Tokyo date +%F)}"
+          python3 - "$DATE" <<'PY'
+          import glob, json, os, sys
+          date = sys.argv[1]
+          api = "arvexq/ui/static/api-static"
+          def has_marks(path):
+              try:
+                  d = json.load(open(path, encoding="utf-8"))["detail"]
+              except Exception:
+                  return False
+              if any(m.get("mark") == "◎" for m in d.get("predictionMarks") or []):
+                  return True
+              fp = d.get("fourPillar") or {}
+              return any(h.get("mark") == "◎" for h in fp.get("horses") or [])
+          missing = []
+          for circuit in ("nar", "jra"):
+              races = sorted(glob.glob(os.path.join(api, "race", circuit + "-" + date + "-*.json")))
+              if not races:
+                  continue
+              card = os.path.join(api, "result-card", date + "-" + circuit + "-picks.png")
+              if not os.path.exists(card) and any(has_marks(p) for p in races):
+                  missing.append(circuit)
+          print("PICKS_CARD_CHECK " + date + ": missing=" + (",".join(missing) if missing else "none"))
+          if missing:
+              print("::error::PICKS_CARD_MISSING " + date + ": " + ",".join(missing) + " has marked races but no picks card was produced")
+              sys.exit(1)
+          PY
