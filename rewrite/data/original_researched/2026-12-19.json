@@ -21,9 +21,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "today",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 2
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 3
    },
    "horses": [
     {
@@ -458,7 +458,7 @@
     "note": "軸の5番は騎手成績の裏付けが最も厚く軸向き。相手はデビュー馬同士で混戦のため上位6頭へ流した"
    },
    "researchedAt": "2026-12-19T08:47:43+09:00",
-   "biasRefreshedAt": "2026-12-19T11:40:38+09:00"
+   "biasRefreshedAt": "2026-12-19T11:45:10+09:00"
   },
   "jra-2026-12-19-中山-04": {
    "version": "original-v2",
@@ -2020,9 +2020,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 1
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -2362,7 +2362,7 @@
     "note": "ダート中距離適性をコメントで明言し騎手成績も上位の1を軸に、相手へ流す形が最も根拠を積めるため"
    },
    "researchedAt": "2026-12-19T08:47:43+09:00",
-   "biasRefreshedAt": "2026-12-19T11:40:38+09:00"
+   "biasRefreshedAt": "2026-12-19T11:45:10+09:00"
   },
   "jra-2026-12-19-中山-11": {
    "version": "original-v2",
