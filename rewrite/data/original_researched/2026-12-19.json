@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "version": "original-researched-v1",
- "generatedAt": "2026-12-19T08:47:43+09:00",
+ "generatedAt": "2026-12-19T09:20:37+09:00",
  "races": {
   "jra-2026-12-19-中京-05": {
    "version": "original-v2",
@@ -2373,6 +2373,757 @@
     "note": "ダート中距離適性をコメントで明言し騎手成績も上位の1を軸に、相手へ流す形が最も根拠を積めるため"
    },
    "researchedAt": "2026-12-19T08:47:43+09:00"
+  },
+  "jra-2026-12-19-中山-11": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "速め",
+    "leadCount": 3,
+    "leadHorses": [
+     2,
+     15,
+     16
+    ],
+    "favoredPositions": "好位〜中団",
+    "note": "2番は近5走すべて先行し3度ハナ、15・16番も常時前で運ぶ。5番は前走2番手だが近走の先行は半分程度で候補から割り引いた。3頭が競れば先行勢は苦しくなり、好位〜中団の差しに流れが向く"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "inner",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "稍重。当日の同コース結果はまだ無いため履歴で判定",
+    "frameNote": "中山芝1600の履歴では内枠の勝率比がやや高い（1.055）",
+    "note": "場の履歴は前残り傾向（同距離帯の前残り率0.64）。ただし今回は先行候補が3頭そろい、競り合いの分だけ前の利は薄れる"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 13.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 13.0,
+     "probability": 0.0995,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "重賞で3・5着と安定し標準差-2.5など時計も上位。ただし近走は1800中心でマイルは未知数"
+      },
+      {
+       "step": "pace",
+       "label": "中団から運べる脚質で流れには対応できる"
+      },
+      {
+       "step": "comment",
+       "label": "陣営は前走の内容を評価し落ち着きが出てきたと前向き"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 16.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 15.0,
+     "probability": 0.2214,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "能力1位。ヴィクトリアマイル4着など重賞で先行して粘り、標準差も速い"
+      },
+      {
+       "step": "pace",
+       "label": "ハナ候補の中心。1枠から自分の形に持ち込める"
+      },
+      {
+       "step": "comment",
+       "label": "陣営コメントは中山マイルの実績と時季の馬場適性を評価。騎手も手の内"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 9.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.0135,
+     "mark": "押",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "差し一手で重賞4着が目立つ"
+      },
+      {
+       "step": "pace",
+       "label": "速めの流れになれば末脚が届く圏内"
+      },
+      {
+       "step": "comment",
+       "label": "前走12着でも0秒5差、仕上がりは良いと陣営"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 14.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 14.0,
+     "probability": 0.1484,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "マイルはチューリップ賞勝ち・阪神JF3着の本職。近2走は距離が長かった"
+      },
+      {
+       "step": "jockey",
+       "label": "西村淳は直近30日の勝率が15%台と好調"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 5.0,
+     "abilityRank": 12,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.0041,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "pace",
+       "label": "前走は前に行けたが近走の先行は続かない"
+      },
+      {
+       "step": "jockey",
+       "label": "騎手の勝率が低く重賞では割り引く"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 2.0,
+     "abilityRank": 15,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0012,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "fine",
+       "label": "105日の休み明けで近走も凡走が続く"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 1.0,
+     "abilityRank": 16,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0008,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "近5走は全て地方ダートで中央芝の材料が無い。斤量51は軽いが舞台が違いすぎるため消し"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 10.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 10.0,
+     "probability": 0.03,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "1400の重賞で2・3着の末脚。マイルの上位実績は薄い"
+      },
+      {
+       "step": "pace",
+       "label": "速めの流れは末脚向き"
+      }
+     ]
+    },
+    {
+     "horseNumber": 9,
+     "abilityScore": 7.0,
+     "abilityRank": 10,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.009,
+     "mark": "押",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "春はチューリップ賞2着とマイルの実績がある"
+      },
+      {
+       "step": "fine",
+       "label": "97日明けで近2走は大敗"
+      }
+     ]
+    },
+    {
+     "horseNumber": 10,
+     "abilityScore": 3.0,
+     "abilityRank": 14,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0018,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "近走はダート中心で芝の近況が弱い"
+      }
+     ]
+    },
+    {
+     "horseNumber": 11,
+     "abilityScore": 8.0,
+     "abilityRank": 9,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 9.0,
+     "probability": 0.0201,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "府中牝馬S2着の末脚がある"
+      },
+      {
+       "step": "pace",
+       "label": "追込一手で、流れが崩れた時に浮上する警戒枠"
+      }
+     ]
+    },
+    {
+     "horseNumber": 12,
+     "abilityScore": 15.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 16.0,
+     "probability": 0.3302,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "中山マイルは昨年末の勝ちと東風S2着で2戦2連対。標準差-2.6・-2.2と時計も速い"
+      },
+      {
+       "step": "pace",
+       "label": "好位〜中団が取れ、速めの流れに合う"
+      },
+      {
+       "step": "jockey",
+       "label": "ルメール騎乗"
+      }
+     ]
+    },
+    {
+     "horseNumber": 13,
+     "abilityScore": 6.0,
+     "abilityRank": 11,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.006,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "京成杯AHで中山マイル3着はある"
+      },
+      {
+       "step": "fine",
+       "label": "7歳で56.5の最重、105日明けは割り引く"
+      }
+     ]
+    },
+    {
+     "horseNumber": 14,
+     "abilityScore": 12.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 12.0,
+     "probability": 0.0667,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "紫苑S勝ち・クイーンC4着。秋華賞8着でも標準差-3.7と時計は速い"
+      },
+      {
+       "step": "bias",
+       "label": "中山での勝ち鞍がある"
+      }
+     ]
+    },
+    {
+     "horseNumber": 15,
+     "abilityScore": 4.0,
+     "abilityRank": 13,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0027,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "pace",
+       "label": "先行勢と競り合って消耗する形"
+      },
+      {
+       "step": "ability",
+       "label": "3勝クラス連勝からの格上げ戦"
+      }
+     ]
+    },
+    {
+     "horseNumber": 16,
+     "abilityScore": 11.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 11.0,
+     "probability": 0.0447,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "阪神牝馬S3着などマイルの先行実績がある"
+      },
+      {
+       "step": "pace",
+       "label": "ハナ候補だが2・15と競る分だけ割り引く"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "3連複流し",
+    "axis": [
+     12
+    ],
+    "partners": [
+     2,
+     4,
+     1,
+     14,
+     16,
+     8
+    ],
+    "combos": [
+     [
+      12,
+      2,
+      4
+     ],
+     [
+      12,
+      2,
+      1
+     ],
+     [
+      12,
+      2,
+      14
+     ],
+     [
+      12,
+      2,
+      16
+     ],
+     [
+      12,
+      2,
+      8
+     ],
+     [
+      12,
+      4,
+      1
+     ],
+     [
+      12,
+      4,
+      14
+     ],
+     [
+      12,
+      4,
+      16
+     ],
+     [
+      12,
+      4,
+      8
+     ],
+     [
+      12,
+      1,
+      14
+     ],
+     [
+      12,
+      1,
+      16
+     ],
+     [
+      12,
+      1,
+      8
+     ],
+     [
+      12,
+      14,
+      16
+     ],
+     [
+      12,
+      14,
+      8
+     ],
+     [
+      12,
+      16,
+      8
+     ]
+    ],
+    "note": "軸の中山マイル実績が堅く相手が混戦のため軸から6頭流し"
+   },
+   "researchedAt": "2026-12-19T09:20:37+09:00"
+  },
+  "nar-2026-12-19-高知-12": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "平均",
+    "leadCount": 2,
+    "leadHorses": [
+     12,
+     6
+    ],
+    "favoredPositions": "先行〜好位",
+    "note": "通過順位の材料が大半の馬で欠けており、着順と上がりの形からの推定。前走は前で粘って2着（上がり43.0）の12番と、ファイナルで前に行く6番をハナ候補とした。高知ダートは履歴で前残りが圧倒的（前残り率0.87）"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "outer",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。当日の同コース結果はまだ無いため履歴で判定",
+    "frameNote": "高知ダートの履歴では外枠の勝率比が内をやや上回る（1.054対0.982）",
+    "note": "前残り率0.87・前での勝率0.54と、位置取りがそのまま着順に直結する場"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 4.0,
+     "abilityRank": 9,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0135,
+     "mark": "押",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "4・5着止まりで上がりも平凡"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 7.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.045,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "ファイナルで3着（0.8差）と当舞台の実績がある"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 2.0,
+     "abilityRank": 11,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0061,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "不良での3着が一度あるだけで他は大敗"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 8.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.0671,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "1400で0.3差2着があり、上がりも当場では速い部類"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 10.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 9.0,
+     "probability": 0.1001,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "近走は2・3・4着と着差も小さく安定している"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 12.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 12.0,
+     "probability": 0.3324,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "能力1位。ファイナルで0.6差2着・0.3差4着と当舞台の近走が最上位"
+      },
+      {
+       "step": "pace",
+       "label": "前で運べる形が高知の馬場に合う"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 1.0,
+     "abilityRank": 12,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0041,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "近走すべて着差2.8以上で上がりも遅く、能力が足りないため消し"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 6.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.0302,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "ファイナル3着と0.8差5着があり、本線の外で警戒"
+      }
+     ]
+    },
+    {
+     "horseNumber": 9,
+     "abilityScore": 5.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.0202,
+     "mark": "押",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "4・5着が続くが着差は大きくない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 10,
+     "abilityScore": 11.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 10.0,
+     "probability": 0.1494,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "近2走が2着（0.6差）・3着（0.8差）と上昇している"
+      },
+      {
+       "step": "jockey",
+       "label": "その2走と同じ加藤翔が継続騎乗"
+      }
+     ]
+    },
+    {
+     "horseNumber": 11,
+     "abilityScore": 3.0,
+     "abilityRank": 10,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0091,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "3着はあるが着差3.7と離されている"
+      }
+     ]
+    },
+    {
+     "horseNumber": 12,
+     "abilityScore": 9.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 11.0,
+     "probability": 0.2228,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "同格C3-18の1400で0.4差2着"
+      },
+      {
+       "step": "pace",
+       "label": "前で粘る形。外枠も高知では割り引かない"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "3連複ボックス",
+    "axis": [],
+    "partners": [
+     6,
+     12,
+     10,
+     5,
+     4
+    ],
+    "combos": [
+     [
+      6,
+      12,
+      10
+     ],
+     [
+      6,
+      12,
+      5
+     ],
+     [
+      6,
+      12,
+      4
+     ],
+     [
+      6,
+      10,
+      5
+     ],
+     [
+      6,
+      10,
+      4
+     ],
+     [
+      6,
+      5,
+      4
+     ],
+     [
+      12,
+      10,
+      5
+     ],
+     [
+      12,
+      10,
+      4
+     ],
+     [
+      12,
+      5,
+      4
+     ],
+     [
+      10,
+      5,
+      4
+     ]
+    ],
+    "note": "上位が接近した混戦のため上位5頭のボックス"
+   },
+   "researchedAt": "2026-12-19T09:20:37+09:00"
   }
  }
 }
