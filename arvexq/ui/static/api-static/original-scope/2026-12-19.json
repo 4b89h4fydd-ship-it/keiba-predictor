@@ -136,11 +136,39 @@
   },
   "jra-2026-12-19-中山-11": {
    "categories": [
-    "graded"
+    "graded",
+    "seisen"
    ],
    "grade": "G3",
    "circuit": "jra",
-   "inScope": true
+   "inScope": true,
+   "seisen": {
+    "category": "混戦",
+    "reason": "◎2番の勝率22%（未校正）の混戦レース。",
+    "plan": [
+     {
+      "kind": "馬連",
+      "combos": [
+       [
+        2,
+        12
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        2,
+        14
+       ]
+      ]
+     }
+    ]
+   }
   },
   "jra-2026-12-19-中山-12": {
    "categories": [],
