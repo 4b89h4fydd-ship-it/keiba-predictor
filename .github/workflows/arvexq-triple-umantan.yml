@@ -96,3 +96,30 @@ jobs:
               print("::error::TRIPLE_MISSING " + date + ": " + target[0] + " has 3+ published races but " + path + " was not produced")
               sys.exit(1)
           PY
+      - name: Verify the day's WIN5 file exists
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+        run: |
+          DATE="${INPUT_DATE:-$(TZ=Asia/Tokyo date +%F)}"
+          python3 - "$DATE" <<'PY'
+          import importlib.util, os, sys
+          date = sys.argv[1]
+          spec = importlib.util.spec_from_file_location("arvexq_auto_win5", "scripts/arvexq_auto_win5.py")
+          mod = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(mod)
+          try:
+              page_date, races = mod.parse(mod.fetch())
+          except Exception as e:
+              print("WIN5_CHECK " + date + ": page fetch failed (" + str(e) + ") - not failing the run")
+              sys.exit(0)
+          path = os.path.join("arvexq/ui/static/api-static/win5", date + ".json")
+          present = os.path.exists(path)
+          print("WIN5_CHECK " + date + ": page=" + str(page_date) + " races=" + str(len(races)) + " file=" + ("present" if present else "absent"))
+          if page_date == date and len(races) == 5 and not present:
+              ids = [f"jra-{date}-{v}-{n:02d}" for v, n in races]
+              packs = [os.path.exists(os.path.join("arvexq/ui/static/api-static/race", i + ".json")) for i in ids]
+              if all(packs):
+                  print("::error::WIN5_MISSING " + date + ": netkeiba lists 5 WIN5 races and all packs are published but " + path + " was not produced")
+                  sys.exit(1)
+              print("WIN5_CHECK " + date + ": packs not all published yet - a later slot can still build it")
+          PY
