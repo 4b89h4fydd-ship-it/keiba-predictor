@@ -1,0 +1,3252 @@
+{
+ "date": "2026-12-20",
+ "version": "original-researched-v1",
+ "generatedAt": "2026-12-20T08:49:17+09:00",
+ "races": {
+  "jra-2026-12-20-中京-05": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "スロー",
+    "leadCount": 0,
+    "leadHorses": [],
+    "favoredPositions": "好位〜中団",
+    "note": "全頭デビュー馬で近走・通過順位の材料が無く、ハナ候補を特定できる材料が無いためleadHorsesは空・leadCountは0とした。ペースはスロー想定が自然で、有利な位置は好位〜中団とした。"
+   },
+   "bias": {
+    "frontBack": "neutral",
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。中京芝の履歴は前残り率0.474・前勝率0.128、差し率0.201と前が圧倒的に有利とは言えず、距離帯でも前残り率0.422・差し率0.20と差しも届く。",
+    "frameNote": "履歴の内外比は内0.937・中1.046・外1.026で中寄りがやや良いが、極端な有利不利は付けなかった。",
+    "note": "当日同コースの結果が0レースのため、場の履歴傾向（history）で判定した。"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 5.0,
+     "abilityRank": 13,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.0027,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "酒井は通算122戦3勝で勝率2.5%、直近31戦1勝、中京は11戦0勝"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績が低位で能力13位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 12.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 11.0,
+     "probability": 0.0299,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "小沢は通算169戦9勝で勝率5.3%、直近45戦3勝6.7%。中京の騎乗記録が材料に無い"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。当該場の材料が無い分、最終順位は能力6位から1つ下げた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 17.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 17.0,
+     "probability": 0.33,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "河原田は通算165戦18勝で勝率10.9%とこのメンバー最高"
+      },
+      {
+       "step": "fine",
+       "label": "斤量52kgは牡馬56kgより4kg軽く、このレースで最も軽い部類。新馬戦では大きな利"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績と斤量の両面で能力1位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 6.0,
+     "abilityRank": 12,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.006,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "泉谷は騎手成績の材料が無く、通算・直近・中京成績のいずれも不明"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。測れない騎手で能力は仮置き。実力不明の分だけ注として警戒する"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 1.0,
+     "abilityRank": 17,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0005,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "遠藤は通算107戦0勝、直近36戦0勝と材料期間で勝ち星が無い"
+      },
+      {
+       "step": "fine",
+       "label": "斤量52kgと最軽量だが、騎手成績に根拠が無く利を生かせる裏付けが無い"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績に根拠が無く最下位。消し"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 3.0,
+     "abilityRank": 15,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0018,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "石神道は通算139戦3勝で勝率2.2%、直近33戦1勝"
+      },
+      {
+       "step": "fine",
+       "label": "斤量53kgと軽い分で最終順位を能力15位から1つ上げた"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績は低位だが斤量の利はある"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 11.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 12.0,
+     "probability": 0.0447,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "吉田隼は通算127戦7勝で勝率5.5%、直近31戦1勝"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績が中上位で能力7位から最終順位を上げた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 8.0,
+     "abilityRank": 10,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.009,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "小崎は通算146戦5勝で勝率3.4%、直近35戦0勝と勝ち星が無い"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。直近の不振で能力10位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 9,
+     "abilityScore": 2.0,
+     "abilityRank": 16,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0008,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "川端は通算13戦0勝、直近1戦0勝、中京は11戦0勝と騎乗経験自体が極端に少ない"
+      },
+      {
+       "step": "fine",
+       "label": "斤量53kgは軽いが、騎手の経験不足を埋める材料が無い"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。大きく落とした。消し"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 10,
+     "abilityScore": 7.0,
+     "abilityRank": 11,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.0041,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "国分恭は通算91戦3勝で勝率3.3%、直近21戦0勝、中京は18戦0勝"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。当該場で勝てていない分、能力11位から最終順位を下げた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 11,
+     "abilityScore": 4.0,
+     "abilityRank": 14,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0012,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "柴田大は通算124戦3勝で勝率2.4%、直近28戦1勝"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績が低位で能力14位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 12,
+     "abilityScore": 13.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 13.0,
+     "probability": 0.0666,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "菱田は通算135戦8勝で勝率5.9%、中京は32戦2勝で勝率6.3%と当該場の実績がある"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。当該場成績を買って能力5位"
+      },
+      {
+       "step": "fine",
+       "label": "直近は32戦0勝と勝ち星が無い分、上位4頭からは離した"
+      }
+     ]
+    },
+    {
+     "horseNumber": 13,
+     "abilityScore": 15.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 16.0,
+     "probability": 0.2212,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "今村は通算124戦9勝で勝率7.3%、直近は27戦4勝で勝率14.8%と勢いがメンバー随一"
+      },
+      {
+       "step": "fine",
+       "label": "斤量53kgと軽く、直近の勢いと合わせて最終順位を能力3位から上げた"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手の直近成績を買って上位に置いた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 14,
+     "abilityScore": 10.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 10.0,
+     "probability": 0.0201,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "高杉は通算61戦3勝で勝率4.9%、直近22戦2勝9.1%と上向き"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎乗数は少ないが直近の勝率を買って残した"
+      }
+     ]
+    },
+    {
+     "horseNumber": 15,
+     "abilityScore": 9.0,
+     "abilityRank": 9,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 9.0,
+     "probability": 0.0135,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "富田は通算151戦7勝で勝率4.6%、中京は30戦1勝、直近39戦1勝"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績が中位で能力9位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 16,
+     "abilityScore": 16.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 15.0,
+     "probability": 0.1483,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "田口は通算232戦18勝で勝率7.8%、中京は50戦2勝。騎乗数が多く安定している"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手の通算成績から能力2位"
+      },
+      {
+       "step": "bias",
+       "label": "8枠の大外で、中京芝は中寄りがやや良い履歴（中比1.046）のため最終順位は1つ下げた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 17,
+     "abilityScore": 14.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 14.0,
+     "probability": 0.0994,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "鮫島駿は通算206戦12勝で勝率5.8%、直近52戦4勝7.7%と堅実"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績の上位として能力4位"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "見送り",
+    "axis": [],
+    "partners": [],
+    "combos": [],
+    "note": "17頭の全頭デビューで近走・脚質の材料が一切無く、順位は騎手成績と斤量だけの仮置き。当該場の騎手成績も薄く、根拠が薄すぎるため買い目は見送り"
+   },
+   "researchedAt": "2026-12-20T08:49:17+09:00"
+  },
+  "jra-2026-12-20-中山-05": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "スロー",
+    "leadCount": 0,
+    "leadHorses": [],
+    "favoredPositions": "好位〜中団",
+    "note": "全頭デビュー馬で近走・通過順位の材料が無く、ハナ候補を特定できる材料が無いためleadHorsesは空・leadCountは0とした。新馬戦は出遅れ・行き脚のばらつきが大きく、ペースはスロー想定が自然。"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "inner",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。中山芝の履歴は前残り率0.626・前勝率0.233、差し率0.119と前が残りやすい。距離帯でも前残り率0.64と同傾向。",
+    "frameNote": "履歴の内外比は内1.055・中0.967・外0.978で内がやや有利。内枠を引いた馬を大きくは割り引かない。",
+    "note": "当日同コースの結果が0レースのため、場の履歴傾向（history）で判定した。"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 2.0,
+     "abilityRank": 15,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0018,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "丸田は通算90戦1勝で勝率1.1%、中山は26戦0勝"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。1枠自体は悪くないが騎手成績が最下位級で能力15位"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 16.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 16.0,
+     "probability": 0.3302,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "荻野極は通算115戦14勝で勝率12.2%、直近も47戦6勝12.8%、中山は5戦1勝とこのメンバー最上位の騎手成績"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績を根拠に能力1位に置いた"
+      },
+      {
+       "step": "bias",
+       "label": "1枠で内がやや有利な履歴傾向（内比1.055）と合い、ロスなく運べる枠"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 10.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 9.0,
+     "probability": 0.0201,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "菊沢は通算271戦15勝で勝率5.5%、中山は66戦2勝で勝率3.0%と当該場は今一つ"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。牝馬55kg。騎手の騎乗数は多いが中山の勝率の分だけ順位を抑えた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 4.0,
+     "abilityRank": 13,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0027,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "黛は通算68戦1勝で勝率1.5%、直近12戦0勝、中山は8戦0勝"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績が低位で能力13位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 12.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 13.0,
+     "probability": 0.0995,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "丹内は通算281戦16勝で勝率5.7%、中山は58戦7勝で勝率12.1%と中山の実績がある"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。牝馬で斤量55kg、騎手の中山成績を買って上位に残した"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 14.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 14.0,
+     "probability": 0.1484,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "大野は通算166戦15勝で勝率9.0%、中山は39戦6勝で勝率15.4%と当該場で結果を出している"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績の上位3番手として能力3位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 7.0,
+     "abilityRank": 10,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.006,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "菅原明は通算92戦3勝で勝率3.3%、直近49戦2勝。中山の騎乗記録が材料に無い"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。当該場の材料が無く、通算勝率も低めで能力10位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 9.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 11.0,
+     "probability": 0.0447,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "長浜は通算167戦8勝で勝率4.8%だが直近は42戦4勝9.5%と上向き、中山は31戦2勝"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。斤量54kgはこのレース最軽量で、デビュー戦では無視できない利"
+      },
+      {
+       "step": "fine",
+       "label": "直近の勝率が通算を上回る上向き加減を買って最終順位を上げた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 9,
+     "abilityScore": 13.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 12.0,
+     "probability": 0.0667,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "佐々木は通算206戦14勝で勝率6.8%、直近は57戦6勝10.5%と勢いがある"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。直近の勢いで能力4位に置いた"
+      },
+      {
+       "step": "fine",
+       "label": "中山は34戦0勝と当該場で勝ち切れていない分、最終順位は1つ下げた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 10,
+     "abilityScore": 11.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 10.0,
+     "probability": 0.03,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "岩田康は通算153戦8勝で勝率5.2%、中山は32戦4勝で勝率12.5%と当該場は悪くない"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手の中山成績から能力6位"
+      },
+      {
+       "step": "fine",
+       "label": "直近は41戦1勝2.4%と勢いに欠け、最終順位は1つ下げた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 11,
+     "abilityScore": 3.0,
+     "abilityRank": 14,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0012,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "木幡巧は通算176戦2勝で勝率1.1%、直近49戦0勝と勝ち星から遠ざかっている"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手の直近成績が悪いため大きく落とした"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 12,
+     "abilityScore": 5.0,
+     "abilityRank": 12,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.0041,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "プーシャンは騎手成績の材料が無く、通算・直近・中山成績のいずれも不明"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。測れない騎手で能力は仮置き。実力不明の分だけ注として警戒する"
+      }
+     ]
+    },
+    {
+     "horseNumber": 13,
+     "abilityScore": 8.0,
+     "abilityRank": 9,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.0135,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "石橋脩は通算158戦6勝で勝率3.8%、直近33戦1勝、中山は36戦2勝"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績が中位のため能力も中位に置いた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 14,
+     "abilityScore": 15.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 15.0,
+     "probability": 0.2214,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "三浦は通算172戦20勝で勝率11.6%、中山は41戦8勝で勝率19.5%と当該場の成績が際立つ"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手の通算・中山成績から能力2位"
+      },
+      {
+       "step": "fine",
+       "label": "直近は29戦1勝3.4%と勢いは一息で、荻野極との差はそこに置いた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 15,
+     "abilityScore": 6.0,
+     "abilityRank": 11,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.009,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "武藤は通算126戦4勝で勝率3.2%、直近22戦1勝、中山は28戦1勝"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績が下位寄りで能力11位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 16,
+     "abilityScore": 1.0,
+     "abilityRank": 16,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0008,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "野中は通算91戦1勝で勝率1.1%、直近23戦0勝、中山は16戦0勝"
+      },
+      {
+       "step": "bias",
+       "label": "8枠の大外で、内がやや有利な履歴傾向とも合わない"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績・枠の両面で根拠が無く最下位。消し"
+      }
+     ],
+     "dismissed": true
+    }
+   ],
+   "ticketPlan": {
+    "type": "3連複流し",
+    "axis": [
+     2
+    ],
+    "partners": [
+     14,
+     6,
+     5,
+     9,
+     8,
+     10
+    ],
+    "combos": [
+     [
+      2,
+      14,
+      6
+     ],
+     [
+      2,
+      14,
+      5
+     ],
+     [
+      2,
+      14,
+      9
+     ],
+     [
+      2,
+      14,
+      8
+     ],
+     [
+      2,
+      14,
+      10
+     ],
+     [
+      2,
+      6,
+      5
+     ],
+     [
+      2,
+      6,
+      9
+     ],
+     [
+      2,
+      6,
+      8
+     ],
+     [
+      2,
+      6,
+      10
+     ],
+     [
+      2,
+      5,
+      9
+     ],
+     [
+      2,
+      5,
+      8
+     ],
+     [
+      2,
+      5,
+      10
+     ],
+     [
+      2,
+      9,
+      8
+     ],
+     [
+      2,
+      9,
+      10
+     ],
+     [
+      2,
+      8,
+      10
+     ]
+    ],
+    "note": "騎手成績で2番が頭一つ抜ける形のため軸に置き、騎手成績上位の相手6頭へ流した"
+   },
+   "researchedAt": "2026-12-20T08:49:17+09:00"
+  },
+  "jra-2026-12-20-中山-06": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "スロー",
+    "leadCount": 0,
+    "leadHorses": [],
+    "favoredPositions": "好位〜前",
+    "note": "全頭デビュー馬で近走・通過順位の材料が無く、ハナ候補を特定できる材料が無いためleadHorsesは空・leadCountは0とした。ペースはスロー想定が自然だが、中山ダートの履歴は前が残りやすいため有利な位置は好位〜前とした。"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "outer",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。中山ダートの履歴は前残り率0.702・前勝率0.300、差し率0.057と前が止まりにくい。距離帯でも前残り率0.677と同傾向。",
+    "frameNote": "履歴の内外比は内0.972・中0.967・外1.044で外がやや有利。最内枠は割り引いて見た。",
+    "note": "当日同コースの結果が0レースのため、場の履歴傾向（history）で判定した。"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 4.0,
+     "abilityRank": 12,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0027,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "プーシャンは騎手成績の材料が無く詳細不明"
+      },
+      {
+       "step": "bias",
+       "label": "1枠の最内は、外がやや有利な履歴傾向の中山ダートでは割り引き材料"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手が測れず枠も合わないため最終順位を下げた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 14.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 14.0,
+     "probability": 0.2215,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "横山和は通算176戦25勝で勝率14.2%とこのメンバー最高、直近も42戦4勝9.5%"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手の通算勝率を根拠に能力2位"
+      },
+      {
+       "step": "fine",
+       "label": "中山は17戦0勝と当該場で勝てていない分、荻野極の後ろに置いた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 7.0,
+     "abilityRank": 9,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.009,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "菅原明は通算92戦3勝で勝率3.3%、直近49戦2勝。中山の騎乗記録が材料に無い"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。当該場の材料が無く能力9位から最終順位は下げた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 9.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.0201,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "菊沢は通算271戦15勝で勝率5.5%、中山は66戦2勝で勝率3.0%"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎乗経験は豊富だが中山ダートでの勝率が低く能力7位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 15.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 15.0,
+     "probability": 0.3305,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "荻野極は通算勝率12.2%・直近12.8%、中山は5戦1勝。序盤位置の中央値0.286と前に付けられる騎手"
+      },
+      {
+       "step": "pace",
+       "label": "中山ダートは前が圧倒的に有利な履歴で、序盤に前へ行ける騎手の利が大きい"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績と位置取りの両面で能力1位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 5.0,
+     "abilityRank": 11,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.0061,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "マーカンドは騎手成績の材料が無く、通算・直近・中山成績のいずれも不明"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。測れない騎手で能力は仮置き。実力不明の分だけ注として警戒する"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 10.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 9.0,
+     "probability": 0.03,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "嶋田は通算89戦5勝で勝率5.6%、直近21戦2勝9.5%、中山は24戦2勝"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。直近の上向きと中山実績で能力6位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 3.0,
+     "abilityRank": 13,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0041,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "松岡は通算85戦1勝で勝率1.2%、直近23戦0勝、中山は17戦1勝"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績が低位で能力13位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 9,
+     "abilityScore": 11.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 10.0,
+     "probability": 0.0447,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "丹内は通算281戦16勝で勝率5.7%、中山は58戦7勝で勝率12.1%と中山の勝ち数が多い"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手の中山実績から能力5位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 10,
+     "abilityScore": 13.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 13.0,
+     "probability": 0.1485,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "吉田豊は通算74戦6勝で勝率8.1%、直近は17戦3勝で勝率17.6%とメンバー随一の勢い"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。直近の勢いを買って能力3位"
+      },
+      {
+       "step": "bias",
+       "label": "6枠は外寄りで、外がやや有利な履歴傾向（外比1.044）と合う"
+      }
+     ]
+    },
+    {
+     "horseNumber": 11,
+     "abilityScore": 12.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 12.0,
+     "probability": 0.0995,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "杉原は通算128戦8勝で勝率6.3%、直近27戦2勝、中山は33戦3勝で勝率9.1%"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績が中上位で能力4位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 12,
+     "abilityScore": 2.0,
+     "abilityRank": 14,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0018,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "内田博は通算107戦0勝、直近29戦0勝、中山も32戦0勝と材料期間で勝ち星が無い"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績に根拠が無く大きく落とした。消し"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 13,
+     "abilityScore": 8.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 11.0,
+     "probability": 0.0667,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "原田和は通算76戦2勝で勝率2.6%だが、中山は14戦2勝で勝率14.3%と当該場に偏って勝っている"
+      },
+      {
+       "step": "bias",
+       "label": "7枠の外寄りで、外がやや有利な履歴傾向と前有利のダート短距離で外から被せに行く形も考えられる"
+      },
+      {
+       "step": "fine",
+       "label": "当該場成績と枠の分で最終順位を能力8位から上げた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 14,
+     "abilityScore": 1.0,
+     "abilityRank": 15,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0012,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "木幡育は通算31戦0勝、直近6戦0勝、中山は5戦0勝と勝ち星が無い"
+      },
+      {
+       "step": "bias",
+       "label": "8枠の大外でスタートで後手を踏めば前有利のダート短距離では致命的になる"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。騎手成績に根拠が無く最下位。消し"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 15,
+     "abilityScore": 6.0,
+     "abilityRank": 10,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.0135,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "武藤は通算126戦4勝で勝率3.2%、直近22戦1勝、中山は28戦1勝"
+      },
+      {
+       "step": "bias",
+       "label": "8枠の大外は外有利の履歴とは合うが、騎手成績の弱さを埋めるほどではない"
+      },
+      {
+       "step": "ability",
+       "label": "デビュー馬で近走材料なし。能力10位から枠の分だけ最終順位を1つ上げた"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "3連複流し",
+    "axis": [
+     5
+    ],
+    "partners": [
+     2,
+     10,
+     11,
+     13,
+     9,
+     7
+    ],
+    "combos": [
+     [
+      5,
+      2,
+      10
+     ],
+     [
+      5,
+      2,
+      11
+     ],
+     [
+      5,
+      2,
+      13
+     ],
+     [
+      5,
+      2,
+      9
+     ],
+     [
+      5,
+      2,
+      7
+     ],
+     [
+      5,
+      10,
+      11
+     ],
+     [
+      5,
+      10,
+      13
+     ],
+     [
+      5,
+      10,
+      9
+     ],
+     [
+      5,
+      10,
+      7
+     ],
+     [
+      5,
+      11,
+      13
+     ],
+     [
+      5,
+      11,
+      9
+     ],
+     [
+      5,
+      11,
+      7
+     ],
+     [
+      5,
+      13,
+      9
+     ],
+     [
+      5,
+      13,
+      7
+     ],
+     [
+      5,
+      9,
+      7
+     ]
+    ],
+    "note": "前有利のダート短距離で前に行ける荻野極の5番を軸に、騎手成績上位の相手6頭へ流した"
+   },
+   "researchedAt": "2026-12-20T08:49:17+09:00"
+  },
+  "jra-2026-12-20-阪神-05": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "スロー",
+    "leadCount": 0,
+    "leadHorses": [],
+    "favoredPositions": "好位〜中団",
+    "note": "全頭デビュー馬で近走・通過順の材料が無いためハナ候補は特定できず、leadHorsesは空・leadCountは0とした。ペースは読み切れないためスロー寄りに置いた"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場は良・天候は雨。当日同コース結果が0のため履歴で判定。阪神芝は前残り率0.49・距離帯0.429、差し率も距離帯0.258ある",
+    "frameNote": "履歴の内外比は内0.974・中1.119・外0.908で中寄りがやや良く、極端な内外の有利不利は付けなかった",
+    "note": "当日同コースの結果が0レースのため、場の履歴傾向（history）で判定した。全頭デビュー馬で近走材料は無い"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 9.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 9.0,
+     "probability": 0.0669,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。北村友は通算勝率10.2%・阪神38戦5勝で、1枠からロスなく運べる組み合わせ"
+      },
+      {
+       "step": "fine",
+       "label": "直近勝率4.9%と直近はやや低調なため△まで"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 2.0,
+     "abilityRank": 12,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0041,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。横山琉は通算勝率3.5%と低く、阪神も3戦未勝利と当該場の実績が無い"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 8.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.0449,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。横山典は通算勝率11.8%と経験・成績は上位だが、直近勝率3.9%と直近は低調なため☆まで"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 4.0,
+     "abilityRank": 10,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0091,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。田山は通算勝率6.5%・阪神66戦4勝と平凡だが、55kgと1kg軽い分はある"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 7.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.0301,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。津村は通算勝率8.1%・直近7.8%で中位だが、阪神の騎乗実績が材料に無く未知数なため警戒の注"
+      },
+      {
+       "step": "fine",
+       "label": "牝馬で55kgと1kg軽い"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 5.0,
+     "abilityRank": 9,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.0135,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。吉村は通算勝率6.0%・阪神61戦4勝と当該場の勝率が低め"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 3.0,
+     "abilityRank": 11,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0061,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。幸英明は騎手成績の材料がドシエに無く判断材料が無く、牝馬55kgのみで下位に置いた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 11.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 11.0,
+     "probability": 0.149,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。戸崎圭は直近勝率11.9%と好調で、阪神は6戦2勝とサンプルは小さいが勝ち切っている"
+      }
+     ]
+    },
+    {
+     "horseNumber": 9,
+     "abilityScore": 6.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.0202,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。ルメールは騎手成績の材料がドシエに無く、通算・直近・当該場のいずれも判断できないため中位に置いた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 10,
+     "abilityScore": 13.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 13.0,
+     "probability": 0.3315,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。岩田望は阪神61戦15勝（勝率24.6%）と当該場の勝率が全騎手中最上位で、通算も17.3%"
+      },
+      {
+       "step": "bias",
+       "label": "7枠でも履歴では中寄りが良く外の不利は小さい"
+      }
+     ]
+    },
+    {
+     "horseNumber": 11,
+     "abilityScore": 1.0,
+     "abilityRank": 13,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0027,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。藤懸は通算勝率2.7%・直近25戦未勝利と騎手成績が最下位級で大きく割り引いた"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 12,
+     "abilityScore": 12.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 12.0,
+     "probability": 0.2222,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。松山は通算勝率17.6%で最上位級、阪神も62戦14勝と当該場で結果を出している"
+      },
+      {
+       "step": "fine",
+       "label": "牝馬で55kgと牡馬より1kg軽い"
+      }
+     ]
+    },
+    {
+     "horseNumber": 13,
+     "abilityScore": 10.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 10.0,
+     "probability": 0.0998,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。西村淳は直近勝率15.4%と全騎手中最も直近が良く、通算も10.9%"
+      },
+      {
+       "step": "fine",
+       "label": "牝馬で55kgと1kg軽いが8枠の大外は割り引いた"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "3連複流し",
+    "axis": [
+     10
+    ],
+    "partners": [
+     12,
+     8,
+     13,
+     1,
+     3,
+     5
+    ],
+    "combos": [
+     [
+      10,
+      12,
+      8
+     ],
+     [
+      10,
+      12,
+      13
+     ],
+     [
+      10,
+      12,
+      1
+     ],
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      10,
+      12,
+      5
+     ],
+     [
+      10,
+      8,
+      13
+     ],
+     [
+      10,
+      8,
+      1
+     ],
+     [
+      10,
+      8,
+      3
+     ],
+     [
+      10,
+      8,
+      5
+     ],
+     [
+      10,
+      13,
+      1
+     ],
+     [
+      10,
+      13,
+      3
+     ],
+     [
+      10,
+      13,
+      5
+     ],
+     [
+      10,
+      1,
+      3
+     ],
+     [
+      10,
+      1,
+      5
+     ],
+     [
+      10,
+      3,
+      5
+     ]
+    ],
+    "note": "全頭デビューで材料は騎手成績のみ。阪神勝率最上位の岩田望の10を軸に、騎手成績上位へ流す"
+   },
+   "researchedAt": "2026-12-20T08:49:17+09:00"
+  },
+  "jra-2026-12-20-阪神-06": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "スロー",
+    "leadCount": 0,
+    "leadHorses": [],
+    "favoredPositions": "好位〜前",
+    "note": "全頭デビュー馬で近走・通過順の材料が無いためハナ候補は特定できず、leadHorsesは空・leadCountは0とした。1200mの距離帯では履歴で前残り率0.471・前勝率0.230と前が残るため、有利な位置は好位〜前とした"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場は良・天候は雨。当日同コース結果が0のため履歴で判定。阪神芝は前残り率0.49、1200mの距離帯では前残り率0.471・前勝率0.230と前が残りやすい",
+    "frameNote": "履歴の内外比は内0.974・中1.119・外0.908で中寄りがやや良く、極端な内外の有利不利は付けなかった",
+    "note": "当日同コースの結果が0レースのため、場の履歴傾向（history）で判定した。全頭デビュー馬で近走材料は無い"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 10.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 10.0,
+     "probability": 0.0668,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。北村友は通算勝率10.2%・阪神38戦5勝で、1枠から内をロスなく運べる"
+      },
+      {
+       "step": "fine",
+       "label": "直近勝率4.9%と直近はやや低調なため△まで"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 14.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 14.0,
+     "probability": 0.3309,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。松山は通算勝率17.6%で全騎手中最上位、阪神も62戦14勝と当該場で結果を出している"
+      },
+      {
+       "step": "bias",
+       "label": "2枠の内寄りで、1200mの前残り傾向とも合いやすい"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 1.0,
+     "abilityRank": 14,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0018,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。高倉は通算51戦未勝利・阪神14戦未勝利と騎手成績の材料が最も弱く大きく割り引いた"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 11.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 11.0,
+     "probability": 0.0997,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。西村淳は直近勝率15.4%と全騎手中最も直近が良く、序盤位置の中央値0.357と前へ行く傾向も1200m向き"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 3.0,
+     "abilityRank": 12,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0041,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。国分優は通算勝率2.0%・直近11戦未勝利と騎手成績が弱い"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 6.0,
+     "abilityRank": 9,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.0135,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。幸は通算勝率7.2%・阪神60戦4勝と平凡で、序盤位置の中央値0.573と後ろからの傾向は1200mでは不利"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 8.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.03,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。永島は直近勝率10.3%と悪くなく、54kgと牡馬ながら2kg軽い斤量が短距離では警戒材料になるため注"
+      },
+      {
+       "step": "fine",
+       "label": "阪神は23戦未勝利と当該場の実績が無い点は割り引く"
+      }
+     ]
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 12.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 12.0,
+     "probability": 0.1487,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。武豊は通算勝率14.4%・直近11.5%と安定し、短距離でも位置を取りにいける序盤傾向がある"
+      }
+     ]
+    },
+    {
+     "horseNumber": 9,
+     "abilityScore": 4.0,
+     "abilityRank": 11,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0061,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。古川吉は通算勝率5.2%と低く、序盤位置の中央値0.700と後方からの傾向が1200mでは大きく不利"
+      }
+     ]
+    },
+    {
+     "horseNumber": 10,
+     "abilityScore": 9.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 9.0,
+     "probability": 0.0448,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。浜中は通算勝率10.6%と中上位だが、直近勝率3.9%・阪神20戦1勝と直近と当該場が弱いため☆まで"
+      }
+     ]
+    },
+    {
+     "horseNumber": 11,
+     "abilityScore": 7.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.0201,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。松若は通算勝率7.5%・阪神63戦4勝で中位だが、直近勝率3.9%と直近が低調"
+      }
+     ]
+    },
+    {
+     "horseNumber": 12,
+     "abilityScore": 2.0,
+     "abilityRank": 13,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0027,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。藤懸は通算勝率2.7%・直近25戦未勝利で、序盤位置の中央値0.714と後方からでは1200mで届きにくい"
+      }
+     ]
+    },
+    {
+     "horseNumber": 13,
+     "abilityScore": 13.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 13.0,
+     "probability": 0.2218,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。岩田望は通算勝率17.3%・阪神61戦15勝（24.6%）と当該場の勝率が最上位"
+      },
+      {
+       "step": "fine",
+       "label": "8枠の大外は1200mでは割り引くため○まで"
+      }
+     ]
+    },
+    {
+     "horseNumber": 14,
+     "abilityScore": 5.0,
+     "abilityRank": 10,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.009,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "デビュー馬で近走材料なし。騎手成績と枠・斤量だけで判断した。田山は54kgと2kg軽いが、通算勝率6.5%・阪神66戦4勝と騎手成績が平凡で8枠の大外も割り引いた"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "3連複流し",
+    "axis": [
+     2
+    ],
+    "partners": [
+     13,
+     8,
+     4,
+     1,
+     10,
+     7
+    ],
+    "combos": [
+     [
+      2,
+      13,
+      8
+     ],
+     [
+      2,
+      13,
+      4
+     ],
+     [
+      2,
+      13,
+      1
+     ],
+     [
+      2,
+      13,
+      10
+     ],
+     [
+      2,
+      13,
+      7
+     ],
+     [
+      2,
+      8,
+      4
+     ],
+     [
+      2,
+      8,
+      1
+     ],
+     [
+      2,
+      8,
+      10
+     ],
+     [
+      2,
+      8,
+      7
+     ],
+     [
+      2,
+      4,
+      1
+     ],
+     [
+      2,
+      4,
+      10
+     ],
+     [
+      2,
+      4,
+      7
+     ],
+     [
+      2,
+      1,
+      10
+     ],
+     [
+      2,
+      1,
+      7
+     ],
+     [
+      2,
+      10,
+      7
+     ]
+    ],
+    "note": "全頭デビューで材料は騎手成績のみ。通算最上位で内枠の松山の2を軸に、騎手成績上位へ流す"
+   },
+   "researchedAt": "2026-12-20T08:49:17+09:00"
+  },
+  "jra-2026-12-20-阪神-11": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "ハイ",
+    "leadCount": 4,
+    "leadHorses": [
+     2,
+     3,
+     6,
+     11
+    ],
+    "favoredPositions": "好位〜中団",
+    "note": "ハナ候補は近走で先頭経験のある11（3走全て先頭）・2（京王杯2歳で2→1番手）・6（先頭2回）・3（未勝利で先頭）の4頭。競り合えばハイで、好位〜中団で脚を残せる馬が有利"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場は良・天候は雨。当日同コース結果が0のため履歴で判定。阪神芝は前残り率0.49・距離帯0.429と前が残りやすく、差し率も距離帯0.258ある",
+    "frameNote": "履歴の内外比は内0.974・中1.119・外0.908で中寄りがやや良く、極端な内外の有利不利は付けなかった",
+    "note": "todaySameCourseが0レースのため場の履歴傾向（history）で判定した"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 3.0,
+     "abilityRank": 16,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0008,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "百日草特別・紫菊賞の1勝クラスで4〜5着と勝ち切れておらず、2000m中心からマイル短縮も材料が薄い"
+      },
+      {
+       "step": "comment",
+       "label": "陣営コメントは『現状でどこまで』と慎重な内容"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 17.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 17.0,
+     "probability": 0.2212,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "能力2位。京王杯2歳GIIを2→1番手で勝ち、クローバーOP・新馬と3連勝で重賞実績は上位"
+      },
+      {
+       "step": "comment",
+       "label": "陣営は『前に馬を置かなくても息を入れて走れていた。距離延長は問題ないはず。調整過程も前走以上』とマイル延長と状態に前向き"
+      },
+      {
+       "step": "fine",
+       "label": "追加材料では京王杯の標準差-0.2秒、クローバーOPも-0.1秒と勝ち時計が速い"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 6.0,
+     "abilityRank": 13,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.0027,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "勝ち鞍は未勝利までで重賞実績が無く、格が足りない"
+      },
+      {
+       "step": "fine",
+       "label": "休養148日と間隔が大きく開き、陣営コメントの攻め気配はあるが印1段までの上げに留められない"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 14.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 14.0,
+     "probability": 0.0666,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "サウジアラビアRC GIIIで2着（11頭）と同距離の重賞で好走。新馬は重馬場を2番手から勝ち、馬場が渋っても対応できる"
+      },
+      {
+       "step": "jockey",
+       "label": "戸崎圭は直近勝率11.9%・阪神は6戦2勝と小サンプルながら当該場で勝っている"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 10.0,
+     "abilityRank": 9,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 10.0,
+     "probability": 0.0134,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "ベゴニア賞1勝で2着（13頭）、新馬は14頭を中団から上がり33.7秒で勝ち、マイル実績はある"
+      },
+      {
+       "step": "jockey",
+       "label": "乗り替わりの横山武は通算勝率13.6%・直近14.0%と好調で、警戒する1頭として注"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 7.0,
+     "abilityRank": 12,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.0041,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "もみじS OP勝ちはあるが京王杯2歳GIIでは3→2番手で8着、函館2歳SGIIIも12着と重賞では結果が出ていない"
+      },
+      {
+       "step": "pace",
+       "label": "ハナ候補の一角で、他の先行馬と競り合う形になると消耗が大きい"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 5.0,
+     "abilityRank": 14,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.0018,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "東スポ杯2歳GIIで2番手先行から9着（12頭）と重賞で通用しておらず、勝ち鞍は5頭立ての未勝利"
+      }
+     ]
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 9.0,
+     "abilityRank": 10,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 9.0,
+     "probability": 0.009,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "萩Sリステッドを勝ったが距離は1800m中心で、マイルへの短縮実績が無く時計も標準差+0.6秒と平凡"
+      },
+      {
+       "step": "jockey",
+       "label": "浜中は直近勝率3.9%と低調で上げ材料が薄い"
+      }
+     ]
+    },
+    {
+     "horseNumber": 9,
+     "abilityScore": 12.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 12.0,
+     "probability": 0.0299,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "秋明菊賞1勝を上がり32.8秒で勝ち、もみじS・ダリア賞のOPでも3着と崩れが少ない"
+      },
+      {
+       "step": "fine",
+       "label": "追加材料では近走の標準差が-0.2・-0.4・-0.9秒と時計が速い一方、重賞実績が無い分は上位より下"
+      }
+     ]
+    },
+    {
+     "horseNumber": 10,
+     "abilityScore": 13.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 13.0,
+     "probability": 0.0447,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "新潟2歳SGIIIで17の2着、上がり33.0秒と末脚は重賞級。新馬も同距離を勝っている"
+      },
+      {
+       "step": "jockey",
+       "label": "武豊は通算勝率14.4%・直近11.5%で安定している"
+      },
+      {
+       "step": "fine",
+       "label": "休養119日と、追加材料で新潟2歳Sの馬体重増減+10kgが気になるため印は△まで"
+      }
+     ]
+    },
+    {
+     "horseNumber": 11,
+     "abilityScore": 18.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 18.0,
+     "probability": 0.3299,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "能力1位。デイリー杯2歳GIIを1→1番手で逃げ切り勝ち、阪神マイルでも野路菊S・新馬と3連勝で同コース実績が最上位"
+      },
+      {
+       "step": "pace",
+       "label": "ハナ候補の一角だが阪神マイルで先頭のまま押し切った実績があり、ハイでも自分の形を作れる"
+      },
+      {
+       "step": "jockey",
+       "label": "松山は通算勝率17.6%・阪神62戦14勝と当該場の成績が抜けている"
+      },
+      {
+       "step": "fine",
+       "label": "追加材料ではデイリー杯の標準差+0.2秒と時計も伴い、馬体重増減+4kgで成長分とみる"
+      }
+     ]
+    },
+    {
+     "horseNumber": 12,
+     "abilityScore": 8.0,
+     "abilityRank": 11,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.006,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "新馬を17頭・2→2番手から勝ったが1走のみで、相手の質も追加材料では次走3着内率0.0と低く、重賞の格で見劣る"
+      }
+     ]
+    },
+    {
+     "horseNumber": 13,
+     "abilityScore": 15.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 15.0,
+     "probability": 0.0994,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デイリー杯2歳GIIで11の2着（13頭）、上がり33.8秒。新馬も18頭を2→3番手から勝ち、重賞で通用する脚がある"
+      },
+      {
+       "step": "jockey",
+       "label": "岩田望は通算勝率17.3%・阪神61戦15勝と当該場が得意"
+      },
+      {
+       "step": "fine",
+       "label": "追加材料ではデイリー杯の標準差+0.3秒、新馬は-0.6秒と時計も悪くない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 14,
+     "abilityScore": 11.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 11.0,
+     "probability": 0.0201,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "1勝クラスと新馬を連勝し、新馬は18頭を3→4番手から勝った。上がり33.2秒の末脚がある"
+      },
+      {
+       "step": "fine",
+       "label": "重賞は未経験で格は未知数だが、連勝の勢いで☆に残す"
+      }
+     ]
+    },
+    {
+     "horseNumber": 15,
+     "abilityScore": 2.0,
+     "abilityRank": 17,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0005,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "勝ち鞍は未勝利のみで、新馬では18頭で15着と大敗した内容が残る"
+      },
+      {
+       "step": "jockey",
+       "label": "原は直近30日で勝ち星が無く、通算勝率4.1%と騎手成績も弱い"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 16,
+     "abilityScore": 1.0,
+     "abilityRank": 18,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0004,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "近走はダート中心でカトレアS OP7着、芝は新馬7着のみと芝の重賞で通用する材料が無い"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 17,
+     "abilityScore": 16.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 16.0,
+     "probability": 0.1482,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "能力3位。新潟2歳SGIIIを5→4番手から上がり32.8秒で勝ち、今回と同距離の重賞勝ちがある"
+      },
+      {
+       "step": "pace",
+       "label": "ハナ候補が4頭のハイ想定で中団から差す形が合い、展開の恩恵が大きい"
+      },
+      {
+       "step": "fine",
+       "label": "休養119日は割り引くが、GIII勝ちの格と末脚で印1段までの下げに留めた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 18,
+     "abilityScore": 4.0,
+     "abilityRank": 15,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0012,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "未勝利を8頭で勝ったのみで、新馬も16頭で2着止まり。重賞の格には届いていない"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "3連複流し",
+    "axis": [
+     11
+    ],
+    "partners": [
+     2,
+     17,
+     13,
+     4,
+     10,
+     9
+    ],
+    "combos": [
+     [
+      11,
+      2,
+      17
+     ],
+     [
+      11,
+      2,
+      13
+     ],
+     [
+      11,
+      2,
+      4
+     ],
+     [
+      11,
+      2,
+      10
+     ],
+     [
+      11,
+      2,
+      9
+     ],
+     [
+      11,
+      17,
+      13
+     ],
+     [
+      11,
+      17,
+      4
+     ],
+     [
+      11,
+      17,
+      10
+     ],
+     [
+      11,
+      17,
+      9
+     ],
+     [
+      11,
+      13,
+      4
+     ],
+     [
+      11,
+      13,
+      10
+     ],
+     [
+      11,
+      13,
+      9
+     ],
+     [
+      11,
+      4,
+      10
+     ],
+     [
+      11,
+      4,
+      9
+     ],
+     [
+      11,
+      10,
+      9
+     ]
+    ],
+    "note": "軸の11は阪神マイル3連勝で堅く、相手は重賞好走組で混戦のため軸から6頭流し"
+   },
+   "researchedAt": "2026-12-20T08:49:17+09:00"
+  },
+  "nar-2026-12-20-佐賀-06": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "平均",
+    "leadCount": 2,
+    "leadHorses": [
+     2,
+     11
+    ],
+    "favoredPositions": "好位",
+    "note": "ハナ候補は2番ミヤノグッドリー（1300mで逃げ切り実績）と11番スターオブヴェイズ（前走1750mを1-2-1-1-1-1で逃げ切り）の2頭で平均ペース。1番・3番・10番は好位どまりで競りかけはしない。1800mは距離帯履歴で差し率0.245と全体傾向より差しが届くため、好位で脚を残せる馬が有利。"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "inner",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態は不明。当日同コースの結果が0レースのため履歴で判定した。当日のタイム傾向も対象レース0で判定不能。",
+    "frameNote": "履歴の内外比は内1.051・中0.987・外0.978で内がわずかに有利。1枠1番は割り増しで見た。",
+    "note": "佐賀ダート全体2321レースで前残り率0.903と前有利が強いが、1800m帯155レースでは前残り率0.568・差し率0.245まで下がる。front／innerとしつつ、逃げ一辺倒ではなく好位差しも届く組み立てにした。"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 10.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 10.0,
+     "probability": 0.2237,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "カペラ賞1750m2着で5番に0.6秒差、九州ジュニアは0.1秒差2着と重賞級で安定。1300mアルタイル勝ちもあり能力2位"
+      },
+      {
+       "step": "bias",
+       "label": "1枠で内やや有利の傾向に乗れる枠順"
+      },
+      {
+       "step": "pace",
+       "label": "九州ジュニアで2-2-2-3と好位を取れる脚があり、平均ペースなら好位で運べる"
+      },
+      {
+       "step": "fine",
+       "label": "休養42日は前走からの中6週で問題なし。馬体重は前走-1kgと安定"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 2.0,
+     "abilityRank": 10,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0091,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "勝ち鞍は格下の1400m・1300mで、ネクストスター8着・シリウス6着1.0秒差とオープン級では着差が大きい"
+      },
+      {
+       "step": "pace",
+       "label": "逃げが持ち味だが11番と競り合えば消耗が大きく、距離1800mも長い。大きく落とした"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 9.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 9.0,
+     "probability": 0.15,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "九州ジュニア1400mを勝って1番を破り、シリウス特別・ベテルギウス特別も連勝。標準差もシリウス0.6秒と悪くない"
+      },
+      {
+       "step": "ability",
+       "label": "ただしネクストスターでは6着と5番・10番に先着を許しており、距離1800mは未経験で1750m超は未知数"
+      },
+      {
+       "step": "pace",
+       "label": "九州ジュニアで2-4-3-2と好位から運べており、展開は向く"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 4.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0203,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "門別1000mで2勝のスプリンターで標準差-1.0秒の速い時計もあるが、1400m超はシリウス2着0.3秒差が最長で1800mは未知数"
+      },
+      {
+       "step": "fine",
+       "label": "距離延長がハマればスピードで残る怖さがあり、印の本線外の警戒として注を付けた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 11.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 11.0,
+     "probability": 0.3338,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "4戦全勝。前走カペラ賞1750mを上がり37.5秒で勝ち今回の距離に実績があり、ネクストスター1400mも標準差-1.1秒の速い時計で勝った。能力は明確に1位"
+      },
+      {
+       "step": "ability",
+       "label": "前走のレースの質は次走3着内率0.25と平凡だが、本馬自身の着差0.0が続き相手関係でも一枚上"
+      },
+      {
+       "step": "pace",
+       "label": "デネブ特別は6番手から差し切っており、好位〜中団からでも勝てる自在性がある"
+      },
+      {
+       "step": "jockey",
+       "label": "石川倭は通算439戦79勝・勝率18.0%、直近も21.6%とこのメンバーで抜けた騎手成績"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 8.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.0674,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "アルデバラン1750m2着0.2秒差、カペラ賞3着と距離実績は上位。門別サンライズカップ1800m6着も次走3着内率0.55の質の高いレースでのもの。能力4位"
+      },
+      {
+       "step": "pace",
+       "label": "近走は後方からの競馬が多く、1800m帯で差しが届く傾向が救いだが、前残り傾向の中では1つ下げた"
+      },
+      {
+       "step": "fine",
+       "label": "前走馬体重+9kgは2歳の成長分とも取れるが、カペラ賞時-8kgと変動が大きく不安定さは残る"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 3.0,
+     "abilityRank": 9,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0136,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "アルデバラン1750m3着だが11番に1.3秒差と離され、1400m2着も格下相手。ここでは能力が足りない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 1.0,
+     "abilityRank": 11,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0061,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "近走は9着・7着（5.8秒差）・9着と大敗続きで、唯一の好走は格下1300mの2着0.1秒差のみ。能力が大きく足りず消し"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 9,
+     "abilityScore": 5.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.0303,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "1300mで3連勝中だが2歳4組・5組・6組の下級条件で、相手の格が今回とは大きく違う。前走標準差-0.6秒と時計だけは悪くない"
+      },
+      {
+       "step": "fine",
+       "label": "クラス大幅アップと初の1750m超が重なるため本線には入れず、勢いの警戒枠として☆に残した"
+      }
+     ]
+    },
+    {
+     "horseNumber": 10,
+     "abilityScore": 6.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.0452,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "ネクストスター1400m2着で5番に0.9秒差、標準差-0.2秒と時計は良い。カペラ賞1750mは5着1.5秒差で距離はぎりぎり"
+      },
+      {
+       "step": "pace",
+       "label": "デネブ特別で2-2-2-2の好位競馬ができ、展開の助けはある"
+      },
+      {
+       "step": "fine",
+       "label": "デネブ特別で馬体重+28kgの大幅増があった馬で、増減の振れ幅が大きい点は割り引いた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 11,
+     "abilityScore": 7.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.1005,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "前走アルデバラン特別1750mを逃げ切って勝ったが、カペラ賞では6着1.6秒差と格上では割引。能力5位"
+      },
+      {
+       "step": "pace",
+       "label": "今回もハナ候補の1頭で、2番と2頭だけの先行争いなら楽に先手が取れる可能性があり finalRank を1つ上げた"
+      },
+      {
+       "step": "bias",
+       "label": "前が残る佐賀の傾向は逃げ馬に追い風"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "3連複流し",
+    "axis": [
+     5
+    ],
+    "partners": [
+     1,
+     3,
+     11,
+     6,
+     10,
+     9
+    ],
+    "combos": [
+     [
+      5,
+      1,
+      3
+     ],
+     [
+      5,
+      1,
+      11
+     ],
+     [
+      5,
+      1,
+      6
+     ],
+     [
+      5,
+      1,
+      10
+     ],
+     [
+      5,
+      1,
+      9
+     ],
+     [
+      5,
+      3,
+      11
+     ],
+     [
+      5,
+      3,
+      6
+     ],
+     [
+      5,
+      3,
+      10
+     ],
+     [
+      5,
+      3,
+      9
+     ],
+     [
+      5,
+      11,
+      6
+     ],
+     [
+      5,
+      11,
+      10
+     ],
+     [
+      5,
+      11,
+      9
+     ],
+     [
+      5,
+      6,
+      10
+     ],
+     [
+      5,
+      6,
+      9
+     ],
+     [
+      5,
+      10,
+      9
+     ]
+    ],
+    "note": "軸の5番が4連勝で堅く、相手は1・3番の重賞実績組から勢いの9番まで混戦のため軸1頭から6頭流し"
+   },
+   "researchedAt": "2026-12-20T08:49:17+09:00"
+  },
+  "nar-2026-12-20-高知-11": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "ハイ",
+    "leadCount": 4,
+    "leadHorses": [
+     1,
+     4,
+     6,
+     8
+    ],
+    "favoredPositions": "好位〜中団",
+    "note": "ハナ候補は1番プリティスーチャン（9月ファイナルで逃げ）、4番ローメット（佐賀で逃げ切り・近走も3番手）、6番ヴォーゲ（前走逃げて4着）、8番チョットヤバイヨネ（前走3-3-2）の4頭でハイ想定。先行争いが激しくなれば好位〜中団で脚を残した馬と、末脚のある馬に分がある。"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "outer",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態は不明。当日同コースの結果が0レースのため履歴で判定した。当日のタイム傾向も対象レース0で判定不能。",
+    "frameNote": "履歴の内外比は内0.982・中0.960・外1.054で外枠の勝ち率比が最も高く、外枠は割り引かない。",
+    "note": "高知ダート2159レースで前残り率0.874・差し率0.044と前が圧倒的に残るコース。1400m帯1707レースでも同傾向のため front とした。内外は外の比率が上回るため outer とした。"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 9.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 9.0,
+     "probability": 0.1001,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "11月C3-15・1400mで5着1.5秒差と今回より上の組で掲示板に残った。9月ファイナル1300mでは逃げて6着0.7秒差"
+      },
+      {
+       "step": "pace",
+       "label": "ハナ候補の1頭で1枠から先手争いに加わる。前が残るコースでは残り目があるが、4頭の競り合いは消耗も大きい"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 3.0,
+     "abilityRank": 10,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0091,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "10月C3-12の2着が唯一の好走で、近2走は11着4.5秒差・10着3.1秒差と大敗続き。大きく落とした"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 4.0,
+     "abilityRank": 9,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0135,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "近走の最良はC3-16の7着2.0秒差で、ファイナル1400mでは10着4.2秒差。掲示板争いには届いていない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 5.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.0202,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "高知移籍後は10・6・6着と着差も大きいが、佐賀時代の8月は1400mを逃げ切って標準差-2.1秒の速い時計で勝った実績がある"
+      },
+      {
+       "step": "pace",
+       "label": "ハナ候補の1頭で、単騎逃げに持ち込めればその実績が怖い。本線外の警戒として注を付けた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 6.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.0302,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "1600m専門で11月C3-14では4着1.0秒差の実績があるが、近2走は8着・10着と着差が広がっている"
+      },
+      {
+       "step": "fine",
+       "label": "1400mへの距離短縮で流れが速くなると置かれる危険があるが、持久力で残る形を警戒して☆に残した"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 10.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 11.0,
+     "probability": 0.2228,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "前走C3-19・1300mを逃げて4着1.8秒差、標準差2.7秒とこの低レベル混戦では上位の内容。能力3位"
+      },
+      {
+       "step": "pace",
+       "label": "ハナ候補の1頭だが前が残る高知では逃げ自体が武器。競り合いを避けて単騎で運べれば残り目が大きく finalRank を上げた"
+      },
+      {
+       "step": "bias",
+       "label": "前残り率0.874のコース傾向が逃げ・先行に追い風"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 1.0,
+     "abilityRank": 12,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0041,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "近5走すべて8着以下、着差3.0〜6.7秒と全馬で最も崩れている。消し"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 11.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 10.0,
+     "probability": 0.1494,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "11月C3-10（今回より格上）で3着、標準差1.3秒は近走全馬で最速級で、相手の次走3着内率0.62の質の高いレースだった。能力2位"
+      },
+      {
+       "step": "ability",
+       "label": "ただし前走C3-9は9着2.1秒差、ファイナル1400mでも11着3.6秒差とムラが大きい"
+      },
+      {
+       "step": "pace",
+       "label": "前走3-3-2と好位を取れるが、ハナ候補4頭の争いに巻き込まれると消耗するため finalRank は1つ下げた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 9,
+     "abilityScore": 12.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 12.0,
+     "probability": 0.3324,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "前走C3-19・1300mで8番手から上がり39.0秒（このメンバーでは際立つ末脚）で3着1.5秒差まで追い上げた。標準差2.4秒も近走では上位"
+      },
+      {
+       "step": "pace",
+       "label": "ハナ候補4頭のハイ想定なら後方からでも届く展開になり、この馬の末脚が最も生きる"
+      },
+      {
+       "step": "fine",
+       "label": "斤量53kgは最軽量級で、1400mはC3-18で経験済み。距離延長は問題ない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 10,
+     "abilityScore": 7.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.045,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "近走は6・6・7着と着差1.2〜2.7秒で大きく崩れていない。ファイナル1400mで6着1.2秒差の実績がある"
+      },
+      {
+       "step": "pace",
+       "label": "通過順は後方型で、ハイ想定の展開になれば差し込みの余地が出る。ただし高知の差し率0.044が上限を抑える"
+      }
+     ]
+    },
+    {
+     "horseNumber": 11,
+     "abilityScore": 2.0,
+     "abilityRank": 11,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0061,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "近5走すべて8着以下で着差も1.6〜4.2秒と広く、この組でも能力が足りない。大きく落とした"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 12,
+     "abilityScore": 8.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.0671,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "11月ファイナル1300mで3着0.6秒差、標準差1.9秒と好内容。前走は後方から6着まで追い上げた"
+      },
+      {
+       "step": "fine",
+       "label": "斤量52kgは全馬で最軽量。1400mは9着4.9秒差の経験があり距離はこなせる範囲"
+      },
+      {
+       "step": "bias",
+       "label": "8枠は外の勝ち率比が高いコース傾向と合う"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "3連複ボックス",
+    "axis": [],
+    "partners": [
+     9,
+     6,
+     8,
+     1,
+     12
+    ],
+    "combos": [
+     [
+      9,
+      6,
+      8
+     ],
+     [
+      9,
+      6,
+      1
+     ],
+     [
+      9,
+      6,
+      12
+     ],
+     [
+      9,
+      8,
+      1
+     ],
+     [
+      9,
+      8,
+      12
+     ],
+     [
+      9,
+      1,
+      12
+     ],
+     [
+      6,
+      8,
+      1
+     ],
+     [
+      6,
+      8,
+      12
+     ],
+     [
+      6,
+      1,
+      12
+     ],
+     [
+      8,
+      1,
+      12
+     ]
+    ],
+    "note": "軸にできるほど抜けた馬がおらず全頭低迷の混戦のため上位5頭のボックス。高知ファイナルは見送らない決めに従い組んだ"
+   },
+   "researchedAt": "2026-12-20T08:49:17+09:00"
+  }
+ }
+}
