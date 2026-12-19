@@ -108,6 +108,28 @@ def main():
         {"horseNumber": 4, "abilityRank": 4, "probability": 0.05}]}
     check("agreement veto", S.evaluate_seisen(d6, blk6) is None)
 
+    # ---- open race (混戦): the reason names the actual ◎ ----
+    # 2026-12-19 中山11R shape: ability 1位 is #2 (prob .25, in the
+    # 22-32% band) but the block's ◎ sits on #5 (prob .28).  The
+    # verdict text and the fallback plan axis must follow the ◎,
+    # with the ◎'s own probability — not the ability leader's.
+    hs5 = [horse(n, 5.0, n) for n in range(1, 7)]
+    d7 = detail("jra-x", "中央", "テスト", hs5)
+    blk7 = {"oddsUsed": False, "horses": [
+        {"horseNumber": 2, "abilityRank": 1, "mark": "○", "probability": 0.25},
+        {"horseNumber": 5, "abilityRank": 2, "mark": "◎", "probability": 0.28},
+        {"horseNumber": 1, "abilityRank": 3, "mark": "▲", "probability": 0.15},
+        {"horseNumber": 3, "abilityRank": 4, "mark": "△", "probability": 0.10},
+        {"horseNumber": 4, "abilityRank": 5, "mark": "△", "probability": 0.08},
+        {"horseNumber": 6, "abilityRank": 6, "mark": "", "probability": 0.05}]}
+    v = S.evaluate_open_race(d7, blk7)
+    check("open race qualifies on ability leader band", v and v["category"] == "混戦")
+    check("open race reason names the actual ◎ with its own probability",
+          v and v["reason"].startswith("◎5番H5の勝率28%"), )
+    check("open race plan axis is the ◎",
+          v and all(5 in c for b in v["plan"] for c in b["combos"])
+          and all(c[0] == 5 for b in v["plan"] for c in b["combos"]))
+
     # ---- classify_day: categories (triple has no carryover gate) ----
     with tempfile.TemporaryDirectory() as td:
         packs = Path(td) / "packs"
