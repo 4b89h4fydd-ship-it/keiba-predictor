@@ -20,13 +20,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "inner",
+    "frontBackSource": "today",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場は稍重・天候は曇。当日同コースの結果が0レースのため履歴で判定した。",
-    "frameNote": "履歴では内寄りの勝ち率比が高く（innerRatio 1.131、外は0.885）、1〜2枠の内枠は割り増しで見た。",
-    "note": "中京ダートの履歴290レースで前残り率0.59・差し率0.141と前が残る傾向。1400m帯138レースでも前残り率0.551と同方向のため front／inner とした。"
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -460,7 +457,8 @@
     ],
     "note": "軸の5番は騎手成績の裏付けが最も厚く軸向き。相手はデビュー馬同士で混戦のため上位6頭へ流した"
    },
-   "researchedAt": "2026-12-19T08:47:43+09:00"
+   "researchedAt": "2026-12-19T08:47:43+09:00",
+   "biasRefreshedAt": "2026-12-19T11:40:38+09:00"
   },
   "jra-2026-12-19-中山-04": {
    "version": "original-v2",
@@ -871,12 +869,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "稍重。履歴では前残り率62.6%",
-    "frameNote": "内外比は内1.055が最も高く内有利",
-    "note": "当日同コース結果が0レースのため履歴集計（377レース）で判定"
+    "todayRaces": 1
    },
    "horses": [
     {
@@ -1225,7 +1220,8 @@
     ],
     "note": "騎手成績最上位の◎14を軸に、相手が混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-19T08:47:43+09:00"
+   "researchedAt": "2026-12-19T08:47:43+09:00",
+   "biasRefreshedAt": "2026-12-19T11:40:38+09:00"
   },
   "jra-2026-12-19-中山-06": {
    "version": "original-v2",
@@ -1245,12 +1241,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "稍重。距離帯でも前残り率64.0%",
-    "frameNote": "内外比は内1.055が最も高く内有利",
-    "note": "当日同コース結果が0レースのため履歴集計（377レース）で判定"
+    "todayRaces": 1
    },
    "horses": [
     {
@@ -1607,7 +1600,8 @@
     ],
     "note": "騎手成績と中山実績で◎11を軸に、相手が混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-19T08:47:43+09:00"
+   "researchedAt": "2026-12-19T08:47:43+09:00",
+   "biasRefreshedAt": "2026-12-19T11:40:38+09:00"
   },
   "jra-2026-12-19-阪神-05": {
    "version": "original-v2",
@@ -1625,14 +1619,11 @@
     "note": "全頭デビュー馬で近走・先行経験が無いためハナ候補は特定できず、leadHorsesは空・leadCountは0とした。ペースは読み切れないためスロー寄りに置いた。"
    },
    "bias": {
-    "frontBack": "neutral",
+    "frontBack": "front",
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "良馬場。履歴では阪神芝は前残り率0.49、距離帯では0.429と前が圧倒的に有利とは言えず、差し率も距離帯で0.258ある。",
-    "frameNote": "履歴の内外比は内0.974・中1.119・外0.908で中寄りがやや良く、極端な内・外の有利不利は付けなかった。",
-    "note": "当日同コースの結果が0レースのため、場の履歴傾向（history）で判定した。"
+    "todayRaces": 1
    },
    "horses": [
     {
@@ -2008,7 +1999,8 @@
     ],
     "note": "川田騎乗の14を軸に、騎手成績上位とコメントが前向きな馬へ流す形が最も根拠を積めるため"
    },
-   "researchedAt": "2026-12-19T08:47:43+09:00"
+   "researchedAt": "2026-12-19T08:47:43+09:00",
+   "biasRefreshedAt": "2026-12-19T11:40:38+09:00"
   },
   "jra-2026-12-19-阪神-06": {
    "version": "original-v2",
@@ -2030,10 +2022,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "稍重。履歴では阪神ダートは前残り率0.594・前勝率0.259、距離帯では前残り率0.663・前勝率0.278と前が止まりにくく、差し率は0.117と低い。",
-    "frameNote": "履歴の内外比は内1.006・中0.983・外1.010とほぼ互角で、枠の内外に有利不利は付けなかった。",
-    "note": "当日同コースの結果が0レースのため、場の履歴傾向（history）で判定した。"
+    "todayRaces": 1
    },
    "horses": [
     {
@@ -2372,7 +2361,8 @@
     ],
     "note": "ダート中距離適性をコメントで明言し騎手成績も上位の1を軸に、相手へ流す形が最も根拠を積めるため"
    },
-   "researchedAt": "2026-12-19T08:47:43+09:00"
+   "researchedAt": "2026-12-19T08:47:43+09:00",
+   "biasRefreshedAt": "2026-12-19T11:40:38+09:00"
   },
   "jra-2026-12-19-中山-11": {
    "version": "original-v2",
@@ -2396,12 +2386,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "稍重。当日の同コース結果はまだ無いため履歴で判定",
-    "frameNote": "中山芝1600の履歴では内枠の勝率比がやや高い（1.055）",
-    "note": "場の履歴は前残り傾向（同距離帯の前残り率0.64）。ただし今回は先行候補が3頭そろい、競り合いの分だけ前の利は薄れる"
+    "todayRaces": 1
    },
    "horses": [
     {
@@ -2822,7 +2809,8 @@
     ],
     "note": "軸の中山マイル実績が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-19T09:20:37+09:00"
+   "researchedAt": "2026-12-19T09:20:37+09:00",
+   "biasRefreshedAt": "2026-12-19T11:40:38+09:00"
   },
   "nar-2026-12-19-高知-12": {
    "version": "original-v2",
@@ -2845,12 +2833,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料で不明。当日の同コース結果はまだ無いため履歴で判定",
-    "frameNote": "高知ダートの履歴では外枠の勝率比が内をやや上回る（1.054対0.982）",
-    "note": "前残り率0.87・前での勝率0.54と、位置取りがそのまま着順に直結する場"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -3123,7 +3108,8 @@
     ],
     "note": "上位が接近した混戦のため上位5頭のボックス"
    },
-   "researchedAt": "2026-12-19T09:20:37+09:00"
+   "researchedAt": "2026-12-19T09:20:37+09:00",
+   "biasRefreshedAt": "2026-12-19T11:40:38+09:00"
   }
  }
 }
