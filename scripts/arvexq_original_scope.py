@@ -247,6 +247,28 @@ def _plan_points(plan: list[dict]) -> int:
     return sum(len(b.get("combos") or []) for b in plan)
 
 
+def _honmei(hs: list[dict]) -> dict:
+    """The block's actual ◎ horse — the mark the published single
+    carries.  In researched blocks the ◎ is the reader's pick and
+    need NOT be abilityRank 1 (2026-12-19 中山11R: ◎12番 at 33%
+    against ability 1位 2番 at 22%).  Reason text that calls the
+    ability / probability leader ◎ contradicts the marks on the
+    page, so verdict text and the fallback plan axis are built on
+    this horse, never on hs[0] (fix 2026-12-19, owner order).
+    Falls back to hs[0] when the block carries no ◎ mark."""
+    for h in hs:
+        if h.get("mark") == "◎":
+            return h
+    return hs[0]
+
+
+def _horse_name(detail: dict, num: int) -> str:
+    for h in detail.get("horses") or []:
+        if isinstance(h, dict) and str(h.get("horseNumber")) == str(num):
+            return h.get("name") or ""
+    return ""
+
+
 
 def evaluate_open_race(detail: dict, block: dict | None) -> dict | None:
     """厳選 since 2026-12-09: the open race.
@@ -273,10 +295,18 @@ def evaluate_open_race(detail: dict, block: dict | None) -> dict | None:
     p0 = float(hs[0]["probability"])
     if not (OPEN_P_MIN <= p0 < OPEN_P_MAX):
         return None
-    top = int(hs[0]["horseNumber"])
-    partners = [int(h["horseNumber"]) for h in hs[1:5]]
+    # Selection stays on the ability leader's probability (the
+    # measured shape above); the TEXT and the fallback plan axis
+    # name the actual ◎ with the ◎'s own probability (2026-12-19
+    # fix — the 中山11R single read 「◎2番の勝率22%」 although the
+    # published ◎ was 12番 at 33%).
+    honmei = _honmei(hs)
+    top = int(honmei["horseNumber"])
+    p_top = float(honmei["probability"])
+    partners = [int(h["horseNumber"]) for h in hs
+                if int(h["horseNumber"]) != top][:4]
     return {"category": "混戦",
-            "reason": f"◎{top}番の勝率{p0:.0%}（未校正）の混戦レース。",
+            "reason": f"◎{top}番{_horse_name(detail, top)}の勝率{p_top:.0%}（未校正）の混戦レース。",
             "plan": ([{"kind": l["kind"], "label": l.get("label"), "combos": l["combos"]}
                       for l in (block.get("ticketPlan") or {}).get("legs") or []]
                      or [{"kind": "馬連", "combos": [[top, x] for x in partners]}]),
@@ -319,14 +349,14 @@ def evaluate_short_nar(detail: dict, block: dict | None) -> dict | None:
     if not ana_leg:
         return None
     hs.sort(key=lambda h: h["abilityRank"])
-    top = int(hs[0]["horseNumber"])
+    top = int(_honmei(hs)["horseNumber"])
     ana = int(ana_leg.get("ana") or 0)
     p_ana = next((float(h["probability"]) for h in hs
                   if int(h["horseNumber"]) == ana), 0.0)
     odds_ana = next((float(h.get("winOdds") or 0) for h in detail.get("horses") or []
                      if isinstance(h, dict) and str(h.get("horseNumber")) == str(ana)), 0.0)
     return {"category": "短距離",
-            "reason": f"{distance}mの短距離戦。◎{top}番と穴{ana}番の組み合わせ。",
+            "reason": f"{distance}mの短距離戦。◎{top}番{_horse_name(detail, top)}と穴{ana}番の組み合わせ。",
             "plan": [{"kind": l["kind"], "label": l.get("label"),
                       "combos": l["combos"]} for l in legs],
             "score": p_ana * (odds_ana or 10.0)}
