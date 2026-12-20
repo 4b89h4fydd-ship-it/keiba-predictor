@@ -755,6 +755,35 @@ def _visible_cell_text(cell) -> str:
     return clean_text(" ".join(parts))
 
 
+def _speed_main_table(soup):
+    """タイム指数ページの主表を選ぶ。
+
+    馬名を含む表のうち、指数の見出し（最高／平均）も含む
+    表を優先し、その中で最も行数の多いものを返す。
+    最初に一致した表を返すと、先頭にある小さい表を掴んで
+    先頭3頭しか読めなかった（2026-12-19 の収集で中央・
+    地方とも全レース3頭だけになった実測を受けて、
+    2026-12-20 に変更）。
+    """
+    best = None  # (指数見出しあり, 行数, table)
+    for table in soup.find_all("table"):
+        rows = table.find_all("tr")
+        if len(rows) < 3:
+            continue
+        head_text = ""
+        for tr in rows[:3]:
+            head_text += " ".join(
+                clean_text(c.get_text(" ", strip=True))
+                for c in tr.find_all(["td", "th"]))
+        if "馬名" not in head_text:
+            continue
+        has_speed = "最高" in head_text or "平均" in head_text
+        if best is None \
+                or (has_speed, len(rows)) > (best[0], best[1]):
+            best = (has_speed, len(rows), table)
+    return best[2] if best else None
+
+
 def _speed_table_parse(html: str, want_recent5: bool):
     """タイム指数ページの主表を、見出し駆動で読む。
 
@@ -768,7 +797,7 @@ def _speed_table_parse(html: str, want_recent5: bool):
     if want_recent5:
         return parse_speed_recent5(html)
     soup = BeautifulSoup(html, "html.parser")
-    table = find_table(soup, ("馬名",), min_rows=3)
+    table = _speed_main_table(soup)
     if table is None:
         return None
     rows = table_rows(table)
