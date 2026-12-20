@@ -9,7 +9,15 @@ the wiring: the scenario's PACE points (not the bias steps, which
 stay display-only) enter the probability in log space with
 weight pace_weight(), positionPoints carries the amount that
 entered the score, score = abilityScore + positionPoints, and a
-pace reason is shown.  Weight 0 restores the old behaviour.
+pace reason is shown.
+
+2026-12-20 (owner design: 展開はネット競馬のやつを見る): the
+default weight is 0 again — these pace points are computed from
+the horses' own past runs, not from netkeiba, so by default the
+scenario is display-only and pace reaches the score through the
+netkeiba pace forecast features.  A positive
+ARVEXQ_ORIGINAL_PACE_WEIGHT restores the 2026-12-13 wiring per
+run; the entering-score test below pins that wiring at 0.25.
 """
 from __future__ import annotations
 
@@ -82,7 +90,9 @@ def _build():
 
 class PaceConnectTest(TestCase):
     def test_pace_points_enter_score_and_probability(self):
-        blk = _build()
+        with patch.dict(os.environ,
+                        {"ARVEXQ_ORIGINAL_PACE_WEIGHT": "0.25"}):
+            blk = _build()
         by_no = {h["horseNumber"]: h for h in blk["horses"]}
         # only the pace step counts: horse 1 has a bias step only,
         # horse 2's +1.7 position total is pace +1.0 / bias +0.7.
@@ -104,9 +114,10 @@ class PaceConnectTest(TestCase):
         self.assertIn("pace position points x0.25",
                       blk["probabilityMethod"])
 
-    def test_weight_zero_restores_display_only(self):
-        with patch.dict(os.environ,
-                        {"ARVEXQ_ORIGINAL_PACE_WEIGHT": "0"}):
+    def test_default_weight_is_display_only(self):
+        # 2026-12-20: the default pace weight is 0 (see the module
+        # docstring); the scenario is carried for display only.
+        with patch.dict(os.environ, {}, clear=True):
             blk = _build()
         by_no = {h["horseNumber"]: h for h in blk["horses"]}
         base = _softmax(S, T)
