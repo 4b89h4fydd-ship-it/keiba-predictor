@@ -2916,8 +2916,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 7
    },
    "horses": [
@@ -3230,7 +3230,7 @@
     "note": "軸にできるほど抜けた馬がおらず全頭低迷の混戦のため上位5頭のボックス。高知ファイナルは見送らない決めに従い組んだ"
    },
    "researchedAt": "2026-12-20T08:49:17+09:00",
-   "biasRefreshedAt": "2026-12-20T19:03:06+09:00"
+   "biasRefreshedAt": "2026-12-20T19:28:08+09:00"
   }
  }
 }
