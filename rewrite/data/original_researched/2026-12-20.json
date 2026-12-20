@@ -1688,9 +1688,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 1
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -2028,7 +2028,7 @@
     "note": "全頭デビューで材料は騎手成績のみ。通算最上位で内枠の松山の2を軸に、騎手成績上位へ流す"
    },
    "researchedAt": "2026-12-20T08:49:17+09:00",
-   "biasRefreshedAt": "2026-12-20T11:24:12+09:00"
+   "biasRefreshedAt": "2026-12-20T12:49:55+09:00"
   },
   "jra-2026-12-20-阪神-11": {
    "version": "original-v2",
@@ -2053,9 +2053,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 1
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -2523,7 +2523,7 @@
     "note": "軸の11は阪神マイル3連勝で堅く、相手は重賞好走組で混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-20T08:49:17+09:00",
-   "biasRefreshedAt": "2026-12-20T11:24:12+09:00"
+   "biasRefreshedAt": "2026-12-20T12:49:55+09:00"
   },
   "nar-2026-12-20-佐賀-06": {
    "version": "original-v2",
