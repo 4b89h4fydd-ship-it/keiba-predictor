@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updatedAt": "2026-12-20T17:55:07+09:00",
+ "updatedAt": "2026-12-20T18:50:38+09:00",
  "races": {
   "nar-2026-12-20-佐賀-04": [
    {
@@ -10,11 +10,19 @@
     "role": "win"
    }
   ],
+  "nar-2026-12-20-佐賀-08": [
+   {
+    "number": 9,
+    "name": "オンリーラヴ",
+    "winOdds": 19.9,
+    "role": "win"
+   }
+  ],
   "nar-2026-12-20-佐賀-10": [
    {
     "number": 8,
     "name": "センゴクブショウ",
-    "winOdds": 11.5,
+    "winOdds": 17.2,
     "role": "win"
    }
   ],
@@ -26,27 +34,19 @@
     "role": "win"
    }
   ],
-  "nar-2026-12-20-高知-07": [
+  "nar-2026-12-20-高知-08": [
    {
     "number": 4,
-    "name": "モルフェウス",
-    "winOdds": 17.3,
-    "role": "winPlace"
-   }
-  ],
-  "nar-2026-12-20-高知-09": [
-   {
-    "number": 3,
-    "name": "サンダーゼウス",
-    "winOdds": 16.9,
-    "role": "winPlace"
+    "name": "ラプラス",
+    "winOdds": 13.4,
+    "role": "win"
    }
   ],
   "nar-2026-12-20-高知-11": [
    {
     "number": 7,
     "name": "エターナルライズ",
-    "winOdds": 12.5,
+    "winOdds": 11.8,
     "role": "winPlace"
    }
   ]
