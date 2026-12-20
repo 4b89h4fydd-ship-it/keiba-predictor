@@ -216,7 +216,10 @@ Output format (version "nk-materials-v15"):
                     the collection carried netkeiba's forecast
                     win odds for the horse)} | null,
            "horseAnalysis": {"overall": <grade str>|null,
-                    "sections": {<section>: <mark str>}} | null,
+                    "sections": {<section>: <mark str>},
+                    "scores": {<section>: number} (present only
+                    when the collection carried the tab's numeric
+                    section scores)} | null,
            "pace": {"start": {"rank": int, "pct": float},
                     "corner3": {...}, "corner4": {...}} | null,
            "styleClass": <"逃げ"|"先行"|"差し"|"追込"> | null,
@@ -1066,13 +1069,18 @@ def _press_rating(press):
 # ------------------------------------------------------------------
 
 def _horse_analysis_block(entry):
-    """{"overall": grade|None, "sections": {section: mark}} from
-    one horse's collected horse-analysis entry: the overall
-    grade (総合評価) and each section's judgement (判定),
-    verbatim. A section is any dict-valued key carrying a 判定 —
-    the section set is the page's, not a hardcoded list. The
-    sections' inner tables are not carried (see the module
-    docstring). None when the entry carries no readable
+    """{"overall": grade|None, "sections": {section: mark},
+    "scores": {section: number}} from one horse's collected
+    horse-analysis entry: the overall grade (総合評価) and
+    each section's judgement (判定), verbatim. A section is
+    any dict-valued key carrying a 判定 — the section set is
+    the page's, not a hardcoded list. The sections' inner
+    tables are not carried (see the module docstring); the
+    tab's numeric section score (the radar value) is carried
+    as "scores" when the collection has it (2026-12-20: the
+    original index reads the data-analysis numbers, not only
+    the marks). "scores" is omitted when no section carries
+    a readable score. None when the entry carries no readable
     judgement at all."""
     if not isinstance(entry, dict):
         return None
@@ -1080,15 +1088,28 @@ def _horse_analysis_block(entry):
     if not isinstance(overall, str) or not overall:
         overall = None
     sections: dict = {}
+    scores: dict = {}
     for name, section in entry.items():
         if not isinstance(section, dict):
             continue
         mark = section.get("判定")
         if isinstance(mark, str) and mark:
             sections[name] = mark
+        raw_score = section.get("score")
+        score = _num(raw_score)
+        if score is None and isinstance(raw_score, str):
+            try:
+                score = float(raw_score)
+            except ValueError:
+                score = None
+        if score is not None:
+            scores[name] = score
     if overall is None and not sections:
         return None
-    return {"overall": overall, "sections": sections}
+    block = {"overall": overall, "sections": sections}
+    if scores:
+        block["scores"] = scores
+    return block
 
 
 # ------------------------------------------------------------------
