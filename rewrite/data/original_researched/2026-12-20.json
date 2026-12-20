@@ -19,14 +19,11 @@
     "note": "全頭デビュー馬で近走・通過順位の材料が無く、ハナ候補を特定できる材料が無いためleadHorsesは空・leadCountは0とした。ペースはスロー想定が自然で、有利な位置は好位〜中団とした。"
    },
    "bias": {
-    "frontBack": "neutral",
+    "frontBack": "front",
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料で不明。中京芝の履歴は前残り率0.474・前勝率0.128、差し率0.201と前が圧倒的に有利とは言えず、距離帯でも前残り率0.422・差し率0.20と差しも届く。",
-    "frameNote": "履歴の内外比は内0.937・中1.046・外1.026で中寄りがやや良いが、極端な有利不利は付けなかった。",
-    "note": "当日同コースの結果が0レースのため、場の履歴傾向（history）で判定した。"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -407,7 +404,8 @@
     "combos": [],
     "note": "17頭の全頭デビューで近走・脚質の材料が一切無く、順位は騎手成績と斤量だけの仮置き。当該場の騎手成績も薄く、根拠が薄すぎるため買い目は見送り"
    },
-   "researchedAt": "2026-12-20T08:49:17+09:00"
+   "researchedAt": "2026-12-20T08:49:17+09:00",
+   "biasRefreshedAt": "2026-12-20T11:19:05+09:00"
   },
   "jra-2026-12-20-中山-05": {
    "version": "original-v2",
@@ -427,12 +425,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料で不明。中山芝の履歴は前残り率0.626・前勝率0.233、差し率0.119と前が残りやすい。距離帯でも前残り率0.64と同傾向。",
-    "frameNote": "履歴の内外比は内1.055・中0.967・外0.978で内がやや有利。内枠を引いた馬を大きくは割り引かない。",
-    "note": "当日同コースの結果が0レースのため、場の履歴傾向（history）で判定した。"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -875,7 +870,8 @@
     ],
     "note": "騎手成績で2番が頭一つ抜ける形のため軸に置き、騎手成績上位の相手6頭へ流した"
    },
-   "researchedAt": "2026-12-20T08:49:17+09:00"
+   "researchedAt": "2026-12-20T08:49:17+09:00",
+   "biasRefreshedAt": "2026-12-20T11:19:05+09:00"
   },
   "jra-2026-12-20-中山-06": {
    "version": "original-v2",
@@ -894,13 +890,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料で不明。中山ダートの履歴は前残り率0.702・前勝率0.300、差し率0.057と前が止まりにくい。距離帯でも前残り率0.677と同傾向。",
-    "frameNote": "履歴の内外比は内0.972・中0.967・外1.044で外がやや有利。最内枠は割り引いて見た。",
-    "note": "当日同コースの結果が0レースのため、場の履歴傾向（history）で判定した。"
+    "innerOuterSource": "today",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -1326,7 +1319,8 @@
     ],
     "note": "前有利のダート短距離で前に行ける荻野極の5番を軸に、騎手成績上位の相手6頭へ流した"
    },
-   "researchedAt": "2026-12-20T08:49:17+09:00"
+   "researchedAt": "2026-12-20T08:49:17+09:00",
+   "biasRefreshedAt": "2026-12-20T11:19:05+09:00"
   },
   "jra-2026-12-20-阪神-05": {
    "version": "original-v2",
@@ -1348,10 +1342,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場は良・天候は雨。当日同コース結果が0のため履歴で判定。阪神芝は前残り率0.49・距離帯0.429、差し率も距離帯0.258ある",
-    "frameNote": "履歴の内外比は内0.974・中1.119・外0.908で中寄りがやや良く、極端な内外の有利不利は付けなかった",
-    "note": "当日同コースの結果が0レースのため、場の履歴傾向（history）で判定した。全頭デビュー馬で近走材料は無い"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -1676,7 +1667,8 @@
     ],
     "note": "全頭デビューで材料は騎手成績のみ。阪神勝率最上位の岩田望の10を軸に、騎手成績上位へ流す"
    },
-   "researchedAt": "2026-12-20T08:49:17+09:00"
+   "researchedAt": "2026-12-20T08:49:17+09:00",
+   "biasRefreshedAt": "2026-12-20T11:19:05+09:00"
   },
   "jra-2026-12-20-阪神-06": {
    "version": "original-v2",
@@ -1698,10 +1690,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場は良・天候は雨。当日同コース結果が0のため履歴で判定。阪神芝は前残り率0.49、1200mの距離帯では前残り率0.471・前勝率0.230と前が残りやすい",
-    "frameNote": "履歴の内外比は内0.974・中1.119・外0.908で中寄りがやや良く、極端な内外の有利不利は付けなかった",
-    "note": "当日同コースの結果が0レースのため、場の履歴傾向（history）で判定した。全頭デビュー馬で近走材料は無い"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -2038,7 +2027,8 @@
     ],
     "note": "全頭デビューで材料は騎手成績のみ。通算最上位で内枠の松山の2を軸に、騎手成績上位へ流す"
    },
-   "researchedAt": "2026-12-20T08:49:17+09:00"
+   "researchedAt": "2026-12-20T08:49:17+09:00",
+   "biasRefreshedAt": "2026-12-20T11:19:05+09:00"
   },
   "jra-2026-12-20-阪神-11": {
    "version": "original-v2",
@@ -2065,10 +2055,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場は良・天候は雨。当日同コース結果が0のため履歴で判定。阪神芝は前残り率0.49・距離帯0.429と前が残りやすく、差し率も距離帯0.258ある",
-    "frameNote": "履歴の内外比は内0.974・中1.119・外0.908で中寄りがやや良く、極端な内外の有利不利は付けなかった",
-    "note": "todaySameCourseが0レースのため場の履歴傾向（history）で判定した"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -2535,7 +2522,8 @@
     ],
     "note": "軸の11は阪神マイル3連勝で堅く、相手は重賞好走組で混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-20T08:49:17+09:00"
+   "researchedAt": "2026-12-20T08:49:17+09:00",
+   "biasRefreshedAt": "2026-12-20T11:19:05+09:00"
   },
   "nar-2026-12-20-佐賀-06": {
    "version": "original-v2",
@@ -2558,12 +2546,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は不明。当日同コースの結果が0レースのため履歴で判定した。当日のタイム傾向も対象レース0で判定不能。",
-    "frameNote": "履歴の内外比は内1.051・中0.987・外0.978で内がわずかに有利。1枠1番は割り増しで見た。",
-    "note": "佐賀ダート全体2321レースで前残り率0.903と前有利が強いが、1800m帯155レースでは前残り率0.568・差し率0.245まで下がる。front／innerとしつつ、逃げ一辺倒ではなく好位差しも届く組み立てにした。"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -2905,7 +2890,8 @@
     ],
     "note": "軸の5番が4連勝で堅く、相手は1・3番の重賞実績組から勢いの9番まで混戦のため軸1頭から6頭流し"
    },
-   "researchedAt": "2026-12-20T08:49:17+09:00"
+   "researchedAt": "2026-12-20T08:49:17+09:00",
+   "biasRefreshedAt": "2026-12-20T11:19:05+09:00"
   },
   "nar-2026-12-20-高知-11": {
    "version": "original-v2",
@@ -2930,12 +2916,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は不明。当日同コースの結果が0レースのため履歴で判定した。当日のタイム傾向も対象レース0で判定不能。",
-    "frameNote": "履歴の内外比は内0.982・中0.960・外1.054で外枠の勝ち率比が最も高く、外枠は割り引かない。",
-    "note": "高知ダート2159レースで前残り率0.874・差し率0.044と前が圧倒的に残るコース。1400m帯1707レースでも同傾向のため front とした。内外は外の比率が上回るため outer とした。"
+    "todayRaces": 0
    },
    "horses": [
     {
@@ -3246,7 +3229,8 @@
     ],
     "note": "軸にできるほど抜けた馬がおらず全頭低迷の混戦のため上位5頭のボックス。高知ファイナルは見送らない決めに従い組んだ"
    },
-   "researchedAt": "2026-12-20T08:49:17+09:00"
+   "researchedAt": "2026-12-20T08:49:17+09:00",
+   "biasRefreshedAt": "2026-12-20T11:19:05+09:00"
   }
  }
 }
