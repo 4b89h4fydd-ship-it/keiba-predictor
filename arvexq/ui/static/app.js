@@ -2027,10 +2027,13 @@
         slot.appendChild(el('p', 'message', 'このレースの買い目はまだありません（印かオッズがそろっていません）'));
       }
     };
-    Promise.all([loadRaceWithLiveOdds(id), loadSeisenPick(id)]).then(function (pair) {
+    Promise.all([loadRaceWithLiveOdds(id), loadSeisenPick(id), loadSignals()]).then(function (pair) {
       var detail = pair[0];
       raceCache[id] = detail;
       if (pair[1]) detail.seisenPick = pair[1];
+      /* 買い目 gate (owner, 2026-12-20): the bets beyond the ◎'s
+         複勝 are put forward only on races with an 期待値馬. */
+      detail.hasSignals = signalEntries(pair[2], id).length > 0;
       done(detail);
     }).catch(function () { renderMessage('レース情報がありません'); });
   }
@@ -2060,6 +2063,11 @@
         '複勝　' + hp.number + '番' + (hp.name ? ' ' + hp.name : '') + '（100円）'));
       wrap.appendChild(secP);
     }
+    /* 買い目 gate (owner, 2026-12-20, "買い候補は期待値馬だけ"):
+       the 厳選 plan and the 3連 dream slot below are put forward
+       only on races carrying an 期待値馬 (the day's signals
+       file).  The ◎'s 複勝 above stays on every race. */
+    if (!detail.hasSignals) return wrap.children.length ? wrap : null;
     if (!blend) return wrap.children.length ? wrap : null;
     /* 厳選の買い目 (2026-12-16): the day's 厳選 pick for this
        race, nothing else — the old rule bets (確率×オッズが1以上・
@@ -3005,10 +3013,13 @@
       nav.appendChild(el('span', 'race-nav-slot race-nav-next'));
       app.appendChild(nav);
       fillRaceNav(nav, detail, id);
-      /* 2026-12-09 (owner: 買い目出さんとこ): no race bets in the app;
-         the racecard keeps its other tags. WIN5 / triple keep theirs. */
-      var tags = RACE_BETS ? betTag('#/b/' + encodeURIComponent(String(id)))
-        : el('nav', 'bet-tags');
+      /* 買い目 tag (owner, 2026-12-20, "買い候補は期待値馬だけ"):
+         the link to the bets page is put forward only on races
+         with an 期待値馬, so it is added when the signals file
+         lands (see the loadSignals call under drawCard below).
+         The racecard keeps its other tags; WIN5 / triple keep
+         theirs. */
+      var tags = el('nav', 'bet-tags');
       var tkChip = el('a', 'bet-chip', '展開');
       tkChip.href = '#/t/' + encodeURIComponent(String(id));
       tags.appendChild(tkChip);
@@ -3030,6 +3041,9 @@
          signals file lands (see the loadSignals call under
          drawCard below), then the card redraws with the badges. */
       var sigByNo = {};
+      /* Whether this race carries an 期待値馬 at all; gates the
+         買い目 tag and the 買い目 line's 厳選 pick (2026-12-20). */
+      var hasSignals = false;
       /* The marks are always on the card — the issued marks
          and the four-pillar marks side by side; under the
          card, the ミックス list pairs the two mark sets by
@@ -3179,9 +3193,13 @@
            pick shows the place bet instead of 見送り.  Not
            shown once the race is settled. */
         if (!(detail.result && detail.result.status === '確定')) {
-          var lines = detail.seisenPick ? seisenPlanText(detail.seisenPick) : [];
+          /* 買い目 gate (owner, 2026-12-20): the 厳選 pick's lines
+             are put forward only on races with an 期待値馬; the
+             ◎'s 複勝 line stays on every race, so the pick's own
+             複勝 suppresses it only when the pick is shown. */
+          var lines = (hasSignals && detail.seisenPick) ? seisenPlanText(detail.seisenPick) : [];
           var hp = honmeiPlace(detail);
-          if (hp && !(detail.seisenPick && seisenHasPlace(detail.seisenPick)))
+          if (hp && !(hasSignals && detail.seisenPick && seisenHasPlace(detail.seisenPick)))
             lines = lines.concat(['複勝 ' + hp.number + '番']);
           var betBox = el('div', 'aim-bets' + (lines.length ? '' : ' none'));
           betBox.appendChild(el('span', 'aim-bets-label', '買い目'));
@@ -3206,7 +3224,13 @@
       loadSignals().then(function (signals) {
         var entries = signalEntries(signals, id);
         if (!entries.length) return;
+        hasSignals = true;
         entries.forEach(function (e) { sigByNo[Number(e.number)] = e; });
+        if (RACE_BETS && app.contains(tags)) {
+          var bchip = el('a', 'bet-chip', '買い目');
+          bchip.href = '#/b/' + encodeURIComponent(String(id));
+          tags.insertBefore(bchip, tags.firstChild);
+        }
         if (app.contains(cardBox)) drawCard();
       }).catch(function () { /* no signals file: card stays as drawn */ });
       /* The 厳選 pick arrives with the scope file; when this race
