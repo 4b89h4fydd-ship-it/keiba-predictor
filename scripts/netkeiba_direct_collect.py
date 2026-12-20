@@ -765,7 +765,7 @@ def _speed_main_table(soup):
     地方とも全レース3頭だけになった実測を受けて、
     2026-12-20 に変更）。
     """
-    best = None  # (指数見出しあり, 行数, table)
+    best = None  # (距離/コース見出しあり, 指数見出しあり, 行数, table)
     for table in soup.find_all("table"):
         rows = table.find_all("tr")
         if len(rows) < 3:
@@ -778,10 +778,16 @@ def _speed_main_table(soup):
         if "馬名" not in head_text:
             continue
         has_speed = "最高" in head_text or "平均" in head_text
-        if best is None \
-                or (has_speed, len(rows)) > (best[0], best[1]):
-            best = (has_speed, len(rows), table)
-    return best[2] if best else None
+        # 同じページに近5走の Past 表（2段見出し・過去1年最高／
+        # 5走平均）が同居すると、見出し行の分だけ行数が多く
+        # なり主表より優先されてしまう。Past 表には距離／
+        # コース列が無く、掴むと同距離・同コースが欠け近走も
+        # ずれるため、距離／コース見出しのある表を最優先する。
+        has_summary = "距離" in head_text or "コース" in head_text
+        score = (has_summary, has_speed, len(rows))
+        if best is None or score > best[0]:
+            best = (score, table)
+    return best[1] if best else None
 
 
 def _speed_table_parse(html: str, want_recent5: bool):
