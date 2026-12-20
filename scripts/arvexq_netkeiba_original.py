@@ -22,24 +22,33 @@ and stopped when its tokens ran out).  It is now "ネット競馬のデータ
     lane buys only those.
 
 Materials used (rewrite/data/nk_materials/<date>*.json, collected
-nightly with the premium login): time index (best / recent-5
-average / distance / course / last run / trend), best time at the
-race distance, head-to-head record, sire course record, siblings,
-newspaper marks, training grade, the netkeiba pace forecast
-(start / 3rd / 4th corner position), running style, the horse
-analysis grades, course jockey / trainer records, the form
-deviation, and the stable comment's tone.  The odds fields the
-materials also carry (odds.*, oddsForecast) are NOT read.
+nightly with the premium login): the netkeiba speed index (best /
+recent-5 average / distance / course / last run / trend) and the
+netkeiba pace forecast (start / 3rd / 4th corner position) plus
+the running style — nothing else.  Owner design (2026-12-20:
+"ネット競馬の指数を使ってやぞ。展開もネット競馬のやつみて
+オリジナルで指数だすんやで"): the base is netkeiba's index and
+netkeiba's pace forecast, and the original index below is
+derived from those two only.  The other collected materials
+(newspaper marks, training grade, horse analysis, comments,
+course records, ...) are NOT inputs, the own-data model is NOT
+blended in, and the odds fields the materials also carry
+(odds.*, oddsForecast) are NOT read.
 
 Model: a logistic regression on within-race percentiles of those
 signals (plus a missing flag per signal), trained walk-forward on
 every settled race dated BEFORE the target date (labels: the
 settled odds-free datasets rewrite/data/oddsfree_{nar,jra}/
 dataset.json), with a softmax temperature fitted on the latest
-dates of the training side only.  Scenario, bias and the ticket
-shape are the procedure's computed steps from arvexq_four_pillar;
-the scenario's pace points also enter the score (x0.25, owner
-2026-12-13) — the bias does not.
+dates of the training side only; a LightGBM lambdarank model over
+the same signals, when it trains, supplies the dealt probability.
+Scenario, bias and the ticket shape are the procedure's computed
+steps from arvexq_four_pillar, carried for display only — the
+scenario's pace points (computed from the horses' own past runs)
+no longer enter the score; the pace in the score is netkeiba's
+forecast above.  The nk_best context overlay stays: it is a
+reading of the netkeiba index itself (the race the member-best
+index was set in).
 
 Output: rewrite/data/original_researched/<date>.json in the same
 block shape the attach step (arvexq_researched_original) reads,
@@ -93,32 +102,26 @@ FEATURES = {
     "nk_course": "タイム指数（同コース）",
     "nk_last": "タイム指数（前走）",
     "nk_trend": "タイム指数の上昇傾向",
-    "best_time": "この距離の持ち時計",
-    "h2h": "対戦成績",
-    "sire_course": "父のこのコース成績",
-    "siblings": "兄弟の勝ち上がり",
-    "press": "新聞の印",
-    "press_top": "新聞の◎の数",
-    "train_grade": "調教評価",
     "pace_start": "スタートの位置取り予想",
     "pace_c3": "3コーナーの位置取り予想",
     "pace_c4": "4コーナーの位置取り予想",
     "style": "脚質",
-    "ha_overall": "馬分析の総合評価",
-    "ha_sections": "馬分析の項目評価",
-    "trainer_course": "調教師のこのコース成績",
-    "jockey_course": "騎手のこのコース成績",
-    "form_dev": "調子の偏差値",
-    "comment": "厩舎コメント",
-    "prev_fin": "前走の着順",
     # 競馬ブック features (kb_press / kb_press_top / kb_cpu /
     # kb_danwa / kb_arrow) were removed on 2026-12-13 (owner
     # decision: 競馬ブックを外す). The source is no longer
     # collected, and its materials are no longer inputs here.
+    # The other materials that used to enter the score (best
+    # time, head-to-head, sire course, siblings, newspaper
+    # marks, training grade, horse analysis, course jockey /
+    # trainer records, form deviation, stable comment, last
+    # finish) were removed on 2026-12-20 (owner design: the
+    # base is the netkeiba speed index and the netkeiba pace
+    # forecast only).  They stay in the collected materials
+    # for other uses; they no longer feed the original index.
 }
 #: Features where a SMALLER raw value is better (negated before
 #: the percentile so that 1.0 always reads "best in the field").
-LOWER_IS_BETTER = {"best_time", "pace_start", "pace_c3", "pace_c4", "style"}
+LOWER_IS_BETTER = {"pace_start", "pace_c3", "pace_c4", "style"}
 #: Features that are positions, not strengths: never cited as a
 #: reason on their own.
 NOT_A_REASON = {"pace_start", "pace_c3", "pace_c4", "style"}
@@ -657,26 +660,13 @@ def _reasons(n, pcts, raws, contrib, field_size) -> list[dict]:
     return out
 
 
-#: 地方の合体版 (2026-12-09): log p = A*log p_netkeiba + B*own score,
-#: fitted on 451 NAR races (11/19-12/08, walk-forward predictions).
-BLEND_A, BLEND_B = 0.60, 0.89
-OWN_DIR = DATA / "owndata_scores"
-
-
-def load_own(date: str) -> dict:
-    d = _load_json(OWN_DIR / f"{date}.json")
-    return (d or {}).get("races") or {} if isinstance(d, dict) else {}
-
-
-def blend_own(p: np.ndarray, field: list[int], own_race: dict | None):
-    """NAR only: mix in the own-data model when it scored every runner."""
-    if not own_race or any(str(n) not in own_race for n in field):
-        return p, False
-    z = BLEND_A * np.log(np.maximum(p, 1e-9)) + BLEND_B * np.array(
-        [float(own_race[str(n)]) for n in field])
-    z -= z.max()
-    q = np.exp(z)
-    return q / q.sum(), True
+#: The 地方 own-data blend (2026-12-09: log p = A*log p_netkeiba
+#: + B*own score, fitted on 451 NAR races) was removed on
+#: 2026-12-20 (owner design: the base is netkeiba's speed index
+#: and pace forecast only — the own-data model is not part of
+#: the base).  build_block still accepts an own_race argument
+#: for call compatibility and ignores it; ownDataBlend is
+#: always False now.
 
 
 # ------------------------------------------- rank model (2026-12-12)
@@ -848,15 +838,17 @@ RANK: dict | None = None
 #: 2026-12-13, when the owner dropped the source entirely
 #: (競馬ブックを外す): it is no longer collected, so it is neither
 #: an input nor a gate requirement, and its absence is not a defect.
+#: 2026-12-20 (owner design: base = netkeiba index + pace
+#: forecast only): the gate follows the base.  The newspaper
+#: marks, jockey and last-finish groups are no longer inputs,
+#: so their absence no longer withholds a race; only the speed
+#: index group — the base itself — is required.
 GATE_GROUPS = {
-    "タイム指数": ("nk_best",),
-    "新聞の印": ("press",),
-    "騎手": ("jockey_course",),
-    "前走": ("prev_fin",),
+    "タイム指数": ("nk_best", "nk_avg5", "nk_dist", "nk_course", "nk_last"),
 }
 GATE_REQUIRED = {
-    "jra": ("タイム指数", "新聞の印", "騎手", "前走"),
-    "nar": ("タイム指数", "新聞の印", "騎手", "前走"),
+    "jra": ("タイム指数",),
+    "nar": ("タイム指数",),
 }
 GATE_MIN_SHARE = 0.5
 #: Day-level alarm: this share of a circuit's races withheld means a
@@ -887,13 +879,21 @@ def material_gate(rid: str, field: list[int], pcts: dict) -> list[str]:
 #: the exact current dealing rule): 0.25 left every yardstick
 #: within noise and tilted the 地方 ◎ win rate up, while >= 0.5
 #: cost winner coverage (-9pt on the exact mirror) and hurt 中央.
-PACE_WEIGHT = 0.25
+#: 2026-12-20 (owner design: 展開はネット競馬のやつを見る): the
+#: default is 0 again — these pace points are computed from the
+#: horses' own past runs, not from netkeiba, so they no longer
+#: enter the score.  Pace enters through the netkeiba pace
+#: forecast features instead, and the scenario stays display
+#: only.  A positive ARVEXQ_ORIGINAL_PACE_WEIGHT restores the
+#: 2026-12-13 wiring per run.
+PACE_WEIGHT = 0.0
 
 
 def pace_weight() -> float:
     """PACE_WEIGHT, overridable per run with
-    ARVEXQ_ORIGINAL_PACE_WEIGHT (0 restores the pre-2026-12-13
-    behaviour: scenario computed for display only)."""
+    ARVEXQ_ORIGINAL_PACE_WEIGHT (a positive value restores the
+    2026-12-13 behaviour: the scenario's pace points enter the
+    score; the default 0 keeps the scenario display-only)."""
     raw = os.environ.get("ARVEXQ_ORIGINAL_PACE_WEIGHT")
     if not raw:
         return PACE_WEIGHT
@@ -1173,9 +1173,8 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         print("NK_ORIGINAL_SCENARIO_WARN", rid, repr(exc))
     if RANK:
         p = _soft(RANK["model"].predict(rank_features(rid, field, raws)), RANK["T"])
-    blended = False
-    if rid.startswith("nar-"):
-        p, blended = blend_own(p, field, own_race)
+    # (2026-12-20: no own-data blend — see the note at BLEND's
+    # former home.  own_race is ignored.)
     # --- pace （展開）: the scenario's pace points enter the
     # probability in log space, p' ∝ p * exp(W * pace / T) -- for
     # the base model exactly "add W * pace to the score before its
@@ -1256,15 +1255,14 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         "method": METHOD,
         "generation": "model",
         "oddsUsed": False,
-        "probabilityMethod": (f"logistic regression over within-race percentiles of the "
-                              f"race materials, softmax T={fitted['T']:.2f}; no odds"
-                              + (f"; blended with the own-data model (official results, "
-                                 f"LightGBM) A={BLEND_A} B={BLEND_B}" if blended else "")
+        "probabilityMethod": (f"original index from the netkeiba speed index and pace "
+                              f"forecast only (within-race percentiles, softmax "
+                              f"T={fitted['T']:.2f}); no odds, no market, no own-data model"
                               + (f"; pace position points x{w_pace:g} in the score"
                                  if pace_applied else "")
                               + (f"; nk_best context points x{w_ctx:g} in the score"
                                  if ctx_applied else "")),
-        "ownDataBlend": blended,
+        "ownDataBlend": False,
         "aggregateThrough": fitted["through"],
         "trainRaces": fitted["races"],
         "materialsCoverage": f"{covered}/{len(field)}",
@@ -1291,7 +1289,6 @@ def build_day(date: str) -> dict:
     if not isinstance(day, dict):
         raise SystemExit(f"no day pack for {date}")
     mats = load_materials(date)
-    own = load_own(date)
     results_dir = DATA / "research" / "results"
     agg = fp._load_aggregates(results_dir, date) if results_dir.is_dir() else None
     details = {}
@@ -1310,7 +1307,7 @@ def build_day(date: str) -> dict:
             skipped.append(rid)
             continue
         try:
-            blk = build_block(rid, det, mr, fitted, agg, details, own.get(rid))
+            blk = build_block(rid, det, mr, fitted, agg, details, None)
         except Exception as exc:  # one broken race must not kill the day
             withheld[rid] = {"missing": ["生成エラー"]}
             print("NK_ORIGINAL_RACE_ERROR", rid, repr(exc))
