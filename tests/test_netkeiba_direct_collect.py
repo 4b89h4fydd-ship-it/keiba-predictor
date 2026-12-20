@@ -244,6 +244,43 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(result["2"]["nk_recent"], [None, 29, 51])
         self.assertEqual(result["3"]["nk_avg5"], -6)
 
+    def test_speed_main_picks_full_table_not_small_or_past(self):
+        # 2026-12-19 実測: 主表の前に小さい表（先頭3頭）があり
+        # 最初の表を掴むと3頭しか読めなかった。近5走 Past 表
+        # （2段見出し）が同居すると行数では主表を上回るため、
+        # 距離／コース列のある主表を選ばなければならない。
+        def rows(n, best0):
+            return "".join(
+                f"<tr><td>{i}</td><td>ウマ{i}</td>"
+                f"<td>{best0 + i}</td><td>{60 + i}</td><td>55</td>"
+                f"<td>56</td><td>57</td><td>58</td><td>59</td></tr>"
+                for i in range(1, n + 1))
+        hdr = ("<tr><th>馬番</th><th>馬名</th><th>最高</th>"
+               "<th>5走平均</th><th>距離</th><th>コース</th>"
+               "<th>3走前</th><th>2走前</th><th>前走</th></tr>")
+        small = f"<table>{hdr}{rows(3, 70)}</table>"
+        main = f"<table>{hdr}{rows(12, 90)}</table>"
+        past_hdr = ("<tr><th>馬番</th><th>馬名</th>"
+                    "<th>過去1年最高</th><th>5走平均</th>"
+                    "<th colspan=5>近走成績</th></tr>"
+                    "<tr><th></th><th></th><th></th><th></th>"
+                    "<th>5走前</th><th>4走前</th><th>3走前</th>"
+                    "<th>2走前</th><th>前走</th></tr>")
+        past_rows = "".join(
+            f"<tr><td>{i}</td><td>ウマ{i}</td>"
+            f"<td>東京芝1600 S {80 + i} (-20)</td><td>{60 + i}</td>"
+            f"<td>-</td><td>-</td><td>57</td><td>58</td>"
+            f"<td>59</td></tr>" for i in range(1, 13))
+        past = f"<table>{past_hdr}{past_rows}</table>"
+        for html in (small + main, small + main + past,
+                     small + past + main):
+            result = nk._speed_table_parse(html, want_recent5=False)
+            self.assertEqual(len(result), 12)
+            self.assertEqual(result["1"]["nk_best"], 91)
+            self.assertEqual(result["1"]["nk_dist"], 55)
+            self.assertEqual(result["1"]["nk_course"], 56)
+            self.assertEqual(result["1"]["nk_recent"], [57, 58, 59])
+
     def test_speed_recent5(self):
         result = nk._speed_table_parse(SPEED5_HTML, want_recent5=True)
         self.assertEqual(result["1"], [53, 59, 57, 34, 28])
