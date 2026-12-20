@@ -22,18 +22,50 @@ and stopped when its tokens ran out).  It is now "ネット競馬のデータ
     lane buys only those.
 
 Materials used (rewrite/data/nk_materials/<date>*.json, collected
-nightly with the premium login): the netkeiba speed index (best /
-recent-5 average / distance / course / last run / trend) and the
-netkeiba pace forecast (start / 3rd / 4th corner position) plus
-the running style — nothing else.  Owner design (2026-12-20:
-"ネット競馬の指数を使ってやぞ。展開もネット競馬のやつみて
-オリジナルで指数だすんやで"): the base is netkeiba's index and
-netkeiba's pace forecast, and the original index below is
-derived from those two only.  The other collected materials
-(newspaper marks, training grade, horse analysis, comments,
-course records, ...) are NOT inputs, the own-data model is NOT
-blended in, and the odds fields the materials also carry
-(odds.*, oddsForecast) are NOT read.
+nightly with the premium login) — the original index is a
+numericisation of netkeiba's own contents ONLY, in six groups
+(owner design 2026-12-20, confirmed with the app's screens):
+  1. the netkeiba speed index (best / recent-5 average /
+     distance / course / last run / trend);
+  2. the netkeiba pace forecast (start / 3rd / 4th corner
+     position) plus the running style;
+  3. each horse's basic information (its past runs as netkeiba
+     lists them: last finish, top-3 rate over the last five)
+     and its pedigree (the sire's record on this course, the
+     siblings' wins);
+  4. each horse's data-analysis tab (the overall grade and the
+     six section values — course / distance / pedigree /
+     rotation / frame / other — read as the tab's numeric
+     scores where the collection carries them, else its
+     judgements);
+  5. the race's data analysis / course analysis (the jockey's
+     and trainer's records on this course from its persons
+     tables, and the frame table's top-3 rate for the horse's
+     own frame);
+  6. pedigree is group 3/4's shared source, as on the screens.
+Everything else stays out: newspaper marks, training grade,
+stable comments, best time, head-to-head, form deviation and
+the own-data model are NOT inputs, and the odds fields the
+materials also carry (odds.*, oddsForecast) are NOT read.
+
+Corrections to the index numbers move in 1% steps (owner
+2026-12-20: "数字も1パーセントずつ補正していく").  Any
+weight that scales a correction is applied in multiples of
+CORRECTION_STEP (0.01) — a result-check adjustment never lands
+in one large jump — and the probabilityMethod line on each
+block carries the same note.
+
+Output (owner 2026-12-20): the finished index deals every
+horse a win probability and a top-3 probability (the top-3
+one is a fitted monotone map of the win one, rescaled to the
+three placed horses) and grades it S / A / B / C by the top-3
+probability (S >= 60%, A >= 45%, B >= 30%, else C).  The
+marks are then dealt on that result with the day's weather
+and going taken in once more: the dealing order is the
+top-3 order, moved by each horse's own record on today's
+going group where it has one, and marks run ◎○▲△☆注 until
+the win probabilities add up to 75% — at most six horses,
+with no minimum count.
 
 Model: a logistic regression on within-race percentiles of those
 signals (plus a missing flag per signal), trained walk-forward on
@@ -83,8 +115,13 @@ MATERIALS = DATA / "nk_materials"
 PACKS = ROOT / "arvexq" / "ui" / "static" / "api-static"
 OUT_DIR = DATA / "original_researched"
 METHOD = "arvexq-original-model-v1"  # neutral name in public files (2026-12-09)
-MARKS = ("◎", "○", "▲", "△", "☆")
-MARK_CUMULATIVE, MARK_MIN, MARK_MAX = 0.75, 2, 8
+MARKS = ("◎", "○", "▲", "△", "☆", "注")
+#: Marks are dealt in the going-adjusted top-3 order until
+#: the win probabilities add up to MARK_CUMULATIVE, at most
+#: MARK_MAX horses, with no minimum count (owner 2026-12-20:
+#: 印は多くて6頭まで、該当がなければ頭数は合わせない).
+MARK_CUMULATIVE, MARK_MAX = 0.75, 6
+MARK_SEQUENCE = MARKS
 MIN_TRAIN_RACES = 60
 JST = timezone(timedelta(hours=9))
 
@@ -95,30 +132,54 @@ SECTION_POINTS = {"◎": 3, "○": 2, "◯": 2, "△": 1, "×": 0, "✕": 0}
 STYLE_ORD = {"逃げ": 0, "先行": 1, "差し": 2, "追込": 3, "追い込み": 3}
 
 #: Feature name -> Japanese label used in the per-horse reasons.
+#: The features are exactly the six netkeiba input groups of
+#: the module docstring (owner design 2026-12-20): speed index,
+#: pace forecast, per-horse basic information + pedigree,
+#: per-horse data analysis, race course analysis.  Nothing
+#: else is an input.
 FEATURES = {
+    # 1. netkeiba speed index
     "nk_best": "タイム指数（最高値）",
     "nk_avg5": "タイム指数（近5走平均）",
     "nk_dist": "タイム指数（同距離）",
     "nk_course": "タイム指数（同コース）",
     "nk_last": "タイム指数（前走）",
     "nk_trend": "タイム指数の上昇傾向",
+    # 2. netkeiba pace forecast
     "pace_start": "スタートの位置取り予想",
     "pace_c3": "3コーナーの位置取り予想",
     "pace_c4": "4コーナーの位置取り予想",
     "style": "脚質",
-    # 競馬ブック features (kb_press / kb_press_top / kb_cpu /
-    # kb_danwa / kb_arrow) were removed on 2026-12-13 (owner
-    # decision: 競馬ブックを外す). The source is no longer
-    # collected, and its materials are no longer inputs here.
-    # The other materials that used to enter the score (best
-    # time, head-to-head, sire course, siblings, newspaper
-    # marks, training grade, horse analysis, course jockey /
-    # trainer records, form deviation, stable comment, last
-    # finish) were removed on 2026-12-20 (owner design: the
-    # base is the netkeiba speed index and the netkeiba pace
-    # forecast only).  They stay in the collected materials
-    # for other uses; they no longer feed the original index.
+    # 3. per-horse basic information (past runs) and pedigree
+    "prev_fin": "前走の着順",
+    "form_top3": "近5走の3着内率",
+    "sire_course": "父の当コース成績",
+    "siblings": "兄弟の勝ち数",
+    # 4. per-horse data analysis (overall grade + section values)
+    "ha_overall": "データ分析の総合評価",
+    "ha_course": "データ分析（コース適性）",
+    "ha_dist": "データ分析（距離適性）",
+    "ha_blood": "データ分析（血統）",
+    "ha_rota": "データ分析（ローテ）",
+    "ha_frame": "データ分析（枠順）",
+    "ha_other": "データ分析（その他）",
+    # 5. race data analysis / course analysis
+    "jockey_course": "コース分析（騎手のコース成績）",
+    "trainer_course": "コース分析（調教師のコース成績）",
+    "course_frame": "コース分析（枠順の3着内率）",
+    # 競馬ブック features were removed on 2026-12-13 (owner
+    # decision: 競馬ブックを外す).  Newspaper marks, training
+    # grade, stable comments, best time, head-to-head and form
+    # deviation are not among the owner's six input groups and
+    # stay out of the index (they remain in the collected
+    # materials for other uses).
 }
+#: The data-analysis tab's sections, by their page names, onto
+#: this model's section features （産駒 is the tab's pedigree
+#: section, as on the screens).
+HA_SECTIONS = (("コース", "ha_course"), ("距離", "ha_dist"),
+               ("産駒", "ha_blood"), ("ローテ", "ha_rota"),
+               ("枠順", "ha_frame"), ("その他", "ha_other"))
 #: Features where a SMALLER raw value is better (negated before
 #: the percentile so that 1.0 always reads "best in the field").
 LOWER_IS_BETTER = {"pace_start", "pace_c3", "pace_c4", "style"}
@@ -239,12 +300,6 @@ def horse_raw(h: dict, race_distance) -> dict:
         older = [v for v in recent[2:] if v is not None]
         if newer and older:
             f["nk_trend"] = sum(newer) / len(newer) - sum(older) / len(older)
-    bt = h.get("bestTime") or {}
-    if isinstance(bt, dict) and race_distance and _num(bt.get("distance")) == _num(race_distance):
-        f["best_time"] = _num(bt.get("seconds"))
-    hh = h.get("headToHead") or {}
-    if isinstance(hh, dict) and (hh.get("duels") or 0) > 0:
-        f["h2h"] = _shrunk(hh.get("ahead"), hh.get("duels"), 0.5, 3.0)
     ped = h.get("pedigree") or {}
     sc = ped.get("sireCourse") if isinstance(ped, dict) else None
     if isinstance(sc, dict):
@@ -252,18 +307,6 @@ def horse_raw(h: dict, race_distance) -> dict:
     sib = ped.get("siblings") if isinstance(ped, dict) else None
     if isinstance(sib, dict) and (sib.get("count") or 0) > 0:
         f["siblings"] = _shrunk(sib.get("wins"), sib.get("count"), 0.3, 3.0)
-    press = h.get("press") or {}
-    marks = press.get("marks") if isinstance(press, dict) else None
-    if isinstance(marks, dict):
-        pts = [PRESS_POINTS.get(str(m).strip(), 0) for m in marks.values()]
-        f["press"] = float(sum(pts))
-        f["press_top"] = float(sum(1 for m in marks.values() if str(m).strip() == "◎"))
-    g = h.get("grade")
-    if g is None and isinstance(press, dict) and press.get("chokyo"):
-        tail = str(press["chokyo"]).strip()[-1:]
-        g = tail if tail in GRADE_POINTS else None
-    if g is not None and str(g).strip() in GRADE_POINTS:
-        f["train_grade"] = float(GRADE_POINTS[str(g).strip()])
     pace = h.get("pace") or {}
     if isinstance(pace, dict):
         for key, name in (("start", "pace_start"), ("corner3", "pace_c3"),
@@ -279,12 +322,19 @@ def horse_raw(h: dict, race_distance) -> dict:
         ov = str(ha.get("overall") or "").strip()
         if ov in GRADE_POINTS:
             f["ha_overall"] = float(GRADE_POINTS[ov])
-        secs = ha.get("sections")
-        if isinstance(secs, dict):
-            pts = [SECTION_POINTS[str(v).strip()] for v in secs.values()
-                   if str(v).strip() in SECTION_POINTS]
-            if pts:
-                f["ha_sections"] = sum(pts) / len(pts)
+        secs = ha.get("sections") if isinstance(ha.get("sections"), dict) else {}
+        scores = ha.get("scores") if isinstance(ha.get("scores"), dict) else {}
+        for sec_name, feat in HA_SECTIONS:
+            # The tab's numeric score (its radar value) is the
+            # input where the collection carries it; the
+            # judgement is the same tab's value in mark form
+            # and maps onto the same 0-5 scale.
+            v = _num(scores.get(sec_name))
+            if v is None:
+                mark = str((secs or {}).get(sec_name) or "").strip()
+                if mark in SECTION_POINTS:
+                    v = SECTION_POINTS[mark] * (5.0 / 3.0)
+            f[feat] = v
     cp = h.get("coursePersons") or {}
     if isinstance(cp, dict):
         t = cp.get("trainer")
@@ -293,13 +343,9 @@ def horse_raw(h: dict, race_distance) -> dict:
         j = cp.get("jockey")
         if isinstance(j, dict):
             f["jockey_course"] = _shrunk(j.get("wins"), j.get("starts"), 0.08, 30.0)
-    f["form_dev"] = _num(h.get("nkFormDev"))
     f["prev_fin"] = _num(h.get("_prev_fin"))
-    text = h.get("stableComment") or h.get("comment_text")
-    if isinstance(text, dict):
-        text = text.get("text") or text.get("comment")
-    if text:
-        f["comment"] = float(fp._comment_points(str(text)))
+    f["form_top3"] = _num(h.get("_form_top3"))
+    f["course_frame"] = _num(h.get("_course_frame"))
     return f
 
 
@@ -382,6 +428,122 @@ def with_prev(rid: str, horses: dict) -> dict:
     return out
 
 
+def form_top3_map(rid: str) -> dict[int, float]:
+    """{horse number: share of top-3 finishes over the last
+    five starts before this race}, from the pack detail's past
+    runs (the horse's basic information as netkeiba lists it).
+    Races without a pack detail yield nothing."""
+    date = rid[4:14]
+    out: dict[int, float] = {}
+    det = _detail(rid)
+    if isinstance(det, dict) and det.get("horses"):
+        for h in det["horses"]:
+            if not isinstance(h, dict) or not h.get("horseNumber"):
+                continue
+            runs = [x for x in _detail_runs(h)
+                    if str(x.get("date") or "") < date
+                    and isinstance(x.get("finish"), int)
+                    and not isinstance(x.get("finish"), bool)]
+            if not runs:
+                continue
+            last5 = runs[:5]
+            out[int(h["horseNumber"])] = \
+                sum(1 for x in last5 if x["finish"] <= 3) / len(last5)
+    return out
+
+
+def course_frame_map(rid: str, mat_race) -> dict[int, float]:
+    """{horse number: shrunk top-3 rate of the horse's frame}
+    from the race's netkeiba course-analysis table （有利な
+    枠順）.  Its stats rows are keyed by frame ("1枠", ...);
+    a table that carries only the entrant list (no stats rows)
+    yields nothing, and the feature stays missing."""
+    ca = (mat_race or {}).get("courseAnalysis") or {}
+    table = ca.get("有利な枠順") or {}
+    rows = table.get("行") or []
+    frame_rate: dict[int, float] = {}
+    for row in rows:
+        if not isinstance(row, list) or len(row) < 8:
+            continue
+        label = str(row[2]).strip()
+        if not label.endswith("枠") or not label[:-1].isdigit():
+            continue
+        counts = [_num(row[i]) for i in (3, 4, 5, 7)]
+        if any(v is None for v in counts):
+            continue
+        v = _shrunk(counts[0] + counts[1] + counts[2], counts[3],
+                    0.25, 30.0)
+        if v is not None:
+            frame_rate[int(label[:-1])] = v
+    if not frame_rate:
+        return {}
+    det = _detail(rid) or {}
+    out: dict[int, float] = {}
+    for h in det.get("horses") or []:
+        if isinstance(h, dict) and h.get("horseNumber") \
+                and _num(h.get("frameNumber")):
+            v = frame_rate.get(int(h["frameNumber"]))
+            if v is not None:
+                out[int(h["horseNumber"])] = v
+    return out
+
+
+#: Going groups for the mark dealing's weather/going
+#: re-check: a heavy surface （重・不良） is one group, the
+#: others stand alone.
+GOING_GROUPS = ({"良"}, {"稍重"}, {"重", "不良"})
+
+
+def going_fit_map(rid: str, condition) -> dict[int, float]:
+    """{horse number: top-3 rate over its past runs on
+    today's going group}, from the pack detail's past runs
+    (netkeiba's per-run going).  The marks are dealt on the
+    index first and then re-adjusted by this record (owner
+    2026-12-20: 当日の天候・馬場状態を再度加味して印を出す).
+    A horse needs at least two past runs in the group to be
+    adjusted at all; with no going on the detail, nothing is
+    adjusted."""
+    if not condition:
+        return {}
+    group = next((g for g in GOING_GROUPS if condition in g),
+                 {condition})
+    date = rid[4:14]
+    det = _detail(rid) or {}
+    out: dict[int, float] = {}
+    for h in det.get("horses") or []:
+        if not isinstance(h, dict) or not h.get("horseNumber"):
+            continue
+        runs = [x for x in _detail_runs(h)
+                if str(x.get("date") or "") < date
+                and isinstance(x.get("finish"), int)
+                and not isinstance(x.get("finish"), bool)
+                and str(x.get("condition") or "") in group]
+        if len(runs) < 2:
+            continue
+        out[int(h["horseNumber"])] = \
+            sum(1 for x in runs if x["finish"] <= 3) / len(runs)
+    return out
+
+
+def with_stamps(rid: str, horses: dict, mat_race=None) -> dict:
+    """with_prev, plus the other derived stamps the features
+    read: "_form_top3" （近走， group 3) and "_course_frame"
+    （コース分析の枠順， group 5)."""
+    out = with_prev(rid, horses)
+    fm = form_top3_map(rid)
+    cm = course_frame_map(rid, mat_race)
+    if not fm and not cm:
+        return out
+    out = dict(out)
+    for src, stamp in ((fm, "_form_top3"), (cm, "_course_frame")):
+        for n, v in src.items():
+            key = str(n) if str(n) in out or n not in out else n
+            h = dict(out.get(key) or {})
+            h[stamp] = v
+            out[key] = h
+    return out
+
+
 def race_matrix(horses: dict, field: list[int], race_distance):
     """Rows (one per horse in `field`) of within-race percentiles
     plus missing flags, and the raw values."""
@@ -430,6 +592,7 @@ def _detail(rid: str):
 
 def _training_set(before: str, labels: dict):
     rows, ys, groups, dates = [], [], [], []
+    group_races: dict = {}
     by_date: dict = {}
     for rid, lab in labels.items():
         if lab["date"] < before:
@@ -441,8 +604,9 @@ def _training_set(before: str, labels: dict):
             lab = labels[rid]
             if not mr or len(lab["field"]) < 3 or lab["winner"] not in lab["field"]:
                 continue
-            X, _, _ = race_matrix(with_prev(rid, mr["horses"]), lab["field"], _race_distance(rid, mr))
+            X, _, _ = race_matrix(with_stamps(rid, mr["horses"], mr), lab["field"], _race_distance(rid, mr))
             gid = len(groups)
+            group_races[gid] = (rid, list(lab["field"]))
             for i, n in enumerate(lab["field"]):
                 rows.append(X[i])
                 ys.append(1 if n == lab["winner"] else 0)
@@ -450,7 +614,79 @@ def _training_set(before: str, labels: dict):
                 dates.append(date)
     if not rows:
         return None
-    return np.array(rows), np.array(ys), np.array(groups), np.array(dates)
+    return np.array(rows), np.array(ys), np.array(groups), np.array(dates), group_races
+
+
+def _fit_top3(model, T, X, g, group_races):
+    """(a, b) of the win->top-3 mapping P(top3) = sigmoid(b +
+    a * logit(win p)), fitted on the training races whose
+    full finish order is on file; None when too few.  The
+    index deals both probabilities (owner 2026-12-20), and
+    the top-3 one is this monotone map of the win one,
+    rescaled per race to sum to the number of placed horses."""
+    fin = _finish_orders()
+    probs = _race_softmax(model.decision_function(X), g, T)
+    xs, ys = [], []
+    used = 0
+    for gid, (rid, field) in group_races.items():
+        order = fin.get(rid)
+        if not order or any(n not in order for n in field):
+            continue
+        used += 1
+        m = g == gid
+        for i, n in enumerate(field):
+            p = float(probs[m][i])
+            p = min(max(p, 1e-6), 1 - 1e-6)
+            xs.append(math.log(p / (1 - p)))
+            ys.append(1 if order[n] <= 3 else 0)
+    if used < 30 or len(xs) < 300:
+        return None
+    clf = LogisticRegression(C=1000.0, max_iter=1000).fit(
+        np.array(xs).reshape(-1, 1), np.array(ys))
+    return float(clf.coef_[0][0]), float(clf.intercept_[0])
+
+
+def _top3_probs(p: np.ndarray, fitted, field: list[int]) -> np.ndarray:
+    """Per-horse top-3 probabilities from the dealt win
+    probabilities, rescaled to sum to min(3, field size)."""
+    ab = fitted.get("top3") if isinstance(fitted, dict) else None
+    if ab:
+        a, b = ab
+        pc = np.clip(p, 1e-6, 1 - 1e-6)
+        raw = 1.0 / (1.0 + np.exp(-(b + a * np.log(pc / (1 - pc)))))
+    else:
+        raw = 1.0 - (1.0 - p) ** 2.2
+    target = min(3.0, float(len(field)))
+    if raw.sum() > 0:
+        raw = raw * (target / raw.sum())
+    # Cap at 0.99, handing the capped excess back to the
+    # horses still below the cap so the sum stays on target.
+    # A capped horse never receives again.
+    capped = np.zeros(len(raw), dtype=bool)
+    for _ in range(len(raw) + 2):
+        over = (raw > 0.99) & ~capped
+        if not over.any():
+            break
+        excess = float((raw[over] - 0.99).sum())
+        raw[over] = 0.99
+        capped |= over
+        rest = ~capped
+        if not rest.any() or raw[rest].sum() <= 0:
+            break
+        raw[rest] += raw[rest] / raw[rest].sum() * excess
+    return np.minimum(raw, 0.99)
+
+
+#: Per-horse grades from the top-3 probability (owner
+#: 2026-12-20: the finished index grades every horse S/A/B/C).
+GRADE_RULE = (("S", 0.60), ("A", 0.45), ("B", 0.30))
+
+
+def _grade(top3: float) -> str:
+    for name, thr in GRADE_RULE:
+        if top3 >= thr:
+            return name
+    return "C"
 
 
 def _race_softmax(scores: np.ndarray, groups: np.ndarray, T: float) -> np.ndarray:
@@ -485,13 +721,13 @@ def _logloss(probs, ys, groups) -> float:
 #: it never had (train grade, head-to-head, comments...) stay missing.
 BACKFILL_DIR = DATA / "research" / "backfill"
 _BF_MAP = {"nk_best": "nk_best", "nk_avg5": "nk_avg5", "nk_dist": "nk_dist",
-           "nk_course": "nk_course", "press": "press_all",
+           "nk_course": "nk_course",
            "pace_start": "pace_start_pct", "pace_c3": "pace_c3_pct",
            "pace_c4": "pace_c4_pct", "style": "style_ord",
-           "ha_overall": "ha_overall", "ha_sections": "ha_sections",
+           "ha_overall": "ha_overall",
            "siblings": "siblings_wr", "sire_course": "sire_course_wr",
            "trainer_course": "course_trainer", "jockey_course": "course_jockey",
-           "form_dev": "form_dev", "prev_fin": "prev_fin"}
+           "prev_fin": "prev_fin"}
 _BF_CACHE: list | None = None
 
 
@@ -504,8 +740,6 @@ def _bf_matrix(rec: dict):
         for k, src in _BF_MAP.items():
             v = sig.get(src)
             r[k] = float(v) if isinstance(v, (int, float)) and not isinstance(v, bool) else None
-        v = sig.get("best_time")  # stored higher-is-better; ours is seconds
-        r["best_time"] = -float(v) if isinstance(v, (int, float)) else None
         raws[n] = r
     # 2026-12-12: the backfill never carried 前走 (0% of 23,841 JRA
     # runners); the results archive gives it for ~88%. Walk-forward on
@@ -555,7 +789,7 @@ def _bf_or_materials(rec: dict):
     mr = _MATS_CACHE[date].get(rid)
     field = [int(x) for x in rec.get("field") or []]
     if mr and field and all(str(n) in mr["horses"] or n in mr["horses"] for n in field):
-        X, _, _ = race_matrix(with_prev(rid, mr["horses"]), field, _race_distance(rid, mr))
+        X, _, _ = race_matrix(with_stamps(rid, mr["horses"], mr), field, _race_distance(rid, mr))
         return X, field
     return _bf_matrix(rec)
 
@@ -588,7 +822,7 @@ def fit(before: str, labels: dict):
     ts = _training_set(before, labels)
     if ts is None:
         return None
-    X, y, g, d = ts
+    X, y, g, d, group_races = ts
     if len(np.unique(g)) < MIN_TRAIN_RACES:
         return None
     # temperature on the latest ~20% of training dates, fitted by a
@@ -615,7 +849,8 @@ def fit(before: str, labels: dict):
     ya = np.concatenate([y] + [b[2] for b in bx]) if bx else y
     model = LogisticRegression(C=0.3, max_iter=3000).fit(Xa, ya)
     return {"model": model, "T": T, "races": int(len(np.unique(g))) + len(bx),
-            "through": max(ud)}
+            "through": max(ud),
+            "top3": _fit_top3(model, T, X, g, group_races)}
 
 
 def predict(fitted, horses: dict, field: list[int], race_distance):
@@ -757,8 +992,6 @@ def _rank_races(before: str, labels: dict) -> list:
                     for k, src in _BF_MAP.items():
                         v = sig.get(src)
                         r[k] = float(v) if isinstance(v, (int, float)) and not isinstance(v, bool) else None
-                    v = sig.get("best_time")
-                    r["best_time"] = -float(v) if isinstance(v, (int, float)) else None
                     raws[n] = r
                 out.append((date, rid, field, raws)); seen.add(rid)
     by_date: dict = {}
@@ -772,7 +1005,7 @@ def _rank_races(before: str, labels: dict) -> list:
             field = [int(n) for n in lab["field"]]
             if not mr or len(field) < 5 or rid not in fin or any(n not in fin[rid] for n in field):
                 continue
-            _, _, raws = race_matrix(with_prev(rid, mr["horses"]), field, _race_distance(rid, mr))
+            _, _, raws = race_matrix(with_stamps(rid, mr["horses"], mr), field, _race_distance(rid, mr))
             out.append((date, rid, field, {int(n): raws[n] for n in field}))
     return [(d, rid, field, rank_features(rid, field, raws), np.array([fin[rid][n] for n in field]))
             for d, rid, field, raws in sorted(out)]
@@ -889,16 +1122,33 @@ def material_gate(rid: str, field: list[int], pcts: dict) -> list[str]:
 PACE_WEIGHT = 0.0
 
 
+#: Corrections to the index numbers move in 1% steps (owner
+#: 2026-12-20: "数字も1パーセントずつ補正していく").  Every
+#: weight that scales a correction to the index — the pace
+#: points weight and the nk_best context weight below — is
+#: applied in multiples of this step, so an adjustment made
+#: from a result check is a 1%-grid move, never one large
+#: jump.  The probabilityMethod line on each block states the
+#: same rule.
+CORRECTION_STEP = 0.01
+
+
+def _stepped(w: float) -> float:
+    """A correction weight on the 1% grid."""
+    return round(w / CORRECTION_STEP) * CORRECTION_STEP
+
+
 def pace_weight() -> float:
     """PACE_WEIGHT, overridable per run with
     ARVEXQ_ORIGINAL_PACE_WEIGHT (a positive value restores the
     2026-12-13 behaviour: the scenario's pace points enter the
-    score; the default 0 keeps the scenario display-only)."""
+    score; the default 0 keeps the scenario display-only).
+    The applied weight is stepped to the 1% grid."""
     raw = os.environ.get("ARVEXQ_ORIGINAL_PACE_WEIGHT")
     if not raw:
         return PACE_WEIGHT
     try:
-        return float(raw)
+        return _stepped(float(raw))
     except ValueError:
         return PACE_WEIGHT
 
@@ -969,12 +1219,14 @@ BESTCTX_UNKNOWN = -0.3  # best's origin not traced at all
 
 def bestctx_weight() -> float:
     """Scale for the nk_best context points (1.0 = as validated;
-    ARVEXQ_ORIGINAL_BESTCTX_WEIGHT=0 turns the overlay off)."""
+    ARVEXQ_ORIGINAL_BESTCTX_WEIGHT=0 turns the overlay off).
+    The applied scale is stepped to the 1% grid
+    (CORRECTION_STEP): corrections move 1% at a time."""
     raw = os.environ.get("ARVEXQ_ORIGINAL_BESTCTX_WEIGHT")
     if not raw:
         return 1.0
     try:
-        return float(raw)
+        return _stepped(float(raw))
     except ValueError:
         return 1.0
 
@@ -1153,7 +1405,7 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                      and horses[str(n)].get("scratched"))]
     if len(field) < 2:
         return None
-    s, p, pcts, raws, contrib = predict(fitted, with_prev(rid, horses), field, _num(detail.get("distance")))
+    s, p, pcts, raws, contrib = predict(fitted, with_stamps(rid, horses, mat_race), field, _num(detail.get("distance")))
     missing = material_gate(rid, field, pcts)
     if missing:
         return {"_withheld": missing}
@@ -1210,19 +1462,33 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         p = p / p.sum()
     order = sorted(range(len(field)), key=lambda i: (-p[i], field[i]))
     rank = {field[i]: r + 1 for r, i in enumerate(order)}
-    # 印の数をレースに合わせる (owner 2026-12-12 "各レースに合った印を" ->
-    # "やって"): mark from the top until the probabilities add up to 75%,
-    # at least 2 and at most 8 runners; ◎○▲ then △ for the rest.
-    # Past 2,725 races: 地方 3.9 marks on average with the winner inside
-    # 79%, 中央 5.6 marks / 77%; ◎ itself is unchanged.
-    n_marks, acc = 0, 0.0
-    for i in order:
-        n_marks += 1
-        acc += float(p[i])
-        if acc >= MARK_CUMULATIVE or n_marks >= MARK_MAX:
+    # Each horse gets a win probability and a top-3
+    # probability from the finished index, and an S/A/B/C
+    # grade from the top-3 probability (owner 2026-12-20).
+    p_by = {field[i]: float(p[i]) for i in range(len(field))}
+    top3_arr = _top3_probs(p, fitted, field)
+    top3_by = {field[i]: float(top3_arr[i]) for i in range(len(field))}
+    # 印は、そのうえで当日の天候・馬場状態を再度加味して出す
+    # (owner 2026-12-20): the dealing order is the top-3
+    # order, with a horse that has a record on today's going
+    # group moved by that record (factor 0.85..1.15); horses
+    # without such a record are not adjusted.  Marks run
+    # ◎○▲△☆注 from the top of that order until the win
+    # probabilities add up to 75%, at most 6 horses and with
+    # no minimum — the count is whatever qualifies, never
+    # padded or squeezed to a number.
+    going = going_fit_map(rid, detail.get("condition"))
+    adj = {n: top3_by[n] * (0.85 + 0.30 * going[n]) if n in going
+           else top3_by[n] for n in field}
+    mark_order = sorted(field,
+                        key=lambda n: (-adj[n], -top3_by[n], n))
+    marks_assigned: dict[int, str] = {}
+    acc = 0.0
+    for pos, n in enumerate(mark_order):
+        if pos >= MARK_MAX or (pos > 0 and acc >= MARK_CUMULATIVE):
             break
-    n_marks = max(MARK_MIN, min(n_marks, len(field)))
-    marks_by_rank = {r: (("◎", "○", "▲")[r - 1] if r <= 3 else "△") for r in range(1, n_marks + 1)}
+        marks_assigned[n] = MARK_SEQUENCE[pos]
+        acc += p_by[n]
     horses_out = []
     for i, n in enumerate(field):
         reasons = _reasons(n, pcts, raws, contrib, len(field))
@@ -1243,7 +1509,9 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
             "score": round(float(s[i]) + pos_pts[n]
                            + best_pts[n], 3),
             "probability": round(float(p[i]), 4),
-            "mark": marks_by_rank.get(rank[n], ""),
+            "top3Probability": round(top3_by[n], 4),
+            "grade": _grade(top3_by[n]),
+            "mark": marks_assigned.get(n, ""),
             "reasons": reasons,
         })
     ranked = sorted(horses_out, key=lambda h: h["abilityRank"])
@@ -1255,13 +1523,28 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         "method": METHOD,
         "generation": "model",
         "oddsUsed": False,
-        "probabilityMethod": (f"original index from the netkeiba speed index and pace "
-                              f"forecast only (within-race percentiles, softmax "
-                              f"T={fitted['T']:.2f}); no odds, no market, no own-data model"
+        "probabilityMethod": (f"original index from netkeiba materials only — speed "
+                              f"index, pace forecast, per-horse form and pedigree, "
+                              f"data-analysis grades and sections, course-analysis "
+                              f"records (within-race percentiles, softmax "
+                              f"T={fitted['T']:.2f}); no odds, no market, no own-data "
+                              f"model; corrections in 1% steps"
                               + (f"; pace position points x{w_pace:g} in the score"
                                  if pace_applied else "")
                               + (f"; nk_best context points x{w_ctx:g} in the score"
-                                 if ctx_applied else "")),
+                                 if ctx_applied else "")
+                              + "; win and top-3 probabilities dealt per horse, "
+                                "graded S/A/B/C by the top-3 probability; marks "
+                                "re-adjusted for today's weather/going, at most 6"),
+        "gradeRule": ("S: 3着内率60%以上 / A: 45%以上 / "
+                      "B: 30%以上 / C: 30%未満"),
+        "markRule": ("印は3着内率の順（当日の天候・馬場状態で再度補正）"
+                     "に勝率の累積75%まで。最大6頭、最小なし"
+                     "（該当がなければ頭数は合わせない）。"
+                     "使う印は◎○▲△☆注"),
+        "going": {"condition": detail.get("condition"),
+                  "weather": detail.get("weather"),
+                  "adjustedHorses": len(going)},
         "ownDataBlend": False,
         "aggregateThrough": fitted["through"],
         "trainRaces": fitted["races"],
