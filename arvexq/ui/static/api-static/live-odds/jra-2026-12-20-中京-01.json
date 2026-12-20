@@ -1,1 +1,123 @@
-{"ok": true, "race_id": "jra-2026-12-20-中京-01", "odds": [{"horse_no": 10, "win_odds": 174, "place_odds_min": 10.9, "place_odds_max": 78.7, "popularity": 11, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 11, "win_odds": 33.1, "place_odds_min": 3.2, "place_odds_max": 21, "popularity": 8, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 12, "win_odds": 10.7, "place_odds_min": 1.7, "place_odds_max": 9.5, "popularity": 3, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 13, "win_odds": 302.4, "place_odds_min": 32, "place_odds_max": 236.2, "popularity": 14, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 14, "win_odds": 219.8, "place_odds_min": 16.2, "place_odds_max": 118.4, "popularity": 13, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 1, "win_odds": 160.6, "place_odds_min": 13.9, "place_odds_max": 100.6, "popularity": 10, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 2, "win_odds": 28, "place_odds_min": 3.3, "place_odds_max": 21.4, "popularity": 7, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 3, "win_odds": 19, "place_odds_min": 2.5, "place_odds_max": 15.5, "popularity": 5, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 4, "win_odds": 73.2, "place_odds_min": 8.6, "place_odds_max": 61.2, "popularity": 9, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 5, "win_odds": 214.8, "place_odds_min": 14.3, "place_odds_max": 104.3, "popularity": 12, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 6, "win_odds": 5.8, "place_odds_min": 1.2, "place_odds_max": 5.3, "popularity": 2, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 7, "win_odds": 1.4, "place_odds_min": 1, "place_odds_max": 1.1, "popularity": 1, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 8, "win_odds": 24.5, "place_odds_min": 2.9, "place_odds_max": 18.9, "popularity": 6, "oddsSource": "netkeiba実オッズ"}, {"horse_no": 9, "win_odds": 12.7, "place_odds_min": 1.7, "place_odds_max": 9.5, "popularity": 4, "oddsSource": "netkeiba実オッズ"}], "oddsSource": "netkeiba実オッズ", "oddsUpdatedAt": "2026-12-20T00:36:33.494Z", "sourcePublishedAt": "2026-12-20T09:35:43+09:00", "popularitySource": "供給元の人気", "sourceUrl": "https://race.netkeiba.com/api/api_get_jra_odds.html?pid=api_get_jra_odds&race_id=202607040601&type=1&sort=odds&compress=0&output=json&action=init", "wide": [{"a": 1, "b": 2, "lo": 116.4, "hi": 122.4}, {"a": 1, "b": 3, "lo": 132.0, "hi": 140.2}, {"a": 1, "b": 4, "lo": 379.8, "hi": 387.0}, {"a": 1, "b": 5, "lo": 457.9, "hi": 463.0}, {"a": 1, "b": 6, "lo": 53.8, "hi": 66.7}, {"a": 1, "b": 7, "lo": 32.8, "hi": 40.4}, {"a": 1, "b": 8, "lo": 216.3, "hi": 226.8}, {"a": 1, "b": 9, "lo": 77.8, "hi": 86.3}, {"a": 1, "b": 10, "lo": 384.8, "hi": 390.4}, {"a": 1, "b": 11, "lo": 279.2, "hi": 291.2}, {"a": 1, "b": 12, "lo": 152.9, "hi": 168.9}, {"a": 1, "b": 14, "lo": 551.2, "hi": 557.8}, {"a": 2, "b": 3, "lo": 40.3, "hi": 44.5}, {"a": 2, "b": 4, "lo": 154.2, "hi": 163.3}, {"a": 2, "b": 5, "lo": 235.6, "hi": 247.5}, {"a": 2, "b": 6, "lo": 14.7, "hi": 19.1}, {"a": 2, "b": 7, "lo": 5.2, "hi": 6.4}, {"a": 2, "b": 8, "lo": 52.8, "hi": 57.6}, {"a": 2, "b": 9, "lo": 22.5, "hi": 26.1}, {"a": 2, "b": 10, "lo": 194.1, "hi": 204.5}, {"a": 2, "b": 11, "lo": 70.2, "hi": 76.2}, {"a": 2, "b": 12, "lo": 26.4, "hi": 30.4}, {"a": 2, "b": 13, "lo": 519.0, "hi": 543.6}, {"a": 2, "b": 14, "lo": 343.6, "hi": 361.2}, {"a": 3, "b": 4, "lo": 105.0, "hi": 112.2}, {"a": 3, "b": 5, "lo": 200.3, "hi": 212.5}, {"a": 3, "b": 6, "lo": 7.0, "hi": 9.1}, {"a": 3, "b": 7, "lo": 4.3, "hi": 5.3}, {"a": 3, "b": 8, "lo": 24.3, "hi": 26.7}, {"a": 3, "b": 9, "lo": 10.4, "hi": 12.1}, {"a": 3, "b": 10, "lo": 129.3, "hi": 137.6}, {"a": 3, "b": 11, "lo": 36.9, "hi": 40.4}, {"a": 3, "b": 12, "lo": 13.1, "hi": 15.2}, {"a": 3, "b": 13, "lo": 435.1, "hi": 460.1}, {"a": 3, "b": 14, "lo": 143.6, "hi": 152.4}, {"a": 4, "b": 5, "lo": 462.5, "hi": 470.5}, {"a": 4, "b": 6, "lo": 39.4, "hi": 49.1}, {"a": 4, "b": 7, "lo": 17.0, "hi": 20.9}, {"a": 4, "b": 8, "lo": 129.5, "hi": 136.7}, {"a": 4, "b": 9, "lo": 87.3, "hi": 97.6}, {"a": 4, "b": 10, "lo": 400.3, "hi": 408.7}, {"a": 4, "b": 11, "lo": 172.6, "hi": 181.2}, {"a": 4, "b": 12, "lo": 64.0, "hi": 71.1}, {"a": 4, "b": 13, "lo": 931.6, "hi": 945.4}, {"a": 4, "b": 14, "lo": 619.2, "hi": 630.5}, {"a": 5, "b": 6, "lo": 70.7, "hi": 87.5}, {"a": 5, "b": 7, "lo": 41.5, "hi": 51.1}, {"a": 5, "b": 8, "lo": 224.8, "hi": 235.4}, {"a": 5, "b": 9, "lo": 120.1, "hi": 133.2}, {"a": 5, "b": 10, "lo": 517.5, "hi": 524.3}, {"a": 5, "b": 11, "lo": 259.6, "hi": 270.4}, {"a": 5, "b": 12, "lo": 174.3, "hi": 192.3}, {"a": 5, "b": 14, "lo": 878.4, "hi": 887.7}, {"a": 6, "b": 7, "lo": 1.6, "hi": 1.8}, {"a": 6, "b": 8, "lo": 10.3, "hi": 13.2}, {"a": 6, "b": 9, "lo": 4.4, "hi": 6.0}, {"a": 6, "b": 10, "lo": 45.1, "hi": 56.0}, {"a": 6, "b": 11, "lo": 13.5, "hi": 17.3}, {"a": 6, "b": 12, "lo": 5.1, "hi": 6.9}, {"a": 6, "b": 13, "lo": 171.5, "hi": 211.5}, {"a": 6, "b": 14, "lo": 69.0, "hi": 85.5}, {"a": 7, "b": 8, "lo": 5.4, "hi": 6.8}, {"a": 7, "b": 9, "lo": 2.6, "hi": 3.2}, {"a": 7, "b": 10, "lo": 25.0, "hi": 30.8}, {"a": 7, "b": 11, "lo": 6.2, "hi": 7.7}, {"a": 7, "b": 12, "lo": 2.7, "hi": 3.3}, {"a": 7, "b": 13, "lo": 75.4, "hi": 92.5}, {"a": 7, "b": 14, "lo": 35.2, "hi": 43.3}, {"a": 8, "b": 9, "lo": 16.8, "hi": 19.4}, {"a": 8, "b": 10, "lo": 179.1, "hi": 188.2}, {"a": 8, "b": 11, "lo": 29.4, "hi": 31.8}, {"a": 8, "b": 12, "lo": 21.5, "hi": 24.6}, {"a": 8, "b": 13, "lo": 335.9, "hi": 350.8}, {"a": 8, "b": 14, "lo": 272.3, "hi": 285.4}, {"a": 9, "b": 10, "lo": 77.4, "hi": 86.1}, {"a": 9, "b": 11, "lo": 22.0, "hi": 25.2}, {"a": 9, "b": 12, "lo": 9.8, "hi": 11.9}, {"a": 9, "b": 13, "lo": 283.0, "hi": 312.8}, {"a": 9, "b": 14, "lo": 127.3, "hi": 141.3}, {"a": 10, "b": 11, "lo": 217.0, "hi": 226.8}, {"a": 10, "b": 12, "lo": 94.1, "hi": 104.2}, {"a": 10, "b": 13, "lo": 869.4, "hi": 878.7}, {"a": 10, "b": 14, "lo": 493.2, "hi": 500.1}, {"a": 11, "b": 12, "lo": 24.7, "hi": 28.2}, {"a": 11, "b": 13, "lo": 408.5, "hi": 424.4}, {"a": 11, "b": 14, "lo": 312.7, "hi": 326.0}, {"a": 12, "b": 13, "lo": 328.1, "hi": 360.9}, {"a": 12, "b": 14, "lo": 158.1, "hi": 174.6}, {"a": 13, "b": 14, "lo": 571.6, "hi": 576.4}], "wideUpdatedAt": "2026-12-20T09:36:36+09:00", "steam": {"fromMinsToOff": 16.1, "horses": {}}}
+{
+ "ok": true,
+ "race_id": "jra-2026-12-20-中京-01",
+ "odds": [
+  {
+   "horse_no": 10,
+   "win_odds": 174,
+   "place_odds_min": 10.9,
+   "place_odds_max": 78.7,
+   "popularity": 11,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 11,
+   "win_odds": 33.1,
+   "place_odds_min": 3.2,
+   "place_odds_max": 21,
+   "popularity": 8,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 12,
+   "win_odds": 10.7,
+   "place_odds_min": 1.7,
+   "place_odds_max": 9.5,
+   "popularity": 3,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 13,
+   "win_odds": 302.4,
+   "place_odds_min": 32,
+   "place_odds_max": 236.2,
+   "popularity": 14,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 14,
+   "win_odds": 219.8,
+   "place_odds_min": 16.2,
+   "place_odds_max": 118.4,
+   "popularity": 13,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 1,
+   "win_odds": 160.6,
+   "place_odds_min": 13.9,
+   "place_odds_max": 100.6,
+   "popularity": 10,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 2,
+   "win_odds": 28,
+   "place_odds_min": 3.3,
+   "place_odds_max": 21.4,
+   "popularity": 7,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 3,
+   "win_odds": 19,
+   "place_odds_min": 2.5,
+   "place_odds_max": 15.5,
+   "popularity": 5,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 4,
+   "win_odds": 73.2,
+   "place_odds_min": 8.6,
+   "place_odds_max": 61.2,
+   "popularity": 9,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 5,
+   "win_odds": 214.8,
+   "place_odds_min": 14.3,
+   "place_odds_max": 104.3,
+   "popularity": 12,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 6,
+   "win_odds": 5.8,
+   "place_odds_min": 1.2,
+   "place_odds_max": 5.3,
+   "popularity": 2,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 7,
+   "win_odds": 1.4,
+   "place_odds_min": 1,
+   "place_odds_max": 1.1,
+   "popularity": 1,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 8,
+   "win_odds": 24.5,
+   "place_odds_min": 2.9,
+   "place_odds_max": 18.9,
+   "popularity": 6,
+   "oddsSource": "netkeiba実オッズ"
+  },
+  {
+   "horse_no": 9,
+   "win_odds": 12.7,
+   "place_odds_min": 1.7,
+   "place_odds_max": 9.5,
+   "popularity": 4,
+   "oddsSource": "netkeiba実オッズ"
+  }
+ ],
+ "oddsSource": "netkeiba実オッズ",
+ "oddsUpdatedAt": "2026-12-20T00:38:51.173Z",
+ "sourcePublishedAt": "2026-12-20T09:35:43+09:00",
+ "popularitySource": "供給元の人気",
+ "sourceUrl": "https://race.netkeiba.com/api/api_get_jra_odds.html?pid=api_get_jra_odds&race_id=202607040601&type=1&sort=odds&compress=0&output=json&action=init"
+}
