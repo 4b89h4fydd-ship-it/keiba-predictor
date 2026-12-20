@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updatedAt": "2026-12-20T11:18:03+09:00",
+ "updatedAt": "2026-12-20T11:24:50+09:00",
  "races": {
   "nar-2026-12-20-佐賀-04": [
    {
@@ -32,6 +32,52 @@
     "name": "プロパティクシオン",
     "winOdds": 11.2,
     "role": "win"
+   }
+  ],
+  "nar-2026-12-20-水沢-04": [
+   {
+    "number": 12,
+    "name": "ハニービート",
+    "winOdds": 16.4,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-20-水沢-05": [
+   {
+    "number": 7,
+    "name": "コシタンタン",
+    "winOdds": 19.0,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-20-水沢-09": [
+   {
+    "number": 2,
+    "name": "マルケイファイン",
+    "winOdds": 18.6,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-20-水沢-10": [
+   {
+    "number": 3,
+    "name": "リュウノハイル",
+    "winOdds": 11.5,
+    "role": "winPlace"
+   },
+   {
+    "number": 4,
+    "name": "リュウノソウル",
+    "winOdds": 15.3,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-20-水沢-11": [
+   {
+    "number": 1,
+    "name": "ラティサワー",
+    "winOdds": 17.0,
+    "role": "winPlace"
    }
   ]
  }
