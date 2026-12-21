@@ -14,12 +14,21 @@ unified 信号馬 frame (never in the note / X posts):
     AND to place (2着内 O/E about 1.42), so their role is
     "winPlace".
 
-Only horses whose current win odds sit in the validated band
-(10 <= odds < 20) are published.  A horse matching both signals
-is published once, with the wider role.  The card-based signal is
-available from the morning; the bias-shift signal is added only
-once the venue's early races are settled and the shift stands, so
-re-running this script through the day grows the file.
+Owner decision 2026-12-21: the signals are decided by the data
+conditions alone — the win-odds band (10 <= odds < 20) that used
+to gate publication is gone, so a signal never appears or
+disappears because the market moved.  (The payout figures quoted
+above were validated WITH the band; the band-free form has not
+been re-validated.)  A horse matching both signals is published
+once, with the wider role.  The card-based signal is available
+from the morning; the bias-shift signal is added only once the
+venue's early races are settled and the shift stands.  Once a
+horse is published for the day it stays published for the day
+(its role can only widen): every run merges the previously
+published file for the date back in, so re-running this script
+through the day only ever grows the file.  The winOdds written
+per horse is the current price at build time, for display only;
+it is not a condition.
 
 Reads the day's packs from arvexq/ui/static/api-static (day / race
 / live-odds), plus a rolling result history kept in
@@ -50,7 +59,6 @@ PACKS = os.path.join(ROOT, "arvexq", "ui", "static", "api-static")
 OUT_DIR = os.path.join(PACKS, "signals")
 JST = timezone(timedelta(hours=9))
 
-BAND_LO, BAND_HI = 10.0, 20.0
 BIAS_SHIFT = 0.20
 HISTORY_DAYS = 120
 
@@ -101,8 +109,9 @@ def pearson(xs, ys):
     return sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / (sx * sy)
 
 
-def in_band(odds):
-    return odds is not None and BAND_LO <= odds < BAND_HI
+def wider_role(a, b):
+    """The wider of two signal roles (winPlace covers win)."""
+    return "winPlace" if "winPlace" in (a, b) else "win"
 
 
 # ---------- pack loading ----------
@@ -275,7 +284,42 @@ def early_bias(today_races):
 
 
 # ---------- detection ----------
-def detect(date, packs, history_dir=HISTORY_DIR):
+def _merge_previous(out, previous, cards):
+    """Fold the day's previously published signals back in.
+
+    A horse published earlier in the day stays published (the
+    day's judgement is fixed once made; only its role can widen).
+    Horses no longer on the card (scratched / withdrawn) and
+    races no longer on the card are dropped.
+    """
+    for rid, prev_hits in (previous.get("races") or {}).items():
+        card = cards.get(rid)
+        if not card:
+            continue
+        runners = {r["number"]: r for r in card["runners"]}
+        hits = out.setdefault(rid, [])
+        by_number = {h["number"]: h for h in hits}
+        for ph in prev_hits or []:
+            num = ph.get("number")
+            runner = runners.get(num)
+            if runner is None:
+                continue
+            cur = by_number.get(num)
+            if cur is not None:
+                cur["role"] = wider_role(cur["role"], ph.get("role"))
+            else:
+                hit = {"number": num, "name": runner["name"],
+                       "winOdds": runner["winOdds"],
+                       "role": ph.get("role") or "win"}
+                hits.append(hit)
+                by_number[num] = hit
+        hits.sort(key=lambda x: x["number"])
+        if not hits:
+            del out[rid]
+    return out
+
+
+def detect(date, packs, history_dir=HISTORY_DIR, previous=None):
     day = _load(os.path.join(packs, "day", date + ".json")) or {}
     day_races = [r for r in day.get("races") or []
                  if str(r.get("id") or "").startswith("nar-")]
@@ -338,12 +382,14 @@ def detect(date, packs, history_dir=HISTORY_DIR):
                 role = "winPlace"
             elif last_led[i] == 1 and n_last_led == 1:
                 role = "win"
-            if role and in_band(r["winOdds"]):
+            if role:
                 hits.append({"number": r["number"], "name": r["name"],
                              "winOdds": r["winOdds"], "role": role})
         if hits:
             hits.sort(key=lambda x: x["number"])
             out[rid] = hits
+    if previous:
+        out = _merge_previous(out, previous, cards)
     return {"date": date,
             "updatedAt": datetime.now(JST).isoformat(timespec="seconds"),
             "races": out}
@@ -361,9 +407,13 @@ def main(argv=None):
     if args.update_history:
         n = fold_packs_into_store(args.packs_dir, args.history_dir, args.date)
         print(f"history store: +{n} races", file=sys.stderr)
-    body = detect(args.date, args.packs_dir, args.history_dir)
     os.makedirs(args.out_dir, exist_ok=True)
     path = os.path.join(args.out_dir, args.date + ".json")
+    previous = _load(path)
+    if previous and previous.get("date") != args.date:
+        previous = None
+    body = detect(args.date, args.packs_dir, args.history_dir,
+                  previous=previous)
     with open(path, "w", encoding="utf-8") as fh:
         json.dump(body, fh, ensure_ascii=False, indent=1)
     n = sum(len(v) for v in body["races"].values())
