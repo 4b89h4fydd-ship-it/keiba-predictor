@@ -1,12 +1,76 @@
 {
  "date": "2026-12-20",
- "updatedAt": "2026-12-21T16:35:51+09:00",
+ "updatedAt": "2026-12-21T16:58:51+09:00",
  "races": {
+  "nar-2026-12-20-佐賀-01": [
+   {
+    "number": 6,
+    "name": "アイビーハルイチ",
+    "winOdds": 8.8,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-20-佐賀-02": [
+   {
+    "number": 6,
+    "name": "ウルトラリオ",
+    "winOdds": 165.9,
+    "role": "win"
+   }
+  ],
   "nar-2026-12-20-佐賀-04": [
    {
     "number": 5,
     "name": "ニルアドミラリ",
     "winOdds": 17.5,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-20-佐賀-05": [
+   {
+    "number": 12,
+    "name": "ウルトラキッド",
+    "winOdds": 6.3,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-20-佐賀-08": [
+   {
+    "number": 9,
+    "name": "オンリーラヴ",
+    "winOdds": 31.5,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-20-佐賀-10": [
+   {
+    "number": 8,
+    "name": "センゴクブショウ",
+    "winOdds": 97.1,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-20-水沢-01": [
+   {
+    "number": 4,
+    "name": "プロパティクシオン",
+    "winOdds": 2.3,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-20-水沢-05": [
+   {
+    "number": 8,
+    "name": "ホカミテダメ",
+    "winOdds": 1.6,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-20-水沢-07": [
+   {
+    "number": 3,
+    "name": "アークエタニティ",
+    "winOdds": 8.9,
     "role": "win"
    }
   ],
@@ -18,7 +82,57 @@
     "role": "win"
    }
   ],
+  "nar-2026-12-20-高知-05": [
+   {
+    "number": 5,
+    "name": "シンリンゲンカイ",
+    "winOdds": 2.2,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-20-高知-07": [
+   {
+    "number": 4,
+    "name": "モルフェウス",
+    "winOdds": 37.7,
+    "role": "winPlace"
+   },
+   {
+    "number": 7,
+    "name": "クスダマ",
+    "winOdds": 2.2,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-20-高知-08": [
+   {
+    "number": 4,
+    "name": "ラプラス",
+    "winOdds": 26,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-20-高知-09": [
+   {
+    "number": 2,
+    "name": "プレイサーゴールド",
+    "winOdds": 1.5,
+    "role": "winPlace"
+   },
+   {
+    "number": 3,
+    "name": "サンダーゼウス",
+    "winOdds": 5.9,
+    "role": "winPlace"
+   }
+  ],
   "nar-2026-12-20-高知-11": [
+   {
+    "number": 6,
+    "name": "ヴォーゲ",
+    "winOdds": 27.1,
+    "role": "win"
+   },
    {
     "number": 7,
     "name": "エターナルライズ",
