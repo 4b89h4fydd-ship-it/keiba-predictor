@@ -174,30 +174,84 @@ jobs:
           NETKEIBA_COOKIE_FILE: /home/runner/.nk/session.json
           NETKEIBA_COOKIES: ${{ secrets.NETKEIBA_COOKIES }}
           NETKEIBA_PASSWORD: ${{ secrets.NETKEIBA_PASSWORD }}
+          NK_PRIVATE_TOKEN: ${{ secrets.NK_PRIVATE_TOKEN }}
           NK_DEBUG: ${{ inputs.debug && '1' || '0' }}
           PYTHONUNBUFFERED: "1"
         run: |
           CIRCUITS="${{ inputs.circuits }}"
           if [ -z "$CIRCUITS" ]; then CIRCUITS="jra,nar"; fi
           set -x
+          D="${{ steps.target.outputs.date }}"
+          # Checkpoint saver (2026-12-21): the collector already
+          # flushes every finished race to disk (write_parts /
+          # write_finals at the end of each collect_race), but the
+          # only commit was the nk-private push after the whole run,
+          # and that step was skipped when the job was cancelled —
+          # so a run that hit the 75-minute cap (2026-12-20 and
+          # 2026-12-21, the latter with 25 of 48 races done) lost
+          # everything it had collected. While the collector runs,
+          # push the flushed day folder to the private repo every
+          # 10 minutes (best effort: a failed checkpoint is retried
+          # at the next one), once more when it exits, and let the
+          # final push step run even on cancellation (below).
+          CKPT_PID=""
+          if [ -n "${NK_PRIVATE_TOKEN:-}" ]; then
+            checkpoint_push() {
+              local CD=/tmp/nk-ckpt-clone
+              local URL="https://x-access-token:${NK_PRIVATE_TOKEN}@github.com/4b89h4fydd-ship-it/arvexq-nk-private.git"
+              rm -rf "$CD"
+              git -c http.https://github.com/.extraheader= clone -q --filter=blob:none --no-checkout --depth 1 --branch main "$URL" "$CD" 2>/dev/null || return 0
+              git -C "$CD" sparse-checkout set --no-cone "/rewrite/data/nk_forward/$D/" "/rewrite/data/nk_materials/$D-jra.json" "/rewrite/data/nk_materials/$D-nar.json" "/rewrite/data/nk_materials/$D.json" || return 0
+              git -C "$CD" checkout -q main || return 0
+              if [ -d "$GITHUB_WORKSPACE/rewrite/data/nk_forward/$D" ]; then
+                mkdir -p "$CD/rewrite/data/nk_forward"
+                cp -a "$GITHUB_WORKSPACE/rewrite/data/nk_forward/$D" "$CD/rewrite/data/nk_forward/"
+              fi
+              for f in "$GITHUB_WORKSPACE"/rewrite/data/nk_materials/"$D"*.json; do
+                [ -e "$f" ] || continue
+                mkdir -p "$CD/rewrite/data/nk_materials"
+                cp -a "$f" "$CD/rewrite/data/nk_materials/"
+              done
+              find "$CD/rewrite" -name '*.tmp' -delete 2>/dev/null || true
+              git -C "$CD" config user.name "github-actions[bot]"
+              git -C "$CD" config user.email "github-actions[bot]@users.noreply.github.com"
+              git -C "$CD" add -A --sparse -- . >/dev/null 2>&1 || git -C "$CD" add -A -- . >/dev/null 2>&1 || true
+              if git -C "$CD" diff --cached --quiet; then return 0; fi
+              git -C "$CD" commit -q -m "data: nk collect checkpoint $D (partial)" || return 0
+              git -C "$CD" push -q origin HEAD:main 2>/dev/null || true
+            }
+            ( while sleep 600; do checkpoint_push || true; done ) &
+            CKPT_PID=$!
+            trap 'kill "$CKPT_PID" 2>/dev/null || true' EXIT
+          fi
+          RC=0
           if [ -n "${{ inputs.race_ids }}" ]; then
             python scripts/netkeiba_direct_collect.py \
-              --date "${{ steps.target.outputs.date }}" \
+              --date "$D" \
               --out-root rewrite/data/nk_forward \
               --circuits "$CIRCUITS" \
               --delay-sec 0.3 \
-              --race-ids "${{ inputs.race_ids }}"
+              --race-ids "${{ inputs.race_ids }}" || RC=$?
           else
             python scripts/netkeiba_direct_collect.py \
-              --date "${{ steps.target.outputs.date }}" \
+              --date "$D" \
               --out-root rewrite/data/nk_forward \
               --circuits "$CIRCUITS" \
-              --delay-sec 0.3
+              --delay-sec 0.3 || RC=$?
           fi
+          if [ -n "$CKPT_PID" ]; then
+            kill "$CKPT_PID" 2>/dev/null || true
+            checkpoint_push || true
+            trap - EXIT
+          fi
+          exit $RC
 
       - name: Is there a session to keep?
         id: nksess
-        if: steps.collect.outcome == 'success'
+        # Run even when the collect step failed or was cancelled:
+        # the session was still refreshed by the login, and losing
+        # it forces an extra login on the next run.
+        if: always()
         run: if [ -s "$HOME/.nk/session.json" ]; then echo "keep=yes" >> "$GITHUB_OUTPUT"; fi
 
       - name: Keep tonight's netkeiba session for the next run
@@ -294,7 +348,11 @@ jobs:
           PY
 
       - name: Push the private netkeiba data
-        if: ${{ !cancelled() }}
+        # always(), not !cancelled(): when the collect job hits the
+        # 75-minute cap the run is cancelled, and with !cancelled()
+        # this step was skipped and every race the collector had
+        # already flushed to disk was lost (2026-12-20, 2026-12-21).
+        if: always()
         uses: ./.github/actions/nk-private
         with:
           mode: push
