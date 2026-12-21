@@ -46,14 +46,20 @@ Category determination (all from data the packs already carry):
                  file's tripleCarryoverDates and the
                  ARVEXQ_TRIPLE_CARRYOVER_DATES env var are no
                  longer read.
-    seisen     — the owner's selection procedure
+    seisen     — since 2026-12-21 (owner: 厳選も組み直し), the
+                 new-format original's standout (see
+                 evaluate_original_model): the original's ◎ is
+                 graded S (top-3 probability >= 60%) and leads the
+                 ○ by a clear top-3 probability gap.  The judgment
+                 before that rested on the researched / old-model
+                 block: the owner's selection procedure
                  (~/workspace/original-trial/SELECTION.md, 2026-12-07
-                 "手順どおり全部入れる"): a race is bought only
-                 when the self view (the researched original) and
-                 the market diverge in one of three shapes, and
-                 none of the skip (見送り) conditions applies.
-                 The category also carries the procedure's ticket
-                 policy for the shape (see evaluate_seisen).
+                 "手順どおり全部入れる") and its 2026-12-09 refits
+                 (the open race, the short NAR race).  Those
+                 evaluators remain in this file for reference but
+                 are no longer wired.  The 鉄板 file, when the
+                 morning lane produces one, still replaces the NAR
+                 candidates (owner 2026-12-09/10).
 
 WIN5 and the triple themselves are NOT seisen-judged: their bet
 construction stays exactly as the jushoshiki lane builds it.
@@ -62,6 +68,7 @@ Usage:
     python scripts/arvexq_original_scope.py --date 2026-12-07 \
         [--packs arvexq/ui/static/api-static] \
         [--researched rewrite/data/original_researched] \
+        [--model rewrite/data/original_model] \
         [--config rewrite/data/original_scope/config.json] \
         [--out rewrite/data/original_scope/2026-12-07.json]
 
@@ -141,6 +148,13 @@ def is_kochi_final(race: dict) -> bool:
 
 
 # ------------------------------------------------------------ seisen
+# NOTE (2026-12-21): the wired 厳選 judgment is
+# evaluate_original_model (the new-format original's standout,
+# further below).  The owner's selection procedure (SELECTION.md)
+# described in this section, and the 2026-12-09 refits
+# (evaluate_open_race / evaluate_short_nar), are kept for
+# reference only; classify_day no longer calls them.
+#
 # The owner's selection procedure (SELECTION.md).  Inputs: the pack
 # detail (market: horses' winOdds / popularity, predictionMarks)
 # and the self view — the researched original block (horses with
@@ -362,6 +376,75 @@ def evaluate_short_nar(detail: dict, block: dict | None) -> dict | None:
             "score": p_ana * (odds_ana or 10.0)}
 
 
+# ------------------------------------------------ seisen (model)
+# 2026-12-21 (owner: 厳選も組み直し): the 厳選 judgment moves off
+# the researched / old-model blocks onto the new-format original
+# (originalModel, scripts/arvexq_netkeiba_original.py) — netkeiba
+# materials only, every horse graded S/A/B/C by its top-3
+# probability, marks re-adjusted for the day's weather / going.
+# A race is 厳選 when the original's ◎ stands clear of the field:
+#   * the ◎'s grade is S (top-3 probability >= 60%), and
+#   * the ◎ leads the ○ by at least MODEL_GAP_MIN of top-3
+#     probability.
+# The gap floor was set on the day's own distribution (2026-12-21,
+# the 46 races the model covered): the ◎-○ top-3 gaps ran
+# 0.55 .. -0.03 with a median near 0.15, so 0.20 keeps roughly the
+# top quarter — a ◎ at least 20 points clear is the day's
+# outstanding shape.  Candidates are ranked by the gap (then the
+# ◎'s top-3 probability) under the existing per-circuit cap
+# (MAX_SEISEN_PER_CIRCUIT).  The plan is the standout's 単勝・複勝
+# (the old procedure's shape-A ticket policy), and the pick
+# carries horseNumber so the app's 厳選 pick displays follow it,
+# as they do for 鉄板.  WIN5 / triple races are still never
+# judged here.
+
+MODEL_GAP_MIN = 0.20          # ◎と○の3着内率の差 (2026-12-21 分布)
+MODEL_TOP3_MIN = 0.60         # S評価の下限 (gradeRule と同じ)
+
+
+def evaluate_original_model(detail: dict, model: dict | None) -> dict | None:
+    """厳選 since 2026-12-21: the new-format original's standout.
+    Returns {category, reason, plan, score, horseNumber, ...} or
+    None.  The ◎ / ○ are the model's marks (already re-adjusted
+    for the day's weather / going); the gap is measured on the
+    horses' top3Probability values."""
+    if not isinstance(model, dict):
+        return None
+    if detail.get("surface") == "障害":
+        return None
+    hs = [h for h in model.get("horses") or []
+          if isinstance(h, dict) and h.get("top3Probability") is not None]
+    if len(hs) < 3:
+        return None
+    hon = next((h for h in hs if h.get("mark") == "◎"), None)
+    ni = next((h for h in hs if h.get("mark") == "○"), None)
+    if hon is None or ni is None:
+        return None
+    try:
+        t3 = float(hon["top3Probability"])
+        t3_2 = float(ni["top3Probability"])
+        top = int(hon["horseNumber"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    grade = hon.get("grade")
+    if grade is not None:
+        if grade != "S":
+            return None
+    elif t3 < MODEL_TOP3_MIN:
+        return None
+    gap = t3 - t3_2
+    if gap < MODEL_GAP_MIN:
+        return None
+    name = _horse_name(detail, top)
+    return {"category": "堅い",
+            "reason": f"新形式の◎{top}番{name}は3着内率{t3:.0%}のS評価で、"
+                      f"2番手に{gap:.0%}の差をつけた抜けた形。",
+            "plan": [{"kind": "単勝", "combos": [[top]]},
+                     {"kind": "複勝", "combos": [[top]]}],
+            "score": gap, "top3": t3,
+            "horseNumber": top, "horseName": name}
+
+
 def evaluate_seisen(detail: dict, block: dict | None) -> dict | None:
     """SELECTION.md judgement for one race.  Returns
     {category: A|B|C, reason, plan, score} or None (見送り)."""
@@ -520,10 +603,15 @@ def load_teppan(date: str, base: Path | None = None) -> list[dict] | None:
 
 
 def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
-                 config_path: Path | None) -> dict:
+                 config_path: Path | None,
+                 model_dir: Path | None = None) -> dict:
     # config_path is accepted for caller compatibility; since the
     # carryover gate was withdrawn (2026-12-07) nothing in the
-    # config changes the classification any more.
+    # config changes the classification any more.  researched_dir
+    # is likewise retained for caller compatibility: since
+    # 2026-12-21 the 厳選 judgment reads the new-format model
+    # (model_dir, or the detail's grafted originalModel), not the
+    # researched block.
     day = _load_json(packs_dir / "day" / f"{date}.json")
     if not isinstance(day, dict):
         raise FileNotFoundError(f"no day pack for {date} under {packs_dir}")
@@ -535,11 +623,11 @@ def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
     triple = _load_json(packs_dir / "triple-umantan" / f"{date}.json") or {}
     triple_ids = {str(r.get("raceId") or r.get("id") or "")
                   for r in triple.get("races") or [] if isinstance(r, dict)}
-    researched: dict = {}
-    if researched_dir:
-        body = _load_json(researched_dir / f"{date}.json") or {}
+    model_races: dict = {}
+    if model_dir:
+        body = _load_json(model_dir / f"{date}.json") or {}
         if isinstance(body, dict) and isinstance(body.get("races"), dict):
-            researched = body["races"]
+            model_races = body["races"]
 
     races: dict[str, dict] = {}
     seisen_candidates: dict[str, list[dict]] = {"jra": [], "nar": []}
@@ -558,18 +646,20 @@ def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
             cats.append("triple")
         races[rid] = {"categories": cats, "grade": grade,
                       "circuit": circuit, "inScope": bool(cats)}
-        # 厳選 is judged on the detail + the self view; WIN5 and
-        # triple races are never seisen-judged (their construction
-        # is the jushoshiki lane's, unchanged).
+        # 厳選 is judged on the detail + the new-format original;
+        # WIN5 and triple races are never seisen-judged (their
+        # construction is the jushoshiki lane's, unchanged).
         if rid in win5_ids or rid in triple_ids:
             continue
         detail_body = _load_json(packs_dir / "race" / f"{rid}.json") or {}
         detail = detail_body.get("detail") if isinstance(detail_body, dict) else None
         if not isinstance(detail, dict):
             continue
-        block = researched.get(rid) or detail.get("fourPillar")
-        verdict = (evaluate_short_nar(detail, block) if circuit == "nar"
-                   else evaluate_open_race(detail, block))
+        # The model file the generator wrote this run is the
+        # source; the block grafted onto the detail is the fallback
+        # (older packs, callers without a model dir).
+        model = model_races.get(rid) or detail.get("originalModel")
+        verdict = evaluate_original_model(detail, model)
         if verdict:
             seisen_candidates[circuit].append({"raceId": rid, **verdict})
     teppan = load_teppan(date)
@@ -579,7 +669,8 @@ def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
         # no NAR 厳選 ("出さない日があるほうが信用される").
         seisen_candidates["nar"] = [c for c in teppan if c["raceId"] in races]
     for circuit, cands in seisen_candidates.items():
-        cands.sort(key=lambda v: -float(v["score"]))
+        cands.sort(key=lambda v: (-float(v["score"]),
+                                  -float(v.get("top3") or 0)))
         cap = MAX_TEPPAN if (circuit == "nar" and teppan is not None) else MAX_SEISEN_PER_CIRCUIT
         for v in cands[:cap]:
             races[v["raceId"]]["categories"].append("seisen")
@@ -599,11 +690,13 @@ def main() -> int:
     ap.add_argument("--date", required=True)
     ap.add_argument("--packs", default="arvexq/ui/static/api-static")
     ap.add_argument("--researched", default="rewrite/data/original_researched")
+    ap.add_argument("--model", default="rewrite/data/original_model")
     ap.add_argument("--config", default="rewrite/data/original_scope/config.json")
     ap.add_argument("--out", default="")
     args = ap.parse_args()
     scope = classify_day(args.date, Path(args.packs),
-                         Path(args.researched), Path(args.config))
+                         Path(args.researched), Path(args.config),
+                         Path(args.model))
     out = Path(args.out) if args.out else Path(
         "rewrite/data/original_scope") / f"{args.date}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
