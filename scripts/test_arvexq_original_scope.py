@@ -173,6 +173,69 @@ def main():
         check("withdrawn carryover flag changes nothing",
               scope2["races"]["nar-2026-12-07-船橋-12"]["categories"] == ["triple"])
 
+    # ---- model standout (厳選 since 2026-12-21) ----
+    def model_block(marks):
+        # marks: list of (horseNumber, mark, grade, top3Probability)
+        return {"version": "original-v2", "horses": [
+            {"horseNumber": n, "mark": m, "grade": g, "top3Probability": t,
+             "probability": 0.10, "abilityRank": i + 1}
+            for i, (n, m, g, t) in enumerate(marks)]}
+    hs7 = [horse(1, 2.0, 1), horse(2, 5.0, 2), horse(3, 8.0, 4), horse(4, 6.0, 3)]
+    d8 = detail("nar-x", "地方", "テスト", hs7, block=False)
+    blk8 = model_block([(1, "◎", "S", 0.80), (2, "○", "A", 0.55),
+                        (3, "▲", "B", 0.35), (4, "△", "C", 0.20)])
+    v = S.evaluate_original_model(d8, blk8)
+    check("model standout qualifies", v and v["category"] == "堅い"
+          and v["horseNumber"] == 1 and v["horseName"] == "H1"
+          and v["plan"][0]["kind"] == "単勝" and v["plan"][1]["kind"] == "複勝"
+          and abs(v["score"] - 0.25) < 1e-9)
+    check("model standout: small gap fails",
+          S.evaluate_original_model(d8, model_block(
+              [(1, "◎", "S", 0.80), (2, "○", "A", 0.65),
+               (3, "▲", "B", 0.35), (4, "△", "C", 0.20)])) is None)
+    check("model standout: A grade fails",
+          S.evaluate_original_model(d8, model_block(
+              [(1, "◎", "A", 0.55), (2, "○", "B", 0.30),
+               (3, "▲", "B", 0.35), (4, "△", "C", 0.20)])) is None)
+    check("model standout: no model -> None",
+          S.evaluate_original_model(d8, None) is None)
+    check("model standout: ◎ follows the mark, not the top3 order",
+          S.evaluate_original_model(d8, model_block(
+              [(1, "○", "S", 0.85), (2, "◎", "S", 0.80),
+               (3, "▲", "B", 0.35), (4, "△", "C", 0.20)])) is None)
+    d9 = detail("nar-x", "地方", "テスト", hs7, block=False, surface="障害")
+    check("model standout: jump veto",
+          S.evaluate_original_model(d9, blk8) is None)
+
+    # ---- classify_day: seisen from the model file ----
+    with tempfile.TemporaryDirectory() as td:
+        packs = Path(td) / "packs"
+        (packs / "day").mkdir(parents=True)
+        (packs / "race").mkdir()
+        (packs / "win5").mkdir()
+        (packs / "triple-umantan").mkdir()
+        rows = [{"id": "nar-2026-12-07-船橋-11", "circuit": "地方", "track": "船橋",
+                 "raceNumber": 11, "title": "テスト賞Ｃ１", "startTime": "20:00"}]
+        (packs / "day" / "2026-12-07.json").write_text(json.dumps(
+            {"date": "2026-12-07", "races": rows}, ensure_ascii=False))
+        (packs / "race" / "nar-2026-12-07-船橋-11.json").write_text(json.dumps(
+            {"detail": detail("nar-2026-12-07-船橋-11", "地方", "テスト賞Ｃ１",
+                              hs7, block=False)}, ensure_ascii=False))
+        mdir = Path(td) / "model"
+        mdir.mkdir()
+        (mdir / "2026-12-07.json").write_text(json.dumps(
+            {"date": "2026-12-07",
+             "races": {"nar-2026-12-07-船橋-11": blk8}}, ensure_ascii=False))
+        scope3 = S.classify_day("2026-12-07", packs, None, None, mdir)
+        e3 = scope3["races"]["nar-2026-12-07-船橋-11"]
+        check("classify_day: model seisen lands with the pick",
+              "seisen" in e3["categories"] and e3["inScope"]
+              and e3["seisen"]["horseNumber"] == 1
+              and e3["seisen"]["category"] == "堅い")
+        scope4 = S.classify_day("2026-12-07", packs, None, None, None)
+        check("classify_day: no model -> no seisen",
+              "seisen" not in scope4["races"]["nar-2026-12-07-船橋-11"]["categories"])
+
     # ---- materials: standard time + race quality (trial parity) ----
     with tempfile.TemporaryDirectory() as td:
         arch = Path(td) / "arch"
