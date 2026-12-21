@@ -93,6 +93,17 @@ forecast above.  The nk_best context overlay stays: it is a
 reading of the netkeiba index itself (the race the member-best
 index was set in).
 
+On top of that sits the tenkai overlay (owner 2026-12-21,
+"データを元に展開出して照らし合わせて"): an own pace
+projection from each horse's last five runs (corner positions),
+cross-checked against netkeiba's AI diagram (paceLabel, start
+ranks, style classes).  The projection's pace reading moves the
+probability on the pace points' validated weight, halved where
+the two readings part; the cross-check — own order, netkeiba's
+call, the horses the two readings place differently — rides on
+every block as "tenkai", and each horse's applied amount is its
+tenkaiPoints, cited in its reasons under the step "tenkai".
+
 Output: rewrite/data/original_researched/<date>.json in the same
 block shape the attach step (arvexq_researched_original) reads,
 with generation="netkeiba-model" and method
@@ -1447,6 +1458,211 @@ def _best_context_points(detail: dict, horses: dict,
     return pts, reasons
 
 
+# ---------------------------------------------------------- tenkai
+
+#: Own pace projection, cross-checked against netkeiba's
+#: (owner 2026-12-21: "データを元に展開出して照らし合わせて").
+#: Until now the model's pace inputs were netkeiba's forecast
+#: percentiles — features the reasons never cite — and the
+#: procedure's own scenario, whose pace points the 2026-12-20
+#: design zeroed (PACE_WEIGHT) because that reading never met
+#: netkeiba's.  This overlay builds the projection from the
+#: horses' own last five runs (the corner positions the pack
+#: carries), lays it against netkeiba's AI diagram as the
+#: materials carry it (the race's paceLabel and each horse's
+#: start rank / style class), and lets the reading move the
+#: probability in the same log-space form as the other
+#: overlays — moderated by the cross-check: a pace call the
+#: two readings disagree on halves every point, and a horse
+#: whose own style group contradicts netkeiba's class is
+#: halved again.  The cross-check itself rides on the block
+#: ("tenkai") whether or not it moves anything, so a race
+#: where the pace reading does nothing shows exactly that.
+#: The weight takes the pace points' 2026-12-13 validation
+#: (0.25 moved no yardstick beyond noise; >= 0.5 cost winner
+#: coverage) and moves on the 1% grid like every correction.
+TENKAI_WEIGHT = 0.25
+#: Median first-corner field fractions that bound the front /
+#: back groups — the procedure's own style thresholds.
+TENKAI_FRONT = 0.34
+TENKAI_BACK = 0.67
+NK_PACE_LABELS = {"H": "ハイ", "M": "平均", "S": "スロー"}
+NK_STYLE_GROUP = {"逃げ": "front", "先行": "front",
+                  "差し": "back", "追込": "back"}
+
+
+def tenkai_weight() -> float:
+    """Scale for the tenkai points (1.0-grid steps only;
+    ARVEXQ_ORIGINAL_TENKAI_WEIGHT=0 turns the overlay's
+    effect off — the cross-check block is still carried)."""
+    raw = os.environ.get("ARVEXQ_ORIGINAL_TENKAI_WEIGHT")
+    if not raw:
+        return TENKAI_WEIGHT
+    try:
+        return _stepped(float(raw))
+    except ValueError:
+        return TENKAI_WEIGHT
+
+
+def _median(xs: list) -> float:
+    xs = sorted(xs)
+    m = len(xs) // 2
+    return xs[m] if len(xs) % 2 else (xs[m - 1] + xs[m]) / 2.0
+
+
+def _own_pace_projection(detail: dict, field: list[int]) -> dict:
+    """The race's development, read off the runners' own last
+    five runs: each horse's median first-corner field fraction
+    (early) and last-corner fraction (late), the share of its
+    recorded runs it led, and the group those put it in.  The
+    projected start order is the early order; the front group
+    (early <= TENKAI_FRONT) sets the pace call on the
+    procedure's thresholds (<=1 スロー / 2-3 平均 / >=4 ハイ),
+    and two or more regular leaders (led in at least a third
+    of their recorded runs) make a contest.  A horse with
+    fewer than two recorded runs carries no group and no
+    projected place — nothing is estimated for it."""
+    det = {}
+    for h in (detail or {}).get("horses") or []:
+        if isinstance(h, dict) and h.get("horseNumber"):
+            det[int(h["horseNumber"])] = h
+    per = {}
+    for n in field:
+        raw = [r for r in (det.get(n) or {}).get("recentRaces") or []
+               if isinstance(r, dict)]
+        raw.sort(key=lambda r: str(r.get("date") or ""), reverse=True)
+        runs = []
+        for r in raw[:5]:
+            n_field = _num(r.get("fieldSize"))
+            cp = [c for c in (r.get("cornerPositions") or [])
+                  if isinstance(c, (int, float))
+                  and not isinstance(c, bool)]
+            if not cp or not n_field:
+                continue
+            runs.append((cp[0] / n_field, cp[-1] / n_field,
+                         1 if cp[0] == 1 else 0))
+        if len(runs) < 2:
+            continue
+        early = _median([r[0] for r in runs])
+        group = "front" if early <= TENKAI_FRONT else (
+            "back" if early >= TENKAI_BACK else "mid")
+        per[n] = {"early": round(early, 3),
+                  "late": round(_median([r[1] for r in runs]), 3),
+                  "ledRate": round(sum(r[2] for r in runs)
+                                   / len(runs), 2),
+                  "runs": len(runs), "group": group}
+    order = sorted(per, key=lambda n: (per[n]["early"], n))
+    for i, n in enumerate(order):
+        per[n]["startRank"] = i + 1
+    front = [n for n in order if per[n]["group"] == "front"]
+    pace = None
+    if per:
+        pace = "スロー" if len(front) <= 1 else (
+            "平均" if len(front) <= 3 else "ハイ")
+    contest = sum(1 for n in per
+                  if per[n]["ledRate"] >= 1 / 3) >= 2
+    return {"pace": pace, "frontCount": len(front),
+            "contest": contest, "order": order, "horses": per}
+
+
+def _tenkai_overlay(detail: dict, mat_race: dict,
+                    field: list[int]) -> tuple:
+    """(raw points, reasons, cross-check block) for the
+    tenkai overlay.  The points are the OWN projection's
+    reading, on the procedure's pace-point scale; the caller
+    scales them by tenkai_weight().  Netkeiba's diagram
+    moderates, never replaces: where its pace label parts
+    from the own call every point is halved, and a horse
+    whose own group contradicts netkeiba's style class is
+    halved again.  Both kinds of parting — and a projected
+    start position a third of the field or more away from
+    netkeiba's — are named in the block's mismatches."""
+    proj = _own_pace_projection(detail, field)
+    own = proj["horses"]
+    mats = (mat_race or {}).get("horses") or {}
+    nk_label = (mat_race or {}).get("paceLabel")
+    if not isinstance(nk_label, str):
+        nk_label = None
+    nk_pace = NK_PACE_LABELS.get(nk_label) if nk_label else None
+    agreement = None
+    if nk_pace is not None and proj["pace"] is not None:
+        agreement = nk_pace == proj["pace"]
+    pace_factor = 0.5 if agreement is False else 1.0
+    mismatches, pts, reasons = [], {}, {}
+    for n in field:
+        o = own.get(n)
+        mat = mats.get(str(n)) or {}
+        if not isinstance(mat, dict):
+            mat = {}
+        nk_style = mat.get("styleClass")
+        nk_group = NK_STYLE_GROUP.get(nk_style) \
+            if isinstance(nk_style, str) else None
+        pace = mat.get("pace") or {}
+        start = pace.get("start") if isinstance(pace, dict) else None
+        nk_pct = _num(start.get("pct")) \
+            if isinstance(start, dict) else None
+        factor = pace_factor
+        if o is not None:
+            if nk_group and o["group"] in ("front", "back") \
+                    and nk_group != o["group"]:
+                factor *= 0.5
+                mismatches.append({
+                    "horseNumber": n, "kind": "style",
+                    "own": o["group"], "netkeiba": nk_style,
+                    "note": "自前の脚質（近5走の位置取り）と"
+                            "ネット競馬の脚質分類が食い違う"})
+            # Positions are compared as field fractions: the
+            # horse's own early fraction (its median first-
+            # corner place over the field it ran in) against
+            # netkeiba's start pct (its diagram rank over the
+            # field).  Raw ranks are not on the same scale —
+            # the own order runs over the covered horses only.
+            if nk_pct is not None and abs(
+                    o["early"] - nk_pct) >= 1 / 3:
+                mismatches.append({
+                    "horseNumber": n, "kind": "position",
+                    "own": o["early"], "netkeiba": nk_pct,
+                    "note": "スタート位置の見立てが食い違う"})
+        if o is None or proj["pace"] is None:
+            continue
+        raw, label = 0.0, None
+        if o["group"] == "front":
+            if proj["pace"] == "スロー":
+                raw, label = 1.0, "単独先行が見込める展開"
+            elif proj["pace"] == "ハイ":
+                if proj["contest"]:
+                    raw, label = -1.0, \
+                        "先行馬が多く競り合い必至で展開は不利"
+                else:
+                    raw, label = -0.5, "先行馬が多く展開は不利"
+        elif o["group"] == "back":
+            if proj["pace"] == "ハイ":
+                raw, label = 1.0, \
+                    "ハイペース想定で差し・追込が届く展開"
+            elif proj["pace"] == "スロー":
+                raw, label = -1.0, \
+                    "スロー想定で後方は届きにくい展開"
+        if raw:
+            v = raw * factor
+            pts[n] = v
+            if factor < 1.0:
+                label += "（ネット競馬の見立てと食い違うため補正は割引）"
+            reasons[n] = [{"step": "tenkai",
+                           "points": round(v, 2), "label": label}]
+    block = {
+        "own": {"pace": proj["pace"],
+                "frontCount": proj["frontCount"],
+                "contest": proj["contest"],
+                "covered": len(proj["order"]),
+                "order": proj["order"],
+                "horses": {str(n): own[n] for n in proj["order"]}},
+        "netkeiba": {"paceLabel": nk_label, "pace": nk_pace},
+        "paceAgreement": agreement,
+        "mismatches": mismatches,
+    }
+    return pts, reasons, block
+
+
 def deal_marks(mark_order: list, signal_entries) -> tuple:
     """Deal the marks on the going-adjusted top-3 order.
 
@@ -1556,6 +1772,31 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                      / fitted["T"])
         p = p * adj
         p = p / p.sum()
+    # --- tenkai （展開）: the own pace projection from the
+    # horses' last five runs, cross-checked against netkeiba's
+    # AI diagram (see _tenkai_overlay).  Same log-space form
+    # as the overlays above; tenkaiPoints carries the applied
+    # amount per horse, and the cross-check block rides on the
+    # race block whether or not the weight lets it move
+    # anything, so a race the pace reading leaves alone shows
+    # that on its face.
+    tk_raw, tk_reasons, tk_block = {}, {}, None
+    try:
+        tk_raw, tk_reasons, tk_block = _tenkai_overlay(
+            detail, mat_race, field)
+    except Exception as exc:  # an overlay; never blocks the race
+        print("NK_ORIGINAL_TENKAI_WARN", rid, repr(exc))
+    w_tk = tenkai_weight()
+    tk_pts = {n: w_tk * tk_raw.get(n, 0.0) for n in field}
+    tk_applied = bool(w_tk and any(tk_pts.values()))
+    if tk_applied:
+        adj = np.exp(np.array([tk_pts[n] for n in field])
+                     / fitted["T"])
+        p = p * adj
+        p = p / p.sum()
+    if tk_block is not None:
+        tk_block["weight"] = w_tk
+        tk_block["applied"] = sum(1 for v in tk_pts.values() if v)
     order = sorted(range(len(field)), key=lambda i: (-p[i], field[i]))
     rank = {field[i]: r + 1 for r, i in enumerate(order)}
     # Each horse gets a win probability and a top-3
@@ -1591,15 +1832,21 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                                 "label": r.get("label")})
         if ctx_applied:
             reasons.extend(ctx_reasons.get(n, []))
+        if tk_applied:
+            for r in tk_reasons.get(n, []):
+                reasons.append({"step": "tenkai",
+                                "points": round(w_tk * float(r.get("points") or 0), 2),
+                                "label": r.get("label")})
         entry = {
             "horseNumber": n,
             "abilityScore": round(float(s[i]), 3),
             "abilityRank": rank[n],
             "positionPoints": round(pos_pts[n], 2),
             "bestContextPoints": round(best_pts[n], 2),
+            "tenkaiPoints": round(tk_pts[n], 2),
             "finePoints": 0.0,
             "score": round(float(s[i]) + pos_pts[n]
-                           + best_pts[n], 3),
+                           + best_pts[n] + tk_pts[n], 3),
             "probability": round(float(p[i]), 4),
             "top3Probability": round(top3_by[n], 4),
             "grade": _grade(top3_by[n]),
@@ -1632,6 +1879,10 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                                  if pace_applied else "")
                               + (f"; nk_best context points x{w_ctx:g} in the score"
                                  if ctx_applied else "")
+                              + (f"; tenkai (own pace projection, "
+                                 f"cross-checked with netkeiba) points "
+                                 f"x{w_tk:g} in the score"
+                                 if tk_applied else "")
                               + "; win and top-3 probabilities dealt per horse, "
                                 "graded S/A/B/C by the top-3 probability; marks "
                                 "re-adjusted for today's weather/going, at most 6"),
@@ -1652,6 +1903,7 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         "materialsCoverage": f"{covered}/{len(field)}",
         "scenario": scenario,
         "bias": bias,
+        "tenkai": tk_block,
         "horses": horses_out,
         "ticketPlan": fp._ticket_plan(ranked, {
             int(h["horseNumber"]): float(h["winOdds"]) for h in detail.get("horses") or []
