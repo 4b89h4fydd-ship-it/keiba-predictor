@@ -313,12 +313,27 @@
      toggle.  Races whose pack carries no block stay blank in the
      original column and get no toggle. */
   function fourPillarByNumber(detail) {
-    var fp = detail.fourPillar || {};
+    var fp = originalBlock(detail);
     var map = {};
     (Array.isArray(fp.horses) ? fp.horses : []).forEach(function (h) {
       if (h && h.horseNumber != null) map[Number(h.horseNumber)] = h;
     });
     return map;
+  }
+
+  /* The original block the screens read: the new-format model
+     block (detail.originalModel — owner design 2026-12-20:
+     netkeiba materials only, S/A/B/C grades, marks ◎○▲△☆注
+     dealt from the top) when the pack carries one, the
+     four-pillar block otherwise.  The app shows one original
+     column only, and this block is that column (2026-12-21:
+     the model block reached the packs and the static API but
+     no screen read it, so its marks and grades showed
+     nowhere). */
+  function originalBlock(detail) {
+    var om = detail && detail.originalModel;
+    if (om && Array.isArray(om.horses) && om.horses.length) return om;
+    return (detail && detail.fourPillar) || {};
   }
 
   /* Display of the original's win probability.  A display-only
@@ -336,7 +351,7 @@
   var DISPLAY_CALIB_GAMMA_NAR = 1.0;
   var DISPLAY_CALIB_GAMMA_JRA = 1.0;
   function displayProbByNumber(detail) {
-    var fp = (detail && detail.fourPillar) || {};
+    var fp = originalBlock(detail);
     var horses = Array.isArray(fp.horses) ? fp.horses : [];
     var map = {};
     if (!horses.length) return map;
@@ -1970,14 +1985,15 @@
     var any = false;
     /* Original only (owner order 2026-12-08): a race with an
        original plan shows that plan alone. */
-    if (detail.fourPillar && detail.fourPillar.ticketPlan) {
-      var only = ticketPlanBox(detail.fourPillar.ticketPlan, '');
+    var oblock = originalBlock(detail);
+    if (oblock.ticketPlan) {
+      var only = ticketPlanBox(oblock.ticketPlan, '');
       if (only) { wrap.appendChild(only); return wrap; }
     }
     var market = renderBets(detail);
     if (market) { wrap.appendChild(market); any = true; }
-    if (detail.fourPillar && detail.fourPillar.ticketPlan) {
-      var ob = ticketPlanBox(detail.fourPillar.ticketPlan, '');
+    if (oblock.ticketPlan) {
+      var ob = ticketPlanBox(oblock.ticketPlan, '');
       if (ob) { wrap.appendChild(ob); any = true; }
     }
     if (detail.recommended && detail.recommended.ticketPlan) {
@@ -2086,7 +2102,7 @@
     /* 3連 夢枠: from the marks only; the probability is the mixed
        勝率 through Harville. 6+ marks = a wide-open race, no 3連. */
     var marked = rows.filter(function (r) { return fp[r.number] && fp[r.number].mark; })
-      .sort(function (a, b) { return '◎○▲△'.indexOf(fp[a.number].mark) - '◎○▲△'.indexOf(fp[b.number].mark) || fp[b.number].probability - fp[a.number].probability; });
+      .sort(function (a, b) { return '◎○▲△☆注'.indexOf(fp[a.number].mark) - '◎○▲△☆注'.indexOf(fp[b.number].mark) || fp[b.number].probability - fp[a.number].probability; });
     var sec3 = el('section', 'bets-sec');
     sec3.appendChild(el('h3', 'bets-h', '3連複・3連単（夢枠・印の馬から）'));
     var m = marked.length;
@@ -2391,7 +2407,7 @@
       /* 全頭診断 tag (owner order 2026-12-08: "説明は全頭診断のタグを
          作ってそこにいれて"): the original's per-horse reasons live
          on their own page (#/d/<id>), not under the names. */
-      if (detail.fourPillar && Array.isArray(detail.fourPillar.horses)) {
+      if (Array.isArray(originalBlock(detail).horses) && originalBlock(detail).horses.length) {
         var dgChip = el('a', 'bet-chip', '全頭診断');
         dgChip.href = '#/d/' + encodeURIComponent(String(id));
         tags.appendChild(dgChip);
@@ -2530,6 +2546,15 @@
              (単 / 単・紐) reads at a glance next to the name. */
           var sig = sigByNo[row.number];
           if (sig) hn.insertBefore(signalBadge(sig), hn.firstChild);
+          /* The new-format block's S/A/B/C grade, beside the
+             name (2026-12-21): the grade was computed for every
+             runner but shown nowhere.  Only originalModel
+             entries carry one; four-pillar entries have no
+             grade and get no chip. */
+          if (fp && fp.grade) {
+            hn.insertBefore(el('span', 'grade-chip grade-' + String(fp.grade).toLowerCase(),
+              '評価' + String(fp.grade)), hn.firstChild);
+          }
           var srcH = horseByNo[row.number];
           if (srcH && srcH.scratched) {
             hn.insertBefore(el('span', 'scratch-chip', '除外・取消'), hn.firstChild);
@@ -2621,7 +2646,7 @@
      win probability, odds for reference, and its reasons — with the
      race context (pace, track bias) on top. */
   function diagnosisBlock(detail) {
-    var fpAll = detail.fourPillar || {};
+    var fpAll = originalBlock(detail);
     var dispByNo = displayProbByNumber(detail);
     var list = Array.isArray(fpAll.horses) ? fpAll.horses.slice() : [];
     if (!list.length) return null;
@@ -2647,6 +2672,7 @@
       head.appendChild(el('span', 'diag-no', no + '番'));
       head.appendChild(el('span', 'diag-name', String(src.name || '')));
       head.appendChild(el('span', 'diag-prob', '勝率 ' + formatProb(dispByNo[no] != null ? dispByNo[no] : h.probability)));
+      if (h.grade) head.appendChild(el('span', 'diag-grade', '評価' + String(h.grade)));
       if (src.winOdds) head.appendChild(el('span', 'diag-odds', formatOdds(src.winOdds) + '倍'));
       card.appendChild(head);
       (h.reasons || []).forEach(function (r) {
