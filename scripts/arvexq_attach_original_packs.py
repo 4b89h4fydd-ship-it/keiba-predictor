@@ -55,7 +55,8 @@ def run(date: str, out_dir: Path = OUT_DIR) -> dict:
         # watches every mark-bearing key.
         return json.dumps({k: d.get(k) for k in (
             "fourPillar", "predictionMarks", "combinedMarks",
-            "recommended")}, sort_keys=True, ensure_ascii=False)
+            "recommended", "originalModel")}, sort_keys=True,
+            ensure_ascii=False)
 
     before = {rid: _marks_view(d) for rid, d in details.items()}
     report = ro.attach_researched_original(_Model(date, details), out_dir)
