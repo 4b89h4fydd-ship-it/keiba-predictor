@@ -790,6 +790,24 @@ def _speed_main_table(soup):
     return best[1] if best else None
 
 
+def _speed_page_is_teaser(html: str) -> bool:
+    """プレミアム未認証時に返る、先頭3頭だけの無料プレビューか。
+
+    セッションのプレミアムが失効しても nkauth Cookie 自体は
+    残るため、通常の認証チェック（Cookie の有無・ログイン画面
+    への転送・HTTP ステータス）では検出できない。プレビュー
+    ページの表は先頭3頭だけで、続きに「続きはプレミアム
+    サービス…ご覧になれます」の案内が入る（2026-12-21 に
+    実ページで確認）。これを成功と誤認すると、3頭だけの材料を
+    「取得済み」として書き出し、プレミアム判定まで confirmed に
+    なってしまう（2026-12-19〜21 に中央・地方とも全レース
+    3頭だけになった障害の実体）。
+    """
+    flat = re.sub(r"\s+", "", html or "")
+    return "続きはプレミアムサービス" in flat \
+        or "プレミアムサービスでご覧になれます" in flat
+
+
 def _speed_table_parse(html: str, want_recent5: bool):
     """タイム指数ページの主表を、見出し駆動で読む。
 
@@ -4002,6 +4020,10 @@ class DayCollector:
             url = f"https://{sp}/race/speed.html?race_id={race_id}"
         try:
             html = self.get(url)
+            if _speed_page_is_teaser(html):
+                raise CollectError(
+                    "PREMIUM_ACCESS_DENIED: speed page is the "
+                    "free preview (続きはプレミアムサービス)")
             describe_page(html, f"speed {race_id}")
             main = _speed_table_parse(html, want_recent5=False)
             if main is None:
