@@ -15,115 +15,115 @@
      "number": 5,
      "name": "グラッツェ",
      "winProbability": 0.3358,
-     "winOdds": 1.8,
-     "marketProbability": 0.135885
+     "winOdds": 4.9,
+     "marketProbability": 0.161234
     },
     {
      "number": 7,
      "name": "イーオレイ",
      "winProbability": 0.2251,
-     "winOdds": 1.4,
-     "marketProbability": 0.174709
+     "winOdds": 11.7,
+     "marketProbability": 0.067525
     },
     {
      "number": 6,
      "name": "アルディバ",
      "winProbability": 0.1509,
      "winOdds": 2.5,
-     "marketProbability": 0.097837
+     "marketProbability": 0.316018
     },
     {
      "number": 4,
      "name": "シャインゴーツ",
      "winProbability": 0.1012,
-     "winOdds": 1.9,
-     "marketProbability": 0.128733
+     "winOdds": 5.7,
+     "marketProbability": 0.138605
     },
     {
      "number": 10,
      "name": "ダンシングラスカル",
      "winProbability": 0.0678,
-     "winOdds": 2.9,
-     "marketProbability": 0.084342
+     "winOdds": 9.0,
+     "marketProbability": 0.087783
     },
     {
      "number": 1,
      "name": "パロサント",
      "winProbability": 0.0454,
-     "winOdds": 2.3,
-     "marketProbability": 0.106345
+     "winOdds": 20.7,
+     "marketProbability": 0.038166
     },
     {
      "number": 2,
      "name": "コスモグッドラック",
      "winProbability": 0.0305,
-     "winOdds": 2.8,
-     "marketProbability": 0.087355
+     "winOdds": 15.9,
+     "marketProbability": 0.049688
     },
     {
      "number": 9,
      "name": "ポジティビティ",
      "winProbability": 0.0204,
-     "winOdds": 5.1,
-     "marketProbability": 0.047959
+     "winOdds": 13.0,
+     "marketProbability": 0.060773
     },
     {
      "number": 3,
      "name": "キャッスルシャイン",
      "winProbability": 0.0137,
-     "winOdds": 3.9,
-     "marketProbability": 0.062716
+     "winOdds": 19.7,
+     "marketProbability": 0.040104
     },
     {
      "number": 8,
      "name": "ズンガリプテルス",
      "winProbability": 0.0092,
-     "winOdds": 3.3,
-     "marketProbability": 0.074119
+     "winOdds": 19.7,
+     "marketProbability": 0.040104
     }
    ],
-   "oddsUpdatedAt": "14:01:45",
-   "oddsSource": "netkeiba実オッズ",
+   "oddsUpdatedAt": "14:32:27",
+   "oddsSource": "公式オッズ（直近）",
    "selected": [
-    {
-     "firstNumber": 5,
-     "firstName": "グラッツェ",
-     "secondNumber": 7,
-     "secondName": "イーオレイ",
-     "prob": 0.023948,
-     "reason": "本線。5番グラッツェが勝ち、7番イーオレイが2着に来る組み合わせ（1着→2着の推定5.3%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 7,
-     "firstName": "イーオレイ",
-     "secondNumber": 5,
-     "secondName": "グラッツェ",
-     "prob": 0.026297,
-     "reason": "押さえ。7番イーオレイが勝ち、5番グラッツェが2着に来る組み合わせ（1着→2着の推定5.1%・オッズ換算）。"
-    },
     {
      "firstNumber": 5,
      "firstName": "グラッツェ",
      "secondNumber": 6,
      "secondName": "アルディバ",
-     "prob": 0.015503,
-     "reason": "押さえ。5番グラッツェが勝ち、6番アルディバが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
+     "prob": 0.047337,
+     "reason": "本線。5番グラッツェが勝ち、6番アルディバが2着に来る組み合わせ（1着→2着の推定6.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 6,
+     "firstName": "アルディバ",
+     "secondNumber": 5,
+     "secondName": "グラッツェ",
+     "prob": 0.063386,
+     "reason": "押さえ。6番アルディバが勝ち、5番グラッツェが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 5,
+     "firstName": "グラッツェ",
+     "secondNumber": 7,
+     "secondName": "イーオレイ",
+     "prob": 0.014877,
+     "reason": "押さえ。5番グラッツェが勝ち、7番イーオレイが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
     },
     {
      "firstNumber": 5,
      "firstName": "グラッツェ",
      "secondNumber": 4,
      "secondName": "シャインゴーツ",
-     "prob": 0.019046,
-     "reason": "押さえ。5番グラッツェが勝ち、4番シャインゴーツが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+     "prob": 0.025513,
+     "reason": "押さえ。5番グラッツェが勝ち、4番シャインゴーツが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
     },
     {
-     "firstNumber": 7,
-     "firstName": "イーオレイ",
-     "secondNumber": 6,
-     "secondName": "アルディバ",
-     "prob": 0.020554,
-     "reason": "押さえ。7番イーオレイが勝ち、6番アルディバが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+     "firstNumber": 6,
+     "firstName": "アルディバ",
+     "secondNumber": 7,
+     "secondName": "イーオレイ",
+     "prob": 0.032999,
+     "reason": "押さえ。6番アルディバが勝ち、7番イーオレイが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
     }
    ]
   },
@@ -138,115 +138,115 @@
      "number": 7,
      "name": "ノーザトゥルース",
      "winProbability": 0.3358,
-     "winOdds": 4.5,
-     "marketProbability": 0.067198
+     "winOdds": 5.0,
+     "marketProbability": 0.159144
     },
     {
      "number": 8,
      "name": "ネイビーシンデレラ",
      "winProbability": 0.2251,
-     "winOdds": 1.3,
-     "marketProbability": 0.232609
+     "winOdds": 6.0,
+     "marketProbability": 0.13262
     },
     {
      "number": 6,
      "name": "アパタイトテソーロ",
      "winProbability": 0.1509,
-     "winOdds": 3.6,
-     "marketProbability": 0.083998
+     "winOdds": 4.2,
+     "marketProbability": 0.189457
     },
     {
      "number": 1,
      "name": "マスクドサムライ",
      "winProbability": 0.1012,
-     "winOdds": 2.0,
-     "marketProbability": 0.151196
+     "winOdds": 6.0,
+     "marketProbability": 0.13262
     },
     {
      "number": 4,
      "name": "ポッドベッロ",
      "winProbability": 0.0678,
-     "winOdds": 5.9,
-     "marketProbability": 0.051253
+     "winOdds": 44.2,
+     "marketProbability": 0.018003
     },
     {
      "number": 3,
      "name": "プレストエンペラー",
      "winProbability": 0.0454,
-     "winOdds": 1.8,
-     "marketProbability": 0.167996
+     "winOdds": 4.5,
+     "marketProbability": 0.176826
     },
     {
      "number": 5,
      "name": "セブンワンバイオ",
      "winProbability": 0.0305,
-     "winOdds": 3.6,
-     "marketProbability": 0.083998
+     "winOdds": 14.4,
+     "marketProbability": 0.055258
     },
     {
      "number": 10,
      "name": "リケアマカロニ",
      "winProbability": 0.0204,
-     "winOdds": 4.2,
-     "marketProbability": 0.071998
+     "winOdds": 17.1,
+     "marketProbability": 0.046533
     },
     {
      "number": 9,
      "name": "アルマヴィーヴァ",
      "winProbability": 0.0137,
-     "winOdds": 4.1,
-     "marketProbability": 0.073754
+     "winOdds": 9.7,
+     "marketProbability": 0.082033
     },
     {
      "number": 2,
      "name": "クラジャンク",
      "winProbability": 0.0092,
-     "winOdds": 18.9,
-     "marketProbability": 0.016
+     "winOdds": 106.0,
+     "marketProbability": 0.007507
     }
    ],
-   "oddsUpdatedAt": "14:01:45",
-   "oddsSource": "netkeiba実オッズ",
+   "oddsUpdatedAt": "14:32:26",
+   "oddsSource": "公式オッズ（直近）",
    "selected": [
-    {
-     "firstNumber": 8,
-     "firstName": "ネイビーシンデレラ",
-     "secondNumber": 7,
-     "secondName": "ノーザトゥルース",
-     "prob": 0.022212,
-     "reason": "本線。8番ネイビーシンデレラが勝ち、7番ノーザトゥルースが2着に来る組み合わせ（1着→2着の推定5.0%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 8,
-     "firstName": "ネイビーシンデレラ",
-     "secondNumber": 1,
-     "secondName": "マスクドサムライ",
-     "prob": 0.040807,
-     "reason": "押さえ。8番ネイビーシンデレラが勝ち、1番マスクドサムライが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
-    },
     {
      "firstNumber": 7,
      "firstName": "ノーザトゥルース",
      "secondNumber": 8,
      "secondName": "ネイビーシンデレラ",
-     "prob": 0.014199,
-     "reason": "押さえ。7番ノーザトゥルースが勝ち、8番ネイビーシンデレラが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+     "prob": 0.024263,
+     "reason": "本線。7番ノーザトゥルースが勝ち、8番ネイビーシンデレラが2着に来る組み合わせ（1着→2着の推定5.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "ノーザトゥルース",
+     "secondNumber": 6,
+     "secondName": "アパタイトテソーロ",
+     "prob": 0.031704,
+     "reason": "押さえ。7番ノーザトゥルースが勝ち、6番アパタイトテソーロが2着に来る組み合わせ（1着→2着の推定5.3%・オッズ換算）。"
     },
     {
      "firstNumber": 8,
      "firstName": "ネイビーシンデレラ",
-     "secondNumber": 6,
-     "secondName": "アパタイトテソーロ",
-     "prob": 0.026259,
-     "reason": "押さえ。8番ネイビーシンデレラが勝ち、6番アパタイトテソーロが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+     "secondNumber": 7,
+     "secondName": "ノーザトゥルース",
+     "prob": 0.022675,
+     "reason": "押さえ。8番ネイビーシンデレラが勝ち、7番ノーザトゥルースが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
     },
     {
-     "firstNumber": 1,
-     "firstName": "マスクドサムライ",
-     "secondNumber": 8,
-     "secondName": "ネイビーシンデレラ",
-     "prob": 0.034343,
-     "reason": "押さえ。1番マスクドサムライが勝ち、8番ネイビーシンデレラが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+     "firstNumber": 6,
+     "firstName": "アパタイトテソーロ",
+     "secondNumber": 7,
+     "secondName": "ノーザトゥルース",
+     "prob": 0.033946,
+     "reason": "押さえ。6番アパタイトテソーロが勝ち、7番ノーザトゥルースが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "ノーザトゥルース",
+     "secondNumber": 1,
+     "secondName": "マスクドサムライ",
+     "prob": 0.024263,
+     "reason": "押さえ。7番ノーザトゥルースが勝ち、1番マスクドサムライが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
     }
    ]
   },
@@ -261,121 +261,121 @@
      "number": 3,
      "name": "ソレイケドンチャン",
      "winProbability": 0.3324,
-     "winOdds": 7.3,
-     "marketProbability": 0.108943
+     "winOdds": 4.8,
+     "marketProbability": 0.164666
     },
     {
      "number": 6,
      "name": "ムルーデ",
      "winProbability": 0.2228,
-     "winOdds": 3.8,
-     "marketProbability": 0.209286
+     "winOdds": 3.4,
+     "marketProbability": 0.23247
     },
     {
      "number": 11,
      "name": "オオタニズスマイル",
      "winProbability": 0.1494,
-     "winOdds": 9.5,
-     "marketProbability": 0.083714
+     "winOdds": 9.2,
+     "marketProbability": 0.085913
     },
     {
      "number": 12,
      "name": "ドレイク",
      "winProbability": 0.1001,
-     "winOdds": 14.3,
-     "marketProbability": 0.055614
+     "winOdds": 21.2,
+     "marketProbability": 0.037283
     },
     {
      "number": 9,
      "name": "ユウオウマイシン",
      "winProbability": 0.0671,
-     "winOdds": 8.5,
-     "marketProbability": 0.093563
+     "winOdds": 8.8,
+     "marketProbability": 0.089818
     },
     {
      "number": 2,
      "name": "バジルフレイバー",
      "winProbability": 0.045,
-     "winOdds": 24.9,
-     "marketProbability": 0.031939
+     "winOdds": 23.8,
+     "marketProbability": 0.03321
     },
     {
      "number": 7,
      "name": "ピリナマアナ",
      "winProbability": 0.0302,
-     "winOdds": 11.5,
-     "marketProbability": 0.069155
+     "winOdds": 9.1,
+     "marketProbability": 0.086857
     },
     {
      "number": 1,
      "name": "ティナバローズ",
      "winProbability": 0.0202,
      "winOdds": 19.3,
-     "marketProbability": 0.041207
+     "marketProbability": 0.040953
     },
     {
      "number": 4,
      "name": "ジオヴィグラス",
      "winProbability": 0.0135,
-     "winOdds": 16.8,
-     "marketProbability": 0.047339
+     "winOdds": 25.1,
+     "marketProbability": 0.03149
     },
     {
      "number": 8,
      "name": "ビーチガール",
      "winProbability": 0.0091,
-     "winOdds": 14.6,
-     "marketProbability": 0.054472
+     "winOdds": 14.1,
+     "marketProbability": 0.056056
     },
     {
      "number": 5,
      "name": "アンブレラダンス",
      "winProbability": 0.0061,
-     "winOdds": 51.6,
-     "marketProbability": 0.015413
+     "winOdds": 33.9,
+     "marketProbability": 0.023316
     },
     {
      "number": 10,
      "name": "エムティピース",
      "winProbability": 0.0041,
-     "winOdds": 4.2,
-     "marketProbability": 0.189354
+     "winOdds": 6.7,
+     "marketProbability": 0.11797
     }
    ],
-   "oddsUpdatedAt": "13:06:57",
+   "oddsUpdatedAt": "14:32:27",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
-    {
-     "firstNumber": 6,
-     "firstName": "ムルーデ",
-     "secondNumber": 3,
-     "secondName": "ソレイケドンチャン",
-     "prob": 0.02689,
-     "reason": "本線。6番ムルーデが勝ち、3番ソレイケドンチャンが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
-    },
     {
      "firstNumber": 3,
      "firstName": "ソレイケドンチャン",
      "secondNumber": 6,
      "secondName": "ムルーデ",
-     "prob": 0.021126,
-     "reason": "押さえ。3番ソレイケドンチャンが勝ち、6番ムルーデが2着に来る組み合わせ（1着→2着の推定5.4%・オッズ換算）。"
+     "prob": 0.036218,
+     "reason": "本線。3番ソレイケドンチャンが勝ち、6番ムルーデが2着に来る組み合わせ（1着→2着の推定6.7%・オッズ換算）。"
     },
     {
      "firstNumber": 6,
      "firstName": "ムルーデ",
-     "secondNumber": 11,
-     "secondName": "オオタニズスマイル",
-     "prob": 0.02207,
-     "reason": "押さえ。6番ムルーデが勝ち、11番オオタニズスマイルが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+     "secondNumber": 3,
+     "secondName": "ソレイケドンチャン",
+     "prob": 0.041562,
+     "reason": "押さえ。6番ムルーデが勝ち、3番ソレイケドンチャンが2着に来る組み合わせ（1着→2着の推定6.6%・オッズ換算）。"
     },
     {
      "firstNumber": 3,
      "firstName": "ソレイケドンチャン",
      "secondNumber": 11,
      "secondName": "オオタニズスマイル",
-     "prob": 0.010626,
-     "reason": "押さえ。3番ソレイケドンチャンが勝ち、11番オオタニズスマイルが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+     "prob": 0.017167,
+     "reason": "押さえ。3番ソレイケドンチャンが勝ち、11番オオタニズスマイルが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 6,
+     "firstName": "ムルーデ",
+     "secondNumber": 11,
+     "secondName": "オオタニズスマイル",
+     "prob": 0.025515,
+     "reason": "押さえ。6番ムルーデが勝ち、11番オオタニズスマイルが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
     }
    ]
   }
@@ -385,7 +385,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.008,
+   "hitProbability": 0.012544,
    "legs": [
     {
      "raceId": "nar-2026-12-21-浦和-10",
@@ -393,131 +393,131 @@
       {
        "firstNumber": 5,
        "firstName": "グラッツェ",
-       "secondNumber": 7,
-       "secondName": "イーオレイ",
-       "prob": 0.052557,
-       "reason": "本線。5番グラッツェが勝ち、7番イーオレイが2着に来る組み合わせ（1着→2着の推定5.3%・オッズ換算）。"
+       "secondNumber": 6,
+       "secondName": "アルディバ",
+       "prob": 0.064139,
+       "reason": "本線。5番グラッツェが勝ち、6番アルディバが2着に来る組み合わせ（1着→2着の推定6.4%・オッズ換算）。"
       },
       {
-       "firstNumber": 7,
-       "firstName": "イーオレイ",
+       "firstNumber": 6,
+       "firstName": "アルディバ",
        "secondNumber": 5,
        "secondName": "グラッツェ",
-       "prob": 0.050921,
-       "reason": "押さえ。7番イーオレイが勝ち、5番グラッツェが2着に来る組み合わせ（1着→2着の推定5.1%・オッズ換算）。"
+       "prob": 0.062351,
+       "reason": "押さえ。6番アルディバが勝ち、5番グラッツェが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
       },
       {
        "firstNumber": 5,
        "firstName": "グラッツェ",
-       "secondNumber": 6,
-       "secondName": "アルディバ",
-       "prob": 0.036397,
-       "reason": "押さえ。5番グラッツェが勝ち、6番アルディバが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
+       "secondNumber": 7,
+       "secondName": "イーオレイ",
+       "prob": 0.041774,
+       "reason": "押さえ。5番グラッツェが勝ち、7番イーオレイが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
       },
       {
        "firstNumber": 5,
        "firstName": "グラッツェ",
        "secondNumber": 4,
        "secondName": "シャインゴーツ",
-       "prob": 0.034729,
-       "reason": "押さえ。5番グラッツェが勝ち、4番シャインゴーツが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+       "prob": 0.040535,
+       "reason": "押さえ。5番グラッツェが勝ち、4番シャインゴーツが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
       },
       {
-       "firstNumber": 7,
-       "firstName": "イーオレイ",
-       "secondNumber": 6,
-       "secondName": "アルディバ",
-       "prob": 0.033352,
-       "reason": "押さえ。7番イーオレイが勝ち、6番アルディバが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+       "firstNumber": 6,
+       "firstName": "アルディバ",
+       "secondNumber": 7,
+       "secondName": "イーオレイ",
+       "prob": 0.038722,
+       "reason": "押さえ。6番アルディバが勝ち、7番イーオレイが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "14:01:45",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "14:32:27",
+     "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-21-浦和-11",
      "pairs": [
       {
-       "firstNumber": 8,
-       "firstName": "ネイビーシンデレラ",
-       "secondNumber": 7,
-       "secondName": "ノーザトゥルース",
-       "prob": 0.050198,
-       "reason": "本線。8番ネイビーシンデレラが勝ち、7番ノーザトゥルースが2着に来る組み合わせ（1着→2着の推定5.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 8,
-       "firstName": "ネイビーシンデレラ",
-       "secondNumber": 1,
-       "secondName": "マスクドサムライ",
-       "prob": 0.043393,
-       "reason": "押さえ。8番ネイビーシンデレラが勝ち、1番マスクドサムライが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
-      },
-      {
        "firstNumber": 7,
        "firstName": "ノーザトゥルース",
        "secondNumber": 8,
        "secondName": "ネイビーシンデレラ",
-       "prob": 0.042117,
-       "reason": "押さえ。7番ノーザトゥルースが勝ち、8番ネイビーシンデレラが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+       "prob": 0.053654,
+       "reason": "本線。7番ノーザトゥルースが勝ち、8番ネイビーシンデレラが2着に来る組み合わせ（1着→2着の推定5.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ノーザトゥルース",
+       "secondNumber": 6,
+       "secondName": "アパタイトテソーロ",
+       "prob": 0.05279,
+       "reason": "押さえ。7番ノーザトゥルースが勝ち、6番アパタイトテソーロが2着に来る組み合わせ（1着→2着の推定5.3%・オッズ換算）。"
       },
       {
        "firstNumber": 8,
        "firstName": "ネイビーシンデレラ",
-       "secondNumber": 6,
-       "secondName": "アパタイトテソーロ",
-       "prob": 0.040435,
-       "reason": "押さえ。8番ネイビーシンデレラが勝ち、6番アパタイトテソーロが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+       "secondNumber": 7,
+       "secondName": "ノーザトゥルース",
+       "prob": 0.047398,
+       "reason": "押さえ。8番ネイビーシンデレラが勝ち、7番ノーザトゥルースが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
       },
       {
-       "firstNumber": 1,
-       "firstName": "マスクドサムライ",
-       "secondNumber": 8,
-       "secondName": "ネイビーシンデレラ",
-       "prob": 0.033843,
-       "reason": "押さえ。1番マスクドサムライが勝ち、8番ネイビーシンデレラが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+       "firstNumber": 6,
+       "firstName": "アパタイトテソーロ",
+       "secondNumber": 7,
+       "secondName": "ノーザトゥルース",
+       "prob": 0.046232,
+       "reason": "押さえ。6番アパタイトテソーロが勝ち、7番ノーザトゥルースが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ノーザトゥルース",
+       "secondNumber": 1,
+       "secondName": "マスクドサムライ",
+       "prob": 0.039756,
+       "reason": "押さえ。7番ノーザトゥルースが勝ち、1番マスクドサムライが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "14:01:45",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "14:32:26",
+     "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-21-浦和-12",
      "pairs": [
       {
-       "firstNumber": 6,
-       "firstName": "ムルーデ",
-       "secondNumber": 3,
-       "secondName": "ソレイケドンチャン",
-       "prob": 0.057313,
-       "reason": "本線。6番ムルーデが勝ち、3番ソレイケドンチャンが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
-      },
-      {
        "firstNumber": 3,
        "firstName": "ソレイケドンチャン",
        "secondNumber": 6,
        "secondName": "ムルーデ",
-       "prob": 0.054284,
-       "reason": "押さえ。3番ソレイケドンチャンが勝ち、6番ムルーデが2着に来る組み合わせ（1着→2着の推定5.4%・オッズ換算）。"
+       "prob": 0.067002,
+       "reason": "本線。3番ソレイケドンチャンが勝ち、6番ムルーデが2着に来る組み合わせ（1着→2着の推定6.7%・オッズ換算）。"
       },
       {
        "firstNumber": 6,
        "firstName": "ムルーデ",
-       "secondNumber": 11,
-       "secondName": "オオタニズスマイル",
-       "prob": 0.038469,
-       "reason": "押さえ。6番ムルーデが勝ち、11番オオタニズスマイルが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+       "secondNumber": 3,
+       "secondName": "ソレイケドンチャン",
+       "prob": 0.06618,
+       "reason": "押さえ。6番ムルーデが勝ち、3番ソレイケドンチャンが2着に来る組み合わせ（1着→2着の推定6.6%・オッズ換算）。"
       },
       {
        "firstNumber": 3,
        "firstName": "ソレイケドンチャン",
        "secondNumber": 11,
        "secondName": "オオタニズスマイル",
-       "prob": 0.03314,
-       "reason": "押さえ。3番ソレイケドンチャンが勝ち、11番オオタニズスマイルが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+       "prob": 0.039709,
+       "reason": "押さえ。3番ソレイケドンチャンが勝ち、11番オオタニズスマイルが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "ムルーデ",
+       "secondNumber": 11,
+       "secondName": "オオタニズスマイル",
+       "prob": 0.038418,
+       "reason": "押さえ。6番ムルーデが勝ち、11番オオタニズスマイルが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "13:06:57",
+     "oddsUpdatedAt": "14:32:27",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -527,239 +527,101 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.005629,
+   "hitProbability": 0.00861,
    "legs": [
     {
      "raceId": "nar-2026-12-21-浦和-10",
      "pairs": [
       {
-       "firstNumber": 7,
-       "firstName": "イーオレイ",
+       "firstNumber": 6,
+       "firstName": "アルディバ",
        "secondNumber": 5,
        "secondName": "グラッツェ",
-       "prob": 0.050921,
-       "reason": "押さえ。7番イーオレイが勝ち、5番グラッツェが2着に来る組み合わせ（1着→2着の推定5.1%・オッズ換算）。"
+       "prob": 0.062351,
+       "reason": "押さえ。6番アルディバが勝ち、5番グラッツェが2着に来る組み合わせ（1着→2着の推定6.2%・オッズ換算）。"
       },
-      {
-       "firstNumber": 5,
-       "firstName": "グラッツェ",
-       "secondNumber": 6,
-       "secondName": "アルディバ",
-       "prob": 0.036397,
-       "reason": "押さえ。5番グラッツェが勝ち、6番アルディバが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 5,
-       "firstName": "グラッツェ",
-       "secondNumber": 4,
-       "secondName": "シャインゴーツ",
-       "prob": 0.034729,
-       "reason": "押さえ。5番グラッツェが勝ち、4番シャインゴーツが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "イーオレイ",
-       "secondNumber": 6,
-       "secondName": "アルディバ",
-       "prob": 0.033352,
-       "reason": "押さえ。7番イーオレイが勝ち、6番アルディバが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "イーオレイ",
-       "secondNumber": 4,
-       "secondName": "シャインゴーツ",
-       "prob": 0.031824,
-       "reason": "1着→2着の推定3.2%（オリジナルとオッズを合わせた数字）の組み合わせ。"
-      }
-     ],
-     "oddsUpdatedAt": "14:01:45",
-     "oddsSource": "netkeiba実オッズ"
-    },
-    {
-     "raceId": "nar-2026-12-21-浦和-11",
-     "pairs": [
-      {
-       "firstNumber": 8,
-       "firstName": "ネイビーシンデレラ",
-       "secondNumber": 1,
-       "secondName": "マスクドサムライ",
-       "prob": 0.043393,
-       "reason": "押さえ。8番ネイビーシンデレラが勝ち、1番マスクドサムライが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ノーザトゥルース",
-       "secondNumber": 8,
-       "secondName": "ネイビーシンデレラ",
-       "prob": 0.042117,
-       "reason": "押さえ。7番ノーザトゥルースが勝ち、8番ネイビーシンデレラが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 8,
-       "firstName": "ネイビーシンデレラ",
-       "secondNumber": 6,
-       "secondName": "アパタイトテソーロ",
-       "prob": 0.040435,
-       "reason": "押さえ。8番ネイビーシンデレラが勝ち、6番アパタイトテソーロが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "マスクドサムライ",
-       "secondNumber": 8,
-       "secondName": "ネイビーシンデレラ",
-       "prob": 0.033843,
-       "reason": "押さえ。1番マスクドサムライが勝ち、8番ネイビーシンデレラが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 8,
-       "firstName": "ネイビーシンデレラ",
-       "secondNumber": 3,
-       "secondName": "プレストエンペラー",
-       "prob": 0.033422,
-       "reason": "1着→2着の推定3.3%（オリジナルとオッズを合わせた数字）の組み合わせ。"
-      }
-     ],
-     "oddsUpdatedAt": "14:01:45",
-     "oddsSource": "netkeiba実オッズ"
-    },
-    {
-     "raceId": "nar-2026-12-21-浦和-12",
-     "pairs": [
-      {
-       "firstNumber": 3,
-       "firstName": "ソレイケドンチャン",
-       "secondNumber": 6,
-       "secondName": "ムルーデ",
-       "prob": 0.054284,
-       "reason": "押さえ。3番ソレイケドンチャンが勝ち、6番ムルーデが2着に来る組み合わせ（1着→2着の推定5.4%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "ムルーデ",
-       "secondNumber": 11,
-       "secondName": "オオタニズスマイル",
-       "prob": 0.038469,
-       "reason": "押さえ。6番ムルーデが勝ち、11番オオタニズスマイルが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 3,
-       "firstName": "ソレイケドンチャン",
-       "secondNumber": 11,
-       "secondName": "オオタニズスマイル",
-       "prob": 0.03314,
-       "reason": "押さえ。3番ソレイケドンチャンが勝ち、11番オオタニズスマイルが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "ムルーデ",
-       "secondNumber": 9,
-       "secondName": "ユウオウマイシン",
-       "prob": 0.029707,
-       "reason": "1着→2着の推定3.0%（オリジナルとオッズを合わせた数字）の組み合わせ。"
-      }
-     ],
-     "oddsUpdatedAt": "13:06:57",
-     "oddsSource": "公式オッズ（直近）"
-    }
-   ],
-   "basis": "market"
-  },
-  "original": {
-   "points": 100,
-   "amount": 5000,
-   "unitYen": 50,
-   "hitProbability": 0.008,
-   "legs": [
-    {
-     "raceId": "nar-2026-12-21-浦和-10",
-     "pairs": [
       {
        "firstNumber": 5,
        "firstName": "グラッツェ",
        "secondNumber": 7,
        "secondName": "イーオレイ",
-       "prob": 0.052557,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.3%の組み合わせ。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "イーオレイ",
-       "secondNumber": 5,
-       "secondName": "グラッツェ",
-       "prob": 0.050921,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.1%の組み合わせ。"
-      },
-      {
-       "firstNumber": 5,
-       "firstName": "グラッツェ",
-       "secondNumber": 6,
-       "secondName": "アルディバ",
-       "prob": 0.036397,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.6%の組み合わせ。"
+       "prob": 0.041774,
+       "reason": "押さえ。5番グラッツェが勝ち、7番イーオレイが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
       },
       {
        "firstNumber": 5,
        "firstName": "グラッツェ",
        "secondNumber": 4,
        "secondName": "シャインゴーツ",
-       "prob": 0.034729,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.5%の組み合わせ。"
+       "prob": 0.040535,
+       "reason": "押さえ。5番グラッツェが勝ち、4番シャインゴーツが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
       },
       {
-       "firstNumber": 7,
-       "firstName": "イーオレイ",
-       "secondNumber": 6,
-       "secondName": "アルディバ",
-       "prob": 0.033352,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.3%の組み合わせ。"
+       "firstNumber": 6,
+       "firstName": "アルディバ",
+       "secondNumber": 7,
+       "secondName": "イーオレイ",
+       "prob": 0.038722,
+       "reason": "押さえ。6番アルディバが勝ち、7番イーオレイが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "アルディバ",
+       "secondNumber": 4,
+       "secondName": "シャインゴーツ",
+       "prob": 0.037573,
+       "reason": "1着→2着の推定3.8%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
-     ]
+     ],
+     "oddsUpdatedAt": "14:32:27",
+     "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-21-浦和-11",
      "pairs": [
       {
+       "firstNumber": 7,
+       "firstName": "ノーザトゥルース",
+       "secondNumber": 6,
+       "secondName": "アパタイトテソーロ",
+       "prob": 0.05279,
+       "reason": "押さえ。7番ノーザトゥルースが勝ち、6番アパタイトテソーロが2着に来る組み合わせ（1着→2着の推定5.3%・オッズ換算）。"
+      },
+      {
        "firstNumber": 8,
        "firstName": "ネイビーシンデレラ",
        "secondNumber": 7,
        "secondName": "ノーザトゥルース",
-       "prob": 0.050198,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.0%の組み合わせ。"
+       "prob": 0.047398,
+       "reason": "押さえ。8番ネイビーシンデレラが勝ち、7番ノーザトゥルースが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
       },
       {
-       "firstNumber": 8,
-       "firstName": "ネイビーシンデレラ",
-       "secondNumber": 1,
-       "secondName": "マスクドサムライ",
-       "prob": 0.043393,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.3%の組み合わせ。"
+       "firstNumber": 6,
+       "firstName": "アパタイトテソーロ",
+       "secondNumber": 7,
+       "secondName": "ノーザトゥルース",
+       "prob": 0.046232,
+       "reason": "押さえ。6番アパタイトテソーロが勝ち、7番ノーザトゥルースが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
       },
       {
        "firstNumber": 7,
        "firstName": "ノーザトゥルース",
-       "secondNumber": 8,
-       "secondName": "ネイビーシンデレラ",
-       "prob": 0.042117,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.2%の組み合わせ。"
+       "secondNumber": 1,
+       "secondName": "マスクドサムライ",
+       "prob": 0.039756,
+       "reason": "押さえ。7番ノーザトゥルースが勝ち、1番マスクドサムライが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
       },
       {
        "firstNumber": 8,
        "firstName": "ネイビーシンデレラ",
        "secondNumber": 6,
        "secondName": "アパタイトテソーロ",
-       "prob": 0.040435,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "マスクドサムライ",
-       "secondNumber": 8,
-       "secondName": "ネイビーシンデレラ",
-       "prob": 0.033843,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.4%の組み合わせ。"
+       "prob": 0.037487,
+       "reason": "1着→2着の推定3.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
-     ]
+     ],
+     "oddsUpdatedAt": "14:32:26",
+     "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-21-浦和-12",
@@ -769,32 +631,170 @@
        "firstName": "ムルーデ",
        "secondNumber": 3,
        "secondName": "ソレイケドンチャン",
-       "prob": 0.057313,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.7%の組み合わせ。"
+       "prob": 0.06618,
+       "reason": "押さえ。6番ムルーデが勝ち、3番ソレイケドンチャンが2着に来る組み合わせ（1着→2着の推定6.6%・オッズ換算）。"
       },
       {
        "firstNumber": 3,
        "firstName": "ソレイケドンチャン",
-       "secondNumber": 6,
-       "secondName": "ムルーデ",
-       "prob": 0.054284,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.4%の組み合わせ。"
+       "secondNumber": 11,
+       "secondName": "オオタニズスマイル",
+       "prob": 0.039709,
+       "reason": "押さえ。3番ソレイケドンチャンが勝ち、11番オオタニズスマイルが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
       },
       {
        "firstNumber": 6,
        "firstName": "ムルーデ",
        "secondNumber": 11,
        "secondName": "オオタニズスマイル",
-       "prob": 0.038469,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.8%の組み合わせ。"
+       "prob": 0.038418,
+       "reason": "押さえ。6番ムルーデが勝ち、11番オオタニズスマイルが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ソレイケドンチャン",
+       "secondNumber": 9,
+       "secondName": "ユウオウマイシン",
+       "prob": 0.029906,
+       "reason": "1着→2着の推定3.0%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "14:32:27",
+     "oddsSource": "公式オッズ（直近）"
+    }
+   ],
+   "basis": "market"
+  },
+  "original": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.012544,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-21-浦和-10",
+     "pairs": [
+      {
+       "firstNumber": 5,
+       "firstName": "グラッツェ",
+       "secondNumber": 6,
+       "secondName": "アルディバ",
+       "prob": 0.064139,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.4%の組み合わせ。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "アルディバ",
+       "secondNumber": 5,
+       "secondName": "グラッツェ",
+       "prob": 0.062351,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "グラッツェ",
+       "secondNumber": 7,
+       "secondName": "イーオレイ",
+       "prob": 0.041774,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 5,
+       "firstName": "グラッツェ",
+       "secondNumber": 4,
+       "secondName": "シャインゴーツ",
+       "prob": 0.040535,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.1%の組み合わせ。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "アルディバ",
+       "secondNumber": 7,
+       "secondName": "イーオレイ",
+       "prob": 0.038722,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.9%の組み合わせ。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-21-浦和-11",
+     "pairs": [
+      {
+       "firstNumber": 7,
+       "firstName": "ノーザトゥルース",
+       "secondNumber": 8,
+       "secondName": "ネイビーシンデレラ",
+       "prob": 0.053654,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.4%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ノーザトゥルース",
+       "secondNumber": 6,
+       "secondName": "アパタイトテソーロ",
+       "prob": 0.05279,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.3%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "ネイビーシンデレラ",
+       "secondNumber": 7,
+       "secondName": "ノーザトゥルース",
+       "prob": 0.047398,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "アパタイトテソーロ",
+       "secondNumber": 7,
+       "secondName": "ノーザトゥルース",
+       "prob": 0.046232,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.6%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ノーザトゥルース",
+       "secondNumber": 1,
+       "secondName": "マスクドサムライ",
+       "prob": 0.039756,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-21-浦和-12",
+     "pairs": [
+      {
+       "firstNumber": 3,
+       "firstName": "ソレイケドンチャン",
+       "secondNumber": 6,
+       "secondName": "ムルーデ",
+       "prob": 0.067002,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "ムルーデ",
+       "secondNumber": 3,
+       "secondName": "ソレイケドンチャン",
+       "prob": 0.06618,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.6%の組み合わせ。"
       },
       {
        "firstNumber": 3,
        "firstName": "ソレイケドンチャン",
        "secondNumber": 11,
        "secondName": "オオタニズスマイル",
-       "prob": 0.03314,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.3%の組み合わせ。"
+       "prob": 0.039709,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "ムルーデ",
+       "secondNumber": 11,
+       "secondName": "オオタニズスマイル",
+       "prob": 0.038418,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.8%の組み合わせ。"
       }
      ]
     }
