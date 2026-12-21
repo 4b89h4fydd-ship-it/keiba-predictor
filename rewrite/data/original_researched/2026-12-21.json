@@ -14516,299 +14516,6 @@
    "researchedAt": "2026-12-21T08:51:57+09:00",
    "biasRefreshedAt": "2026-12-21T13:08:35+09:00"
   },
-  "nar-2026-12-21-浦和-04": {
-   "version": "original-v2",
-   "label": "オリジナル",
-   "method": "owner-procedure-researched-v1",
-   "generation": "researched",
-   "oddsUsed": false,
-   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
-   "aggregateThrough": "",
-   "scenario": {
-    "pace": "平均",
-    "leadCount": 0,
-    "leadHorses": [],
-    "favoredPositions": "不明",
-    "note": "全頭デビュー戦で近走材料が無く、展開は読めない。順位は騎手の浦和成績と斤量だけで仮置きした"
-   },
-   "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "inner",
-    "innerOuterSource": "today",
-    "todayRaces": 2
-   },
-   "horses": [
-    {
-     "horseNumber": 1,
-     "abilityScore": 3.0,
-     "abilityRank": 5,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 3.0,
-     "probability": 0.0709,
-     "mark": "注",
-     "reasons": [
-      {
-       "step": "fine",
-       "label": "新馬戦で材料が無く仮置き。1枠は前有利の浦和800で位置さえ取れれば警戒"
-      }
-     ]
-    },
-    {
-     "horseNumber": 2,
-     "abilityScore": 2.0,
-     "abilityRank": 6,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 2.0,
-     "probability": 0.0475,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "新馬戦で材料が無く仮置き。吉留孝の当該場成績は材料に無し"
-      }
-     ]
-    },
-    {
-     "horseNumber": 3,
-     "abilityScore": 4.0,
-     "abilityRank": 4,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 4.0,
-     "probability": 0.1057,
-     "mark": "☆",
-     "reasons": [
-      {
-       "step": "fine",
-       "label": "新馬戦で材料が無く仮置き。斤量53キロは牡馬で最軽量のため4番手に置いた"
-      }
-     ]
-    },
-    {
-     "horseNumber": 4,
-     "abilityScore": 1.0,
-     "abilityRank": 7,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 1.0,
-     "probability": 0.0318,
-     "mark": "",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "新馬戦で材料が無く仮置き。室陽一の当該場成績は材料に無し"
-      }
-     ]
-    },
-    {
-     "horseNumber": 5,
-     "abilityScore": 5.0,
-     "abilityRank": 3,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 5.0,
-     "probability": 0.1577,
-     "mark": "▲",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "新馬戦で材料が無く仮置き。及川烈は浦和75戦4勝・勝率5.3%"
-      }
-     ]
-    },
-    {
-     "horseNumber": 6,
-     "abilityScore": 7.0,
-     "abilityRank": 1,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 7.0,
-     "probability": 0.351,
-     "mark": "◎",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "新馬戦で材料が無く仮置き。野畑凌は浦和88戦9勝・勝率12.2%でこの組の騎手では上位"
-      }
-     ]
-    },
-    {
-     "horseNumber": 7,
-     "abilityScore": 6.0,
-     "abilityRank": 2,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 6.0,
-     "probability": 0.2353,
-     "mark": "○",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "新馬戦で材料が無く仮置き。福原杏は浦和84戦10勝、直近30日勝率17.5%と好調"
-      }
-     ]
-    }
-   ],
-   "ticketPlan": {
-    "type": "見送り",
-    "axis": [],
-    "partners": [],
-    "combos": [],
-    "note": "新馬戦で近走材料が無く判断材料不足のため見送り"
-   },
-   "researchedAt": "2026-12-21T08:51:57+09:00",
-   "biasRefreshedAt": "2026-12-21T13:08:35+09:00"
-  },
-  "nar-2026-12-21-浦和-05": {
-   "version": "original-v2",
-   "label": "オリジナル",
-   "method": "owner-procedure-researched-v1",
-   "generation": "researched",
-   "oddsUsed": false,
-   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
-   "aggregateThrough": "",
-   "scenario": {
-    "pace": "平均",
-    "leadCount": 0,
-    "leadHorses": [],
-    "favoredPositions": "不明",
-    "note": "全頭デビュー戦で近走材料がほぼ無く、展開は読めない。順位は騎手の浦和成績と斤量だけで仮置きした"
-   },
-   "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 4
-   },
-   "horses": [
-    {
-     "horseNumber": 1,
-     "abilityScore": 4.0,
-     "abilityRank": 4,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 4.0,
-     "probability": 0.1057,
-     "mark": "☆",
-     "reasons": [
-      {
-       "step": "fine",
-       "label": "新馬戦で材料が無く仮置き。斤量52キロはこの組で最軽量のため4番手に置いた"
-      }
-     ]
-    },
-    {
-     "horseNumber": 2,
-     "abilityScore": 1.0,
-     "abilityRank": 7,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 1.0,
-     "probability": 0.0318,
-     "mark": "",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "材料にある唯一の出走記録が浦和1400で着順0（完走扱いなし）で、評価を最下位に置いた"
-      }
-     ],
-     "dismissed": true
-    },
-    {
-     "horseNumber": 3,
-     "abilityScore": 6.0,
-     "abilityRank": 2,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 6.0,
-     "probability": 0.2353,
-     "mark": "○",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "新馬戦で材料が無く仮置き。張田昂は浦和30戦6勝・勝率20%で2番手"
-      }
-     ]
-    },
-    {
-     "horseNumber": 4,
-     "abilityScore": 7.0,
-     "abilityRank": 1,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 7.0,
-     "probability": 0.351,
-     "mark": "◎",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "新馬戦で材料が無く仮置き。笹川翼は浦和65戦22勝・勝率33.8%でこの組の騎手では抜けている"
-      }
-     ]
-    },
-    {
-     "horseNumber": 5,
-     "abilityScore": 2.0,
-     "abilityRank": 6,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 2.0,
-     "probability": 0.0475,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "新馬戦で材料が無く仮置き。半澤慶の当該場成績は材料に無し"
-      }
-     ]
-    },
-    {
-     "horseNumber": 6,
-     "abilityScore": 5.0,
-     "abilityRank": 3,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 5.0,
-     "probability": 0.1577,
-     "mark": "▲",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "新馬戦で材料が無く仮置き。及川烈は浦和75戦4勝・勝率5.3%"
-      }
-     ]
-    },
-    {
-     "horseNumber": 7,
-     "abilityScore": 3.0,
-     "abilityRank": 5,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 3.0,
-     "probability": 0.0709,
-     "mark": "注",
-     "reasons": [
-      {
-       "step": "fine",
-       "label": "新馬戦で材料が無く仮置き。矢野貴の当該場成績は材料に無いが、外枠でも展開次第で警戒"
-      }
-     ]
-    }
-   ],
-   "ticketPlan": {
-    "type": "見送り",
-    "axis": [],
-    "partners": [],
-    "combos": [],
-    "note": "新馬戦で近走材料が無く判断材料不足のため見送り"
-   },
-   "researchedAt": "2026-12-21T08:51:57+09:00",
-   "biasRefreshedAt": "2026-12-21T14:04:40+09:00"
-  },
   "nar-2026-12-21-浦和-06": {
    "version": "original-v2",
    "label": "オリジナル",
@@ -17051,6 +16758,299 @@
    },
    "researchedAt": "2026-12-21T08:51:57+09:00",
    "biasRefreshedAt": "2026-12-21T14:55:08+09:00"
+  },
+  "nar-2026-12-21-浦和-04": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "平均",
+    "leadCount": 0,
+    "leadHorses": [],
+    "favoredPositions": "不明",
+    "note": "全頭デビュー戦で近走材料が無く、展開は読めない。順位は騎手の浦和成績と斤量だけで仮置きした"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "inner",
+    "innerOuterSource": "today",
+    "todayRaces": 2
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 3.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0709,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "fine",
+       "label": "新馬戦で材料が無く仮置き。1枠は前有利の浦和800で位置さえ取れれば警戒"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 2.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0475,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "新馬戦で材料が無く仮置き。吉留孝の当該場成績は材料に無し"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 4.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.1057,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "fine",
+       "label": "新馬戦で材料が無く仮置き。斤量53キロは牡馬で最軽量のため4番手に置いた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 1.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0318,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "新馬戦で材料が無く仮置き。室陽一の当該場成績は材料に無し"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 5.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.1577,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "新馬戦で材料が無く仮置き。及川烈は浦和75戦4勝・勝率5.3%"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 7.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.351,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "新馬戦で材料が無く仮置き。野畑凌は浦和88戦9勝・勝率12.2%でこの組の騎手では上位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 6.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.2353,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "新馬戦で材料が無く仮置き。福原杏は浦和84戦10勝、直近30日勝率17.5%と好調"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "見送り",
+    "axis": [],
+    "partners": [],
+    "combos": [],
+    "note": "新馬戦で近走材料が無く判断材料不足のため見送り"
+   },
+   "researchedAt": "2026-12-21T08:51:57+09:00",
+   "biasRefreshedAt": "2026-12-21T13:08:35+09:00"
+  },
+  "nar-2026-12-21-浦和-05": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "平均",
+    "leadCount": 0,
+    "leadHorses": [],
+    "favoredPositions": "不明",
+    "note": "全頭デビュー戦で近走材料がほぼ無く、展開は読めない。順位は騎手の浦和成績と斤量だけで仮置きした"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 4
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 4.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.1057,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "fine",
+       "label": "新馬戦で材料が無く仮置き。斤量52キロはこの組で最軽量のため4番手に置いた"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 1.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0318,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "材料にある唯一の出走記録が浦和1400で着順0（完走扱いなし）で、評価を最下位に置いた"
+      }
+     ],
+     "dismissed": true
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 6.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.2353,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "新馬戦で材料が無く仮置き。張田昂は浦和30戦6勝・勝率20%で2番手"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 7.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.351,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "新馬戦で材料が無く仮置き。笹川翼は浦和65戦22勝・勝率33.8%でこの組の騎手では抜けている"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 2.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0475,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "新馬戦で材料が無く仮置き。半澤慶の当該場成績は材料に無し"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 5.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.1577,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "新馬戦で材料が無く仮置き。及川烈は浦和75戦4勝・勝率5.3%"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 3.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0709,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "fine",
+       "label": "新馬戦で材料が無く仮置き。矢野貴の当該場成績は材料に無いが、外枠でも展開次第で警戒"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "見送り",
+    "axis": [],
+    "partners": [],
+    "combos": [],
+    "note": "新馬戦で近走材料が無く判断材料不足のため見送り"
+   },
+   "researchedAt": "2026-12-21T08:51:57+09:00",
+   "biasRefreshedAt": "2026-12-21T14:04:40+09:00"
   }
  },
  "withheld": {}
