@@ -9,10 +9,35 @@
    "inScope": false
   },
   "nar-2026-12-22-名古屋-02": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・前に行ける（先行力がある）・この距離での時計が上位。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        5
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 5,
+    "horseName": "フェンリル",
+    "morningOdds": 1.8,
+    "reasons": [
+     "近走のスピードが上位",
+     "前に行ける（先行力がある）",
+     "この距離での時計が上位"
+    ]
+   }
   },
   "nar-2026-12-22-名古屋-03": {
    "categories": [],
@@ -195,10 +220,35 @@
    "inScope": false
   },
   "nar-2026-12-22-浦和-09": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：この距離での時計が上位・近走のスピードが上位・前に行ける（先行力がある）。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        4
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 4,
+    "horseName": "ミーサーク",
+    "morningOdds": 2.4,
+    "reasons": [
+     "この距離での時計が上位",
+     "近走のスピードが上位",
+     "前に行ける（先行力がある）"
+    ]
+   }
   },
   "nar-2026-12-22-浦和-10": {
    "categories": [],
@@ -207,10 +257,35 @@
    "inScope": false
   },
   "nar-2026-12-22-浦和-11": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・近走のスピードが上位・この距離での時計が上位。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        11
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 11,
+    "horseName": "イチイチヨンノユメ",
+    "morningOdds": 2.0,
+    "reasons": [
+     "前に行ける（先行力がある）",
+     "近走のスピードが上位",
+     "この距離での時計が上位"
+    ]
+   }
   },
   "nar-2026-12-22-浦和-12": {
    "categories": [],
