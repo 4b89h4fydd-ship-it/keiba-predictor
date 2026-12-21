@@ -191,7 +191,11 @@ class Archive:
 
 def build_materials(date: str, packs_dir: Path, archive_dir: Path,
                     researched_dir: Path | None, config_path: Path | None) -> dict:
-    scope = scopemod.classify_day(date, packs_dir, researched_dir, config_path)
+    # The scope's 厳選 judgment reads the new-format model file
+    # (2026-12-21); it sits next to the researched dir.
+    model_dir = researched_dir.parent / "original_model" if researched_dir else None
+    scope = scopemod.classify_day(date, packs_dir, researched_dir, config_path,
+                                  model_dir)
     target = _date.fromisoformat(date)
     archive = Archive(archive_dir, target)
     out_races: dict = {}
