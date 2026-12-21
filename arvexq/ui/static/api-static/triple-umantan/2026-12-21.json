@@ -14,75 +14,75 @@
     {
      "number": 5,
      "name": "グラッツェ",
-     "winProbability": 0.3358,
+     "winProbability": 0.4424,
      "winOdds": 6.1,
-     "marketProbability": 0.13021
-    },
-    {
-     "number": 7,
-     "name": "イーオレイ",
-     "winProbability": 0.2251,
-     "winOdds": 14.8,
-     "marketProbability": 0.053667
+     "marketProbability": 0.130227
     },
     {
      "number": 6,
      "name": "アルディバ",
-     "winProbability": 0.1509,
+     "winProbability": 0.2096,
      "winOdds": 1.9,
-     "marketProbability": 0.418041
+     "marketProbability": 0.418097
     },
     {
      "number": 4,
      "name": "シャインゴーツ",
-     "winProbability": 0.1012,
+     "winProbability": 0.1475,
      "winOdds": 6.2,
-     "marketProbability": 0.128109
-    },
-    {
-     "number": 10,
-     "name": "ダンシングラスカル",
-     "winProbability": 0.0678,
-     "winOdds": 9.8,
-     "marketProbability": 0.081049
-    },
-    {
-     "number": 1,
-     "name": "パロサント",
-     "winProbability": 0.0454,
-     "winOdds": 25.6,
-     "marketProbability": 0.031026
-    },
-    {
-     "number": 2,
-     "name": "コスモグッドラック",
-     "winProbability": 0.0305,
-     "winOdds": 20.1,
-     "marketProbability": 0.039516
+     "marketProbability": 0.128127
     },
     {
      "number": 9,
      "name": "ポジティビティ",
-     "winProbability": 0.0204,
+     "winProbability": 0.0632,
      "winOdds": 14.8,
-     "marketProbability": 0.053667
+     "marketProbability": 0.053675
     },
     {
-     "number": 3,
-     "name": "キャッスルシャイン",
-     "winProbability": 0.0137,
-     "winOdds": 24.8,
-     "marketProbability": 0.032027
+     "number": 1,
+     "name": "パロサント",
+     "winProbability": 0.0383,
+     "winOdds": 25.6,
+     "marketProbability": 0.031031
+    },
+    {
+     "number": 7,
+     "name": "イーオレイ",
+     "winProbability": 0.0348,
+     "winOdds": 14.8,
+     "marketProbability": 0.053675
+    },
+    {
+     "number": 10,
+     "name": "ダンシングラスカル",
+     "winProbability": 0.0289,
+     "winOdds": 9.8,
+     "marketProbability": 0.08106
+    },
+    {
+     "number": 2,
+     "name": "コスモグッドラック",
+     "winProbability": 0.019,
+     "winOdds": 20.1,
+     "marketProbability": 0.039522
     },
     {
      "number": 8,
      "name": "ズンガリプテルス",
-     "winProbability": 0.0092,
-     "winOdds": 24.3,
-     "marketProbability": 0.032686
+     "winProbability": 0.0096,
+     "winOdds": 24.4,
+     "marketProbability": 0.032557
+    },
+    {
+     "number": 3,
+     "name": "キャッスルシャイン",
+     "winProbability": 0.0068,
+     "winOdds": 24.8,
+     "marketProbability": 0.032032
     }
    ],
-   "oddsUpdatedAt": "14:55:02",
+   "oddsUpdatedAt": "14:58:18",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -90,7 +90,7 @@
      "firstName": "アルディバ",
      "secondNumber": 5,
      "secondName": "グラッツェ",
-     "prob": 0.080839,
+     "prob": 0.080866,
      "reason": "本線。6番アルディバが勝ち、5番グラッツェが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
     },
     {
@@ -98,7 +98,7 @@
      "firstName": "グラッツェ",
      "secondNumber": 6,
      "secondName": "アルディバ",
-     "prob": 0.047537,
+     "prob": 0.04755,
      "reason": "押さえ。5番グラッツェが勝ち、6番アルディバが2着に来る組み合わせ（1着→2着の推定6.7%・オッズ換算）。"
     },
     {
@@ -106,7 +106,7 @@
      "firstName": "アルディバ",
      "secondNumber": 4,
      "secondName": "シャインゴーツ",
-     "prob": 0.079859,
+     "prob": 0.079886,
      "reason": "押さえ。6番アルディバが勝ち、4番シャインゴーツが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
     },
     {
@@ -114,7 +114,7 @@
      "firstName": "アルディバ",
      "secondNumber": 7,
      "secondName": "イーオレイ",
-     "prob": 0.041583,
+     "prob": 0.041598,
      "reason": "押さえ。6番アルディバが勝ち、7番イーオレイが2着に来る組み合わせ（1着→2着の推定4.5%・オッズ換算）。"
     }
    ]
@@ -127,77 +127,77 @@
    "startTime": "17:45",
    "candidates": [
     {
-     "number": 7,
-     "name": "ノーザトゥルース",
-     "winProbability": 0.3358,
-     "winOdds": 5.2,
-     "marketProbability": 0.152826
+     "number": 3,
+     "name": "プレストエンペラー",
+     "winProbability": 0.3925,
+     "winOdds": 4.7,
+     "marketProbability": 0.169084
     },
     {
      "number": 8,
      "name": "ネイビーシンデレラ",
-     "winProbability": 0.2251,
+     "winProbability": 0.2121,
      "winOdds": 6.0,
      "marketProbability": 0.132449
     },
     {
      "number": 6,
      "name": "アパタイトテソーロ",
-     "winProbability": 0.1509,
+     "winProbability": 0.1226,
      "winOdds": 4.2,
      "marketProbability": 0.189213
     },
     {
-     "number": 1,
-     "name": "マスクドサムライ",
-     "winProbability": 0.1012,
-     "winOdds": 5.1,
-     "marketProbability": 0.155823
+     "number": 9,
+     "name": "アルマヴィーヴァ",
+     "winProbability": 0.1226,
+     "winOdds": 10.1,
+     "marketProbability": 0.078683
     },
     {
-     "number": 4,
-     "name": "ポッドベッロ",
-     "winProbability": 0.0678,
-     "winOdds": 45.6,
-     "marketProbability": 0.017428
-    },
-    {
-     "number": 3,
-     "name": "プレストエンペラー",
-     "winProbability": 0.0454,
-     "winOdds": 4.7,
-     "marketProbability": 0.169084
+     "number": 7,
+     "name": "ノーザトゥルース",
+     "winProbability": 0.0671,
+     "winOdds": 5.2,
+     "marketProbability": 0.152826
     },
     {
      "number": 5,
      "name": "セブンワンバイオ",
-     "winProbability": 0.0305,
+     "winProbability": 0.0254,
      "winOdds": 15.2,
      "marketProbability": 0.052283
     },
     {
      "number": 10,
      "name": "リケアマカロニ",
-     "winProbability": 0.0204,
+     "winProbability": 0.0208,
      "winOdds": 17.6,
      "marketProbability": 0.045153
     },
     {
-     "number": 9,
-     "name": "アルマヴィーヴァ",
-     "winProbability": 0.0137,
-     "winOdds": 10.1,
-     "marketProbability": 0.078683
+     "number": 4,
+     "name": "ポッドベッロ",
+     "winProbability": 0.0184,
+     "winOdds": 45.6,
+     "marketProbability": 0.017428
+    },
+    {
+     "number": 1,
+     "name": "マスクドサムライ",
+     "winProbability": 0.0162,
+     "winOdds": 5.1,
+     "marketProbability": 0.155823
     },
     {
      "number": 2,
      "name": "クラジャンク",
-     "winProbability": 0.0092,
+     "winProbability": 0.0023,
      "winOdds": 112.6,
      "marketProbability": 0.007058
     }
    ],
-   "oddsUpdatedAt": "14:55:02",
+   "oddsUpdatedAt": "14:58:18",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -250,91 +250,91 @@
    "startTime": "18:20",
    "candidates": [
     {
-     "number": 3,
-     "name": "ソレイケドンチャン",
-     "winProbability": 0.3324,
-     "winOdds": 6.7,
-     "marketProbability": 0.116735
-    },
-    {
      "number": 6,
      "name": "ムルーデ",
-     "winProbability": 0.2228,
+     "winProbability": 0.2087,
      "winOdds": 5.3,
      "marketProbability": 0.14757
     },
     {
-     "number": 11,
-     "name": "オオタニズスマイル",
-     "winProbability": 0.1494,
-     "winOdds": 1.9,
-     "marketProbability": 0.411643
-    },
-    {
-     "number": 12,
-     "name": "ドレイク",
-     "winProbability": 0.1001,
-     "winOdds": 29.8,
-     "marketProbability": 0.026246
-    },
-    {
-     "number": 9,
-     "name": "ユウオウマイシン",
-     "winProbability": 0.0671,
-     "winOdds": 15.0,
-     "marketProbability": 0.052142
-    },
-    {
-     "number": 2,
-     "name": "バジルフレイバー",
-     "winProbability": 0.045,
-     "winOdds": 40.1,
-     "marketProbability": 0.019504
-    },
-    {
-     "number": 7,
-     "name": "ピリナマアナ",
-     "winProbability": 0.0302,
-     "winOdds": 14.8,
-     "marketProbability": 0.052846
-    },
-    {
-     "number": 1,
-     "name": "ティナバローズ",
-     "winProbability": 0.0202,
-     "winOdds": 32.8,
-     "marketProbability": 0.023845
-    },
-    {
-     "number": 4,
-     "name": "ジオヴィグラス",
-     "winProbability": 0.0135,
-     "winOdds": 39.4,
-     "marketProbability": 0.019851
-    },
-    {
-     "number": 8,
-     "name": "ビーチガール",
-     "winProbability": 0.0091,
-     "winOdds": 20.6,
-     "marketProbability": 0.037967
-    },
-    {
-     "number": 5,
-     "name": "アンブレラダンス",
-     "winProbability": 0.0061,
-     "winOdds": 58.2,
-     "marketProbability": 0.013439
+     "number": 3,
+     "name": "ソレイケドンチャン",
+     "winProbability": 0.1687,
+     "winOdds": 6.7,
+     "marketProbability": 0.116735
     },
     {
      "number": 10,
      "name": "エムティピース",
-     "winProbability": 0.0041,
+     "winProbability": 0.1322,
      "winOdds": 10.0,
      "marketProbability": 0.078212
+    },
+    {
+     "number": 9,
+     "name": "ユウオウマイシン",
+     "winProbability": 0.1017,
+     "winOdds": 15.0,
+     "marketProbability": 0.052142
+    },
+    {
+     "number": 7,
+     "name": "ピリナマアナ",
+     "winProbability": 0.0991,
+     "winOdds": 14.8,
+     "marketProbability": 0.052846
+    },
+    {
+     "number": 11,
+     "name": "オオタニズスマイル",
+     "winProbability": 0.0715,
+     "winOdds": 1.9,
+     "marketProbability": 0.411643
+    },
+    {
+     "number": 8,
+     "name": "ビーチガール",
+     "winProbability": 0.0605,
+     "winOdds": 20.6,
+     "marketProbability": 0.037967
+    },
+    {
+     "number": 12,
+     "name": "ドレイク",
+     "winProbability": 0.0403,
+     "winOdds": 29.8,
+     "marketProbability": 0.026246
+    },
+    {
+     "number": 4,
+     "name": "ジオヴィグラス",
+     "winProbability": 0.0348,
+     "winOdds": 39.4,
+     "marketProbability": 0.019851
+    },
+    {
+     "number": 1,
+     "name": "ティナバローズ",
+     "winProbability": 0.0342,
+     "winOdds": 32.8,
+     "marketProbability": 0.023845
+    },
+    {
+     "number": 2,
+     "name": "バジルフレイバー",
+     "winProbability": 0.0329,
+     "winOdds": 40.1,
+     "marketProbability": 0.019504
+    },
+    {
+     "number": 5,
+     "name": "アンブレラダンス",
+     "winProbability": 0.0154,
+     "winOdds": 58.2,
+     "marketProbability": 0.013439
     }
    ],
-   "oddsUpdatedAt": "14:55:04",
+   "oddsUpdatedAt": "14:58:18",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -385,7 +385,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.016531,
+   "hitProbability": 0.016533,
    "legs": [
     {
      "raceId": "nar-2026-12-21-浦和-10",
@@ -395,7 +395,7 @@
        "firstName": "アルディバ",
        "secondNumber": 5,
        "secondName": "グラッツェ",
-       "prob": 0.07272,
+       "prob": 0.072727,
        "reason": "本線。6番アルディバが勝ち、5番グラッツェが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
       },
       {
@@ -403,7 +403,7 @@
        "firstName": "グラッツェ",
        "secondNumber": 6,
        "secondName": "アルディバ",
-       "prob": 0.06689,
+       "prob": 0.066896,
        "reason": "押さえ。5番グラッツェが勝ち、6番アルディバが2着に来る組み合わせ（1着→2着の推定6.7%・オッズ換算）。"
       },
       {
@@ -411,7 +411,7 @@
        "firstName": "アルディバ",
        "secondNumber": 4,
        "secondName": "シャインゴーツ",
-       "prob": 0.046096,
+       "prob": 0.046101,
        "reason": "押さえ。6番アルディバが勝ち、4番シャインゴーツが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
       },
       {
@@ -419,11 +419,11 @@
        "firstName": "アルディバ",
        "secondNumber": 7,
        "secondName": "イーオレイ",
-       "prob": 0.044891,
+       "prob": 0.044896,
        "reason": "押さえ。6番アルディバが勝ち、7番イーオレイが2着に来る組み合わせ（1着→2着の推定4.5%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "14:55:02",
+     "oddsUpdatedAt": "14:58:18",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -470,7 +470,7 @@
        "reason": "押さえ。7番ノーザトゥルースが勝ち、1番マスクドサムライが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "14:55:02",
+     "oddsUpdatedAt": "14:58:18",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -517,7 +517,7 @@
        "reason": "押さえ。3番ソレイケドンチャンが勝ち、6番ムルーデが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "14:55:04",
+     "oddsUpdatedAt": "14:58:18",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -527,7 +527,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.012158,
+   "hitProbability": 0.012159,
    "legs": [
     {
      "raceId": "nar-2026-12-21-浦和-10",
@@ -537,7 +537,7 @@
        "firstName": "グラッツェ",
        "secondNumber": 6,
        "secondName": "アルディバ",
-       "prob": 0.06689,
+       "prob": 0.066896,
        "reason": "押さえ。5番グラッツェが勝ち、6番アルディバが2着に来る組み合わせ（1着→2着の推定6.7%・オッズ換算）。"
       },
       {
@@ -545,7 +545,7 @@
        "firstName": "アルディバ",
        "secondNumber": 4,
        "secondName": "シャインゴーツ",
-       "prob": 0.046096,
+       "prob": 0.046101,
        "reason": "押さえ。6番アルディバが勝ち、4番シャインゴーツが2着に来る組み合わせ（1着→2着の推定4.6%・オッズ換算）。"
       },
       {
@@ -553,7 +553,7 @@
        "firstName": "アルディバ",
        "secondNumber": 7,
        "secondName": "イーオレイ",
-       "prob": 0.044891,
+       "prob": 0.044896,
        "reason": "押さえ。6番アルディバが勝ち、7番イーオレイが2着に来る組み合わせ（1着→2着の推定4.5%・オッズ換算）。"
       },
       {
@@ -561,11 +561,11 @@
        "firstName": "グラッツェ",
        "secondNumber": 4,
        "secondName": "シャインゴーツ",
-       "prob": 0.036956,
+       "prob": 0.036959,
        "reason": "1着→2着の推定3.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "14:55:02",
+     "oddsUpdatedAt": "14:58:18",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -612,7 +612,7 @@
        "reason": "1着→2着の推定3.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "14:55:02",
+     "oddsUpdatedAt": "14:58:18",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -659,7 +659,7 @@
        "reason": "1着→2着の推定4.8%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "14:55:04",
+     "oddsUpdatedAt": "14:58:18",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -669,7 +669,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.016531,
+   "hitProbability": 0.016533,
    "legs": [
     {
      "raceId": "nar-2026-12-21-浦和-10",
@@ -679,7 +679,7 @@
        "firstName": "アルディバ",
        "secondNumber": 5,
        "secondName": "グラッツェ",
-       "prob": 0.07272,
+       "prob": 0.072727,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.3%の組み合わせ。"
       },
       {
@@ -687,7 +687,7 @@
        "firstName": "グラッツェ",
        "secondNumber": 6,
        "secondName": "アルディバ",
-       "prob": 0.06689,
+       "prob": 0.066896,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.7%の組み合わせ。"
       },
       {
@@ -695,7 +695,7 @@
        "firstName": "アルディバ",
        "secondNumber": 4,
        "secondName": "シャインゴーツ",
-       "prob": 0.046096,
+       "prob": 0.046101,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.6%の組み合わせ。"
       },
       {
@@ -703,7 +703,7 @@
        "firstName": "アルディバ",
        "secondNumber": 7,
        "secondName": "イーオレイ",
-       "prob": 0.044891,
+       "prob": 0.044896,
        "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.5%の組み合わせ。"
       }
      ]
