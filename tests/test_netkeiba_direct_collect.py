@@ -281,6 +281,43 @@ class ParserTests(unittest.TestCase):
             self.assertEqual(result["1"]["nk_course"], 56)
             self.assertEqual(result["1"]["nk_recent"], [57, 58, 59])
 
+    def test_speed_teaser_page_is_premium_failure(self):
+        # 2026-12-19〜21 実測: プレミアムが失効したセッションでは
+        # タイム指数ページが先頭3頭だけの無料プレビューになり、
+        # パース成功（3頭）と誤認して材料に書き出してしまった。
+        # プレビューは成功ではなくプレミアム拒否として記録する。
+        teaser = (
+            "<table><tr><th>馬番</th><th>馬名</th><th>最高</th>"
+            "<th>5走平均</th><th>距離</th><th>コース</th>"
+            "<th>3走前</th><th>2走前</th><th>前走</th></tr>"
+            "<tr><td>1</td><td>ウマ1</td><td>70</td><td>65</td>"
+            "<td>60</td><td>62</td><td>57</td><td>34</td>"
+            "<td>28</td></tr>"
+            "<tr><td>2</td><td>ウマ2</td><td>60</td><td>55</td>"
+            "<td>50</td><td>52</td><td>47</td><td>44</td>"
+            "<td>48</td></tr>"
+            "<tr><td>3</td><td>ウマ3</td><td>50</td><td>45</td>"
+            "<td>40</td><td>42</td><td>37</td><td>34</td>"
+            "<td>38</td></tr></table>"
+            "<p>続きはプレミアムサービス<br>"
+            "登録でご覧になれます。</p>")
+        self.assertTrue(nk._speed_page_is_teaser(teaser))
+        self.assertFalse(nk._speed_page_is_teaser(SPEED_HTML))
+        with tempfile.TemporaryDirectory() as tmp:
+            collector = nk.DayCollector(
+                None, "2026-12-21", Path(tmp), 0.0, nk.ALL_MATERIALS)
+            collector.get = lambda _url, **_kw: teaser
+            collector._collect_speed(
+                "202642122101", "nar", "nar-2026-12-21-浦和-01")
+            self.assertNotIn(
+                "202642122101", collector.store["nar"]["speed"])
+            self.assertFalse(collector.premium_data_races["nar"])
+            reasons = [f["reason"] for f in collector.failures
+                       if f["material"] == "speed"]
+            self.assertTrue(
+                any("PREMIUM_ACCESS_DENIED" in r for r in reasons),
+                reasons)
+
     def test_speed_recent5(self):
         result = nk._speed_table_parse(SPEED5_HTML, want_recent5=True)
         self.assertEqual(result["1"], [53, 59, 57, 34, 28])
