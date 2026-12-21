@@ -1,9 +1,11 @@
 """信号馬 (arvexq_signals_build) の検出テスト.
 
-定義は検証 (signal_hunt_v1) と同一: S1=前走1角先頭が自馬だけ
-(役割 win), S2=当日の序盤実測の前有利が直近10開催日平均より
-+0.20 以上強い日の先行型 (役割 winPlace)。どちらも単勝
-10〜20倍帯の時だけ出し、両方に当たる馬は1件で winPlace。
+条件はデータだけ (2026-12-21 本人指示でオッズ帯を廃止):
+S1=前走1角先頭が自馬だけ (役割 win), S2=当日の序盤実測の
+前有利が直近10開催日平均より +0.20 以上強い日の先行型
+(役割 winPlace)。オッズは条件に入らない。両方に当たる馬は
+1件で winPlace。一度出た馬はその日のうちは消えない
+(previous とのマージで役割は広がるだけ)。
 """
 import importlib.util
 import json
@@ -102,20 +104,20 @@ def _horse(num, name, odds):
 
 
 def test_stats_helpers():
-    assert sig.in_band(10.0) and sig.in_band(19.9)
-    assert not sig.in_band(9.9) and not sig.in_band(20.0)
-    assert not sig.in_band(None)
+    assert sig.wider_role("win", "winPlace") == "winPlace"
+    assert sig.wider_role("winPlace", "win") == "winPlace"
+    assert sig.wider_role("win", "win") == "win"
     assert sig.pearson([1, 2, 3, 4, 5, 6, 7, 8],
                        [1, 2, 3, 4, 5, 6, 7, 8]) == 1.0
     assert sig.spearman([(1, 1), (2, 2), (3, 3), (4, 4)]) == 1.0
 
 
-def test_s1_lone_front_band_and_role(tmp_path):
+def test_s1_lone_front_role_odds_free(tmp_path):
     packs, hist = _world(str(tmp_path))
     _card(packs, [
         (f"nar-{DATE}-{TRACK}-05", 5, [
-            _horse(1, "ターゲット", 12.0),   # 前走先頭・このレースで単独 -> win
-            _horse(2, "他A", 25.0),          # 帯外
+            _horse(1, "ターゲット", 25.0),   # 前走先頭・単独 -> win (旧帯外でも出す)
+            _horse(2, "他A", 25.0),          # 前走先頭ではない
             _horse(3, "他B", 11.0),          # 前走先頭ではない
         ], None),
         (f"nar-{DATE}-{TRACK}-06", 6, [
@@ -143,9 +145,9 @@ def test_s2_bias_shift_role_and_dedupe(tmp_path):
                       fins))
     _card(packs, early + [
         (f"nar-{DATE}-{TRACK}-04", 4, [
-            _horse(1, "センタロウ", 15.0),   # 先行型 -> winPlace
+            _horse(1, "センタロウ", 30.0),   # 先行型 -> winPlace (オッズは無関係)
             _horse(2, "ターゲット", 12.0),   # S1 でもあるが S2 日は winPlace
-            _horse(3, "他A", 3.0),           # 帯外
+            _horse(3, "他A", 3.0),           # 先行型ではない
         ], None),
     ])
     body = sig.detect(DATE, packs, hist)
@@ -169,3 +171,30 @@ def test_no_s2_before_early_results(tmp_path):
     # win の役割でだけ出る (winPlace にはならない)。
     assert [h["name"] for h in hits] == ["センタロウ"]
     assert hits[0]["role"] == "win"
+
+
+def test_previous_signals_stick_for_the_day(tmp_path):
+    packs, hist = _world(str(tmp_path))
+    rid4 = f"nar-{DATE}-{TRACK}-04"
+    _card(packs, [
+        (rid4, 4, [
+            _horse(1, "センタロウ", 8.0),    # 今日は S1 の win だけ
+            _horse(2, "他A", 12.0),
+        ], None),
+    ])
+    previous = {"date": DATE, "races": {
+        # 朝に S2 で出た馬は、後で S2 が立たなくなっても消えない
+        rid4: [{"number": 1, "name": "センタロウ", "winOdds": 15.0,
+                "role": "winPlace"},
+               # カードに無い馬 (取消など) は残さない
+               {"number": 9, "name": "ゴースト", "winOdds": 11.0,
+                "role": "win"}],
+        # 今日のカードに無いレースは残さない
+        f"nar-{DATE}-{TRACK}-09": [{"number": 1, "name": "センタロウ",
+                                    "winOdds": 15.0, "role": "win"}],
+    }}
+    body = sig.detect(DATE, packs, hist, previous=previous)
+    hits = body["races"].get(rid4) or []
+    assert [h["name"] for h in hits] == ["センタロウ"]
+    assert hits[0]["role"] == "winPlace"
+    assert f"nar-{DATE}-{TRACK}-09" not in body["races"]
