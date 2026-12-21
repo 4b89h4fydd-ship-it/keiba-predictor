@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-21",
+ "method": "teppan-benter-v1",
+ "generatedAt": "2026-12-21T14:21:54+09:00",
+ "trainedRaces": 23605,
+ "marketCoef": 1.0476,
+ "threshold": 0.2192,
+ "racesChecked": 45,
+ "minOdds": 1.0,
+ "record": {
+  "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
+  "horses": 1550,
+  "winRate": 0.561,
+  "winROI": 0.92,
+  "placeROI": 0.88
+ },
+ "picks": [
+  {
+   "raceId": "nar-2026-12-21-水沢-02",
+   "track": "水沢",
+   "raceNumber": 2,
+   "startTime": "11:05",
+   "course": "ダート850m",
+   "horseNumber": 5,
+   "name": "スピードスター",
+   "morningOdds": 3.3,
+   "score": 0.2365,
+   "reasons": [
+    "近走の着順が安定している",
+    "距離が前走と近い",
+    "前走の着順が良い"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-21-名古屋-04",
+   "track": "名古屋",
+   "raceNumber": 4,
+   "startTime": "16:10",
+   "course": "ダート1500m",
+   "horseNumber": 4,
+   "name": "ミスプランセス",
+   "morningOdds": 1.2,
+   "score": 0.2571,
+   "reasons": [
+    "近走のスピードが上位",
+    "前に行ける（先行力がある）",
+    "キャリアが合っている"
+   ]
+  }
+ ]
+}

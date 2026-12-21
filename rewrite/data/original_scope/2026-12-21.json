@@ -93,10 +93,35 @@
    "inScope": false
   },
   "nar-2026-12-21-名古屋-04": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・前に行ける（先行力がある）・キャリアが合っている。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        4
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 4,
+    "horseName": "ミスプランセス",
+    "morningOdds": 1.2,
+    "reasons": [
+     "近走のスピードが上位",
+     "前に行ける（先行力がある）",
+     "キャリアが合っている"
+    ]
+   }
   },
   "nar-2026-12-21-名古屋-05": {
    "categories": [],
@@ -153,10 +178,35 @@
    "inScope": false
   },
   "nar-2026-12-21-水沢-02": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走の着順が安定している・距離が前走と近い・前走の着順が良い。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        5
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 5,
+    "horseName": "スピードスター",
+    "morningOdds": 3.3,
+    "reasons": [
+     "近走の着順が安定している",
+     "距離が前走と近い",
+     "前走の着順が良い"
+    ]
+   }
   },
   "nar-2026-12-21-水沢-03": {
    "categories": [],
@@ -273,22 +323,32 @@
    "inScope": false
   },
   "nar-2026-12-21-浦和-10": {
-   "categories": [],
+   "categories": [
+    "triple"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true
   },
   "nar-2026-12-21-浦和-11": {
-   "categories": [],
+   "categories": [
+    "triple"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true
   },
   "nar-2026-12-21-浦和-12": {
-   "categories": [],
+   "categories": [
+    "triple"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true
   }
+ },
+ "thinMaterials": {
+  "timeIndexCoverage": 0.21,
+  "seisenDropped": []
  }
 }
