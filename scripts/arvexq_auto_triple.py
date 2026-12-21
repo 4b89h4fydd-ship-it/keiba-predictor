@@ -56,8 +56,13 @@ def targets(date: str) -> tuple[str, list[str]] | None:
                 det = json.load(open(path, encoding="utf-8"))["detail"]
             except (OSError, ValueError, KeyError):
                 continue
-            if det.get("predictionMarks"):
-                rows.append((int(det.get("raceNumber") or r.get("raceNumber") or 0), r["id"]))
+            # Target selection rests on the meeting, not on the marks
+            # (2026-12-21 fix): トリプル馬単 is sold on the venue's last
+            # three races of the day, so a day whose packs carry no
+            # predictionMarks (predictionStatus disabled, as on
+            # 2026-12-21 at 浦和) still has its triple.  The pack only
+            # has to exist; the number comes from the pack or the day.
+            rows.append((int(det.get("raceNumber") or r.get("raceNumber") or 0), r["id"]))
         if len(rows) >= 3:
             rows.sort()
             return venue, [rid for _, rid in rows[-3:]]
