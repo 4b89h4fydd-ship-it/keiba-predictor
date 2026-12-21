@@ -1,11 +1,11 @@
 {
  "date": "2026-12-21",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-21T14:21:54+09:00",
+ "generatedAt": "2026-12-21T18:47:49+09:00",
  "trainedRaces": 23605,
  "marketCoef": 1.0476,
  "threshold": 0.2192,
- "racesChecked": 45,
+ "racesChecked": 48,
  "minOdds": 1.0,
  "record": {
   "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
@@ -24,7 +24,7 @@
    "horseNumber": 5,
    "name": "スピードスター",
    "morningOdds": 3.3,
-   "score": 0.2365,
+   "score": 0.2385,
    "reasons": [
     "近走の着順が安定している",
     "距離が前走と近い",
@@ -39,8 +39,8 @@
    "course": "ダート1500m",
    "horseNumber": 4,
    "name": "ミスプランセス",
-   "morningOdds": 1.2,
-   "score": 0.2571,
+   "morningOdds": 1.8,
+   "score": 0.2566,
    "reasons": [
     "近走のスピードが上位",
     "前に行ける（先行力がある）",

@@ -115,7 +115,7 @@
     ],
     "horseNumber": 4,
     "horseName": "ミスプランセス",
-    "morningOdds": 1.2,
+    "morningOdds": 1.8,
     "reasons": [
      "近走のスピードが上位",
      "前に行ける（先行力がある）",
@@ -346,9 +346,5 @@
    "circuit": "nar",
    "inScope": true
   }
- },
- "thinMaterials": {
-  "timeIndexCoverage": 0.21,
-  "seisenDropped": []
  }
 }
