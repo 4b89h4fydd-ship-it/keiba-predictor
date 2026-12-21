@@ -1024,10 +1024,14 @@
      high-payout plan's order.  Returns null when the file
      carries no usable plan, so the caller falls back to the
      per-race "selected" pair grouping. */
-  /* The posted triple plan is the original one (オリジナル×オッズ,
-     2026-12-08); the market-only honsen is the fallback. */
+  /* The posted triple plan is the combined one (組み合わせ: the
+     union of the original model's and the market's candidates,
+     allocated on the two bases together, 2026-12-21 owner order);
+     the original plan (オリジナル×オッズ, 2026-12-08) and the
+     market-only honsen are the fallbacks. */
   function triplePostedPlan(plans) {
     if (!plans) return null;
+    if (plans.combined && Array.isArray(plans.combined.legs)) return plans.combined;
     if (plans.original && Array.isArray(plans.original.legs)) return plans.original;
     if (plans.honsen && Array.isArray(plans.honsen.legs)) return plans.honsen;
     return null;
@@ -2285,7 +2289,7 @@
       var posted = triplePostedPlan(plans);
       if (posted) {
         /* The posted plan only (2026-12-05: the high-payout plan is
-           not displayed; 2026-12-09: the original plan, as posted). */
+           not displayed; 2026-12-21: the combined plan, as posted). */
         var unit = Number(posted.unitYen) || 100;
         var pts = renderLegs(posted.legs.map(function (leg) { return leg.pairs || []; }), null);
         box.appendChild(el('p', 'bets-sum', '合計 ' + pts + '点（' + (pts * unit).toLocaleString('ja-JP') + '円）'));
