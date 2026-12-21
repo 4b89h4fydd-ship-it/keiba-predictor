@@ -63,13 +63,20 @@ probability (S >= 60%, A >= 45%, B >= 30%, else C).  The
 marks are then dealt on that result with the day's weather
 and going taken in once more: the dealing order is the
 top-3 order, moved by each horse's own record on today's
-going group where it has one, and marks run ◎○▲△☆注 from
+going group where it has one, and marks run ◎○▲△☆ from
 the top of that order, one per type — at most six horses
 (a smaller field simply runs out of horses).  Until
 2026-12-21 the dealing stopped when the win probabilities
 added up to 75%, which structurally capped the marks at
 four and ☆ / 注 never appeared; the owner ordered the
-types used up from the top instead.
+types used up from the top instead.  注 is dealt apart
+from the order (owner 2026-12-21): it marks the day's
+期待値馬 — the validated signal horse (signals file,
+arvexq_signals_build.py) highest in the order — and a
+race with no signal horse gets no 注.  The 注 horse's
+block entry also carries its signal role (signalRole:
+"win" 単勝向き / "winPlace" 単勝・紐向き) so the app can
+label the mark with the same role the 期待値馬 badges use.
 
 Model: a logistic regression on within-race percentiles of those
 signals (plus a missing flag per signal), trained walk-forward on
@@ -141,6 +148,14 @@ MARKS = ("◎", "○", "▲", "△", "☆", "注")
 #: ☆ and 注 never appeared — the types are now used up from
 #: the top, and a field smaller than the sequence is never
 #: padded).
+#:
+#: 注 is the exception (owner 2026-12-21, "連動させな意味
+#: ない"): it is NOT the sixth mark of the order.  It belongs
+#: to the day's 期待値馬 — the validated signals in
+#: api-static/signals/<date>.json (arvexq_signals_build.py).
+#: When a race carries signal horses, the one highest in the
+#: dealing order takes 注 (see deal_marks); a race with no
+#: signal horse deals no 注 at all.
 MARK_MAX = 6
 MARK_SEQUENCE = MARKS
 MIN_TRAIN_RACES = 60
@@ -230,6 +245,29 @@ def load_materials(date: str) -> dict:
                 if isinstance(r, dict) and isinstance(r.get("horses"), dict):
                     races.setdefault(rid, r)
     return races
+
+
+def load_signals(date: str) -> dict:
+    """The day's 期待値馬 (validated signals), by race id.
+
+    The signals lane (arvexq_signals_build.py) writes
+    api-static/signals/<date>.json: races -> [{number, name,
+    winOdds, role}] with role "win" (S1, 単勝向き) or
+    "winPlace" (S2, 単勝・紐向き).  A missing file simply
+    means no signal horses were published when this ran —
+    the 注 then stays undealt (deal_marks).  The signals
+    file is rebuilt through the day (S2 joins once the
+    venue's early races settle), so a later regeneration
+    can add a 注 the morning run did not have.
+    """
+    body = _load_json(PACKS / "signals" / f"{date}.json")
+    if not isinstance(body, dict):
+        return {}
+    out = {}
+    for rid, rows in (body.get("races") or {}).items():
+        if isinstance(rows, list):
+            out[str(rid)] = [r for r in rows if isinstance(r, dict)]
+    return out
 
 
 def material_dates() -> list[str]:
@@ -1409,8 +1447,45 @@ def _best_context_points(detail: dict, horses: dict,
     return pts, reasons
 
 
+def deal_marks(mark_order: list, signal_entries) -> tuple:
+    """Deal the marks on the going-adjusted top-3 order.
+
+    ◎○▲△☆ run from the top of the order, one per type.
+    注 belongs to the day's 期待値馬 (owner 2026-12-21,
+    "連動させな意味ない"): when the race carries signal
+    horses, the one highest in this order takes 注 — ahead
+    of any sequence mark it would otherwise have taken, the
+    sequence filling in behind it — and a race with no
+    signal horse deals no 注 at all (the sixth place is
+    never padded with one).  Returns (marks by horse
+    number, the 注 horse's signal entry or None).
+    """
+    sig: dict[int, dict] = {}
+    for e in signal_entries or []:
+        if not isinstance(e, dict):
+            continue
+        try:
+            sig[int(e.get("number"))] = e
+        except (TypeError, ValueError):
+            continue
+    chu = next((n for n in mark_order if n in sig), None)
+    marks: dict[int, str] = {}
+    if chu is not None:
+        marks[chu] = "注"
+    pos = 0
+    for n in mark_order:
+        if n == chu:
+            continue
+        if pos >= MARK_MAX - 1:
+            break
+        marks[n] = MARK_SEQUENCE[pos]
+        pos += 1
+    return marks, (sig.get(chu) if chu is not None else None)
+
+
 def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
-                own_race: dict | None = None) -> dict | None:
+                own_race: dict | None = None,
+                signal_entries=None) -> dict | None:
     # A pack detail can list the same horseNumber twice (2026-12-13
     # 中京12: two different horses both numbered 14); the field is a
     # set of runners, so dedupe or rank_features crashes on the
@@ -1493,19 +1568,19 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
     # order, with a horse that has a record on today's going
     # group moved by that record (factor 0.85..1.15); horses
     # without such a record are not adjusted.  Marks run
-    # ◎○▲△☆注 from the top of that order, one per type, at
-    # most 6 horses; a field smaller than the sequence simply
-    # runs out of horses — never padded to a number.
+    # ◎○▲△☆ from the top of that order, one per type, at
+    # most 6 horses in all; a field smaller than the sequence
+    # simply runs out of horses — never padded to a number.
+    # 注 is dealt apart from the order: it is the day's
+    # 期待値馬 mark (deal_marks).
     going = going_fit_map(rid, detail.get("condition"))
     adj = {n: top3_by[n] * (0.85 + 0.30 * going[n]) if n in going
            else top3_by[n] for n in field}
     mark_order = sorted(field,
                         key=lambda n: (-adj[n], -top3_by[n], n))
-    marks_assigned: dict[int, str] = {}
-    for pos, n in enumerate(mark_order):
-        if pos >= MARK_MAX:
-            break
-        marks_assigned[n] = MARK_SEQUENCE[pos]
+    marks_assigned, chu_entry = deal_marks(mark_order, signal_entries)
+    chu_number = next((n for n, m in marks_assigned.items()
+                       if m == "注"), None)
     horses_out = []
     for i, n in enumerate(field):
         reasons = _reasons(n, pcts, raws, contrib, len(field))
@@ -1516,7 +1591,7 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                                 "label": r.get("label")})
         if ctx_applied:
             reasons.extend(ctx_reasons.get(n, []))
-        horses_out.append({
+        entry = {
             "horseNumber": n,
             "abilityScore": round(float(s[i]), 3),
             "abilityRank": rank[n],
@@ -1530,7 +1605,14 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
             "grade": _grade(top3_by[n]),
             "mark": marks_assigned.get(n, ""),
             "reasons": reasons,
-        })
+        }
+        if chu_entry is not None and n == chu_number:
+            # The 注 horse's signal role, in the signals
+            # file's own terms ("win" 単勝向き / "winPlace"
+            # 単勝・紐向き), so the app can label the mark
+            # with the same role as the 期待値馬 badges.
+            entry["signalRole"] = chu_entry.get("role") or "win"
+        horses_out.append(entry)
     ranked = sorted(horses_out, key=lambda h: h["abilityRank"])
     covered = sum(1 for n in field if str(n) in horses or n in horses)
     return {
@@ -1556,7 +1638,9 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         "gradeRule": ("S: 3着内率60%以上 / A: 45%以上 / "
                       "B: 30%以上 / C: 30%未満"),
         "markRule": ("印は3着内率の順（当日の天候・馬場状態で再度補正）"
-                     "に上位から◎○▲△☆注を1頭ずつ。最大6頭"
+                     "に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の"
+                     "馬に付ける（複数いれば順位が上の馬。いないレース"
+                     "には付けない）。最大6頭"
                      "（出走頭数が足りなければそこまで）。"
                      "使う印は◎○▲△☆注"),
         "going": {"condition": detail.get("condition"),
@@ -1589,6 +1673,7 @@ def build_day(date: str) -> dict:
     if not isinstance(day, dict):
         raise SystemExit(f"no day pack for {date}")
     mats = load_materials(date)
+    signals = load_signals(date)
     results_dir = DATA / "research" / "results"
     agg = fp._load_aggregates(results_dir, date) if results_dir.is_dir() else None
     details = {}
@@ -1607,7 +1692,8 @@ def build_day(date: str) -> dict:
             skipped.append(rid)
             continue
         try:
-            blk = build_block(rid, det, mr, fitted, agg, details, None)
+            blk = build_block(rid, det, mr, fitted, agg, details, None,
+                              signals.get(rid))
         except Exception as exc:  # one broken race must not kill the day
             withheld[rid] = {"missing": ["生成エラー"]}
             print("NK_ORIGINAL_RACE_ERROR", rid, repr(exc))
@@ -1626,6 +1712,8 @@ def build_day(date: str) -> dict:
                   f"（欠けている材料：{'・'.join(groups)}）。収集を確認してください")
     print("NK_ORIGINAL", date, "races", len(races), "withheld", len(withheld), "skipped", len(skipped),
           "ownBlend", sum(1 for b in races.values() if b.get("ownDataBlend")),
+          "chu", sum(1 for b in races.values() for h in b.get("horses") or []
+                     if h.get("mark") == "注"),
           "trainRaces", fitted["races"], "T", round(fitted["T"], 2))
     return {"date": date, "version": "original-researched-v1",
             "generator": METHOD, "races": races, "withheld": withheld}
