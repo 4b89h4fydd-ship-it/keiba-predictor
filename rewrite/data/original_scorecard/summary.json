@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T22:09:48+09:00",
+ "generatedAt": "2026-12-22T01:16:23+09:00",
  "dates": [
   "2026-11-24",
   "2026-11-25",
@@ -245,110 +245,110 @@
  },
  "last7": {
   "total": {
-   "races": 207,
-   "honmeiWinRate": 0.367,
-   "honmeiTop3Rate": 0.744,
-   "honmeiWinROI": 0.747,
+   "races": 161,
+   "honmeiWinRate": 0.354,
+   "honmeiTop3Rate": 0.733,
+   "honmeiWinROI": 0.745,
    "honmeiPlaceROI": 0.914,
-   "evBets": 87,
-   "evWinRate": 0.207,
-   "evWinROI": 0.59,
-   "favouriteWinRate": 0.454,
-   "favouriteWinROI": 0.856,
+   "evBets": 74,
+   "evWinRate": 0.176,
+   "evWinROI": 0.541,
+   "favouriteWinRate": 0.453,
+   "favouriteWinROI": 0.863,
    "marketHonmeiWinRate": 0.392,
-   "marketHonmeiWinROI": 0.796,
-   "planBets": 202,
-   "planROI": 0.683,
+   "marketHonmeiWinROI": 0.75,
+   "planBets": 156,
+   "planROI": 0.676,
    "legs": {
     "本線 複勝": {
-     "bets": 128,
-     "hitRate": 0.805,
-     "roi": 0.947
+     "bets": 82,
+     "hitRate": 0.817,
+     "roi": 0.966
     },
     "穴 複勝": {
-     "bets": 128,
-     "hitRate": 0.281,
-     "roi": 0.767
+     "bets": 82,
+     "hitRate": 0.293,
+     "roi": 0.798
     },
     "穴 3連複": {
-     "bets": 128,
-     "hitRate": 0.086,
-     "roi": 0.976
+     "bets": 82,
+     "hitRate": 0.073,
+     "roi": 1.137
     },
     "穴押さえ 3連複": {
-     "bets": 128,
-     "hitRate": 0.062,
-     "roi": 0.695
+     "bets": 82,
+     "hitRate": 0.049,
+     "roi": 0.729
     }
    },
-   "blendRaces": 204,
-   "blendTopWinRate": 0.422,
-   "blendTopWinROI": 0.829,
-   "blendTopPlaceROI": 0.912,
-   "aimBets": 122,
-   "aimHitRate": 0.148,
-   "aimWinROI": 0.648,
-   "aimPlaceROI": 0.712,
-   "steamRaces": 133,
-   "steamBets": 144,
-   "steamHitRate": 0.271,
-   "steamWinROI": 0.829,
-   "steamPlaceROI": 0.771,
-   "seisenBets": 13,
-   "seisenROI": 1.25
+   "blendRaces": 159,
+   "blendTopWinRate": 0.409,
+   "blendTopWinROI": 0.823,
+   "blendTopPlaceROI": 0.897,
+   "aimBets": 103,
+   "aimHitRate": 0.117,
+   "aimWinROI": 0.564,
+   "aimPlaceROI": 0.728,
+   "steamRaces": 91,
+   "steamBets": 103,
+   "steamHitRate": 0.252,
+   "steamWinROI": 0.751,
+   "steamPlaceROI": 0.752,
+   "seisenBets": 8,
+   "seisenROI": 1.327
   },
   "nar": {
-   "races": 194,
-   "honmeiWinRate": 0.376,
-   "honmeiTop3Rate": 0.758,
-   "honmeiWinROI": 0.718,
-   "honmeiPlaceROI": 0.901,
-   "evBets": 77,
-   "evWinRate": 0.221,
-   "evWinROI": 0.509,
-   "favouriteWinRate": 0.474,
-   "favouriteWinROI": 0.897,
-   "marketHonmeiWinRate": 0.395,
-   "marketHonmeiWinROI": 0.799,
-   "planBets": 190,
-   "planROI": 0.667,
+   "races": 148,
+   "honmeiWinRate": 0.365,
+   "honmeiTop3Rate": 0.75,
+   "honmeiWinROI": 0.707,
+   "honmeiPlaceROI": 0.897,
+   "evBets": 64,
+   "evWinRate": 0.188,
+   "evWinROI": 0.436,
+   "favouriteWinRate": 0.48,
+   "favouriteWinROI": 0.918,
+   "marketHonmeiWinRate": 0.397,
+   "marketHonmeiWinROI": 0.751,
+   "planBets": 144,
+   "planROI": 0.656,
    "legs": {
     "本線 複勝": {
-     "bets": 128,
-     "hitRate": 0.805,
-     "roi": 0.947
+     "bets": 82,
+     "hitRate": 0.817,
+     "roi": 0.966
     },
     "穴 複勝": {
-     "bets": 128,
-     "hitRate": 0.281,
-     "roi": 0.767
+     "bets": 82,
+     "hitRate": 0.293,
+     "roi": 0.798
     },
     "穴 3連複": {
-     "bets": 128,
-     "hitRate": 0.086,
-     "roi": 0.976
+     "bets": 82,
+     "hitRate": 0.073,
+     "roi": 1.137
     },
     "穴押さえ 3連複": {
-     "bets": 128,
-     "hitRate": 0.062,
-     "roi": 0.695
+     "bets": 82,
+     "hitRate": 0.049,
+     "roi": 0.729
     }
    },
-   "blendRaces": 191,
-   "blendTopWinRate": 0.435,
-   "blendTopWinROI": 0.805,
-   "blendTopPlaceROI": 0.904,
-   "aimBets": 104,
-   "aimHitRate": 0.154,
-   "aimWinROI": 0.63,
-   "aimPlaceROI": 0.726,
-   "steamRaces": 132,
-   "steamBets": 144,
-   "steamHitRate": 0.271,
-   "steamWinROI": 0.829,
-   "steamPlaceROI": 0.771,
-   "seisenBets": 12,
-   "seisenROI": 1.667
+   "blendRaces": 146,
+   "blendTopWinRate": 0.425,
+   "blendTopWinROI": 0.79,
+   "blendTopPlaceROI": 0.886,
+   "aimBets": 85,
+   "aimHitRate": 0.118,
+   "aimWinROI": 0.525,
+   "aimPlaceROI": 0.748,
+   "steamRaces": 90,
+   "steamBets": 103,
+   "steamHitRate": 0.252,
+   "steamWinROI": 0.751,
+   "steamPlaceROI": 0.752,
+   "seisenBets": 7,
+   "seisenROI": 2.086
   },
   "jra": {
    "races": 13,
@@ -383,57 +383,57 @@
    "seisenROI": 0.0
   },
   "published": {
-   "races": 207,
-   "honmeiWinRate": 0.367,
-   "honmeiTop3Rate": 0.744,
-   "honmeiWinROI": 0.747,
+   "races": 161,
+   "honmeiWinRate": 0.354,
+   "honmeiTop3Rate": 0.733,
+   "honmeiWinROI": 0.745,
    "honmeiPlaceROI": 0.914,
-   "evBets": 87,
-   "evWinRate": 0.207,
-   "evWinROI": 0.59,
-   "favouriteWinRate": 0.454,
-   "favouriteWinROI": 0.856,
+   "evBets": 74,
+   "evWinRate": 0.176,
+   "evWinROI": 0.541,
+   "favouriteWinRate": 0.453,
+   "favouriteWinROI": 0.863,
    "marketHonmeiWinRate": 0.392,
-   "marketHonmeiWinROI": 0.796,
-   "planBets": 202,
-   "planROI": 0.683,
+   "marketHonmeiWinROI": 0.75,
+   "planBets": 156,
+   "planROI": 0.676,
    "legs": {
     "本線 複勝": {
-     "bets": 128,
-     "hitRate": 0.805,
-     "roi": 0.947
+     "bets": 82,
+     "hitRate": 0.817,
+     "roi": 0.966
     },
     "穴 複勝": {
-     "bets": 128,
-     "hitRate": 0.281,
-     "roi": 0.767
+     "bets": 82,
+     "hitRate": 0.293,
+     "roi": 0.798
     },
     "穴 3連複": {
-     "bets": 128,
-     "hitRate": 0.086,
-     "roi": 0.976
+     "bets": 82,
+     "hitRate": 0.073,
+     "roi": 1.137
     },
     "穴押さえ 3連複": {
-     "bets": 128,
-     "hitRate": 0.062,
-     "roi": 0.695
+     "bets": 82,
+     "hitRate": 0.049,
+     "roi": 0.729
     }
    },
-   "blendRaces": 204,
-   "blendTopWinRate": 0.422,
-   "blendTopWinROI": 0.829,
-   "blendTopPlaceROI": 0.912,
-   "aimBets": 122,
-   "aimHitRate": 0.148,
-   "aimWinROI": 0.648,
-   "aimPlaceROI": 0.712,
-   "steamRaces": 133,
-   "steamBets": 144,
-   "steamHitRate": 0.271,
-   "steamWinROI": 0.829,
-   "steamPlaceROI": 0.771,
-   "seisenBets": 13,
-   "seisenROI": 1.25
+   "blendRaces": 159,
+   "blendTopWinRate": 0.409,
+   "blendTopWinROI": 0.823,
+   "blendTopPlaceROI": 0.897,
+   "aimBets": 103,
+   "aimHitRate": 0.117,
+   "aimWinROI": 0.564,
+   "aimPlaceROI": 0.728,
+   "steamRaces": 91,
+   "steamBets": 103,
+   "steamHitRate": 0.252,
+   "steamWinROI": 0.751,
+   "steamPlaceROI": 0.752,
+   "seisenBets": 8,
+   "seisenROI": 1.327
   }
  },
  "last30": {
