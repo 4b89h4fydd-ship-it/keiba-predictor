@@ -67,6 +67,15 @@ previous behaviour is kept (every usable reading attaches),
 so a day whose scope generation failed still publishes its
 originals rather than none.  Attached races also carry their
 scope categories as detail["originalScope"].
+
+The new-format model block (2026-12-21) is separate from all of
+the above: the model generator also writes its blocks to
+rewrite/data/original_model/<date>.json, and every race with a
+block there gets it as detail["originalModel"] — in or out of
+scope, read or not — so the graded block (gradeRule / markRule /
+going, per-horse grade / probability / top3Probability, marks
+at most six) reaches the packs even on a day whose
+original_researched file is a researched file.
 """
 from __future__ import annotations
 
@@ -152,6 +161,19 @@ def _load_day(data_dir: Path, date: str) -> dict:
         return {}
     races = d.get("races")
     return races if isinstance(races, dict) else {}
+
+
+def _model_dir(out_dir: Path):
+    """The model original's own directory (rewrite/data/
+    original_model), sibling of the researched one.  The
+    new-format model block lives there so it exists even on a
+    day whose original_researched file is a researched file."""
+    here = out_dir.resolve()
+    for cand in (here, *here.parents):
+        res = cand / "rewrite" / "data" / "original_model"
+        if res.is_dir():
+            return res
+    return None
 
 
 def _scope_dir(out_dir: Path):
@@ -494,7 +516,7 @@ def attach_researched_original(model, out_dir: Path) -> dict:
     report = {"races": 0, "horses": 0, "stripped": 0, "outOfScope": 0,
               "honmeiSwaps": 0, "insertDemotions": 0,
               "keshiOriginal": 0, "keshiPrediction": 0,
-              "carriedOver": 0}
+              "carriedOver": 0, "modelRaces": 0, "modelCarried": 0}
     date = str(getattr(model, "date", "") or "")
     if not (len(date) == 10 and date[4] == "-" and date[7] == "-"):
         return report
@@ -502,6 +524,8 @@ def attach_researched_original(model, out_dir: Path) -> dict:
         details = getattr(model, "details", None) or {}
         data_dir = _data_dir(out_dir)
         races = _load_day(data_dir, date) if data_dir else {}
+        model_dir = _model_dir(out_dir)
+        model_races = _load_day(model_dir, date) if model_dir else {}
         scope_dir = _scope_dir(out_dir)
         scope = _load_scope(scope_dir, date) if scope_dir else None
         kochi_flags = _load_kochi_flags(out_dir, date)
@@ -590,15 +614,39 @@ def attach_researched_original(model, out_dir: Path) -> dict:
             else:
                 detail.pop("combinedMarks", None)
             detail.pop("mixedMarks", None)
+        # The new-format model block (2026-12-21): attached as
+        # detail["originalModel"] to every race the model
+        # generated, whether the race is in the day's scope or
+        # carries a researched reading as its fourPillar or not.
+        # Until now the block only existed inside the
+        # original_researched file, so a day whose file was a
+        # complete researched file (which satisfies the morning
+        # gate and keeps the model out) published no gradeRule
+        # anywhere.  Only a plainly new-format block (gradeRule
+        # on its face, usable like any original) attaches; a
+        # race with no block keeps a published one it already
+        # carries, like the fourPillar carry-over above.
+        for rid, detail in details.items():
+            if not isinstance(detail, dict):
+                continue
+            mblock = model_races.get(str(rid)) or model_races.get(
+                str(detail.get("id") or ""))
+            if (isinstance(mblock, dict) and mblock.get("gradeRule")
+                    and _usable(mblock)):
+                detail["originalModel"] = copy.deepcopy(mblock)
+                report["modelRaces"] += 1
+            elif _is_published_original(detail.get("originalModel")):
+                report["modelCarried"] += 1
     except Exception as exc:  # the original view never blocks a build
         print("STATIC_API_RESEARCHED_ORIGINAL_WARN", repr(exc))
         return {"races": 0, "horses": 0, "stripped": 0, "outOfScope": 0,
                 "honmeiSwaps": 0, "insertDemotions": 0,
                 "keshiOriginal": 0, "keshiPrediction": 0,
-                "carriedOver": 0}
+                "carriedOver": 0, "modelRaces": 0, "modelCarried": 0}
     if (report["races"] or report["stripped"] or report["outOfScope"]
             or report["keshiOriginal"] or report["keshiPrediction"]
-            or report["carriedOver"]):
+            or report["carriedOver"] or report["modelRaces"]
+            or report["modelCarried"]):
         print("STATIC_API_RESEARCHED_ORIGINAL", date,
               "races", report["races"], "horses", report["horses"],
               "stripped", report["stripped"],
@@ -607,5 +655,7 @@ def attach_researched_original(model, out_dir: Path) -> dict:
               "insertDemotions", report["insertDemotions"],
               "keshiOriginal", report["keshiOriginal"],
               "keshiPrediction", report["keshiPrediction"],
-              "carriedOver", report["carriedOver"])
+              "carriedOver", report["carriedOver"],
+              "modelRaces", report["modelRaces"],
+              "modelCarried", report["modelCarried"])
     return report
