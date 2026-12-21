@@ -87,6 +87,18 @@ block shape the attach step (arvexq_researched_original) reads,
 with generation="netkeiba-model" and method
 "netkeiba-all-model-v1" on its face, oddsUsed=false.
 
+The same model blocks are also written, on their own, to
+rewrite/data/original_model/<date>.json (2026-12-21).  The day's
+original_researched file can be a researched file instead - its
+completeness then satisfies the morning gate and the model
+generation is skipped, and carry_over_previous rightly keeps the
+researched blocks over the model's - so the new-format block
+(gradeRule / markRule / going, per-horse grade / probability /
+top3Probability, marks at most six) used to reach no race at all
+on such a day.  The model file is the attach step's source for
+detail["originalModel"], which is attached to every race that
+has a block there, in or out of the day's scope, read or not.
+
     python scripts/arvexq_netkeiba_original.py --date 2026-12-09
     python scripts/arvexq_netkeiba_original.py --eval --last 7
 """
@@ -114,6 +126,7 @@ DATA = ROOT / "rewrite" / "data"
 MATERIALS = DATA / "nk_materials"
 PACKS = ROOT / "arvexq" / "ui" / "static" / "api-static"
 OUT_DIR = DATA / "original_researched"
+MODEL_DIR = DATA / "original_model"
 METHOD = "arvexq-original-model-v1"  # neutral name in public files (2026-12-09)
 MARKS = ("◎", "○", "▲", "△", "☆", "注")
 #: Marks are dealt in the going-adjusted top-3 order until
@@ -1729,6 +1742,20 @@ def main() -> int:
     if not args.date:
         ap.error("--date is required")
     body = build_day(args.date)
+    # The model-only file first, from this run's own blocks (plus
+    # whatever the previous model file had that this run did not
+    # regenerate): it must exist even on a day whose
+    # original_researched file is a researched file, so the
+    # new-format block is never held hostage to the reading.
+    model_out = MODEL_DIR / f"{args.date}.json"
+    model_body = carry_over_previous(
+        json.loads(json.dumps(body)), model_out)
+    model_out.parent.mkdir(parents=True, exist_ok=True)
+    model_out.write_text(json.dumps(model_body, ensure_ascii=False,
+                                    indent=1), encoding="utf-8")
+    print("NK_ORIGINAL_MODEL_FILE", args.date, "races",
+          len(model_body.get("races") or {}), "withheld",
+          len(model_body.get("withheld") or {}))
     out = Path(args.out) if args.out else OUT_DIR / f"{args.date}.json"
     body = carry_over_previous(body, out)
     out.parent.mkdir(parents=True, exist_ok=True)
