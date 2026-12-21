@@ -678,6 +678,34 @@
     p.style.lineHeight = '1.5';
     return p;
   }
+  /* The role label of a signal horse, in the badges' own
+     terms: 単 for win-only (S1), 単・紐 for win-and-place
+     (S2). */
+  function signalRoleLabel(role) {
+    return role === 'winPlace' ? '単・紐' : '単';
+  }
+  /* A small role badge in the signalBadge colours, for the
+     places that already name the horse — beside the original's
+     注 mark on the racecard and in the 全頭診断 — where the
+     full 期待値 badge would repeat the horse number.  The role
+     comes from the block's own signalRole when the generation
+     dealt the 注, and from the signals file otherwise (the
+     file is rebuilt through the day; the block is a snapshot
+     of when the marks were dealt). */
+  function signalRoleBadge(role) {
+    var both = role === 'winPlace';
+    var b = el('span', 'signal-role-badge', signalRoleLabel(role));
+    b.style.display = 'inline-block';
+    b.style.background = both ? '#c2185b' : '#7b1fa2';
+    b.style.color = '#ffffff';
+    b.style.fontWeight = '700';
+    b.style.fontSize = '10px';
+    b.style.borderRadius = '10px';
+    b.style.padding = '0 6px';
+    b.style.marginLeft = '4px';
+    b.style.verticalAlign = 'middle';
+    return b;
+  }
   function signalBadge(entry, compact) {
     var both = entry && entry.role === 'winPlace';
     var label = both ? '単・紐' : '単';
@@ -2520,7 +2548,18 @@
                "中央の印人気順になってるやん" -> new rank model, "今日からな").
                The mixed 勝率 still uses the odds. */
             var mk = fp && fp.mark ? fp.mark : '';
-            tr.appendChild(el('td', 'mark mark-original', mk));
+            var mkTd = el('td', 'mark mark-original', mk);
+            /* 注 is the 期待値馬 mark (owner 2026-12-21: the
+               mark and the signals are linked, and the role
+               shows with the mark): the role badge rides in
+               the mark cell — the block's signalRole first,
+               the signals file's entry as the fallback. */
+            if (mk === '注') {
+              var mkRole = (fp && fp.signalRole) ||
+                (sigByNo[row.number] && sigByNo[row.number].role);
+              if (mkRole) mkTd.appendChild(signalRoleBadge(mkRole));
+            }
+            tr.appendChild(mkTd);
           }
           var nameTd = el('td', 'name');
           var hn = el('div', 'hname', row.name);
@@ -2645,7 +2684,7 @@
      in the original's order — mark, number, name, the original's
      win probability, odds for reference, and its reasons — with the
      race context (pace, track bias) on top. */
-  function diagnosisBlock(detail) {
+  function diagnosisBlock(detail, sigByNo) {
     var fpAll = originalBlock(detail);
     var dispByNo = displayProbByNumber(detail);
     var list = Array.isArray(fpAll.horses) ? fpAll.horses.slice() : [];
@@ -2669,6 +2708,15 @@
       var card = el('div', 'diag-horse');
       var head = el('div', 'diag-head');
       head.appendChild(el('span', 'diag-mark', String(h.mark || '')));
+      /* 注 is the 期待値馬 mark: its role （単 / 単・紐）
+         shows beside the mark here too (owner 2026-12-21) —
+         the block's signalRole first, the signals file's
+         entry as the fallback. */
+      if (h.mark === '注') {
+        var dgRole = h.signalRole ||
+          (sigByNo && sigByNo[no] && sigByNo[no].role);
+        if (dgRole) head.appendChild(signalRoleBadge(dgRole));
+      }
       head.appendChild(el('span', 'diag-no', no + '番'));
       head.appendChild(el('span', 'diag-name', String(src.name || '')));
       head.appendChild(el('span', 'diag-prob', '勝率 ' + formatProb(dispByNo[no] != null ? dispByNo[no] : h.probability)));
@@ -2688,9 +2736,21 @@
     var done = function (detail) {
       betShell('#/r/' + encodeURIComponent(String(id)), '← 出走表',
         String(detail.track || '') + ' ' + String(detail.raceNumber) + 'R ' + String(detail.title || '') + '　全頭診断');
-      var dg = diagnosisBlock(detail);
+      var dg = diagnosisBlock(detail, {});
       if (dg) app.appendChild(dg);
       else app.appendChild(el('p', 'jushoshiki-none', '全頭診断はまだありません'));
+      /* The signals file lands async; when this race has any,
+         redraw the diagnosis once so the 注 horse's role badge
+         (for a block dealt before its signalRole was recorded)
+         lands beside its mark. */
+      loadSignals().then(function (signals) {
+        var entries = signalEntries(signals, id);
+        if (!entries.length || !dg || !app.contains(dg)) return;
+        var byNo = {};
+        entries.forEach(function (e) { byNo[Number(e.number)] = e; });
+        var dg2 = diagnosisBlock(detail, byNo);
+        if (dg2 && dg.parentNode) dg.parentNode.replaceChild(dg2, dg);
+      }).catch(function () { /* no signals file: page stays as drawn */ });
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     fetchJson(staticRaceUrl(id)).then(function (body) {
