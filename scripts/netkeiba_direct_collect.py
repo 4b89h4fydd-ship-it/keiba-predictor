@@ -1913,7 +1913,11 @@ def _ai_script_positions(html: str, roster_numbers: set,
             continue
         if roster_numbers and {str(p[0]) for p in points} \
                 != roster_numbers:
-            return None
+            # その局面の図だけが出走表と合わない（ダミー
+            # スクリプト等）。局面ごとに弾き、合っている
+            # 局面は残す（2026-12-21: 従来は1局面の不一致で
+            # 全局面を捨てていた）。
+            continue
         phases[phase] = _group_ai_points(
             points, reverse=(circuit != "nar"))
     return phases or None
@@ -2023,14 +2027,26 @@ def parse_pace(html: str, roster: dict,
     if not deploy:
         deploy = _ai_static_positions(soup, roster_numbers,
                                       circuit)
-    if not deploy:
-        deploy = _deploy_sequences(soup, roster)
-    if not deploy:
-        # AiTenkai のタブ（スタート後/3コーナー/4コーナー の
-        # ラベル要素）を時点の区切りと誤読すると DevelopImg01
-        # （スタート後）の並びが丸ごと c4 に入ってしまう
-        # （実走#2/#3 の地方 pace 退行の原因）。
-        deploy = _develop_img_sequences(soup, roster)
+    if not deploy or len(deploy) < 3:
+        # 局面単位の穴埋め（2026-12-21）。従来は最初に取れた
+        # 図で打ち切っていたため、静的図（スタート後だけ）が
+        # 取れたページでは同じページの DevelopImg02/03
+        # （3・4コーナー）を読まず、コーナー位置がほぼ全滅
+        # していた（当日48レース中47レースが start のみ）。
+        # 既存の優先順のまま、欠けた局面だけを後続の読み手
+        # から補う。チップ列の発見的手法は従来どおり最後の
+        # 受け皿のまま（タブのラベルで誤読して start を c4 に
+        # 入れた実走#2/#3 の退行を戻さない）。
+        for extra in (_deploy_sequences(soup, roster),
+                      _develop_img_sequences(soup, roster)):
+            if not extra:
+                continue
+            merged = dict(deploy or {})
+            for phase, groups in extra.items():
+                merged.setdefault(phase, groups)
+            deploy = merged
+            if len(deploy) >= 3:
+                break
     if not deploy:
         sequences = _phase_chip_sequences(soup, roster_numbers)
         deploy = {phase: [seq] for phase, seq in sequences.items()}

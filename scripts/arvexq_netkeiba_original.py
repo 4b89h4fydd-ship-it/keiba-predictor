@@ -104,6 +104,20 @@ call, the horses the two readings place differently — rides on
 every block as "tenkai", and each horse's applied amount is its
 tenkaiPoints, cited in its reasons under the step "tenkai".
 
+Two repairs from the same day's audit (owner 2026-12-21,
+"他もちゃんとみなおせや" -> "直して").  The pace forecast's
+3rd / 4th corner positions reached only 14 of the day's 496
+runners — the collection takes the AI diagram's start
+positions but almost never its corner positions — so where
+the diagram did not cover a corner, the horse's own recorded
+corner positions (last five runs, pace_corner_hist_map) fill
+the feature on the same scale; the block counts them under
+"paceCornerHistoryHorses".  And the reasons now cite the
+model that set the probability: on rank-model days they are
+built from the booster's SHAP contributions (_rank_contrib),
+not the logistic fallback's, which had left six features
+uncited all day although the rank model uses them.
+
 Output: rewrite/data/original_researched/<date>.json in the same
 block shape the attach step (arvexq_researched_original) reads,
 with generation="netkeiba-model" and method
@@ -384,6 +398,14 @@ def horse_raw(h: dict, race_distance) -> dict:
             p = pace.get(key)
             if isinstance(p, dict):
                 f[name] = _num(p.get("pct"))
+    # The forecast's corner positions are missing for almost
+    # every race (see pace_corner_hist_map): where the diagram
+    # did not cover a corner, the horse's own recorded corner
+    # positions stand in, on the same field-fraction scale.
+    if f["pace_c3"] is None:
+        f["pace_c3"] = _num(h.get("_pace_c3_hist"))
+    if f["pace_c4"] is None:
+        f["pace_c4"] = _num(h.get("_pace_c4_hist"))
     st = h.get("styleClass")
     if st in STYLE_ORD:
         f["style"] = float(STYLE_ORD[st])
@@ -595,14 +617,70 @@ def going_fit_map(rid: str, condition) -> dict[int, float]:
     return out
 
 
+def pace_corner_hist_map(rid: str) -> dict:
+    """{horse number: {"c3": frac, "c4": frac}} — the horse's
+    own corner positions over its last five past runs, as
+    field fractions (position / field size, the same scale
+    as the pace forecast's pct), medians over the runs that
+    recorded the corner.  One usable run is enough — the
+    value is a position, like the last run's speed index —
+    but a horse with none (a debut runner, say) carries
+    nothing: nothing is estimated for it.  (On 2026-12-21
+    the two-run bar left 196 such one-run horses uncovered
+    for no gain; zero-run horses stay missing.)
+
+    This is the fallback for the pace forecast's corner3 /
+    corner4 cells: the collection takes the AI diagram's
+    start positions for almost every race but its 3rd / 4th
+    corner positions for almost none (2026-12-21: 14 of 496
+    runners), which left pace_c3 / pace_c4 a constant in the
+    field.  The forecast still wins where it exists; the
+    horse's own recorded corners fill only the races the
+    diagram did not cover.
+
+    A past run's cornerPositions list carries only the
+    corners that race passed, in order — a short-distance
+    race records just its 3rd and 4th corners — so the two
+    corners read from the END of the list: the last value
+    is the 4th corner, the second-to-last the 3rd."""
+    det = _detail(rid) or {}
+    out: dict[int, dict] = {}
+    for h in det.get("horses") or []:
+        if not isinstance(h, dict) or not h.get("horseNumber"):
+            continue
+        c3, c4 = [], []
+        for r in _detail_runs(h)[:5]:
+            fs = _num(r.get("fieldSize"))
+            cp = [c for c in (r.get("cornerPositions") or [])
+                  if isinstance(c, (int, float))
+                  and not isinstance(c, bool)]
+            if not fs or not cp:
+                continue
+            if len(cp) >= 2:
+                c3.append(cp[-2] / fs)
+            c4.append(cp[-1] / fs)
+        e = {}
+        if c3:
+            e["c3"] = round(_median(c3), 4)
+        if c4:
+            e["c4"] = round(_median(c4), 4)
+        if e:
+            out[int(h["horseNumber"])] = e
+    return out
+
+
 def with_stamps(rid: str, horses: dict, mat_race=None) -> dict:
     """with_prev, plus the other derived stamps the features
     read: "_form_top3" （近走， group 3) and "_course_frame"
-    （コース分析の枠順， group 5)."""
+    （コース分析の枠順， group 5), and the pace corner
+    history ("_pace_c3_hist" / "_pace_c4_hist") the pace
+    features fall back on where the forecast's corner
+    positions are missing."""
     out = with_prev(rid, horses)
     fm = form_top3_map(rid)
     cm = course_frame_map(rid, mat_race)
-    if not fm and not cm:
+    pm = pace_corner_hist_map(rid)
+    if not fm and not cm and not pm:
         return out
     out = dict(out)
     for src, stamp in ((fm, "_form_top3"), (cm, "_course_frame")):
@@ -611,6 +689,14 @@ def with_stamps(rid: str, horses: dict, mat_race=None) -> dict:
             h = dict(out.get(key) or {})
             h[stamp] = v
             out[key] = h
+    for n, e in pm.items():
+        key = str(n) if str(n) in out or n not in out else n
+        h = dict(out.get(key) or {})
+        if "c3" in e:
+            h["_pace_c3_hist"] = e["c3"]
+        if "c4" in e:
+            h["_pace_c4_hist"] = e["c4"]
+        out[key] = h
     return out
 
 
@@ -936,6 +1022,38 @@ def predict(fitted, horses: dict, field: list[int], race_distance):
             c[name] = coefs[2 * j] * (v - 0.5) if pcts[n][name] is not None else 0.0
         contrib[n] = c
     return s, p, pcts, raws, contrib
+
+
+def _rank_contrib(Xr, field: list[int]):
+    """{horse: {feature: contribution}} for the rank model,
+    from the booster's SHAP contributions (pred_contrib)
+    summed over each base feature's five rank-feature
+    columns.  None when the booster cannot produce them.
+
+    The reasons cite the model that set the probability.
+    Until 2026-12-21 they were built from the logistic
+    fallback's contributions even on days the rank model
+    set the probabilities — and the six features the
+    backfill does not carry （前走の指数， 兄弟の勝ち数，
+    データ分析のコース適性・血統・ローテ・枠順） are
+    exactly the ones the logistic side barely learns, so
+    they were never cited once in the day's 496 runners
+    although the rank model splits on all of them (gain
+    shares 0.9-4.5%).  On the rank model's own scale the
+    reasons' 0.05 bar works as before (measured 2026-12-21:
+    the six are cited 14-117 times in 496 runners)."""
+    if not RANK:
+        return None
+    try:
+        shap = RANK["model"].predict(Xr, pred_contrib=True)
+    except Exception as exc:
+        print("NK_ORIGINAL_SHAP_WARN", repr(exc))
+        return None
+    F = len(FEATURE_NAMES)
+    per = shap[:, :5 * F].reshape(len(field), F, 5).sum(axis=2)
+    return {n: {name: float(per[i, j])
+                for j, name in enumerate(FEATURE_NAMES)}
+            for i, n in enumerate(field)}
 
 
 # ------------------------------------------------------------- blocks
@@ -1735,8 +1853,11 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
             pace_pts, pace_reasons = _pace_points(base)
     except Exception as exc:  # an overlay; never blocks the race
         print("NK_ORIGINAL_SCENARIO_WARN", rid, repr(exc))
+    rank_contrib = None
     if RANK:
-        p = _soft(RANK["model"].predict(rank_features(rid, field, raws)), RANK["T"])
+        Xr = rank_features(rid, field, raws)
+        p = _soft(RANK["model"].predict(Xr), RANK["T"])
+        rank_contrib = _rank_contrib(Xr, field)
     # (2026-12-20: no own-data blend — see the note at BLEND's
     # former home.  own_race is ignored.)
     # --- pace （展開）: the scenario's pace points enter the
@@ -1824,7 +1945,8 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                        if m == "注"), None)
     horses_out = []
     for i, n in enumerate(field):
-        reasons = _reasons(n, pcts, raws, contrib, len(field))
+        reasons = _reasons(n, pcts, raws,
+                           rank_contrib or contrib, len(field))
         if pace_applied:
             for r in pace_reasons.get(n, []):
                 reasons.append({"step": "pace",
@@ -1862,6 +1984,20 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         horses_out.append(entry)
     ranked = sorted(horses_out, key=lambda h: h["abilityRank"])
     covered = sum(1 for n in field if str(n) in horses or n in horses)
+    # How many runners' corner features stand on their own
+    # recorded corners because the forecast diagram did not
+    # cover that corner (see pace_corner_hist_map).
+    hist_fill = {"corner3": 0, "corner4": 0}
+    for n in field:
+        mp = (horses.get(str(n)) or {}).get("pace")
+        mp = mp if isinstance(mp, dict) else {}
+        for key, feat in (("corner3", "pace_c3"),
+                          ("corner4", "pace_c4")):
+            cell = mp.get(key)
+            if not (isinstance(cell, dict)
+                    and _num(cell.get("pct")) is not None) \
+                    and (raws.get(n) or {}).get(feat) is not None:
+                hist_fill[key] += 1
     return {
         "version": "original-v2",
         "rankModel": bool(RANK),
@@ -1901,6 +2037,7 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         "aggregateThrough": fitted["through"],
         "trainRaces": fitted["races"],
         "materialsCoverage": f"{covered}/{len(field)}",
+        "paceCornerHistoryHorses": hist_fill,
         "scenario": scenario,
         "bias": bias,
         "tenkai": tk_block,
