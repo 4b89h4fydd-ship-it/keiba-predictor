@@ -251,12 +251,34 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rewrite/data/owndata_scores rewrite/data/teppan rewrite/data/danger rewrite/data/original_researched rewrite/data/original_model rewrite/data/original_scope arvexq/ui/static/api-static/original-scope arvexq/ui/static/api-static/triple-umantan arvexq/ui/static/api-static/race
+          ADD_PATHS="rewrite/data/owndata_scores rewrite/data/teppan rewrite/data/danger rewrite/data/original_researched rewrite/data/original_model rewrite/data/original_scope arvexq/ui/static/api-static/original-scope arvexq/ui/static/api-static/triple-umantan arvexq/ui/static/api-static/race"
+          GEN_PATHS="rewrite/data/owndata_scores rewrite/data/teppan rewrite/data/danger rewrite/data/original_researched rewrite/data/original_model rewrite/data/original_scope arvexq/ui/static/api-static/original-scope arvexq/ui/static/api-static/triple-umantan"
+          git add $ADD_PATHS
           git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
           git commit -q -m "data(original): netkeiba-all original + scope $D"
           for i in 1 2 3 4 5; do
             git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
             git rebase --abort 2>/dev/null || true
+            # The race packs are single-line JSON that the publish
+            # lane rewrites at the same time, so the rebase above
+            # conflicts on them deterministically (2026-12-21: three
+            # runs in a row lost their whole generation this way).
+            # Rebuild the commit on the latest main instead: keep the
+            # generated files, take the packs from main, re-graft the
+            # originals onto them, and commit again.
+            SAVE=$(mktemp -d)
+            EXISTING=""
+            for p in $GEN_PATHS; do [ -e "$p" ] && EXISTING="$EXISTING $p"; done
+            tar -cf "$SAVE/gen.tar" $EXISTING
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            tar -xf "$SAVE/gen.tar"
+            rm -rf "$SAVE"
+            python3 scripts/arvexq_attach_original_packs.py --date "$D" || echo "::warning::original pack graft failed on retry"
+            git add $ADD_PATHS
+            git diff --cached --quiet && { echo "nothing new after regraft"; exit 0; }
+            git commit -q -m "data(original): netkeiba-all original + scope $D"
+            git push -q origin HEAD:main && exit 0
             sleep $((i * 10))
           done
           echo "::error::push failed"; exit 1
