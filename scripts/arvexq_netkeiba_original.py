@@ -63,9 +63,13 @@ probability (S >= 60%, A >= 45%, B >= 30%, else C).  The
 marks are then dealt on that result with the day's weather
 and going taken in once more: the dealing order is the
 top-3 order, moved by each horse's own record on today's
-going group where it has one, and marks run ◎○▲△☆注 until
-the win probabilities add up to 75% — at most six horses,
-with no minimum count.
+going group where it has one, and marks run ◎○▲△☆注 from
+the top of that order, one per type — at most six horses
+(a smaller field simply runs out of horses).  Until
+2026-12-21 the dealing stopped when the win probabilities
+added up to 75%, which structurally capped the marks at
+four and ☆ / 注 never appeared; the owner ordered the
+types used up from the top instead.
 
 Model: a logistic regression on within-race percentiles of those
 signals (plus a missing flag per signal), trained walk-forward on
@@ -129,11 +133,15 @@ OUT_DIR = DATA / "original_researched"
 MODEL_DIR = DATA / "original_model"
 METHOD = "arvexq-original-model-v1"  # neutral name in public files (2026-12-09)
 MARKS = ("◎", "○", "▲", "△", "☆", "注")
-#: Marks are dealt in the going-adjusted top-3 order until
-#: the win probabilities add up to MARK_CUMULATIVE, at most
-#: MARK_MAX horses, with no minimum count (owner 2026-12-20:
-#: 印は多くて6頭まで、該当がなければ頭数は合わせない).
-MARK_CUMULATIVE, MARK_MAX = 0.75, 6
+#: Marks are dealt from the top of the going-adjusted top-3
+#: order, one per mark type, at most MARK_MAX horses (owner
+#: 2026-12-20: 印は◎○▲△☆注で多くて6頭、該当がなければ
+#: 頭数は合わせない; 2026-12-21: the old cumulative-75%
+#: cutoff structurally stopped the dealing at four marks, so
+#: ☆ and 注 never appeared — the types are now used up from
+#: the top, and a field smaller than the sequence is never
+#: padded).
+MARK_MAX = 6
 MARK_SEQUENCE = MARKS
 MIN_TRAIN_RACES = 60
 JST = timezone(timedelta(hours=9))
@@ -1478,7 +1486,6 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
     # Each horse gets a win probability and a top-3
     # probability from the finished index, and an S/A/B/C
     # grade from the top-3 probability (owner 2026-12-20).
-    p_by = {field[i]: float(p[i]) for i in range(len(field))}
     top3_arr = _top3_probs(p, fitted, field)
     top3_by = {field[i]: float(top3_arr[i]) for i in range(len(field))}
     # 印は、そのうえで当日の天候・馬場状態を再度加味して出す
@@ -1486,22 +1493,19 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
     # order, with a horse that has a record on today's going
     # group moved by that record (factor 0.85..1.15); horses
     # without such a record are not adjusted.  Marks run
-    # ◎○▲△☆注 from the top of that order until the win
-    # probabilities add up to 75%, at most 6 horses and with
-    # no minimum — the count is whatever qualifies, never
-    # padded or squeezed to a number.
+    # ◎○▲△☆注 from the top of that order, one per type, at
+    # most 6 horses; a field smaller than the sequence simply
+    # runs out of horses — never padded to a number.
     going = going_fit_map(rid, detail.get("condition"))
     adj = {n: top3_by[n] * (0.85 + 0.30 * going[n]) if n in going
            else top3_by[n] for n in field}
     mark_order = sorted(field,
                         key=lambda n: (-adj[n], -top3_by[n], n))
     marks_assigned: dict[int, str] = {}
-    acc = 0.0
     for pos, n in enumerate(mark_order):
-        if pos >= MARK_MAX or (pos > 0 and acc >= MARK_CUMULATIVE):
+        if pos >= MARK_MAX:
             break
         marks_assigned[n] = MARK_SEQUENCE[pos]
-        acc += p_by[n]
     horses_out = []
     for i, n in enumerate(field):
         reasons = _reasons(n, pcts, raws, contrib, len(field))
@@ -1552,8 +1556,8 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
         "gradeRule": ("S: 3着内率60%以上 / A: 45%以上 / "
                       "B: 30%以上 / C: 30%未満"),
         "markRule": ("印は3着内率の順（当日の天候・馬場状態で再度補正）"
-                     "に勝率の累積75%まで。最大6頭、最小なし"
-                     "（該当がなければ頭数は合わせない）。"
+                     "に上位から◎○▲△☆注を1頭ずつ。最大6頭"
+                     "（出走頭数が足りなければそこまで）。"
                      "使う印は◎○▲△☆注"),
         "going": {"condition": detail.get("condition"),
                   "weather": detail.get("weather"),
