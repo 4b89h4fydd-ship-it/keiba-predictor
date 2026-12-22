@@ -1,11 +1,11 @@
 {
  "date": "2026-12-23",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-23T01:46:23+09:00",
+ "generatedAt": "2026-12-23T08:07:16+09:00",
  "trainedRaces": 23650,
  "marketCoef": 1.0495,
  "threshold": 0.2204,
- "racesChecked": 0,
+ "racesChecked": 45,
  "minOdds": 1.0,
  "record": {
   "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
@@ -14,5 +14,54 @@
   "winROI": 0.92,
   "placeROI": 0.88
  },
- "picks": []
+ "picks": [
+  {
+   "raceId": "nar-2026-12-23-園田-05",
+   "track": "園田",
+   "raceNumber": 5,
+   "startTime": "12:45",
+   "course": "ダート1400m",
+   "horseNumber": 2,
+   "name": "リケアクスクス",
+   "morningOdds": 1.3,
+   "score": 0.366,
+   "reasons": [
+    "近走のスピードが上位",
+    "この距離での時計が上位",
+    "前走のスピードが上位"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-23-名古屋-01",
+   "track": "名古屋",
+   "raceNumber": 1,
+   "startTime": "14:40",
+   "course": "ダート1400m",
+   "horseNumber": 6,
+   "name": "ガルフコースト",
+   "morningOdds": 1.1,
+   "score": 0.2587,
+   "reasons": [
+    "近走のスピードが上位",
+    "前に行ける（先行力がある）",
+    "前走のスピードが上位"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-23-名古屋-05",
+   "track": "名古屋",
+   "raceNumber": 5,
+   "startTime": "17:00",
+   "course": "ダート1500m",
+   "horseNumber": 3,
+   "name": "サンライズハリー",
+   "morningOdds": 2.3,
+   "score": 0.2606,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "近走のスピードが上位",
+    "前走のスピードが上位"
+   ]
+  }
+ ]
 }
