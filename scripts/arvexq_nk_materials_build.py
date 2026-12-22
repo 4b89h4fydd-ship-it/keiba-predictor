@@ -2345,8 +2345,27 @@ def main() -> int:
     if isinstance(geometry_payload, dict) \
             and not geometry_payload:
         geometry_payload = None
-    payload = build(args.date, _load(args.speed_index),
-                    _load(args.course_analysis), _load(args.targets),
+    speed_payload = _load(args.speed_index)
+    targets_payload = _load(args.targets)
+    if not (targets_payload.get("targets") or []) \
+            and (speed_payload.get("races") or {}):
+        # 2026-12-22: a missing course-analysis-targets.json (the
+        # collector writes it at the end of its run; a run killed
+        # by the job time cap never wrote it) loaded as {} and the
+        # build read that as "no races today", wrote an empty
+        # materials file and reported success - the whole day then
+        # generated no originals.  A speed index that has races
+        # but a targets file with none is a broken input, not an
+        # empty card: fail here so the placing procedure stops
+        # instead of shipping an empty material.
+        print("::error::targets file has no races but the speed "
+              "index has "
+              f"{len(speed_payload.get('races') or {})} races: "
+              "the collection's targets file is missing or empty "
+              "- refusing to build an empty materials file")
+        return 2
+    payload = build(args.date, speed_payload,
+                    _load(args.course_analysis), targets_payload,
                     race_details=load_race_details(args.race_details_dir),
                     horse_profiles=_load(args.horse_profiles),
                     newspaper=_load(args.newspaper),
