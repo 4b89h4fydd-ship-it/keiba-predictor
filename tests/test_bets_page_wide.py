@@ -13,7 +13,9 @@ These tests pin the fixed shape of arvexq/ui/static/app.js:
 - wideBetLine reads the ワイド combinations out of preRaceBet;
 - raceBetsBox renders a ワイド section from it, behind the
   期待値馬 gate like the other non-複勝 sections;
-- the racecard banner joins the same line;
+- the list chips join the same line (the racecard banner
+  itself retired on 2026-12-22 night, when the detail page's
+  bets moved into the fusion block);
 - no 3連複・3連単（夢枠・印の馬から）section is built anymore.
 """
 from pathlib import Path
@@ -38,17 +40,19 @@ class BetsPageWideTest(unittest.TestCase):
         self.assertIn("el('h3', 'bets-h', 'ワイド')", box)
         self.assertIn("wideBetLine(detail)", box)
 
-    def test_racecard_banner_carries_the_wide_line(self):
-        # Since the 2026-12-22 night fix the banner reads the
-        # shared listBetLines helper (which carries the wide
-        # line on signal races), so list and card cannot
-        # disagree; the helper itself keeps the wide gate.
-        self.assertIn(
-            "listBetLines(detail, detail.seisenPick, hasSignals)",
-            self.source)
+    def test_list_chips_carry_the_wide_line(self):
+        # The shared listBetLines helper carries the wide line
+        # on signal races, and both list chips read it, so the
+        # venue list and the category lists cannot disagree.
+        # (The racecard banner that used to read it too retired
+        # on 2026-12-22 night — the detail page's bets moved
+        # into the fusion block.)
         helper = self.source[self.source.index("function listBetLines("):]
         helper = helper[:helper.index("function appendListBetChip")]
         self.assertIn("wideBetLine(detail)", helper)
+        self.assertIn("listBetLines(detail, pick, entries.length > 0)",
+                      self.source)
+        self.assertNotIn("aim-bets-label", self.source)
 
     def test_no_app_built_trio_section(self):
         self.assertNotIn("3連複・3連単（夢枠・印の馬から）", self.source)
