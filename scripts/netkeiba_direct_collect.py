@@ -5840,6 +5840,40 @@ def main() -> int:
                              Path(args.out_root), args.delay_sec,
                              materials, cache_dir=cache_dir,
                              workers=args.workers)
+    day_dir = Path(args.out_root) / args.date
+
+    def flush_day_files() -> None:
+        """対象一覧と失敗一覧を、その時点までの分で書き出す。
+
+        2026-12-22: these two files used to be written only after
+        the whole day's loop.  A run killed by the job time cap
+        (the 12-22 collection died mid-loop five times, with the
+        horse pages failing for every runner) therefore left no
+        course-analysis-targets.json at all, and the materials
+        build read the missing file as "no races today" and
+        produced an empty day.  Flushing after every race keeps
+        a killed run's progress usable by the build step that
+        follows it.  The merge with the existing file is the same
+        as the end-of-run one, so a partial re-run never drops
+        races an earlier run already listed.
+        """
+        targets_path = day_dir / "course-analysis-targets.json"
+        by_rid = {t.get("netkeiba_race_id"): t
+                  for t in (_load_json(targets_path) or {})
+                  .get("targets") or []
+                  if t.get("netkeiba_race_id")}
+        for target in collector.targets:
+            by_rid[target["netkeiba_race_id"]] = target
+        _atomic_write(targets_path, {
+            "date": args.date,
+            "targets": sorted(
+                by_rid.values(),
+                key=lambda t: (t["arvexq_race_id"],))})
+        _atomic_write(day_dir / "collection-failures.json", {
+            "date": args.date,
+            "collector": "netkeiba_direct_collect",
+            "failures": collector.failures})
+
     total = len(targets)
     for idx, (race_id, circuit) in enumerate(targets, 1):
         started = time.monotonic()
@@ -5852,27 +5886,10 @@ def main() -> int:
             f"{time.monotonic() - started:.0f}s "
             f"(failures so far: {len(collector.failures)}, "
             f"db disk hits: {collector.cache_stats['disk_hit']})")
+        flush_day_files()
     for circuit in ("jra", "nar"):
         collector.write_finals(circuit)
-    day_dir = Path(args.out_root) / args.date
-    # 対象一覧も既存とマージする（部分再実行で前回分の
-    # レースが対象一覧から消えないように）
-    targets_path = day_dir / "course-analysis-targets.json"
-    by_rid = {t.get("netkeiba_race_id"): t
-              for t in (_load_json(targets_path) or {})
-              .get("targets") or []
-              if t.get("netkeiba_race_id")}
-    for target in collector.targets:
-        by_rid[target["netkeiba_race_id"]] = target
-    _atomic_write(targets_path, {
-        "date": args.date,
-        "targets": sorted(
-            by_rid.values(),
-            key=lambda t: (t["arvexq_race_id"],))})
-    _atomic_write(day_dir / "collection-failures.json", {
-        "date": args.date,
-        "collector": "netkeiba_direct_collect",
-        "failures": collector.failures})
+    flush_day_files()
 
     gate_materials = set(materials)
     failures = run_gate(args.date, day_dir, collector.targets,
