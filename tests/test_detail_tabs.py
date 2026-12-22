@@ -54,6 +54,11 @@ class DetailTabsTest(unittest.TestCase):
         self.assertIn("td.name .hname{font-weight:600;font-size:20px", self.css)
         self.assertIn(".race-tab.active", self.css)
 
+    def test_detail_loads_marks_for_the_races_own_date(self):
+        body = self._fn("renderRace", "diagnosisBlock")
+        self.assertIn("loadClaudeMarks(detail.date)", body)
+        self.assertIn("loadScope(detail.date)", body)
+
     def test_live_odds_overlay_applies_after_settling(self):
         body = self._fn("overlayLiveOdds", "oddsTimeLabel")
         self.assertNotIn("if (detail.result && detail.result.status === '確定') return null;", body)
