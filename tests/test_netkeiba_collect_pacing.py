@@ -169,6 +169,79 @@ class PrefetchDbTest(unittest.TestCase):
         # 制限シグナルで減速し、ロックの床まで広がっている
         self.assertGreaterEqual(limiter.interval, 0.25)
 
+    def test_circuit_breaker_opens_and_stops_fetching(self):
+        jobs = _jobs(25)
+        stub = _StubFetch(failures={"": "HTTP 403: stub"})
+        nk.fetch = stub
+        limiter = nk.RateLimiter(0.01, min_interval=0.005,
+                                 max_interval=0.05)
+        with tempfile.TemporaryDirectory() as tmp:
+            collector = _collector(6, limiter, tmp)
+            collector._prefetch_db(jobs)
+            # 失敗25件・成功0 → バッチ境界でブレーカーが開く
+            self.assertTrue(collector._db_breaker_is_open())
+            calls_after_first = len(stub.calls)
+            self.assertGreater(calls_after_first, 0)
+            # 次のバッチは取得せず、失敗として記録だけされる
+            more = [(k, f"x{i:04d}", _parser, None)
+                    for i, k in enumerate(
+                        ("result", "ped", "horse", "mare",
+                         "result", "ped", "horse", "mare",
+                         "result", "ped"))]
+            collector._prefetch_db(more)
+            self.assertEqual(len(stub.calls), calls_after_first)
+            self.assertEqual(len(collector.db_cache), 35)
+            self.assertTrue(all(
+                v is None for v in collector.db_cache.values()))
+            # 逐次経路（_get_db）も取得しない
+            self.assertIsNone(
+                collector._get_db("result", "h9999", _parser))
+            self.assertEqual(len(stub.calls), calls_after_first)
+
+    def test_circuit_breaker_stays_closed_with_successes(self):
+        jobs = _jobs(30)
+        stub = _StubFetch(failures={
+            "h000": "PREMIUM_ACCESS_DENIED: HTTP 403: stub",
+            "h001": "fetch failed: stub (timeout)"})
+        nk.fetch = stub
+        limiter = nk.RateLimiter(0.01, min_interval=0.005,
+                                 max_interval=0.05,
+                                 restriction_lock_threshold=99)
+        with tempfile.TemporaryDirectory() as tmp:
+            collector = _collector(6, limiter, tmp)
+            collector._prefetch_db(jobs)
+            # 成功が混ざっているので開かない
+            self.assertFalse(collector._db_breaker_is_open())
+            calls = len(stub.calls)
+            more = [(k, f"y{i:04d}", _parser, None)
+                    for i, k in enumerate(
+                        ("result", "ped", "horse", "mare",
+                         "result"))]
+            collector._prefetch_db(more)
+            self.assertGreater(len(stub.calls), calls)
+
+    def test_prefetch_log_includes_last_error(self):
+        jobs = _jobs(6)
+        stub = _StubFetch(failures={"": "HTTP 403: stub"})
+        nk.fetch = stub
+        limiter = nk.RateLimiter(0.01, min_interval=0.005,
+                                 max_interval=0.05)
+        lines = []
+        orig_log = nk.log
+        nk.log = lines.append
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                collector = _collector(6, limiter, tmp)
+                collector._prefetch_db(jobs)
+        finally:
+            nk.log = orig_log
+        prefetch_lines = [l for l in lines
+                          if l.startswith("prefetch:")]
+        self.assertTrue(prefetch_lines)
+        self.assertTrue(any(
+            "last_error" in l and "HTTP 403" in l
+            for l in prefetch_lines))
+
     def test_mixed_failures_keep_successes(self):
         jobs = _jobs(30)
         stub = _StubFetch(failures={
@@ -182,6 +255,34 @@ class PrefetchDbTest(unittest.TestCase):
         self.assertEqual(len(failed), 20)  # h000x 10件 + h001x 10件
         self.assertEqual(
             sum(1 for v in cache.values() if v is not None), 10)
+
+
+class RotateTargetsTest(unittest.TestCase):
+    def _targets(self):
+        out = []
+        for venue, count in (("45", 3), ("48", 2), ("50", 1)):
+            for i in range(count):
+                out.append((f"2026{venue}{i + 1:06d}", "nar"))
+        return out
+
+    def test_rotation_interleaves_venues(self):
+        targets = self._targets()
+        rotated = nk._rotate_targets_by_venue(targets)
+        # 集合は変わらない
+        self.assertEqual(sorted(rotated), sorted(targets))
+        # 先頭は各会場から1レースずつ
+        self.assertEqual([r[4:6] for r, _ in rotated[:3]],
+                         ["45", "48", "50"])
+        # 会場内の順序は保たれる
+        for venue in ("45", "48", "50"):
+            self.assertEqual(
+                [r for r, _ in rotated if r[4:6] == venue],
+                [r for r, _ in targets if r[4:6] == venue])
+
+    def test_rotation_single_venue_is_identity(self):
+        targets = [(f"202645{i + 1:06d}", "nar") for i in range(4)]
+        self.assertEqual(
+            nk._rotate_targets_by_venue(targets), targets)
 
 
 if __name__ == "__main__":
