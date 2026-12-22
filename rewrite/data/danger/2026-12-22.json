@@ -351,7 +351,7 @@
      "name": "ヨッシーリオ",
      "popularity": 2,
      "morningOdds": 4.8,
-     "ownRank": 2,
+     "ownRank": 4,
      "jockey": "加藤聡",
      "danger": false
     }
@@ -428,17 +428,9 @@
      "name": "ペリバジャ",
      "popularity": 2,
      "morningOdds": 5.7,
-     "ownRank": 5,
+     "ownRank": 4,
      "jockey": "小笠羚",
-     "danger": true,
-     "reasons": [
-      {
-       "key": "fin_avg3",
-       "text": "近3走の着順がメンバー12頭中7番目",
-       "rank": 7,
-       "of": 12
-      }
-     ]
+     "danger": false
     }
    ]
   },
