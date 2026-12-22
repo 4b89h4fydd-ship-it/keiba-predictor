@@ -2099,6 +2099,21 @@ def build_day(date: str) -> dict:
             groups = sorted({g for r in held for g in withheld[r]["missing"]})
             print(f"::error::{name}の材料が足りません：{len(held)}/{total}レースを見送り"
                   f"（欠けている材料：{'・'.join(groups)}）。収集を確認してください")
+    attempted = [rid for rid, det in details.items()
+                 if det.get("surface") != "障害" and "帯広" not in rid]
+    if attempted and not races and not withheld:
+        # 2026-12-22: the day's nk materials file was an empty
+        # build (the collection's targets file was missing), so
+        # every race was silently skipped and this generator
+        # wrote - and the workflow committed - an empty original
+        # file; the morning gate then read the day as done and
+        # nothing was ever generated.  A day pack with races but
+        # zero generated and zero withheld is a broken input, not
+        # an empty day: fail instead of writing the empty file.
+        raise SystemExit(
+            f"no race generated for {date}: all {len(attempted)} "
+            "races were skipped (no nk materials) - refusing to "
+            "write an empty original file")
     print("NK_ORIGINAL", date, "races", len(races), "withheld", len(withheld), "skipped", len(skipped),
           "ownBlend", sum(1 for b in races.values() if b.get("ownDataBlend")),
           "chu", sum(1 for b in races.values() for h in b.get("horses") or []
