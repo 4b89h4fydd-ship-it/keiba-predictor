@@ -39,8 +39,16 @@ class BetsPageWideTest(unittest.TestCase):
         self.assertIn("wideBetLine(detail)", box)
 
     def test_racecard_banner_carries_the_wide_line(self):
-        self.assertIn("if (hasSignals) {\n            var wideLine = wideBetLine(detail);",
-                      self.source)
+        # Since the 2026-12-22 night fix the banner reads the
+        # shared listBetLines helper (which carries the wide
+        # line on signal races), so list and card cannot
+        # disagree; the helper itself keeps the wide gate.
+        self.assertIn(
+            "listBetLines(detail, detail.seisenPick, hasSignals)",
+            self.source)
+        helper = self.source[self.source.index("function listBetLines("):]
+        helper = helper[:helper.index("function appendListBetChip")]
+        self.assertIn("wideBetLine(detail)", helper)
 
     def test_no_app_built_trio_section(self):
         self.assertNotIn("3連複・3連単（夢枠・印の馬から）", self.source)
