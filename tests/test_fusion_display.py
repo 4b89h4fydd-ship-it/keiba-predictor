@@ -1,0 +1,136 @@
+"""Fusion display on the race detail, and the 期待値馬 removal.
+
+2026-12-22 night, owner-approved sample v1 plus the follow-up
+rules decided the same night:
+
+- the race detail carries six sections — 自前印 (the app's
+  originalModel marks), Muse印 (the reads Muse itself
+  dealt, stored verbatim in api-static/claude-marks),
+  融合印 (rank orders added, a horse missing on one side
+  counts 7th), 被り印, 絞るならこれ and 買い目一覧 on the
+  fused ◎ (the 3連系 widen only their 3rd column, to the
+  pool of both sides' marked horses, at most 8);
+- a race missing any material shows データ不足 with the
+  reasons and falls back to the app's own marks and the
+  bets built from them — except the must-complete products
+  （高知ファイナル on the detail, トリプル・WIN5 on their
+  pages), which never fall back;
+- the venue race list marks a データ不足 race on its row;
+- 厳選 excludes データ不足 races (list and home count);
+- the 期待値馬 display is gone: no badges, no role chips,
+  no explanation line, no home button, no #/signals page.
+  The 注 mark itself stays.
+
+These tests pin that shape of arvexq/ui/static/app.js and
+of the claude-marks data file for 2026-12-22.
+"""
+import json
+from pathlib import Path
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+APP = ROOT / "arvexq/ui/static/app.js"
+MARKS = ROOT / "arvexq/ui/static/api-static/claude-marks/2026-12-22.json"
+
+
+class FusionDisplayTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.source = APP.read_text(encoding="utf-8")
+
+    def _fn(self, name, next_name):
+        body = self.source[self.source.index("function " + name + "("):]
+        return body[:body.index("function " + next_name + "(")]
+
+    def test_claude_marks_come_from_their_own_file(self):
+        self.assertIn("api-static/claude-marks/", self.source)
+        self.assertIn("function loadClaudeMarks()", self.source)
+        self.assertIn("function claudeMarksEntry(", self.source)
+
+    def test_fusion_check_names_what_is_missing(self):
+        body = self._fn("fusionCheck", "fusionMarksLine")
+        self.assertIn("Muse印が無い", body)
+        self.assertIn("自前印がそろっていない", body)
+        self.assertIn("融合印が6頭そろわない", body)
+        # a horse missing on one side counts 7th there
+        self.assertIn("|| 7", body)
+
+    def test_fusion_box_has_the_six_sections(self):
+        body = self._fn("fusionBox", "dataLackChip")
+        for title in ("自前印（アプリ）", "Muse印", "融合印",
+                      "被り印（両方に挙がった馬）", "絞るならこれ！",
+                      "買い目一覧"):
+            self.assertIn(title, body)
+
+    def test_fusion_box_fallback_is_app_only_and_never_strict(self):
+        body = self._fn("fusionBox", "dataLackChip")
+        self.assertIn("データ不足", body)
+        self.assertIn("check.missing.join('、')", body)
+        self.assertIn("if (!strict && check.own.length)", body)
+        self.assertIn("アプリ印のみ", body)
+
+    def test_detail_page_appends_the_fusion_box(self):
+        body = self._fn("renderRace", "diagnosisBlock")
+        self.assertIn("fusionBox(detail, pair[0], strict)", body)
+        # 高知ファイナル is must-complete: strict comes from
+        # the scope categories
+        self.assertIn("indexOf('kochiFinal') !== -1", body)
+
+    def test_venue_rows_carry_the_data_lack_marker(self):
+        body = self._fn("fillAimChip", "renderRaceList")
+        self.assertIn("appendDataLackChip(rowSub, detail, cm)", body)
+        self.assertIn("データ不足", self._fn("dataLackChip", "appendDataLackChip"))
+
+    def test_seisen_excludes_incomplete_races(self):
+        body = self._fn("renderPickList", "appendVenueSections")
+        self.assertIn("key !== 'seisen'", body)
+        self.assertIn("fusionCheck(res[i], cm).complete", body)
+        home = self._fn("renderVenues", "renderPickList")
+        self.assertIn("fusionCheck(res[i], cm).complete", home)
+
+    def test_triple_and_win5_sections_are_gated_on_completeness(self):
+        triple = self._fn("renderTripleList", "scopeRows")
+        self.assertIn("fusionCheck(res[i], cm)", triple)
+        self.assertIn("!c || !c.complete", triple)
+        win5 = self._fn("renderWin5List", "triplePostedPlan")
+        self.assertIn("fusionCheck(res[i], cm)", win5)
+        self.assertIn("!c || !c.complete", win5)
+
+    def test_expected_value_display_is_gone(self):
+        self.assertNotIn("signalBadge(", self.source)
+        self.assertNotIn("signalRoleBadge(", self.source)
+        self.assertNotIn("signalNote(", self.source)
+        self.assertNotIn("renderSignalList", self.source)
+        self.assertNotIn("home-chip-signal", self.source)
+        self.assertNotIn("seg[0] === 'signals'", self.source)
+        # the signals file still loads: it gates the bets
+        self.assertIn("function loadSignals()", self.source)
+        self.assertIn("function signalEntries(", self.source)
+
+
+class ClaudeMarksDataTest(unittest.TestCase):
+    def test_todays_file_carries_only_the_two_read_races(self):
+        body = json.loads(MARKS.read_text(encoding="utf-8"))
+        self.assertEqual(body["date"], "2026-12-22")
+        self.assertEqual(sorted(body["races"].keys()), [
+            "nar-2026-12-22-名古屋-11",
+            "nar-2026-12-22-名古屋-12",
+        ])
+
+    def test_nagoya_12r_marks_are_the_trial_read_verbatim(self):
+        body = json.loads(MARKS.read_text(encoding="utf-8"))
+        marks = [(m["number"], m["mark"])
+                 for m in body["races"]["nar-2026-12-22-名古屋-12"]["marks"]]
+        self.assertEqual(marks, [(1, "◎"), (7, "○"), (8, "▲"),
+                                 (9, "△"), (11, "☆"), (2, "注")])
+
+    def test_nagoya_11r_marks_are_the_trial_read_verbatim(self):
+        body = json.loads(MARKS.read_text(encoding="utf-8"))
+        marks = [(m["number"], m["mark"])
+                 for m in body["races"]["nar-2026-12-22-名古屋-11"]["marks"]]
+        self.assertEqual(marks, [(10, "◎"), (1, "○"), (8, "▲"),
+                                 (4, "△"), (5, "☆")])
+
+
+if __name__ == "__main__":
+    unittest.main()
