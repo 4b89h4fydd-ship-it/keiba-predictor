@@ -10,7 +10,7 @@
  "checks": {
   "archiveThrough": "2026-12-21",
   "errors": [
-   "地方の48/48レースで朝の材料のオッズが無く、アプリの出馬表のオッズを使用"
+   "地方の21/48レースで朝の材料のオッズが無く、アプリの出馬表のオッズを使用"
   ],
   "warnings": [
    "地方の21レースでネット競馬の出走表が無い（騎手・調教師を不明として扱う）"
@@ -23,7 +23,7 @@
    "postTime": "14:35",
    "title": "Ｃ２２組",
    "field": 11,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 8,
@@ -51,7 +51,7 @@
    "postTime": "15:10",
    "title": "Ｃ２１組",
    "field": 11,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 5,
@@ -79,7 +79,7 @@
    "postTime": "15:45",
    "title": "２歳３組",
    "field": 11,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 2,
@@ -784,7 +784,7 @@
    "postTime": "12:20",
    "title": "３歳未格付選抜馬",
    "field": 12,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 12,
@@ -812,7 +812,7 @@
    "postTime": "12:50",
    "title": "ランチタイムＣ２選抜馬ウ",
    "field": 12,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 8,
@@ -840,7 +840,7 @@
    "postTime": "13:20",
    "title": "２歳二",
    "field": 12,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 10,
@@ -868,7 +868,7 @@
    "postTime": "13:50",
    "title": "Ｃ２五 六",
    "field": 10,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 9,
@@ -896,7 +896,7 @@
    "postTime": "14:20",
    "title": "Ｃ２五 六",
    "field": 12,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 1,
@@ -944,7 +944,7 @@
    "postTime": "14:50",
    "title": "Ｃ１三",
    "field": 12,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 9,
@@ -986,7 +986,7 @@
    "postTime": "15:25",
    "title": "川越藩のお蔵米記念Ｂ３四",
    "field": 11,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 11,
@@ -1014,7 +1014,7 @@
    "postTime": "16:00",
    "title": "ターコイズ特別Ｃ１選抜馬イ",
    "field": 12,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 1,
@@ -1042,7 +1042,7 @@
    "postTime": "16:35",
    "title": "冬至（とうじ）特別Ｃ２一",
    "field": 12,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 4,
@@ -1070,7 +1070,7 @@
    "postTime": "17:10",
    "title": "師走（しわす）特別Ｂ１二",
    "field": 12,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 11,
@@ -1098,7 +1098,7 @@
    "postTime": "17:45",
    "title": "浦和ジュニアチャンピオン２歳デビュー選抜馬",
    "field": 11,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 11,
@@ -1126,7 +1126,7 @@
    "postTime": "18:20",
    "title": "冬の星（ふゆのほし）特別Ｂ２Ｂ３ア選抜馬",
    "field": 11,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 6,
@@ -1154,7 +1154,7 @@
    "postTime": "12:25",
    "title": "金沢競馬で目指せ初勝利☆Ｃ２十八４歳上未勝利馬",
    "field": 11,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 5,
@@ -1196,7 +1196,7 @@
    "postTime": "13:00",
    "title": "Ｃ２十七",
    "field": 11,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 7,
@@ -1224,7 +1224,7 @@
    "postTime": "13:35",
    "title": "ムテキノスイチマカップＣ２十六",
    "field": 10,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 1,
@@ -1252,7 +1252,7 @@
    "postTime": "14:10",
    "title": "Ｃ２十五",
    "field": 10,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 10,
@@ -1280,7 +1280,7 @@
    "postTime": "14:45",
    "title": "Ｃ２十四",
    "field": 10,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 10,
@@ -1308,7 +1308,7 @@
    "postTime": "15:20",
    "title": "サカモトカズキの２０２６記念Ｃ２十三",
    "field": 10,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 6,
@@ -1336,7 +1336,7 @@
    "postTime": "15:55",
    "title": "Ｃ２十二",
    "field": 10,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 6,
@@ -1364,7 +1364,7 @@
    "postTime": "16:30",
    "title": "Ｃ２十一",
    "field": 10,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 5,
@@ -1392,7 +1392,7 @@
    "postTime": "17:05",
    "title": "雪華纏いし白蓮の王お誕生日記念Ｃ２十",
    "field": 9,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 7,
@@ -1420,7 +1420,7 @@
    "postTime": "17:40",
    "title": "Ｂ１二",
    "field": 11,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 6,
@@ -1468,7 +1468,7 @@
    "postTime": "18:15",
    "title": "金箔雪吊りライトアップ特別Ｂ１一",
    "field": 11,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 3,
@@ -1496,7 +1496,7 @@
    "postTime": "18:50",
    "title": "お家でネット投票！楽天競馬特別Ａ２ｂ",
    "field": 12,
-   "oddsSource": "app-card",
+   "oddsSource": "morning-materials",
    "favourites": [
     {
      "horseNumber": 12,
