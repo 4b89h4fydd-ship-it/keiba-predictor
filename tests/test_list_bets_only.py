@@ -21,10 +21,11 @@ These tests pin the fixed shape of arvexq/ui/static/app.js:
   racecard banner's own lines (厳選 plan on signal races,
   the ◎'s 複勝 on every race, the plan's ワイド on signal
   races), so list and card can never disagree;
-- the racecard keeps its mark column.  (Its 買い目 banner
-  retired on 2026-12-22 night, when the detail page's bets
-  moved into the fusion block; the list chips keep reading
-  the same listBetLines helper.)
+- the racecard dropped its mark column on 2026-12-23 (the
+  marks moved into the detail's 印・買い目 tab).  (Its
+  買い目 banner retired on 2026-12-22 night, when the detail
+  page's bets moved into the fusion block; the list chips
+  keep reading the same listBetLines helper.)
 """
 from pathlib import Path
 import unittest
@@ -81,10 +82,14 @@ class ListBetsOnlyTest(unittest.TestCase):
         self.assertIn("listBetLines(detail, pick, entries.length > 0)", body)
         self.assertIn("'aim-list-chip list-bet'", body)
 
-    def test_racecard_keeps_its_mark_column(self):
-        self.assertIn("tr.appendChild(el('td', 'mark', marks[row.number] || ''))",
-                      self.source)
-        self.assertIn("el('td', 'mark mark-original', mk)", self.source)
+    def test_racecard_has_no_mark_column(self):
+        # Owner order 2026-12-23: the card drops its mark
+        # column (the marks live in the 印・買い目 tab).
+        body = self._fn("renderRace", "diagnosisBlock") \
+            if "_fn" in dir(self) else self.source
+        self.assertNotIn("el('td', 'mark mark-original', mk)", self.source)
+        self.assertNotIn("tr.appendChild(el('td', 'mark', marks[row.number] || ''))",
+                         self.source)
 
 
 if __name__ == "__main__":
