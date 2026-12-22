@@ -12747,10 +12747,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 9
+    "todayRaces": 10
    },
    "tenkai": {
     "own": {
@@ -13358,7 +13358,8 @@
      8,
      11
     ]
-   }
+   },
+   "biasRefreshedAt": "2026-12-22T15:47:13+09:00"
   },
   "nar-2026-12-22-園田-12": {
    "version": "original-v2",
@@ -13393,10 +13394,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 9
+    "todayRaces": 10
    },
    "tenkai": {
     "own": {
@@ -13986,7 +13987,8 @@
      10,
      9
     ]
-   }
+   },
+   "biasRefreshedAt": "2026-12-22T15:47:13+09:00"
   },
   "nar-2026-12-22-浦和-01": {
    "version": "original-v2",
@@ -18806,9 +18808,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 6
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 7
    },
    "tenkai": {
     "own": {
@@ -19496,7 +19498,8 @@
      4,
      12
     ]
-   }
+   },
+   "biasRefreshedAt": "2026-12-22T15:47:13+09:00"
   },
   "nar-2026-12-22-浦和-09": {
    "version": "original-v2",
@@ -19531,9 +19534,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 6
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 7
    },
    "tenkai": {
     "own": {
@@ -20184,7 +20187,8 @@
      11,
      2
     ]
-   }
+   },
+   "biasRefreshedAt": "2026-12-22T15:47:13+09:00"
   },
   "nar-2026-12-22-浦和-10": {
    "version": "original-v2",
@@ -20225,9 +20229,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 6
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 7
    },
    "tenkai": {
     "own": {
@@ -20970,7 +20974,8 @@
      9,
      4
     ]
-   }
+   },
+   "biasRefreshedAt": "2026-12-22T15:47:13+09:00"
   },
   "nar-2026-12-22-浦和-11": {
    "version": "original-v2",
@@ -21007,9 +21012,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 6
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 7
    },
    "tenkai": {
     "own": {
@@ -21555,7 +21560,8 @@
      6,
      5
     ]
-   }
+   },
+   "biasRefreshedAt": "2026-12-22T15:47:13+09:00"
   },
   "nar-2026-12-22-浦和-12": {
    "version": "original-v2",
@@ -21592,9 +21598,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 6
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 7
    },
    "tenkai": {
     "own": {
@@ -22194,7 +22200,8 @@
      9,
      4
     ]
-   }
+   },
+   "biasRefreshedAt": "2026-12-22T15:47:13+09:00"
   },
   "nar-2026-12-22-金沢-01": {
    "version": "original-v2",
