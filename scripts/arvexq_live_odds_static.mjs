@@ -73,6 +73,16 @@ export async function generateRace(source, outDir, fetcher = fetch) {
   const existing = await readJsonOrNull(file);
   try {
     const body = await sourceOdds(source, fetcher);
+    // Never publish a NAR body that silently drops a runner: the app
+    // treats a runner with no row in this feed as scratched, so an
+    // incomplete body would falsely scratch a horse that is running.
+    // A body missing any runner fails like a fetch failure (the last
+    // good body is kept, or the race is marked unavailable).
+    if (source.circuit === '地方' && Array.isArray(source.horses) && source.horses.length) {
+      const have = new Set((body.odds || []).map((r) => Number(r.horse_no)));
+      const missing = source.horses.map((h) => Number(h.horseNumber)).filter((n) => !have.has(n));
+      if (missing.length) throw new Error(`live odds incomplete for ${source.id}: missing runners ${missing.join(',')}`);
+    }
     const changed = await writeIfChanged(file, body);
     return {id: source.id, outcome: 'live', changed, body};
   } catch (error) {
