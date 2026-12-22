@@ -1,11 +1,11 @@
 {
  "date": "2026-12-22",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-22T12:21:51+09:00",
+ "generatedAt": "2026-12-22T12:27:10+09:00",
  "trainedRaces": 23606,
  "marketCoef": 1.049,
  "threshold": 0.2196,
- "racesChecked": 27,
+ "racesChecked": 25,
  "minOdds": 1.0,
  "record": {
   "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
@@ -16,19 +16,19 @@
  },
  "picks": [
   {
-   "raceId": "nar-2026-12-22-浦和-01",
-   "track": "浦和",
-   "raceNumber": 1,
-   "startTime": "12:20",
-   "course": "ダート800m",
-   "horseNumber": 9,
-   "name": "シーズンインザサン",
-   "morningOdds": 1.9,
-   "score": 0.2263,
+   "raceId": "nar-2026-12-22-金沢-03",
+   "track": "金沢",
+   "raceNumber": 3,
+   "startTime": "13:35",
+   "course": "ダート1500m",
+   "horseNumber": 3,
+   "name": "インディクイーン",
+   "morningOdds": 2.9,
+   "score": 0.2493,
    "reasons": [
-    "この距離での時計が上位",
+    "前に行ける（先行力がある）",
     "近走のスピードが上位",
-    "前に行ける（先行力がある）"
+    "距離が前走と近い"
    ]
   },
   {
@@ -39,7 +39,7 @@
    "course": "ダート1500m",
    "horseNumber": 5,
    "name": "フェンリル",
-   "morningOdds": 2.3,
+   "morningOdds": 1.4,
    "score": 0.2526,
    "reasons": [
     "近走のスピードが上位",
