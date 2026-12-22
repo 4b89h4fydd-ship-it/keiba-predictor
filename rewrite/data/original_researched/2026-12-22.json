@@ -2942,9 +2942,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 4
    },
    "tenkai": {
     "own": {
@@ -3432,7 +3432,7 @@
      4
     ]
    },
-   "biasRefreshedAt": "2026-12-22T15:56:27+09:00"
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-名古屋-07": {
    "version": "original-v2",
@@ -3468,9 +3468,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 4
    },
    "tenkai": {
     "own": {
@@ -3988,7 +3988,7 @@
      7
     ]
    },
-   "biasRefreshedAt": "2026-12-22T15:56:27+09:00"
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-名古屋-08": {
    "version": "original-v2",
@@ -4023,9 +4023,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 4
    },
    "tenkai": {
     "own": {
@@ -4619,7 +4619,7 @@
      11
     ]
    },
-   "biasRefreshedAt": "2026-12-22T15:56:27+09:00"
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-名古屋-09": {
    "version": "original-v2",
@@ -4658,9 +4658,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 4
    },
    "tenkai": {
     "own": {
@@ -5271,7 +5271,7 @@
      6
     ]
    },
-   "biasRefreshedAt": "2026-12-22T15:56:27+09:00"
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-名古屋-10": {
    "version": "original-v2",
@@ -5309,9 +5309,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 4
    },
    "tenkai": {
     "own": {
@@ -5936,7 +5936,7 @@
      9
     ]
    },
-   "biasRefreshedAt": "2026-12-22T15:56:27+09:00"
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-名古屋-11": {
    "version": "original-v2",
@@ -5975,9 +5975,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 4
    },
    "tenkai": {
     "own": {
@@ -6465,7 +6465,7 @@
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
    "researchedAt": "2026-12-22T15:40:33+09:00",
-   "biasRefreshedAt": "2026-12-22T15:56:27+09:00"
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-名古屋-12": {
    "version": "original-v2",
@@ -6498,9 +6498,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 4
    },
    "tenkai": {
     "own": {
@@ -7120,7 +7120,7 @@
      6
     ]
    },
-   "biasRefreshedAt": "2026-12-22T15:56:27+09:00"
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-園田-01": {
    "version": "original-v2",
@@ -20237,10 +20237,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 7
+    "todayRaces": 9
    },
    "tenkai": {
     "own": {
@@ -20984,7 +20984,7 @@
      4
     ]
    },
-   "biasRefreshedAt": "2026-12-22T15:56:27+09:00"
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-浦和-11": {
    "version": "original-v2",
@@ -21020,10 +21020,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 7
+    "todayRaces": 9
    },
    "tenkai": {
     "own": {
@@ -21570,7 +21570,7 @@
      5
     ]
    },
-   "biasRefreshedAt": "2026-12-22T15:56:27+09:00"
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-浦和-12": {
    "version": "original-v2",
@@ -21606,10 +21606,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 7
+    "todayRaces": 9
    },
    "tenkai": {
     "own": {
@@ -22210,7 +22210,7 @@
      4
     ]
    },
-   "biasRefreshedAt": "2026-12-22T15:56:27+09:00"
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-金沢-01": {
    "version": "original-v2",
@@ -26446,7 +26446,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 6
+    "todayRaces": 8
    },
    "tenkai": {
     "own": {
@@ -26914,7 +26914,8 @@
      8,
      4
     ]
-   }
+   },
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-金沢-10": {
    "version": "original-v2",
@@ -26954,7 +26955,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 6
+    "todayRaces": 8
    },
    "tenkai": {
     "own": {
@@ -27544,7 +27545,8 @@
      11,
      3
     ]
-   }
+   },
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-金沢-11": {
    "version": "original-v2",
@@ -27582,7 +27584,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 6
+    "todayRaces": 8
    },
    "tenkai": {
     "own": {
@@ -28184,7 +28186,8 @@
      10,
      4
     ]
-   }
+   },
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   },
   "nar-2026-12-22-金沢-12": {
    "version": "original-v2",
@@ -28226,7 +28229,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 6
+    "todayRaces": 8
    },
    "tenkai": {
     "own": {
@@ -28841,7 +28844,8 @@
      9,
      1
     ]
-   }
+   },
+   "biasRefreshedAt": "2026-12-22T17:04:30+09:00"
   }
  },
  "withheld": {}
