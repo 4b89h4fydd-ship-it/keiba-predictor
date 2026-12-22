@@ -1,12 +1,12 @@
 {
  "date": "2026-12-22",
- "updatedAt": "2026-12-22T12:12:07+09:00",
+ "updatedAt": "2026-12-22T12:17:43+09:00",
  "races": {
   "nar-2026-12-22-名古屋-03": [
    {
     "number": 3,
     "name": "ヴァロリナ",
-    "winOdds": 59.1,
+    "winOdds": 27,
     "role": "win"
    }
   ],
@@ -14,7 +14,7 @@
    {
     "number": 6,
     "name": "シュトルムカイザー",
-    "winOdds": 7.8,
+    "winOdds": 8.6,
     "role": "win"
    }
   ],
@@ -22,7 +22,7 @@
    {
     "number": 8,
     "name": "ブルロッソ",
-    "winOdds": 28,
+    "winOdds": 10.9,
     "role": "win"
    }
   ],
@@ -30,7 +30,7 @@
    {
     "number": 3,
     "name": "クマノコ",
-    "winOdds": 20.8,
+    "winOdds": 34.5,
     "role": "win"
    }
   ],
@@ -38,7 +38,7 @@
    {
     "number": 3,
     "name": "イズルード",
-    "winOdds": 2.9,
+    "winOdds": 5.4,
     "role": "win"
    }
   ],
@@ -46,7 +46,7 @@
    {
     "number": 5,
     "name": "リビングラヴ",
-    "winOdds": 15.6,
+    "winOdds": 9.1,
     "role": "win"
    }
   ],
@@ -54,7 +54,7 @@
    {
     "number": 7,
     "name": "ジェットエアー",
-    "winOdds": 11.5,
+    "winOdds": 21,
     "role": "win"
    }
   ],
@@ -62,7 +62,7 @@
    {
     "number": 3,
     "name": "リマンシテ",
-    "winOdds": 2,
+    "winOdds": 1.1,
     "role": "win"
    }
   ],
@@ -70,7 +70,7 @@
    {
     "number": 9,
     "name": "ウインマデイラ",
-    "winOdds": 2.6,
+    "winOdds": 1.8,
     "role": "win"
    }
   ],
@@ -78,7 +78,7 @@
    {
     "number": 5,
     "name": "スマイルスライヴ",
-    "winOdds": 7,
+    "winOdds": 11.8,
     "role": "win"
    }
   ],
@@ -86,7 +86,7 @@
    {
     "number": 2,
     "name": "タフコール",
-    "winOdds": 1.6,
+    "winOdds": 2.4,
     "role": "win"
    }
   ],
@@ -94,7 +94,7 @@
    {
     "number": 5,
     "name": "モーブプリエール",
-    "winOdds": 6.6,
+    "winOdds": 8.7,
     "role": "win"
    }
   ],
@@ -102,7 +102,7 @@
    {
     "number": 4,
     "name": "ヴィオラダンサー",
-    "winOdds": 11.7,
+    "winOdds": 15.2,
     "role": "win"
    }
   ]
