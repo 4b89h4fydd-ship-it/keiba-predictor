@@ -13,7 +13,7 @@
    "地方の21/48レースで朝の材料のオッズが無く、アプリの出馬表のオッズを使用"
   ],
   "warnings": [
-   "地方の10レースでネット競馬の出走表が無い（騎手・調教師を不明として扱う）"
+   "地方の7レースでネット競馬の出走表が無い（騎手・調教師を不明として扱う）"
   ]
  },
  "races": {
@@ -591,7 +591,7 @@
      "popularity": 1,
      "morningOdds": 1.8,
      "ownRank": 2,
-     "jockey": "吉村智",
+     "jockey": "吉村智洋",
      "danger": false
     },
     {
@@ -618,7 +618,7 @@
      "name": "タイキクロニクル",
      "popularity": 1,
      "morningOdds": 9.4,
-     "ownRank": 3,
+     "ownRank": 2,
      "jockey": "廣瀬航",
      "danger": false
     },
@@ -627,8 +627,8 @@
      "name": "シェナキング",
      "popularity": 2,
      "morningOdds": 10.8,
-     "ownRank": 2,
-     "jockey": "山本太",
+     "ownRank": 3,
+     "jockey": "山本屋太",
      "danger": false
     }
    ]
@@ -656,7 +656,7 @@
      "popularity": 2,
      "morningOdds": 4.2,
      "ownRank": 4,
-     "jockey": "小谷哲",
+     "jockey": "小谷哲平",
      "danger": false
     }
    ]
