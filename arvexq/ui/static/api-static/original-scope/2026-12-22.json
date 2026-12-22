@@ -31,7 +31,7 @@
     ],
     "horseNumber": 5,
     "horseName": "フェンリル",
-    "morningOdds": 1.8,
+    "morningOdds": 2.3,
     "reasons": [
      "近走のスピードが上位",
      "前に行ける（先行力がある）",
@@ -172,10 +172,35 @@
    "inScope": false
   },
   "nar-2026-12-22-浦和-01": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：この距離での時計が上位・近走のスピードが上位・前に行ける（先行力がある）。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        9
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 9,
+    "horseName": "シーズンインザサン",
+    "morningOdds": 1.7,
+    "reasons": [
+     "この距離での時計が上位",
+     "近走のスピードが上位",
+     "前に行ける（先行力がある）"
+    ]
+   }
   },
   "nar-2026-12-22-浦和-02": {
    "categories": [],
