@@ -103,7 +103,11 @@ table.racecard td.name .fp-reason{font-size:11px;color:#8f6d00;line-height:1.4;w
 .fp-plan-title{font-weight:700;font-size:14px}
 .fp-plan-body{font-size:14px;margin-top:2px}
 .fp-plan-note{font-size:12px;color:#666666;margin-top:2px}
-table.racecard td.name .hname{font-weight:600;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35}
+table.racecard td.name .hname{font-weight:600;font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35}
+/* Detail tabs (2026-12-23): 出走表 / 印・買い目 */
+.race-tabs{display:flex;gap:8px;margin:0 0 10px}
+.race-tab{flex:1;min-height:44px;padding:8px 10px;border:2px solid #bdbdbd;border-radius:10px;background:#ffffff;color:#424242;font-size:16px;font-weight:700;cursor:pointer}
+.race-tab.active{border-color:#2e7d32;background:#e8f5e9;color:#1b5e20}
 table.racecard td.name .hsub{font-size:12px;color:#888888;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35;min-height:16px}
 table.racecard td.name .hsub{font-size:12px;color:#888888;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35;min-height:16px}
 
