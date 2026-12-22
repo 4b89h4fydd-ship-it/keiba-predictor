@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updatedAt": "2026-12-22T12:46:33+09:00",
+ "updatedAt": "2026-12-22T13:14:53+09:00",
  "races": {
   "nar-2026-12-22-名古屋-03": [
    {
@@ -68,18 +68,130 @@
   ],
   "nar-2026-12-22-浦和-04": [
    {
+    "number": 6,
+    "name": "ハヤオ",
+    "winOdds": 9.6,
+    "role": "winPlace"
+   },
+   {
     "number": 9,
     "name": "ウインマデイラ",
     "winOdds": 1.8,
-    "role": "win"
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-22-浦和-05": [
+   {
+    "number": 2,
+    "name": "メイショウセオト",
+    "winOdds": 35.1,
+    "role": "winPlace"
+   },
+   {
+    "number": 4,
+    "name": "ペントハウス",
+    "winOdds": 17.5,
+    "role": "winPlace"
+   },
+   {
+    "number": 5,
+    "name": "ファーストアタック",
+    "winOdds": 17.5,
+    "role": "winPlace"
+   },
+   {
+    "number": 6,
+    "name": "イチゴホイップ",
+    "winOdds": 4.1,
+    "role": "winPlace"
+   },
+   {
+    "number": 7,
+    "name": "ルビーテソーロ",
+    "winOdds": 8.7,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-22-浦和-06": [
+   {
+    "number": 5,
+    "name": "ポッドシャンク",
+    "winOdds": 7.5,
+    "role": "winPlace"
    }
   ],
   "nar-2026-12-22-浦和-07": [
    {
+    "number": 2,
+    "name": "チュラット",
+    "winOdds": 7.6,
+    "role": "winPlace"
+   },
+   {
     "number": 5,
     "name": "スマイルスライヴ",
     "winOdds": 11.8,
-    "role": "win"
+    "role": "winPlace"
+   },
+   {
+    "number": 11,
+    "name": "コマサ",
+    "winOdds": 2.7,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-22-浦和-08": [
+   {
+    "number": 2,
+    "name": "シナノショウグン",
+    "winOdds": 8,
+    "role": "winPlace"
+   },
+   {
+    "number": 3,
+    "name": "ビヴァアカプルコ",
+    "winOdds": 5.3,
+    "role": "winPlace"
+   },
+   {
+    "number": 7,
+    "name": "ウキヨノメシア",
+    "winOdds": 12.7,
+    "role": "winPlace"
+   },
+   {
+    "number": 11,
+    "name": "クラウディルックス",
+    "winOdds": 10,
+    "role": "winPlace"
+   },
+   {
+    "number": 12,
+    "name": "スマートアライヴ",
+    "winOdds": 60.4,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-22-浦和-10": [
+   {
+    "number": 1,
+    "name": "デアシュトゥルム",
+    "winOdds": 4.6,
+    "role": "winPlace"
+   },
+   {
+    "number": 9,
+    "name": "リヴェルベロ",
+    "winOdds": 150.6,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-22-浦和-11": [
+   {
+    "number": 9,
+    "name": "ワイルドウルル",
+    "winOdds": 4.8,
+    "role": "winPlace"
    }
   ],
   "nar-2026-12-22-浦和-12": [
