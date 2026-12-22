@@ -648,9 +648,9 @@
     return Array.isArray(rows) ? rows : [];
   }
   /* Append the race's signal badges (full form) to a list row.
-     Used on rows that carry no 買い目 of their own; the venue
-     race list instead goes through fillAimChip, which keeps a
-     signal horse inside the plan from being shown twice. */
+     Retired from the race lists on 2026-12-22 (list rows carry
+     no mark displays; see fillAimChip) — kept for any row that
+     again needs the badges beside no 買い目 of its own. */
   function fillSignalBadges(container, id) {
     loadSignals().then(function (signals) {
       signalEntries(signals, id).forEach(function (e) {
@@ -1388,8 +1388,13 @@
         a.href = '#/r/' + encodeURIComponent(String(r.id || ''));
         a.appendChild(el('span', 'pick-main',
           String(r.track || '') + ' ' + String(r.raceNumber) + 'R ' + String(r.title || '')));
-        a.appendChild(el('span', 'pick-sub', String(r.startTime || '')));
-        fillSignalBadges(a, r.id);
+        var sub = el('span', 'pick-sub', String(r.startTime || ''));
+        a.appendChild(sub);
+        /* No mark displays on list rows (2026-12-22, see
+           fillAimChip): the row carries the bet chip only;
+           the 期待値 badges live on the racecard and the
+           期待値馬 list. */
+        appendListBetChip(sub, r.id);
         var li = el('li');
         li.appendChild(a);
         list.appendChild(li);
@@ -1564,6 +1569,41 @@
       }, function () { return detail; });
     });
   }
+  /* The race's bet lines for a list row (owner, 2026-12-22:
+     "レース押したら印、買い目でるように" — the list rows carry
+     the bets only, and the marks （印） live on the racecard
+     the row opens).  The lines are the racecard 買い目 banner's
+     own (see renderRace), same words and same gates, so the
+     list and the card can never disagree: the 厳選 pick's plan
+     on signal races, the ◎'s 複勝 on every race, and the
+     published plan's ワイド on signal races.  A settled race
+     shows nothing, exactly like the banner. */
+  function listBetLines(detail, pick, hasSignals) {
+    if (detail.result && detail.result.status === '確定') return [];
+    var lines = (hasSignals && pick) ? seisenPlanText(pick) : [];
+    var hp = honmeiPlace(detail);
+    if (hp && !(hasSignals && pick && seisenHasPlace(pick)))
+      lines = lines.concat(['複勝 ' + hp.number + '番']);
+    if (hasSignals) {
+      var wideLine = wideBetLine(detail);
+      if (wideLine) lines = lines.concat([wideLine]);
+    }
+    return lines;
+  }
+  /* Append the bet chip to a list row's sub line (the category
+     lists, whose rows load nothing else per race).  The venue
+     race list goes through fillAimChip instead, which already
+     holds the same three loads. */
+  function appendListBetChip(sub, id) {
+    Promise.all([loadRaceWithLiveOdds(id), loadSeisenPick(id)]).then(function (pair) {
+      return loadSignals().then(function (signals) {
+        var lines = listBetLines(pair[0], pair[1],
+          signalEntries(signals, id).length > 0);
+        if (!lines.length || !sub.parentNode) return;
+        sub.appendChild(el('span', 'aim-list-chip list-bet', lines.join(' ／ ')));
+      });
+    }).catch(function () { /* no pack: the row keeps its time only */ });
+  }
   /* 買い / 見送り on the venue race list (owner, 2026-12-16:
      "厳選みたいにだせよ").  The chip follows the day's 厳選
      pick: a race the scope file carries a seisen pick for shows
@@ -1575,10 +1615,11 @@
      2026-12-07..16 (447 settled races), the races that flag
      marked returned worse on every bet type than the races
      without it, so the rule is retired everywhere.  期待値馬
-     badges keep their own rule (the signals file): a signal
-     horse that is the 厳選 pick is drawn as the badge itself
-     inside the chip, so it is not listed twice; the other
-     signal horses sit beside the chip. */
+     badges used to sit beside the chip (and inside it, for a
+     signal horse that was the 厳選 pick); since 2026-12-22
+     the list rows carry no mark displays at all — the badges
+     live on the racecard and the 期待値馬 list — and the row
+     instead carries the race's bet chip (see listBetLines). */
   function fillAimChip(chip, id) {
     Promise.all([loadRaceWithLiveOdds(id), loadSeisenPick(id)]).then(function (pair) {
       var detail = pair[0], pick = pair[1];
@@ -1586,29 +1627,20 @@
       if (!pick && settled) { chip.remove(); return null; }
       return loadSignals().then(function (signals) {
         var entries = signalEntries(signals, id);
-        var byNumber = {};
-        entries.forEach(function (e) { byNumber[Number(e.number)] = e; });
-        var inPlan = {};
-        function numNode(n) {
-          var e = byNumber[Number(n)];
-          if (!e) return document.createTextNode(String(n));
-          inPlan[Number(n)] = true;
-          return signalBadge({ number: n, role: e.role }, true);
-        }
         chip.textContent = '';
         if (!pick) {
           chip.textContent = '見送り';
           chip.className = 'aim-list-chip none';
         } else {
-          chip.appendChild(document.createTextNode('買い '));
-          chip.appendChild(numNode(Number(pick.horseNumber)));
-          chip.appendChild(document.createTextNode('番'));
+          chip.appendChild(document.createTextNode(
+            '買い ' + String(Number(pick.horseNumber)) + '番'));
           chip.className = 'aim-list-chip';
         }
-        entries.forEach(function (e) {
-          if (inPlan[Number(e.number)] || !chip.parentNode) return;
-          chip.parentNode.appendChild(signalBadge(e));
-        });
+        var lines = listBetLines(detail, pick, entries.length > 0);
+        if (lines.length && chip.parentNode) {
+          chip.parentNode.appendChild(
+            el('span', 'aim-list-chip list-bet', lines.join(' ／ ')));
+        }
         return detail;
       });
     }).then(function (detail) {
