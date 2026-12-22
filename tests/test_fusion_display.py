@@ -103,9 +103,32 @@ class FusionDisplayTest(unittest.TestCase):
         self.assertIn("fusionCheck(res[i], cm)", win5)
         self.assertIn("fusionLegView(checks[i])", win5)
         self.assertNotIn("!c || !c.complete", win5)
-        view = self._fn("fusionLegView", "fusionLegNote")
+        view = self._fn("fusionLegView", "fusionYenUnit")
         self.assertIn("claudeMissing: !claude.length", view)
         self.assertIn("fused: own", view)
+
+    def test_triple_and_win5_bets_follow_the_approved_shape(self):
+        # owner-approved sample, 2026-12-23: no probabilities;
+        # the fused candidates are the only base.  Triple:
+        # pool = every ordered pair per leg, narrowed =
+        # axis-flow, total = product across legs, cap
+        # 100 points at 50 yen.  WIN5: pool total = product
+        # of candidate counts, narrowed inside 50 points at
+        # 100 yen.  Points and amounts always shown.
+        triple = self._fn("renderTripleList", "scopeRows")
+        self.assertIn("triplePermPairs(nums)", triple)
+        self.assertIn("tripleCapNarrow(fusedNumsT.map(tripleNarrowPairs))", triple)
+        self.assertIn("fusionYenUnit(pTotal, 50)", triple)
+        self.assertIn("fusionYenUnit(nt, 50)", triple)
+        win5 = self._fn("renderWin5List", "triplePostedPlan")
+        self.assertIn("win5NarrowLegs(fusedNums)", win5)
+        self.assertIn("fusionYenUnit(total, 100)", win5)
+        self.assertIn("fusionYenUnit(nTotal, 100)", win5)
+        self.assertNotIn("上の正式買い目のとおり", self.source)
+        narrow = self._fn("tripleNarrowPairs", "tripleNarrowTotal")
+        self.assertIn("pairs.push([nums[1], nums[0]])", narrow)
+        cap = self._fn("win5NarrowLegs", "fusionLegNote")
+        self.assertIn("total() > 50", cap)
 
     def test_expected_value_display_is_gone(self):
         self.assertNotIn("signalBadge(", self.source)
