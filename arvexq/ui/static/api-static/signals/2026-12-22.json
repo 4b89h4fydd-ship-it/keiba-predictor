@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updatedAt": "2026-12-22T13:17:48+09:00",
+ "updatedAt": "2026-12-22T13:19:35+09:00",
  "races": {
   "nar-2026-12-22-名古屋-03": [
    {
@@ -80,6 +80,50 @@
     "role": "winPlace"
    }
   ],
+  "nar-2026-12-22-浦和-07": [
+   {
+    "number": 2,
+    "name": "チュラット",
+    "winOdds": 7.6,
+    "role": "winPlace"
+   },
+   {
+    "number": 5,
+    "name": "スマイルスライヴ",
+    "winOdds": 11.8,
+    "role": "winPlace"
+   },
+   {
+    "number": 11,
+    "name": "コマサ",
+    "winOdds": 2.7,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-22-浦和-12": [
+   {
+    "number": 2,
+    "name": "タフコール",
+    "winOdds": 2.4,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-22-金沢-03": [
+   {
+    "number": 5,
+    "name": "モーブプリエール",
+    "winOdds": 8.7,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-22-金沢-07": [
+   {
+    "number": 4,
+    "name": "ヴィオラダンサー",
+    "winOdds": 15.2,
+    "role": "win"
+   }
+  ],
   "nar-2026-12-22-浦和-05": [
    {
     "number": 2,
@@ -117,26 +161,6 @@
     "number": 5,
     "name": "ポッドシャンク",
     "winOdds": 7.5,
-    "role": "winPlace"
-   }
-  ],
-  "nar-2026-12-22-浦和-07": [
-   {
-    "number": 2,
-    "name": "チュラット",
-    "winOdds": 7.6,
-    "role": "winPlace"
-   },
-   {
-    "number": 5,
-    "name": "スマイルスライヴ",
-    "winOdds": 11.8,
-    "role": "winPlace"
-   },
-   {
-    "number": 11,
-    "name": "コマサ",
-    "winOdds": 2.7,
     "role": "winPlace"
    }
   ],
@@ -192,30 +216,6 @@
     "name": "ワイルドウルル",
     "winOdds": 4.8,
     "role": "winPlace"
-   }
-  ],
-  "nar-2026-12-22-浦和-12": [
-   {
-    "number": 2,
-    "name": "タフコール",
-    "winOdds": 2.4,
-    "role": "win"
-   }
-  ],
-  "nar-2026-12-22-金沢-03": [
-   {
-    "number": 5,
-    "name": "モーブプリエール",
-    "winOdds": 8.7,
-    "role": "win"
-   }
-  ],
-  "nar-2026-12-22-金沢-07": [
-   {
-    "number": 4,
-    "name": "ヴィオラダンサー",
-    "winOdds": 15.2,
-    "role": "win"
    }
   ]
  }
