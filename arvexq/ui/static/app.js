@@ -1576,10 +1576,13 @@
      own (see renderRace), same words and same gates, so the
      list and the card can never disagree: the 厳選 pick's plan
      on signal races, the ◎'s 複勝 on every race, and the
-     published plan's ワイド on signal races.  A settled race
-     shows nothing, exactly like the banner. */
+     published plan's ワイド on signal races.  The lines stay
+     up after the race settles, on the list and on the card
+     alike (fix, 2026-12-22 night: the first cut copied the
+     banner's old settled suppression into this helper, so
+     once the day's races settled every chip and the banner
+     vanished and the owner found the lists bare). */
   function listBetLines(detail, pick, hasSignals) {
-    if (detail.result && detail.result.status === '確定') return [];
     var lines = (hasSignals && pick) ? seisenPlanText(pick) : [];
     var hp = honmeiPlace(detail);
     if (hp && !(hasSignals && pick && seisenHasPlace(pick)))
@@ -1624,21 +1627,29 @@
     Promise.all([loadRaceWithLiveOdds(id), loadSeisenPick(id)]).then(function (pair) {
       var detail = pair[0], pick = pair[1];
       var settled = detail.result && detail.result.status === '確定';
-      if (!pick && settled) { chip.remove(); return null; }
+      /* A settled race with no pick loses its 買い / 見送り
+         chip, but the row keeps its bet chip (2026-12-22 night
+         fix): the parent is captured before the chip goes, so
+         the bet lines still land on the row. */
+      var rowSub = chip.parentNode;
+      var aimGone = !pick && settled;
+      if (aimGone) chip.remove();
       return loadSignals().then(function (signals) {
         var entries = signalEntries(signals, id);
-        chip.textContent = '';
-        if (!pick) {
-          chip.textContent = '見送り';
-          chip.className = 'aim-list-chip none';
-        } else {
-          chip.appendChild(document.createTextNode(
-            '買い ' + String(Number(pick.horseNumber)) + '番'));
-          chip.className = 'aim-list-chip';
+        if (!aimGone) {
+          chip.textContent = '';
+          if (!pick) {
+            chip.textContent = '見送り';
+            chip.className = 'aim-list-chip none';
+          } else {
+            chip.appendChild(document.createTextNode(
+              '買い ' + String(Number(pick.horseNumber)) + '番'));
+            chip.className = 'aim-list-chip';
+          }
         }
         var lines = listBetLines(detail, pick, entries.length > 0);
-        if (lines.length && chip.parentNode) {
-          chip.parentNode.appendChild(
+        if (lines.length && rowSub) {
+          rowSub.appendChild(
             el('span', 'aim-list-chip list-bet', lines.join(' ／ ')));
         }
         return detail;
@@ -2633,25 +2644,21 @@
            day's 厳選 pick for this race (see fillAimChip); the
            same day the owner added the ◎'s 複勝 on every race
            ("複勝をだして" — "全てのレース"), so a race with no
-           pick shows the place bet instead of 見送り.  Not
-           shown once the race is settled. */
-        if (!(detail.result && detail.result.status === '確定')) {
+           pick shows the place bet instead of 見送り.  The
+           banner stays up after the race settles (fix,
+           2026-12-22 night: it used to vanish on settlement,
+           which also hid it on every evening check; the list
+           chips read the same helper, so the two can never
+           disagree). */
+        {
           /* 買い目 gate (owner, 2026-12-20): the 厳選 pick's lines
              are put forward only on races with an 期待値馬; the
              ◎'s 複勝 line stays on every race, so the pick's own
-             複勝 suppresses it only when the pick is shown. */
-          var lines = (hasSignals && detail.seisenPick) ? seisenPlanText(detail.seisenPick) : [];
-          var hp = honmeiPlace(detail);
-          if (hp && !(hasSignals && detail.seisenPick && seisenHasPlace(detail.seisenPick)))
-            lines = lines.concat(['複勝 ' + hp.number + '番']);
-          /* ワイド (2026-12-22): the banner carried the place
-             bet alone; the published plan's wide bet joins it
-             on the races the bets are put forward on (the
-             期待値馬 gate, same as the bets page). */
-          if (hasSignals) {
-            var wideLine = wideBetLine(detail);
-            if (wideLine) lines = lines.concat([wideLine]);
-          }
+             複勝 suppresses it only when the pick is shown.
+             ワイド (2026-12-22) joins on the signal races, from
+             the published plan.  All of it is listBetLines, the
+             same lines the race lists carry. */
+          var lines = listBetLines(detail, detail.seisenPick, hasSignals);
           var betBox = el('div', 'aim-bets' + (lines.length ? '' : ' none'));
           betBox.appendChild(el('span', 'aim-bets-label', '買い目'));
           betBox.appendChild(el('span', 'aim-bets-body', lines.length
