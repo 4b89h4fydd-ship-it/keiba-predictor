@@ -13,7 +13,7 @@
    "地方の21/48レースで朝の材料のオッズが無く、アプリの出馬表のオッズを使用"
   ],
   "warnings": [
-   "地方の21レースでネット競馬の出走表が無い（騎手・調教師を不明として扱う）"
+   "地方の19レースでネット競馬の出走表が無い（騎手・調教師を不明として扱う）"
   ]
  },
  "races": {
@@ -115,7 +115,7 @@
      "popularity": 1,
      "morningOdds": 2.2,
      "ownRank": 2,
-     "jockey": "小笠羚",
+     "jockey": "小笠原羚",
      "danger": false
     },
     {
@@ -124,7 +124,7 @@
      "popularity": 2,
      "morningOdds": 3.4,
      "ownRank": 1,
-     "jockey": "加藤聡",
+     "jockey": "加藤聡一",
      "danger": false
     }
    ]
@@ -143,7 +143,7 @@
      "popularity": 1,
      "morningOdds": 2.5,
      "ownRank": 1,
-     "jockey": "塚本征",
+     "jockey": "塚本征吾",
      "danger": false
     },
     {
@@ -151,9 +151,29 @@
      "name": "ルージュシャラポワ",
      "popularity": 2,
      "morningOdds": 6.2,
-     "ownRank": 3,
-     "jockey": "丸野勝",
-     "danger": false
+     "ownRank": 7,
+     "jockey": "丸野勝虎",
+     "danger": true,
+     "reasons": [
+      {
+       "key": "behind_avg3",
+       "text": "近3走の勝ち馬との差がメンバー11頭中11番目",
+       "rank": 11,
+       "of": 11
+      },
+      {
+       "key": "fin_avg3",
+       "text": "近3走の着順がメンバー11頭中11番目",
+       "rank": 11,
+       "of": 11
+      },
+      {
+       "key": "resid_avg3",
+       "text": "位置取り・展開を差し引いた近走の内容がメンバー11頭中11番目",
+       "rank": 11,
+       "of": 11
+      }
+     ]
     }
    ]
   },

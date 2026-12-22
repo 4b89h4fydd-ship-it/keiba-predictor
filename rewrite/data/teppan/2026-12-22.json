@@ -1,11 +1,11 @@
 {
  "date": "2026-12-22",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-22T12:49:10+09:00",
+ "generatedAt": "2026-12-22T12:56:27+09:00",
  "trainedRaces": 23606,
- "marketCoef": 1.049,
+ "marketCoef": 1.0491,
  "threshold": 0.2196,
- "racesChecked": 27,
+ "racesChecked": 29,
  "minOdds": 1.0,
  "record": {
   "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
@@ -24,7 +24,7 @@
    "horseNumber": 5,
    "name": "フェンリル",
    "morningOdds": 2.3,
-   "score": 0.2526,
+   "score": 0.2518,
    "reasons": [
     "近走のスピードが上位",
     "前に行ける（先行力がある）",
@@ -40,7 +40,7 @@
    "horseNumber": 4,
    "name": "ミーサーク",
    "morningOdds": 2.4,
-   "score": 0.2228,
+   "score": 0.223,
    "reasons": [
     "この距離での時計が上位",
     "近走のスピードが上位",
@@ -56,7 +56,7 @@
    "horseNumber": 11,
    "name": "イチイチヨンノユメ",
    "morningOdds": 2.3,
-   "score": 0.3086,
+   "score": 0.3085,
    "reasons": [
     "前に行ける（先行力がある）",
     "近走のスピードが上位",
