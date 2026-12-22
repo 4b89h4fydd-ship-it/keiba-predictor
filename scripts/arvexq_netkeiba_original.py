@@ -163,6 +163,7 @@ MATERIALS = DATA / "nk_materials"
 PACKS = ROOT / "arvexq" / "ui" / "static" / "api-static"
 OUT_DIR = DATA / "original_researched"
 MODEL_DIR = DATA / "original_model"
+FOUNDATION_DIR = DATA / "original_foundation"
 METHOD = "arvexq-original-model-v1"  # neutral name in public files (2026-12-09)
 MARKS = ("◎", "○", "▲", "△", "☆", "注")
 #: Marks are dealt from the top of the going-adjusted top-3
@@ -1248,6 +1249,93 @@ def fit_rank(before: str, labels: dict):
 RANK: dict | None = None
 
 
+# --------------------------------------------------- adopted form
+#: 採用形 (owner 2026-12-22): the own-data form measured in the
+#: speed-index research chain (rank-sum of best52 / recent52 /
+#: rate34 / [lastGood37] / nkBest / [prodTop3] over the cand37
+#: candidate set; v52) deals the NAR marks instead of the
+#: going-adjusted top-3 order — but only when the run opts in
+#: (ARVEXQ_ORIGINAL_ADOPTED_MARKS=1) and a foundation file for
+#: the date exists (scripts/arvexq_original_foundation.py
+#: precomputes the member values from the official history,
+#: which this lane does not read).  prodTop3 is the two-stage
+#: member: it is taken live from this block's own first-stage
+#: top-3 probabilities, exactly as v48 measured it against the
+#: saved production output.  linkProb is not part of the wiring
+#: (owner: not this time).  JRA races are never touched.
+ADOPTED: dict = {}
+
+
+def adopted_marks_enabled() -> bool:
+    return os.environ.get("ARVEXQ_ORIGINAL_ADOPTED_MARKS") == "1"
+
+
+def load_adopted_foundation(date: str) -> dict:
+    """{race id: foundation entry} for the date, or {} when the
+    switch is off or no foundation was precomputed."""
+    if not adopted_marks_enabled():
+        return {}
+    d = _load_json(FOUNDATION_DIR / f"{date}.json")
+    if isinstance(d, dict) and isinstance(d.get("races"), dict):
+        return d["races"]
+    return {}
+
+
+def _ranks_desc(vals: dict) -> dict:
+    """{num: value} -> {num: rank (1 = best, ties averaged)} —
+    the measurement chain's v12_lib.ranks_desc, verbatim."""
+    order = sorted(vals.items(), key=lambda kv: -kv[1])
+    out = {}
+    i = 0
+    while i < len(order):
+        j = i
+        while j + 1 < len(order) and order[j + 1][1] == order[i][1]:
+            j += 1
+        avg = (i + 1 + j + 1) / 2.0
+        for k in range(i, j + 1):
+            out[order[k][0]] = avg
+        i = j + 1
+    return out
+
+
+def _adopted_order(entry: dict, field: list[int],
+                   top3_by: dict) -> tuple | None:
+    """The adopted form's order for one race: (ordered candidate
+    numbers, member keys used), or None when the foundation
+    entry cannot be dealt on today's field (a candidate is not
+    running, or a member value is missing) — the caller then
+    keeps the standard dealing."""
+    cand = entry.get("candidates") or []
+    nums = [int(c["num"]) for c in cand
+            if isinstance(c, dict) and c.get("num")]
+    if len(nums) < 2 or not set(nums) <= set(field):
+        return None
+    keys = ["best52", "recent52", "rate34"]
+    if entry.get("useLastGood"):
+        keys.append("lastGood37")
+    keys.append("nkBest")
+    vals = {}
+    for c in cand:
+        n = int(c["num"])
+        row = {}
+        for k in keys:
+            v = c.get(k)
+            if v is None:
+                return None
+            row[k] = float(v)
+        vals[n] = row
+    if entry.get("hasProdTop3") and all(n in top3_by for n in nums):
+        keys.append("prodTop3")
+        for n in nums:
+            vals[n]["prodTop3"] = float(top3_by[n])
+    rs = {n: 0.0 for n in nums}
+    for k in keys:
+        rk = _ranks_desc({n: vals[n][k] for n in nums})
+        for n in nums:
+            rs[n] += rk[n]
+    return sorted(nums, key=lambda n: (rs[n], n)), keys
+
+
 #: 材料チェック (owner 2026-12-12 "今からなおせ", after 中央 lost money on
 #: days whose materials were missing: 12/5-12/6 had no 騎手 data, 12/12
 #: lost every 競馬ブック table). A race is withheld - no marks, no
@@ -1940,6 +2028,25 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
            else top3_by[n] for n in field}
     mark_order = sorted(field,
                         key=lambda n: (-adj[n], -top3_by[n], n))
+    # 採用形 (owner 2026-12-22): on an opted-in run with a
+    # foundation entry for this NAR race, the dealing order is
+    # the adopted form's rank-sum order (candidates first, the
+    # rest of the field behind them in the standard order).
+    # The probabilities, grades and reasons stay the model's;
+    # only the marks move.  Any gap in the foundation falls
+    # back to the standard dealing above, never to a guess.
+    adopted_info = None
+    if rid.startswith("nar-") and ADOPTED:
+        entry = ADOPTED.get(rid)
+        if entry is not None:
+            dealt = _adopted_order(entry, field, top3_by)
+            if dealt is not None:
+                a_order, a_keys = dealt
+                rest = [n for n in mark_order if n not in set(a_order)]
+                mark_order = list(a_order) + rest
+                adopted_info = {"form": "adopted-v52",
+                                "members": a_keys,
+                                "order": list(a_order)}
     marks_assigned, chu_entry = deal_marks(mark_order, signal_entries)
     chu_number = next((n for n, m in marks_assigned.items()
                        if m == "注"), None)
@@ -1998,7 +2105,7 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
                     and _num(cell.get("pct")) is not None) \
                     and (raws.get(n) or {}).get(feat) is not None:
                 hist_fill[key] += 1
-    return {
+    block = {
         "version": "original-v2",
         "rankModel": bool(RANK),
         "label": "オリジナル",
@@ -2048,6 +2155,16 @@ def build_block(rid: str, detail: dict, mat_race: dict, fitted, agg, details,
             and not h.get("scratched")}),
         "researchedAt": datetime.now(JST).isoformat(timespec="seconds"),
     }
+    if adopted_info is not None:
+        block["marksForm"] = "adopted-v52"
+        block["adoptedForm"] = adopted_info
+        block["markRule"] = (
+            "印は採用形（自前指数の順位和：best/recent/rate"
+            "＋nkBest＋本番3着内率）の順に上位から◎○▲△☆を"
+            "1頭ずつ。注は期待値馬（信号）の馬に付ける"
+            "（複数いれば順位が上の馬。いないレースには"
+            "付けない）。最大6頭")
+    return block
 
 
 def build_day(date: str) -> dict:
@@ -2058,6 +2175,10 @@ def build_day(date: str) -> dict:
     global RANK
     RANK = fit_rank(date, labels)
     print("NK_RANK", date, "races", RANK["races"] if RANK else 0, "T", round(RANK["T"], 2) if RANK else None)
+    global ADOPTED
+    ADOPTED = load_adopted_foundation(date)
+    if adopted_marks_enabled():
+        print("NK_ADOPTED", date, "foundation races", len(ADOPTED))
     day = _load_json(PACKS / "day" / f"{date}.json")
     if not isinstance(day, dict):
         raise SystemExit(f"no day pack for {date}")
