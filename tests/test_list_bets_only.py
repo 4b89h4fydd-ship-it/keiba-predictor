@@ -53,7 +53,26 @@ class ListBetsOnlyTest(unittest.TestCase):
         self.assertIn("seisenPlanText(pick)", body)
         self.assertIn("honmeiPlace(detail)", body)
         self.assertIn("wideBetLine(detail)", body)
-        self.assertIn("detail.result.status === '確定'", body)
+        # 2026-12-22 night fix: the lines stay up after the
+        # race settles.  The first cut's settled suppression
+        # emptied every list once the day settled (the owner
+        # found the lists bare on the published app), so the
+        # helper must not gate on the result at all.
+        self.assertNotIn("detail.result", body)
+
+    def test_banner_uses_the_same_lines_and_stays_after_settling(self):
+        self.assertIn(
+            "listBetLines(detail, detail.seisenPick, hasSignals)",
+            self.source)
+        banner = self.source[
+            self.source.index("var betBox = el('div', 'aim-bets'") - 2000:
+            self.source.index("var betBox = el('div', 'aim-bets'")]
+        self.assertNotIn("detail.result.status === '確定'", banner)
+
+    def test_settled_row_without_pick_keeps_its_bet_chip(self):
+        body = self._fn("fillAimChip", "renderRaceList")
+        self.assertIn("var rowSub = chip.parentNode", body)
+        self.assertIn("rowSub.appendChild(", body)
 
     def test_venue_row_appends_the_bet_chip(self):
         body = self._fn("fillAimChip", "renderRaceList")
