@@ -15,81 +15,88 @@
      "number": 11,
      "name": "クレールジャック",
      "winProbability": 0.2659,
-     "winOdds": 12.6,
-     "marketProbability": 0.062363
+     "winOdds": 13.2,
+     "marketProbability": 0.059883
     },
     {
      "number": 12,
      "name": "アイリーズ",
      "winProbability": 0.2492,
      "winOdds": 2.2,
-     "marketProbability": 0.35717
+     "marketProbability": 0.359297
     },
     {
      "number": 1,
      "name": "デアシュトゥルム",
      "winProbability": 0.1286,
-     "winOdds": 4.8,
-     "marketProbability": 0.163703
+     "winOdds": 5.2,
+     "marketProbability": 0.15201
     },
     {
      "number": 3,
      "name": "ティーズセラフ",
      "winProbability": 0.076,
-     "winOdds": 107.2,
-     "marketProbability": 0.00733
+     "winOdds": 118.8,
+     "marketProbability": 0.006654
     },
     {
      "number": 2,
      "name": "ケンキートス",
      "winProbability": 0.0739,
-     "winOdds": 8.2,
-     "marketProbability": 0.095826
+     "winOdds": 8.8,
+     "marketProbability": 0.089824
     },
     {
      "number": 7,
      "name": "ジュンゴールド",
      "winProbability": 0.0638,
-     "winOdds": 30.6,
-     "marketProbability": 0.025679
+     "winOdds": 26.4,
+     "marketProbability": 0.029941
     },
     {
      "number": 6,
      "name": "エリンアキレウス",
      "winProbability": 0.0424,
-     "winOdds": 30.6,
-     "marketProbability": 0.025679
+     "winOdds": 33.9,
+     "marketProbability": 0.023317
     },
     {
      "number": 5,
      "name": "マロンシャンテリー",
      "winProbability": 0.032,
-     "winOdds": 107.2,
-     "marketProbability": 0.00733
+     "winOdds": 79.2,
+     "marketProbability": 0.00998
     },
     {
      "number": 4,
      "name": "リュードマン",
      "winProbability": 0.0249,
-     "winOdds": 107.2,
-     "marketProbability": 0.00733
+     "winOdds": 59.4,
+     "marketProbability": 0.013307
     },
     {
      "number": 8,
      "name": "バウンスライト",
      "winProbability": 0.021,
-     "winOdds": 3.6,
-     "marketProbability": 0.218271
+     "winOdds": 3.5,
+     "marketProbability": 0.225844
     },
     {
      "number": 10,
      "name": "ヨルノテイオー",
      "winProbability": 0.0113,
-     "winOdds": 26.8,
-     "marketProbability": 0.02932
+     "winOdds": 29.7,
+     "marketProbability": 0.026615
+    },
+    {
+     "number": 9,
+     "name": "リヴェルベロ",
+     "winProbability": 0.011,
+     "winOdds": 237.6,
+     "marketProbability": 0.003327
     }
    ],
-   "oddsUpdatedAt": "10:40:43",
+   "oddsUpdatedAt": "10:56:10",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -97,40 +104,40 @@
      "firstName": "アイリーズ",
      "secondNumber": 8,
      "secondName": "バウンスライト",
-     "prob": 0.09935,
-     "reason": "本線。12番アイリーズが勝ち、8番バウンスライトが2着に来る組み合わせ（1着→2着の推定7.1%・オッズ換算）。"
+     "prob": 0.101331,
+     "reason": "本線。12番アイリーズが勝ち、8番バウンスライトが2着に来る組み合わせ（1着→2着の推定7.0%・オッズ換算）。"
     },
     {
      "firstNumber": 12,
      "firstName": "アイリーズ",
      "secondNumber": 2,
      "secondName": "ケンキートス",
-     "prob": 0.053584,
-     "reason": "押さえ。12番アイリーズが勝ち、2番ケンキートスが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 12,
-     "firstName": "アイリーズ",
-     "secondNumber": 1,
-     "secondName": "デアシュトゥルム",
-     "prob": 0.080069,
-     "reason": "押さえ。12番アイリーズが勝ち、1番デアシュトゥルムが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+     "prob": 0.050749,
+     "reason": "押さえ。12番アイリーズが勝ち、2番ケンキートスが2着に来る組み合わせ（1着→2着の推定6.6%・オッズ換算）。"
     },
     {
      "firstNumber": 8,
      "firstName": "バウンスライト",
      "secondNumber": 12,
      "secondName": "アイリーズ",
-     "prob": 0.078131,
-     "reason": "押さえ。8番バウンスライトが勝ち、12番アイリーズが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+     "prob": 0.08074,
+     "reason": "押さえ。8番バウンスライトが勝ち、12番アイリーズが2着に来る組み合わせ（1着→2着の推定5.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 12,
+     "firstName": "アイリーズ",
+     "secondNumber": 1,
+     "secondName": "デアシュトゥルム",
+     "prob": 0.075299,
+     "reason": "押さえ。12番アイリーズが勝ち、1番デアシュトゥルムが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
     },
     {
      "firstNumber": 2,
      "firstName": "ケンキートス",
      "secondNumber": 12,
      "secondName": "アイリーズ",
-     "prob": 0.030792,
-     "reason": "押さえ。2番ケンキートスが勝ち、12番アイリーズが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+     "prob": 0.02852,
+     "reason": "押さえ。2番ケンキートスが勝ち、12番アイリーズが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
     }
    ]
   },
@@ -145,107 +152,115 @@
      "number": 11,
      "name": "イチイチヨンノユメ",
      "winProbability": 0.3975,
-     "winOdds": 6.5,
-     "marketProbability": 0.116052
+     "winOdds": 2.4,
+     "marketProbability": 0.330245
     },
     {
      "number": 9,
      "name": "ワイルドウルル",
      "winProbability": 0.1559,
-     "winOdds": 182.4,
-     "marketProbability": 0.004136
+     "winOdds": 4.1,
+     "marketProbability": 0.193314
     },
     {
      "number": 1,
      "name": "セブンソード",
      "winProbability": 0.1371,
-     "winOdds": 72.9,
-     "marketProbability": 0.010348
+     "winOdds": 62.8,
+     "marketProbability": 0.012621
     },
     {
      "number": 10,
      "name": "ストリームアタック",
      "winProbability": 0.1019,
-     "winOdds": 6.2,
-     "marketProbability": 0.121667
+     "winOdds": 10.0,
+     "marketProbability": 0.079259
     },
     {
      "number": 7,
      "name": "ケンラパイド",
      "winProbability": 0.0903,
-     "winOdds": 1.1,
-     "marketProbability": 0.68576
+     "winOdds": 2.3,
+     "marketProbability": 0.344603
     },
     {
      "number": 3,
      "name": "シンキングマハロ",
      "winProbability": 0.0585,
-     "winOdds": 60.8,
-     "marketProbability": 0.012407
+     "winOdds": 107.7,
+     "marketProbability": 0.007359
     },
     {
      "number": 4,
      "name": "レコルトマン",
      "winProbability": 0.0361,
-     "winOdds": 52.1,
-     "marketProbability": 0.014479
+     "winOdds": 68.5,
+     "marketProbability": 0.011571
     },
     {
      "number": 2,
      "name": "テンマデノボレ",
      "winProbability": 0.0137,
-     "winOdds": 182.4,
-     "marketProbability": 0.004136
+     "winOdds": 150.8,
+     "marketProbability": 0.005256
     },
     {
      "number": 6,
      "name": "リシアンドラコ",
      "winProbability": 0.0039,
-     "winOdds": 30.4,
-     "marketProbability": 0.024814
+     "winOdds": 62.8,
+     "marketProbability": 0.012621
     },
     {
      "number": 8,
      "name": "ユウユウオチョコ",
      "winProbability": 0.0023,
-     "winOdds": 121.6,
-     "marketProbability": 0.006203
+     "winOdds": 251.4,
+     "marketProbability": 0.003153
     }
    ],
-   "oddsUpdatedAt": "10:40:43",
+   "oddsUpdatedAt": "10:56:10",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
-    {
-     "firstNumber": 7,
-     "firstName": "ケンラパイド",
-     "secondNumber": 11,
-     "secondName": "イチイチヨンノユメ",
-     "prob": 0.215256,
-     "reason": "本線。7番ケンラパイドが勝ち、11番イチイチヨンノユメが2着に来る組み合わせ（1着→2着の推定12.5%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 7,
-     "firstName": "ケンラパイド",
-     "secondNumber": 10,
-     "secondName": "ストリームアタック",
-     "prob": 0.223021,
-     "reason": "押さえ。7番ケンラパイドが勝ち、10番ストリームアタックが2着に来る組み合わせ（1着→2着の推定11.3%・オッズ換算）。"
-    },
     {
      "firstNumber": 11,
      "firstName": "イチイチヨンノユメ",
      "secondNumber": 7,
      "secondName": "ケンラパイド",
-     "prob": 0.073603,
-     "reason": "押さえ。11番イチイチヨンノユメが勝ち、7番ケンラパイドが2着に来る組み合わせ（1着→2着の推定10.1%・オッズ換算）。"
+     "prob": 0.140228,
+     "reason": "本線。11番イチイチヨンノユメが勝ち、7番ケンラパイドが2着に来る組み合わせ（1着→2着の推定10.0%・オッズ換算）。"
     },
     {
-     "firstNumber": 10,
-     "firstName": "ストリームアタック",
-     "secondNumber": 7,
-     "secondName": "ケンラパイド",
-     "prob": 0.077633,
-     "reason": "押さえ。10番ストリームアタックが勝ち、7番ケンラパイドが2着に来る組み合わせ（1着→2着の推定8.6%・オッズ換算）。"
+     "firstNumber": 11,
+     "firstName": "イチイチヨンノユメ",
+     "secondNumber": 9,
+     "secondName": "ワイルドウルル",
+     "prob": 0.090896,
+     "reason": "押さえ。11番イチイチヨンノユメが勝ち、9番ワイルドウルルが2着に来る組み合わせ（1着→2着の推定9.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 7,
+     "firstName": "ケンラパイド",
+     "secondNumber": 11,
+     "secondName": "イチイチヨンノユメ",
+     "prob": 0.143645,
+     "reason": "押さえ。7番ケンラパイドが勝ち、11番イチイチヨンノユメが2着に来る組み合わせ（1着→2着の推定8.0%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 9,
+     "firstName": "ワイルドウルル",
+     "secondNumber": 11,
+     "secondName": "イチイチヨンノユメ",
+     "prob": 0.069985,
+     "reason": "押さえ。9番ワイルドウルルが勝ち、11番イチイチヨンノユメが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 11,
+     "firstName": "イチイチヨンノユメ",
+     "secondNumber": 10,
+     "secondName": "ストリームアタック",
+     "prob": 0.046573,
+     "reason": "押さえ。11番イチイチヨンノユメが勝ち、10番ストリームアタックが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
     }
    ]
   },
@@ -260,108 +275,114 @@
      "number": 6,
      "name": "ヴルールドロワ",
      "winProbability": 0.3338,
-     "winOdds": 3.6,
-     "marketProbability": 0.219668
+     "winOdds": 7.7,
+     "marketProbability": 0.101422
     },
     {
      "number": 1,
      "name": "ウォークアップ",
      "winProbability": 0.2762,
-     "winOdds": 6.0,
-     "marketProbability": 0.131801
+     "winOdds": 8.6,
+     "marketProbability": 0.090808
     },
     {
      "number": 7,
      "name": "ジャスパージェット",
      "winProbability": 0.1214,
-     "winOdds": 2.9,
-     "marketProbability": 0.272691
+     "winOdds": 5.8,
+     "marketProbability": 0.134647
     },
     {
      "number": 2,
      "name": "タフコール",
      "winProbability": 0.1014,
-     "winOdds": 8.2,
-     "marketProbability": 0.09644
+     "winOdds": 1.6,
+     "marketProbability": 0.488094
     },
     {
      "number": 8,
      "name": "サヨノゴーステッド",
      "winProbability": 0.089,
-     "winOdds": 6.0,
-     "marketProbability": 0.131801
+     "winOdds": 14.4,
+     "marketProbability": 0.054233
+    },
+    {
+     "number": 5,
+     "name": "エスケントバゴ",
+     "winProbability": 0.0344,
+     "winOdds": 108.0,
+     "marketProbability": 0.007231
     },
     {
      "number": 10,
      "name": "クレシューズ",
      "winProbability": 0.02,
-     "winOdds": 9.1,
-     "marketProbability": 0.086902
+     "winOdds": 10.2,
+     "marketProbability": 0.076564
     },
     {
      "number": 11,
      "name": "サンヨウスフィーダ",
      "winProbability": 0.0146,
-     "winOdds": 30.4,
-     "marketProbability": 0.026013
+     "winOdds": 72.0,
+     "marketProbability": 0.010847
     },
     {
      "number": 4,
      "name": "モルジブフレイバー",
      "winProbability": 0.006,
-     "winOdds": 91.2,
-     "marketProbability": 0.008671
+     "winOdds": 54.0,
+     "marketProbability": 0.014462
+    },
+    {
+     "number": 3,
+     "name": "エーヴベリー",
+     "winProbability": 0.0016,
+     "winOdds": 216.0,
+     "marketProbability": 0.003616
     },
     {
      "number": 9,
      "name": "ロイヤルザップ",
      "winProbability": 0.0016,
-     "winOdds": 30.4,
-     "marketProbability": 0.026013
+     "winOdds": 43.2,
+     "marketProbability": 0.018078
     }
    ],
-   "oddsUpdatedAt": "10:40:43",
+   "oddsUpdatedAt": "10:56:10",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
-     "firstNumber": 6,
-     "firstName": "ヴルールドロワ",
+     "firstNumber": 2,
+     "firstName": "タフコール",
+     "secondNumber": 6,
+     "secondName": "ヴルールドロワ",
+     "prob": 0.08865,
+     "reason": "本線。2番タフコールが勝ち、6番ヴルールドロワが2着に来る組み合わせ（1着→2着の推定9.0%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "タフコール",
      "secondNumber": 1,
      "secondName": "ウォークアップ",
-     "prob": 0.036795,
-     "reason": "本線。6番ヴルールドロワが勝ち、1番ウォークアップが2着に来る組み合わせ（1着→2着の推定5.8%・オッズ換算）。"
+     "prob": 0.081597,
+     "reason": "押さえ。2番タフコールが勝ち、1番ウォークアップが2着に来る組み合わせ（1着→2着の推定7.1%・オッズ換算）。"
     },
     {
      "firstNumber": 6,
      "firstName": "ヴルールドロワ",
      "secondNumber": 2,
      "secondName": "タフコール",
-     "prob": 0.02911,
-     "reason": "押さえ。6番ヴルールドロワが勝ち、2番タフコールが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
+     "prob": 0.042494,
+     "reason": "押さえ。6番ヴルールドロワが勝ち、2番タフコールが2着に来る組み合わせ（1着→2着の推定6.6%・オッズ換算）。"
     },
     {
-     "firstNumber": 6,
-     "firstName": "ヴルールドロワ",
+     "firstNumber": 2,
+     "firstName": "タフコール",
      "secondNumber": 7,
      "secondName": "ジャスパージェット",
-     "prob": 0.063475,
-     "reason": "押さえ。6番ヴルールドロワが勝ち、7番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 6,
-     "firstName": "ヴルールドロワ",
-     "secondNumber": 8,
-     "secondName": "サヨノゴーステッド",
-     "prob": 0.036795,
-     "reason": "押さえ。6番ヴルールドロワが勝ち、8番サヨノゴーステッドが2着に来る組み合わせ（1着→2着の推定5.4%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 1,
-     "firstName": "ウォークアップ",
-     "secondNumber": 6,
-     "secondName": "ヴルールドロワ",
-     "prob": 0.030035,
-     "reason": "押さえ。1番ウォークアップが勝ち、6番ヴルールドロワが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
+     "prob": 0.109642,
+     "reason": "押さえ。2番タフコールが勝ち、7番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定5.9%・オッズ換算）。"
     }
    ]
   }
@@ -371,7 +392,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.034854,
+   "hitProbability": 0.035175,
    "legs": [
     {
      "raceId": "nar-2026-12-22-浦和-10",
@@ -381,129 +402,129 @@
        "firstName": "アイリーズ",
        "secondNumber": 8,
        "secondName": "バウンスライト",
-       "prob": 0.071049,
-       "reason": "本線。12番アイリーズが勝ち、8番バウンスライトが2着に来る組み合わせ（1着→2着の推定7.1%・オッズ換算）。"
+       "prob": 0.070105,
+       "reason": "本線。12番アイリーズが勝ち、8番バウンスライトが2着に来る組み合わせ（1着→2着の推定7.0%・オッズ換算）。"
       },
       {
        "firstNumber": 12,
        "firstName": "アイリーズ",
        "secondNumber": 2,
        "secondName": "ケンキートス",
-       "prob": 0.068892,
-       "reason": "押さえ。12番アイリーズが勝ち、2番ケンキートスが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 12,
-       "firstName": "アイリーズ",
-       "secondNumber": 1,
-       "secondName": "デアシュトゥルム",
-       "prob": 0.055258,
-       "reason": "押さえ。12番アイリーズが勝ち、1番デアシュトゥルムが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+       "prob": 0.065505,
+       "reason": "押さえ。12番アイリーズが勝ち、2番ケンキートスが2着に来る組み合わせ（1着→2着の推定6.6%・オッズ換算）。"
       },
       {
        "firstNumber": 8,
        "firstName": "バウンスライト",
        "secondNumber": 12,
        "secondName": "アイリーズ",
-       "prob": 0.054775,
-       "reason": "押さえ。8番バウンスライトが勝ち、12番アイリーズが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+       "prob": 0.05447,
+       "reason": "押さえ。8番バウンスライトが勝ち、12番アイリーズが2着に来る組み合わせ（1着→2着の推定5.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "アイリーズ",
+       "secondNumber": 1,
+       "secondName": "デアシュトゥルム",
+       "prob": 0.052355,
+       "reason": "押さえ。12番アイリーズが勝ち、1番デアシュトゥルムが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
       },
       {
        "firstNumber": 2,
        "firstName": "ケンキートス",
        "secondNumber": 12,
        "secondName": "アイリーズ",
-       "prob": 0.052254,
-       "reason": "押さえ。2番ケンキートスが勝ち、12番アイリーズが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+       "prob": 0.049121,
+       "reason": "押さえ。2番ケンキートスが勝ち、12番アイリーズが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "10:40:43",
+     "oddsUpdatedAt": "10:56:10",
      "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-22-浦和-11",
      "pairs": [
       {
-       "firstNumber": 7,
-       "firstName": "ケンラパイド",
-       "secondNumber": 11,
-       "secondName": "イチイチヨンノユメ",
-       "prob": 0.125438,
-       "reason": "本線。7番ケンラパイドが勝ち、11番イチイチヨンノユメが2着に来る組み合わせ（1着→2着の推定12.5%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ケンラパイド",
-       "secondNumber": 10,
-       "secondName": "ストリームアタック",
-       "prob": 0.113346,
-       "reason": "押さえ。7番ケンラパイドが勝ち、10番ストリームアタックが2着に来る組み合わせ（1着→2着の推定11.3%・オッズ換算）。"
-      },
-      {
        "firstNumber": 11,
        "firstName": "イチイチヨンノユメ",
        "secondNumber": 7,
        "secondName": "ケンラパイド",
-       "prob": 0.100983,
-       "reason": "押さえ。11番イチイチヨンノユメが勝ち、7番ケンラパイドが2着に来る組み合わせ（1着→2着の推定10.1%・オッズ換算）。"
+       "prob": 0.100153,
+       "reason": "本線。11番イチイチヨンノユメが勝ち、7番ケンラパイドが2着に来る組み合わせ（1着→2着の推定10.0%・オッズ換算）。"
       },
       {
-       "firstNumber": 10,
-       "firstName": "ストリームアタック",
-       "secondNumber": 7,
-       "secondName": "ケンラパイド",
-       "prob": 0.085768,
-       "reason": "押さえ。10番ストリームアタックが勝ち、7番ケンラパイドが2着に来る組み合わせ（1着→2着の推定8.6%・オッズ換算）。"
+       "firstNumber": 11,
+       "firstName": "イチイチヨンノユメ",
+       "secondNumber": 9,
+       "secondName": "ワイルドウルル",
+       "prob": 0.095458,
+       "reason": "押さえ。11番イチイチヨンノユメが勝ち、9番ワイルドウルルが2着に来る組み合わせ（1着→2着の推定9.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ケンラパイド",
+       "secondNumber": 11,
+       "secondName": "イチイチヨンノユメ",
+       "prob": 0.079976,
+       "reason": "押さえ。7番ケンラパイドが勝ち、11番イチイチヨンノユメが2着に来る組み合わせ（1着→2着の推定8.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "ワイルドウルル",
+       "secondNumber": 11,
+       "secondName": "イチイチヨンノユメ",
+       "prob": 0.074115,
+       "reason": "押さえ。9番ワイルドウルルが勝ち、11番イチイチヨンノユメが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "イチイチヨンノユメ",
+       "secondNumber": 10,
+       "secondName": "ストリームアタック",
+       "prob": 0.0732,
+       "reason": "押さえ。11番イチイチヨンノユメが勝ち、10番ストリームアタックが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "10:40:43",
+     "oddsUpdatedAt": "10:56:10",
      "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-22-浦和-12",
      "pairs": [
       {
-       "firstNumber": 6,
-       "firstName": "ヴルールドロワ",
+       "firstNumber": 2,
+       "firstName": "タフコール",
+       "secondNumber": 6,
+       "secondName": "ヴルールドロワ",
+       "prob": 0.089682,
+       "reason": "本線。2番タフコールが勝ち、6番ヴルールドロワが2着に来る組み合わせ（1着→2着の推定9.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "タフコール",
        "secondNumber": 1,
        "secondName": "ウォークアップ",
-       "prob": 0.058136,
-       "reason": "本線。6番ヴルールドロワが勝ち、1番ウォークアップが2着に来る組み合わせ（1着→2着の推定5.8%・オッズ換算）。"
+       "prob": 0.0709,
+       "reason": "押さえ。2番タフコールが勝ち、1番ウォークアップが2着に来る組み合わせ（1着→2着の推定7.1%・オッズ換算）。"
       },
       {
        "firstNumber": 6,
        "firstName": "ヴルールドロワ",
        "secondNumber": 2,
        "secondName": "タフコール",
-       "prob": 0.057137,
-       "reason": "押さえ。6番ヴルールドロワが勝ち、2番タフコールが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
+       "prob": 0.065633,
+       "reason": "押さえ。6番ヴルールドロワが勝ち、2番タフコールが2着に来る組み合わせ（1着→2着の推定6.6%・オッズ換算）。"
       },
       {
-       "firstNumber": 6,
-       "firstName": "ヴルールドロワ",
+       "firstNumber": 2,
+       "firstName": "タフコール",
        "secondNumber": 7,
        "secondName": "ジャスパージェット",
-       "prob": 0.054877,
-       "reason": "押さえ。6番ヴルールドロワが勝ち、7番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "ヴルールドロワ",
-       "secondNumber": 8,
-       "secondName": "サヨノゴーステッド",
-       "prob": 0.054325,
-       "reason": "押さえ。6番ヴルールドロワが勝ち、8番サヨノゴーステッドが2着に来る組み合わせ（1着→2着の推定5.4%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "ウォークアップ",
-       "secondNumber": 6,
-       "secondName": "ヴルールドロワ",
-       "prob": 0.046528,
-       "reason": "押さえ。1番ウォークアップが勝ち、6番ヴルールドロワが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
+       "prob": 0.059066,
+       "reason": "押さえ。2番タフコールが勝ち、7番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定5.9%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "10:40:43",
+     "oddsUpdatedAt": "10:56:10",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -513,7 +534,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.025665,
+   "hitProbability": 0.024721,
    "legs": [
     {
      "raceId": "nar-2026-12-22-浦和-10",
@@ -523,129 +544,129 @@
        "firstName": "アイリーズ",
        "secondNumber": 2,
        "secondName": "ケンキートス",
-       "prob": 0.068892,
-       "reason": "押さえ。12番アイリーズが勝ち、2番ケンキートスが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 12,
-       "firstName": "アイリーズ",
-       "secondNumber": 1,
-       "secondName": "デアシュトゥルム",
-       "prob": 0.055258,
-       "reason": "押さえ。12番アイリーズが勝ち、1番デアシュトゥルムが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+       "prob": 0.065505,
+       "reason": "押さえ。12番アイリーズが勝ち、2番ケンキートスが2着に来る組み合わせ（1着→2着の推定6.6%・オッズ換算）。"
       },
       {
        "firstNumber": 8,
        "firstName": "バウンスライト",
        "secondNumber": 12,
        "secondName": "アイリーズ",
-       "prob": 0.054775,
-       "reason": "押さえ。8番バウンスライトが勝ち、12番アイリーズが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+       "prob": 0.05447,
+       "reason": "押さえ。8番バウンスライトが勝ち、12番アイリーズが2着に来る組み合わせ（1着→2着の推定5.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "アイリーズ",
+       "secondNumber": 1,
+       "secondName": "デアシュトゥルム",
+       "prob": 0.052355,
+       "reason": "押さえ。12番アイリーズが勝ち、1番デアシュトゥルムが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
       },
       {
        "firstNumber": 2,
        "firstName": "ケンキートス",
        "secondNumber": 12,
        "secondName": "アイリーズ",
-       "prob": 0.052254,
-       "reason": "押さえ。2番ケンキートスが勝ち、12番アイリーズが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+       "prob": 0.049121,
+       "reason": "押さえ。2番ケンキートスが勝ち、12番アイリーズが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "10:40:43",
+     "oddsUpdatedAt": "10:56:10",
      "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-22-浦和-11",
      "pairs": [
       {
+       "firstNumber": 11,
+       "firstName": "イチイチヨンノユメ",
+       "secondNumber": 9,
+       "secondName": "ワイルドウルル",
+       "prob": 0.095458,
+       "reason": "押さえ。11番イチイチヨンノユメが勝ち、9番ワイルドウルルが2着に来る組み合わせ（1着→2着の推定9.5%・オッズ換算）。"
+      },
+      {
        "firstNumber": 7,
        "firstName": "ケンラパイド",
-       "secondNumber": 10,
-       "secondName": "ストリームアタック",
-       "prob": 0.113346,
-       "reason": "押さえ。7番ケンラパイドが勝ち、10番ストリームアタックが2着に来る組み合わせ（1着→2着の推定11.3%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 11,
-       "firstName": "イチイチヨンノユメ",
-       "secondNumber": 7,
-       "secondName": "ケンラパイド",
-       "prob": 0.100983,
-       "reason": "押さえ。11番イチイチヨンノユメが勝ち、7番ケンラパイドが2着に来る組み合わせ（1着→2着の推定10.1%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "ストリームアタック",
-       "secondNumber": 7,
-       "secondName": "ケンラパイド",
-       "prob": 0.085768,
-       "reason": "押さえ。10番ストリームアタックが勝ち、7番ケンラパイドが2着に来る組み合わせ（1着→2着の推定8.6%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 11,
-       "firstName": "イチイチヨンノユメ",
-       "secondNumber": 10,
-       "secondName": "ストリームアタック",
-       "prob": 0.066962,
-       "reason": "1着→2着の推定6.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "ストリームアタック",
        "secondNumber": 11,
        "secondName": "イチイチヨンノユメ",
-       "prob": 0.062939,
-       "reason": "1着→2着の推定6.3%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.079976,
+       "reason": "押さえ。7番ケンラパイドが勝ち、11番イチイチヨンノユメが2着に来る組み合わせ（1着→2着の推定8.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "ワイルドウルル",
+       "secondNumber": 11,
+       "secondName": "イチイチヨンノユメ",
+       "prob": 0.074115,
+       "reason": "押さえ。9番ワイルドウルルが勝ち、11番イチイチヨンノユメが2着に来る組み合わせ（1着→2着の推定7.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "イチイチヨンノユメ",
+       "secondNumber": 10,
+       "secondName": "ストリームアタック",
+       "prob": 0.0732,
+       "reason": "押さえ。11番イチイチヨンノユメが勝ち、10番ストリームアタックが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ケンラパイド",
+       "secondNumber": 9,
+       "secondName": "ワイルドウルル",
+       "prob": 0.054216,
+       "reason": "1着→2着の推定5.4%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "10:40:43",
+     "oddsUpdatedAt": "10:56:10",
      "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-22-浦和-12",
      "pairs": [
       {
+       "firstNumber": 2,
+       "firstName": "タフコール",
+       "secondNumber": 1,
+       "secondName": "ウォークアップ",
+       "prob": 0.0709,
+       "reason": "押さえ。2番タフコールが勝ち、1番ウォークアップが2着に来る組み合わせ（1着→2着の推定7.1%・オッズ換算）。"
+      },
+      {
        "firstNumber": 6,
        "firstName": "ヴルールドロワ",
        "secondNumber": 2,
        "secondName": "タフコール",
-       "prob": 0.057137,
-       "reason": "押さえ。6番ヴルールドロワが勝ち、2番タフコールが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "ヴルールドロワ",
-       "secondNumber": 7,
-       "secondName": "ジャスパージェット",
-       "prob": 0.054877,
-       "reason": "押さえ。6番ヴルールドロワが勝ち、7番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "ヴルールドロワ",
-       "secondNumber": 8,
-       "secondName": "サヨノゴーステッド",
-       "prob": 0.054325,
-       "reason": "押さえ。6番ヴルールドロワが勝ち、8番サヨノゴーステッドが2着に来る組み合わせ（1着→2着の推定5.4%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "ウォークアップ",
-       "secondNumber": 6,
-       "secondName": "ヴルールドロワ",
-       "prob": 0.046528,
-       "reason": "押さえ。1番ウォークアップが勝ち、6番ヴルールドロワが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
+       "prob": 0.065633,
+       "reason": "押さえ。6番ヴルールドロワが勝ち、2番タフコールが2着に来る組み合わせ（1着→2着の推定6.6%・オッズ換算）。"
       },
       {
        "firstNumber": 2,
        "firstName": "タフコール",
-       "secondNumber": 6,
-       "secondName": "ヴルールドロワ",
-       "prob": 0.045316,
-       "reason": "1着→2着の推定4.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "secondNumber": 7,
+       "secondName": "ジャスパージェット",
+       "prob": 0.059066,
+       "reason": "押さえ。2番タフコールが勝ち、7番ジャスパージェットが2着に来る組み合わせ（1着→2着の推定5.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "タフコール",
+       "secondNumber": 8,
+       "secondName": "サヨノゴーステッド",
+       "prob": 0.054608,
+       "reason": "1着→2着の推定5.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      },
+      {
+       "firstNumber": 1,
+       "firstName": "ウォークアップ",
+       "secondNumber": 2,
+       "secondName": "タフコール",
+       "prob": 0.045928,
+       "reason": "1着→2着の推定4.6%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "10:40:43",
+     "oddsUpdatedAt": "10:56:10",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -655,7 +676,7 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.034854,
+   "hitProbability": 0.035175,
    "legs": [
     {
      "raceId": "nar-2026-12-22-浦和-10",
@@ -665,40 +686,40 @@
        "firstName": "アイリーズ",
        "secondNumber": 8,
        "secondName": "バウンスライト",
-       "prob": 0.071049,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.1%の組み合わせ。"
+       "prob": 0.070105,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.0%の組み合わせ。"
       },
       {
        "firstNumber": 12,
        "firstName": "アイリーズ",
        "secondNumber": 2,
        "secondName": "ケンキートス",
-       "prob": 0.068892,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.9%の組み合わせ。"
-      },
-      {
-       "firstNumber": 12,
-       "firstName": "アイリーズ",
-       "secondNumber": 1,
-       "secondName": "デアシュトゥルム",
-       "prob": 0.055258,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.5%の組み合わせ。"
+       "prob": 0.065505,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.6%の組み合わせ。"
       },
       {
        "firstNumber": 8,
        "firstName": "バウンスライト",
        "secondNumber": 12,
        "secondName": "アイリーズ",
-       "prob": 0.054775,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.5%の組み合わせ。"
+       "prob": 0.05447,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.4%の組み合わせ。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "アイリーズ",
+       "secondNumber": 1,
+       "secondName": "デアシュトゥルム",
+       "prob": 0.052355,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.2%の組み合わせ。"
       },
       {
        "firstNumber": 2,
        "firstName": "ケンキートス",
        "secondNumber": 12,
        "secondName": "アイリーズ",
-       "prob": 0.052254,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.2%の組み合わせ。"
+       "prob": 0.049121,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.9%の組み合わせ。"
       }
      ]
     },
@@ -706,36 +727,44 @@
      "raceId": "nar-2026-12-22-浦和-11",
      "pairs": [
       {
-       "firstNumber": 7,
-       "firstName": "ケンラパイド",
-       "secondNumber": 11,
-       "secondName": "イチイチヨンノユメ",
-       "prob": 0.125438,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着12.5%の組み合わせ。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ケンラパイド",
-       "secondNumber": 10,
-       "secondName": "ストリームアタック",
-       "prob": 0.113346,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着11.3%の組み合わせ。"
-      },
-      {
        "firstNumber": 11,
        "firstName": "イチイチヨンノユメ",
        "secondNumber": 7,
        "secondName": "ケンラパイド",
-       "prob": 0.100983,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着10.1%の組み合わせ。"
+       "prob": 0.100153,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着10.0%の組み合わせ。"
       },
       {
-       "firstNumber": 10,
-       "firstName": "ストリームアタック",
-       "secondNumber": 7,
-       "secondName": "ケンラパイド",
-       "prob": 0.085768,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.6%の組み合わせ。"
+       "firstNumber": 11,
+       "firstName": "イチイチヨンノユメ",
+       "secondNumber": 9,
+       "secondName": "ワイルドウルル",
+       "prob": 0.095458,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.5%の組み合わせ。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ケンラパイド",
+       "secondNumber": 11,
+       "secondName": "イチイチヨンノユメ",
+       "prob": 0.079976,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.0%の組み合わせ。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "ワイルドウルル",
+       "secondNumber": 11,
+       "secondName": "イチイチヨンノユメ",
+       "prob": 0.074115,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.4%の組み合わせ。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "イチイチヨンノユメ",
+       "secondNumber": 10,
+       "secondName": "ストリームアタック",
+       "prob": 0.0732,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.3%の組み合わせ。"
       }
      ]
     },
@@ -743,44 +772,36 @@
      "raceId": "nar-2026-12-22-浦和-12",
      "pairs": [
       {
-       "firstNumber": 6,
-       "firstName": "ヴルールドロワ",
+       "firstNumber": 2,
+       "firstName": "タフコール",
+       "secondNumber": 6,
+       "secondName": "ヴルールドロワ",
+       "prob": 0.089682,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.0%の組み合わせ。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "タフコール",
        "secondNumber": 1,
        "secondName": "ウォークアップ",
-       "prob": 0.058136,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.8%の組み合わせ。"
+       "prob": 0.0709,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.1%の組み合わせ。"
       },
       {
        "firstNumber": 6,
        "firstName": "ヴルールドロワ",
        "secondNumber": 2,
        "secondName": "タフコール",
-       "prob": 0.057137,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.7%の組み合わせ。"
+       "prob": 0.065633,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.6%の組み合わせ。"
       },
       {
-       "firstNumber": 6,
-       "firstName": "ヴルールドロワ",
+       "firstNumber": 2,
+       "firstName": "タフコール",
        "secondNumber": 7,
        "secondName": "ジャスパージェット",
-       "prob": 0.054877,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.5%の組み合わせ。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "ヴルールドロワ",
-       "secondNumber": 8,
-       "secondName": "サヨノゴーステッド",
-       "prob": 0.054325,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.4%の組み合わせ。"
-      },
-      {
-       "firstNumber": 1,
-       "firstName": "ウォークアップ",
-       "secondNumber": 6,
-       "secondName": "ヴルールドロワ",
-       "prob": 0.046528,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.7%の組み合わせ。"
+       "prob": 0.059066,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.9%の組み合わせ。"
       }
      ]
     }
