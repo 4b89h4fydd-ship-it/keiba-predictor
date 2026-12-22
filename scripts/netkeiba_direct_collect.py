@@ -3767,6 +3767,12 @@ class HorseDiskCache:
             "value": value})
 
 
+# db ページのサーキットブレーカーが開く失敗件数（成功ゼロ
+# のまま数える）。通常時の db は数百件規模で成功が混ざる
+# ため、成功が1件でもあれば開かない。
+DB_BREAKER_FAILURE_THRESHOLD = 20
+
+
 class DayCollector:
     def __init__(self, session, date: str, out_root: Path,
                  delay: float, materials: tuple[str, ...],
@@ -3818,6 +3824,19 @@ class DayCollector:
         self.profile_missing: dict[str, list] = {}
         self.profile_circuit: dict[str, str] = {}
         self.details_done: dict[str, dict] = {}  # aq_id -> 件数記録
+        # db ページのサーキットブレーカー（2026-12-22）。成功
+        # ゼロのまま失敗が DB_BREAKER_FAILURE_THRESHOLD 件に
+        # 達したら、その実行の残りは db 取得を打ち切る。db 側
+        # が出口IPを恒常的に弾く状態では、失敗2回試行＋最大
+        # 間隔のペーシングで1レース約200秒を燃やし続け、75分
+        # の上限で後ろの会場が丸ごと欠けた（2026-12-22朝）。
+        # 失敗分は従来どおり None で記録され次回取り直せる
+        # ので、印への影響はない。
+        self._db_ok = 0            # この実行で取得できた件数
+        self._db_failed_jobs = 0   # この実行で失敗した件数
+        self._db_last_error: str | None = None
+        self._db_breaker_open = False
+        self._db_state_lock = threading.Lock()
 
     # -- 失敗の名前つき記録 --------------------------------------
     def fail(self, circuit: str, race_id: str, aq_id: str,
@@ -4698,24 +4717,71 @@ class DayCollector:
             self.disk_cache.put(key[0], key[1], self.date, result)
             self.cache_stats["disk_store"] += 1
 
+    def _note_db_outcome(self, *, fetched: bool,
+                         error: BaseException | None = None) -> None:
+        """db ジョブ1件の成否を記録する（スレッド安全）。
+        最後のエラー文は常に保持し、prefetch のログ行に
+        出す（403 か 429 かの切り分け用）。ブレーカーを
+        開くかどうかはバッチ境界の _maybe_open_db_breaker
+        で判断する（バッチ後半で成功するジョブがある場合に
+        先行する失敗だけで開かないため）。"""
+        with self._db_state_lock:
+            if error is not None:
+                self._db_last_error = str(error)
+            if fetched:
+                self._db_ok += 1
+            else:
+                self._db_failed_jobs += 1
+
+    def _maybe_open_db_breaker(self) -> None:
+        """成功ゼロのまま失敗が閾値に達していたら、サー
+        キットブレーカーを開いて1行ログに残す。"""
+        with self._db_state_lock:
+            if (self._db_breaker_open or self._db_ok > 0
+                    or self._db_failed_jobs
+                    < DB_BREAKER_FAILURE_THRESHOLD):
+                return
+            self._db_breaker_open = True
+            failed = self._db_failed_jobs
+            last_error = self._db_last_error
+        log(f"db circuit breaker: open after {failed} db page "
+            f"failures with 0 successes in this run; skipping "
+            f"db fetches for the rest of this run "
+            f"(last error: {last_error})")
+
+    def _db_breaker_is_open(self) -> bool:
+        with self._db_state_lock:
+            return self._db_breaker_open
+
     def _get_db(self, kind: str, hid: str, parser, cache_kind=None):
         """db ページの取得＋パース（メモリ→ディスク→取得、
         失敗は1回だけ再取得）。戻り値はパース結果、失敗は
         None で db_failed に記録する。同じページを別の
-        パーサで読む場合は cache_kind でキャッシュを分ける。"""
+        パーサで読む場合は cache_kind でキャッシュを分ける。
+        サーキットブレーカーが開いている間は取得せず、
+        失敗として記録だけして即座に None を返す。"""
         key = (cache_kind or kind, hid)
         found, value = self._cached_db(key)
         if found:
             return value
+        if self._db_breaker_is_open():
+            self._store_db(key, None)
+            return None
         url = DB_URLS[kind].format(id=hid)
         result = None
+        fetched = False
+        last_error: CollectError | None = None
         for _attempt in range(2):
             try:
                 html = self.get(url, min_bytes=100)
-            except CollectError:
+            except CollectError as exc:
+                last_error = exc
                 continue
+            fetched = True
             result = parser(html)
             break
+        self._note_db_outcome(fetched=fetched, error=last_error)
+        self._maybe_open_db_breaker()
         self._store_db(key, result)
         return result
 
@@ -4754,11 +4820,22 @@ class DayCollector:
                 pending.append((kind, hid, parser, cache_kind))
         if not pending:
             return
+        if self._db_breaker_is_open():
+            # 打ち切り中は取得せず、失敗として記録だけする
+            # （次回取り直せる。従来の失敗記録と同じ形）。
+            for kind, hid, _parser, cache_kind in pending:
+                self._store_db((cache_kind or kind, hid), None)
+            log(f"prefetch: skipped {len(pending)} db pages "
+                f"(circuit breaker open, "
+                f"last error: {self._db_last_error})")
+            return
 
         local = threading.local()
 
         def run(job):
             kind, hid, parser, _ck = job
+            if self._db_breaker_is_open():
+                return job, None, False
             if not hasattr(local, "session"):
                 local.session = self._clone_session()
             session = local.session
@@ -4787,19 +4864,30 @@ class DayCollector:
             elif last_error is not None:
                 self.rate_limiter.report_failure(
                     restriction=_is_restriction_error(last_error))
-            return job, result
+            self._note_db_outcome(fetched=fetched,
+                                  error=last_error)
+            return job, result, fetched
 
         done = 0
+        batch_failed = 0
         with ThreadPoolExecutor(
                 max_workers=self.workers) as pool:
-            for job, result in pool.map(run, pending):
+            for job, result, fetched in pool.map(run, pending):
                 kind, hid, _parser, cache_kind = job
                 self._store_db((cache_kind or kind, hid), result)
                 if result is not None:
                     done += 1
+                if not fetched:
+                    batch_failed += 1
+        suffix = ""
+        if batch_failed and self._db_last_error:
+            # 失敗の実物をログに残す（従来は理由文が捨てられ、
+            # 403 か 429 かが表に出なかった）。
+            suffix = f", last_error: {self._db_last_error}"
         log(f"prefetch: {len(pending)} db pages "
             f"({done} ok, workers={self.workers}, "
-            f"interval={self.rate_limiter.interval:.2f}s)")
+            f"interval={self.rate_limiter.interval:.2f}s{suffix})")
+        self._maybe_open_db_breaker()
 
     def _horse_runs(self, hid: str):
         """馬の全過去走（対象日より前、当日分は除く）。
@@ -5755,6 +5843,37 @@ def race_list_for_date(session, date: str, circuit: str) -> list:
     return []
 
 
+def _rotate_targets_by_venue(
+        targets: list[tuple[str, str]]) -> list[tuple[str, str]]:
+    """処理順を会場単位で回す（ラウンドロビン）。
+
+    従来は一覧の並び順どおり（浦和→金沢→名古屋→園田）で、
+    実行が時間上限で打ち切られると後ろの会場が丸ごと欠けた
+    （2026-12-22朝）。会場ごとに1レースずつ回せば、打ち切
+    られても欠けは全会場に薄く分散する。対象の集合と、
+    会場内での順序は変えない。"""
+    groups: dict[tuple, list] = {}
+    order: list[tuple] = []
+    for item in targets:
+        race_id, circuit = item
+        key = (circuit, race_id[4:6])
+        if key not in groups:
+            groups[key] = []
+            order.append(key)
+        groups[key].append(item)
+    if len(order) <= 1:
+        return list(targets)
+    out: list = []
+    idx = 0
+    while len(out) < len(targets):
+        group = groups[order[idx % len(order)]]
+        pos = idx // len(order)
+        if pos < len(group):
+            out.append(group[pos])
+        idx += 1
+    return out
+
+
 def resolve_targets(session, args) -> list[tuple[str, str]]:
     """[(netkeiba race_id, circuit)] を決める。"""
     out: list[tuple[str, str]] = []
@@ -5830,6 +5949,9 @@ def main() -> int:
     log(f"targets: {len(targets)} races "
         f"(jra={sum(1 for _, c in targets if c == 'jra')}, "
         f"nar={sum(1 for _, c in targets if c == 'nar')})")
+    if len({(c, r[4:6]) for r, c in targets}) > 1:
+        targets = _rotate_targets_by_venue(targets)
+        log("targets order: rotated by venue (round-robin)")
 
     cache_dir = None
     if not args.no_horse_cache:
