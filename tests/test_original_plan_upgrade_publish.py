@@ -195,6 +195,22 @@ class OriginalPlanQualificationTests(TestCase):
         self.assertIsNone(_original_plan_upgrade_info(detail, NOW))
 
 
+class RecommendedPlanKindsTests(TestCase):
+    """2026-12-22 user order: the plan is 複勝・ワイド only.
+
+    Even a vector whose ◎ stands far above the rest (the old
+    conditional-trifecta gate: win ≥ 35% and ≥ 15 points over ○)
+    must not add a 3連単 item."""
+
+    def test_dominant_favourite_still_gets_no_trifecta(self):
+        plan = _recommended_plan(RACE_ID, dict(ISSUED_WIN))
+        self.assertEqual([b["kind"] for b in plan], ["複勝", "ワイド"])
+
+    def test_original_vector_plan_is_place_and_wide_only(self):
+        plan = _recommended_plan(RACE_ID, dict(FP_PROBS))
+        self.assertEqual([b["kind"] for b in plan], ["複勝", "ワイド"])
+
+
 class OriginalPlanApplyTests(TestCase):
     def _upgrade(self, detail=None):
         detail = detail if detail is not None else stored_detail()

@@ -265,14 +265,11 @@ JST = ZoneInfo("Asia/Tokyo")
 # with payouts), the grouped plan returned 61.7% overall,
 # with the trifecta at 45.2% (3,300 points) and the trio at
 # 65.7% (1,792 points) dragging it down; excluding both
-# triple kinds lifts the same plan to 74.7%. The only
-# trifecta the issued plan may still carry is the small
-# conditional one in _recommended_plan below (user order
-# 2026-12-02, "たまには3連単"), whose selection the NAR
-# market cap in clean_forecast repairs: simulated on the
-# 306 marked races with payouts of 2026-11-21..12-02, it
-# returned 67.8% on uncapped probabilities but 94.0% on
-# capped ones, lifting the plan 82.1% -> 87.7%.
+# triple kinds lifts the same plan to 74.7%. The small
+# conditional trifecta _recommended_plan used to add
+# (2026-12-02, "たまには3連単") was also removed on
+# 2026-12-22 by user order: the issued plan is 複勝・ワイド
+# only and carries no trifecta at all.
 COMBO_KINDS = {"wide": "ワイド", "quinella": "馬連", "exacta": "馬単"}
 SCRATCH_STATUSES = {"出走取消", "競走除外", "欠場"}
 
@@ -1975,24 +1972,12 @@ PLAN_REASON = {
 }
 
 
-#: Bet types (2026-12-02, user order "複勝、ワイド、たまには3連単"): both
-#: circuits get 複勝◎ + ワイド◎-○/◎-▲; a race whose ◎ stands clearly
-#: above the rest (win ≥ 35% and ≥ 15 points over ○) also gets a small
-#: 3連単 (◎1着固定 → ○▲△ の6点).
-#: Repair note (2026-12-02): this conditional trifecta's gate
-#: reads the issued win probabilities, so it inherits their
-#: calibration. On the uncapped vectors of 2026-11-21..12-02
-#: it simulated at 67.8% (142 firings); on the NAR
-#: market-capped vectors (clean_forecast NAR_MARKET_CAP_RATIO)
-#: it simulated at 94.0% and raised the whole plan's return.
-#: The wide grouped trifecta/trio issuance is a different,
-#: measured-negative construction and is closed in
-#: COMBO_KINDS above; this small conditional one stays.
-TRIFECTA_MIN_WIN = 0.35
-TRIFECTA_MIN_GAP = 0.15
-TRIFECTA_REASON = "◎が抜けているレースだけ、たまに3連単（◎1着固定→○▲△の6点。配当の夢枠で、回収率は複勝・ワイドより低めです）"
-
-
+#: Bet types (2026-12-22, user order "買い目 複勝、ワイドにしてよ" and
+#: the explicit choice "アプリの買い目を複勝・ワイドだけにする
+#: （3連単を外す）"): both circuits get 複勝◎ + ワイド◎-○/◎-▲ only.
+#: The conditional 3連単 (◎1着固定 → ○▲△ の6点) added on
+#: 2026-12-02 ("たまには3連単") is removed: the plan never carries
+#: a trifecta, however far the ◎ stands above the rest.
 def _recommended_plan(race_id: str, win: dict) -> list:
     order = sorted(win, key=lambda n: (-win[n], n))
     if len(order) < 3:
@@ -2004,13 +1989,6 @@ def _recommended_plan(race_id: str, win: dict) -> list:
         return {"kind": kind, "combos": combos, "points": len(combos),
                 "reason": why or reason}
     plan = [item("複勝", [[a]]), item("ワイド", [[a, b], [a, c]])]
-    if len(order) >= 6:
-        pa, pb = float(win[order[0]]), float(win[order[1]])
-        if pa >= TRIFECTA_MIN_WIN and pa - pb >= TRIFECTA_MIN_GAP:
-            d = int(order[3])
-            rest = (b, c, d)
-            plan.append(item("3連単", [[a, x, y] for x in rest for y in rest if x != y],
-                             TRIFECTA_REASON))
     _ = seg
     return plan
 
