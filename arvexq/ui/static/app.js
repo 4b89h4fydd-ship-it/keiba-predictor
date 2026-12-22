@@ -160,6 +160,9 @@
   function staticSignalsUrl(date) {
     return arvexqBasePath() + 'api-static/signals/' + encodeURIComponent(String(date || '')) + '.json';
   }
+  function staticClaudeMarksUrl(date) {
+    return arvexqBasePath() + 'api-static/claude-marks/' + encodeURIComponent(String(date || '')) + '.json';
+  }
 
   function todayJst() {
     var parts = new Intl.DateTimeFormat('en-US', {
@@ -429,6 +432,299 @@
 
   var FP_STEP_LABELS = { ability: '能力', pace: '展開', bias: '馬場', jockey: '騎手', comment: '陣営', fine: '微調整' };
 
+  /* Fusion display (owner-approved sample v1, 2026-12-22
+     night): the race detail carries six sections — 自前印
+     (the app's originalModel marks), Muse印 (the reads
+     Muse itself dealt from the netkeiba materials, stored
+     verbatim in api-static/claude-marks — never a mechanical
+     ranking), 融合印 (the two rank orders added; a horse
+     missing on one side counts 7th there, top 6), 被り印
+     (horses marked on both sides), and 絞るならこれ /
+     買い目一覧 built on the fused ◎ (the 3連系 widen only
+     their 3rd column, to the pool of both sides' marked
+     horses, at most 8).  A race missing any material does
+     not show the six sections: it shows データ不足 with the
+     reasons, and its marks and bets fall back to the app's
+     own marks alone — except the must-complete products
+     （高知ファイナル here; トリプル・WIN5 on their own
+     pages), which never fall back. */
+  var FUSION_MARKS = ['◎', '○', '▲', '△', '☆', '注'];
+  function fusionMarkSort(a, b) {
+    var d = FUSION_MARKS.indexOf(a.mark) - FUSION_MARKS.indexOf(b.mark);
+    return d !== 0 ? d : a.number - b.number;
+  }
+  function ownMarksList(detail) {
+    var om = (detail && detail.originalModel) || {};
+    return (Array.isArray(om.horses) ? om.horses : [])
+      .filter(function (h) { return h && h.mark; })
+      .map(function (h) { return { number: Number(h.horseNumber), mark: String(h.mark) }; })
+      .sort(fusionMarkSort);
+  }
+  function claudeMarksList(claudeMarks, id) {
+    return claudeMarksEntry(claudeMarks, id)
+      .filter(function (m) { return m && m.mark != null && m.number != null; })
+      .map(function (m) { return { number: Number(m.number), mark: String(m.mark) }; })
+      .sort(fusionMarkSort);
+  }
+  function scratchedNumbers(detail) {
+    var out = {};
+    (Array.isArray(detail && detail.horses) ? detail.horses : []).forEach(function (h) {
+      if (h && h.scratched) out[Number(h.horseNumber)] = true;
+    });
+    return out;
+  }
+  /* Completeness and the fused order for one race.  missing
+     names what is not there; fused / overlap / pool are only
+     used when missing is empty. */
+  function fusionCheck(detail, claudeMarks) {
+    var own = ownMarksList(detail);
+    var claude = claudeMarksList(claudeMarks, detail && detail.id);
+    var missing = [];
+    var ownSymbols = {};
+    own.forEach(function (m) { ownSymbols[m.mark] = true; });
+    if (!ownSymbols['◎'] || !ownSymbols['○'] || !ownSymbols['▲'] || !ownSymbols['△'] || !ownSymbols['☆']) {
+      missing.push('自前印がそろっていない');
+    }
+    if (!claude.length) {
+      missing.push('Muse印が無い');
+    } else {
+      var claudeSymbols = {};
+      claude.forEach(function (m) { claudeSymbols[m.mark] = true; });
+      if (claude.length < 5 || !claudeSymbols['◎']) missing.push('Muse印がそろっていない');
+    }
+    var fused = [], overlap = [], pool = [];
+    if (own.length && claude.length) {
+      var out = scratchedNumbers(detail);
+      var ownRank = {}, claudeRank = {}, ownMark = {}, claudeMark = {};
+      own.forEach(function (m, i) { ownRank[m.number] = i + 1; ownMark[m.number] = m.mark; });
+      claude.forEach(function (m, i) { claudeRank[m.number] = i + 1; claudeMark[m.number] = m.mark; });
+      var seen = {}, union = [];
+      own.concat(claude).forEach(function (m) {
+        if (seen[m.number] || out[m.number]) return;
+        seen[m.number] = true;
+        union.push({ number: m.number,
+          sum: (ownRank[m.number] || 7) + (claudeRank[m.number] || 7),
+          ownRank: ownRank[m.number] || 7, claudeRank: claudeRank[m.number] || 7 });
+        if (ownRank[m.number] && claudeRank[m.number]) {
+          overlap.push({ number: m.number, ownMark: ownMark[m.number],
+            claudeMark: claudeMark[m.number], ownRank: ownRank[m.number] });
+        }
+      });
+      union.sort(function (a, b) {
+        return (a.sum - b.sum) || (a.ownRank - b.ownRank) ||
+          (a.claudeRank - b.claudeRank) || (a.number - b.number);
+      });
+      overlap.sort(function (a, b) { return a.ownRank - b.ownRank; });
+      pool = union.slice(0, 8).map(function (u) { return u.number; });
+      if (union.length < 6) missing.push('融合印が6頭そろわない');
+      fused = union.slice(0, 6).map(function (u, i) {
+        return { number: u.number, mark: FUSION_MARKS[i] };
+      });
+    }
+    return { own: own, claude: claude, missing: missing,
+      complete: missing.length === 0, fused: fused, overlap: overlap, pool: pool };
+  }
+  function fusionMarksLine(list) {
+    return list.map(function (m) { return m.mark + m.number; }).join(' ');
+  }
+  /* Bets from one ordered mark list — the fused marks when
+     the race is complete, the app's own marks on a データ不足
+     fallback.  The mock's shapes: the narrowed set leans on
+     the top two partners; the full list runs off the ◎ axis
+     and widens only the 3rd column of the 3連系 to the pool.
+     Every line carries its points; 100 yen a point. */
+  function fusionBets(detail, ordered, pool) {
+    var out = scratchedNumbers(detail);
+    var live = (ordered || []).filter(function (m) { return !out[m.number]; });
+    if (!live.length) return null;
+    var frameOf = {};
+    (Array.isArray(detail.horses) ? detail.horses : []).forEach(function (h) {
+      if (h) frameOf[Number(h.horseNumber)] = Number(h.frameNumber);
+    });
+    var axis = live[0].number;
+    var opps = live.slice(1).map(function (m) { return m.number; });
+    var poolLive = (pool || []).filter(function (n) { return !out[n]; });
+    var poolText = poolLive.slice().sort(function (a, b) { return a - b; }).join('.');
+    var nLines = [], nPts = 0;
+    nLines.push('単勝：' + axis + '（1点）'); nPts += 1;
+    nLines.push('複勝：' + axis + '（1点）'); nPts += 1;
+    var nOpp = opps.slice(0, 2);
+    if (nOpp.length) {
+      var nw = nOpp.map(function (o) { return axis + '-' + o; }).join('／');
+      nLines.push('ワイド：' + nw + '（' + nOpp.length + '点）');
+      nLines.push('馬連：' + nw + '（' + nOpp.length + '点）');
+      nPts += nOpp.length * 2;
+    }
+    if (nOpp.length >= 2) {
+      nLines.push('3連複：' + axis + '-' + nOpp[0] + '-' + nOpp[1] + '（1点）');
+      nLines.push('3連単：' + axis + '→' + nOpp[0] + '→' + nOpp[1] + '／' +
+        axis + '→' + nOpp[1] + '→' + nOpp[0] + '（2点）');
+      nPts += 3;
+    }
+    var fLines = [], fPts = 0;
+    fLines.push('単勝：' + axis + '（1点）'); fPts += 1;
+    fLines.push('複勝：' + axis + '（1点）'); fPts += 1;
+    if (opps.length) {
+      var af = frameOf[axis];
+      var fseen = {}, fpairs = [];
+      opps.forEach(function (o) {
+        var f = frameOf[o];
+        if (f == null || af == null) return;
+        var key = Math.min(af, f) + '-' + Math.max(af, f);
+        if (!fseen[key]) { fseen[key] = true; fpairs.push(key); }
+      });
+      if (fpairs.length) {
+        fLines.push('枠連：' + fpairs.join('／') + '（' + fpairs.length + '点）');
+        fPts += fpairs.length;
+      }
+      fLines.push('馬連：' + axis + '-' + opps.join('.') + '（' + opps.length + '点）');
+      fPts += opps.length;
+      fLines.push('ワイド：' + axis + '-' + opps.join('.') + '（' + opps.length + '点）');
+      fPts += opps.length;
+      var ba = opps.slice(0, 3);
+      var baPts = ba.length + 1;
+      fLines.push('馬単：' + axis + '→' + ba.join('.') + '／' + opps[0] + '→' + axis +
+        '（' + baPts + '点）');
+      fPts += baPts;
+    }
+    if (opps.length >= 2 && poolLive.length) {
+      var col1 = [axis, opps[0]], col2 = [axis, opps[0], opps[1]];
+      var seen3 = {}, cnt3 = 0;
+      col1.forEach(function (a) {
+        col2.forEach(function (b) {
+          poolLive.forEach(function (c) {
+            var set = [a, b, c].sort(function (x, y) { return x - y; });
+            if (set[0] === set[1] || set[1] === set[2]) return;
+            var key = set.join(',');
+            if (!seen3[key]) { seen3[key] = true; cnt3++; }
+          });
+        });
+      });
+      if (cnt3) {
+        fLines.push('3連複：' + col1.join('.') + '-' + col2.join('.') + '-' + poolText +
+          '（' + cnt3 + '点）');
+        fPts += cnt3;
+      }
+      var cntT = 0;
+      [opps[0], opps[1]].forEach(function (s) {
+        poolLive.forEach(function (c) { if (c !== axis && c !== s) cntT++; });
+      });
+      if (cntT) {
+        fLines.push('3連単：' + axis + '-' + opps.slice(0, 2).join('.') + '-' + poolText +
+          '（' + cntT + '点）');
+        fPts += cntT;
+      }
+    }
+    return { narrow: { lines: nLines, points: nPts },
+      full: { lines: fLines, points: fPts } };
+  }
+  function fusionSection(title, lines, accent) {
+    var box = el('div', 'fusion-section');
+    box.style.border = '1px solid ' + (accent ? '#c62828' : '#bdbdbd');
+    box.style.borderRadius = '10px';
+    box.style.padding = '10px 12px';
+    box.style.marginBottom = '8px';
+    box.appendChild(el('div', 'fusion-head', title));
+    var head = box.firstChild;
+    head.style.fontWeight = '700';
+    head.style.fontSize = '13px';
+    head.style.marginBottom = '4px';
+    (lines || []).forEach(function (ln) {
+      var d = el('div', 'fusion-line', ln);
+      d.style.fontSize = '13px';
+      d.style.lineHeight = '1.7';
+      box.appendChild(d);
+    });
+    return box;
+  }
+  function fusionYen(points) {
+    return (points * 100).toLocaleString('ja-JP') + '円';
+  }
+  /* The detail page's fusion block: the six sections when
+     the race is complete; otherwise データ不足 with the
+     reasons and — unless strict (must-complete products) —
+     the app's own marks and the bets built from them. */
+  function fusionBox(detail, claudeMarks, strict) {
+    var check = fusionCheck(detail, claudeMarks);
+    var wrap = el('div', 'fusion-box');
+    wrap.style.marginTop = '14px';
+    if (check.complete) {
+      wrap.appendChild(fusionSection('自前印（アプリ）', [fusionMarksLine(check.own)]));
+      wrap.appendChild(fusionSection('Muse印', [fusionMarksLine(check.claude)]));
+      wrap.appendChild(fusionSection('融合印', [fusionMarksLine(check.fused)], true));
+      var ovLines = [check.overlap.length
+        ? check.overlap.map(function (o) { return o.number + '番'; }).join(' ・ ')
+        : 'なし'];
+      if (check.overlap.length) {
+        ovLines.push(check.overlap.map(function (o) {
+          return o.number + '＝アプリ' + o.ownMark + '／Muse' + o.claudeMark;
+        }).join('、'));
+      }
+      wrap.appendChild(fusionSection('被り印（両方に挙がった馬）', ovLines));
+      var bets = fusionBets(detail, check.fused, check.pool);
+      if (bets) {
+        wrap.appendChild(fusionSection(
+          '絞るならこれ！（' + bets.narrow.points + '点＝' + fusionYen(bets.narrow.points) + '）',
+          bets.narrow.lines));
+        wrap.appendChild(fusionSection(
+          '買い目一覧（融合◎' + check.fused[0].number + '軸・' + bets.full.points +
+            '点＝' + fusionYen(bets.full.points) + '）',
+          bets.full.lines.concat(['プール' + check.pool.length + '頭＝' +
+            check.pool.slice().sort(function (a, b) { return a - b; }).join('.') +
+            '（3着欄だけ広げる3着対策入り）'])));
+      }
+      return wrap;
+    }
+    var lack = el('div', 'fusion-lack');
+    lack.style.border = '1px solid #bdbdbd';
+    lack.style.borderRadius = '10px';
+    lack.style.padding = '10px 12px';
+    lack.style.marginBottom = '8px';
+    var lh = el('div', null, 'データ不足');
+    lh.style.fontWeight = '700';
+    lh.style.fontSize = '13px';
+    lack.appendChild(lh);
+    lack.appendChild(el('div', 'fusion-line',
+      '不足：' + check.missing.join('、')));
+    wrap.appendChild(lack);
+    if (!strict && check.own.length) {
+      wrap.appendChild(fusionSection('自前印（アプリ）', [fusionMarksLine(check.own)]));
+      var fb = fusionBets(detail, check.own,
+        check.own.map(function (m) { return m.number; }));
+      if (fb) {
+        wrap.appendChild(fusionSection(
+          '絞るならこれ！（アプリ印のみ・' + fb.narrow.points + '点＝' +
+            fusionYen(fb.narrow.points) + '）', fb.narrow.lines));
+        wrap.appendChild(fusionSection(
+          '買い目一覧（アプリ印のみ・' + fb.full.points + '点＝' +
+            fusionYen(fb.full.points) + '）', fb.full.lines));
+      }
+    }
+    return wrap;
+  }
+  /* データ不足 chip for a race list row (owner order,
+     2026-12-22 night: the venue list must show it per race,
+     without opening the detail).  Inline styles follow the
+     badge precedent, so styles.css stays untouched. */
+  function dataLackChip() {
+    var b = el('span', 'aim-list-chip data-lack', 'データ不足');
+    b.style.display = 'inline-block';
+    b.style.background = '#616161';
+    b.style.color = '#ffffff';
+    b.style.fontWeight = '700';
+    b.style.fontSize = '11px';
+    b.style.borderRadius = '10px';
+    b.style.padding = '1px 8px';
+    b.style.marginLeft = '6px';
+    return b;
+  }
+  function appendDataLackChip(container, detail, claudeMarks) {
+    if (!container) return;
+    if (!fusionCheck(detail, claudeMarks).complete) {
+      container.appendChild(dataLackChip());
+    }
+  }
+
   /* Win-odds colouring, the racing-paper / netkeiba convention:
      single-digit odds (the well-backed horses) in red so they stand
      out, three-digit odds in blue, everything between in the plain
@@ -514,6 +810,7 @@
   var scopeCache = null; // {date, body}
   var tripleCache = null; // {date, body|null}
   var signalsCache = null; // {date, body|null}
+  var claudeMarksCache = null; // {date, body|null}
   var raceCache = {};  // id -> detail
 
   function loadDay() {
@@ -647,81 +944,38 @@
     var rows = signals && signals.races && signals.races[String(id || '')];
     return Array.isArray(rows) ? rows : [];
   }
-  /* Append the race's signal badges (full form) to a list row.
-     Retired from the race lists on 2026-12-22 (list rows carry
-     no mark displays; see fillAimChip) — kept for any row that
-     again needs the badges beside no 買い目 of its own. */
-  function fillSignalBadges(container, id) {
-    loadSignals().then(function (signals) {
-      signalEntries(signals, id).forEach(function (e) {
-        container.appendChild(signalBadge(e));
-      });
-    }).catch(function () { /* no signals file: nothing to add */ });
+  /* The day's Muse marks (api-static/claude-marks/<date>.json):
+     the reads Muse itself made from the netkeiba materials
+     (the ほんまの読み of the 2026-12-22 trial), stored exactly
+     as dealt — [{number, mark}] per race.  Only races Muse
+     actually read carry an entry; every other race has no
+     Muse marks and the fusion display treats it as データ不足.
+     No mechanical ranking is ever substituted here (owner
+     order, 2026-12-22 night: "へんな解釈とかいれないで"). */
+  function loadClaudeMarks() {
+    var date = todayJst();
+    if (claudeMarksCache && claudeMarksCache.date === date) return Promise.resolve(claudeMarksCache.body);
+    return fetchJson(staticClaudeMarksUrl(date)).then(function (body) {
+      var ok = body && typeof body === 'object' && body.races ? body : null;
+      claudeMarksCache = { date: date, body: ok };
+      return ok;
+    }).catch(function () {
+      claudeMarksCache = { date: date, body: null };
+      return null;
+    });
   }
-  /* One glanceable badge per signal horse: purple 単 for
-     win-only, magenta 単・紐 for win-and-place.  (Owner,
-     2026-12-15: the first colours — red and blue — read as the
-     買い chip and the 売れてる chip sitting next to them, so
-     the badge family moved to purple / magenta, which no other
-     list chip uses.)  Inline styles follow the next-race chip
-     precedent, so styles.css stays untouched. */
-  /* The 期待値馬 explanation (owner, 2026-12-15): wherever the
-     frame appears, one short line says what the mark means —
-     the mark is for a horse with positive expected value; 単 is
-     win-oriented, 単・紐 is for both win and place (紐). */
-  var SIGNAL_NOTE_TEXT = '期待値馬は、期待値のある馬に出る印です。「単」は単勝向き、「単・紐」は単勝と紐の両方向きです。';
-  function signalNote() {
-    var p = el('p', 'signal-note', SIGNAL_NOTE_TEXT);
-    p.style.fontSize = '12px';
-    p.style.color = '#555';
-    p.style.margin = '4px 0 8px';
-    p.style.lineHeight = '1.5';
-    return p;
+  function claudeMarksEntry(claudeMarks, id) {
+    var rows = claudeMarks && claudeMarks.races && claudeMarks.races[String(id || '')];
+    return rows && Array.isArray(rows.marks) ? rows.marks : [];
   }
-  /* The role label of a signal horse, in the badges' own
-     terms: 単 for win-only (S1), 単・紐 for win-and-place
-     (S2). */
-  function signalRoleLabel(role) {
-    return role === 'winPlace' ? '単・紐' : '単';
-  }
-  /* A small role badge in the signalBadge colours, for the
-     places that already name the horse — beside the original's
-     注 mark on the racecard and in the 全頭診断 — where the
-     full 期待値 badge would repeat the horse number.  The role
-     comes from the block's own signalRole when the generation
-     dealt the 注, and from the signals file otherwise (the
-     file is rebuilt through the day; the block is a snapshot
-     of when the marks were dealt). */
-  function signalRoleBadge(role) {
-    var both = role === 'winPlace';
-    var b = el('span', 'signal-role-badge', signalRoleLabel(role));
-    b.style.display = 'inline-block';
-    b.style.background = both ? '#c2185b' : '#7b1fa2';
-    b.style.color = '#ffffff';
-    b.style.fontWeight = '700';
-    b.style.fontSize = '10px';
-    b.style.borderRadius = '10px';
-    b.style.padding = '0 6px';
-    b.style.marginLeft = '4px';
-    b.style.verticalAlign = 'middle';
-    return b;
-  }
-  function signalBadge(entry, compact) {
-    var both = entry && entry.role === 'winPlace';
-    var label = both ? '単・紐' : '単';
-    var b = el('span', null, compact ? String(entry.number) + ' ' + label
-      : '期待値 ' + String(entry.number) + '番 ' + label);
-    b.style.display = 'inline-block';
-    b.style.background = both ? '#c2185b' : '#7b1fa2';
-    b.style.color = '#ffffff';
-    b.style.fontWeight = '700';
-    b.style.fontSize = '11px';
-    b.style.borderRadius = '10px';
-    b.style.padding = '1px 8px';
-    b.style.marginLeft = compact ? '2px' : '6px';
-    if (compact) b.style.marginRight = '2px';
-    return b;
-  }
+  /* 期待値馬 display removed (owner order, 2026-12-22 night:
+     "期待値馬いらんわー"): the badges, the role chips, the
+     explanation line, the home button and the #/signals page
+     are all gone from the app.  The signals file itself still
+     loads — it gates which races put their 厳選 plan and
+     ワイド forward (2026-12-20 rule, unchanged) — but nothing
+     on any screen names or badges a 期待値馬 any more.  The
+     注 mark itself stays: it is part of the marks. */
 
   function renderMessage(text) {
     app.textContent = '';
@@ -1002,6 +1256,54 @@
         app.appendChild(el('p', 'bets-sum',
           '合計 ' + plan.points + '点（' + (plan.points * 100).toLocaleString('ja-JP') + '円）'));
       }
+      /* Fusion candidate comparison (2026-12-22 night):
+         WIN5 is must-complete, like the triple — the per-leg
+         自前候補 / Claude候補 / 融合候補 / 被り sections and
+         the fused 買い目一覧 appear only when every leg has
+         both sides' materials; no app-only fallback.  The
+         published plan above stays the 絞るならこれ (its
+         50点・5,000円 cap is the plan's own). */
+      var fusionWin5Box = el('div', 'fusion-box');
+      fusionWin5Box.style.marginTop = '14px';
+      app.appendChild(fusionWin5Box);
+      var win5Jobs = races.map(function (race) {
+        return loadRaceWithLiveOdds(race.raceId).then(function (d) { return d; },
+          function () { return null; });
+      });
+      win5Jobs.push(loadClaudeMarks());
+      Promise.all(win5Jobs).then(function (res) {
+        var cm = res[res.length - 1];
+        var checks = races.map(function (race, i) {
+          return res[i] ? fusionCheck(res[i], cm) : null;
+        });
+        if (checks.some(function (c) { return !c || !c.complete; })) return;
+        var total = 1, legLines = [];
+        races.forEach(function (race, i) {
+          var c = checks[i];
+          total *= c.fused.length;
+          fusionWin5Box.appendChild(el('h3', 'section-title',
+            String(race.track || '') + ' ' + String(race.raceNumber) + 'R 候補'));
+          fusionWin5Box.appendChild(fusionSection('自前候補（アプリ）',
+            [fusionMarksLine(c.own)]));
+          fusionWin5Box.appendChild(fusionSection('Claude候補',
+            [fusionMarksLine(c.claude)]));
+          fusionWin5Box.appendChild(fusionSection('融合候補',
+            [fusionMarksLine(c.fused)], true));
+          fusionWin5Box.appendChild(fusionSection('被り（両方に挙がった馬）',
+            [c.overlap.length
+              ? c.overlap.map(function (o) { return o.number + '番'; }).join(' ・ ')
+              : 'なし']));
+          legLines.push('WIN' + (i + 1) + ' ' + String(race.track || '') + ' ' +
+            String(race.raceNumber) + 'R：' +
+            c.fused.map(function (f) { return f.number; }).join('.'));
+        });
+        fusionWin5Box.appendChild(fusionSection(
+          '買い目一覧（融合候補・全組み合わせ ' + total + '点）', legLines));
+        if (plan && plan.points) {
+          fusionWin5Box.appendChild(fusionSection('絞るならこれ！',
+            ['上の正式買い目のとおり（合計 ' + plan.points + '点）']));
+        }
+      }).catch(function () { /* materials missing: no section */ });
     }).catch(function () {
       jushoshikiShell('WIN5');
       app.appendChild(el('p', 'jushoshiki-none', 'WIN5：本日対象なし'));
@@ -1273,6 +1575,56 @@
         app.appendChild(el('p', 'bets-sum',
           '合計 ' + totalPoints + '点（' + (totalPoints * 100).toLocaleString('ja-JP') + '円）'));
       }
+      /* Fusion candidate comparison (2026-12-22 night):
+         トリプル馬単 is must-complete — the per-leg 自前候補 /
+         Claude候補 / 融合候補 / 被り sections and the fused
+         買い目一覧 appear only when every leg has both
+         sides' materials; there is no app-only fallback
+         here.  The published plan above stays the
+         絞るならこれ. */
+      var fusionTripleBox = el('div', 'fusion-box');
+      fusionTripleBox.style.marginTop = '14px';
+      app.appendChild(fusionTripleBox);
+      var tripleJobs = races.map(function (race) {
+        return loadRaceWithLiveOdds(race.raceId).then(function (d) { return d; },
+          function () { return null; });
+      });
+      tripleJobs.push(loadClaudeMarks());
+      Promise.all(tripleJobs).then(function (res) {
+        var cm = res[res.length - 1];
+        var checks = races.map(function (race, i) {
+          return res[i] ? fusionCheck(res[i], cm) : null;
+        });
+        if (checks.some(function (c) { return !c || !c.complete; })) return;
+        races.forEach(function (race, i) {
+          var c = checks[i];
+          fusionTripleBox.appendChild(el('h3', 'section-title',
+            String(race.track || '') + ' ' + String(race.raceNumber) + 'R 候補'));
+          fusionTripleBox.appendChild(fusionSection('自前候補（アプリ）',
+            [fusionMarksLine(c.own)]));
+          fusionTripleBox.appendChild(fusionSection('Claude候補',
+            [fusionMarksLine(c.claude)]));
+          fusionTripleBox.appendChild(fusionSection('融合候補',
+            [fusionMarksLine(c.fused)], true));
+          fusionTripleBox.appendChild(fusionSection('被り（両方に挙がった馬）',
+            [c.overlap.length
+              ? c.overlap.map(function (o) { return o.number + '番'; }).join(' ・ ')
+              : 'なし']));
+          var pairs = [];
+          c.fused.forEach(function (f) {
+            c.fused.forEach(function (s) {
+              if (s.number !== f.number) pairs.push(f.number + '-' + s.number);
+            });
+          });
+          fusionTripleBox.appendChild(fusionSection(
+            '買い目一覧（融合候補の馬単ペア・' + pairs.length + '点）',
+            [pairs.join('、')]));
+        });
+        if (tHonsen && tHonsen.points) {
+          fusionTripleBox.appendChild(fusionSection('絞るならこれ！',
+            ['上の正式買い目のとおり（合計 ' + tHonsen.points + '点）']));
+        }
+      }).catch(function () { /* materials missing: no section */ });
     }).catch(function () {
       jushoshikiShell('トリプル馬単');
       app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし'));
@@ -1317,19 +1669,21 @@
   }
   function renderVenues() {
     var win5 = fetchJson(staticWin5Url(todayJst())).catch(function () { return null; });
-    Promise.all([loadDay(), loadScope(), loadTriple(), win5, loadSignals()]).then(function (pair) {
-      var day = pair[0], scope = pair[1], triple = pair[2], w5 = pair[3], signals = pair[4];
+    Promise.all([loadDay(), loadScope(), loadTriple(), win5]).then(function (pair) {
+      var day = pair[0], scope = pair[1], triple = pair[2], w5 = pair[3];
       var tripleOnSale = !!(triple && triple.venue
         && Array.isArray(triple.races) && triple.races.length === 3);
       var win5Day = !!(w5 && Array.isArray(w5.races) && w5.races.length);
       app.textContent = '';
       app.appendChild(el('h1', 'app-title', 'ARVEXQ'));
       var nav = el('nav', 'home-tags');
+      var seisenChip = null;
       PICK_FRAMES.forEach(function (f) {
         var n = scope ? scopeRows(day, scope, f.key).length : 0;
         if (f.key === 'kochiFinal' && !n) return;
         var a = el('a', 'home-chip', f.title + (scope ? '（' + n + '）' : ''));
         a.href = '#/p/' + f.key;
+        if (f.key === 'seisen') seisenChip = a;
         nav.appendChild(a);
       });
       if (win5Day) {
@@ -1342,22 +1696,29 @@
         t.href = '#/triple';
         nav.appendChild(t);
       }
-      /* 信号馬 frame: only on days that actually have signal
-         horses (owner, 2026-12-15); the count is horses, and the
-         list itself shows each horse's role badge. */
-      var signalCount = 0;
-      if (signals && signals.races) {
-        Object.keys(signals.races).forEach(function (k) {
-          signalCount += (signals.races[k] || []).length;
-        });
-      }
-      if (signalCount) {
-        var s = el('a', 'home-chip home-chip-signal', '期待値馬（' + signalCount + '）');
-        s.href = '#/signals';
-        nav.appendChild(s);
-      }
       app.appendChild(nav);
-      if (signalCount) app.appendChild(signalNote());
+      /* The 厳選 count follows the list: データ不足 races are
+         excluded from 厳選 (owner order, 2026-12-22 night),
+         so once the materials are read the chip's count is
+         corrected to the races that actually show. */
+      if (seisenChip && scope) {
+        var srows = scopeRows(day, scope, 'seisen');
+        if (srows.length) {
+          var jobs = srows.map(function (r) {
+            return loadRaceWithLiveOdds(r.id).then(function (d) { return d; },
+              function () { return null; });
+          });
+          jobs.push(loadClaudeMarks());
+          Promise.all(jobs).then(function (res) {
+            var cm = res[res.length - 1];
+            var n = 0;
+            srows.forEach(function (r, i) {
+              if (res[i] && fusionCheck(res[i], cm).complete) n++;
+            });
+            if (app.contains(seisenChip)) seisenChip.textContent = '厳選（' + n + '）';
+          }).catch(function () { /* keep the scope count */ });
+        }
+      }
       app.appendChild(el('h2', 'section-title', '開催場一覧'));
       appendVenueSections(day);
       if (!day.races.length) renderMessage('本日のレース情報がありません');
@@ -1382,76 +1743,45 @@
         app.appendChild(el('p', 'jushoshiki-none', scope ? '本日該当レースなし' : 'まだ選定前です（毎朝8時すぎに決まります）'));
         return;
       }
-      var list = el('ul', 'pick-list');
-      rows.forEach(function (r) {
-        var a = el('a');
-        a.href = '#/r/' + encodeURIComponent(String(r.id || ''));
-        a.appendChild(el('span', 'pick-main',
-          String(r.track || '') + ' ' + String(r.raceNumber) + 'R ' + String(r.title || '')));
-        var sub = el('span', 'pick-sub', String(r.startTime || ''));
-        a.appendChild(sub);
-        /* No mark displays on list rows (2026-12-22, see
-           fillAimChip): the row carries the bet chip only;
-           the 期待値 badges live on the racecard and the
-           期待値馬 list. */
-        appendListBetChip(sub, r.id);
-        var li = el('li');
-        li.appendChild(a);
-        list.appendChild(li);
-      });
-      app.appendChild(list);
-    }).catch(function () { renderMessage('本日のレース情報がありません'); });
-  }
-
-  /* The day's 信号馬 list (#/signals): every signal horse, by
-     post time, with its role badge and current win odds.  Reached
-     from the home chip, which renders only when the day has
-     signal horses at all. */
-  function renderSignalList() {
-    Promise.all([loadDay(), loadSignals()]).then(function (pair) {
-      var day = pair[0], signals = pair[1];
-      app.textContent = '';
-      var back = el('a', 'back', '← ホーム');
-      back.href = '#/';
-      app.appendChild(back);
-      app.appendChild(el('h2', 'race-title', '期待値馬'));
-      app.appendChild(signalNote());
-      var byId = {};
-      (day.races || []).forEach(function (r) { byId[String(r.id || '')] = r; });
-      var rows = [];
-      if (signals && signals.races) {
-        Object.keys(signals.races).forEach(function (id) {
-          (signals.races[id] || []).forEach(function (e) {
-            rows.push({ race: byId[id] || { id: id }, entry: e });
-          });
+      var drawRows = function (rows2) {
+        if (!rows2.length) {
+          app.appendChild(el('p', 'jushoshiki-none', '本日該当レースなし'));
+          return;
+        }
+        var list = el('ul', 'pick-list');
+        rows2.forEach(function (r) {
+          var a = el('a');
+          a.href = '#/r/' + encodeURIComponent(String(r.id || ''));
+          a.appendChild(el('span', 'pick-main',
+            String(r.track || '') + ' ' + String(r.raceNumber) + 'R ' + String(r.title || '')));
+          var sub = el('span', 'pick-sub', String(r.startTime || ''));
+          a.appendChild(sub);
+          /* No mark displays on list rows (2026-12-22, see
+             fillAimChip): the row carries the bet chip only. */
+          appendListBetChip(sub, r.id);
+          var li = el('li');
+          li.appendChild(a);
+          list.appendChild(li);
         });
-      }
-      rows.sort(function (x, y) {
-        return String(x.race.startTime || '').localeCompare(String(y.race.startTime || ''));
+        app.appendChild(list);
+      };
+      if (key !== 'seisen') { drawRows(rows); return; }
+      /* 厳選 excludes データ不足 races (owner order,
+         2026-12-22 night): a race whose materials are not
+         all there never enters the 厳選 list, so the rows
+         wait for the completeness check. */
+      var jobs = rows.map(function (r) {
+        return loadRaceWithLiveOdds(r.id).then(function (d) { return d; },
+          function () { return null; });
       });
-      if (!rows.length) {
-        app.appendChild(el('p', 'jushoshiki-none', '本日該当なし'));
-        return;
-      }
-      var list = el('ul', 'pick-list');
-      rows.forEach(function (row) {
-        var r = row.race, e = row.entry;
-        var a = el('a');
-        a.href = '#/r/' + encodeURIComponent(String(r.id || ''));
-        a.appendChild(el('span', 'pick-main',
-          String(r.track || '') + ' ' + String(r.raceNumber) + 'R ' + String(r.title || '')));
-        var sub = el('span', 'pick-sub', String(r.startTime || ''));
-        a.appendChild(sub);
-        a.appendChild(signalBadge(e));
-        a.appendChild(el('span', 'pick-main',
-          ' ' + String(e.number) + '番 ' + String(e.name || '') +
-          (e.winOdds ? '（単勝' + String(e.winOdds) + '倍）' : '')));
-        var li = el('li');
-        li.appendChild(a);
-        list.appendChild(li);
-      });
-      app.appendChild(list);
-    }).catch(function () { renderMessage('レース情報がありません'); });
+      jobs.push(loadClaudeMarks());
+      Promise.all(jobs).then(function (res) {
+        var cm = res[res.length - 1];
+        drawRows(rows.filter(function (r, i) {
+          return res[i] && fusionCheck(res[i], cm).complete;
+        }));
+      }).catch(function () { drawRows([]); });
+    }).catch(function () { renderMessage('本日のレース情報がありません'); });
   }
 
   /* Every venue of the day, grouped by circuit (中央 first). */
@@ -1602,8 +1932,16 @@
       return loadSignals().then(function (signals) {
         var lines = listBetLines(pair[0], pair[1],
           signalEntries(signals, id).length > 0);
-        if (!lines.length || !sub.parentNode) return;
-        sub.appendChild(el('span', 'aim-list-chip list-bet', lines.join(' ／ ')));
+        if (lines.length && sub.parentNode) {
+          sub.appendChild(el('span', 'aim-list-chip list-bet', lines.join(' ／ ')));
+        }
+        /* The row also carries the データ不足 marker when the
+           race's materials are not all there (2026-12-22
+           night; the venue list is the must-have, this list
+           follows the same rule). */
+        return loadClaudeMarks().then(function (cm) {
+          if (sub.parentNode) appendDataLackChip(sub, pair[0], cm);
+        });
       });
     }).catch(function () { /* no pack: the row keeps its time only */ });
   }
@@ -1652,6 +1990,13 @@
           rowSub.appendChild(
             el('span', 'aim-list-chip list-bet', lines.join(' ／ ')));
         }
+        /* データ不足 marker on the venue row itself (owner
+           order, 2026-12-22 night): a race whose materials
+           are not all there reads as such without opening
+           the detail.  The bet chip above stays as it is. */
+        loadClaudeMarks().then(function (cm) {
+          appendDataLackChip(rowSub, detail, cm);
+        }).catch(function () { /* no marks file: no marker */ });
         return detail;
       });
     }).then(function (detail) {
@@ -2471,12 +2816,11 @@
       var marks = marksByNumber(detail);
       var fpByNo = fourPillarByNumber(detail);
       var hasFp = Object.keys(fpByNo).length > 0;
-      /* 期待値馬 on this race, by horse number; filled in when the
-         signals file lands (see the loadSignals call under
-         drawCard below), then the card redraws with the badges. */
-      var sigByNo = {};
-      /* Whether this race carries an 期待値馬 at all; gates the
-         買い目 tag and the 買い目 line's 厳選 pick (2026-12-20). */
+      /* Whether this race carries an 期待値馬 at all; gates
+         only the 買い目 tag now (2026-12-20 rule).  The badges
+         themselves are gone (2026-12-22 night: 期待値馬の
+         表示は外す) — the signals file is read for the gate
+         and for nothing visual. */
       var hasSignals = false;
       /* The marks are always on the card — the issued marks
          and the four-pillar marks side by side; under the
@@ -2574,16 +2918,6 @@
                The mixed 勝率 still uses the odds. */
             var mk = fp && fp.mark ? fp.mark : '';
             var mkTd = el('td', 'mark mark-original', mk);
-            /* 注 is the 期待値馬 mark (owner 2026-12-21: the
-               mark and the signals are linked, and the role
-               shows with the mark): the role badge rides in
-               the mark cell — the block's signalRole first,
-               the signals file's entry as the fallback. */
-            if (mk === '注') {
-              var mkRole = (fp && fp.signalRole) ||
-                (sigByNo[row.number] && sigByNo[row.number].role);
-              if (mkRole) mkTd.appendChild(signalRoleBadge(mkRole));
-            }
             tr.appendChild(mkTd);
           }
           var nameTd = el('td', 'name');
@@ -2603,13 +2937,6 @@
           if (st && !(detail.result && detail.result.status === '確定')) {
             hn.insertBefore(el('span', 'steam-chip', '売れてる ' + st.from + '→' + st.to), hn.firstChild);
           }
-          /* 期待値馬 badge on the horse's own row (owner,
-             2026-12-15: the 注 was nowhere on the racecard, the
-             screen the owner actually reads).  Every signal horse
-             carries it here, inside the 買い目 or not, so the role
-             (単 / 単・紐) reads at a glance next to the name. */
-          var sig = sigByNo[row.number];
-          if (sig) hn.insertBefore(signalBadge(sig), hn.firstChild);
           /* The new-format block's S/A/B/C grade, beside the
              name (2026-12-21): the grade was computed for every
              runner but shown nowhere.  Only originalModel
@@ -2639,33 +2966,14 @@
           tbody.appendChild(tr);
         });
         table.appendChild(tbody);
-        /* 買い目 (owner, 2026-12-10: "やぱ買い目出してー"): one
-           line above the card.  Since 2026-12-16 it carries the
-           day's 厳選 pick for this race (see fillAimChip); the
-           same day the owner added the ◎'s 複勝 on every race
-           ("複勝をだして" — "全てのレース"), so a race with no
-           pick shows the place bet instead of 見送り.  The
-           banner stays up after the race settles (fix,
-           2026-12-22 night: it used to vanish on settlement,
-           which also hid it on every evening check; the list
-           chips read the same helper, so the two can never
-           disagree). */
-        {
-          /* 買い目 gate (owner, 2026-12-20): the 厳選 pick's lines
-             are put forward only on races with an 期待値馬; the
-             ◎'s 複勝 line stays on every race, so the pick's own
-             複勝 suppresses it only when the pick is shown.
-             ワイド (2026-12-22) joins on the signal races, from
-             the published plan.  All of it is listBetLines, the
-             same lines the race lists carry. */
-          var lines = listBetLines(detail, detail.seisenPick, hasSignals);
-          var betBox = el('div', 'aim-bets' + (lines.length ? '' : ' none'));
-          betBox.appendChild(el('span', 'aim-bets-label', '買い目'));
-          betBox.appendChild(el('span', 'aim-bets-body', lines.length
-            ? lines.join(' ／ ') + '（各100円）'
-            : '見送り（厳選の対象外）'));
-          cardBox.appendChild(betBox);
-        }
+        /* The in-card 買い目 banner retired on 2026-12-22
+           night: the detail page's bets now live in the
+           fusion block under the card (絞るならこれ /
+           買い目一覧, built from the fused marks — or from
+           the app's own marks on a データ不足 race), and the
+           list rows keep their bet chips from the same
+           listBetLines helper as before.  The plan-based
+           bets page (#/b/<raceId>) is unchanged. */
         cardBox.appendChild(table);
         /* The combined marks (ミックス) sit under the card as
            a by-mark list.  The bets no longer sit under the
@@ -2677,28 +2985,38 @@
       };
       drawCard();
       app.appendChild(cardBox);
-      /* Signals arrive async; when this race has any, redraw the
-         card once so their badges land on the horse rows. */
+      /* Signals arrive async; a race carrying any gets the
+         買い目 tag (2026-12-20 gate).  Nothing else is drawn
+         from the signals file any more. */
       loadSignals().then(function (signals) {
         var entries = signalEntries(signals, id);
         if (!entries.length) return;
         hasSignals = true;
-        entries.forEach(function (e) { sigByNo[Number(e.number)] = e; });
         if (RACE_BETS && app.contains(tags)) {
           var bchip = el('a', 'bet-chip', '買い目');
           bchip.href = '#/b/' + encodeURIComponent(String(id));
           tags.insertBefore(bchip, tags.firstChild);
         }
-        if (app.contains(cardBox)) drawCard();
-      }).catch(function () { /* no signals file: card stays as drawn */ });
+      }).catch(function () { /* no signals file: no tag */ });
       /* The 厳選 pick arrives with the scope file; when this race
-         carries one, redraw once so the 狙い chip and the 買い目
-         box land (2026-12-16). */
+         carries one, redraw once so the 狙い chip lands
+         (2026-12-16). */
       loadSeisenPick(id).then(function (pick) {
         if (!pick) return;
         detail.seisenPick = pick;
         if (app.contains(cardBox)) drawCard();
       }).catch(function () { /* no scope file: card stays as drawn */ });
+      /* The fusion block (six sections, or データ不足 with
+         its reasons) lands under the card once the Muse
+         marks and the scope are in.  A 高知ファイナル race is
+         must-complete: it never gets the app-only fallback. */
+      Promise.all([loadClaudeMarks(), loadScope()]).then(function (pair) {
+        if (!app.contains(cardBox)) return;
+        var entry = ((pair[1] || {}).races || {})[String(id)];
+        var strict = !!(entry && Array.isArray(entry.categories) &&
+          entry.categories.indexOf('kochiFinal') !== -1);
+        app.appendChild(fusionBox(detail, pair[0], strict));
+      }).catch(function () { /* no files: no fusion block */ });
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     loadRaceWithLiveOdds(id).then(function (detail) {
@@ -2737,15 +3055,6 @@
       var card = el('div', 'diag-horse');
       var head = el('div', 'diag-head');
       head.appendChild(el('span', 'diag-mark', String(h.mark || '')));
-      /* 注 is the 期待値馬 mark: its role （単 / 単・紐）
-         shows beside the mark here too (owner 2026-12-21) —
-         the block's signalRole first, the signals file's
-         entry as the fallback. */
-      if (h.mark === '注') {
-        var dgRole = h.signalRole ||
-          (sigByNo && sigByNo[no] && sigByNo[no].role);
-        if (dgRole) head.appendChild(signalRoleBadge(dgRole));
-      }
       head.appendChild(el('span', 'diag-no', no + '番'));
       head.appendChild(el('span', 'diag-name', String(src.name || '')));
       head.appendChild(el('span', 'diag-prob', '勝率 ' + formatProb(dispByNo[no] != null ? dispByNo[no] : h.probability)));
@@ -2768,18 +3077,6 @@
       var dg = diagnosisBlock(detail, {});
       if (dg) app.appendChild(dg);
       else app.appendChild(el('p', 'jushoshiki-none', '全頭診断はまだありません'));
-      /* The signals file lands async; when this race has any,
-         redraw the diagnosis once so the 注 horse's role badge
-         (for a block dealt before its signalRole was recorded)
-         lands beside its mark. */
-      loadSignals().then(function (signals) {
-        var entries = signalEntries(signals, id);
-        if (!entries.length || !dg || !app.contains(dg)) return;
-        var byNo = {};
-        entries.forEach(function (e) { byNo[Number(e.number)] = e; });
-        var dg2 = diagnosisBlock(detail, byNo);
-        if (dg2 && dg.parentNode) dg.parentNode.replaceChild(dg2, dg);
-      }).catch(function () { /* no signals file: page stays as drawn */ });
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     fetchJson(staticRaceUrl(id)).then(function (body) {
@@ -2801,7 +3098,6 @@
     else if (seg[0] === 'triple') renderTripleList();
     else if (seg[0] === 'b' && seg.length >= 2) renderRaceBets(seg.slice(1).join('/'));
     else if (seg[0] === 'd' && seg.length >= 2) renderDiagnosis(seg.slice(1).join('/'));
-    else if (seg[0] === 'signals') renderSignalList();
     else if (seg[0] === 'p' && seg.length >= 2) renderPickList(seg[1]);
     else if (seg[0] === 'r' && seg.length >= 2) renderRace(seg.slice(1).join('/'));
     else renderVenues();
