@@ -311,35 +311,10 @@
    "inScope": false
   },
   "nar-2026-12-22-金沢-03": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・近走のスピードが上位・距離が前走と近い。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        3
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 3,
-    "horseName": "インディクイーン",
-    "morningOdds": 2.4,
-    "reasons": [
-     "前に行ける（先行力がある）",
-     "近走のスピードが上位",
-     "距離が前走と近い"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-22-金沢-04": {
    "categories": [],
