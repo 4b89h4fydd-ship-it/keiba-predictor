@@ -21,7 +21,10 @@ These tests pin the fixed shape of arvexq/ui/static/app.js:
   racecard banner's own lines (厳選 plan on signal races,
   the ◎'s 複勝 on every race, the plan's ワイド on signal
   races), so list and card can never disagree;
-- the racecard keeps its mark column and its 買い目 banner.
+- the racecard keeps its mark column.  (Its 買い目 banner
+  retired on 2026-12-22 night, when the detail page's bets
+  moved into the fusion block; the list chips keep reading
+  the same listBetLines helper.)
 """
 from pathlib import Path
 import unittest
@@ -44,7 +47,7 @@ class ListBetsOnlyTest(unittest.TestCase):
         self.assertNotIn("fillSignalBadges", body)
 
     def test_category_list_has_no_signal_badges(self):
-        body = self._fn("renderPickList", "renderSignalList")
+        body = self._fn("renderPickList", "appendVenueSections")
         self.assertNotIn("fillSignalBadges", body)
         self.assertIn("appendListBetChip(sub, r.id)", body)
 
@@ -60,14 +63,13 @@ class ListBetsOnlyTest(unittest.TestCase):
         # helper must not gate on the result at all.
         self.assertNotIn("detail.result", body)
 
-    def test_banner_uses_the_same_lines_and_stays_after_settling(self):
-        self.assertIn(
-            "listBetLines(detail, detail.seisenPick, hasSignals)",
-            self.source)
-        banner = self.source[
-            self.source.index("var betBox = el('div', 'aim-bets'") - 2000:
-            self.source.index("var betBox = el('div', 'aim-bets'")]
-        self.assertNotIn("detail.result.status === '確定'", banner)
+    def test_racecard_banner_retired(self):
+        # 2026-12-22 night: the detail page's bets moved into
+        # the fusion block (絞るならこれ / 買い目一覧), so the
+        # in-card banner is gone; the helper lives on for the
+        # list chips.
+        self.assertNotIn("aim-bets", self.source)
+        self.assertIn("function listBetLines(", self.source)
 
     def test_settled_row_without_pick_keeps_its_bet_chip(self):
         body = self._fn("fillAimChip", "renderRaceList")
@@ -79,10 +81,10 @@ class ListBetsOnlyTest(unittest.TestCase):
         self.assertIn("listBetLines(detail, pick, entries.length > 0)", body)
         self.assertIn("'aim-list-chip list-bet'", body)
 
-    def test_racecard_keeps_marks_and_banner(self):
+    def test_racecard_keeps_its_mark_column(self):
         self.assertIn("tr.appendChild(el('td', 'mark', marks[row.number] || ''))",
                       self.source)
-        self.assertIn("el('span', 'aim-bets-label', '買い目')", self.source)
+        self.assertIn("el('td', 'mark mark-original', mk)", self.source)
 
 
 if __name__ == "__main__":
