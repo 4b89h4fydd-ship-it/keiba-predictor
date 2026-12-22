@@ -14,6 +14,14 @@ name: ARVEXQ Live Odds Static
 # the relay.  Prices are never invented: on a source failure the last
 # fetched body is republished as 'saved', or an explicit 'unavailable'
 # body when no fetch has ever succeeded.
+#
+# JRA-only on this lane (2026-12-23, owner decision): NAR odds are
+# owned by the VM lane (live_odds_vm.py, 5-minute cron), which reads
+# the same source the app does and must not be duplicated here.  This
+# workflow therefore cuts today's manifest to jra-* races before
+# generating (the VM lane cuts its own copy to nar-* the same way).
+# On a day with no JRA racing the manifest is removed and the
+# generator skips, leaving every committed file untouched.
 
 "on":
   workflow_dispatch:
@@ -66,7 +74,29 @@ jobs:
       - name: Generator regression (stubbed fetcher, no network)
         run: node tests/test_live_odds_static.mjs
 
-      - name: Generate static live-odds bodies for today (JST)
+      - name: Restrict today's manifest to JRA races (NAR is the VM lane's)
+        run: |
+          DATE=$(TZ=Asia/Tokyo date +%F)
+          python3 - "$DATE" <<'PYEOF'
+          import json, pathlib, sys
+          path = pathlib.Path('dist-live-relay/odds-sources') / f'{sys.argv[1]}.json'
+          if path.exists():
+              manifest = json.loads(path.read_text(encoding='utf-8'))
+              races = {rid: s for rid, s in (manifest.get('races') or {}).items()
+                       if rid.startswith('jra-')}
+              if races:
+                  manifest['races'] = races
+                  path.write_text(json.dumps(manifest, ensure_ascii=False),
+                                  encoding='utf-8')
+                  print(f'JRA_ONLY_MANIFEST races={len(races)}')
+              else:
+                  path.unlink()
+                  print('JRA_ONLY_MANIFEST races=0; manifest removed, generator will skip')
+          else:
+              print('JRA_ONLY_MANIFEST no manifest for today; generator will skip')
+          PYEOF
+
+      - name: Generate static live-odds bodies for today (JST, JRA only)
         run: |
           DATE=$(TZ=Asia/Tokyo date +%F)
           node scripts/arvexq_live_odds_static.mjs \
