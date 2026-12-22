@@ -552,6 +552,73 @@
     return { own: own, claude: claude, fused: own,
       overlap: [], claudeMissing: !claude.length };
   }
+  /* Bet construction for the トリプル・WIN5 fusion
+     sections (owner-approved sample, 2026-12-23): no
+     probabilities anywhere; the fused candidates are the
+     only base.  トリプル (50 yen a point, cap 100 points /
+     5,000 yen): a leg's pool is every ordered pair of its
+     fused candidates; the narrowed set is axis-flow — the
+     axis to its two partners plus the reverse of the top
+     partner (2-3 pairs a leg) — and the total is the
+     product across legs, trimmed back inside the cap.
+     WIN5 (100 yen a point, cap 50 points / 5,000 yen):
+     each leg is win-only, the pool total is the product of
+     the legs' candidate counts, and the narrowed set drops
+     trailing candidates leg by leg until the product fits
+     the cap.  Points and amounts are always shown. */
+  function fusionYenUnit(points, unit) {
+    return (points * unit).toLocaleString('ja-JP') + '円';
+  }
+  function triplePermPairs(nums) {
+    var pairs = [];
+    nums.forEach(function (f) {
+      nums.forEach(function (s) {
+        if (s !== f) pairs.push([f, s]);
+      });
+    });
+    return pairs;
+  }
+  function tripleNarrowPairs(nums) {
+    if (nums.length < 2) return [];
+    var pairs = [[nums[0], nums[1]]];
+    if (nums.length >= 3) pairs.push([nums[0], nums[2]]);
+    pairs.push([nums[1], nums[0]]);
+    return pairs;
+  }
+  function tripleNarrowTotal(legsPairs) {
+    return legsPairs.reduce(function (t, ps) {
+      return t * Math.max(1, ps.length);
+    }, 1);
+  }
+  function tripleCapNarrow(legsPairs) {
+    var out = legsPairs.map(function (ps) { return ps.slice(); });
+    while (tripleNarrowTotal(out) > 100) {
+      var idx = -1, max = 1;
+      out.forEach(function (ps, i) {
+        if (ps.length > max) { max = ps.length; idx = i; }
+      });
+      if (idx < 0) break;
+      out[idx].pop();
+    }
+    return out;
+  }
+  function win5NarrowLegs(legs) {
+    var out = legs.map(function (l) { return l.slice(); });
+    function total() {
+      return out.reduce(function (t, l) {
+        return t * Math.max(1, l.length);
+      }, 1);
+    }
+    while (total() > 50) {
+      var idx = -1, max = 1;
+      out.forEach(function (l, i) {
+        if (l.length > max) { max = l.length; idx = i; }
+      });
+      if (idx < 0) break;
+      out[idx].pop();
+    }
+    return out;
+  }
   function fusionLegNote(box) {
     var note = el('div', 'fusion-note',
       '※このレグはMuse候補がないため、自前候補のみで構成しています');
@@ -1300,9 +1367,11 @@
          買い目一覧 always render.  A leg with Muse
          candidates fuses by rank sum; a leg without them is
          built from the app's own candidates alone, with a
-         small note.  The published plan above stays the
-         絞るならこれ (its 50点・5,000円 cap is the plan's
-         own). */
+         small note.  The 買い目一覧 is the fused pool's
+         full product; 絞るならこれ is narrowed from the
+         fused candidates inside the 50点・5,000円 cap
+         (see win5NarrowLegs).  The published plan above
+         stays untouched. */
       var fusionWin5Box = el('div', 'fusion-box');
       fusionWin5Box.style.marginTop = '14px';
       app.appendChild(fusionWin5Box);
@@ -1316,10 +1385,11 @@
         var checks = races.map(function (race, i) {
           return res[i] ? fusionCheck(res[i], cm) : null;
         });
-        var total = 1, legLines = [];
+        var total = 1, legLines = [], fusedNums = [];
         races.forEach(function (race, i) {
           var v = fusionLegView(checks[i]);
           total *= Math.max(1, v.fused.length);
+          fusedNums.push(v.fused.map(function (f) { return f.number; }));
           fusionWin5Box.appendChild(el('h3', 'section-title',
             String(race.track || '') + ' ' + String(race.raceNumber) + 'R 候補'));
           if (v.claudeMissing) fusionLegNote(fusionWin5Box);
@@ -1338,12 +1408,21 @@
             v.fused.map(function (f) { return f.number; }).join('.'));
         });
         fusionWin5Box.appendChild(fusionSection(
-          '買い目一覧（融合候補・全組み合わせ ' + total + '点）', legLines));
-        if (plan && plan.points) {
-          fusionWin5Box.appendChild(fusionSection('絞るならこれ！',
-            ['上の正式買い目のとおり（合計 ' + plan.points + '点）']));
-        }
-      }).catch(function () { /* materials missing: no section */ });
+          '買い目一覧（融合候補・全組み合わせ ' + total + '点＝' +
+            fusionYenUnit(total, 100) + '）', legLines));
+        var nLegs = win5NarrowLegs(fusedNums);
+        var nTotal = nLegs.reduce(function (t, l) {
+          return t * Math.max(1, l.length);
+        }, 1);
+        var nLines = nLegs.map(function (l, i) {
+          return 'WIN' + (i + 1) + ' ' + String(races[i].track || '') + ' ' +
+            String(races[i].raceNumber) + 'R：' + l.join('.');
+        });
+        nLines.push('合計 ' + nTotal + '点（' + fusionYenUnit(nTotal, 100) + '）');
+        fusionWin5Box.appendChild(fusionSection(
+          '絞るならこれ！（' + nTotal + '点＝' + fusionYenUnit(nTotal, 100) + '）',
+          nLines));
+      }).catch(function () { /* load failure: no section */ });
     }).catch(function () {
       jushoshikiShell('WIN5');
       app.appendChild(el('p', 'jushoshiki-none', 'WIN5：本日対象なし'));
@@ -1622,8 +1701,11 @@
          買い目一覧 always render.  A leg with Muse
          candidates fuses by rank sum; a leg without them is
          built from the app's own candidates alone, with a
-         small note.  The published plan above stays the
-         絞るならこれ. */
+         small note.  The 買い目一覧 is every ordered pair
+         of each leg's fused candidates; 絞るならこれ is
+         the axis-flow narrowing inside the 100点・5,000円
+         cap at 50 yen a point (see tripleNarrowPairs).
+         The published plan above stays untouched. */
       var fusionTripleBox = el('div', 'fusion-box');
       fusionTripleBox.style.marginTop = '14px';
       app.appendChild(fusionTripleBox);
@@ -1637,8 +1719,11 @@
         var checks = races.map(function (race, i) {
           return res[i] ? fusionCheck(res[i], cm) : null;
         });
+        var permCounts = [], fusedNumsT = [];
         races.forEach(function (race, i) {
           var v = fusionLegView(checks[i]);
+          var nums = v.fused.map(function (f) { return f.number; });
+          fusedNumsT.push(nums);
           fusionTripleBox.appendChild(el('h3', 'section-title',
             String(race.track || '') + ' ' + String(race.raceNumber) + 'R 候補'));
           if (v.claudeMissing) fusionLegNote(fusionTripleBox);
@@ -1652,21 +1737,34 @@
             [v.overlap.length
               ? v.overlap.map(function (o) { return o.number + '番'; }).join(' ・ ')
               : 'なし']));
-          var pairs = [];
-          v.fused.forEach(function (f) {
-            v.fused.forEach(function (s) {
-              if (s.number !== f.number) pairs.push(f.number + '-' + s.number);
-            });
-          });
+          var pairs = triplePermPairs(nums);
+          permCounts.push(pairs.length);
           fusionTripleBox.appendChild(fusionSection(
             '買い目一覧（融合候補の馬単ペア・' + pairs.length + '点）',
-            [pairs.join('、')]));
+            [pairs.map(function (p) { return p[0] + '-' + p[1]; }).join('、')]));
         });
-        if (tHonsen && tHonsen.points) {
-          fusionTripleBox.appendChild(fusionSection('絞るならこれ！',
-            ['上の正式買い目のとおり（合計 ' + tHonsen.points + '点）']));
-        }
-      }).catch(function () { /* materials missing: no section */ });
+        var pTotal = permCounts.reduce(function (t, n) {
+          return t * Math.max(1, n);
+        }, 1);
+        fusionTripleBox.appendChild(fusionSection(
+          '買い目一覧（全レグの組み合わせ ' + pTotal + '点＝' +
+            fusionYenUnit(pTotal, 50) + '）',
+          races.map(function (race, i) {
+            return String(race.track || '') + ' ' + String(race.raceNumber) +
+              'R：' + permCounts[i] + '点';
+          })));
+        var nPairs = tripleCapNarrow(fusedNumsT.map(tripleNarrowPairs));
+        var nt = tripleNarrowTotal(nPairs);
+        var nLines = nPairs.map(function (ps, i) {
+          return String(races[i].track || '') + ' ' +
+            String(races[i].raceNumber) + 'R：' +
+            ps.map(function (p) { return p[0] + '-' + p[1]; }).join('／');
+        });
+        nLines.push('合計 ' + nt + '点（' + fusionYenUnit(nt, 50) + '）');
+        fusionTripleBox.appendChild(fusionSection(
+          '絞るならこれ！（' + nt + '点＝' + fusionYenUnit(nt, 50) + '）',
+          nLines));
+      }).catch(function () { /* load failure: no section */ });
     }).catch(function () {
       jushoshikiShell('トリプル馬単');
       app.appendChild(el('p', 'jushoshiki-none', 'トリプル馬単：本日は対象開催なし'));
