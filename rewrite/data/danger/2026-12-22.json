@@ -13,7 +13,7 @@
    "地方の21/48レースで朝の材料のオッズが無く、アプリの出馬表のオッズを使用"
   ],
   "warnings": [
-   "地方の16レースでネット競馬の出走表が無い（騎手・調教師を不明として扱う）"
+   "地方の13レースでネット競馬の出走表が無い（騎手・調教師を不明として扱う）"
   ]
  },
  "races": {
@@ -335,7 +335,7 @@
      "popularity": 1,
      "morningOdds": 1.7,
      "ownRank": 1,
-     "jockey": "渡邊竜",
+     "jockey": "渡辺竜也",
      "danger": false
     },
     {
@@ -344,7 +344,7 @@
      "popularity": 2,
      "morningOdds": 5.5,
      "ownRank": 2,
-     "jockey": "加藤聡",
+     "jockey": "加藤聡一",
      "danger": false
     }
    ]
@@ -362,8 +362,8 @@
      "name": "ヨッシーリオ",
      "popularity": 1,
      "morningOdds": 1.8,
-     "ownRank": 4,
-     "jockey": "加藤聡",
+     "ownRank": 3,
+     "jockey": "加藤聡一",
      "danger": false
     },
     {
@@ -371,19 +371,19 @@
      "name": "スティルアローン",
      "popularity": 2,
      "morningOdds": 5.3,
-     "ownRank": 5,
-     "jockey": "大畑慧",
+     "ownRank": 6,
+     "jockey": "大畑慧悟",
      "danger": true,
      "reasons": [
       {
-       "key": "jock_trk_wr",
-       "text": "騎手のこのコースの勝率がメンバー12頭中8番目",
-       "rank": 8,
+       "key": "behind_avg3",
+       "text": "近3走の勝ち馬との差がメンバー12頭中7番目",
+       "rank": 7,
        "of": 12
       },
       {
-       "key": "behind_avg3",
-       "text": "近3走の勝ち馬との差がメンバー12頭中7番目",
+       "key": "jock_trk_wr",
+       "text": "騎手のこのコースの勝率がメンバー12頭中7番目",
        "rank": 7,
        "of": 12
       }
@@ -405,7 +405,7 @@
      "popularity": 1,
      "morningOdds": 2.9,
      "ownRank": 1,
-     "jockey": "今井貴",
+     "jockey": "今井貴大",
      "danger": false
     },
     {
@@ -414,7 +414,7 @@
      "popularity": 2,
      "morningOdds": 3.0,
      "ownRank": 2,
-     "jockey": "塚本征",
+     "jockey": "塚本征吾",
      "danger": false
     }
    ]
