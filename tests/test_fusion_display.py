@@ -44,7 +44,7 @@ class FusionDisplayTest(unittest.TestCase):
 
     def test_claude_marks_come_from_their_own_file(self):
         self.assertIn("api-static/claude-marks/", self.source)
-        self.assertIn("function loadClaudeMarks()", self.source)
+        self.assertIn("function loadClaudeMarks(dateOverride)", self.source)
         self.assertIn("function claudeMarksEntry(", self.source)
 
     def test_fusion_check_names_what_is_missing(self):
