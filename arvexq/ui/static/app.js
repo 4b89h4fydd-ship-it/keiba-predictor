@@ -450,9 +450,11 @@
      horses, at most 8).  A race missing any material does
      not show the six sections: it shows データ不足 with the
      reasons, and its marks and bets fall back to the app's
-     own marks alone — except the must-complete products
-     （高知ファイナル here; トリプル・WIN5 on their own
-     pages), which never fall back. */
+     own marks alone — except 高知ファイナル on the
+     detail, which never falls back.  トリプル・WIN5 on
+     their own pages always render their candidate sections
+     (owner order 2026-12-23), composing a Muse-less leg
+     from the app's candidates alone (see fusionLegView). */
   var FUSION_MARKS = ['◎', '○', '▲', '△', '☆', '注'];
   function fusionMarkSort(a, b) {
     var d = FUSION_MARKS.indexOf(a.mark) - FUSION_MARKS.indexOf(b.mark);
@@ -531,6 +533,32 @@
   }
   function fusionMarksLine(list) {
     return list.map(function (m) { return m.mark + m.number; }).join(' ');
+  }
+  /* One leg's view for the トリプル・WIN5 candidate
+     sections (owner order 2026-12-23: "トリプル、ウィン5は
+     絶対にだせや" — the sections always render; there is
+     no completeness gate).  A leg with Muse candidates
+     fuses by rank sum as before; a leg without them is
+     built from the app's own candidates alone （融合候補 =
+     自前候補の並び) and flagged, so the caller can add a
+     small note. */
+  function fusionLegView(check) {
+    var own = check ? check.own : [];
+    var claude = check ? check.claude : [];
+    if (claude.length && check.fused.length) {
+      return { own: own, claude: claude, fused: check.fused,
+        overlap: check.overlap, claudeMissing: false };
+    }
+    return { own: own, claude: claude, fused: own,
+      overlap: [], claudeMissing: !claude.length };
+  }
+  function fusionLegNote(box) {
+    var note = el('div', 'fusion-note',
+      '※このレグはMuse候補がないため、自前候補のみで構成しています');
+    note.style.fontSize = '11px';
+    note.style.color = '#757575';
+    note.style.marginBottom = '8px';
+    box.appendChild(note);
   }
   /* Bets from one ordered mark list — the fused marks when
      the race is complete, the app's own marks on a データ不足
@@ -1265,13 +1293,16 @@
         app.appendChild(el('p', 'bets-sum',
           '合計 ' + plan.points + '点（' + (plan.points * 100).toLocaleString('ja-JP') + '円）'));
       }
-      /* Fusion candidate comparison (2026-12-22 night):
-         WIN5 is must-complete, like the triple — the per-leg
-         自前候補 / Claude候補 / 融合候補 / 被り sections and
-         the fused 買い目一覧 appear only when every leg has
-         both sides' materials; no app-only fallback.  The
-         published plan above stays the 絞るならこれ (its
-         50点・5,000円 cap is the plan's own). */
+      /* Fusion candidate comparison (2026-12-22 night;
+         gate removed 2026-12-23, owner order "トリプル、
+         ウィン5は絶対にだせや"): the per-leg 自前候補 /
+         Muse候補 / 融合候補 / 被り sections and the fused
+         買い目一覧 always render.  A leg with Muse
+         candidates fuses by rank sum; a leg without them is
+         built from the app's own candidates alone, with a
+         small note.  The published plan above stays the
+         絞るならこれ (its 50点・5,000円 cap is the plan's
+         own). */
       var fusionWin5Box = el('div', 'fusion-box');
       fusionWin5Box.style.marginTop = '14px';
       app.appendChild(fusionWin5Box);
@@ -1285,26 +1316,26 @@
         var checks = races.map(function (race, i) {
           return res[i] ? fusionCheck(res[i], cm) : null;
         });
-        if (checks.some(function (c) { return !c || !c.complete; })) return;
         var total = 1, legLines = [];
         races.forEach(function (race, i) {
-          var c = checks[i];
-          total *= c.fused.length;
+          var v = fusionLegView(checks[i]);
+          total *= Math.max(1, v.fused.length);
           fusionWin5Box.appendChild(el('h3', 'section-title',
             String(race.track || '') + ' ' + String(race.raceNumber) + 'R 候補'));
+          if (v.claudeMissing) fusionLegNote(fusionWin5Box);
           fusionWin5Box.appendChild(fusionSection('自前候補（アプリ）',
-            [fusionMarksLine(c.own)]));
+            [fusionMarksLine(v.own)]));
           fusionWin5Box.appendChild(fusionSection('Muse候補',
-            [fusionMarksLine(c.claude)]));
+            [v.claude.length ? fusionMarksLine(v.claude) : 'なし']));
           fusionWin5Box.appendChild(fusionSection('融合候補',
-            [fusionMarksLine(c.fused)], true));
+            [fusionMarksLine(v.fused)], true));
           fusionWin5Box.appendChild(fusionSection('被り（両方に挙がった馬）',
-            [c.overlap.length
-              ? c.overlap.map(function (o) { return o.number + '番'; }).join(' ・ ')
+            [v.overlap.length
+              ? v.overlap.map(function (o) { return o.number + '番'; }).join(' ・ ')
               : 'なし']));
           legLines.push('WIN' + (i + 1) + ' ' + String(race.track || '') + ' ' +
             String(race.raceNumber) + 'R：' +
-            c.fused.map(function (f) { return f.number; }).join('.'));
+            v.fused.map(function (f) { return f.number; }).join('.'));
         });
         fusionWin5Box.appendChild(fusionSection(
           '買い目一覧（融合候補・全組み合わせ ' + total + '点）', legLines));
@@ -1584,12 +1615,14 @@
         app.appendChild(el('p', 'bets-sum',
           '合計 ' + totalPoints + '点（' + (totalPoints * 100).toLocaleString('ja-JP') + '円）'));
       }
-      /* Fusion candidate comparison (2026-12-22 night):
-         トリプル馬単 is must-complete — the per-leg 自前候補 /
-         Claude候補 / 融合候補 / 被り sections and the fused
-         買い目一覧 appear only when every leg has both
-         sides' materials; there is no app-only fallback
-         here.  The published plan above stays the
+      /* Fusion candidate comparison (2026-12-22 night;
+         gate removed 2026-12-23, owner order "トリプル、
+         ウィン5は絶対にだせや"): the per-leg 自前候補 /
+         Muse候補 / 融合候補 / 被り sections and the fused
+         買い目一覧 always render.  A leg with Muse
+         candidates fuses by rank sum; a leg without them is
+         built from the app's own candidates alone, with a
+         small note.  The published plan above stays the
          絞るならこれ. */
       var fusionTripleBox = el('div', 'fusion-box');
       fusionTripleBox.style.marginTop = '14px';
@@ -1604,24 +1637,24 @@
         var checks = races.map(function (race, i) {
           return res[i] ? fusionCheck(res[i], cm) : null;
         });
-        if (checks.some(function (c) { return !c || !c.complete; })) return;
         races.forEach(function (race, i) {
-          var c = checks[i];
+          var v = fusionLegView(checks[i]);
           fusionTripleBox.appendChild(el('h3', 'section-title',
             String(race.track || '') + ' ' + String(race.raceNumber) + 'R 候補'));
+          if (v.claudeMissing) fusionLegNote(fusionTripleBox);
           fusionTripleBox.appendChild(fusionSection('自前候補（アプリ）',
-            [fusionMarksLine(c.own)]));
+            [fusionMarksLine(v.own)]));
           fusionTripleBox.appendChild(fusionSection('Muse候補',
-            [fusionMarksLine(c.claude)]));
+            [v.claude.length ? fusionMarksLine(v.claude) : 'なし']));
           fusionTripleBox.appendChild(fusionSection('融合候補',
-            [fusionMarksLine(c.fused)], true));
+            [fusionMarksLine(v.fused)], true));
           fusionTripleBox.appendChild(fusionSection('被り（両方に挙がった馬）',
-            [c.overlap.length
-              ? c.overlap.map(function (o) { return o.number + '番'; }).join(' ・ ')
+            [v.overlap.length
+              ? v.overlap.map(function (o) { return o.number + '番'; }).join(' ・ ')
               : 'なし']));
           var pairs = [];
-          c.fused.forEach(function (f) {
-            c.fused.forEach(function (s) {
+          v.fused.forEach(function (f) {
+            v.fused.forEach(function (s) {
               if (s.number !== f.number) pairs.push(f.number + '-' + s.number);
             });
           });
