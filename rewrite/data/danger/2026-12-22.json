@@ -13,7 +13,7 @@
    "地方の21/48レースで朝の材料のオッズが無く、アプリの出馬表のオッズを使用"
   ],
   "warnings": [
-   "地方の13レースでネット競馬の出走表が無い（騎手・調教師を不明として扱う）"
+   "地方の10レースでネット競馬の出走表が無い（騎手・調教師を不明として扱う）"
   ]
  },
  "races": {
@@ -151,7 +151,7 @@
      "name": "ルージュシャラポワ",
      "popularity": 2,
      "morningOdds": 6.2,
-     "ownRank": 5,
+     "ownRank": 7,
      "jockey": "丸野勝虎",
      "danger": true,
      "reasons": [
@@ -362,7 +362,7 @@
      "name": "ヨッシーリオ",
      "popularity": 1,
      "morningOdds": 1.8,
-     "ownRank": 3,
+     "ownRank": 2,
      "jockey": "加藤聡一",
      "danger": false
     },
@@ -403,7 +403,7 @@
      "horseNumber": 10,
      "name": "ソレーヌ",
      "popularity": 1,
-     "morningOdds": 2.9,
+     "morningOdds": 2.3,
      "ownRank": 1,
      "jockey": "今井貴大",
      "danger": false
@@ -412,7 +412,7 @@
      "horseNumber": 1,
      "name": "レマンノソヨカゼ",
      "popularity": 2,
-     "morningOdds": 3.0,
+     "morningOdds": 3.9,
      "ownRank": 2,
      "jockey": "塚本征吾",
      "danger": false
@@ -431,24 +431,50 @@
      "horseNumber": 7,
      "name": "ペリバジャ",
      "popularity": 1,
-     "morningOdds": 1.8,
-     "ownRank": 4,
-     "jockey": "小笠羚",
-     "danger": false
-    },
-    {
-     "horseNumber": 8,
-     "name": "ミヤムーブメント",
-     "popularity": 2,
-     "morningOdds": 6.8,
+     "morningOdds": 3.4,
      "ownRank": 6,
-     "jockey": "塚本征",
+     "jockey": "小笠原羚",
      "danger": true,
      "reasons": [
       {
-       "key": "track_fig",
-       "text": "このコースでの自前タイム指数がメンバー12頭中7番目",
+       "key": "fin_avg3",
+       "text": "近3走の着順がメンバー12頭中7番目",
        "rank": 7,
+       "of": 12
+      },
+      {
+       "key": "jock_trk_wr",
+       "text": "騎手のこのコースの勝率がメンバー12頭中7番目",
+       "rank": 7,
+       "of": 12
+      }
+     ]
+    },
+    {
+     "horseNumber": 1,
+     "name": "ナムラカメコ",
+     "popularity": 2,
+     "morningOdds": 5.3,
+     "ownRank": 9,
+     "jockey": "細川智史",
+     "danger": true,
+     "reasons": [
+      {
+       "key": "same_fin",
+       "text": "同じ馬場・距離帯での着順がメンバー12頭中9番目",
+       "rank": 9,
+       "of": 12
+      },
+      {
+       "key": "track_fig",
+       "text": "このコースでの自前タイム指数がメンバー12頭中9番目",
+       "rank": 9,
+       "of": 12
+      },
+      {
+       "key": "fig_vs_field",
+       "text": "メンバー内での指数の位置がメンバー12頭中9番目",
+       "rank": 9,
        "of": 12
       }
      ]
@@ -469,7 +495,7 @@
      "popularity": 1,
      "morningOdds": 1.5,
      "ownRank": 1,
-     "jockey": "吉村智",
+     "jockey": "吉村智洋",
      "danger": false
     },
     {
@@ -478,7 +504,7 @@
      "popularity": 2,
      "morningOdds": 5.8,
      "ownRank": 5,
-     "jockey": "小谷哲",
+     "jockey": "小谷哲平",
      "danger": true,
      "reasons": [
       {
@@ -489,8 +515,8 @@
       },
       {
        "key": "jock_trk_wr",
-       "text": "騎手のこのコースの勝率がメンバー10頭中8番目",
-       "rank": 8,
+       "text": "騎手のこのコースの勝率がメンバー10頭中7番目",
+       "rank": 7,
        "of": 10
       },
       {
@@ -517,7 +543,7 @@
      "popularity": 1,
      "morningOdds": 16.8,
      "ownRank": 8,
-     "jockey": "井上幹",
+     "jockey": "井上幹太",
      "danger": true,
      "reasons": [
       {
@@ -546,7 +572,7 @@
      "popularity": 2,
      "morningOdds": 23.4,
      "ownRank": 3,
-     "jockey": "小谷周",
+     "jockey": "小谷周平",
      "danger": false
     }
    ]
@@ -563,7 +589,7 @@
      "horseNumber": 4,
      "name": "ワキノフラッシュ",
      "popularity": 1,
-     "morningOdds": 1.5,
+     "morningOdds": 1.8,
      "ownRank": 2,
      "jockey": "吉村智",
      "danger": false
@@ -572,7 +598,7 @@
      "horseNumber": 8,
      "name": "パープルパライソ",
      "popularity": 2,
-     "morningOdds": 3.2,
+     "morningOdds": 1.9,
      "ownRank": 1,
      "jockey": "廣瀬航",
      "danger": false
@@ -644,21 +670,21 @@
    "oddsSource": "app-card",
    "favourites": [
     {
-     "horseNumber": 10,
-     "name": "ヤングブラッド",
+     "horseNumber": 5,
+     "name": "ウエルカムキリシマ",
      "popularity": 1,
-     "morningOdds": 2.9,
-     "ownRank": 3,
-     "jockey": "南部楓",
+     "morningOdds": 2.2,
+     "ownRank": 1,
+     "jockey": "吉村智",
      "danger": false
     },
     {
-     "horseNumber": 5,
-     "name": "ウエルカムキリシマ",
+     "horseNumber": 10,
+     "name": "ヤングブラッド",
      "popularity": 2,
-     "morningOdds": 3.5,
-     "ownRank": 1,
-     "jockey": "吉村智",
+     "morningOdds": 3.4,
+     "ownRank": 3,
+     "jockey": "南部楓",
      "danger": false
     }
    ]
@@ -672,23 +698,42 @@
    "oddsSource": "app-card",
    "favourites": [
     {
+     "horseNumber": 5,
+     "name": "ビゼンカゲミツ",
+     "popularity": 1,
+     "morningOdds": 3.5,
+     "ownRank": 5,
+     "jockey": "笹田知",
+     "danger": true,
+     "reasons": [
+      {
+       "key": "fin_avg3",
+       "text": "近3走の着順がメンバー8頭中8番目",
+       "rank": 8,
+       "of": 8
+      },
+      {
+       "key": "resid_avg3",
+       "text": "位置取り・展開を差し引いた近走の内容がメンバー8頭中8番目",
+       "rank": 8,
+       "of": 8
+      },
+      {
+       "key": "behind_avg3",
+       "text": "近3走の勝ち馬との差がメンバー8頭中7番目",
+       "rank": 7,
+       "of": 8
+      }
+     ]
+    },
+    {
      "horseNumber": 3,
      "name": "アストレイ",
-     "popularity": 1,
-     "morningOdds": 3.2,
+     "popularity": 2,
+     "morningOdds": 4.0,
      "ownRank": 4,
      "jockey": "井上幹",
      "danger": false
-    },
-    {
-     "horseNumber": 8,
-     "name": "グランツルッカ",
-     "popularity": 2,
-     "morningOdds": 3.6,
-     "ownRank": 2,
-     "jockey": "小牧太",
-     "danger": false,
-     "note": "未出走のため判定なし"
     }
    ]
   },
@@ -837,7 +882,7 @@
    "raceNumber": 1,
    "postTime": "12:20",
    "title": "３歳未格付選抜馬",
-   "field": 11,
+   "field": 12,
    "oddsSource": "morning-materials",
    "favourites": [
     {
@@ -854,7 +899,7 @@
      "name": "ユイノレジスタンス",
      "popularity": 2,
      "morningOdds": 4.4,
-     "ownRank": 4,
+     "ownRank": 3,
      "jockey": "秋元耕成",
      "danger": false
     }

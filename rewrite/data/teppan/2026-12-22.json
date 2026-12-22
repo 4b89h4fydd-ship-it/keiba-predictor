@@ -1,11 +1,11 @@
 {
  "date": "2026-12-22",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-22T13:18:26+09:00",
+ "generatedAt": "2026-12-22T13:25:52+09:00",
  "trainedRaces": 23606,
  "marketCoef": 1.0491,
  "threshold": 0.2196,
- "racesChecked": 34,
+ "racesChecked": 38,
  "minOdds": 1.0,
  "record": {
   "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
@@ -15,6 +15,22 @@
   "placeROI": 0.88
  },
  "picks": [
+  {
+   "raceId": "nar-2026-12-22-金沢-03",
+   "track": "金沢",
+   "raceNumber": 3,
+   "startTime": "13:35",
+   "course": "ダート1500m",
+   "horseNumber": 3,
+   "name": "インディクイーン",
+   "morningOdds": 2.4,
+   "score": 0.2484,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "近走のスピードが上位",
+    "距離が前走と近い"
+   ]
+  },
   {
    "raceId": "nar-2026-12-22-名古屋-02",
    "track": "名古屋",
