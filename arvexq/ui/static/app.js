@@ -1294,7 +1294,7 @@
             String(race.track || '') + ' ' + String(race.raceNumber) + 'R 候補'));
           fusionWin5Box.appendChild(fusionSection('自前候補（アプリ）',
             [fusionMarksLine(c.own)]));
-          fusionWin5Box.appendChild(fusionSection('Claude候補',
+          fusionWin5Box.appendChild(fusionSection('Muse候補',
             [fusionMarksLine(c.claude)]));
           fusionWin5Box.appendChild(fusionSection('融合候補',
             [fusionMarksLine(c.fused)], true));
@@ -1611,7 +1611,7 @@
             String(race.track || '') + ' ' + String(race.raceNumber) + 'R 候補'));
           fusionTripleBox.appendChild(fusionSection('自前候補（アプリ）',
             [fusionMarksLine(c.own)]));
-          fusionTripleBox.appendChild(fusionSection('Claude候補',
+          fusionTripleBox.appendChild(fusionSection('Muse候補',
             [fusionMarksLine(c.claude)]));
           fusionTripleBox.appendChild(fusionSection('融合候補',
             [fusionMarksLine(c.fused)], true));
