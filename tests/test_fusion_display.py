@@ -12,9 +12,12 @@ rules decided the same night:
   pool of both sides' marked horses, at most 8);
 - a race missing any material shows データ不足 with the
   reasons and falls back to the app's own marks and the
-  bets built from them — except the must-complete products
-  （高知ファイナル on the detail, トリプル・WIN5 on their
-  pages), which never fall back;
+  bets built from them — except 高知ファイナル on the
+  detail, which never falls back;
+- トリプル・WIN5 always render their candidate sections
+  (owner order 2026-12-23, "絶対にだせや"): a leg without
+  Muse candidates is composed from the app's own
+  candidates alone, with a small note;
 - the venue race list marks a データ不足 race on its row;
 - 厳選 excludes データ不足 races (list and home count);
 - the 期待値馬 display is gone: no badges, no role chips,
@@ -88,13 +91,21 @@ class FusionDisplayTest(unittest.TestCase):
         home = self._fn("renderVenues", "renderPickList")
         self.assertIn("fusionCheck(res[i], cm).complete", home)
 
-    def test_triple_and_win5_sections_are_gated_on_completeness(self):
+    def test_triple_and_win5_sections_always_render(self):
+        # owner order 2026-12-23: "トリプル、ウィン5は絶対に
+        # だせや" — no completeness gate; a Muse-less leg is
+        # composed from the app's own candidates alone.
         triple = self._fn("renderTripleList", "scopeRows")
         self.assertIn("fusionCheck(res[i], cm)", triple)
-        self.assertIn("!c || !c.complete", triple)
+        self.assertIn("fusionLegView(checks[i])", triple)
+        self.assertNotIn("!c || !c.complete", triple)
         win5 = self._fn("renderWin5List", "triplePostedPlan")
         self.assertIn("fusionCheck(res[i], cm)", win5)
-        self.assertIn("!c || !c.complete", win5)
+        self.assertIn("fusionLegView(checks[i])", win5)
+        self.assertNotIn("!c || !c.complete", win5)
+        view = self._fn("fusionLegView", "fusionLegNote")
+        self.assertIn("claudeMissing: !claude.length", view)
+        self.assertIn("fused: own", view)
 
     def test_expected_value_display_is_gone(self):
         self.assertNotIn("signalBadge(", self.source)
