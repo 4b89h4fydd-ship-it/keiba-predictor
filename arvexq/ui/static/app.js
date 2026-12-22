@@ -100,7 +100,12 @@
   }
   function overlayLiveOdds(detail, live) {
     if (!live || !live.ok || String(live.race_id || '') !== String(detail.id || '')) return null;
-    if (detail.result && detail.result.status === '確定') return null;
+    /* Settled races take the overlay too (fix, 2026-12-23:
+       the pack's odds freeze at their last fetch — 名古屋12R
+       sat at its 18:19 values (1番 8.8) — while the live file
+       carries the official final odds (1番 6.0); skipping the
+       overlay once the result landed left the stale pack odds
+       on screen forever, which is what the owner saw). */
     /* 売れてる (2026-12-10): horses under 10x whose odds fell 18% or
        more against about 15 minutes before the off, marked by the
        odds-history job within 12 minutes of the off. */
@@ -2802,15 +2807,38 @@
          The racecard keeps its other tags; WIN5 / triple keep
          theirs. */
       var tags = el('nav', 'bet-tags');
-      /* 全頭診断 tag (owner order 2026-12-08: "説明は全頭診断のタグを
-         作ってそこにいれて"): the original's per-horse reasons live
-         on their own page (#/d/<id>), not under the names. */
-      if (Array.isArray(originalBlock(detail).horses) && originalBlock(detail).horses.length) {
-        var dgChip = el('a', 'bet-chip', '全頭診断');
-        dgChip.href = '#/d/' + encodeURIComponent(String(id));
-        tags.appendChild(dgChip);
-      }
+      /* The 全頭診断 tag is gone (owner order 2026-12-23):
+         the detail carries exactly two tabs — 出走表 and
+         印・買い目 — and the diagnosis page keeps existing
+         without a link from here. */
       app.appendChild(tags);
+      /* Detail tabs (owner order 2026-12-23, with photos):
+         「出走表」 and 「印・買い目」 only; the marks and the
+         bets are not split — the fusion block's six sections
+         live together in the second tab. */
+      var tabs = el('nav', 'race-tabs');
+      var tabCardBtn = el('button', 'race-tab active', '出走表');
+      var tabFusionBtn = el('button', 'race-tab', '印・買い目');
+      tabs.appendChild(tabCardBtn);
+      tabs.appendChild(tabFusionBtn);
+      app.appendChild(tabs);
+      var cardPanel = el('div', 'race-tab-panel');
+      var fusionPanel = el('div', 'race-tab-panel');
+      fusionPanel.style.display = 'none';
+      tabCardBtn.addEventListener('click', function () {
+        tabCardBtn.className = 'race-tab active';
+        tabFusionBtn.className = 'race-tab';
+        cardPanel.style.display = '';
+        fusionPanel.style.display = 'none';
+      });
+      tabFusionBtn.addEventListener('click', function () {
+        tabFusionBtn.className = 'race-tab active';
+        tabCardBtn.className = 'race-tab';
+        fusionPanel.style.display = '';
+        cardPanel.style.display = 'none';
+      });
+      app.appendChild(cardPanel);
+      app.appendChild(fusionPanel);
       var oddsLabel = (detail.result && detail.result.status === '確定') ? '' : oddsTimeLabel(detail);
       if (oddsLabel) app.appendChild(el('p', 'odds-time', oddsLabel));
       var marks = marksByNumber(detail);
@@ -2851,8 +2879,12 @@
         cardBox.textContent = '';
         var table = el('table', 'racecard');
         var colgroup = document.createElement('colgroup');
-        (hasFp ? ['col-number', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob']
-               : ['col-number', 'col-mark', 'col-name', 'col-oddspop', 'col-winprob']).forEach(function (c) {
+        /* Card columns (owner order 2026-12-23, corrected the
+           same night): 馬番 / 馬名 / オッズ・人気 only — the
+           mark column, the 勝率 column and the per-horse
+           direction record line under the name are removed;
+           the marks live in the 印・買い目 tab. */
+        ['col-number', 'col-name', 'col-oddspop'].forEach(function (c) {
           var col = document.createElement('col');
           col.className = c;
           colgroup.appendChild(col);
@@ -2873,32 +2905,15 @@
           return th;
         }
         htr.appendChild(headTh('number', '馬番', null, true));
-        if (!hasFp) htr.appendChild(el('th', 'mark', ''));
-        if (hasFp) htr.appendChild(el('th', 'mark mark-original', ''));
         htr.appendChild(el('th', 'name', '馬名'));
         htr.appendChild(headTh('oddspop', 'オッズ・人気', 'odds', true));
-        htr.appendChild(headTh('winprob', '勝率', 'winprob', false));
         thead.appendChild(htr);
         table.appendChild(thead);
         var tbody = el('tbody');
         var rows = raceRows(detail);
-        var blend = mode === 'original' ? blendedByNumber(rows, fpByNo, detail) : null;
-        var dispByNo = displayProbByNumber(detail);
-        var probOf = function (row) {
-          if (blend && blend[row.number]) return blend[row.number].prob;
-          var fp = fpByNo[row.number] || null;
-          if (mode === 'original' && fp) {
-            return dispByNo[row.number] != null ? dispByNo[row.number] : fp.probability;
-          }
-          return row.winProb;
-        };
         if (sortKey) {
-          var keyOf = function (row) {
-            if (sortKey === 'odds') return row.winOdds;
-            return probOf(row);
-          };
           rows = rows.slice().sort(function (a, b) {
-            var ka = keyOf(a), kb = keyOf(b);
+            var ka = a.winOdds, kb = b.winOdds;
             if (ka == null && kb == null) return a.number - b.number;
             if (ka == null) return 1;
             if (kb == null) return -1;
@@ -2911,15 +2926,6 @@
           var tr = el('tr');
           var waku = row.frame >= 1 && row.frame <= 8 ? ' waku' + row.frame : '';
           tr.appendChild(el('td', 'number' + waku, row.number));
-          if (!hasFp) tr.appendChild(el('td', 'mark', marks[row.number] || ''));
-          if (hasFp) {
-            /* 印 = the original's own order, no odds (owner 2026-12-12:
-               "中央の印人気順になってるやん" -> new rank model, "今日からな").
-               The mixed 勝率 still uses the odds. */
-            var mk = fp && fp.mark ? fp.mark : '';
-            var mkTd = el('td', 'mark mark-original', mk);
-            tr.appendChild(mkTd);
-          }
           var nameTd = el('td', 'name');
           var hn = el('div', 'hname', row.name);
           var kfl = detail.kochiFlags && detail.kochiFlags[String(row.number)];
@@ -2954,15 +2960,12 @@
           nameTd.appendChild(hn);
           var sub = [row.sexAge, row.jockey, row.carriedWeight].filter(function (s) { return s; }).join(' ');
           nameTd.appendChild(el('div', 'hsub', sub));
-          var dirText = directionLine(horseByNo[row.number], dirToday);
-          if (dirText) nameTd.appendChild(el('div', 'hdir', dirText));
           tr.appendChild(nameTd);
           var opTd = el('td', 'oddspop');
           opTd.appendChild(el('div', oddsClass(row.winOdds) + ' odds-line', formatOdds(row.winOdds)));
           opTd.appendChild(el('div', 'pop-line',
             row.popularity != null ? String(row.popularity) + '人気' : ''));
           tr.appendChild(opTd);
-          tr.appendChild(el('td', 'winprob', formatProb(probOf(row))));
           tbody.appendChild(tr);
         });
         table.appendChild(tbody);
@@ -2984,7 +2987,7 @@
         if (combinedBox) cardBox.appendChild(combinedBox);
       };
       drawCard();
-      app.appendChild(cardBox);
+      cardPanel.appendChild(cardBox);
       /* Signals arrive async; a race carrying any gets the
          買い目 tag (2026-12-20 gate).  Nothing else is drawn
          from the signals file any more. */
@@ -3011,11 +3014,11 @@
          marks and the scope are in.  A 高知ファイナル race is
          must-complete: it never gets the app-only fallback. */
       Promise.all([loadClaudeMarks(), loadScope()]).then(function (pair) {
-        if (!app.contains(cardBox)) return;
+        if (!app.contains(fusionPanel)) return;
         var entry = ((pair[1] || {}).races || {})[String(id)];
         var strict = !!(entry && Array.isArray(entry.categories) &&
           entry.categories.indexOf('kochiFinal') !== -1);
-        app.appendChild(fusionBox(detail, pair[0], strict));
+        fusionPanel.appendChild(fusionBox(detail, pair[0], strict));
       }).catch(function () { /* no files: no fusion block */ });
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
