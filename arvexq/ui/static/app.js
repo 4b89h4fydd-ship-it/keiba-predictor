@@ -833,8 +833,8 @@
      by the 08:40 original job).  Resolves to null when the file
      does not exist yet or cannot be read; the home then falls
      back to the venue list, so the app never opens blank. */
-  function loadScope() {
-    var date = todayJst();
+  function loadScope(dateOverride) {
+    var date = dateOverride || todayJst();
     if (scopeCache && scopeCache.date === date) return Promise.resolve(scopeCache.body);
     return fetchJson(staticScopeUrl(date)).then(function (body) {
       if (!body || typeof body !== 'object' || !body.races) return null;
@@ -957,8 +957,12 @@
      Muse marks and the fusion display treats it as データ不足.
      No mechanical ranking is ever substituted here (owner
      order, 2026-12-22 night: "へんな解釈とかいれないで"). */
-  function loadClaudeMarks() {
-    var date = todayJst();
+  function loadClaudeMarks(dateOverride) {
+    /* The date defaults to today; a race detail passes its
+       own date so a past day's race reads its own day's marks
+       (fix, 2026-12-23: with today only, yesterday's races
+       reported Muse印が無い while their marks existed). */
+    var date = dateOverride || todayJst();
     if (claudeMarksCache && claudeMarksCache.date === date) return Promise.resolve(claudeMarksCache.body);
     return fetchJson(staticClaudeMarksUrl(date)).then(function (body) {
       var ok = body && typeof body === 'object' && body.races ? body : null;
@@ -3013,7 +3017,7 @@
          its reasons) lands under the card once the Muse
          marks and the scope are in.  A 高知ファイナル race is
          must-complete: it never gets the app-only fallback. */
-      Promise.all([loadClaudeMarks(), loadScope()]).then(function (pair) {
+      Promise.all([loadClaudeMarks(detail.date), loadScope(detail.date)]).then(function (pair) {
         if (!app.contains(fusionPanel)) return;
         var entry = ((pair[1] || {}).races || {})[String(id)];
         var strict = !!(entry && Array.isArray(entry.categories) &&
