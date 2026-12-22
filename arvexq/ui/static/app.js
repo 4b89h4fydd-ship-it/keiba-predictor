@@ -2008,7 +2008,9 @@
      plan, and the app never builds a plan itself. */
   /* 2026-12-12 (owner: "買い目タグ復活しといて"): the race bets page is
      back — 単勝・複勝・ワイド by the rule, and 3連複 / 3連単 built from
-     the marks as a small "夢枠". */
+     the marks as a small "夢枠".  (2026-12-22: the owner cut the
+     bets to 複勝・ワイドだけ — the 夢枠 section is gone, and the
+     ワイド is read from the published plan, see raceBetsBox.) */
   var RACE_BETS = true;
 
   function betsSections(detail) {
@@ -2086,13 +2088,29 @@
     }).catch(function () { renderMessage('レース情報がありません'); });
   }
 
-  function comb(n, k) {
-    var r = 1;
-    for (var i = 0; i < k; i++) r = r * (n - i) / (i + 1);
-    return Math.round(r);
+  /* The published plan's ワイド line (2026-12-22): the wide
+     combinations of preRaceBet, dotted per pair ("ワイド
+     10-7・10-2").  The bets page used to build its sections
+     from the marks alone and never read preRaceBet, so the
+     ワイド the publisher deals was shown nowhere (owner
+     report, Nagoya 9R). */
+  function wideBetLine(detail) {
+    var plan = detail.preRaceBet || {};
+    var items = Array.isArray(plan.items) ? plan.items : [];
+    var pairs = [];
+    items.forEach(function (b) {
+      if (!b || b.kind !== 'ワイド' || !Array.isArray(b.combos)) return;
+      b.combos.forEach(function (c) {
+        if (Array.isArray(c) && c.length === 2) pairs.push(c.map(Number).join('-'));
+      });
+    });
+    return pairs.length ? 'ワイド ' + pairs.join('・') : '';
   }
-  /* 買い目ページ: the ◎'s 複勝 (every race), the 厳選 pick
-     and the 3連 dream slot. */
+  /* 買い目ページ: the ◎'s 複勝 (every race), the published
+     plan's ワイド and the 厳選 pick.  The 3連 dream slot the
+     app used to build from the marks was removed on
+     2026-12-22 (owner: the bets are 複勝・ワイドだけ; the
+     generator no longer deals a 3連単 either, c76a4285). */
   function raceBetsBox(detail) {
     var rows = raceRows(detail), fp = fourPillarByNumber(detail);
     var blend = blendedByNumber(rows, fp, detail);
@@ -2112,10 +2130,20 @@
       wrap.appendChild(secP);
     }
     /* 買い目 gate (owner, 2026-12-20, "買い候補は期待値馬だけ"):
-       the 厳選 plan and the 3連 dream slot below are put forward
+       the ワイド and the 厳選 plan below are put forward
        only on races carrying an 期待値馬 (the day's signals
        file).  The ◎'s 複勝 above stays on every race. */
     if (!detail.hasSignals) return wrap.children.length ? wrap : null;
+    /* ワイド (2026-12-22): the published plan (preRaceBet)
+       carries the wide bet next to the place bet; show it in
+       its own section, in the plan's own combinations. */
+    var wideLine = wideBetLine(detail);
+    if (wideLine) {
+      var secW = el('section', 'bets-sec');
+      secW.appendChild(el('h3', 'bets-h', 'ワイド'));
+      secW.appendChild(el('p', 'bets-line', wideLine + '（各100円）'));
+      wrap.appendChild(secW);
+    }
     if (!blend) return wrap.children.length ? wrap : null;
     /* 厳選の買い目 (2026-12-16): the day's 厳選 pick for this
        race, nothing else — the old rule bets (確率×オッズが1以上・
@@ -2131,58 +2159,8 @@
       sec.appendChild(el('p', 'bets-line none', '見送り（厳選の対象外）'));
     }
     wrap.appendChild(sec);
-    /* 3連 夢枠: from the marks only; the probability is the mixed
-       勝率 through Harville. 6+ marks = a wide-open race, no 3連. */
-    var marked = rows.filter(function (r) { return fp[r.number] && fp[r.number].mark; })
-      .sort(function (a, b) { return '◎○▲△☆注'.indexOf(fp[a.number].mark) - '◎○▲△☆注'.indexOf(fp[b.number].mark) || fp[b.number].probability - fp[a.number].probability; });
-    var sec3 = el('section', 'bets-sec');
-    sec3.appendChild(el('h3', 'bets-h', '3連複・3連単（夢枠・印の馬から）'));
-    var m = marked.length;
-    if (m < 3) {
-      sec3.appendChild(el('p', 'bets-line none', '印が2頭の堅いレース：3連系は組みません'));
-    } else if (m >= 6) {
-      sec3.appendChild(el('p', 'bets-line none', '印が' + m + '頭の混戦：点数がふくらむので3連系は見送り'));
-    } else {
-      var prob = {}, nums = [];
-      rows.forEach(function (r) { if (blend[r.number]) { prob[r.number] = blend[r.number].prob; nums.push(r.number); } });
-      var top3 = {}, ordered = {};
-      (function rec(chosen, left, p) {
-        if (chosen.length === 3) {
-          var key = chosen.slice().sort(function (a, b) { return a - b; }).join('-');
-          top3[key] = (top3[key] || 0) + p;
-          ordered[chosen.join('>')] = p;
-          return;
-        }
-        var rest = 0;
-        left.forEach(function (n) { rest += prob[n]; });
-        if (rest <= 0) return;
-        left.forEach(function (n) {
-          rec(chosen.concat([n]), left.filter(function (x) { return x !== n; }), p * prob[n] / rest);
-        });
-      })([], nums, 1);
-      var mk = marked.map(function (r) { return r.number; });
-      var hit3 = 0;
-      for (var i = 0; i < m; i++) for (var j = i + 1; j < m; j++) for (var k = j + 1; k < m; k++) {
-        hit3 += top3[[mk[i], mk[j], mk[k]].sort(function (a, b) { return a - b; }).join('-')] || 0;
-      }
-      var pts3 = comb(m, 3);
-      sec3.appendChild(el('p', 'bets-line', '3連複　' + mk.join('・') + ' ボックス　' + pts3 + '点（' + pts3 * 100 + '円）　当たる見込み ' + pct1(hit3)));
-      var head = mk[0], rest = mk.slice(1), hitT = 0, ptsT = 0;
-      rest.forEach(function (b) {
-        rest.forEach(function (c) {
-          if (b === c) return;
-          ptsT++;
-          hitT += ordered[head + '>' + b + '>' + c] || 0;
-        });
-      });
-      sec3.appendChild(el('p', 'bets-line', '3連単　' + head + '番 1着固定 → ' + rest.join('・') + '　' + ptsT + '点（' + ptsT * 100 + '円）　当たる見込み ' + pct1(hitT)));
-      sec3.appendChild(el('p', 'bets-note', '3連系は控除率が高く（JRAで3連複25%・3連単27.5%）、基準で選んだ買い目ではありません。金額は決めた夢枠の中だけで。'));
-    }
-    wrap.appendChild(sec3);
     return wrap;
   }
-
-  function pct1(x) { return (Math.round(x * 1000) / 10).toFixed(1) + '%'; }
 
   /* WIN5 bets: the published plan itself — the win5 file's
      "plan" (the main-line plan), built by
@@ -2634,6 +2612,14 @@
           var hp = honmeiPlace(detail);
           if (hp && !(hasSignals && detail.seisenPick && seisenHasPlace(detail.seisenPick)))
             lines = lines.concat(['複勝 ' + hp.number + '番']);
+          /* ワイド (2026-12-22): the banner carried the place
+             bet alone; the published plan's wide bet joins it
+             on the races the bets are put forward on (the
+             期待値馬 gate, same as the bets page). */
+          if (hasSignals) {
+            var wideLine = wideBetLine(detail);
+            if (wideLine) lines = lines.concat([wideLine]);
+          }
           var betBox = el('div', 'aim-bets' + (lines.length ? '' : ' none'));
           betBox.appendChild(el('span', 'aim-bets-label', '買い目'));
           betBox.appendChild(el('span', 'aim-bets-body', lines.length
