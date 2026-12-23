@@ -18,6 +18,11 @@ rules decided the same night:
   (owner order 2026-12-23, "絶対にだせや"): a leg without
   Muse candidates is composed from the app's own
   candidates alone, with a small note;
+- 中央 (JRA) race details are the exception (owner
+  decision 2026-12-23 noon): 自前印 / Muse印 /
+  被り印（選出）/ 買い目一覧 on the app's own ◎ axis —
+  no 融合印, no 絞るならこれ.  地方 details keep the six
+  sections above;
 - the venue race list marks a データ不足 race on its row;
 - 厳選 excludes データ不足 races (list and home count);
 - the 期待値馬 display is gone: no badges, no role chips,
@@ -64,6 +69,28 @@ class FusionDisplayTest(unittest.TestCase):
                       "被り印（両方に挙がった馬）", "絞るならこれ！",
                       "買い目一覧"):
             self.assertIn(title, body)
+
+    def test_jra_detail_form_has_no_fusion_and_no_narrow(self):
+        # owner decision 2026-12-23 noon: a 中央 detail shows
+        # both mark sets, the overlap as the selection, and
+        # the bets on the app's own axis — nothing fused.
+        body = self._fn("appendJraSections", "fusionLegView")
+        for title in ("自前印（アプリ）", "Muse印", "被り印（選出）",
+                      "買い目一覧", "自前◎"):
+            self.assertIn(title, body)
+        self.assertNotIn("融合印", body)
+        self.assertNotIn("絞るならこれ", body)
+        # bets are built from the app's own marks, exactly
+        # like the app-only fallback
+        self.assertIn("fusionBets(detail, check.own,", body)
+
+    def test_fusion_box_branches_to_the_jra_form(self):
+        body = self._fn("fusionBox", "dataLackChip")
+        self.assertIn("isJraCircuit(detail)", body)
+        self.assertIn("appendJraSections(wrap, detail, check)", body)
+        helper = self._fn("isJraCircuit", "appendJraSections")
+        self.assertIn("c === '中央'", helper)
+        self.assertIn("c === 'JRA'", helper)
 
     def test_fusion_box_fallback_is_app_only_and_never_strict(self):
         body = self._fn("fusionBox", "dataLackChip")
