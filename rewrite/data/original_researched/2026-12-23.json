@@ -5523,8 +5523,8 @@
     "frontBack": "front",
     "frontBackSource": "today",
     "innerOuter": "outer",
-    "innerOuterSource": "history",
-    "todayRaces": 4
+    "innerOuterSource": "today",
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -5824,7 +5824,7 @@
     "note": "ハナ候補5頭の混戦で軸にできるほど抜けた馬がおらず、上位5頭のボックスにした"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:43:00+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-園田-07": {
    "version": "original-v2",
@@ -5848,9 +5848,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "today",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 4
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -6144,7 +6144,7 @@
     "note": "軸6が着差・位置取りとも堅く相手が混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:43:00+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-園田-08": {
    "version": "original-v2",
@@ -6167,9 +6167,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "today",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 4
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -6370,7 +6370,7 @@
     "note": "連勝中の5と中央芝未勝利好走から園田で2着の8が他より抜けているため馬連"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:43:00+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-園田-09": {
    "version": "original-v2",
@@ -6394,9 +6394,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "today",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 4
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -6678,7 +6678,7 @@
     "note": "軸1が位置取りと近走着差で堅く相手が混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:43:00+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-園田-10": {
    "version": "original-v2",
@@ -6702,9 +6702,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "today",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 4
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -7047,7 +7047,7 @@
     "note": "軸4は1230m勝ちと格の高い相手への好走で堅く、相手が7頭近くに散るため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:43:00+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-園田-11": {
    "version": "original-v2",
@@ -7071,9 +7071,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "today",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 4
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -7400,7 +7400,7 @@
     "note": "軸2は逃げて0.1秒差3着・0.0秒差2着と堅く、相手は11以下が混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:43:00+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-園田-12": {
    "version": "original-v2",
@@ -7422,9 +7422,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "today",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 4
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -7730,7 +7730,7 @@
     "note": "軸6は園田ダートで0.4・0.8秒差と詰め続けて堅く、相手は休み明けの1以下が混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:43:00+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-浦和-01": {
    "version": "original-v2",
@@ -12293,7 +12293,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 1
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -12600,7 +12600,7 @@
     "note": "軸の4番がＣ２に戻って堅く、相手は混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:20:13+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-金沢-04": {
    "version": "original-v2",
@@ -12624,7 +12624,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 1
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -12931,7 +12931,7 @@
     "note": "軸の1番が同距離で堅く、相手は混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:20:13+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-金沢-05": {
    "version": "original-v2",
@@ -12956,7 +12956,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 1
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -13267,7 +13267,7 @@
     "note": "軸の4番が好位で安定している一方、相手はC1好走組と逃げる8番で混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:20:13+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-金沢-06": {
    "version": "original-v2",
@@ -13292,7 +13292,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 1
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -13526,7 +13526,7 @@
     "note": "逃げてC1で0.1秒差の3番と好位で連続好走の5番の上位2頭が抜けているため馬連"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:20:13+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-金沢-07": {
    "version": "original-v2",
@@ -13554,7 +13554,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 1
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -13861,7 +13861,7 @@
     "note": "3連勝中の7番が軸として堅く、相手はハイで残る好位組と差す9番まで混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:20:13+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-金沢-08": {
    "version": "original-v2",
@@ -13887,7 +13887,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 1
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -14194,7 +14194,7 @@
     "note": "好位から格上でも戦える9番を軸に、相手は差す5番・逃げる3番など脚質がばらけて混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:20:13+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-金沢-09": {
    "version": "original-v2",
@@ -14220,7 +14220,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 1
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -14495,7 +14495,7 @@
     "note": "6番の前走失速で軸の絶対感が薄く上位5頭は時計・着差が接近した混戦のためボックス"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:20:13+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-金沢-10": {
    "version": "original-v2",
@@ -14519,7 +14519,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 1
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -14845,7 +14845,7 @@
     "note": "2連勝中の10番を軸に、好位勢と単騎逃げの6番まで相手は混戦のため6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:20:13+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-金沢-11": {
    "version": "original-v2",
@@ -14870,7 +14870,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 1
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -15173,7 +15173,7 @@
     "note": "連勝中の7番を軸に、B2勝ち上がり組とB1安定組が入り混じる相手混戦のため6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:20:13+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   },
   "nar-2026-12-23-金沢-12": {
    "version": "original-v2",
@@ -15200,7 +15200,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 1
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -15511,7 +15511,7 @@
     "note": "A2実績馬とB1連勝組が入り混じり軸を1頭に絞り切れない混戦のため上位5頭ボックス"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T12:20:13+09:00"
+   "biasRefreshedAt": "2026-12-23T12:57:07+09:00"
   }
  },
  "withheld": {}
