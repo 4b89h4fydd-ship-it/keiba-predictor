@@ -1,12 +1,12 @@
 {
  "date": "2026-12-23",
- "updatedAt": "2026-12-23T15:53:10+09:00",
+ "updatedAt": "2026-12-23T15:57:14+09:00",
  "races": {
   "nar-2026-12-23-名古屋-04": [
    {
     "number": 9,
     "name": "セイスイカルメン",
-    "winOdds": 4.4,
+    "winOdds": 4.2,
     "role": "win"
    }
   ],
@@ -14,7 +14,7 @@
    {
     "number": 5,
     "name": "カワテンティアラ",
-    "winOdds": 2,
+    "winOdds": 2.1,
     "role": "win"
    }
   ],
@@ -148,25 +148,25 @@
    {
     "number": 1,
     "name": "メイショウボンテン",
-    "winOdds": 6,
+    "winOdds": 4.1,
     "role": "winPlace"
    },
    {
     "number": 2,
     "name": "ルビープリンセス",
-    "winOdds": 134,
+    "winOdds": 205.2,
     "role": "winPlace"
    },
    {
     "number": 3,
     "name": "アベニンマリア",
-    "winOdds": 31.9,
+    "winOdds": 39.8,
     "role": "winPlace"
    },
    {
     "number": 6,
     "name": "イヌボウノユウヒ",
-    "winOdds": 130.7,
+    "winOdds": 160.8,
     "role": "winPlace"
    }
   ],
@@ -174,7 +174,7 @@
    {
     "number": 8,
     "name": "ミスキャサリン",
-    "winOdds": 23.8,
+    "winOdds": 24.3,
     "role": "winPlace"
    }
   ],
@@ -182,13 +182,13 @@
    {
     "number": 6,
     "name": "サバイバルトゥルー",
-    "winOdds": 12.6,
+    "winOdds": 11.5,
     "role": "winPlace"
    },
    {
     "number": 9,
     "name": "スペシャルサンデー",
-    "winOdds": 9.7,
+    "winOdds": 9.1,
     "role": "winPlace"
    }
   ],
@@ -196,13 +196,13 @@
    {
     "number": 2,
     "name": "ショウガフクキタル",
-    "winOdds": 29,
+    "winOdds": 32,
     "role": "winPlace"
    },
    {
     "number": 6,
     "name": "シントーツバキ",
-    "winOdds": 41.2,
+    "winOdds": 45.4,
     "role": "winPlace"
    }
   ],
@@ -210,7 +210,7 @@
    {
     "number": 5,
     "name": "レグナム",
-    "winOdds": 21.2,
+    "winOdds": 21.3,
     "role": "winPlace"
    },
    {
@@ -224,13 +224,13 @@
    {
     "number": 3,
     "name": "グリグリグリュック",
-    "winOdds": 13,
+    "winOdds": 13.2,
     "role": "winPlace"
    },
    {
     "number": 5,
     "name": "アオイミモザ",
-    "winOdds": 17.3,
+    "winOdds": 17.2,
     "role": "winPlace"
    },
    {
@@ -242,7 +242,7 @@
    {
     "number": 9,
     "name": "ビスクウィザード",
-    "winOdds": 28.1,
+    "winOdds": 28.4,
     "role": "winPlace"
    }
   ]
