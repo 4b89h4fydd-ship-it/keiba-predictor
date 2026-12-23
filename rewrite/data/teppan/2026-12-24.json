@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-24",
+ "method": "teppan-benter-v1",
+ "generatedAt": "2026-12-24T08:20:51+09:00",
+ "trainedRaces": 23625,
+ "marketCoef": 1.0501,
+ "threshold": 0.2209,
+ "racesChecked": 47,
+ "minOdds": 1.0,
+ "record": {
+  "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
+  "horses": 1550,
+  "winRate": 0.561,
+  "winROI": 0.92,
+  "placeROI": 0.88
+ },
+ "picks": [
+  {
+   "raceId": "nar-2026-12-24-大井-10",
+   "track": "大井",
+   "raceNumber": 10,
+   "startTime": "20:10",
+   "course": "ダート2600m",
+   "horseNumber": 3,
+   "name": "マルカンラニ",
+   "morningOdds": 2.1,
+   "score": 0.3437,
+   "reasons": [
+    "近走のスピードが上位",
+    "このコースでの時計が上位",
+    "斤量が有利"
+   ]
+  }
+ ]
+}

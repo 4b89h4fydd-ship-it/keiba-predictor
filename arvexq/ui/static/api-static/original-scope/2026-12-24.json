@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-24",
+ "version": "original-scope-v1",
+ "races": {
+  "nar-2026-12-24-名古屋-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-名古屋-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-名古屋-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-名古屋-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-名古屋-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-名古屋-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-名古屋-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-名古屋-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-名古屋-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-名古屋-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-名古屋-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-名古屋-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-園田-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-園田-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-園田-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-園田-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-園田-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-園田-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-園田-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-園田-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-園田-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-園田-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-園田-11": {
+   "categories": [
+    "graded"
+   ],
+   "grade": "Jpn3",
+   "circuit": "nar",
+   "inScope": true
+  },
+  "nar-2026-12-24-園田-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-大井-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-大井-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-大井-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-大井-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-大井-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-大井-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-大井-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-大井-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-大井-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-大井-10": {
+   "categories": [
+    "seisen"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・このコースでの時計が上位・斤量が有利。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        3
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 3,
+    "horseName": "マルカンラニ",
+    "morningOdds": 2.1,
+    "reasons": [
+     "近走のスピードが上位",
+     "このコースでの時計が上位",
+     "斤量が有利"
+    ]
+   }
+  },
+  "nar-2026-12-24-大井-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-浦和-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-浦和-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-浦和-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-浦和-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-浦和-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-浦和-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-浦和-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-浦和-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-浦和-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-浦和-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-浦和-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-24-浦和-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  }
+ }
+}
