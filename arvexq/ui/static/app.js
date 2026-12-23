@@ -1896,9 +1896,12 @@
             String(r.track || '') + ' ' + String(r.raceNumber) + 'R ' + String(r.title || '')));
           var sub = el('span', 'pick-sub', String(r.startTime || ''));
           a.appendChild(sub);
-          /* No mark displays on list rows (2026-12-22, see
-             fillAimChip): the row carries the bet chip only. */
-          appendListBetChip(sub, r.id);
+          /* No chips on list rows (owner order, 2026-12-23:
+             "レースのチップいらない" — a row is the race
+             name and the post time only).  The one marker a
+             row may still carry is データ不足 (separate
+             owner order, 2026-12-22 night). */
+          appendListDataLack(sub, r.id);
           var li = el('li');
           li.appendChild(a);
           list.appendChild(li);
@@ -2004,7 +2007,8 @@
     }
   }
 
-  /* 買い / 見送り on the venue race list: see fillAimChip. */
+  /* The venue race list's row fill (データ不足 marker
+     only): see fillAimChip. */
   /* 高知の「消し」(2026-12-11, owner "はい"): runners whose rider
      ran down their last Kochi start in the official post-race comment
      (scripts/arvexq_kochi_flags.py).  detail.kochiFlags = {number:
@@ -2039,119 +2043,38 @@
       }, function () { return detail; });
     });
   }
-  /* The race's bet lines for a list row (owner, 2026-12-22:
-     "レース押したら印、買い目でるように" — the list rows carry
-     the bets only, and the marks （印） live on the racecard
-     the row opens).  The lines are the racecard 買い目 banner's
-     own (see renderRace), same words and same gates, so the
-     list and the card can never disagree: the 厳選 pick's plan
-     on signal races, the ◎'s 複勝 on every race, and the
-     published plan's ワイド on signal races.  The lines stay
-     up after the race settles, on the list and on the card
-     alike (fix, 2026-12-22 night: the first cut copied the
-     banner's old settled suppression into this helper, so
-     once the day's races settled every chip and the banner
-     vanished and the owner found the lists bare). */
-  function listBetLines(detail, pick, hasSignals) {
-    var lines = (hasSignals && pick) ? seisenPlanText(pick) : [];
-    var hp = honmeiPlace(detail);
-    if (hp && !(hasSignals && pick && seisenHasPlace(pick)))
-      lines = lines.concat(['複勝 ' + hp.number + '番']);
-    if (hasSignals) {
-      var wideLine = wideBetLine(detail);
-      if (wideLine) lines = lines.concat([wideLine]);
-    }
-    return lines;
-  }
-  /* Append the bet chip to a list row's sub line (the category
-     lists, whose rows load nothing else per race).  The venue
-     race list goes through fillAimChip instead, which already
-     holds the same three loads. */
-  function appendListBetChip(sub, id) {
-    Promise.all([loadRaceWithLiveOdds(id), loadSeisenPick(id)]).then(function (pair) {
-      return loadSignals().then(function (signals) {
-        var lines = listBetLines(pair[0], pair[1],
-          signalEntries(signals, id).length > 0);
-        if (lines.length && sub.parentNode) {
-          sub.appendChild(el('span', 'aim-list-chip list-bet', lines.join(' ／ ')));
-        }
-        /* The row also carries the データ不足 marker when the
-           race's materials are not all there (2026-12-22
-           night; the venue list is the must-have, this list
-           follows the same rule). */
-        return loadClaudeMarks().then(function (cm) {
-          if (sub.parentNode) appendDataLackChip(sub, pair[0], cm);
-        });
+  /* List rows carry no chips any more (owner order,
+     2026-12-23: "レースのチップいらない", first given
+     2026-12-22 13:47 and repeated when the chips were
+     still on the published lists the next morning).  The
+     買い / 見送り chip, the bet chip (複勝 / ワイド /
+     厳選 plan) and the 売れてる / 消し chips that
+     fillAimChip and appendListBetChip used to put on the
+     venue and category rows are all gone: a row is the
+     race name and the post time only, and the bets live
+     on the race page the row opens.  The one marker a
+     list row may still carry is データ不足 (separate
+     owner order, 2026-12-22 night: the venue list rows
+     mark a race whose materials are not all there). */
+  function appendListDataLack(sub, id) {
+    loadRaceWithLiveOdds(id).then(function (detail) {
+      return loadClaudeMarks().then(function (cm) {
+        if (sub.parentNode) appendDataLackChip(sub, detail, cm);
       });
     }).catch(function () { /* no pack: the row keeps its time only */ });
   }
-  /* 買い / 見送り on the venue race list (owner, 2026-12-16:
-     "厳選みたいにだせよ").  The chip follows the day's 厳選
-     pick: a race the scope file carries a seisen pick for shows
-     "買い N番" with the pick's number; every other unsettled
-     race shows "見送り", and a settled race without a pick shows
-     nothing.  Until today the chip read the 狙い rule (mixed
-     勝率 × odds ≥ 1 at under 10x odds, the same rule as the
-     racecard's 狙い chip and the bets page); measured on
-     2026-12-07..16 (447 settled races), the races that flag
-     marked returned worse on every bet type than the races
-     without it, so the rule is retired everywhere.  期待値馬
-     badges used to sit beside the chip (and inside it, for a
-     signal horse that was the 厳選 pick); since 2026-12-22
-     the list rows carry no mark displays at all — the badges
-     live on the racecard and the 期待値馬 list — and the row
-     instead carries the race's bet chip (see listBetLines). */
-  function fillAimChip(chip, id) {
-    Promise.all([loadRaceWithLiveOdds(id), loadSeisenPick(id)]).then(function (pair) {
-      var detail = pair[0], pick = pair[1];
-      var settled = detail.result && detail.result.status === '確定';
-      /* A settled race with no pick loses its 買い / 見送り
-         chip, but the row keeps its bet chip (2026-12-22 night
-         fix): the parent is captured before the chip goes, so
-         the bet lines still land on the row. */
-      var rowSub = chip.parentNode;
-      var aimGone = !pick && settled;
-      if (aimGone) chip.remove();
-      return loadSignals().then(function (signals) {
-        var entries = signalEntries(signals, id);
-        if (!aimGone) {
-          chip.textContent = '';
-          if (!pick) {
-            chip.textContent = '見送り';
-            chip.className = 'aim-list-chip none';
-          } else {
-            chip.appendChild(document.createTextNode(
-              '買い ' + String(Number(pick.horseNumber)) + '番'));
-            chip.className = 'aim-list-chip';
-          }
-        }
-        var lines = listBetLines(detail, pick, entries.length > 0);
-        if (lines.length && rowSub) {
-          rowSub.appendChild(
-            el('span', 'aim-list-chip list-bet', lines.join(' ／ ')));
-        }
-        /* データ不足 marker on the venue row itself (owner
-           order, 2026-12-22 night): a race whose materials
-           are not all there reads as such without opening
-           the detail.  The bet chip above stays as it is. */
-        loadClaudeMarks().then(function (cm) {
-          appendDataLackChip(rowSub, detail, cm);
-        }).catch(function () { /* no marks file: no marker */ });
-        return detail;
+  /* The venue race list's row fill: the データ不足
+     marker only (see the note above appendListDataLack).
+     The row element itself is the sub line now — the
+     placeholder chip the fill used to write into is
+     gone with the chips. */
+  function fillAimChip(sub, id) {
+    var rowSub = sub;
+    loadRaceWithLiveOdds(id).then(function (detail) {
+      return loadClaudeMarks().then(function (cm) {
+        appendDataLackChip(rowSub, detail, cm);
       });
-    }).then(function (detail) {
-      if (!detail) return;
-      var sk = detail.steam ? Object.keys(detail.steam).map(Number).sort(function (a, b) { return a - b; }) : [];
-      if (sk.length) {
-        var sc = el('span', 'aim-list-chip steam', '売れてる ' + sk.join('・') + '番');
-        chip.parentNode && chip.parentNode.insertBefore(sc, chip.nextSibling);
-      }
-      var kk = detail.kochiFlags ? Object.keys(detail.kochiFlags).map(Number).sort(function (a, b) { return a - b; }) : [];
-      if (kk.length) {
-        var kc = el('span', 'aim-list-chip keshi', '消し ' + kk.join('・') + '番');
-        chip.parentNode && chip.parentNode.insertBefore(kc, chip.nextSibling);
-      }
-    }).catch(function () { chip.remove(); });
+    }).catch(function () { /* no pack: no marker */ });
   }
   function renderRaceList(circuit, track) {
     loadDay().then(function (day) {
@@ -2210,9 +2133,7 @@
           sub.appendChild(chip);
         }
         sub.appendChild(document.createTextNode(String(r.startTime || '')));
-        var aimChip = el('span', 'aim-list-chip pending', '…');
-        sub.appendChild(aimChip);
-        fillAimChip(aimChip, r.id);
+        fillAimChip(sub, r.id);
         a.appendChild(sub);
         var li = el('li');
         li.appendChild(a);
@@ -3108,10 +3029,11 @@
            night: the detail page's bets now live in the
            fusion block under the card (絞るならこれ /
            買い目一覧, built from the fused marks — or from
-           the app's own marks on a データ不足 race), and the
-           list rows keep their bet chips from the same
-           listBetLines helper as before.  The plan-based
-           bets page (#/b/<raceId>) is unchanged. */
+           the app's own marks on a データ不足 race).  The
+           list rows carried bet chips until 2026-12-23,
+           when the owner had them removed ("レースの
+           チップいらない").  The plan-based bets page
+           (#/b/<raceId>) is unchanged. */
         cardBox.appendChild(table);
         /* The combined marks (ミックス) sit under the card as
            a by-mark list.  The bets no longer sit under the
