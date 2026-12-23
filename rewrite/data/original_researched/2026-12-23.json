@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "version": "original-researched-v1",
- "generatedAt": "2026-12-23T08:50:13+09:00",
+ "generator": "arvexq-original-model-v1",
  "races": {
   "nar-2026-12-23-名古屋-01": {
    "version": "original-v2",
@@ -15607,5 +15607,6 @@
    },
    "researchedAt": "2026-12-23T08:50:13+09:00"
   }
- }
+ },
+ "withheld": {}
 }

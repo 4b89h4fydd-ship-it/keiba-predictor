@@ -3,12 +3,6 @@
  "version": "original-scope-v1",
  "races": {
   "nar-2026-12-23-名古屋-01": {
-   "categories": [],
-   "grade": null,
-   "circuit": "nar",
-   "inScope": false
-  },
-  "nar-2026-12-23-名古屋-02": {
    "categories": [
     "seisen"
    ],
@@ -16,31 +10,34 @@
    "circuit": "nar",
    "inScope": true,
    "seisen": {
-    "category": "堅い",
-    "reason": "新形式の◎9番ハタノグランクリュは3着内率84%のS評価で、2番手に69%の差をつけた抜けた形。",
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・前に行ける（先行力がある）・前走のスピードが上位。",
     "plan": [
      {
       "kind": "単勝",
+      "label": "鉄板",
       "combos": [
        [
-        9
-       ]
-      ]
-     },
-     {
-      "kind": "複勝",
-      "combos": [
-       [
-        9
+        6
        ]
       ]
      }
     ],
-    "horseNumber": 9,
-    "horseName": "ハタノグランクリュ",
-    "morningOdds": null,
-    "reasons": []
+    "horseNumber": 6,
+    "horseName": "ガルフコースト",
+    "morningOdds": 1.1,
+    "reasons": [
+     "近走のスピードが上位",
+     "前に行ける（先行力がある）",
+     "前走のスピードが上位"
+    ]
    }
+  },
+  "nar-2026-12-23-名古屋-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
   },
   "nar-2026-12-23-名古屋-03": {
    "categories": [],
@@ -55,10 +52,35 @@
    "inScope": false
   },
   "nar-2026-12-23-名古屋-05": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・近走のスピードが上位・前走のスピードが上位。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        3
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 3,
+    "horseName": "サンライズハリー",
+    "morningOdds": 2.0,
+    "reasons": [
+     "前に行ける（先行力がある）",
+     "近走のスピードが上位",
+     "前走のスピードが上位"
+    ]
+   }
   },
   "nar-2026-12-23-名古屋-06": {
    "categories": [],
@@ -73,38 +95,10 @@
    "inScope": false
   },
   "nar-2026-12-23-名古屋-08": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "堅い",
-    "reason": "新形式の◎4番ビップジョワは3着内率90%のS評価で、2番手に66%の差をつけた抜けた形。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "combos": [
-       [
-        4
-       ]
-      ]
-     },
-     {
-      "kind": "複勝",
-      "combos": [
-       [
-        4
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 4,
-    "horseName": "ビップジョワ",
-    "morningOdds": null,
-    "reasons": []
-   }
+   "inScope": false
   },
   "nar-2026-12-23-名古屋-09": {
    "categories": [],
@@ -157,10 +151,35 @@
    "inScope": false
   },
   "nar-2026-12-23-園田-05": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・この距離での時計が上位・前走のスピードが上位。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        2
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 2,
+    "horseName": "リケアクスクス",
+    "morningOdds": 1.3,
+    "reasons": [
+     "近走のスピードが上位",
+     "この距離での時計が上位",
+     "前走のスピードが上位"
+    ]
+   }
   },
   "nar-2026-12-23-園田-06": {
    "categories": [],
@@ -332,38 +351,10 @@
    "inScope": false
   },
   "nar-2026-12-23-金沢-09": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "堅い",
-    "reason": "新形式の◎3番オニノウタゲは3着内率99%のS評価で、2番手に64%の差をつけた抜けた形。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "combos": [
-       [
-        3
-       ]
-      ]
-     },
-     {
-      "kind": "複勝",
-      "combos": [
-       [
-        3
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 3,
-    "horseName": "オニノウタゲ",
-    "morningOdds": null,
-    "reasons": []
-   }
+   "inScope": false
   },
   "nar-2026-12-23-金沢-10": {
    "categories": [],

@@ -1,11 +1,11 @@
 {
  "date": "2026-12-23",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-23T08:14:55+09:00",
+ "generatedAt": "2026-12-23T10:50:33+09:00",
  "trainedRaces": 23650,
  "marketCoef": 1.0495,
  "threshold": 0.2204,
- "racesChecked": 45,
+ "racesChecked": 48,
  "minOdds": 1.0,
  "record": {
   "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
@@ -55,7 +55,7 @@
    "course": "ダート1500m",
    "horseNumber": 3,
    "name": "サンライズハリー",
-   "morningOdds": 2.3,
+   "morningOdds": 2.0,
    "score": 0.2606,
    "reasons": [
     "前に行ける（先行力がある）",
