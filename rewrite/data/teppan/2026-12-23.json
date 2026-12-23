@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-23T20:56:01+09:00",
+ "generatedAt": "2026-12-24T00:00:00+09:00",
  "trainedRaces": 23650,
  "marketCoef": 1.0495,
  "threshold": 0.2204,
@@ -61,6 +61,22 @@
     "前に行ける（先行力がある）",
     "近走のスピードが上位",
     "前走のスピードが上位"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-23-名古屋-12",
+   "track": "名古屋",
+   "raceNumber": 12,
+   "startTime": "20:50",
+   "course": "ダート1500m",
+   "horseNumber": 7,
+   "name": "ウインファイネスト",
+   "morningOdds": 5.3,
+   "score": 0.287,
+   "reasons": [
+    "近走のスピードが上位",
+    "この距離での時計が上位",
+    "斤量が有利"
    ]
   }
  ]

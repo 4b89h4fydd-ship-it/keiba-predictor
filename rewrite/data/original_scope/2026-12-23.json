@@ -121,10 +121,35 @@
    "inScope": false
   },
   "nar-2026-12-23-名古屋-12": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・この距離での時計が上位・斤量が有利。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        7
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 7,
+    "horseName": "ウインファイネスト",
+    "morningOdds": 5.3,
+    "reasons": [
+     "近走のスピードが上位",
+     "この距離での時計が上位",
+     "斤量が有利"
+    ]
+   }
   },
   "nar-2026-12-23-園田-01": {
    "categories": [],
