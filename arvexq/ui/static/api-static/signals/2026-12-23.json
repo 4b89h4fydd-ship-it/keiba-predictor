@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updatedAt": "2026-12-23T16:37:32+09:00",
+ "updatedAt": "2026-12-23T16:42:25+09:00",
  "races": {
   "nar-2026-12-23-名古屋-04": [
    {
@@ -182,13 +182,13 @@
    {
     "number": 6,
     "name": "サバイバルトゥルー",
-    "winOdds": 8.5,
+    "winOdds": 10,
     "role": "winPlace"
    },
    {
     "number": 9,
     "name": "スペシャルサンデー",
-    "winOdds": 5.9,
+    "winOdds": 3.8,
     "role": "winPlace"
    }
   ],
@@ -196,13 +196,13 @@
    {
     "number": 2,
     "name": "ショウガフクキタル",
-    "winOdds": 31,
+    "winOdds": 29.8,
     "role": "winPlace"
    },
    {
     "number": 6,
     "name": "シントーツバキ",
-    "winOdds": 20.3,
+    "winOdds": 19.2,
     "role": "winPlace"
    }
   ],
@@ -230,7 +230,7 @@
    {
     "number": 5,
     "name": "アオイミモザ",
-    "winOdds": 15.6,
+    "winOdds": 14.6,
     "role": "winPlace"
    },
    {
@@ -242,7 +242,7 @@
    {
     "number": 9,
     "name": "ビスクウィザード",
-    "winOdds": 25.8,
+    "winOdds": 25.9,
     "role": "winPlace"
    }
   ]
