@@ -6704,7 +6704,7 @@
     "frontBackSource": "today",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 8
+    "todayRaces": 9
    },
    "horses": [
     {
@@ -7047,7 +7047,7 @@
     "note": "軸4は1230m勝ちと格の高い相手への好走で堅く、相手が7頭近くに散るため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T14:44:32+09:00"
+   "biasRefreshedAt": "2026-12-23T15:12:00+09:00"
   },
   "nar-2026-12-23-園田-11": {
    "version": "original-v2",
@@ -7073,7 +7073,7 @@
     "frontBackSource": "today",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 8
+    "todayRaces": 9
    },
    "horses": [
     {
@@ -7400,7 +7400,7 @@
     "note": "軸2は逃げて0.1秒差3着・0.0秒差2着と堅く、相手は11以下が混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T14:44:32+09:00"
+   "biasRefreshedAt": "2026-12-23T15:12:00+09:00"
   },
   "nar-2026-12-23-園田-12": {
    "version": "original-v2",
@@ -7424,7 +7424,7 @@
     "frontBackSource": "today",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 8
+    "todayRaces": 9
    },
    "horses": [
     {
@@ -7730,7 +7730,7 @@
     "note": "軸6は園田ダートで0.4・0.8秒差と詰め続けて堅く、相手は休み明けの1以下が混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T14:44:32+09:00"
+   "biasRefreshedAt": "2026-12-23T15:12:00+09:00"
   },
   "nar-2026-12-23-浦和-01": {
    "version": "original-v2",
@@ -9792,8 +9792,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 6
    },
    "horses": [
@@ -10085,7 +10085,7 @@
     "note": "軸は浦和800で3勝の5番。相手は同コース実績馬を中心に6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T15:09:13+09:00"
+   "biasRefreshedAt": "2026-12-23T15:12:00+09:00"
   },
   "nar-2026-12-23-浦和-08": {
    "version": "original-v2",
@@ -10108,8 +10108,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 6
    },
    "horses": [
@@ -10420,7 +10420,7 @@
     "note": "軸は4連勝中の8番。相手は同コース実績馬を中心に6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T15:09:13+09:00"
+   "biasRefreshedAt": "2026-12-23T15:12:00+09:00"
   },
   "nar-2026-12-23-浦和-09": {
    "version": "original-v2",
@@ -10444,8 +10444,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 6
    },
    "horses": [
@@ -10740,7 +10740,7 @@
     "note": "混戦で軸を絞り切れないため上位5頭のボックス"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T15:09:13+09:00"
+   "biasRefreshedAt": "2026-12-23T15:12:00+09:00"
   },
   "nar-2026-12-23-浦和-10": {
    "version": "original-v2",
@@ -10763,8 +10763,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 6
    },
    "horses": [
@@ -11079,7 +11079,7 @@
     "note": "軸は前走同条件で3着の3番。相手は混戦のため6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T15:09:13+09:00"
+   "biasRefreshedAt": "2026-12-23T15:12:00+09:00"
   },
   "nar-2026-12-23-浦和-11": {
    "version": "original-v2",
@@ -11102,8 +11102,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 6
    },
    "horses": [
@@ -11365,7 +11365,7 @@
     "note": "上位2頭が重賞実績と標準時計の差で抜けているため馬連で絞る"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T15:09:13+09:00"
+   "biasRefreshedAt": "2026-12-23T15:12:00+09:00"
   },
   "nar-2026-12-23-浦和-12": {
    "version": "original-v2",
@@ -11388,8 +11388,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 6
    },
    "horses": [
@@ -11701,7 +11701,7 @@
     "note": "軸は浦和2000で勝ちと2着のある4番。相手は同コース実績馬を中心に6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T15:09:13+09:00"
+   "biasRefreshedAt": "2026-12-23T15:12:00+09:00"
   },
   "nar-2026-12-23-金沢-01": {
    "version": "original-v2",
