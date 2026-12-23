@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updatedAt": "2026-12-23T17:04:46+09:00",
+ "updatedAt": "2026-12-23T17:09:34+09:00",
  "races": {
   "nar-2026-12-23-名古屋-04": [
    {
@@ -102,7 +102,7 @@
    {
     "number": 2,
     "name": "ソルジェンテポー",
-    "winOdds": 1.3,
+    "winOdds": 1.4,
     "role": "win"
    }
   ],
@@ -110,7 +110,7 @@
    {
     "number": 6,
     "name": "リコースパロー",
-    "winOdds": 2.9,
+    "winOdds": 3,
     "role": "win"
    }
   ],
@@ -196,13 +196,13 @@
    {
     "number": 2,
     "name": "ショウガフクキタル",
-    "winOdds": 35.3,
+    "winOdds": 37.1,
     "role": "winPlace"
    },
    {
     "number": 6,
     "name": "シントーツバキ",
-    "winOdds": 16.2,
+    "winOdds": 19.3,
     "role": "winPlace"
    }
   ],
@@ -210,7 +210,7 @@
    {
     "number": 5,
     "name": "レグナム",
-    "winOdds": 47.8,
+    "winOdds": 48.1,
     "role": "winPlace"
    },
    {
@@ -224,25 +224,25 @@
    {
     "number": 3,
     "name": "グリグリグリュック",
-    "winOdds": 11.2,
+    "winOdds": 10.4,
     "role": "winPlace"
    },
    {
     "number": 5,
     "name": "アオイミモザ",
-    "winOdds": 14.7,
+    "winOdds": 11.7,
     "role": "winPlace"
    },
    {
     "number": 6,
     "name": "メイショウヒュウガ",
-    "winOdds": 1.7,
+    "winOdds": 1.8,
     "role": "winPlace"
    },
    {
     "number": 9,
     "name": "ビスクウィザード",
-    "winOdds": 25.3,
+    "winOdds": 26,
     "role": "winPlace"
    }
   ]
