@@ -7421,10 +7421,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 10
+    "todayRaces": 11
    },
    "horses": [
     {
@@ -7730,7 +7730,7 @@
     "note": "軸6は園田ダートで0.4・0.8秒差と詰め続けて堅く、相手は休み明けの1以下が混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T16:13:38+09:00"
+   "biasRefreshedAt": "2026-12-23T16:24:34+09:00"
   },
   "nar-2026-12-23-浦和-01": {
    "version": "original-v2",
