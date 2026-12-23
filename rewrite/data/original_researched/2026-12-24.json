@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
  "version": "original-researched-v1",
- "generatedAt": "2026-12-24T08:46:38+09:00",
+ "generator": "arvexq-original-model-v1",
  "races": {
   "nar-2026-12-24-名古屋-01": {
    "version": "original-v2",
@@ -8120,422 +8120,6 @@
    },
    "researchedAt": "2026-12-24T08:46:38+09:00"
   },
-  "nar-2026-12-24-大井-02": {
-   "version": "original-v2",
-   "label": "オリジナル",
-   "method": "owner-procedure-researched-v1",
-   "generation": "researched",
-   "oddsUsed": false,
-   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
-   "aggregateThrough": "",
-   "scenario": {
-    "pace": "スロー",
-    "leadCount": 1,
-    "leadHorses": [
-     1
-    ],
-    "favoredPositions": "好位",
-    "note": "全馬デビューで脚質材料なし。序盤位置の傾向（earlyMedian0.312）が最も前の笹川翼騎手の1番をハナ候補とし、スロー想定"
-   },
-   "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料で不明。当日同コース結果は無く履歴で判定",
-    "frameNote": "履歴では外枠の勝ち率比1.031が内0.979をやや上回る",
-    "note": "大井ダートは前残り率0.748・前勝率0.400と前有利。差し届く率は0.081と低い"
-   },
-   "horses": [
-    {
-     "horseNumber": 1,
-     "abilityScore": 9.0,
-     "abilityRank": 1,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 9.0,
-     "probability": 0.3389,
-     "mark": "◎",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "笹川翼騎手は勝率0.205・近30日0.216、大井177戦33勝とこのメンバーで騎手成績が抜ける"
-      },
-      {
-       "step": "bias",
-       "label": "1枠で内の好位を取りやすく、前有利の大井ダートと合う"
-      }
-     ]
-    },
-    {
-     "horseNumber": 2,
-     "abilityScore": 2.0,
-     "abilityRank": 8,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 2.0,
-     "probability": 0.0206,
-     "mark": "",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "藤本現騎手の成績材料がドシエに無い"
-      },
-      {
-       "step": "fine",
-       "label": "牡馬55kg・2枠で特筆材料なし"
-      }
-     ]
-    },
-    {
-     "horseNumber": 3,
-     "abilityScore": 6.0,
-     "abilityRank": 4,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 6.0,
-     "probability": 0.1021,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "阿部龍騎手は通算勝率0.104だが大井は17戦0勝と当地で結果が出ていない"
-      },
-      {
-       "step": "fine",
-       "label": "牡馬55kgで斤量面の利はない"
-      }
-     ]
-    },
-    {
-     "horseNumber": 4,
-     "abilityScore": 8.0,
-     "abilityRank": 2,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 8.0,
-     "probability": 0.2272,
-     "mark": "○",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "藤田凌騎手は大井164戦17勝・勝率0.100と実績がある"
-      },
-      {
-       "step": "fine",
-       "label": "牝馬54kgで牡馬より1kg軽い"
-      }
-     ]
-    },
-    {
-     "horseNumber": 5,
-     "abilityScore": 4.0,
-     "abilityRank": 6,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 4.0,
-     "probability": 0.0459,
-     "mark": "☆",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "御神訓騎手の成績材料がドシエに無いため能力は未知数"
-      },
-      {
-       "step": "fine",
-       "label": "牡馬55kg・5枠で材料が少なく様子見の位置"
-      }
-     ]
-    },
-    {
-     "horseNumber": 6,
-     "abilityScore": 5.0,
-     "abilityRank": 5,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 5.0,
-     "probability": 0.0684,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "fine",
-       "label": "牝馬で52kgと最軽量級。減量の利があれば浮上の余地"
-      },
-      {
-       "step": "jockey",
-       "label": "杉山海騎手の成績材料がドシエに無く評価は中位に置く"
-      }
-     ]
-    },
-    {
-     "horseNumber": 7,
-     "abilityScore": 1.0,
-     "abilityRank": 9,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 1.0,
-     "probability": 0.0138,
-     "mark": "",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "安藤洋騎手の成績材料がドシエに無い"
-      },
-      {
-       "step": "fine",
-       "label": "牝馬54kgで材料が最も薄く評価は最後に置く"
-      }
-     ]
-    },
-    {
-     "horseNumber": 8,
-     "abilityScore": 7.0,
-     "abilityRank": 3,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 7.0,
-     "probability": 0.1523,
-     "mark": "▲",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "吉井章騎手は大井155戦13勝。ただし近30日は25戦0勝と勝ち切れていない"
-      },
-      {
-       "step": "fine",
-       "label": "外の8枠で進路は選びやすいがスタート材料は無い"
-      }
-     ]
-    },
-    {
-     "horseNumber": 9,
-     "abilityScore": 3.0,
-     "abilityRank": 7,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 3.0,
-     "probability": 0.0307,
-     "mark": "注",
-     "reasons": [
-      {
-       "step": "fine",
-       "label": "牡馬で52kgと3kg軽い斤量は新馬戦では警戒材料"
-      },
-      {
-       "step": "jockey",
-       "label": "小野俊騎手の成績材料がドシエに無く未知数として残す"
-      }
-     ]
-    }
-   ],
-   "ticketPlan": {
-    "type": "見送り",
-    "axis": [],
-    "partners": [],
-    "combos": [],
-    "note": "全馬デビューで近走材料が無く、比較の根拠が騎手成績だけのため見送り"
-   },
-   "researchedAt": "2026-12-24T08:46:38+09:00"
-  },
-  "nar-2026-12-24-大井-03": {
-   "version": "original-v2",
-   "label": "オリジナル",
-   "method": "owner-procedure-researched-v1",
-   "generation": "researched",
-   "oddsUsed": false,
-   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
-   "aggregateThrough": "",
-   "scenario": {
-    "pace": "スロー",
-    "leadCount": 1,
-    "leadHorses": [
-     2
-    ],
-    "favoredPositions": "好位",
-    "note": "全馬デビューで脚質材料なし。序盤位置の傾向が最も前（earlyMedian0.312）の笹川翼騎手・2番をハナ候補としスロー想定"
-   },
-   "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料で不明。当日同コース結果は無く履歴で判定",
-    "frameNote": "履歴では外枠の勝ち率比1.031が内0.979をやや上回る",
-    "note": "大井ダートは前残り率0.748・前勝率0.400と前有利。差し届く率は0.081と低い"
-   },
-   "horses": [
-    {
-     "horseNumber": 1,
-     "abilityScore": 4.0,
-     "abilityRank": 5,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 4.0,
-     "probability": 0.0694,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "bias",
-       "label": "1枠で最内を回れる利はある"
-      },
-      {
-       "step": "jockey",
-       "label": "谷内貫騎手の成績材料がドシエに無く評価は中位"
-      }
-     ]
-    },
-    {
-     "horseNumber": 2,
-     "abilityScore": 8.0,
-     "abilityRank": 1,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 8.0,
-     "probability": 0.3437,
-     "mark": "◎",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "笹川翼騎手は勝率0.205・近30日0.216、大井177戦33勝と騎手成績が抜ける"
-      },
-      {
-       "step": "bias",
-       "label": "2枠から内の好位を取りやすく前有利の馬場と合う"
-      }
-     ]
-    },
-    {
-     "horseNumber": 3,
-     "abilityScore": 6.0,
-     "abilityRank": 3,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 6.0,
-     "probability": 0.1544,
-     "mark": "▲",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "矢野貴騎手の成績材料がドシエに無いため未知数だが、枠3で内の位置は取りやすい"
-      },
-      {
-       "step": "fine",
-       "label": "牡馬55kgで材料は枠と騎手のみ"
-      }
-     ]
-    },
-    {
-     "horseNumber": 4,
-     "abilityScore": 2.0,
-     "abilityRank": 7,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 2.0,
-     "probability": 0.0312,
-     "mark": "注",
-     "reasons": [
-      {
-       "step": "fine",
-       "label": "牝馬51kgとメンバー最軽量で、斤量差だけは警戒しておく"
-      },
-      {
-       "step": "jockey",
-       "label": "西優哉騎手は勝率0.030・大井157戦4勝と成績は苦しい"
-      }
-     ]
-    },
-    {
-     "horseNumber": 5,
-     "abilityScore": 5.0,
-     "abilityRank": 4,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 5.0,
-     "probability": 0.1035,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "藤本現騎手の成績材料がドシエに無い"
-      },
-      {
-       "step": "fine",
-       "label": "牡馬55kg・5枠で特筆材料なし"
-      }
-     ]
-    },
-    {
-     "horseNumber": 6,
-     "abilityScore": 3.0,
-     "abilityRank": 6,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 3.0,
-     "probability": 0.0465,
-     "mark": "☆",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "達城龍騎手の成績材料がドシエに無い"
-      },
-      {
-       "step": "fine",
-       "label": "牡馬55kgで材料が薄い"
-      }
-     ]
-    },
-    {
-     "horseNumber": 7,
-     "abilityScore": 7.0,
-     "abilityRank": 2,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 7.0,
-     "probability": 0.2304,
-     "mark": "○",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "藤田凌騎手は大井164戦17勝・勝率0.100と当地実績がある"
-      },
-      {
-       "step": "fine",
-       "label": "牡馬55kgで標準斤量"
-      }
-     ]
-    },
-    {
-     "horseNumber": 8,
-     "abilityScore": 1.0,
-     "abilityRank": 8,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 1.0,
-     "probability": 0.0209,
-     "mark": "",
-     "reasons": [
-      {
-       "step": "jockey",
-       "label": "小野楓騎手の成績材料がドシエに無い"
-      },
-      {
-       "step": "fine",
-       "label": "8枠の外枠で材料が最も薄い"
-      }
-     ]
-    }
-   ],
-   "ticketPlan": {
-    "type": "見送り",
-    "axis": [],
-    "partners": [],
-    "combos": [],
-    "note": "全馬デビューで近走材料が無く、比較の根拠が騎手成績だけのため見送り"
-   },
-   "researchedAt": "2026-12-24T08:46:38+09:00"
-  },
   "nar-2026-12-24-大井-04": {
    "version": "original-v2",
    "label": "オリジナル",
@@ -15805,6 +15389,423 @@
     "note": "浦和2000で2着2回の軸から、同距離実績組へ流し"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00"
+  },
+  "nar-2026-12-24-大井-02": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "スロー",
+    "leadCount": 1,
+    "leadHorses": [
+     1
+    ],
+    "favoredPositions": "好位",
+    "note": "全馬デビューで脚質材料なし。序盤位置の傾向（earlyMedian0.312）が最も前の笹川翼騎手の1番をハナ候補とし、スロー想定"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "outer",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。当日同コース結果は無く履歴で判定",
+    "frameNote": "履歴では外枠の勝ち率比1.031が内0.979をやや上回る",
+    "note": "大井ダートは前残り率0.748・前勝率0.400と前有利。差し届く率は0.081と低い"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 9.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 9.0,
+     "probability": 0.3389,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "笹川翼騎手は勝率0.205・近30日0.216、大井177戦33勝とこのメンバーで騎手成績が抜ける"
+      },
+      {
+       "step": "bias",
+       "label": "1枠で内の好位を取りやすく、前有利の大井ダートと合う"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 2.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0206,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "藤本現騎手の成績材料がドシエに無い"
+      },
+      {
+       "step": "fine",
+       "label": "牡馬55kg・2枠で特筆材料なし"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 6.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.1021,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "阿部龍騎手は通算勝率0.104だが大井は17戦0勝と当地で結果が出ていない"
+      },
+      {
+       "step": "fine",
+       "label": "牡馬55kgで斤量面の利はない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 8.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.2272,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "藤田凌騎手は大井164戦17勝・勝率0.100と実績がある"
+      },
+      {
+       "step": "fine",
+       "label": "牝馬54kgで牡馬より1kg軽い"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 4.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0459,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "御神訓騎手の成績材料がドシエに無いため能力は未知数"
+      },
+      {
+       "step": "fine",
+       "label": "牡馬55kg・5枠で材料が少なく様子見の位置"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 5.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.0684,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "fine",
+       "label": "牝馬で52kgと最軽量級。減量の利があれば浮上の余地"
+      },
+      {
+       "step": "jockey",
+       "label": "杉山海騎手の成績材料がドシエに無く評価は中位に置く"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 1.0,
+     "abilityRank": 9,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0138,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "安藤洋騎手の成績材料がドシエに無い"
+      },
+      {
+       "step": "fine",
+       "label": "牝馬54kgで材料が最も薄く評価は最後に置く"
+      }
+     ]
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 7.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.1523,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "吉井章騎手は大井155戦13勝。ただし近30日は25戦0勝と勝ち切れていない"
+      },
+      {
+       "step": "fine",
+       "label": "外の8枠で進路は選びやすいがスタート材料は無い"
+      }
+     ]
+    },
+    {
+     "horseNumber": 9,
+     "abilityScore": 3.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0307,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "fine",
+       "label": "牡馬で52kgと3kg軽い斤量は新馬戦では警戒材料"
+      },
+      {
+       "step": "jockey",
+       "label": "小野俊騎手の成績材料がドシエに無く未知数として残す"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "見送り",
+    "axis": [],
+    "partners": [],
+    "combos": [],
+    "note": "全馬デビューで近走材料が無く、比較の根拠が騎手成績だけのため見送り"
+   },
+   "researchedAt": "2026-12-24T08:46:38+09:00"
+  },
+  "nar-2026-12-24-大井-03": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "スロー",
+    "leadCount": 1,
+    "leadHorses": [
+     2
+    ],
+    "favoredPositions": "好位",
+    "note": "全馬デビューで脚質材料なし。序盤位置の傾向が最も前（earlyMedian0.312）の笹川翼騎手・2番をハナ候補としスロー想定"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "outer",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。当日同コース結果は無く履歴で判定",
+    "frameNote": "履歴では外枠の勝ち率比1.031が内0.979をやや上回る",
+    "note": "大井ダートは前残り率0.748・前勝率0.400と前有利。差し届く率は0.081と低い"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 4.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0694,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "bias",
+       "label": "1枠で最内を回れる利はある"
+      },
+      {
+       "step": "jockey",
+       "label": "谷内貫騎手の成績材料がドシエに無く評価は中位"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 8.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.3437,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "笹川翼騎手は勝率0.205・近30日0.216、大井177戦33勝と騎手成績が抜ける"
+      },
+      {
+       "step": "bias",
+       "label": "2枠から内の好位を取りやすく前有利の馬場と合う"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 6.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.1544,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "矢野貴騎手の成績材料がドシエに無いため未知数だが、枠3で内の位置は取りやすい"
+      },
+      {
+       "step": "fine",
+       "label": "牡馬55kgで材料は枠と騎手のみ"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 2.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0312,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "fine",
+       "label": "牝馬51kgとメンバー最軽量で、斤量差だけは警戒しておく"
+      },
+      {
+       "step": "jockey",
+       "label": "西優哉騎手は勝率0.030・大井157戦4勝と成績は苦しい"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 5.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.1035,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "藤本現騎手の成績材料がドシエに無い"
+      },
+      {
+       "step": "fine",
+       "label": "牡馬55kg・5枠で特筆材料なし"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 3.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0465,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "達城龍騎手の成績材料がドシエに無い"
+      },
+      {
+       "step": "fine",
+       "label": "牡馬55kgで材料が薄い"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 7.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.2304,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "藤田凌騎手は大井164戦17勝・勝率0.100と当地実績がある"
+      },
+      {
+       "step": "fine",
+       "label": "牡馬55kgで標準斤量"
+      }
+     ]
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 1.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0209,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "jockey",
+       "label": "小野楓騎手の成績材料がドシエに無い"
+      },
+      {
+       "step": "fine",
+       "label": "8枠の外枠で材料が最も薄い"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "見送り",
+    "axis": [],
+    "partners": [],
+    "combos": [],
+    "note": "全馬デビューで近走材料が無く、比較の根拠が騎手成績だけのため見送り"
+   },
+   "researchedAt": "2026-12-24T08:46:38+09:00"
   }
- }
+ },
+ "withheld": {}
 }
