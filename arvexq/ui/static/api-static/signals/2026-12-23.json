@@ -1,12 +1,12 @@
 {
  "date": "2026-12-23",
- "updatedAt": "2026-12-23T15:57:14+09:00",
+ "updatedAt": "2026-12-23T16:02:22+09:00",
  "races": {
   "nar-2026-12-23-名古屋-04": [
    {
     "number": 9,
     "name": "セイスイカルメン",
-    "winOdds": 4.2,
+    "winOdds": 2.8,
     "role": "win"
    }
   ],
@@ -14,7 +14,7 @@
    {
     "number": 5,
     "name": "カワテンティアラ",
-    "winOdds": 2.1,
+    "winOdds": 2.2,
     "role": "win"
    }
   ],
@@ -94,7 +94,7 @@
    {
     "number": 5,
     "name": "マイネルメテオーラ",
-    "winOdds": 6.7,
+    "winOdds": 7.2,
     "role": "win"
    }
   ],
@@ -110,7 +110,7 @@
    {
     "number": 6,
     "name": "リコースパロー",
-    "winOdds": 3.7,
+    "winOdds": 3.8,
     "role": "win"
    }
   ],
@@ -148,25 +148,25 @@
    {
     "number": 1,
     "name": "メイショウボンテン",
-    "winOdds": 4.1,
+    "winOdds": 3.9,
     "role": "winPlace"
    },
    {
     "number": 2,
     "name": "ルビープリンセス",
-    "winOdds": 205.2,
+    "winOdds": 205.6,
     "role": "winPlace"
    },
    {
     "number": 3,
     "name": "アベニンマリア",
-    "winOdds": 39.8,
+    "winOdds": 39.7,
     "role": "winPlace"
    },
    {
     "number": 6,
     "name": "イヌボウノユウヒ",
-    "winOdds": 160.8,
+    "winOdds": 161.7,
     "role": "winPlace"
    }
   ],
@@ -174,7 +174,7 @@
    {
     "number": 8,
     "name": "ミスキャサリン",
-    "winOdds": 24.3,
+    "winOdds": 30.4,
     "role": "winPlace"
    }
   ],
@@ -182,13 +182,13 @@
    {
     "number": 6,
     "name": "サバイバルトゥルー",
-    "winOdds": 11.5,
+    "winOdds": 11.3,
     "role": "winPlace"
    },
    {
     "number": 9,
     "name": "スペシャルサンデー",
-    "winOdds": 9.1,
+    "winOdds": 9,
     "role": "winPlace"
    }
   ],
@@ -196,13 +196,13 @@
    {
     "number": 2,
     "name": "ショウガフクキタル",
-    "winOdds": 32,
+    "winOdds": 32.2,
     "role": "winPlace"
    },
    {
     "number": 6,
     "name": "シントーツバキ",
-    "winOdds": 45.4,
+    "winOdds": 45.7,
     "role": "winPlace"
    }
   ],
@@ -210,13 +210,13 @@
    {
     "number": 5,
     "name": "レグナム",
-    "winOdds": 21.3,
+    "winOdds": 22,
     "role": "winPlace"
    },
    {
     "number": 8,
     "name": "エスティメート",
-    "winOdds": 4.2,
+    "winOdds": 4,
     "role": "winPlace"
    }
   ],
@@ -224,13 +224,13 @@
    {
     "number": 3,
     "name": "グリグリグリュック",
-    "winOdds": 13.2,
+    "winOdds": 13.1,
     "role": "winPlace"
    },
    {
     "number": 5,
     "name": "アオイミモザ",
-    "winOdds": 17.2,
+    "winOdds": 17.3,
     "role": "winPlace"
    },
    {
@@ -242,7 +242,7 @@
    {
     "number": 9,
     "name": "ビスクウィザード",
-    "winOdds": 28.4,
+    "winOdds": 28.5,
     "role": "winPlace"
    }
   ]
