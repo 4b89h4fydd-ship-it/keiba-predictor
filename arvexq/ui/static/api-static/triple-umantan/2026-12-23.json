@@ -15,129 +15,114 @@
      "number": 2,
      "name": "ソルジェンテポー",
      "winProbability": 0.4427,
-     "winOdds": 1.8,
-     "marketProbability": 0.442685
+     "winOdds": 3.7,
+     "marketProbability": 0.202186
     },
     {
      "number": 3,
      "name": "シトラスフレイバー",
      "winProbability": 0.1423,
-     "winOdds": 5.6,
-     "marketProbability": 0.142292
+     "winOdds": 2.6,
+     "marketProbability": 0.287726
     },
     {
      "number": 6,
      "name": "マルセルテソーロ",
      "winProbability": 0.1022,
-     "winOdds": 7.8,
-     "marketProbability": 0.102158
+     "winOdds": 6.0,
+     "marketProbability": 0.124681
     },
     {
      "number": 1,
      "name": "メジャークオリティ",
      "winProbability": 0.0604,
-     "winOdds": 13.2,
-     "marketProbability": 0.060366
+     "winOdds": 10.2,
+     "marketProbability": 0.073342
     },
     {
      "number": 12,
      "name": "モズナイスバディー",
      "winProbability": 0.0557,
      "winOdds": 14.3,
-     "marketProbability": 0.055723
+     "marketProbability": 0.052314
     },
     {
      "number": 11,
      "name": "フクチャンキング",
      "winProbability": 0.055,
-     "winOdds": 14.5,
-     "marketProbability": 0.054954
+     "winOdds": 18.0,
+     "marketProbability": 0.04156
     },
     {
      "number": 9,
      "name": "イデアユウシン",
      "winProbability": 0.0489,
-     "winOdds": 16.3,
-     "marketProbability": 0.048886
-    },
-    {
-     "number": 8,
-     "name": "マシュー",
-     "winProbability": 0.0474,
-     "winOdds": 16.8,
-     "marketProbability": 0.047431
+     "winOdds": 72.0,
+     "marketProbability": 0.01039
     },
     {
      "number": 7,
      "name": "エイシンスコッティ",
      "winProbability": 0.0191,
-     "winOdds": 41.8,
-     "marketProbability": 0.019063
+     "winOdds": 24.0,
+     "marketProbability": 0.03117
     },
     {
      "number": 10,
      "name": "ダイメイタマナ",
      "winProbability": 0.0148,
-     "winOdds": 54.0,
-     "marketProbability": 0.014756
+     "winOdds": 72.0,
+     "marketProbability": 0.01039
     },
     {
      "number": 5,
      "name": "スマートハンター",
      "winProbability": 0.0065,
-     "winOdds": 123.0,
-     "marketProbability": 0.006478
+     "winOdds": 7.2,
+     "marketProbability": 0.103901
     },
     {
      "number": 4,
      "name": "メロスゴー",
      "winProbability": 0.0052,
-     "winOdds": 153.0,
-     "marketProbability": 0.005208
+     "winOdds": 12.0,
+     "marketProbability": 0.062341
     }
    ],
-   "oddsUpdatedAt": "03:10:45",
-   "oddsSource": "netkeiba実オッズ",
+   "oddsUpdatedAt": "10:38:15",
+   "oddsSource": "公式オッズ（直近）",
    "selected": [
-    {
-     "firstNumber": 2,
-     "firstName": "ソルジェンテポー",
-     "secondNumber": 3,
-     "secondName": "シトラスフレイバー",
-     "prob": 0.092915,
-     "reason": "本線。2番ソルジェンテポーが勝ち、3番シトラスフレイバーが2着に来る組み合わせ（1着→2着の推定6.3%・オッズ換算）。"
-    },
     {
      "firstNumber": 3,
      "firstName": "シトラスフレイバー",
      "secondNumber": 2,
      "secondName": "ソルジェンテポー",
-     "prob": 0.054581,
-     "reason": "押さえ。3番シトラスフレイバーが勝ち、2番ソルジェンテポーが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+     "prob": 0.066696,
+     "reason": "本線。3番シトラスフレイバーが勝ち、2番ソルジェンテポーが2着に来る組み合わせ（1着→2着の推定9.9%・オッズ換算）。"
     },
     {
      "firstNumber": 2,
      "firstName": "ソルジェンテポー",
+     "secondNumber": 3,
+     "secondName": "シトラスフレイバー",
+     "prob": 0.057059,
+     "reason": "押さえ。2番ソルジェンテポーが勝ち、3番シトラスフレイバーが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 3,
+     "firstName": "シトラスフレイバー",
      "secondNumber": 6,
      "secondName": "マルセルテソーロ",
-     "prob": 0.072469,
-     "reason": "押さえ。2番ソルジェンテポーが勝ち、6番マルセルテソーロが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+     "prob": 0.046413,
+     "reason": "押さえ。3番シトラスフレイバーが勝ち、6番マルセルテソーロが2着に来る組み合わせ（1着→2着の推定7.1%・オッズ換算）。"
     },
     {
-     "firstNumber": 2,
-     "firstName": "ソルジェンテポー",
-     "secondNumber": 12,
-     "secondName": "モズナイスバディー",
-     "prob": 0.045996,
-     "reason": "押さえ。2番ソルジェンテポーが勝ち、12番モズナイスバディーが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 2,
-     "firstName": "ソルジェンテポー",
-     "secondNumber": 11,
-     "secondName": "フクチャンキング",
-     "prob": 0.04552,
-     "reason": "押さえ。2番ソルジェンテポーが勝ち、11番フクチャンキングが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
+     "firstNumber": 6,
+     "firstName": "マルセルテソーロ",
+     "secondNumber": 3,
+     "secondName": "シトラスフレイバー",
+     "prob": 0.033012,
+     "reason": "押さえ。6番マルセルテソーロが勝ち、3番シトラスフレイバーが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
     }
    ]
   },
@@ -152,136 +137,136 @@
      "number": 6,
      "name": "リコースパロー",
      "winProbability": 0.3299,
-     "winOdds": 2.4,
-     "marketProbability": 0.329895
+     "winOdds": 3.4,
+     "marketProbability": 0.233495
     },
     {
      "number": 10,
      "name": "ソニックスター",
      "winProbability": 0.203,
-     "winOdds": 3.9,
-     "marketProbability": 0.203012
+     "winOdds": 4.3,
+     "marketProbability": 0.184624
     },
     {
      "number": 7,
      "name": "サンライズフレイム",
      "winProbability": 0.144,
-     "winOdds": 5.5,
-     "marketProbability": 0.143954
+     "winOdds": 5.1,
+     "marketProbability": 0.155663
     },
     {
      "number": 4,
      "name": "ティントレット",
      "winProbability": 0.1015,
-     "winOdds": 7.8,
-     "marketProbability": 0.101506
+     "winOdds": 6.3,
+     "marketProbability": 0.126013
     },
     {
      "number": 1,
      "name": "アウストロ",
      "winProbability": 0.0639,
-     "winOdds": 12.4,
-     "marketProbability": 0.063851
+     "winOdds": 8.2,
+     "marketProbability": 0.096815
     },
     {
      "number": 5,
      "name": "フジユージーン",
      "winProbability": 0.0471,
-     "winOdds": 16.8,
-     "marketProbability": 0.047128
+     "winOdds": 10.8,
+     "marketProbability": 0.073508
     },
     {
      "number": 11,
      "name": "アッチャゴーラ",
      "winProbability": 0.0302,
-     "winOdds": 26.2,
-     "marketProbability": 0.030219
+     "winOdds": 15.2,
+     "marketProbability": 0.052229
     },
     {
      "number": 3,
      "name": "ストライクオン",
      "winProbability": 0.0248,
-     "winOdds": 31.9,
-     "marketProbability": 0.02482
+     "winOdds": 36.5,
+     "marketProbability": 0.02175
     },
     {
      "number": 8,
      "name": "フルム",
      "winProbability": 0.0173,
-     "winOdds": 45.8,
-     "marketProbability": 0.017287
+     "winOdds": 45.1,
+     "marketProbability": 0.017603
     },
     {
      "number": 13,
      "name": "ポリゴンウェイヴ",
      "winProbability": 0.0146,
-     "winOdds": 54.3,
-     "marketProbability": 0.014581
+     "winOdds": 79.3,
+     "marketProbability": 0.010011
     },
     {
      "number": 2,
      "name": "ギャルダル",
      "winProbability": 0.0103,
-     "winOdds": 77.2,
-     "marketProbability": 0.010256
+     "winOdds": 76.7,
+     "marketProbability": 0.01035
     },
     {
      "number": 9,
      "name": "シーテープ",
      "winProbability": 0.0076,
-     "winOdds": 104.8,
-     "marketProbability": 0.007555
+     "winOdds": 59.0,
+     "marketProbability": 0.013456
     },
     {
      "number": 12,
      "name": "アームズレイン",
      "winProbability": 0.0059,
-     "winOdds": 133.4,
-     "marketProbability": 0.005935
+     "winOdds": 177.1,
+     "marketProbability": 0.004483
     }
    ],
-   "oddsUpdatedAt": "08:03:36",
+   "oddsUpdatedAt": "10:38:14",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
-     "firstNumber": 10,
-     "firstName": "ソニックスター",
-     "secondNumber": 6,
-     "secondName": "リコースパロー",
-     "prob": 0.063995,
-     "reason": "本線。10番ソニックスターが勝ち、6番リコースパローが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 6,
-     "firstName": "リコースパロー",
+     "firstNumber": 4,
+     "firstName": "ティントレット",
      "secondNumber": 10,
      "secondName": "ソニックスター",
-     "prob": 0.079945,
-     "reason": "押さえ。6番リコースパローが勝ち、10番ソニックスターが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 10,
-     "firstName": "ソニックスター",
-     "secondNumber": 7,
-     "secondName": "サンライズフレイム",
-     "prob": 0.034358,
-     "reason": "押さえ。10番ソニックスターが勝ち、7番サンライズフレイムが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 6,
-     "firstName": "リコースパロー",
-     "secondNumber": 7,
-     "secondName": "サンライズフレイム",
-     "prob": 0.061776,
-     "reason": "押さえ。6番リコースパローが勝ち、7番サンライズフレイムが2着に来る組み合わせ（1着→2着の推定2.9%・オッズ換算）。"
+     "prob": 0.023423,
+     "reason": "本線。4番ティントレットが勝ち、10番ソニックスターが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
     },
     {
      "firstNumber": 10,
      "firstName": "ソニックスター",
      "secondNumber": 4,
      "secondName": "ティントレット",
-     "prob": 0.026438,
-     "reason": "押さえ。10番ソニックスターが勝ち、4番ティントレットが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
+     "prob": 0.027021,
+     "reason": "押さえ。10番ソニックスターが勝ち、4番ティントレットが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 4,
+     "firstName": "ティントレット",
+     "secondNumber": 6,
+     "secondName": "リコースパロー",
+     "prob": 0.027934,
+     "reason": "押さえ。4番ティントレットが勝ち、6番リコースパローが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "ソニックスター",
+     "secondNumber": 6,
+     "secondName": "リコースパロー",
+     "prob": 0.042914,
+     "reason": "押さえ。10番ソニックスターが勝ち、6番リコースパローが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 6,
+     "firstName": "リコースパロー",
+     "secondNumber": 4,
+     "secondName": "ティントレット",
+     "prob": 0.035506,
+     "reason": "押さえ。6番リコースパローが勝ち、4番ティントレットが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
     }
    ]
   },
@@ -296,121 +281,129 @@
      "number": 7,
      "name": "ルラクソント",
      "winProbability": 0.3338,
-     "winOdds": 2.4,
-     "marketProbability": 0.333806
+     "winOdds": 5.7,
+     "marketProbability": 0.138488
     },
     {
      "number": 4,
      "name": "エクセルグラン",
      "winProbability": 0.2967,
-     "winOdds": 2.7,
-     "marketProbability": 0.296717
+     "winOdds": 3.4,
+     "marketProbability": 0.232171
     },
     {
      "number": 8,
      "name": "オーシンブーケ",
      "winProbability": 0.1907,
-     "winOdds": 4.2,
-     "marketProbability": 0.190746
+     "winOdds": 3.5,
+     "marketProbability": 0.225537
     },
     {
      "number": 1,
      "name": "カペラスター",
      "winProbability": 0.0498,
-     "winOdds": 16.1,
-     "marketProbability": 0.04976
+     "winOdds": 5.2,
+     "marketProbability": 0.151804
     },
     {
      "number": 10,
      "name": "ファイナルワンダー",
      "winProbability": 0.0474,
-     "winOdds": 16.9,
-     "marketProbability": 0.047404
+     "winOdds": 18.2,
+     "marketProbability": 0.043373
     },
     {
      "number": 11,
      "name": "エコロルキナ",
      "winProbability": 0.0344,
-     "winOdds": 23.3,
-     "marketProbability": 0.034383
+     "winOdds": 109.6,
+     "marketProbability": 0.007202
     },
     {
      "number": 9,
      "name": "エットトゥカム",
      "winProbability": 0.013,
-     "winOdds": 61.8,
-     "marketProbability": 0.012963
+     "winOdds": 10.9,
+     "marketProbability": 0.07242
     },
     {
      "number": 12,
      "name": "サンドロック",
      "winProbability": 0.0122,
-     "winOdds": 65.6,
-     "marketProbability": 0.012212
+     "winOdds": 27.4,
+     "marketProbability": 0.028809
     },
     {
      "number": 2,
      "name": "カイジンビリーヴ",
      "winProbability": 0.0062,
      "winOdds": 128.8,
-     "marketProbability": 0.00622
+     "marketProbability": 0.006129
     },
     {
      "number": 6,
      "name": "ニシノシャイニング",
      "winProbability": 0.0057,
-     "winOdds": 139.5,
-     "marketProbability": 0.005743
+     "winOdds": 12.1,
+     "marketProbability": 0.065238
     },
     {
      "number": 3,
      "name": "フォレバーアイヤ",
      "winProbability": 0.0056,
-     "winOdds": 143.8,
-     "marketProbability": 0.005571
+     "winOdds": 36.5,
+     "marketProbability": 0.021627
     },
     {
      "number": 5,
      "name": "シェナクラウン",
      "winProbability": 0.0045,
-     "winOdds": 179.1,
-     "marketProbability": 0.004473
+     "winOdds": 109.6,
+     "marketProbability": 0.007202
     }
    ],
-   "oddsUpdatedAt": "07:07:00",
-   "oddsSource": "netkeiba実オッズ",
+   "oddsUpdatedAt": "10:38:14",
+   "oddsSource": "公式オッズ（直近）",
    "selected": [
-    {
-     "firstNumber": 7,
-     "firstName": "ルラクソント",
-     "secondNumber": 4,
-     "secondName": "エクセルグラン",
-     "prob": 0.118414,
-     "reason": "本線。7番ルラクソントが勝ち、4番エクセルグランが2着に来る組み合わせ（1着→2着の推定14.1%・オッズ換算）。"
-    },
     {
      "firstNumber": 4,
      "firstName": "エクセルグラン",
      "secondNumber": 7,
      "secondName": "ルラクソント",
-     "prob": 0.111331,
-     "reason": "押さえ。4番エクセルグランが勝ち、7番ルラクソントが2着に来る組み合わせ（1着→2着の推定13.8%・オッズ換算）。"
+     "prob": 0.038787,
+     "reason": "本線。4番エクセルグランが勝ち、7番ルラクソントが2着に来る組み合わせ（1着→2着の推定7.7%・オッズ換算）。"
     },
     {
      "firstNumber": 7,
      "firstName": "ルラクソント",
-     "secondNumber": 8,
-     "secondName": "オーシンブーケ",
-     "prob": 0.085014,
-     "reason": "押さえ。7番ルラクソントが勝ち、8番オーシンブーケが2着に来る組み合わせ（1着→2着の推定6.0%・オッズ換算）。"
+     "secondNumber": 4,
+     "secondName": "エクセルグラン",
+     "prob": 0.031589,
+     "reason": "押さえ。7番ルラクソントが勝ち、4番エクセルグランが2着に来る組み合わせ（1着→2着の推定6.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 4,
+     "firstName": "エクセルグラン",
+     "secondNumber": 1,
+     "secondName": "カペラスター",
+     "prob": 0.041551,
+     "reason": "押さえ。4番エクセルグランが勝ち、1番カペラスターが2着に来る組み合わせ（1着→2着の推定4.4%・オッズ換算）。"
     },
     {
      "firstNumber": 4,
      "firstName": "エクセルグラン",
      "secondNumber": 8,
      "secondName": "オーシンブーケ",
-     "prob": 0.073171,
-     "reason": "押さえ。4番エクセルグランが勝ち、8番オーシンブーケが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
+     "prob": 0.055916,
+     "reason": "押さえ。4番エクセルグランが勝ち、8番オーシンブーケが2着に来る組み合わせ（1着→2着の推定4.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 4,
+     "firstName": "エクセルグラン",
+     "secondNumber": 9,
+     "secondName": "エットトゥカム",
+     "prob": 0.023852,
+     "reason": "押さえ。4番エクセルグランが勝ち、9番エットトゥカムが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
     }
    ]
   }
@@ -420,7 +413,149 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.015464,
+   "hitProbability": 0.018175,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-23-浦和-10",
+     "pairs": [
+      {
+       "firstNumber": 3,
+       "firstName": "シトラスフレイバー",
+       "secondNumber": 2,
+       "secondName": "ソルジェンテポー",
+       "prob": 0.098835,
+       "reason": "本線。3番シトラスフレイバーが勝ち、2番ソルジェンテポーが2着に来る組み合わせ（1着→2着の推定9.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ソルジェンテポー",
+       "secondNumber": 3,
+       "secondName": "シトラスフレイバー",
+       "prob": 0.082274,
+       "reason": "押さえ。2番ソルジェンテポーが勝ち、3番シトラスフレイバーが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "シトラスフレイバー",
+       "secondNumber": 6,
+       "secondName": "マルセルテソーロ",
+       "prob": 0.070973,
+       "reason": "押さえ。3番シトラスフレイバーが勝ち、6番マルセルテソーロが2着に来る組み合わせ（1着→2着の推定7.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "マルセルテソーロ",
+       "secondNumber": 3,
+       "secondName": "シトラスフレイバー",
+       "prob": 0.049269,
+       "reason": "押さえ。6番マルセルテソーロが勝ち、3番シトラスフレイバーが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "10:38:15",
+     "oddsSource": "公式オッズ（直近）"
+    },
+    {
+     "raceId": "nar-2026-12-23-浦和-11",
+     "pairs": [
+      {
+       "firstNumber": 4,
+       "firstName": "ティントレット",
+       "secondNumber": 10,
+       "secondName": "ソニックスター",
+       "prob": 0.052227,
+       "reason": "本線。4番ティントレットが勝ち、10番ソニックスターが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "ソニックスター",
+       "secondNumber": 4,
+       "secondName": "ティントレット",
+       "prob": 0.052026,
+       "reason": "押さえ。10番ソニックスターが勝ち、4番ティントレットが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "ティントレット",
+       "secondNumber": 6,
+       "secondName": "リコースパロー",
+       "prob": 0.042246,
+       "reason": "押さえ。4番ティントレットが勝ち、6番リコースパローが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "ソニックスター",
+       "secondNumber": 6,
+       "secondName": "リコースパロー",
+       "prob": 0.041799,
+       "reason": "押さえ。10番ソニックスターが勝ち、6番リコースパローが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "リコースパロー",
+       "secondNumber": 4,
+       "secondName": "ティントレット",
+       "prob": 0.03754,
+       "reason": "押さえ。6番リコースパローが勝ち、4番ティントレットが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "10:38:14",
+     "oddsSource": "公式オッズ（直近）"
+    },
+    {
+     "raceId": "nar-2026-12-23-浦和-12",
+     "pairs": [
+      {
+       "firstNumber": 4,
+       "firstName": "エクセルグラン",
+       "secondNumber": 7,
+       "secondName": "ルラクソント",
+       "prob": 0.077468,
+       "reason": "本線。4番エクセルグランが勝ち、7番ルラクソントが2着に来る組み合わせ（1着→2着の推定7.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 7,
+       "firstName": "ルラクソント",
+       "secondNumber": 4,
+       "secondName": "エクセルグラン",
+       "prob": 0.062882,
+       "reason": "押さえ。7番ルラクソントが勝ち、4番エクセルグランが2着に来る組み合わせ（1着→2着の推定6.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "エクセルグラン",
+       "secondNumber": 1,
+       "secondName": "カペラスター",
+       "prob": 0.044011,
+       "reason": "押さえ。4番エクセルグランが勝ち、1番カペラスターが2着に来る組み合わせ（1着→2着の推定4.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "エクセルグラン",
+       "secondNumber": 8,
+       "secondName": "オーシンブーケ",
+       "prob": 0.043962,
+       "reason": "押さえ。4番エクセルグランが勝ち、8番オーシンブーケが2着に来る組み合わせ（1着→2着の推定4.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "エクセルグラン",
+       "secondNumber": 9,
+       "secondName": "エットトゥカム",
+       "prob": 0.038734,
+       "reason": "押さえ。4番エクセルグランが勝ち、9番エットトゥカムが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "10:38:14",
+     "oddsSource": "公式オッズ（直近）"
+    }
+   ],
+   "basis": "market"
+  },
+  "highPayout": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.011813,
    "legs": [
     {
      "raceId": "nar-2026-12-23-浦和-10",
@@ -430,44 +565,36 @@
        "firstName": "ソルジェンテポー",
        "secondNumber": 3,
        "secondName": "シトラスフレイバー",
-       "prob": 0.062948,
-       "reason": "本線。2番ソルジェンテポーが勝ち、3番シトラスフレイバーが2着に来る組み合わせ（1着→2着の推定6.3%・オッズ換算）。"
+       "prob": 0.082274,
+       "reason": "押さえ。2番ソルジェンテポーが勝ち、3番シトラスフレイバーが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
       },
       {
        "firstNumber": 3,
        "firstName": "シトラスフレイバー",
-       "secondNumber": 2,
-       "secondName": "ソルジェンテポー",
-       "prob": 0.055589,
-       "reason": "押さえ。3番シトラスフレイバーが勝ち、2番ソルジェンテポーが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+       "secondNumber": 6,
+       "secondName": "マルセルテソーロ",
+       "prob": 0.070973,
+       "reason": "押さえ。3番シトラスフレイバーが勝ち、6番マルセルテソーロが2着に来る組み合わせ（1着→2着の推定7.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "マルセルテソーロ",
+       "secondNumber": 3,
+       "secondName": "シトラスフレイバー",
+       "prob": 0.049269,
+       "reason": "押さえ。6番マルセルテソーロが勝ち、3番シトラスフレイバーが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
       },
       {
        "firstNumber": 2,
        "firstName": "ソルジェンテポー",
        "secondNumber": 6,
        "secondName": "マルセルテソーロ",
-       "prob": 0.043031,
-       "reason": "押さえ。2番ソルジェンテポーが勝ち、6番マルセルテソーロが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "ソルジェンテポー",
-       "secondNumber": 12,
-       "secondName": "モズナイスバディー",
-       "prob": 0.036875,
-       "reason": "押さえ。2番ソルジェンテポーが勝ち、12番モズナイスバディーが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "ソルジェンテポー",
-       "secondNumber": 11,
-       "secondName": "フクチャンキング",
-       "prob": 0.03191,
-       "reason": "押さえ。2番ソルジェンテポーが勝ち、11番フクチャンキングが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
+       "prob": 0.044548,
+       "reason": "1着→2着の推定4.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "03:10:45",
-     "oddsSource": "netkeiba実オッズ"
+     "oddsUpdatedAt": "10:38:15",
+     "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-23-浦和-11",
@@ -475,45 +602,45 @@
       {
        "firstNumber": 10,
        "firstName": "ソニックスター",
+       "secondNumber": 4,
+       "secondName": "ティントレット",
+       "prob": 0.052026,
+       "reason": "押さえ。10番ソニックスターが勝ち、4番ティントレットが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "ティントレット",
        "secondNumber": 6,
        "secondName": "リコースパロー",
-       "prob": 0.041492,
-       "reason": "本線。10番ソニックスターが勝ち、6番リコースパローが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
+       "prob": 0.042246,
+       "reason": "押さえ。4番ティントレットが勝ち、6番リコースパローが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "ソニックスター",
+       "secondNumber": 6,
+       "secondName": "リコースパロー",
+       "prob": 0.041799,
+       "reason": "押さえ。10番ソニックスターが勝ち、6番リコースパローが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "リコースパロー",
+       "secondNumber": 4,
+       "secondName": "ティントレット",
+       "prob": 0.03754,
+       "reason": "押さえ。6番リコースパローが勝ち、4番ティントレットが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
       },
       {
        "firstNumber": 6,
        "firstName": "リコースパロー",
        "secondNumber": 10,
        "secondName": "ソニックスター",
-       "prob": 0.04133,
-       "reason": "押さえ。6番リコースパローが勝ち、10番ソニックスターが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "ソニックスター",
-       "secondNumber": 7,
-       "secondName": "サンライズフレイム",
-       "prob": 0.029807,
-       "reason": "押さえ。10番ソニックスターが勝ち、7番サンライズフレイムが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "リコースパロー",
-       "secondNumber": 7,
-       "secondName": "サンライズフレイム",
-       "prob": 0.029476,
-       "reason": "押さえ。6番リコースパローが勝ち、7番サンライズフレイムが2着に来る組み合わせ（1着→2着の推定2.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "ソニックスター",
-       "secondNumber": 4,
-       "secondName": "ティントレット",
-       "prob": 0.027503,
-       "reason": "押さえ。10番ソニックスターが勝ち、4番ティントレットが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
+       "prob": 0.037286,
+       "reason": "1着→2着の推定3.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "08:03:36",
+     "oddsUpdatedAt": "10:38:14",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -524,178 +651,44 @@
        "firstName": "ルラクソント",
        "secondNumber": 4,
        "secondName": "エクセルグラン",
-       "prob": 0.140923,
-       "reason": "本線。7番ルラクソントが勝ち、4番エクセルグランが2着に来る組み合わせ（1着→2着の推定14.1%・オッズ換算）。"
+       "prob": 0.062882,
+       "reason": "押さえ。7番ルラクソントが勝ち、4番エクセルグランが2着に来る組み合わせ（1着→2着の推定6.3%・オッズ換算）。"
       },
       {
        "firstNumber": 4,
        "firstName": "エクセルグラン",
-       "secondNumber": 7,
-       "secondName": "ルラクソント",
-       "prob": 0.137852,
-       "reason": "押さえ。4番エクセルグランが勝ち、7番ルラクソントが2着に来る組み合わせ（1着→2着の推定13.8%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ルラクソント",
-       "secondNumber": 8,
-       "secondName": "オーシンブーケ",
-       "prob": 0.060038,
-       "reason": "押さえ。7番ルラクソントが勝ち、8番オーシンブーケが2着に来る組み合わせ（1着→2着の推定6.0%・オッズ換算）。"
+       "secondNumber": 1,
+       "secondName": "カペラスター",
+       "prob": 0.044011,
+       "reason": "押さえ。4番エクセルグランが勝ち、1番カペラスターが2着に来る組み合わせ（1着→2着の推定4.4%・オッズ換算）。"
       },
       {
        "firstNumber": 4,
        "firstName": "エクセルグラン",
        "secondNumber": 8,
        "secondName": "オーシンブーケ",
-       "prob": 0.056992,
-       "reason": "押さえ。4番エクセルグランが勝ち、8番オーシンブーケが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
-      }
-     ],
-     "oddsUpdatedAt": "07:07:00",
-     "oddsSource": "netkeiba実オッズ"
-    }
-   ],
-   "basis": "market"
-  },
-  "highPayout": {
-   "points": 90,
-   "amount": 4500,
-   "unitYen": 50,
-   "hitProbability": 0.009141,
-   "legs": [
-    {
-     "raceId": "nar-2026-12-23-浦和-10",
-     "pairs": [
-      {
-       "firstNumber": 3,
-       "firstName": "シトラスフレイバー",
-       "secondNumber": 2,
-       "secondName": "ソルジェンテポー",
-       "prob": 0.055589,
-       "reason": "押さえ。3番シトラスフレイバーが勝ち、2番ソルジェンテポーが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+       "prob": 0.043962,
+       "reason": "押さえ。4番エクセルグランが勝ち、8番オーシンブーケが2着に来る組み合わせ（1着→2着の推定4.4%・オッズ換算）。"
       },
       {
-       "firstNumber": 2,
-       "firstName": "ソルジェンテポー",
-       "secondNumber": 6,
-       "secondName": "マルセルテソーロ",
-       "prob": 0.043031,
-       "reason": "押さえ。2番ソルジェンテポーが勝ち、6番マルセルテソーロが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+       "firstNumber": 4,
+       "firstName": "エクセルグラン",
+       "secondNumber": 9,
+       "secondName": "エットトゥカム",
+       "prob": 0.038734,
+       "reason": "押さえ。4番エクセルグランが勝ち、9番エットトゥカムが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
       },
       {
-       "firstNumber": 2,
-       "firstName": "ソルジェンテポー",
-       "secondNumber": 12,
-       "secondName": "モズナイスバディー",
-       "prob": 0.036875,
-       "reason": "押さえ。2番ソルジェンテポーが勝ち、12番モズナイスバディーが2着に来る組み合わせ（1着→2着の推定3.7%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "ソルジェンテポー",
-       "secondNumber": 11,
-       "secondName": "フクチャンキング",
-       "prob": 0.03191,
-       "reason": "押さえ。2番ソルジェンテポーが勝ち、11番フクチャンキングが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "マルセルテソーロ",
-       "secondNumber": 2,
-       "secondName": "ソルジェンテポー",
-       "prob": 0.031319,
-       "reason": "1着→2着の推定3.1%（オリジナルとオッズを合わせた数字）の組み合わせ。"
-      }
-     ],
-     "oddsUpdatedAt": "03:10:45",
-     "oddsSource": "netkeiba実オッズ"
-    },
-    {
-     "raceId": "nar-2026-12-23-浦和-11",
-     "pairs": [
-      {
-       "firstNumber": 6,
-       "firstName": "リコースパロー",
+       "firstNumber": 4,
+       "firstName": "エクセルグラン",
        "secondNumber": 10,
-       "secondName": "ソニックスター",
-       "prob": 0.04133,
-       "reason": "押さえ。6番リコースパローが勝ち、10番ソニックスターが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "ソニックスター",
-       "secondNumber": 7,
-       "secondName": "サンライズフレイム",
-       "prob": 0.029807,
-       "reason": "押さえ。10番ソニックスターが勝ち、7番サンライズフレイムが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "リコースパロー",
-       "secondNumber": 7,
-       "secondName": "サンライズフレイム",
-       "prob": 0.029476,
-       "reason": "押さえ。6番リコースパローが勝ち、7番サンライズフレイムが2着に来る組み合わせ（1着→2着の推定2.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "ソニックスター",
-       "secondNumber": 4,
-       "secondName": "ティントレット",
-       "prob": 0.027503,
-       "reason": "押さえ。10番ソニックスターが勝ち、4番ティントレットが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "リコースパロー",
-       "secondNumber": 4,
-       "secondName": "ティントレット",
-       "prob": 0.027197,
-       "reason": "1着→2着の推定2.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "サンライズフレイム",
-       "secondNumber": 10,
-       "secondName": "ソニックスター",
-       "prob": 0.02515,
-       "reason": "1着→2着の推定2.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "secondName": "ファイナルワンダー",
+       "prob": 0.037132,
+       "reason": "1着→2着の推定3.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "08:03:36",
+     "oddsUpdatedAt": "10:38:14",
      "oddsSource": "公式オッズ（直近）"
-    },
-    {
-     "raceId": "nar-2026-12-23-浦和-12",
-     "pairs": [
-      {
-       "firstNumber": 4,
-       "firstName": "エクセルグラン",
-       "secondNumber": 7,
-       "secondName": "ルラクソント",
-       "prob": 0.137852,
-       "reason": "押さえ。4番エクセルグランが勝ち、7番ルラクソントが2着に来る組み合わせ（1着→2着の推定13.8%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 7,
-       "firstName": "ルラクソント",
-       "secondNumber": 8,
-       "secondName": "オーシンブーケ",
-       "prob": 0.060038,
-       "reason": "押さえ。7番ルラクソントが勝ち、8番オーシンブーケが2着に来る組み合わせ（1着→2着の推定6.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 4,
-       "firstName": "エクセルグラン",
-       "secondNumber": 8,
-       "secondName": "オーシンブーケ",
-       "prob": 0.056992,
-       "reason": "押さえ。4番エクセルグランが勝ち、8番オーシンブーケが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
-      }
-     ],
-     "oddsUpdatedAt": "07:07:00",
-     "oddsSource": "netkeiba実オッズ"
     }
    ],
    "basis": "market"
@@ -704,50 +697,42 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.015464,
+   "hitProbability": 0.018175,
    "legs": [
     {
      "raceId": "nar-2026-12-23-浦和-10",
      "pairs": [
       {
-       "firstNumber": 2,
-       "firstName": "ソルジェンテポー",
-       "secondNumber": 3,
-       "secondName": "シトラスフレイバー",
-       "prob": 0.062948,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.3%の組み合わせ。"
-      },
-      {
        "firstNumber": 3,
        "firstName": "シトラスフレイバー",
        "secondNumber": 2,
        "secondName": "ソルジェンテポー",
-       "prob": 0.055589,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.6%の組み合わせ。"
+       "prob": 0.098835,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.9%の組み合わせ。"
       },
       {
        "firstNumber": 2,
        "firstName": "ソルジェンテポー",
+       "secondNumber": 3,
+       "secondName": "シトラスフレイバー",
+       "prob": 0.082274,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "シトラスフレイバー",
        "secondNumber": 6,
        "secondName": "マルセルテソーロ",
-       "prob": 0.043031,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.3%の組み合わせ。"
+       "prob": 0.070973,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.1%の組み合わせ。"
       },
       {
-       "firstNumber": 2,
-       "firstName": "ソルジェンテポー",
-       "secondNumber": 12,
-       "secondName": "モズナイスバディー",
-       "prob": 0.036875,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.7%の組み合わせ。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "ソルジェンテポー",
-       "secondNumber": 11,
-       "secondName": "フクチャンキング",
-       "prob": 0.03191,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.2%の組み合わせ。"
+       "firstNumber": 6,
+       "firstName": "マルセルテソーロ",
+       "secondNumber": 3,
+       "secondName": "シトラスフレイバー",
+       "prob": 0.049269,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.9%の組み合わせ。"
       }
      ]
     },
@@ -755,44 +740,44 @@
      "raceId": "nar-2026-12-23-浦和-11",
      "pairs": [
       {
-       "firstNumber": 10,
-       "firstName": "ソニックスター",
-       "secondNumber": 6,
-       "secondName": "リコースパロー",
-       "prob": 0.041492,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.1%の組み合わせ。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "リコースパロー",
+       "firstNumber": 4,
+       "firstName": "ティントレット",
        "secondNumber": 10,
        "secondName": "ソニックスター",
-       "prob": 0.04133,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.1%の組み合わせ。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "ソニックスター",
-       "secondNumber": 7,
-       "secondName": "サンライズフレイム",
-       "prob": 0.029807,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.0%の組み合わせ。"
-      },
-      {
-       "firstNumber": 6,
-       "firstName": "リコースパロー",
-       "secondNumber": 7,
-       "secondName": "サンライズフレイム",
-       "prob": 0.029476,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.9%の組み合わせ。"
+       "prob": 0.052227,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.2%の組み合わせ。"
       },
       {
        "firstNumber": 10,
        "firstName": "ソニックスター",
        "secondNumber": 4,
        "secondName": "ティントレット",
-       "prob": 0.027503,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
+       "prob": 0.052026,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "ティントレット",
+       "secondNumber": 6,
+       "secondName": "リコースパロー",
+       "prob": 0.042246,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "ソニックスター",
+       "secondNumber": 6,
+       "secondName": "リコースパロー",
+       "prob": 0.041799,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "リコースパロー",
+       "secondNumber": 4,
+       "secondName": "ティントレット",
+       "prob": 0.03754,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.8%の組み合わせ。"
       }
      ]
     },
@@ -800,36 +785,44 @@
      "raceId": "nar-2026-12-23-浦和-12",
      "pairs": [
       {
-       "firstNumber": 7,
-       "firstName": "ルラクソント",
-       "secondNumber": 4,
-       "secondName": "エクセルグラン",
-       "prob": 0.140923,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着14.1%の組み合わせ。"
-      },
-      {
        "firstNumber": 4,
        "firstName": "エクセルグラン",
        "secondNumber": 7,
        "secondName": "ルラクソント",
-       "prob": 0.137852,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着13.8%の組み合わせ。"
+       "prob": 0.077468,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.7%の組み合わせ。"
       },
       {
        "firstNumber": 7,
        "firstName": "ルラクソント",
-       "secondNumber": 8,
-       "secondName": "オーシンブーケ",
-       "prob": 0.060038,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.0%の組み合わせ。"
+       "secondNumber": 4,
+       "secondName": "エクセルグラン",
+       "prob": 0.062882,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.3%の組み合わせ。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "エクセルグラン",
+       "secondNumber": 1,
+       "secondName": "カペラスター",
+       "prob": 0.044011,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.4%の組み合わせ。"
       },
       {
        "firstNumber": 4,
        "firstName": "エクセルグラン",
        "secondNumber": 8,
        "secondName": "オーシンブーケ",
-       "prob": 0.056992,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.7%の組み合わせ。"
+       "prob": 0.043962,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.4%の組み合わせ。"
+      },
+      {
+       "firstNumber": 4,
+       "firstName": "エクセルグラン",
+       "secondNumber": 9,
+       "secondName": "エットトゥカム",
+       "prob": 0.038734,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.9%の組み合わせ。"
       }
      ]
     }
