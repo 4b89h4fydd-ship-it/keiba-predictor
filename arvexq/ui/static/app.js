@@ -454,7 +454,12 @@
      detail, which never falls back.  トリプル・WIN5 on
      their own pages always render their candidate sections
      (owner order 2026-12-23), composing a Muse-less leg
-     from the app's candidates alone (see fusionLegView). */
+     from the app's candidates alone (see fusionLegView).
+     中央 (JRA) race details are the exception (owner
+     decision 2026-12-23 noon): no 融合印 and no
+     絞るならこれ — 自前印 / Muse印 / 被り印（選出）/
+     買い目一覧 on the app's own ◎ axis (see
+     appendJraSections). */
   var FUSION_MARKS = ['◎', '○', '▲', '△', '☆', '注'];
   function fusionMarkSort(a, b) {
     var d = FUSION_MARKS.indexOf(a.mark) - FUSION_MARKS.indexOf(b.mark);
@@ -533,6 +538,42 @@
   }
   function fusionMarksLine(list) {
     return list.map(function (m) { return m.mark + m.number; }).join(' ');
+  }
+  function fusionOverlapLines(check) {
+    var lines = [check.overlap.length
+      ? check.overlap.map(function (o) { return o.number + '番'; }).join(' ・ ')
+      : 'なし'];
+    if (check.overlap.length) {
+      lines.push(check.overlap.map(function (o) {
+        return o.number + '＝アプリ' + o.ownMark + '／Muse' + o.claudeMark;
+      }).join('、'));
+    }
+    return lines;
+  }
+  function isJraCircuit(detail) {
+    var c = String((detail && detail.circuit) || '');
+    return c === '中央' || c === 'JRA';
+  }
+  /* The JRA detail form (owner decision 2026-12-23 noon):
+     both mark sets side by side, the overlap presented as
+     the selection, and the bets on the app's own axis —
+     the same construction as the app-only fallback.  The
+     fused order and the narrowed set are not rendered
+     for 中央. */
+  function appendJraSections(wrap, detail, check) {
+    wrap.appendChild(fusionSection('自前印（アプリ）', [fusionMarksLine(check.own)]));
+    wrap.appendChild(fusionSection('Muse印', [fusionMarksLine(check.claude)]));
+    wrap.appendChild(fusionSection('被り印（選出）', fusionOverlapLines(check)));
+    var bets = fusionBets(detail, check.own,
+      check.own.map(function (m) { return m.number; }));
+    if (bets) {
+      var out = scratchedNumbers(detail);
+      var axis = check.own.filter(function (m) { return !out[m.number]; })[0];
+      wrap.appendChild(fusionSection(
+        '買い目一覧（自前◎' + (axis ? axis.number : '') + '軸・' +
+          bets.full.points + '点＝' + fusionYen(bets.full.points) + '）',
+        bets.full.lines));
+    }
   }
   /* One leg's view for the トリプル・WIN5 candidate
      sections (owner order 2026-12-23: "トリプル、ウィン5は
@@ -743,24 +784,23 @@
   /* The detail page's fusion block: the six sections when
      the race is complete; otherwise データ不足 with the
      reasons and — unless strict (must-complete products) —
-     the app's own marks and the bets built from them. */
+     the app's own marks and the bets built from them.  A
+     中央 race renders the JRA form instead (see
+     appendJraSections). */
   function fusionBox(detail, claudeMarks, strict) {
     var check = fusionCheck(detail, claudeMarks);
     var wrap = el('div', 'fusion-box');
     wrap.style.marginTop = '14px';
     if (check.complete) {
+      if (isJraCircuit(detail)) {
+        appendJraSections(wrap, detail, check);
+        return wrap;
+      }
       wrap.appendChild(fusionSection('自前印（アプリ）', [fusionMarksLine(check.own)]));
       wrap.appendChild(fusionSection('Muse印', [fusionMarksLine(check.claude)]));
       wrap.appendChild(fusionSection('融合印', [fusionMarksLine(check.fused)], true));
-      var ovLines = [check.overlap.length
-        ? check.overlap.map(function (o) { return o.number + '番'; }).join(' ・ ')
-        : 'なし'];
-      if (check.overlap.length) {
-        ovLines.push(check.overlap.map(function (o) {
-          return o.number + '＝アプリ' + o.ownMark + '／Muse' + o.claudeMark;
-        }).join('、'));
-      }
-      wrap.appendChild(fusionSection('被り印（両方に挙がった馬）', ovLines));
+      wrap.appendChild(fusionSection('被り印（両方に挙がった馬）',
+        fusionOverlapLines(check)));
       var bets = fusionBets(detail, check.fused, check.pool);
       if (bets) {
         wrap.appendChild(fusionSection(
