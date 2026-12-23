@@ -2066,9 +2066,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 5
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 6
    },
    "horses": [
     {
@@ -2350,7 +2350,7 @@
     "note": "軸は格上寄りの組を勝って降級し、相手は好位組を流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T17:16:55+09:00"
+   "biasRefreshedAt": "2026-12-23T17:41:28+09:00"
   },
   "nar-2026-12-23-名古屋-08": {
    "version": "original-v2",
@@ -2372,9 +2372,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 5
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 6
    },
    "horses": [
     {
@@ -2681,7 +2681,7 @@
     "note": "軸の時計と実績が抜け、相手は先行〜好位組を流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T17:16:55+09:00"
+   "biasRefreshedAt": "2026-12-23T17:41:28+09:00"
   },
   "nar-2026-12-23-名古屋-09": {
    "version": "original-v2",
@@ -2703,9 +2703,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 5
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 6
    },
    "horses": [
     {
@@ -2870,7 +2870,7 @@
     "note": "上位2頭の近走着差が抜けており馬連で絞る"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T17:16:55+09:00"
+   "biasRefreshedAt": "2026-12-23T17:41:28+09:00"
   },
   "nar-2026-12-23-名古屋-10": {
    "version": "original-v2",
@@ -2894,9 +2894,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 5
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 6
    },
    "horses": [
     {
@@ -3248,7 +3248,7 @@
     "note": "軸は中央オープンの実績が抜け、相手は地方王者と中央勢を広く流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T17:16:55+09:00"
+   "biasRefreshedAt": "2026-12-23T17:41:28+09:00"
   },
   "nar-2026-12-23-名古屋-11": {
    "version": "original-v2",
@@ -3271,9 +3271,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 5
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 6
    },
    "horses": [
     {
@@ -3600,7 +3600,7 @@
     "note": "軸は上の組で2着が続き、相手は先行組と前走勝ち馬を流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T17:16:55+09:00"
+   "biasRefreshedAt": "2026-12-23T17:41:28+09:00"
   },
   "nar-2026-12-23-名古屋-12": {
    "version": "original-v2",
@@ -3625,9 +3625,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 5
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 6
    },
    "horses": [
     {
@@ -3974,7 +3974,7 @@
     "note": "軸は好位で着差が最も小さく、相手は逃げ残りも含め流し"
    },
    "researchedAt": "2026-12-23T08:50:13+09:00",
-   "biasRefreshedAt": "2026-12-23T17:16:55+09:00"
+   "biasRefreshedAt": "2026-12-23T17:41:28+09:00"
   },
   "nar-2026-12-23-園田-01": {
    "version": "original-v2",
