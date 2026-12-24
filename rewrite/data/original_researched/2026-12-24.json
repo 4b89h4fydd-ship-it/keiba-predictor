@@ -6130,10 +6130,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 6
+    "innerOuterSource": "history",
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -6476,7 +6476,7 @@
     "note": "820で1・3・4・5着と安定し差も小さい12を軸に流す"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T14:05:25+09:00"
+   "biasRefreshedAt": "2026-12-24T14:21:43+09:00"
   },
   "nar-2026-12-24-園田-09": {
    "version": "original-v2",
@@ -6500,10 +6500,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 6
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -6692,7 +6692,7 @@
     "note": "近走1・3・2着の6と2・1・4着の4が抜けており馬連で絞る"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T14:05:25+09:00"
+   "biasRefreshedAt": "2026-12-24T14:21:43+09:00"
   },
   "nar-2026-12-24-園田-10": {
    "version": "original-v2",
@@ -6716,10 +6716,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 6
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -7026,7 +7026,7 @@
     "note": "C1で逃げて2着差0.3の4を軸に相手へ流す"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T14:05:25+09:00"
+   "biasRefreshedAt": "2026-12-24T14:21:43+09:00"
   },
   "nar-2026-12-24-園田-11": {
    "version": "original-v2",
@@ -7048,10 +7048,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 6
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -7300,7 +7300,7 @@
     "note": "JpnIで好走した7と6の2頭が抜けており馬連で絞る"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T14:05:25+09:00"
+   "biasRefreshedAt": "2026-12-24T14:21:43+09:00"
   },
   "nar-2026-12-24-園田-12": {
    "version": "original-v2",
@@ -7322,10 +7322,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 6
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -7664,7 +7664,7 @@
     "note": "近走2・1・2・2着と安定する1を軸に相手へ流す"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T14:05:25+09:00"
+   "biasRefreshedAt": "2026-12-24T14:21:43+09:00"
   },
   "nar-2026-12-24-大井-01": {
    "version": "original-v2",
