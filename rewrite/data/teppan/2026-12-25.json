@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-25",
+ "method": "teppan-benter-v1",
+ "generatedAt": "2026-12-25T08:20:50+09:00",
+ "trainedRaces": 23638,
+ "marketCoef": 1.0502,
+ "threshold": 0.2205,
+ "racesChecked": 45,
+ "minOdds": 1.0,
+ "record": {
+  "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
+  "horses": 1550,
+  "winRate": 0.561,
+  "winROI": 0.92,
+  "placeROI": 0.88
+ },
+ "picks": [
+  {
+   "raceId": "nar-2026-12-25-浦和-06",
+   "track": "浦和",
+   "raceNumber": 6,
+   "startTime": "14:40",
+   "course": "ダート800m",
+   "horseNumber": 6,
+   "name": "スプリングドリーム",
+   "morningOdds": 1.6,
+   "score": 0.2313,
+   "reasons": [
+    "キャリアが合っている",
+    "近走の着順が安定している",
+    "前に行ける（先行力がある）"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-25-浦和-09",
+   "track": "浦和",
+   "raceNumber": 9,
+   "startTime": "16:25",
+   "course": "ダート1400m",
+   "horseNumber": 6,
+   "name": "ブルームコード",
+   "morningOdds": 1.5,
+   "score": 0.2414,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "キャリアが合っている",
+    "この距離の成績が良い"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-25-名古屋-09",
+   "track": "名古屋",
+   "raceNumber": 9,
+   "startTime": "17:07",
+   "course": "ダート1500m",
+   "horseNumber": 1,
+   "name": "キカオクベシ",
+   "morningOdds": 2.2,
+   "score": 0.2442,
+   "reasons": [
+    "近走の着順が安定している",
+    "この距離の成績が良い",
+    "前走の着順が良い"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-25-大井-10",
+   "track": "大井",
+   "raceNumber": 10,
+   "startTime": "20:10",
+   "course": "ダート2000m",
+   "horseNumber": 8,
+   "name": "タッチウッド",
+   "morningOdds": 1.6,
+   "score": 0.2742,
+   "reasons": [
+    "近走のスピードが上位",
+    "前に行ける（先行力がある）",
+    "キャリアが合っている"
+   ]
+  }
+ ]
+}

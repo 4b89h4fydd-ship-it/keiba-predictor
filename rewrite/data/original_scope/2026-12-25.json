@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-25",
+ "version": "original-scope-v1",
+ "races": {
+  "nar-2026-12-25-名古屋-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-名古屋-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-名古屋-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-名古屋-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-名古屋-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-名古屋-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-名古屋-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-名古屋-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-名古屋-09": {
+   "categories": [
+    "seisen"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走の着順が安定している・この距離の成績が良い・前走の着順が良い。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        1
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 1,
+    "horseName": "キカオクベシ",
+    "morningOdds": 2.2,
+    "reasons": [
+     "近走の着順が安定している",
+     "この距離の成績が良い",
+     "前走の着順が良い"
+    ]
+   }
+  },
+  "nar-2026-12-25-名古屋-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-名古屋-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-名古屋-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-大井-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-大井-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-大井-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-大井-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-大井-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-大井-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-大井-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-大井-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-大井-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-大井-10": {
+   "categories": [
+    "seisen"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・前に行ける（先行力がある）・キャリアが合っている。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        8
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 8,
+    "horseName": "タッチウッド",
+    "morningOdds": 1.6,
+    "reasons": [
+     "近走のスピードが上位",
+     "前に行ける（先行力がある）",
+     "キャリアが合っている"
+    ]
+   }
+  },
+  "nar-2026-12-25-大井-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-浦和-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-浦和-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-浦和-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-浦和-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-浦和-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-浦和-06": {
+   "categories": [
+    "seisen"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：キャリアが合っている・近走の着順が安定している・前に行ける（先行力がある）。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        6
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 6,
+    "horseName": "スプリングドリーム",
+    "morningOdds": 1.6,
+    "reasons": [
+     "キャリアが合っている",
+     "近走の着順が安定している",
+     "前に行ける（先行力がある）"
+    ]
+   }
+  },
+  "nar-2026-12-25-浦和-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-浦和-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-浦和-09": {
+   "categories": [
+    "seisen"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・キャリアが合っている・この距離の成績が良い。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        6
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 6,
+    "horseName": "ブルームコード",
+    "morningOdds": 1.5,
+    "reasons": [
+     "前に行ける（先行力がある）",
+     "キャリアが合っている",
+     "この距離の成績が良い"
+    ]
+   }
+  },
+  "nar-2026-12-25-浦和-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-浦和-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-浦和-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-金沢-01": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-金沢-02": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-金沢-03": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-金沢-04": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-金沢-05": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-金沢-06": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-金沢-07": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-金沢-08": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-金沢-09": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-金沢-10": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-金沢-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-25-金沢-12": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  }
+ }
+}

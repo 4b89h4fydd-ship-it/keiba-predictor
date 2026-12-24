@@ -1,0 +1,904 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "triple-umantan",
+ "date": "2026-12-25",
+ "venue": "大井",
+ "races": [
+  {
+   "raceId": "nar-2026-12-25-大井-09",
+   "track": "大井",
+   "raceNumber": 9,
+   "title": "雪華特別Ｃ１選抜牝馬",
+   "startTime": "19:35",
+   "candidates": [
+    {
+     "number": 3,
+     "name": "ジャイヴトーク",
+     "winProbability": 0.2509,
+     "winOdds": 3.2,
+     "marketProbability": 0.250887
+    },
+    {
+     "number": 2,
+     "name": "ペコリ",
+     "winProbability": 0.1544,
+     "winOdds": 5.2,
+     "marketProbability": 0.154392
+    },
+    {
+     "number": 10,
+     "name": "ビーンスモークモカ",
+     "winProbability": 0.1408,
+     "winOdds": 5.7,
+     "marketProbability": 0.140849
+    },
+    {
+     "number": 5,
+     "name": "アシセバイラ",
+     "winProbability": 0.0991,
+     "winOdds": 8.1,
+     "marketProbability": 0.099116
+    },
+    {
+     "number": 15,
+     "name": "ジュネスヒマリ",
+     "winProbability": 0.0819,
+     "winOdds": 9.8,
+     "marketProbability": 0.081922
+    },
+    {
+     "number": 11,
+     "name": "カイシンパジェント",
+     "winProbability": 0.0811,
+     "winOdds": 9.9,
+     "marketProbability": 0.081095
+    },
+    {
+     "number": 1,
+     "name": "スマイルケイ",
+     "winProbability": 0.0472,
+     "winOdds": 17.0,
+     "marketProbability": 0.047226
+    },
+    {
+     "number": 4,
+     "name": "アヤサンジョリーン",
+     "winProbability": 0.0348,
+     "winOdds": 23.1,
+     "marketProbability": 0.034755
+    },
+    {
+     "number": 7,
+     "name": "グラスコメット",
+     "winProbability": 0.0293,
+     "winOdds": 27.4,
+     "marketProbability": 0.029301
+    },
+    {
+     "number": 14,
+     "name": "マドモアゼルレンヌ",
+     "winProbability": 0.0221,
+     "winOdds": 36.3,
+     "marketProbability": 0.022117
+    },
+    {
+     "number": 13,
+     "name": "エベリンテソーロ",
+     "winProbability": 0.019,
+     "winOdds": 42.2,
+     "marketProbability": 0.019025
+    },
+    {
+     "number": 8,
+     "name": "エリザベートバディ",
+     "winProbability": 0.0139,
+     "winOdds": 57.8,
+     "marketProbability": 0.01389
+    },
+    {
+     "number": 12,
+     "name": "フェスティヴハート",
+     "winProbability": 0.0097,
+     "winOdds": 82.6,
+     "marketProbability": 0.00972
+    },
+    {
+     "number": 9,
+     "name": "ヤンノカステップ",
+     "winProbability": 0.008,
+     "winOdds": 100.8,
+     "marketProbability": 0.007965
+    },
+    {
+     "number": 6,
+     "name": "スキーサンダー",
+     "winProbability": 0.0077,
+     "winOdds": 103.7,
+     "marketProbability": 0.007742
+    }
+   ],
+   "oddsUpdatedAt": "07:49:30",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 3,
+     "firstName": "ジャイヴトーク",
+     "secondNumber": 2,
+     "secondName": "ペコリ",
+     "prob": 0.042813,
+     "reason": "本線。3番ジャイヴトークが勝ち、2番ペコリが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "ペコリ",
+     "secondNumber": 3,
+     "secondName": "ジャイヴトーク",
+     "prob": 0.035276,
+     "reason": "押さえ。2番ペコリが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 3,
+     "firstName": "ジャイヴトーク",
+     "secondNumber": 10,
+     "secondName": "ビーンスモークモカ",
+     "prob": 0.039965,
+     "reason": "押さえ。3番ジャイヴトークが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 3,
+     "firstName": "ジャイヴトーク",
+     "secondNumber": 5,
+     "secondName": "アシセバイラ",
+     "prob": 0.030706,
+     "reason": "押さえ。3番ジャイヴトークが勝ち、5番アシセバイラが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 3,
+     "firstName": "ジャイヴトーク",
+     "secondNumber": 15,
+     "secondName": "ジュネスヒマリ",
+     "prob": 0.026617,
+     "reason": "押さえ。3番ジャイヴトークが勝ち、15番ジュネスヒマリが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-25-大井-10",
+   "track": "大井",
+   "raceNumber": 10,
+   "title": "ＫＲＡトロフィーＢ１二Ｂ２一選抜特別",
+   "startTime": "20:10",
+   "candidates": [
+    {
+     "number": 8,
+     "name": "タッチウッド",
+     "winProbability": 0.5045,
+     "winOdds": 1.6,
+     "marketProbability": 0.504505
+    },
+    {
+     "number": 12,
+     "name": "アスコットミヤギ",
+     "winProbability": 0.1223,
+     "winOdds": 6.6,
+     "marketProbability": 0.122304
+    },
+    {
+     "number": 5,
+     "name": "スルガダイナゴン",
+     "winProbability": 0.0673,
+     "winOdds": 12.0,
+     "marketProbability": 0.067267
+    },
+    {
+     "number": 9,
+     "name": "アドマイヤエイジア",
+     "winProbability": 0.0673,
+     "winOdds": 12.0,
+     "marketProbability": 0.067267
+    },
+    {
+     "number": 11,
+     "name": "セイエイ",
+     "winProbability": 0.0598,
+     "winOdds": 13.5,
+     "marketProbability": 0.059793
+    },
+    {
+     "number": 6,
+     "name": "スパルタレオニダス",
+     "winProbability": 0.0348,
+     "winOdds": 23.2,
+     "marketProbability": 0.034793
+    },
+    {
+     "number": 7,
+     "name": "サンディエゴ",
+     "winProbability": 0.0346,
+     "winOdds": 23.3,
+     "marketProbability": 0.034644
+    },
+    {
+     "number": 3,
+     "name": "シャドウルパン",
+     "winProbability": 0.0313,
+     "winOdds": 25.8,
+     "marketProbability": 0.031287
+    },
+    {
+     "number": 10,
+     "name": "ナンパセン",
+     "winProbability": 0.0274,
+     "winOdds": 29.5,
+     "marketProbability": 0.027363
+    },
+    {
+     "number": 2,
+     "name": "マイネルサブマリン",
+     "winProbability": 0.0216,
+     "winOdds": 37.4,
+     "marketProbability": 0.021583
+    },
+    {
+     "number": 15,
+     "name": "イモノソーダワリデ",
+     "winProbability": 0.0113,
+     "winOdds": 71.3,
+     "marketProbability": 0.011321
+    },
+    {
+     "number": 4,
+     "name": "ジルバーン",
+     "winProbability": 0.006,
+     "winOdds": 135.6,
+     "marketProbability": 0.005953
+    },
+    {
+     "number": 14,
+     "name": "ブルマリンシェール",
+     "winProbability": 0.0059,
+     "winOdds": 136.0,
+     "marketProbability": 0.005935
+    },
+    {
+     "number": 1,
+     "name": "ビシャモンテン",
+     "winProbability": 0.0046,
+     "winOdds": 174.6,
+     "marketProbability": 0.004623
+    },
+    {
+     "number": 13,
+     "name": "マイネルボンバー",
+     "winProbability": 0.0014,
+     "winOdds": 593.4,
+     "marketProbability": 0.00136
+    }
+   ],
+   "oddsUpdatedAt": "02:55:30",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 8,
+     "firstName": "タッチウッド",
+     "secondNumber": 9,
+     "secondName": "アドマイヤエイジア",
+     "prob": 0.063279,
+     "reason": "本線。8番タッチウッドが勝ち、9番アドマイヤエイジアが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "タッチウッド",
+     "secondNumber": 12,
+     "secondName": "アスコットミヤギ",
+     "prob": 0.09908,
+     "reason": "押さえ。8番タッチウッドが勝ち、12番アスコットミヤギが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 9,
+     "firstName": "アドマイヤエイジア",
+     "secondNumber": 8,
+     "secondName": "タッチウッド",
+     "prob": 0.026498,
+     "reason": "押さえ。9番アドマイヤエイジアが勝ち、8番タッチウッドが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 12,
+     "firstName": "アスコットミヤギ",
+     "secondNumber": 8,
+     "secondName": "タッチウッド",
+     "prob": 0.050671,
+     "reason": "押さえ。12番アスコットミヤギが勝ち、8番タッチウッドが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
+    }
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-25-大井-11",
+   "track": "大井",
+   "raceNumber": 11,
+   "title": "檜坂賞Ｂ３二選抜特別",
+   "startTime": "20:50",
+   "candidates": [
+    {
+     "number": 8,
+     "name": "タイセツレーヴ",
+     "winProbability": 0.4432,
+     "winOdds": 1.8,
+     "marketProbability": 0.443157
+    },
+    {
+     "number": 11,
+     "name": "グレン",
+     "winProbability": 0.1191,
+     "winOdds": 6.7,
+     "marketProbability": 0.119057
+    },
+    {
+     "number": 6,
+     "name": "サヨノホーチュラス",
+     "winProbability": 0.0938,
+     "winOdds": 8.5,
+     "marketProbability": 0.093845
+    },
+    {
+     "number": 15,
+     "name": "アズライトアスール",
+     "winProbability": 0.0928,
+     "winOdds": 8.6,
+     "marketProbability": 0.092754
+    },
+    {
+     "number": 14,
+     "name": "トクシーティグレ",
+     "winProbability": 0.0618,
+     "winOdds": 12.9,
+     "marketProbability": 0.061836
+    },
+    {
+     "number": 13,
+     "name": "リノカ",
+     "winProbability": 0.0591,
+     "winOdds": 13.5,
+     "marketProbability": 0.059088
+    },
+    {
+     "number": 7,
+     "name": "ユニゾン",
+     "winProbability": 0.0292,
+     "winOdds": 27.3,
+     "marketProbability": 0.029219
+    },
+    {
+     "number": 1,
+     "name": "イフウドウドウ",
+     "winProbability": 0.0272,
+     "winOdds": 29.3,
+     "marketProbability": 0.027225
+    },
+    {
+     "number": 3,
+     "name": "ホウオウパレード",
+     "winProbability": 0.0162,
+     "winOdds": 49.2,
+     "marketProbability": 0.016213
+    },
+    {
+     "number": 10,
+     "name": "ウータンビート",
+     "winProbability": 0.0155,
+     "winOdds": 51.3,
+     "marketProbability": 0.015549
+    },
+    {
+     "number": 5,
+     "name": "グロワールスカイ",
+     "winProbability": 0.0154,
+     "winOdds": 51.8,
+     "marketProbability": 0.015399
+    },
+    {
+     "number": 16,
+     "name": "ヴィラスターリ",
+     "winProbability": 0.0078,
+     "winOdds": 101.8,
+     "marketProbability": 0.007836
+    },
+    {
+     "number": 4,
+     "name": "クアッズ",
+     "winProbability": 0.0075,
+     "winOdds": 106.2,
+     "marketProbability": 0.007511
+    },
+    {
+     "number": 2,
+     "name": "エスプリブルズアイ",
+     "winProbability": 0.007,
+     "winOdds": 114.7,
+     "marketProbability": 0.006955
+    },
+    {
+     "number": 9,
+     "name": "アルティメットサガ",
+     "winProbability": 0.0034,
+     "winOdds": 237.3,
+     "marketProbability": 0.003361
+    },
+    {
+     "number": 12,
+     "name": "キャップ",
+     "winProbability": 0.001,
+     "winOdds": 801.8,
+     "marketProbability": 0.000995
+    }
+   ],
+   "oddsUpdatedAt": "07:49:30",
+   "oddsSource": "netkeiba実オッズ",
+   "selected": [
+    {
+     "firstNumber": 8,
+     "firstName": "タイセツレーヴ",
+     "secondNumber": 15,
+     "secondName": "アズライトアスール",
+     "prob": 0.064738,
+     "reason": "本線。8番タイセツレーヴが勝ち、15番アズライトアスールが2着に来る組み合わせ（1着→2着の推定6.1%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "タイセツレーヴ",
+     "secondNumber": 6,
+     "secondName": "サヨノホーチュラス",
+     "prob": 0.065308,
+     "reason": "押さえ。8番タイセツレーヴが勝ち、6番サヨノホーチュラスが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 15,
+     "firstName": "アズライトアスール",
+     "secondNumber": 8,
+     "secondName": "タイセツレーヴ",
+     "prob": 0.033022,
+     "reason": "押さえ。15番アズライトアスールが勝ち、8番タイセツレーヴが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 6,
+     "firstName": "サヨノホーチュラス",
+     "secondNumber": 8,
+     "secondName": "タイセツレーヴ",
+     "prob": 0.033443,
+     "reason": "押さえ。6番サヨノホーチュラスが勝ち、8番タイセツレーヴが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "タイセツレーヴ",
+     "secondNumber": 14,
+     "secondName": "トクシーティグレ",
+     "prob": 0.047763,
+     "reason": "押さえ。8番タイセツレーヴが勝ち、14番トクシーティグレが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "honsen": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.004332,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-25-大井-09",
+     "pairs": [
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 2,
+       "secondName": "ペコリ",
+       "prob": 0.032356,
+       "reason": "本線。3番ジャイヴトークが勝ち、2番ペコリが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ペコリ",
+       "secondNumber": 3,
+       "secondName": "ジャイヴトーク",
+       "prob": 0.029791,
+       "reason": "押さえ。2番ペコリが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 10,
+       "secondName": "ビーンスモークモカ",
+       "prob": 0.026232,
+       "reason": "押さえ。3番ジャイヴトークが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 5,
+       "secondName": "アシセバイラ",
+       "prob": 0.024429,
+       "reason": "押さえ。3番ジャイヴトークが勝ち、5番アシセバイラが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 15,
+       "secondName": "ジュネスヒマリ",
+       "prob": 0.022936,
+       "reason": "押さえ。3番ジャイヴトークが勝ち、15番ジュネスヒマリが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "07:49:30",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-25-大井-10",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "タッチウッド",
+       "secondNumber": 9,
+       "secondName": "アドマイヤエイジア",
+       "prob": 0.041202,
+       "reason": "本線。8番タッチウッドが勝ち、9番アドマイヤエイジアが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "タッチウッド",
+       "secondNumber": 12,
+       "secondName": "アスコットミヤギ",
+       "prob": 0.03511,
+       "reason": "押さえ。8番タッチウッドが勝ち、12番アスコットミヤギが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "アドマイヤエイジア",
+       "secondNumber": 8,
+       "secondName": "タッチウッド",
+       "prob": 0.032595,
+       "reason": "押さえ。9番アドマイヤエイジアが勝ち、8番タッチウッドが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "アスコットミヤギ",
+       "secondNumber": 8,
+       "secondName": "タッチウッド",
+       "prob": 0.025777,
+       "reason": "押さえ。12番アスコットミヤギが勝ち、8番タッチウッドが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "02:55:30",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-25-大井-11",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "タイセツレーヴ",
+       "secondNumber": 15,
+       "secondName": "アズライトアスール",
+       "prob": 0.060789,
+       "reason": "本線。8番タイセツレーヴが勝ち、15番アズライトアスールが2着に来る組み合わせ（1着→2着の推定6.1%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "タイセツレーヴ",
+       "secondNumber": 6,
+       "secondName": "サヨノホーチュラス",
+       "prob": 0.056251,
+       "reason": "押さえ。8番タイセツレーヴが勝ち、6番サヨノホーチュラスが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 15,
+       "firstName": "アズライトアスール",
+       "secondNumber": 8,
+       "secondName": "タイセツレーヴ",
+       "prob": 0.043465,
+       "reason": "押さえ。15番アズライトアスールが勝ち、8番タイセツレーヴが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "サヨノホーチュラス",
+       "secondNumber": 8,
+       "secondName": "タイセツレーヴ",
+       "prob": 0.038735,
+       "reason": "押さえ。6番サヨノホーチュラスが勝ち、8番タイセツレーヴが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "タイセツレーヴ",
+       "secondNumber": 14,
+       "secondName": "トクシーティグレ",
+       "prob": 0.037708,
+       "reason": "押さえ。8番タイセツレーヴが勝ち、14番トクシーティグレが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+      }
+     ],
+     "oddsUpdatedAt": "07:49:30",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  },
+  "highPayout": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.003145,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-25-大井-09",
+     "pairs": [
+      {
+       "firstNumber": 2,
+       "firstName": "ペコリ",
+       "secondNumber": 3,
+       "secondName": "ジャイヴトーク",
+       "prob": 0.029791,
+       "reason": "押さえ。2番ペコリが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 10,
+       "secondName": "ビーンスモークモカ",
+       "prob": 0.026232,
+       "reason": "押さえ。3番ジャイヴトークが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 5,
+       "secondName": "アシセバイラ",
+       "prob": 0.024429,
+       "reason": "押さえ。3番ジャイヴトークが勝ち、5番アシセバイラが2着に来る組み合わせ（1着→2着の推定2.4%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 15,
+       "secondName": "ジュネスヒマリ",
+       "prob": 0.022936,
+       "reason": "押さえ。3番ジャイヴトークが勝ち、15番ジュネスヒマリが2着に来る組み合わせ（1着→2着の推定2.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "ビーンスモークモカ",
+       "secondNumber": 3,
+       "secondName": "ジャイヴトーク",
+       "prob": 0.021863,
+       "reason": "1着→2着の推定2.2%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "07:49:30",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-25-大井-10",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "タッチウッド",
+       "secondNumber": 12,
+       "secondName": "アスコットミヤギ",
+       "prob": 0.03511,
+       "reason": "押さえ。8番タッチウッドが勝ち、12番アスコットミヤギが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "アドマイヤエイジア",
+       "secondNumber": 8,
+       "secondName": "タッチウッド",
+       "prob": 0.032595,
+       "reason": "押さえ。9番アドマイヤエイジアが勝ち、8番タッチウッドが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "アスコットミヤギ",
+       "secondNumber": 8,
+       "secondName": "タッチウッド",
+       "prob": 0.025777,
+       "reason": "押さえ。12番アスコットミヤギが勝ち、8番タッチウッドが2着に来る組み合わせ（1着→2着の推定2.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "タッチウッド",
+       "secondNumber": 5,
+       "secondName": "スルガダイナゴン",
+       "prob": 0.025478,
+       "reason": "1着→2着の推定2.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "02:55:30",
+     "oddsSource": "netkeiba実オッズ"
+    },
+    {
+     "raceId": "nar-2026-12-25-大井-11",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "タイセツレーヴ",
+       "secondNumber": 6,
+       "secondName": "サヨノホーチュラス",
+       "prob": 0.056251,
+       "reason": "押さえ。8番タイセツレーヴが勝ち、6番サヨノホーチュラスが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 15,
+       "firstName": "アズライトアスール",
+       "secondNumber": 8,
+       "secondName": "タイセツレーヴ",
+       "prob": 0.043465,
+       "reason": "押さえ。15番アズライトアスールが勝ち、8番タイセツレーヴが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "サヨノホーチュラス",
+       "secondNumber": 8,
+       "secondName": "タイセツレーヴ",
+       "prob": 0.038735,
+       "reason": "押さえ。6番サヨノホーチュラスが勝ち、8番タイセツレーヴが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "タイセツレーヴ",
+       "secondNumber": 14,
+       "secondName": "トクシーティグレ",
+       "prob": 0.037708,
+       "reason": "押さえ。8番タイセツレーヴが勝ち、14番トクシーティグレが2着に来る組み合わせ（1着→2着の推定3.8%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "タイセツレーヴ",
+       "secondNumber": 11,
+       "secondName": "グレン",
+       "prob": 0.034936,
+       "reason": "1着→2着の推定3.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      }
+     ],
+     "oddsUpdatedAt": "07:49:30",
+     "oddsSource": "netkeiba実オッズ"
+    }
+   ],
+   "basis": "market"
+  },
+  "original": {
+   "points": 100,
+   "amount": 5000,
+   "unitYen": 50,
+   "hitProbability": 0.004332,
+   "legs": [
+    {
+     "raceId": "nar-2026-12-25-大井-09",
+     "pairs": [
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 2,
+       "secondName": "ペコリ",
+       "prob": 0.032356,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ペコリ",
+       "secondNumber": 3,
+       "secondName": "ジャイヴトーク",
+       "prob": 0.029791,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.0%の組み合わせ。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 10,
+       "secondName": "ビーンスモークモカ",
+       "prob": 0.026232,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.6%の組み合わせ。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 5,
+       "secondName": "アシセバイラ",
+       "prob": 0.024429,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.4%の組み合わせ。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 15,
+       "secondName": "ジュネスヒマリ",
+       "prob": 0.022936,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.3%の組み合わせ。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-25-大井-10",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "タッチウッド",
+       "secondNumber": 9,
+       "secondName": "アドマイヤエイジア",
+       "prob": 0.041202,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.1%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "タッチウッド",
+       "secondNumber": 12,
+       "secondName": "アスコットミヤギ",
+       "prob": 0.03511,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.5%の組み合わせ。"
+      },
+      {
+       "firstNumber": 9,
+       "firstName": "アドマイヤエイジア",
+       "secondNumber": 8,
+       "secondName": "タッチウッド",
+       "prob": 0.032595,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.3%の組み合わせ。"
+      },
+      {
+       "firstNumber": 12,
+       "firstName": "アスコットミヤギ",
+       "secondNumber": 8,
+       "secondName": "タッチウッド",
+       "prob": 0.025777,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.6%の組み合わせ。"
+      }
+     ]
+    },
+    {
+     "raceId": "nar-2026-12-25-大井-11",
+     "pairs": [
+      {
+       "firstNumber": 8,
+       "firstName": "タイセツレーヴ",
+       "secondNumber": 15,
+       "secondName": "アズライトアスール",
+       "prob": 0.060789,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.1%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "タイセツレーヴ",
+       "secondNumber": 6,
+       "secondName": "サヨノホーチュラス",
+       "prob": 0.056251,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.6%の組み合わせ。"
+      },
+      {
+       "firstNumber": 15,
+       "firstName": "アズライトアスール",
+       "secondNumber": 8,
+       "secondName": "タイセツレーヴ",
+       "prob": 0.043465,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.3%の組み合わせ。"
+      },
+      {
+       "firstNumber": 6,
+       "firstName": "サヨノホーチュラス",
+       "secondNumber": 8,
+       "secondName": "タイセツレーヴ",
+       "prob": 0.038735,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.9%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "タイセツレーヴ",
+       "secondNumber": 14,
+       "secondName": "トクシーティグレ",
+       "prob": 0.037708,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.8%の組み合わせ。"
+      }
+     ]
+    }
+   ],
+   "basis": "original+market",
+   "method": "arvexq-original-model-v1"
+  }
+ }
+}
