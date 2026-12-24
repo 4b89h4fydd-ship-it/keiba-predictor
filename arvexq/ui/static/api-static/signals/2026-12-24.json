@@ -1,12 +1,12 @@
 {
  "date": "2026-12-24",
- "updatedAt": "2026-12-24T10:26:28+09:00",
+ "updatedAt": "2026-12-24T10:32:29+09:00",
  "races": {
   "nar-2026-12-24-名古屋-03": [
    {
     "number": 4,
     "name": "ディープシャロー",
-    "winOdds": 2.5,
+    "winOdds": 10,
     "role": "win"
    }
   ],
@@ -14,7 +14,7 @@
    {
     "number": 4,
     "name": "ヴィスメンティス",
-    "winOdds": 7.4,
+    "winOdds": 18.8,
     "role": "win"
    }
   ],
@@ -30,7 +30,7 @@
    {
     "number": 9,
     "name": "カレンショー",
-    "winOdds": 2.4,
+    "winOdds": 2.3,
     "role": "win"
    }
   ],
@@ -38,7 +38,7 @@
    {
     "number": 8,
     "name": "タイセイフォルテ",
-    "winOdds": 24,
+    "winOdds": 25.6,
     "role": "win"
    }
   ],
@@ -46,7 +46,7 @@
    {
     "number": 2,
     "name": "ジェイエルバルカー",
-    "winOdds": 28.4,
+    "winOdds": 16.1,
     "role": "win"
    }
   ],
@@ -54,7 +54,7 @@
    {
     "number": 3,
     "name": "クリコメリー",
-    "winOdds": 16,
+    "winOdds": 19.6,
     "role": "win"
    }
   ],
@@ -62,7 +62,7 @@
    {
     "number": 1,
     "name": "ベラジオルベウス",
-    "winOdds": 1.9,
+    "winOdds": 2.1,
     "role": "win"
    }
   ],
@@ -70,7 +70,7 @@
    {
     "number": 3,
     "name": "エコロヴァイス",
-    "winOdds": 8.8,
+    "winOdds": 10.1,
     "role": "win"
    }
   ],
@@ -134,7 +134,7 @@
    {
     "number": 13,
     "name": "グランカッサ",
-    "winOdds": 2.5,
+    "winOdds": 3,
     "role": "win"
    }
   ]
