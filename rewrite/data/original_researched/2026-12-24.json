@@ -14527,9 +14527,9 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "frontBackSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 10
    },
    "horses": [
@@ -14917,7 +14917,7 @@
     "note": "浦和A2下で逃げて勝ち切る軸が堅く、相手混戦のため流し"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T17:18:25+09:00"
+   "biasRefreshedAt": "2026-12-24T17:24:59+09:00"
   },
   "nar-2026-12-24-浦和-12": {
    "version": "original-v2",
@@ -14938,9 +14938,9 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "frontBackSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 10
    },
    "horses": [
@@ -15300,7 +15300,7 @@
     "note": "浦和2000で2着2回の軸から、同距離実績組へ流し"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T17:18:25+09:00"
+   "biasRefreshedAt": "2026-12-24T17:24:59+09:00"
   },
   "nar-2026-12-24-大井-02": {
    "version": "original-v2",
