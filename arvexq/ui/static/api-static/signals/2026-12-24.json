@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "updatedAt": "2026-12-24T19:07:41+09:00",
+ "updatedAt": "2026-12-24T19:11:13+09:00",
  "races": {
   "nar-2026-12-24-名古屋-03": [
    {
@@ -86,13 +86,13 @@
    {
     "number": 6,
     "name": "パピタ",
-    "winOdds": 75,
+    "winOdds": 111.2,
     "role": "winPlace"
    },
    {
     "number": 8,
     "name": "タイセイフォルテ",
-    "winOdds": 6.7,
+    "winOdds": 6.3,
     "role": "winPlace"
    }
   ],
@@ -100,19 +100,19 @@
    {
     "number": 2,
     "name": "ジェイエルバルカー",
-    "winOdds": 8.5,
+    "winOdds": 8.4,
     "role": "winPlace"
    },
    {
     "number": 3,
     "name": "サブリュウシン",
-    "winOdds": 17.3,
+    "winOdds": 17.4,
     "role": "winPlace"
    },
    {
     "number": 5,
     "name": "プリモパイソン",
-    "winOdds": 8.7,
+    "winOdds": 9.1,
     "role": "winPlace"
    }
   ],
@@ -120,7 +120,7 @@
    {
     "number": 3,
     "name": "クリコメリー",
-    "winOdds": 15.5,
+    "winOdds": 15.9,
     "role": "winPlace"
    },
    {
@@ -286,7 +286,7 @@
    {
     "number": 10,
     "name": "グラマラス",
-    "winOdds": 2.3,
+    "winOdds": 2.2,
     "role": "win"
    }
   ],
