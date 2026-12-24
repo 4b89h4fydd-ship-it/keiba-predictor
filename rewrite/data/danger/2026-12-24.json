@@ -390,7 +390,7 @@
    "raceNumber": 2,
    "postTime": "11:15",
    "title": "Ｃ２二３歳以上",
-   "field": 7,
+   "field": 6,
    "oddsSource": "morning-materials",
    "favourites": [
     {
@@ -474,7 +474,7 @@
    "raceNumber": 5,
    "postTime": "12:55",
    "title": "芦毛だよ！ホワイトクリスマス記念Ｃ２Ｃ３ ３歳以上登録馬特別",
-   "field": 10,
+   "field": 9,
    "oddsSource": "morning-materials",
    "favourites": [
     {
@@ -482,7 +482,7 @@
      "name": "ジュエルサンライズ",
      "popularity": 1,
      "morningOdds": 1.6,
-     "ownRank": 1,
+     "ownRank": 2,
      "jockey": "下原理",
      "danger": false
     },
@@ -491,7 +491,7 @@
      "name": "ウィリデシルバ",
      "popularity": 2,
      "morningOdds": 4.9,
-     "ownRank": 2,
+     "ownRank": 1,
      "jockey": "小牧太",
      "danger": false
     }
@@ -1064,7 +1064,7 @@
    "raceNumber": 3,
    "postTime": "13:10",
    "title": "ここが好き、やっぱり好き川島町賞２歳五",
-   "field": 12,
+   "field": 11,
    "oddsSource": "morning-materials",
    "favourites": [
     {
@@ -1195,9 +1195,29 @@
      "name": "カズチャンペ",
      "popularity": 2,
      "morningOdds": 6.8,
-     "ownRank": 4,
+     "ownRank": 5,
      "jockey": "及川烈",
-     "danger": false
+     "danger": true,
+     "reasons": [
+      {
+       "key": "fig_vs_field",
+       "text": "メンバー内での指数の位置がメンバー11頭中10番目",
+       "rank": 10,
+       "of": 11
+      },
+      {
+       "key": "track_fig",
+       "text": "このコースでの自前タイム指数がメンバー9頭中5番目",
+       "rank": 5,
+       "of": 9
+      },
+      {
+       "key": "same_fin",
+       "text": "同じ馬場・距離帯での着順がメンバー11頭中6番目",
+       "rank": 6,
+       "of": 11
+      }
+     ]
     }
    ]
   },

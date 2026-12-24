@@ -1,11 +1,11 @@
 {
  "date": "2026-12-24",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-24T10:54:52+09:00",
+ "generatedAt": "2026-12-24T11:40:08+09:00",
  "trainedRaces": 23625,
  "marketCoef": 1.0501,
  "threshold": 0.2209,
- "racesChecked": 47,
+ "racesChecked": 45,
  "minOdds": 1.0,
  "record": {
   "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
@@ -15,6 +15,22 @@
   "placeROI": 0.88
  },
  "picks": [
+  {
+   "raceId": "nar-2026-12-24-園田-06",
+   "track": "園田",
+   "raceNumber": 6,
+   "startTime": "13:30",
+   "course": "ダート1230m",
+   "horseNumber": 5,
+   "name": "トレーサー",
+   "morningOdds": 2.8,
+   "score": 0.2547,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "近走のスピードが上位",
+    "前走の着順が良い"
+   ]
+  },
   {
    "raceId": "nar-2026-12-24-大井-10",
    "track": "大井",
