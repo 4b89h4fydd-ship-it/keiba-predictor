@@ -51,35 +51,10 @@
    "inScope": false
   },
   "nar-2026-12-25-名古屋-09": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走の着順が安定している・この距離の成績が良い・前走の着順が良い。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        1
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 1,
-    "horseName": "キカオクベシ",
-    "morningOdds": 2.2,
-    "reasons": [
-     "近走の着順が安定している",
-     "この距離の成績が良い",
-     "前走の着順が良い"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-25-名古屋-10": {
    "categories": [],
@@ -130,10 +105,38 @@
    "inScope": false
   },
   "nar-2026-12-25-大井-06": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "堅い",
+    "reason": "新形式の◎7番エイシンリーガルは3着内率99%のS評価で、2番手に59%の差をつけた抜けた形。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "combos": [
+       [
+        7
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "combos": [
+       [
+        7
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 7,
+    "horseName": "エイシンリーガル",
+    "morningOdds": null,
+    "reasons": []
+   }
   },
   "nar-2026-12-25-大井-07": {
    "categories": [],
@@ -148,47 +151,28 @@
    "inScope": false
   },
   "nar-2026-12-25-大井-09": {
-   "categories": [],
-   "grade": null,
-   "circuit": "nar",
-   "inScope": false
-  },
-  "nar-2026-12-25-大井-10": {
    "categories": [
-    "seisen"
+    "triple"
    ],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・前に行ける（先行力がある）・キャリアが合っている。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        8
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 8,
-    "horseName": "タッチウッド",
-    "morningOdds": 1.6,
-    "reasons": [
-     "近走のスピードが上位",
-     "前に行ける（先行力がある）",
-     "キャリアが合っている"
-    ]
-   }
+   "inScope": true
   },
-  "nar-2026-12-25-大井-11": {
-   "categories": [],
+  "nar-2026-12-25-大井-10": {
+   "categories": [
+    "triple"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true
+  },
+  "nar-2026-12-25-大井-11": {
+   "categories": [
+    "triple"
+   ],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": true
   },
   "nar-2026-12-25-浦和-01": {
    "categories": [],
@@ -221,35 +205,10 @@
    "inScope": false
   },
   "nar-2026-12-25-浦和-06": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：キャリアが合っている・近走の着順が安定している・前に行ける（先行力がある）。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        6
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 6,
-    "horseName": "スプリングドリーム",
-    "morningOdds": 1.6,
-    "reasons": [
-     "キャリアが合っている",
-     "近走の着順が安定している",
-     "前に行ける（先行力がある）"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-25-浦和-07": {
    "categories": [],
@@ -264,35 +223,10 @@
    "inScope": false
   },
   "nar-2026-12-25-浦和-09": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・キャリアが合っている・この距離の成績が良い。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        6
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 6,
-    "horseName": "ブルームコード",
-    "morningOdds": 1.5,
-    "reasons": [
-     "前に行ける（先行力がある）",
-     "キャリアが合っている",
-     "この距離の成績が良い"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-25-浦和-10": {
    "categories": [],
@@ -301,10 +235,38 @@
    "inScope": false
   },
   "nar-2026-12-25-浦和-11": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "堅い",
+    "reason": "新形式の◎7番ユーロジータビートは3着内率78%のS評価で、2番手に51%の差をつけた抜けた形。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "combos": [
+       [
+        7
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "combos": [
+       [
+        7
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 7,
+    "horseName": "ユーロジータビート",
+    "morningOdds": null,
+    "reasons": []
+   }
   },
   "nar-2026-12-25-浦和-12": {
    "categories": [],
@@ -379,10 +341,38 @@
    "inScope": false
   },
   "nar-2026-12-25-金沢-12": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "堅い",
+    "reason": "新形式の◎6番ハクサンパイオニアは3着内率93%のS評価で、2番手に49%の差をつけた抜けた形。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "combos": [
+       [
+        6
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "combos": [
+       [
+        6
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 6,
+    "horseName": "ハクサンパイオニア",
+    "morningOdds": null,
+    "reasons": []
+   }
   }
  }
 }
