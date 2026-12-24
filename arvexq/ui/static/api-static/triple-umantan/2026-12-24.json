@@ -15,121 +15,121 @@
      "number": 10,
      "name": "グラマラス",
      "winProbability": 0.6102,
-     "winOdds": 3.9,
-     "marketProbability": 0.202452
+     "winOdds": 2.0,
+     "marketProbability": 0.390969
     },
     {
      "number": 12,
      "name": "スターティングナウ",
      "winProbability": 0.2479,
-     "winOdds": 1.9,
-     "marketProbability": 0.41556
+     "winOdds": 2.9,
+     "marketProbability": 0.269634
     },
     {
      "number": 4,
      "name": "ナツリュウオー",
      "winProbability": 0.0361,
-     "winOdds": 7.4,
-     "marketProbability": 0.106698
+     "winOdds": 5.9,
+     "marketProbability": 0.132532
     },
     {
      "number": 8,
      "name": "ベリープラウド",
      "winProbability": 0.0246,
-     "winOdds": 35.1,
-     "marketProbability": 0.022495
+     "winOdds": 31.2,
+     "marketProbability": 0.025062
     },
     {
      "number": 5,
      "name": "エスカラムサ",
      "winProbability": 0.0206,
-     "winOdds": 20.9,
-     "marketProbability": 0.037778
+     "winOdds": 31.5,
+     "marketProbability": 0.024823
     },
     {
      "number": 9,
      "name": "ベストチング",
      "winProbability": 0.0168,
-     "winOdds": 13.1,
-     "marketProbability": 0.060272
+     "winOdds": 15.0,
+     "marketProbability": 0.052129
     },
     {
      "number": 1,
      "name": "ロジマギー",
      "winProbability": 0.0165,
-     "winOdds": 13.6,
-     "marketProbability": 0.058056
+     "winOdds": 17.8,
+     "marketProbability": 0.043929
     },
     {
      "number": 3,
      "name": "プリモスフィーダ",
      "winProbability": 0.0097,
-     "winOdds": 36.1,
-     "marketProbability": 0.021872
+     "winOdds": 57.3,
+     "marketProbability": 0.013646
     },
     {
      "number": 11,
      "name": "プレインコート",
      "winProbability": 0.0075,
-     "winOdds": 30.9,
-     "marketProbability": 0.025552
+     "winOdds": 49.9,
+     "marketProbability": 0.01567
     },
     {
      "number": 2,
      "name": "ハッチトポッチ",
      "winProbability": 0.0048,
-     "winOdds": 39.3,
-     "marketProbability": 0.020091
+     "winOdds": 55.2,
+     "marketProbability": 0.014166
     },
     {
      "number": 6,
      "name": "グリンバーム",
      "winProbability": 0.003,
-     "winOdds": 59.0,
-     "marketProbability": 0.013382
+     "winOdds": 96.7,
+     "marketProbability": 0.008086
     },
     {
      "number": 7,
      "name": "ジーティークィーン",
      "winProbability": 0.0023,
-     "winOdds": 50.0,
-     "marketProbability": 0.015791
+     "winOdds": 83.6,
+     "marketProbability": 0.009353
     }
    ],
-   "oddsUpdatedAt": "16:18:35",
+   "oddsUpdatedAt": "18:24:04",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
-    {
-     "firstNumber": 12,
-     "firstName": "スターティングナウ",
-     "secondNumber": 10,
-     "secondName": "グラマラス",
-     "prob": 0.11097,
-     "reason": "本線。12番スターティングナウが勝ち、10番グラマラスが2着に来る組み合わせ（1着→2着の推定9.9%・オッズ換算）。"
-    },
     {
      "firstNumber": 10,
      "firstName": "グラマラス",
      "secondNumber": 12,
      "secondName": "スターティングナウ",
-     "prob": 0.077849,
-     "reason": "押さえ。10番グラマラスが勝ち、12番スターティングナウが2着に来る組み合わせ（1着→2着の推定9.2%・オッズ換算）。"
+     "prob": 0.132185,
+     "reason": "本線。10番グラマラスが勝ち、12番スターティングナウが2着に来る組み合わせ（1着→2着の推定11.8%・オッズ換算）。"
     },
     {
      "firstNumber": 12,
      "firstName": "スターティングナウ",
+     "secondNumber": 10,
+     "secondName": "グラマラス",
+     "prob": 0.108653,
+     "reason": "押さえ。12番スターティングナウが勝ち、10番グラマラスが2着に来る組み合わせ（1着→2着の推定9.7%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 10,
+     "firstName": "グラマラス",
      "secondNumber": 9,
      "secondName": "ベストチング",
-     "prob": 0.044725,
-     "reason": "押さえ。12番スターティングナウが勝ち、9番ベストチングが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
+     "prob": 0.03854,
+     "reason": "押さえ。10番グラマラスが勝ち、9番ベストチングが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
     },
     {
-     "firstNumber": 12,
-     "firstName": "スターティングナウ",
-     "secondNumber": 1,
-     "secondName": "ロジマギー",
-     "prob": 0.043486,
-     "reason": "押さえ。12番スターティングナウが勝ち、1番ロジマギーが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+     "firstNumber": 10,
+     "firstName": "グラマラス",
+     "secondNumber": 4,
+     "secondName": "ナツリュウオー",
+     "prob": 0.077596,
+     "reason": "押さえ。10番グラマラスが勝ち、4番ナツリュウオーが2着に来る組み合わせ（1着→2着の推定5.0%・オッズ換算）。"
     }
    ]
   },
@@ -144,67 +144,67 @@
      "number": 3,
      "name": "マルカンラニ",
      "winProbability": 0.383,
-     "winOdds": 2.6,
-     "marketProbability": 0.306233
+     "winOdds": 3.0,
+     "marketProbability": 0.262999
     },
     {
      "number": 8,
      "name": "グリューヴルム",
      "winProbability": 0.2681,
-     "winOdds": 3.3,
-     "marketProbability": 0.241274
+     "winOdds": 2.9,
+     "marketProbability": 0.272068
     },
     {
      "number": 2,
      "name": "グロリアムンディ",
      "winProbability": 0.1149,
-     "winOdds": 7.8,
-     "marketProbability": 0.102078
+     "winOdds": 7.9,
+     "marketProbability": 0.099873
     },
     {
      "number": 9,
      "name": "マウンテンローレル",
      "winProbability": 0.0946,
-     "winOdds": 7.6,
-     "marketProbability": 0.104764
+     "winOdds": 6.1,
+     "marketProbability": 0.129344
     },
     {
      "number": 1,
      "name": "サラトガチップス",
      "winProbability": 0.0638,
-     "winOdds": 6.1,
-     "marketProbability": 0.130525
+     "winOdds": 5.5,
+     "marketProbability": 0.143454
     },
     {
      "number": 5,
      "name": "ミヤギザオウ",
      "winProbability": 0.0285,
-     "winOdds": 26.4,
-     "marketProbability": 0.030159
+     "winOdds": 35.5,
+     "marketProbability": 0.022225
     },
     {
      "number": 4,
      "name": "オメガタキシード",
      "winProbability": 0.0171,
-     "winOdds": 26.3,
-     "marketProbability": 0.030274
+     "winOdds": 35.3,
+     "marketProbability": 0.022351
     },
     {
      "number": 7,
      "name": "フロインフォッサル",
      "winProbability": 0.0153,
-     "winOdds": 20.0,
-     "marketProbability": 0.03981
+     "winOdds": 24.4,
+     "marketProbability": 0.032336
     },
     {
      "number": 6,
      "name": "セイカメテオポリス",
      "winProbability": 0.0146,
-     "winOdds": 53.5,
-     "marketProbability": 0.014882
+     "winOdds": 51.4,
+     "marketProbability": 0.01535
     }
    ],
-   "oddsUpdatedAt": "16:18:35",
+   "oddsUpdatedAt": "18:24:04",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -212,40 +212,40 @@
      "firstName": "グリューヴルム",
      "secondNumber": 3,
      "secondName": "マルカンラニ",
-     "prob": 0.078193,
-     "reason": "本線。8番グリューヴルムが勝ち、3番マルカンラニが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
+     "prob": 0.081305,
+     "reason": "本線。8番グリューヴルムが勝ち、3番マルカンラニが2着に来る組み合わせ（1着→2着の推定8.4%・オッズ換算）。"
     },
     {
      "firstNumber": 3,
      "firstName": "マルカンラニ",
      "secondNumber": 8,
      "secondName": "グリューヴルム",
-     "prob": 0.087646,
-     "reason": "押さえ。3番マルカンラニが勝ち、8番グリューヴルムが2着に来る組み合わせ（1着→2着の推定7.2%・オッズ換算）。"
+     "prob": 0.080004,
+     "reason": "押さえ。3番マルカンラニが勝ち、8番グリューヴルムが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
     },
     {
      "firstNumber": 8,
      "firstName": "グリューヴルム",
      "secondNumber": 2,
      "secondName": "グロリアムンディ",
-     "prob": 0.034303,
-     "reason": "押さえ。8番グリューヴルムが勝ち、2番グロリアムンディが2着に来る組み合わせ（1着→2着の推定6.3%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 2,
-     "firstName": "グロリアムンディ",
-     "secondNumber": 8,
-     "secondName": "グリューヴルム",
-     "prob": 0.024507,
-     "reason": "押さえ。2番グロリアムンディが勝ち、8番グリューヴルムが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
+     "prob": 0.039331,
+     "reason": "押さえ。8番グリューヴルムが勝ち、2番グロリアムンディが2着に来る組み合わせ（1着→2着の推定6.8%・オッズ換算）。"
     },
     {
      "firstNumber": 8,
      "firstName": "グリューヴルム",
      "secondNumber": 9,
      "secondName": "マウンテンローレル",
-     "prob": 0.034977,
-     "reason": "押さえ。8番グリューヴルムが勝ち、9番マウンテンローレルが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
+     "prob": 0.047749,
+     "reason": "押さえ。8番グリューヴルムが勝ち、9番マウンテンローレルが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "グロリアムンディ",
+     "secondNumber": 8,
+     "secondName": "グリューヴルム",
+     "prob": 0.026347,
+     "reason": "押さえ。2番グロリアムンディが勝ち、8番グリューヴルムが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
     }
    ]
   },
@@ -260,95 +260,95 @@
      "number": 2,
      "name": "オメガドライヴ",
      "winProbability": 0.2359,
-     "winOdds": 2.4,
-     "marketProbability": 0.329749
+     "winOdds": 2.5,
+     "marketProbability": 0.316663
     },
     {
      "number": 11,
      "name": "ゴーゴーイーグルス",
      "winProbability": 0.2005,
-     "winOdds": 5.6,
-     "marketProbability": 0.141321
+     "winOdds": 9.2,
+     "marketProbability": 0.08605
     },
     {
      "number": 9,
      "name": "ダイヤノエース",
      "winProbability": 0.1706,
-     "winOdds": 8.1,
-     "marketProbability": 0.097703
+     "winOdds": 4.1,
+     "marketProbability": 0.193087
     },
     {
      "number": 7,
      "name": "ジャズスマイル",
      "winProbability": 0.1485,
-     "winOdds": 4.2,
-     "marketProbability": 0.188428
+     "winOdds": 4.0,
+     "marketProbability": 0.197914
     },
     {
      "number": 8,
      "name": "ローズプリンセス",
      "winProbability": 0.0569,
-     "winOdds": 22.6,
-     "marketProbability": 0.035018
+     "winOdds": 23.2,
+     "marketProbability": 0.034123
     },
     {
      "number": 6,
      "name": "ジーティーグラン",
      "winProbability": 0.0504,
-     "winOdds": 31.7,
-     "marketProbability": 0.024965
+     "winOdds": 46.3,
+     "marketProbability": 0.017098
     },
     {
      "number": 10,
      "name": "マイネルイージス",
      "winProbability": 0.0486,
-     "winOdds": 20.2,
-     "marketProbability": 0.039178
+     "winOdds": 18.9,
+     "marketProbability": 0.041887
     },
     {
      "number": 5,
      "name": "ハボタン",
      "winProbability": 0.048,
-     "winOdds": 15.7,
-     "marketProbability": 0.050407
+     "winOdds": 17.8,
+     "marketProbability": 0.044475
     },
     {
      "number": 4,
      "name": "アンモニャイト",
      "winProbability": 0.0185,
-     "winOdds": 18.4,
-     "marketProbability": 0.043011
+     "winOdds": 24.9,
+     "marketProbability": 0.031793
     },
     {
      "number": 1,
      "name": "ドリームパンサー",
      "winProbability": 0.0069,
-     "winOdds": 39.4,
-     "marketProbability": 0.020086
+     "winOdds": 53.4,
+     "marketProbability": 0.014825
     },
     {
      "number": 12,
      "name": "エイシンネクタル",
      "winProbability": 0.0069,
-     "winOdds": 60.1,
-     "marketProbability": 0.013168
+     "winOdds": 101.7,
+     "marketProbability": 0.007784
     },
     {
      "number": 3,
      "name": "ハイアップグレード",
      "winProbability": 0.0055,
-     "winOdds": 99.4,
-     "marketProbability": 0.007962
+     "winOdds": 124.0,
+     "marketProbability": 0.006384
     },
     {
      "number": 13,
      "name": "フォルストランキル",
      "winProbability": 0.0028,
-     "winOdds": 87.9,
-     "marketProbability": 0.009003
+     "winOdds": 100.0,
+     "marketProbability": 0.007917
     }
    ],
-   "oddsUpdatedAt": "16:18:35",
+   "oddsUpdatedAt": "18:24:04",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -356,40 +356,40 @@
      "firstName": "オメガドライヴ",
      "secondNumber": 7,
      "secondName": "ジャズスマイル",
-     "prob": 0.074141,
-     "reason": "本線。2番オメガドライヴが勝ち、7番ジャズスマイルが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
+     "prob": 0.074804,
+     "reason": "本線。2番オメガドライヴが勝ち、7番ジャズスマイルが2着に来る組み合わせ（1着→2着の推定8.8%・オッズ換算）。"
     },
     {
      "firstNumber": 7,
      "firstName": "ジャズスマイル",
      "secondNumber": 2,
      "secondName": "オメガドライヴ",
-     "prob": 0.057696,
-     "reason": "押さえ。7番ジャズスマイルが勝ち、2番オメガドライヴが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 2,
-     "firstName": "オメガドライヴ",
-     "secondNumber": 11,
-     "secondName": "ゴーゴーイーグルス",
-     "prob": 0.059752,
-     "reason": "押さえ。2番オメガドライヴが勝ち、11番ゴーゴーイーグルスが2着に来る組み合わせ（1着→2着の推定5.8%・オッズ換算）。"
+     "prob": 0.060474,
+     "reason": "押さえ。7番ジャズスマイルが勝ち、2番オメガドライヴが2着に来る組み合わせ（1着→2着の推定7.2%・オッズ換算）。"
     },
     {
      "firstNumber": 2,
      "firstName": "オメガドライヴ",
      "secondNumber": 9,
      "secondName": "ダイヤノエース",
-     "prob": 0.045303,
-     "reason": "押さえ。2番オメガドライヴが勝ち、9番ダイヤノエースが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+     "prob": 0.073432,
+     "reason": "押さえ。2番オメガドライヴが勝ち、9番ダイヤノエースが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "オメガドライヴ",
+     "secondNumber": 11,
+     "secondName": "ゴーゴーイーグルス",
+     "prob": 0.040053,
+     "reason": "押さえ。2番オメガドライヴが勝ち、11番ゴーゴーイーグルスが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
     },
     {
      "firstNumber": 2,
      "firstName": "オメガドライヴ",
      "secondNumber": 10,
      "secondName": "マイネルイージス",
-     "prob": 0.022829,
-     "reason": "押さえ。2番オメガドライヴが勝ち、10番マイネルイージスが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
+     "prob": 0.023341,
+     "reason": "押さえ。2番オメガドライヴが勝ち、10番マイネルイージスが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
     }
    ]
   }
@@ -399,45 +399,45 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.025711,
+   "hitProbability": 0.03177,
    "legs": [
     {
      "raceId": "nar-2026-12-24-大井-09",
      "pairs": [
       {
-       "firstNumber": 12,
-       "firstName": "スターティングナウ",
-       "secondNumber": 10,
-       "secondName": "グラマラス",
-       "prob": 0.099092,
-       "reason": "本線。12番スターティングナウが勝ち、10番グラマラスが2着に来る組み合わせ（1着→2着の推定9.9%・オッズ換算）。"
-      },
-      {
        "firstNumber": 10,
        "firstName": "グラマラス",
        "secondNumber": 12,
        "secondName": "スターティングナウ",
-       "prob": 0.091631,
-       "reason": "押さえ。10番グラマラスが勝ち、12番スターティングナウが2着に来る組み合わせ（1着→2着の推定9.2%・オッズ換算）。"
+       "prob": 0.118487,
+       "reason": "本線。10番グラマラスが勝ち、12番スターティングナウが2着に来る組み合わせ（1着→2着の推定11.8%・オッズ換算）。"
       },
       {
        "firstNumber": 12,
        "firstName": "スターティングナウ",
+       "secondNumber": 10,
+       "secondName": "グラマラス",
+       "prob": 0.097325,
+       "reason": "押さえ。12番スターティングナウが勝ち、10番グラマラスが2着に来る組み合わせ（1着→2着の推定9.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "グラマラス",
        "secondNumber": 9,
        "secondName": "ベストチング",
-       "prob": 0.046609,
-       "reason": "押さえ。12番スターティングナウが勝ち、9番ベストチングが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
+       "prob": 0.055074,
+       "reason": "押さえ。10番グラマラスが勝ち、9番ベストチングが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
       },
       {
-       "firstNumber": 12,
-       "firstName": "スターティングナウ",
-       "secondNumber": 1,
-       "secondName": "ロジマギー",
-       "prob": 0.03955,
-       "reason": "押さえ。12番スターティングナウが勝ち、1番ロジマギーが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+       "firstNumber": 10,
+       "firstName": "グラマラス",
+       "secondNumber": 4,
+       "secondName": "ナツリュウオー",
+       "prob": 0.04983,
+       "reason": "押さえ。10番グラマラスが勝ち、4番ナツリュウオーが2着に来る組み合わせ（1着→2着の推定5.0%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:18:35",
+     "oddsUpdatedAt": "18:24:04",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -448,43 +448,43 @@
        "firstName": "グリューヴルム",
        "secondNumber": 3,
        "secondName": "マルカンラニ",
-       "prob": 0.081723,
-       "reason": "本線。8番グリューヴルムが勝ち、3番マルカンラニが2着に来る組み合わせ（1着→2着の推定8.2%・オッズ換算）。"
+       "prob": 0.083568,
+       "reason": "本線。8番グリューヴルムが勝ち、3番マルカンラニが2着に来る組み合わせ（1着→2着の推定8.4%・オッズ換算）。"
       },
       {
        "firstNumber": 3,
        "firstName": "マルカンラニ",
        "secondNumber": 8,
        "secondName": "グリューヴルム",
-       "prob": 0.071629,
-       "reason": "押さえ。3番マルカンラニが勝ち、8番グリューヴルムが2着に来る組み合わせ（1着→2着の推定7.2%・オッズ換算）。"
+       "prob": 0.068699,
+       "reason": "押さえ。3番マルカンラニが勝ち、8番グリューヴルムが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
       },
       {
        "firstNumber": 8,
        "firstName": "グリューヴルム",
        "secondNumber": 2,
        "secondName": "グロリアムンディ",
-       "prob": 0.062888,
-       "reason": "押さえ。8番グリューヴルムが勝ち、2番グロリアムンディが2着に来る組み合わせ（1着→2着の推定6.3%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "グロリアムンディ",
-       "secondNumber": 8,
-       "secondName": "グリューヴルム",
-       "prob": 0.047705,
-       "reason": "押さえ。2番グロリアムンディが勝ち、8番グリューヴルムが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
+       "prob": 0.067529,
+       "reason": "押さえ。8番グリューヴルムが勝ち、2番グロリアムンディが2着に来る組み合わせ（1着→2着の推定6.8%・オッズ換算）。"
       },
       {
        "firstNumber": 8,
        "firstName": "グリューヴルム",
        "secondNumber": 9,
        "secondName": "マウンテンローレル",
-       "prob": 0.047046,
-       "reason": "押さえ。8番グリューヴルムが勝ち、9番マウンテンローレルが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
+       "prob": 0.055123,
+       "reason": "押さえ。8番グリューヴルムが勝ち、9番マウンテンローレルが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "グロリアムンディ",
+       "secondNumber": 8,
+       "secondName": "グリューヴルム",
+       "prob": 0.049442,
+       "reason": "押さえ。2番グロリアムンディが勝ち、8番グリューヴルムが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:18:35",
+     "oddsUpdatedAt": "18:24:04",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -495,43 +495,43 @@
        "firstName": "オメガドライヴ",
        "secondNumber": 7,
        "secondName": "ジャズスマイル",
-       "prob": 0.086794,
-       "reason": "本線。2番オメガドライヴが勝ち、7番ジャズスマイルが2着に来る組み合わせ（1着→2着の推定8.7%・オッズ換算）。"
+       "prob": 0.088022,
+       "reason": "本線。2番オメガドライヴが勝ち、7番ジャズスマイルが2着に来る組み合わせ（1着→2着の推定8.8%・オッズ換算）。"
       },
       {
        "firstNumber": 7,
        "firstName": "ジャズスマイル",
        "secondNumber": 2,
        "secondName": "オメガドライヴ",
-       "prob": 0.069368,
-       "reason": "押さえ。7番ジャズスマイルが勝ち、2番オメガドライヴが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "オメガドライヴ",
-       "secondNumber": 11,
-       "secondName": "ゴーゴーイーグルス",
-       "prob": 0.057715,
-       "reason": "押さえ。2番オメガドライヴが勝ち、11番ゴーゴーイーグルスが2着に来る組み合わせ（1着→2着の推定5.8%・オッズ換算）。"
+       "prob": 0.071741,
+       "reason": "押さえ。7番ジャズスマイルが勝ち、2番オメガドライヴが2着に来る組み合わせ（1着→2着の推定7.2%・オッズ換算）。"
       },
       {
        "firstNumber": 2,
        "firstName": "オメガドライヴ",
        "secondNumber": 9,
        "secondName": "ダイヤノエース",
-       "prob": 0.043255,
-       "reason": "押さえ。2番オメガドライヴが勝ち、9番ダイヤノエースが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+       "prob": 0.0556,
+       "reason": "押さえ。2番オメガドライヴが勝ち、9番ダイヤノエースが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "オメガドライヴ",
+       "secondNumber": 11,
+       "secondName": "ゴーゴーイーグルス",
+       "prob": 0.047708,
+       "reason": "押さえ。2番オメガドライヴが勝ち、11番ゴーゴーイーグルスが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
       },
       {
        "firstNumber": 2,
        "firstName": "オメガドライヴ",
        "secondNumber": 10,
        "secondName": "マイネルイージス",
-       "prob": 0.041459,
-       "reason": "押さえ。2番オメガドライヴが勝ち、10番マイネルイージスが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
+       "prob": 0.042326,
+       "reason": "押さえ。2番オメガドライヴが勝ち、10番マイネルイージスが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:18:35",
+     "oddsUpdatedAt": "18:24:04",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -541,45 +541,45 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.014746,
+   "hitProbability": 0.017572,
    "legs": [
     {
      "raceId": "nar-2026-12-24-大井-09",
      "pairs": [
       {
+       "firstNumber": 12,
+       "firstName": "スターティングナウ",
+       "secondNumber": 10,
+       "secondName": "グラマラス",
+       "prob": 0.097325,
+       "reason": "押さえ。12番スターティングナウが勝ち、10番グラマラスが2着に来る組み合わせ（1着→2着の推定9.7%・オッズ換算）。"
+      },
+      {
        "firstNumber": 10,
        "firstName": "グラマラス",
-       "secondNumber": 12,
-       "secondName": "スターティングナウ",
-       "prob": 0.091631,
-       "reason": "押さえ。10番グラマラスが勝ち、12番スターティングナウが2着に来る組み合わせ（1着→2着の推定9.2%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 12,
-       "firstName": "スターティングナウ",
        "secondNumber": 9,
        "secondName": "ベストチング",
-       "prob": 0.046609,
-       "reason": "押さえ。12番スターティングナウが勝ち、9番ベストチングが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
+       "prob": 0.055074,
+       "reason": "押さえ。10番グラマラスが勝ち、9番ベストチングが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
       },
       {
-       "firstNumber": 12,
-       "firstName": "スターティングナウ",
+       "firstNumber": 10,
+       "firstName": "グラマラス",
+       "secondNumber": 4,
+       "secondName": "ナツリュウオー",
+       "prob": 0.04983,
+       "reason": "押さえ。10番グラマラスが勝ち、4番ナツリュウオーが2着に来る組み合わせ（1着→2着の推定5.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "グラマラス",
        "secondNumber": 1,
        "secondName": "ロジマギー",
-       "prob": 0.03955,
-       "reason": "押さえ。12番スターティングナウが勝ち、1番ロジマギーが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 10,
-       "firstName": "グラマラス",
-       "secondNumber": 9,
-       "secondName": "ベストチング",
-       "prob": 0.038239,
-       "reason": "1着→2着の推定3.8%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.044448,
+       "reason": "1着→2着の推定4.4%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "16:18:35",
+     "oddsUpdatedAt": "18:24:04",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -590,43 +590,43 @@
        "firstName": "マルカンラニ",
        "secondNumber": 8,
        "secondName": "グリューヴルム",
-       "prob": 0.071629,
-       "reason": "押さえ。3番マルカンラニが勝ち、8番グリューヴルムが2着に来る組み合わせ（1着→2着の推定7.2%・オッズ換算）。"
+       "prob": 0.068699,
+       "reason": "押さえ。3番マルカンラニが勝ち、8番グリューヴルムが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
       },
       {
        "firstNumber": 8,
        "firstName": "グリューヴルム",
        "secondNumber": 2,
        "secondName": "グロリアムンディ",
-       "prob": 0.062888,
-       "reason": "押さえ。8番グリューヴルムが勝ち、2番グロリアムンディが2着に来る組み合わせ（1着→2着の推定6.3%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "グロリアムンディ",
-       "secondNumber": 8,
-       "secondName": "グリューヴルム",
-       "prob": 0.047705,
-       "reason": "押さえ。2番グロリアムンディが勝ち、8番グリューヴルムが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
+       "prob": 0.067529,
+       "reason": "押さえ。8番グリューヴルムが勝ち、2番グロリアムンディが2着に来る組み合わせ（1着→2着の推定6.8%・オッズ換算）。"
       },
       {
        "firstNumber": 8,
        "firstName": "グリューヴルム",
        "secondNumber": 9,
        "secondName": "マウンテンローレル",
-       "prob": 0.047046,
-       "reason": "押さえ。8番グリューヴルムが勝ち、9番マウンテンローレルが2着に来る組み合わせ（1着→2着の推定4.7%・オッズ換算）。"
+       "prob": 0.055123,
+       "reason": "押さえ。8番グリューヴルムが勝ち、9番マウンテンローレルが2着に来る組み合わせ（1着→2着の推定5.5%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "グロリアムンディ",
+       "secondNumber": 8,
+       "secondName": "グリューヴルム",
+       "prob": 0.049442,
+       "reason": "押さえ。2番グロリアムンディが勝ち、8番グリューヴルムが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
       },
       {
        "firstNumber": 3,
        "firstName": "マルカンラニ",
        "secondNumber": 2,
        "secondName": "グロリアムンディ",
-       "prob": 0.044655,
-       "reason": "1着→2着の推定4.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.040609,
+       "reason": "1着→2着の推定4.1%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "16:18:35",
+     "oddsUpdatedAt": "18:24:04",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -637,43 +637,43 @@
        "firstName": "ジャズスマイル",
        "secondNumber": 2,
        "secondName": "オメガドライヴ",
-       "prob": 0.069368,
-       "reason": "押さえ。7番ジャズスマイルが勝ち、2番オメガドライヴが2着に来る組み合わせ（1着→2着の推定6.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "オメガドライヴ",
-       "secondNumber": 11,
-       "secondName": "ゴーゴーイーグルス",
-       "prob": 0.057715,
-       "reason": "押さえ。2番オメガドライヴが勝ち、11番ゴーゴーイーグルスが2着に来る組み合わせ（1着→2着の推定5.8%・オッズ換算）。"
+       "prob": 0.071741,
+       "reason": "押さえ。7番ジャズスマイルが勝ち、2番オメガドライヴが2着に来る組み合わせ（1着→2着の推定7.2%・オッズ換算）。"
       },
       {
        "firstNumber": 2,
        "firstName": "オメガドライヴ",
        "secondNumber": 9,
        "secondName": "ダイヤノエース",
-       "prob": 0.043255,
-       "reason": "押さえ。2番オメガドライヴが勝ち、9番ダイヤノエースが2着に来る組み合わせ（1着→2着の推定4.3%・オッズ換算）。"
+       "prob": 0.0556,
+       "reason": "押さえ。2番オメガドライヴが勝ち、9番ダイヤノエースが2着に来る組み合わせ（1着→2着の推定5.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "オメガドライヴ",
+       "secondNumber": 11,
+       "secondName": "ゴーゴーイーグルス",
+       "prob": 0.047708,
+       "reason": "押さえ。2番オメガドライヴが勝ち、11番ゴーゴーイーグルスが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
       },
       {
        "firstNumber": 2,
        "firstName": "オメガドライヴ",
        "secondNumber": 10,
        "secondName": "マイネルイージス",
-       "prob": 0.041459,
-       "reason": "押さえ。2番オメガドライヴが勝ち、10番マイネルイージスが2着に来る組み合わせ（1着→2着の推定4.1%・オッズ換算）。"
+       "prob": 0.042326,
+       "reason": "押さえ。2番オメガドライヴが勝ち、10番マイネルイージスが2着に来る組み合わせ（1着→2着の推定4.2%・オッズ換算）。"
       },
       {
-       "firstNumber": 11,
-       "firstName": "ゴーゴーイーグルス",
+       "firstNumber": 9,
+       "firstName": "ダイヤノエース",
        "secondNumber": 2,
        "secondName": "オメガドライヴ",
-       "prob": 0.037399,
-       "reason": "1着→2着の推定3.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.035763,
+       "reason": "1着→2着の推定3.6%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "16:18:35",
+     "oddsUpdatedAt": "18:24:04",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -683,42 +683,42 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.025711,
+   "hitProbability": 0.03177,
    "legs": [
     {
      "raceId": "nar-2026-12-24-大井-09",
      "pairs": [
       {
-       "firstNumber": 12,
-       "firstName": "スターティングナウ",
-       "secondNumber": 10,
-       "secondName": "グラマラス",
-       "prob": 0.099092,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.9%の組み合わせ。"
-      },
-      {
        "firstNumber": 10,
        "firstName": "グラマラス",
        "secondNumber": 12,
        "secondName": "スターティングナウ",
-       "prob": 0.091631,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.2%の組み合わせ。"
+       "prob": 0.118487,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着11.8%の組み合わせ。"
       },
       {
        "firstNumber": 12,
        "firstName": "スターティングナウ",
+       "secondNumber": 10,
+       "secondName": "グラマラス",
+       "prob": 0.097325,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "グラマラス",
        "secondNumber": 9,
        "secondName": "ベストチング",
-       "prob": 0.046609,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.7%の組み合わせ。"
+       "prob": 0.055074,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.5%の組み合わせ。"
       },
       {
-       "firstNumber": 12,
-       "firstName": "スターティングナウ",
-       "secondNumber": 1,
-       "secondName": "ロジマギー",
-       "prob": 0.03955,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
+       "firstNumber": 10,
+       "firstName": "グラマラス",
+       "secondNumber": 4,
+       "secondName": "ナツリュウオー",
+       "prob": 0.04983,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.0%の組み合わせ。"
       }
      ]
     },
@@ -730,40 +730,40 @@
        "firstName": "グリューヴルム",
        "secondNumber": 3,
        "secondName": "マルカンラニ",
-       "prob": 0.081723,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.2%の組み合わせ。"
+       "prob": 0.083568,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.4%の組み合わせ。"
       },
       {
        "firstNumber": 3,
        "firstName": "マルカンラニ",
        "secondNumber": 8,
        "secondName": "グリューヴルム",
-       "prob": 0.071629,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.2%の組み合わせ。"
+       "prob": 0.068699,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.9%の組み合わせ。"
       },
       {
        "firstNumber": 8,
        "firstName": "グリューヴルム",
        "secondNumber": 2,
        "secondName": "グロリアムンディ",
-       "prob": 0.062888,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.3%の組み合わせ。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "グロリアムンディ",
-       "secondNumber": 8,
-       "secondName": "グリューヴルム",
-       "prob": 0.047705,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.8%の組み合わせ。"
+       "prob": 0.067529,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.8%の組み合わせ。"
       },
       {
        "firstNumber": 8,
        "firstName": "グリューヴルム",
        "secondNumber": 9,
        "secondName": "マウンテンローレル",
-       "prob": 0.047046,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.7%の組み合わせ。"
+       "prob": 0.055123,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.5%の組み合わせ。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "グロリアムンディ",
+       "secondNumber": 8,
+       "secondName": "グリューヴルム",
+       "prob": 0.049442,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.9%の組み合わせ。"
       }
      ]
     },
@@ -775,40 +775,40 @@
        "firstName": "オメガドライヴ",
        "secondNumber": 7,
        "secondName": "ジャズスマイル",
-       "prob": 0.086794,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.7%の組み合わせ。"
+       "prob": 0.088022,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着8.8%の組み合わせ。"
       },
       {
        "firstNumber": 7,
        "firstName": "ジャズスマイル",
        "secondNumber": 2,
        "secondName": "オメガドライヴ",
-       "prob": 0.069368,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着6.9%の組み合わせ。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "オメガドライヴ",
-       "secondNumber": 11,
-       "secondName": "ゴーゴーイーグルス",
-       "prob": 0.057715,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.8%の組み合わせ。"
+       "prob": 0.071741,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.2%の組み合わせ。"
       },
       {
        "firstNumber": 2,
        "firstName": "オメガドライヴ",
        "secondNumber": 9,
        "secondName": "ダイヤノエース",
-       "prob": 0.043255,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.3%の組み合わせ。"
+       "prob": 0.0556,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.6%の組み合わせ。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "オメガドライヴ",
+       "secondNumber": 11,
+       "secondName": "ゴーゴーイーグルス",
+       "prob": 0.047708,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.8%の組み合わせ。"
       },
       {
        "firstNumber": 2,
        "firstName": "オメガドライヴ",
        "secondNumber": 10,
        "secondName": "マイネルイージス",
-       "prob": 0.041459,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.1%の組み合わせ。"
+       "prob": 0.042326,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.2%の組み合わせ。"
       }
      ]
     }
