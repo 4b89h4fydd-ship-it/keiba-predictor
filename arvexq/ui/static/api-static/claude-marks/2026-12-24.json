@@ -5,8 +5,16 @@
   "nar-2026-12-24-名古屋-01": {
    "marks": [
     {
+     "mark": "◎",
+     "number": 8
+    },
+    {
      "mark": "○",
      "number": 3
+    },
+    {
+     "mark": "▲",
+     "number": 7
     },
     {
      "mark": "△",
@@ -17,33 +25,17 @@
      "number": 6
     },
     {
-     "mark": "▲",
-     "number": 7
-    },
-    {
-     "mark": "◎",
-     "number": 8
+     "mark": "☆",
+     "number": 11
     },
     {
      "mark": "注",
      "number": 9
-    },
-    {
-     "mark": "☆",
-     "number": 11
     }
    ]
   },
   "nar-2026-12-24-名古屋-02": {
    "marks": [
-    {
-     "mark": "注",
-     "number": 1
-    },
-    {
-     "mark": "△",
-     "number": 2
-    },
     {
      "mark": "◎",
      "number": 3
@@ -53,24 +45,32 @@
      "number": 5
     },
     {
-     "mark": "☆",
-     "number": 7
-    },
-    {
      "mark": "▲",
      "number": 10
     },
     {
      "mark": "△",
+     "number": 2
+    },
+    {
+     "mark": "△",
      "number": 11
+    },
+    {
+     "mark": "☆",
+     "number": 7
+    },
+    {
+     "mark": "注",
+     "number": 1
     }
    ]
   },
   "nar-2026-12-24-名古屋-03": {
    "marks": [
     {
-     "mark": "☆",
-     "number": 1
+     "mark": "◎",
+     "number": 5
     },
     {
      "mark": "○",
@@ -81,16 +81,16 @@
      "number": 4
     },
     {
-     "mark": "◎",
-     "number": 5
-    },
-    {
      "mark": "△",
      "number": 7
     },
     {
      "mark": "△",
      "number": 8
+    },
+    {
+     "mark": "☆",
+     "number": 1
     },
     {
      "mark": "注",
@@ -101,8 +101,8 @@
   "nar-2026-12-24-名古屋-04": {
    "marks": [
     {
-     "mark": "注",
-     "number": 1
+     "mark": "◎",
+     "number": 7
     },
     {
      "mark": "○",
@@ -111,10 +111,6 @@
     {
      "mark": "▲",
      "number": 4
-    },
-    {
-     "mark": "◎",
-     "number": 7
     },
     {
      "mark": "△",
@@ -127,130 +123,134 @@
     {
      "mark": "☆",
      "number": 11
+    },
+    {
+     "mark": "注",
+     "number": 1
     }
    ]
   },
   "nar-2026-12-24-名古屋-05": {
    "marks": [
     {
-     "mark": "△",
-     "number": 1
-    },
-    {
-     "mark": "▲",
-     "number": 2
-    },
-    {
-     "mark": "☆",
-     "number": 6
-    },
-    {
-     "mark": "△",
-     "number": 7
+     "mark": "◎",
+     "number": 11
     },
     {
      "mark": "○",
      "number": 9
     },
     {
-     "mark": "注",
-     "number": 10
+     "mark": "▲",
+     "number": 2
     },
     {
-     "mark": "◎",
-     "number": 11
+     "mark": "△",
+     "number": 1
+    },
+    {
+     "mark": "△",
+     "number": 7
+    },
+    {
+     "mark": "☆",
+     "number": 6
+    },
+    {
+     "mark": "注",
+     "number": 10
     }
    ]
   },
   "nar-2026-12-24-名古屋-06": {
    "marks": [
     {
-     "mark": "△",
-     "number": 1
-    },
-    {
-     "mark": "注",
-     "number": 3
-    },
-    {
      "mark": "◎",
      "number": 4
+    },
+    {
+     "mark": "○",
+     "number": 9
     },
     {
      "mark": "▲",
      "number": 5
     },
     {
-     "mark": "☆",
-     "number": 6
+     "mark": "△",
+     "number": 1
     },
     {
      "mark": "△",
      "number": 7
     },
     {
-     "mark": "○",
-     "number": 9
+     "mark": "☆",
+     "number": 6
+    },
+    {
+     "mark": "注",
+     "number": 3
     }
    ]
   },
   "nar-2026-12-24-名古屋-07": {
    "marks": [
     {
-     "mark": "△",
-     "number": 1
-    },
-    {
-     "mark": "△",
-     "number": 3
-    },
-    {
-     "mark": "☆",
-     "number": 4
-    },
-    {
-     "mark": "▲",
-     "number": 5
-    },
-    {
-     "mark": "注",
-     "number": 6
-    },
-    {
      "mark": "◎",
      "number": 7
     },
     {
      "mark": "○",
      "number": 8
+    },
+    {
+     "mark": "▲",
+     "number": 5
+    },
+    {
+     "mark": "△",
+     "number": 1
+    },
+    {
+     "mark": "△",
+     "number": 3
+    },
+    {
+     "mark": "☆",
+     "number": 4
+    },
+    {
+     "mark": "注",
+     "number": 6
     }
    ]
   },
   "nar-2026-12-24-名古屋-08": {
    "marks": [
     {
-     "mark": "☆",
-     "number": 1
-    },
-    {
-     "mark": "▲",
-     "number": 2
+     "mark": "◎",
+     "number": 5
     },
     {
      "mark": "○",
      "number": 3
     },
     {
+     "mark": "▲",
+     "number": 2
+    },
+    {
      "mark": "△",
      "number": 4
     },
     {
-     "mark": "◎",
-     "number": 5
-    },
-    {
      "mark": "△",
      "number": 8
+    },
+    {
+     "mark": "☆",
+     "number": 1
     },
     {
      "mark": "注",
@@ -261,37 +261,49 @@
   "nar-2026-12-24-名古屋-09": {
    "marks": [
     {
-     "mark": "☆",
-     "number": 1
-    },
-    {
-     "mark": "注",
-     "number": 2
+     "mark": "◎",
+     "number": 8
     },
     {
      "mark": "○",
      "number": 3
     },
     {
-     "mark": "△",
-     "number": 4
+     "mark": "▲",
+     "number": 10
     },
     {
-     "mark": "◎",
-     "number": 8
+     "mark": "△",
+     "number": 4
     },
     {
      "mark": "△",
      "number": 9
     },
     {
-     "mark": "▲",
-     "number": 10
+     "mark": "☆",
+     "number": 1
+    },
+    {
+     "mark": "注",
+     "number": 2
     }
    ]
   },
   "nar-2026-12-24-名古屋-10": {
    "marks": [
+    {
+     "mark": "◎",
+     "number": 9
+    },
+    {
+     "mark": "○",
+     "number": 12
+    },
+    {
+     "mark": "▲",
+     "number": 8
+    },
     {
      "mark": "△",
      "number": 1
@@ -301,24 +313,12 @@
      "number": 7
     },
     {
-     "mark": "▲",
-     "number": 8
-    },
-    {
-     "mark": "◎",
-     "number": 9
-    },
-    {
-     "mark": "注",
-     "number": 10
-    },
-    {
      "mark": "☆",
      "number": 11
     },
     {
-     "mark": "○",
-     "number": 12
+     "mark": "注",
+     "number": 10
     }
    ]
   },
@@ -329,6 +329,10 @@
      "number": 1
     },
     {
+     "mark": "○",
+     "number": 8
+    },
+    {
      "mark": "▲",
      "number": 2
     },
@@ -343,10 +347,6 @@
     {
      "mark": "☆",
      "number": 7
-    },
-    {
-     "mark": "○",
-     "number": 8
     },
     {
      "mark": "注",
@@ -357,82 +357,70 @@
   "nar-2026-12-24-名古屋-12": {
    "marks": [
     {
-     "mark": "△",
-     "number": 3
-    },
-    {
-     "mark": "▲",
-     "number": 5
-    },
-    {
      "mark": "◎",
      "number": 7
-    },
-    {
-     "mark": "☆",
-     "number": 9
     },
     {
      "mark": "○",
      "number": 10
     },
     {
-     "mark": "注",
-     "number": 11
+     "mark": "▲",
+     "number": 5
+    },
+    {
+     "mark": "△",
+     "number": 3
     },
     {
      "mark": "△",
      "number": 12
+    },
+    {
+     "mark": "☆",
+     "number": 9
+    },
+    {
+     "mark": "注",
+     "number": 11
     }
    ]
   },
   "nar-2026-12-24-園田-01": {
    "marks": [
     {
+     "mark": "◎",
+     "number": 6
+    },
+    {
      "mark": "○",
      "number": 1
-    },
-    {
-     "mark": "△",
-     "number": 2
-    },
-    {
-     "mark": "注",
-     "number": 3
     },
     {
      "mark": "▲",
      "number": 4
     },
     {
-     "mark": "◎",
-     "number": 6
+     "mark": "△",
+     "number": 2
+    },
+    {
+     "mark": "△",
+     "number": 10
     },
     {
      "mark": "☆",
      "number": 9
     },
     {
-     "mark": "△",
-     "number": 10
+     "mark": "注",
+     "number": 3
     }
    ]
   },
   "nar-2026-12-24-園田-02": {
    "marks": [
     {
-     "mark": "注",
-     "number": 1
-    },
-    {
-     "mark": "☆",
-     "number": 3
-    },
-    {
-     "mark": "△",
-     "number": 4
-    },
-    {
      "mark": "◎",
      "number": 5
     },
@@ -442,27 +430,35 @@
     },
     {
      "mark": "△",
+     "number": 4
+    },
+    {
+     "mark": "△",
      "number": 7
+    },
+    {
+     "mark": "☆",
+     "number": 3
+    },
+    {
+     "mark": "注",
+     "number": 1
     }
    ]
   },
   "nar-2026-12-24-園田-03": {
    "marks": [
     {
-     "mark": "☆",
-     "number": 1
+     "mark": "◎",
+     "number": 5
     },
     {
-     "mark": "注",
-     "number": 2
+     "mark": "○",
+     "number": 8
     },
     {
      "mark": "▲",
      "number": 4
-    },
-    {
-     "mark": "◎",
-     "number": 5
     },
     {
      "mark": "△",
@@ -473,22 +469,18 @@
      "number": 7
     },
     {
-     "mark": "○",
-     "number": 8
+     "mark": "☆",
+     "number": 1
+    },
+    {
+     "mark": "注",
+     "number": 2
     }
    ]
   },
   "nar-2026-12-24-園田-04": {
    "marks": [
     {
-     "mark": "注",
-     "number": 1
-    },
-    {
-     "mark": "▲",
-     "number": 3
-    },
-    {
      "mark": "◎",
      "number": 4
     },
@@ -497,32 +489,36 @@
      "number": 6
     },
     {
+     "mark": "▲",
+     "number": 3
+    },
+    {
      "mark": "△",
      "number": 7
+    },
+    {
+     "mark": "△",
+     "number": 12
     },
     {
      "mark": "☆",
      "number": 9
     },
     {
-     "mark": "△",
-     "number": 12
+     "mark": "注",
+     "number": 1
     }
    ]
   },
   "nar-2026-12-24-園田-05": {
    "marks": [
     {
-     "mark": "☆",
-     "number": 3
+     "mark": "◎",
+     "number": 10
     },
     {
      "mark": "○",
      "number": 5
-    },
-    {
-     "mark": "注",
-     "number": 6
     },
     {
      "mark": "▲",
@@ -533,46 +529,58 @@
      "number": 8
     },
     {
-     "mark": "◎",
-     "number": 10
+     "mark": "☆",
+     "number": 3
+    },
+    {
+     "mark": "注",
+     "number": 6
     }
    ]
   },
   "nar-2026-12-24-園田-06": {
    "marks": [
     {
+     "mark": "◎",
+     "number": 7
+    },
+    {
      "mark": "○",
      "number": 2
     },
     {
+     "mark": "▲",
+     "number": 12
+    },
+    {
      "mark": "△",
      "number": 4
-    },
-    {
-     "mark": "注",
-     "number": 5
-    },
-    {
-     "mark": "☆",
-     "number": 6
-    },
-    {
-     "mark": "◎",
-     "number": 7
     },
     {
      "mark": "△",
      "number": 11
     },
     {
-     "mark": "▲",
-     "number": 12
+     "mark": "☆",
+     "number": 6
+    },
+    {
+     "mark": "注",
+     "number": 5
     }
    ]
   },
   "nar-2026-12-24-園田-07": {
    "marks": [
     {
+     "mark": "◎",
+     "number": 5
+    },
+    {
+     "mark": "○",
+     "number": 3
+    },
+    {
      "mark": "▲",
      "number": 1
     },
@@ -581,152 +589,144 @@
      "number": 2
     },
     {
-     "mark": "○",
-     "number": 3
+     "mark": "△",
+     "number": 7
     },
     {
      "mark": "☆",
      "number": 4
     },
     {
-     "mark": "◎",
-     "number": 5
-    },
-    {
      "mark": "注",
      "number": 6
-    },
-    {
-     "mark": "△",
-     "number": 7
     }
    ]
   },
   "nar-2026-12-24-園田-08": {
    "marks": [
     {
-     "mark": "△",
-     "number": 1
-    },
-    {
-     "mark": "注",
-     "number": 2
-    },
-    {
-     "mark": "△",
-     "number": 5
-    },
-    {
-     "mark": "▲",
-     "number": 7
-    },
-    {
-     "mark": "☆",
-     "number": 8
+     "mark": "◎",
+     "number": 12
     },
     {
      "mark": "○",
      "number": 10
     },
     {
-     "mark": "◎",
-     "number": 12
+     "mark": "▲",
+     "number": 7
+    },
+    {
+     "mark": "△",
+     "number": 1
+    },
+    {
+     "mark": "△",
+     "number": 5
+    },
+    {
+     "mark": "☆",
+     "number": 8
+    },
+    {
+     "mark": "注",
+     "number": 2
     }
    ]
   },
   "nar-2026-12-24-園田-09": {
    "marks": [
     {
-     "mark": "注",
-     "number": 1
-    },
-    {
-     "mark": "▲",
-     "number": 3
+     "mark": "◎",
+     "number": 6
     },
     {
      "mark": "○",
      "number": 4
     },
     {
+     "mark": "▲",
+     "number": 3
+    },
+    {
      "mark": "△",
      "number": 5
     },
     {
-     "mark": "◎",
-     "number": 6
+     "mark": "△",
+     "number": 8
     },
     {
      "mark": "☆",
      "number": 7
     },
     {
-     "mark": "△",
-     "number": 8
+     "mark": "注",
+     "number": 1
     }
    ]
   },
   "nar-2026-12-24-園田-10": {
    "marks": [
     {
-     "mark": "▲",
-     "number": 3
-    },
-    {
      "mark": "◎",
      "number": 4
     },
     {
-     "mark": "☆",
-     "number": 5
+     "mark": "○",
+     "number": 10
+    },
+    {
+     "mark": "▲",
+     "number": 3
     },
     {
      "mark": "△",
      "number": 6
-    },
-    {
-     "mark": "注",
-     "number": 7
     },
     {
      "mark": "△",
      "number": 9
     },
     {
-     "mark": "○",
-     "number": 10
+     "mark": "☆",
+     "number": 5
+    },
+    {
+     "mark": "注",
+     "number": 7
     }
    ]
   },
   "nar-2026-12-24-園田-11": {
    "marks": [
     {
-     "mark": "▲",
-     "number": 1
-    },
-    {
-     "mark": "☆",
-     "number": 2
-    },
-    {
-     "mark": "△",
-     "number": 4
+     "mark": "◎",
+     "number": 7
     },
     {
      "mark": "○",
      "number": 6
     },
     {
-     "mark": "◎",
-     "number": 7
+     "mark": "▲",
+     "number": 1
     },
     {
-     "mark": "注",
-     "number": 8
+     "mark": "△",
+     "number": 4
     },
     {
      "mark": "△",
      "number": 10
+    },
+    {
+     "mark": "☆",
+     "number": 2
+    },
+    {
+     "mark": "注",
+     "number": 8
     }
    ]
   },
@@ -737,12 +737,16 @@
      "number": 1
     },
     {
-     "mark": "△",
-     "number": 2
+     "mark": "○",
+     "number": 9
     },
     {
      "mark": "▲",
      "number": 3
+    },
+    {
+     "mark": "△",
+     "number": 2
     },
     {
      "mark": "△",
@@ -755,38 +759,14 @@
     {
      "mark": "注",
      "number": 8
-    },
-    {
-     "mark": "○",
-     "number": 9
     }
    ]
   },
   "nar-2026-12-24-大井-01": {
    "marks": [
     {
-     "mark": "△",
-     "number": 2
-    },
-    {
      "mark": "◎",
      "number": 3
-    },
-    {
-     "mark": "△",
-     "number": 6
-    },
-    {
-     "mark": "☆",
-     "number": 8
-    },
-    {
-     "mark": "注",
-     "number": 9
-    },
-    {
-     "mark": "△",
-     "number": 10
     },
     {
      "mark": "○",
@@ -795,6 +775,26 @@
     {
      "mark": "▲",
      "number": 12
+    },
+    {
+     "mark": "△",
+     "number": 2
+    },
+    {
+     "mark": "△",
+     "number": 6
+    },
+    {
+     "mark": "△",
+     "number": 10
+    },
+    {
+     "mark": "☆",
+     "number": 8
+    },
+    {
+     "mark": "注",
+     "number": 9
     }
    ]
   },
@@ -805,24 +805,24 @@
      "number": 1
     },
     {
-     "mark": "△",
-     "number": 3
-    },
-    {
      "mark": "○",
      "number": 4
     },
     {
-     "mark": "☆",
-     "number": 5
+     "mark": "▲",
+     "number": 8
+    },
+    {
+     "mark": "△",
+     "number": 3
     },
     {
      "mark": "△",
      "number": 6
     },
     {
-     "mark": "▲",
-     "number": 8
+     "mark": "☆",
+     "number": 5
     },
     {
      "mark": "注",
@@ -833,20 +833,20 @@
   "nar-2026-12-24-大井-03": {
    "marks": [
     {
-     "mark": "△",
-     "number": 1
-    },
-    {
      "mark": "◎",
      "number": 2
+    },
+    {
+     "mark": "○",
+     "number": 7
     },
     {
      "mark": "▲",
      "number": 3
     },
     {
-     "mark": "注",
-     "number": 4
+     "mark": "△",
+     "number": 1
     },
     {
      "mark": "△",
@@ -857,128 +857,124 @@
      "number": 6
     },
     {
-     "mark": "○",
-     "number": 7
+     "mark": "注",
+     "number": 4
     }
    ]
   },
   "nar-2026-12-24-大井-04": {
    "marks": [
     {
-     "mark": "☆",
-     "number": 1
-    },
-    {
-     "mark": "▲",
-     "number": 2
-    },
-    {
-     "mark": "注",
-     "number": 3
+     "mark": "◎",
+     "number": 6
     },
     {
      "mark": "○",
      "number": 4
     },
     {
-     "mark": "◎",
-     "number": 6
+     "mark": "▲",
+     "number": 2
     },
     {
      "mark": "△",
      "number": 7
+    },
+    {
+     "mark": "☆",
+     "number": 1
+    },
+    {
+     "mark": "注",
+     "number": 3
     }
    ]
   },
   "nar-2026-12-24-大井-05": {
    "marks": [
     {
-     "mark": "▲",
-     "number": 1
-    },
-    {
      "mark": "◎",
      "number": 2
-    },
-    {
-     "mark": "☆",
-     "number": 3
     },
     {
      "mark": "○",
      "number": 4
     },
     {
+     "mark": "▲",
+     "number": 1
+    },
+    {
      "mark": "△",
      "number": 6
     },
     {
-     "mark": "注",
-     "number": 7
-    },
-    {
      "mark": "△",
      "number": 8
+    },
+    {
+     "mark": "☆",
+     "number": 3
+    },
+    {
+     "mark": "注",
+     "number": 7
     }
    ]
   },
   "nar-2026-12-24-大井-06": {
    "marks": [
     {
-     "mark": "▲",
-     "number": 1
+     "mark": "◎",
+     "number": 9
     },
     {
      "mark": "○",
      "number": 2
     },
     {
-     "mark": "△",
-     "number": 5
+     "mark": "▲",
+     "number": 1
     },
     {
-     "mark": "☆",
-     "number": 6
+     "mark": "△",
+     "number": 5
     },
     {
      "mark": "△",
      "number": 7
     },
     {
-     "mark": "注",
-     "number": 8
+     "mark": "☆",
+     "number": 6
     },
     {
-     "mark": "◎",
-     "number": 9
+     "mark": "注",
+     "number": 8
     }
    ]
   },
   "nar-2026-12-24-大井-07": {
    "marks": [
     {
-     "mark": "△",
-     "number": 1
+     "mark": "◎",
+     "number": 5
     },
     {
      "mark": "○",
      "number": 2
     },
     {
-     "mark": "△",
-     "number": 3
-    },
-    {
      "mark": "▲",
      "number": 4
     },
     {
-     "mark": "◎",
-     "number": 5
+     "mark": "△",
+     "number": 1
     },
     {
-     "mark": "注",
-     "number": 8
+     "mark": "△",
+     "number": 3
     },
     {
      "mark": "△",
@@ -987,26 +983,22 @@
     {
      "mark": "☆",
      "number": 12
+    },
+    {
+     "mark": "注",
+     "number": 8
     }
    ]
   },
   "nar-2026-12-24-大井-08": {
    "marks": [
     {
-     "mark": "○",
-     "number": 1
-    },
-    {
      "mark": "◎",
      "number": 3
     },
     {
-     "mark": "注",
-     "number": 4
-    },
-    {
-     "mark": "☆",
-     "number": 6
+     "mark": "○",
+     "number": 1
     },
     {
      "mark": "▲",
@@ -1023,50 +1015,58 @@
     {
      "mark": "△",
      "number": 14
+    },
+    {
+     "mark": "☆",
+     "number": 6
+    },
+    {
+     "mark": "注",
+     "number": 4
     }
    ]
   },
   "nar-2026-12-24-大井-09": {
    "marks": [
     {
-     "mark": "△",
-     "number": 1
+     "mark": "◎",
+     "number": 10
     },
     {
-     "mark": "注",
-     "number": 3
-    },
-    {
-     "mark": "△",
-     "number": 4
-    },
-    {
-     "mark": "☆",
-     "number": 8
+     "mark": "○",
+     "number": 12
     },
     {
      "mark": "▲",
      "number": 9
     },
     {
-     "mark": "◎",
-     "number": 10
+     "mark": "△",
+     "number": 1
+    },
+    {
+     "mark": "△",
+     "number": 4
     },
     {
      "mark": "△",
      "number": 11
     },
     {
-     "mark": "○",
-     "number": 12
+     "mark": "☆",
+     "number": 8
+    },
+    {
+     "mark": "注",
+     "number": 3
     }
    ]
   },
   "nar-2026-12-24-大井-10": {
    "marks": [
     {
-     "mark": "注",
-     "number": 1
+     "mark": "◎",
+     "number": 8
     },
     {
      "mark": "○",
@@ -1077,20 +1077,20 @@
      "number": 3
     },
     {
-     "mark": "☆",
-     "number": 5
-    },
-    {
      "mark": "△",
      "number": 7
     },
     {
-     "mark": "◎",
-     "number": 8
-    },
-    {
      "mark": "△",
      "number": 9
+    },
+    {
+     "mark": "☆",
+     "number": 5
+    },
+    {
+     "mark": "注",
+     "number": 1
     }
    ]
   },
@@ -1101,16 +1101,12 @@
      "number": 2
     },
     {
-     "mark": "☆",
-     "number": 5
-    },
-    {
-     "mark": "注",
-     "number": 6
-    },
-    {
      "mark": "○",
      "number": 7
+    },
+    {
+     "mark": "▲",
+     "number": 10
     },
     {
      "mark": "△",
@@ -1121,36 +1117,32 @@
      "number": 9
     },
     {
-     "mark": "▲",
-     "number": 10
-    },
-    {
      "mark": "△",
      "number": 11
+    },
+    {
+     "mark": "☆",
+     "number": 5
+    },
+    {
+     "mark": "注",
+     "number": 6
     }
    ]
   },
   "nar-2026-12-24-浦和-01": {
    "marks": [
     {
-     "mark": "☆",
-     "number": 1
-    },
-    {
-     "mark": "▲",
-     "number": 3
-    },
-    {
-     "mark": "注",
-     "number": 6
+     "mark": "◎",
+     "number": 8
     },
     {
      "mark": "○",
      "number": 7
     },
     {
-     "mark": "◎",
-     "number": 8
+     "mark": "▲",
+     "number": 3
     },
     {
      "mark": "△",
@@ -1159,18 +1151,38 @@
     {
      "mark": "△",
      "number": 11
+    },
+    {
+     "mark": "☆",
+     "number": 1
+    },
+    {
+     "mark": "注",
+     "number": 6
     }
    ]
   },
   "nar-2026-12-24-浦和-02": {
    "marks": [
     {
-     "mark": "△",
-     "number": 1
+     "mark": "◎",
+     "number": 8
     },
     {
      "mark": "○",
      "number": 2
+    },
+    {
+     "mark": "▲",
+     "number": 10
+    },
+    {
+     "mark": "△",
+     "number": 1
+    },
+    {
+     "mark": "△",
+     "number": 9
     },
     {
      "mark": "☆",
@@ -1179,50 +1191,38 @@
     {
      "mark": "注",
      "number": 6
-    },
-    {
-     "mark": "◎",
-     "number": 8
-    },
-    {
-     "mark": "△",
-     "number": 9
-    },
-    {
-     "mark": "▲",
-     "number": 10
     }
    ]
   },
   "nar-2026-12-24-浦和-03": {
    "marks": [
     {
-     "mark": "注",
-     "number": 1
-    },
-    {
      "mark": "◎",
      "number": 2
-    },
-    {
-     "mark": "△",
-     "number": 3
     },
     {
      "mark": "○",
      "number": 7
     },
     {
-     "mark": "△",
-     "number": 8
-    },
-    {
      "mark": "▲",
      "number": 9
     },
     {
+     "mark": "△",
+     "number": 3
+    },
+    {
+     "mark": "△",
+     "number": 8
+    },
+    {
      "mark": "☆",
      "number": 11
+    },
+    {
+     "mark": "注",
+     "number": 1
     }
    ]
   },
@@ -1233,20 +1233,8 @@
      "number": 1
     },
     {
-     "mark": "☆",
-     "number": 2
-    },
-    {
-     "mark": "注",
-     "number": 6
-    },
-    {
      "mark": "○",
      "number": 7
-    },
-    {
-     "mark": "△",
-     "number": 8
     },
     {
      "mark": "▲",
@@ -1254,27 +1242,39 @@
     },
     {
      "mark": "△",
+     "number": 8
+    },
+    {
+     "mark": "△",
      "number": 11
+    },
+    {
+     "mark": "☆",
+     "number": 2
+    },
+    {
+     "mark": "注",
+     "number": 6
     }
    ]
   },
   "nar-2026-12-24-浦和-05": {
    "marks": [
     {
-     "mark": "○",
-     "number": 2
+     "mark": "◎",
+     "number": 11
     },
     {
-     "mark": "△",
-     "number": 3
+     "mark": "○",
+     "number": 2
     },
     {
      "mark": "▲",
      "number": 4
     },
     {
-     "mark": "注",
-     "number": 6
+     "mark": "△",
+     "number": 3
     },
     {
      "mark": "△",
@@ -1285,68 +1285,68 @@
      "number": 10
     },
     {
-     "mark": "◎",
-     "number": 11
+     "mark": "注",
+     "number": 6
     }
    ]
   },
   "nar-2026-12-24-浦和-06": {
    "marks": [
     {
+     "mark": "◎",
+     "number": 10
+    },
+    {
      "mark": "○",
      "number": 1
     },
     {
-     "mark": "△",
-     "number": 3
-    },
-    {
-     "mark": "注",
-     "number": 6
-    },
-    {
      "mark": "▲",
      "number": 8
+    },
+    {
+     "mark": "△",
+     "number": 3
     },
     {
      "mark": "△",
      "number": 9
     },
     {
-     "mark": "◎",
-     "number": 10
-    },
-    {
      "mark": "☆",
      "number": 11
+    },
+    {
+     "mark": "注",
+     "number": 6
     }
    ]
   },
   "nar-2026-12-24-浦和-07": {
    "marks": [
     {
+     "mark": "◎",
+     "number": 4
+    },
+    {
      "mark": "○",
      "number": 1
     },
     {
-     "mark": "☆",
-     "number": 2
+     "mark": "▲",
+     "number": 8
     },
     {
      "mark": "△",
      "number": 3
     },
     {
-     "mark": "◎",
-     "number": 4
-    },
-    {
      "mark": "△",
      "number": 6
     },
     {
-     "mark": "▲",
-     "number": 8
+     "mark": "☆",
+     "number": 2
     },
     {
      "mark": "注",
@@ -1357,60 +1357,60 @@
   "nar-2026-12-24-浦和-08": {
    "marks": [
     {
-     "mark": "☆",
-     "number": 1
+     "mark": "◎",
+     "number": 12
     },
     {
      "mark": "○",
      "number": 2
     },
     {
-     "mark": "△",
-     "number": 4
+     "mark": "▲",
+     "number": 10
     },
     {
-     "mark": "注",
-     "number": 5
+     "mark": "△",
+     "number": 4
     },
     {
      "mark": "△",
      "number": 8
     },
     {
-     "mark": "▲",
-     "number": 10
+     "mark": "☆",
+     "number": 1
     },
     {
-     "mark": "◎",
-     "number": 12
+     "mark": "注",
+     "number": 5
     }
    ]
   },
   "nar-2026-12-24-浦和-09": {
    "marks": [
     {
-     "mark": "△",
-     "number": 1
-    },
-    {
-     "mark": "☆",
-     "number": 2
+     "mark": "◎",
+     "number": 10
     },
     {
      "mark": "○",
      "number": 4
     },
     {
+     "mark": "▲",
+     "number": 11
+    },
+    {
+     "mark": "△",
+     "number": 1
+    },
+    {
      "mark": "△",
      "number": 7
     },
     {
-     "mark": "◎",
-     "number": 10
-    },
-    {
-     "mark": "▲",
-     "number": 11
+     "mark": "☆",
+     "number": 2
     },
     {
      "mark": "注",
@@ -1421,16 +1421,16 @@
   "nar-2026-12-24-浦和-10": {
    "marks": [
     {
-     "mark": "注",
-     "number": 1
-    },
-    {
-     "mark": "☆",
-     "number": 2
-    },
-    {
      "mark": "◎",
      "number": 4
+    },
+    {
+     "mark": "○",
+     "number": 10
+    },
+    {
+     "mark": "▲",
+     "number": 8
     },
     {
      "mark": "△",
@@ -1441,12 +1441,12 @@
      "number": 7
     },
     {
-     "mark": "▲",
-     "number": 8
+     "mark": "☆",
+     "number": 2
     },
     {
-     "mark": "○",
-     "number": 10
+     "mark": "注",
+     "number": 1
     }
    ]
   },
@@ -1457,20 +1457,12 @@
      "number": 1
     },
     {
-     "mark": "注",
-     "number": 6
-    },
-    {
-     "mark": "▲",
-     "number": 7
-    },
-    {
      "mark": "○",
      "number": 8
     },
     {
-     "mark": "☆",
-     "number": 11
+     "mark": "▲",
+     "number": 7
     },
     {
      "mark": "△",
@@ -1479,41 +1471,49 @@
     {
      "mark": "△",
      "number": 13
+    },
+    {
+     "mark": "☆",
+     "number": 11
+    },
+    {
+     "mark": "注",
+     "number": 6
     }
    ]
   },
   "nar-2026-12-24-浦和-12": {
    "marks": [
     {
-     "mark": "△",
-     "number": 1
+     "mark": "◎",
+     "number": 12
     },
     {
      "mark": "○",
      "number": 2
     },
     {
-     "mark": "△",
-     "number": 4
+     "mark": "▲",
+     "number": 10
     },
     {
-     "mark": "注",
-     "number": 8
+     "mark": "△",
+     "number": 1
+    },
+    {
+     "mark": "△",
+     "number": 4
     },
     {
      "mark": "☆",
      "number": 9
     },
     {
-     "mark": "▲",
-     "number": 10
-    },
-    {
-     "mark": "◎",
-     "number": 12
+     "mark": "注",
+     "number": 8
     }
    ]
   }
  },
- "version": 1
+ "version": "claude-marks-v1"
 }
