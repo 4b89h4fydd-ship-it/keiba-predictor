@@ -3,8 +3,28 @@
  "race_id": "nar-2026-12-24-名古屋-06",
  "odds": [
   {
+   "horse_no": 2,
+   "win_odds": 5.6,
+   "place_odds_min": 1,
+   "place_odds_max": 1.8,
+   "popularity": 3,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  },
+  {
+   "horse_no": 3,
+   "win_odds": 2.8,
+   "place_odds_min": null,
+   "place_odds_max": null,
+   "popularity": 2,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  },
+  {
    "horse_no": 6,
-   "win_odds": 1,
+   "win_odds": 1.8,
    "place_odds_min": null,
    "place_odds_max": null,
    "popularity": 1,
@@ -13,27 +33,17 @@
    "oddsSource": "NAR公式"
   },
   {
+   "horse_no": 9,
+   "win_odds": 5.6,
+   "place_odds_min": null,
+   "place_odds_max": null,
+   "popularity": 3,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "NAR公式"
+  },
+  {
    "horse_no": 1,
-   "win_odds": null,
-   "place_odds_min": null,
-   "place_odds_max": null,
-   "popularity": null,
-   "scratched": false,
-   "horse_status": "",
-   "oddsSource": "NAR公式"
-  },
-  {
-   "horse_no": 2,
-   "win_odds": null,
-   "place_odds_min": null,
-   "place_odds_max": null,
-   "popularity": null,
-   "scratched": false,
-   "horse_status": "",
-   "oddsSource": "NAR公式"
-  },
-  {
-   "horse_no": 3,
    "win_odds": null,
    "place_odds_min": null,
    "place_odds_max": null,
@@ -81,21 +91,11 @@
    "scratched": false,
    "horse_status": "",
    "oddsSource": "NAR公式"
-  },
-  {
-   "horse_no": 9,
-   "win_odds": null,
-   "place_odds_min": null,
-   "place_odds_max": null,
-   "popularity": null,
-   "scratched": false,
-   "horse_status": "",
-   "oddsSource": "NAR公式"
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-24T01:08:57.278Z",
- "sourcePublishedAt": "2026-12-24T10:08:00+09:00",
+ "oddsUpdatedAt": "2026-12-24T01:24:17.341Z",
+ "sourcePublishedAt": "2026-12-24T10:24:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=24&k_raceDate=2026%2F12%2F24&k_raceNo=6"
 }
