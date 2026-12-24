@@ -5550,7 +5550,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 5
@@ -5896,7 +5896,7 @@
     "note": "2・2・3着と安定する7を軸に相手へ流す"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:11:23+09:00"
   },
   "nar-2026-12-24-園田-07": {
    "version": "original-v2",
@@ -5918,7 +5918,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 5
@@ -6106,7 +6106,7 @@
     "note": "3連勝中の5とB2で2着の3が他より抜けており馬連で絞る"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:11:23+09:00"
   },
   "nar-2026-12-24-園田-08": {
    "version": "original-v2",
@@ -6130,7 +6130,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 5
@@ -6476,7 +6476,7 @@
     "note": "820で1・3・4・5着と安定し差も小さい12を軸に流す"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:11:23+09:00"
   },
   "nar-2026-12-24-園田-09": {
    "version": "original-v2",
@@ -6500,7 +6500,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 5
@@ -6692,7 +6692,7 @@
     "note": "近走1・3・2着の6と2・1・4着の4が抜けており馬連で絞る"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:11:23+09:00"
   },
   "nar-2026-12-24-園田-10": {
    "version": "original-v2",
@@ -6716,7 +6716,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 5
@@ -7026,7 +7026,7 @@
     "note": "C1で逃げて2着差0.3の4を軸に相手へ流す"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:11:23+09:00"
   },
   "nar-2026-12-24-園田-11": {
    "version": "original-v2",
@@ -7048,7 +7048,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 5
@@ -7300,7 +7300,7 @@
     "note": "JpnIで好走した7と6の2頭が抜けており馬連で絞る"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:11:23+09:00"
   },
   "nar-2026-12-24-園田-12": {
    "version": "original-v2",
@@ -7322,7 +7322,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 5
@@ -7664,7 +7664,7 @@
     "note": "近走2・1・2・2着と安定する1を軸に相手へ流す"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:11:23+09:00"
   },
   "nar-2026-12-24-大井-01": {
    "version": "original-v2",
@@ -11896,9 +11896,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -12257,7 +12257,7 @@
     "note": "近5走すべて連対圏の軸が堅く、相手混戦のため流し"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:01:40+09:00"
   },
   "nar-2026-12-24-浦和-05": {
    "version": "original-v2",
@@ -12281,9 +12281,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -12663,7 +12663,7 @@
     "note": "浦和1400で0.1秒差2着の軸から、1500実績組へ流し"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:01:40+09:00"
   },
   "nar-2026-12-24-浦和-06": {
    "version": "original-v2",
@@ -12687,9 +12687,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -13028,7 +13028,7 @@
     "note": "格上げでも近走の着差が抜ける軸から流し"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:01:40+09:00"
   },
   "nar-2026-12-24-浦和-07": {
    "version": "original-v2",
@@ -13052,9 +13052,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -13405,7 +13405,7 @@
     "note": "船橋1600で0.0秒差2着の軸から、浦和1500実績組へ流し"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:01:40+09:00"
   },
   "nar-2026-12-24-浦和-08": {
    "version": "original-v2",
@@ -13430,9 +13430,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -13795,7 +13795,7 @@
     "note": "浦和1400・1500で安定する軸から流し、相手は混戦"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:01:40+09:00"
   },
   "nar-2026-12-24-浦和-09": {
    "version": "original-v2",
@@ -13820,9 +13820,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -14229,7 +14229,7 @@
     "note": "浦和1400勝ちの上がり36.3が際立つ軸から流し"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:01:40+09:00"
   },
   "nar-2026-12-24-浦和-10": {
    "version": "original-v2",
@@ -14255,9 +14255,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -14503,7 +14503,7 @@
     "note": "浦和800連勝の4と同コース3着の10が抜けており馬連"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:01:40+09:00"
   },
   "nar-2026-12-24-浦和-11": {
    "version": "original-v2",
@@ -14528,9 +14528,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -14917,7 +14917,7 @@
     "note": "浦和A2下で逃げて勝ち切る軸が堅く、相手混戦のため流し"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:01:40+09:00"
   },
   "nar-2026-12-24-浦和-12": {
    "version": "original-v2",
@@ -14939,9 +14939,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 2
    },
    "horses": [
     {
@@ -15300,7 +15300,7 @@
     "note": "浦和2000で2着2回の軸から、同距離実績組へ流し"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T13:23:39+09:00"
+   "biasRefreshedAt": "2026-12-24T13:01:40+09:00"
   },
   "nar-2026-12-24-大井-02": {
    "version": "original-v2",
