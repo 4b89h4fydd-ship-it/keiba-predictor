@@ -99,38 +99,10 @@
    "inScope": false
   },
   "nar-2026-12-24-園田-05": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "堅い",
-    "reason": "新形式の◎6番ジュエルサンライズは3着内率90%のS評価で、2番手に43%の差をつけた抜けた形。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "combos": [
-       [
-        6
-       ]
-      ]
-     },
-     {
-      "kind": "複勝",
-      "combos": [
-       [
-        6
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 6,
-    "horseName": "ジュエルサンライズ",
-    "morningOdds": null,
-    "reasons": []
-   }
+   "inScope": false
   },
   "nar-2026-12-24-園田-06": {
    "categories": [],
@@ -195,38 +167,10 @@
    "inScope": false
   },
   "nar-2026-12-24-大井-04": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "堅い",
-    "reason": "新形式の◎6番イノセントブルーは3着内率99%のS評価で、2番手に48%の差をつけた抜けた形。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "combos": [
-       [
-        6
-       ]
-      ]
-     },
-     {
-      "kind": "複勝",
-      "combos": [
-       [
-        6
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 6,
-    "horseName": "イノセントブルー",
-    "morningOdds": null,
-    "reasons": []
-   }
+   "inScope": false
   },
   "nar-2026-12-24-大井-05": {
    "categories": [],
@@ -241,38 +185,10 @@
    "inScope": false
   },
   "nar-2026-12-24-大井-07": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "堅い",
-    "reason": "新形式の◎2番ポリアンセモスは3着内率85%のS評価で、2番手に52%の差をつけた抜けた形。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "combos": [
-       [
-        2
-       ]
-      ]
-     },
-     {
-      "kind": "複勝",
-      "combos": [
-       [
-        2
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 2,
-    "horseName": "ポリアンセモス",
-    "morningOdds": null,
-    "reasons": []
-   }
+   "inScope": false
   },
   "nar-2026-12-24-大井-08": {
    "categories": [],
@@ -290,11 +206,35 @@
   },
   "nar-2026-12-24-大井-10": {
    "categories": [
-    "triple"
+    "triple",
+    "seisen"
    ],
    "grade": null,
    "circuit": "nar",
-   "inScope": true
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・このコースでの時計が上位・斤量が有利。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        3
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 3,
+    "horseName": "マルカンラニ",
+    "morningOdds": 2.1,
+    "reasons": [
+     "近走のスピードが上位",
+     "このコースでの時計が上位",
+     "斤量が有利"
+    ]
+   }
   },
   "nar-2026-12-24-大井-11": {
    "categories": [
