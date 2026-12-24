@@ -1,11 +1,11 @@
 {
  "date": "2026-12-24",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-24T11:40:08+09:00",
+ "generatedAt": "2026-12-24T16:26:00+09:00",
  "trainedRaces": 23625,
  "marketCoef": 1.0501,
  "threshold": 0.2209,
- "racesChecked": 45,
+ "racesChecked": 44,
  "minOdds": 1.0,
  "record": {
   "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
@@ -16,19 +16,19 @@
  },
  "picks": [
   {
-   "raceId": "nar-2026-12-24-園田-06",
+   "raceId": "nar-2026-12-24-園田-03",
    "track": "園田",
-   "raceNumber": 6,
-   "startTime": "13:30",
-   "course": "ダート1230m",
-   "horseNumber": 5,
-   "name": "トレーサー",
+   "raceNumber": 3,
+   "startTime": "11:45",
+   "course": "ダート1400m",
+   "horseNumber": 7,
+   "name": "アドフランマム",
    "morningOdds": 2.8,
-   "score": 0.2547,
+   "score": 0.3663,
    "reasons": [
-    "前に行ける（先行力がある）",
-    "近走のスピードが上位",
-    "前走の着順が良い"
+    "この距離での時計が上位",
+    "近走の最高スピードが上位",
+    "近走のスピードが上位"
    ]
   },
   {
@@ -39,7 +39,7 @@
    "course": "ダート2600m",
    "horseNumber": 3,
    "name": "マルカンラニ",
-   "morningOdds": 2.1,
+   "morningOdds": 2.4,
    "score": 0.3437,
    "reasons": [
     "近走のスピードが上位",

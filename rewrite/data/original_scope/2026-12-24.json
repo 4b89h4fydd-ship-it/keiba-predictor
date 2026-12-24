@@ -87,10 +87,35 @@
    "inScope": false
   },
   "nar-2026-12-24-園田-03": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：この距離での時計が上位・近走の最高スピードが上位・近走のスピードが上位。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        7
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 7,
+    "horseName": "アドフランマム",
+    "morningOdds": 2.8,
+    "reasons": [
+     "この距離での時計が上位",
+     "近走の最高スピードが上位",
+     "近走のスピードが上位"
+    ]
+   }
   },
   "nar-2026-12-24-園田-04": {
    "categories": [],
@@ -105,35 +130,10 @@
    "inScope": false
   },
   "nar-2026-12-24-園田-06": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・近走のスピードが上位・前走の着順が良い。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        5
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 5,
-    "horseName": "トレーサー",
-    "morningOdds": 2.8,
-    "reasons": [
-     "前に行ける（先行力がある）",
-     "近走のスピードが上位",
-     "前走の着順が良い"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-24-園田-07": {
    "categories": [],
@@ -253,7 +253,7 @@
     ],
     "horseNumber": 3,
     "horseName": "マルカンラニ",
-    "morningOdds": 2.1,
+    "morningOdds": 2.4,
     "reasons": [
      "近走のスピードが上位",
      "このコースでの時計が上位",
