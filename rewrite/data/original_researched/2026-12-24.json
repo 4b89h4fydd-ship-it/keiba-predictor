@@ -14938,10 +14938,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 10
+    "todayRaces": 11
    },
    "horses": [
     {
@@ -15300,7 +15300,7 @@
     "note": "浦和2000で2着2回の軸から、同距離実績組へ流し"
    },
    "researchedAt": "2026-12-24T08:46:38+09:00",
-   "biasRefreshedAt": "2026-12-24T17:24:59+09:00"
+   "biasRefreshedAt": "2026-12-24T17:46:47+09:00"
   },
   "nar-2026-12-24-大井-02": {
    "version": "original-v2",
