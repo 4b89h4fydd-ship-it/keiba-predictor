@@ -1,12 +1,12 @@
 {
  "date": "2026-12-24",
- "updatedAt": "2026-12-24T12:43:41+09:00",
+ "updatedAt": "2026-12-24T12:47:34+09:00",
  "races": {
   "nar-2026-12-24-名古屋-03": [
    {
     "number": 4,
     "name": "ディープシャロー",
-    "winOdds": 7.9,
+    "winOdds": 7.8,
     "role": "win"
    }
   ],
@@ -14,7 +14,7 @@
    {
     "number": 4,
     "name": "ヴィスメンティス",
-    "winOdds": 17.2,
+    "winOdds": 21.1,
     "role": "win"
    }
   ],
@@ -22,7 +22,7 @@
    {
     "number": 2,
     "name": "グランスプリント",
-    "winOdds": 13.2,
+    "winOdds": 12.7,
     "role": "win"
    }
   ],
@@ -66,6 +66,108 @@
     "role": "win"
    }
   ],
+  "nar-2026-12-24-園田-09": [
+   {
+    "number": 3,
+    "name": "エコロヴァイス",
+    "winOdds": 14.7,
+    "role": "winPlace"
+   },
+   {
+    "number": 4,
+    "name": "トッレブランカ",
+    "winOdds": 13.2,
+    "role": "winPlace"
+   },
+   {
+    "number": 5,
+    "name": "ラブミーメアリー",
+    "winOdds": 15.4,
+    "role": "winPlace"
+   },
+   {
+    "number": 6,
+    "name": "ミルトライディーン",
+    "winOdds": 1,
+    "role": "winPlace"
+   },
+   {
+    "number": 7,
+    "name": "ショウナンアトレ",
+    "winOdds": 23.9,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-24-園田-12": [
+   {
+    "number": 3,
+    "name": "イエローキャブ",
+    "winOdds": 13.4,
+    "role": "winPlace"
+   },
+   {
+    "number": 7,
+    "name": "スカイライズ",
+    "winOdds": 73.2,
+    "role": "winPlace"
+   }
+  ],
+  "nar-2026-12-24-大井-01": [
+   {
+    "number": 3,
+    "name": "ヘニーアイリス",
+    "winOdds": 2.4,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-24-大井-04": [
+   {
+    "number": 2,
+    "name": "コーゲンタフボーイ",
+    "winOdds": 4.6,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-24-大井-09": [
+   {
+    "number": 10,
+    "name": "グラマラス",
+    "winOdds": 6.8,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-24-浦和-02": [
+   {
+    "number": 8,
+    "name": "ダイエービルベリー",
+    "winOdds": 4.1,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-24-浦和-06": [
+   {
+    "number": 7,
+    "name": "ハブル",
+    "winOdds": 8.9,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-24-浦和-07": [
+   {
+    "number": 6,
+    "name": "カズチャンペ",
+    "winOdds": 1.5,
+    "role": "win"
+   }
+  ],
+  "nar-2026-12-24-浦和-09": [
+   {
+    "number": 13,
+    "name": "グランカッサ",
+    "winOdds": 9,
+    "role": "win"
+   }
+  ],
   "nar-2026-12-24-園田-04": [
    {
     "number": 6,
@@ -90,13 +192,13 @@
    {
     "number": 3,
     "name": "レスプレンドール",
-    "winOdds": 68.4,
+    "winOdds": 62,
     "role": "winPlace"
    },
    {
     "number": 8,
     "name": "グレールール",
-    "winOdds": 27.5,
+    "winOdds": 29.3,
     "role": "winPlace"
    }
   ],
@@ -104,7 +206,7 @@
    {
     "number": 12,
     "name": "スティールライズ",
-    "winOdds": 9.6,
+    "winOdds": 5.7,
     "role": "winPlace"
    }
   ],
@@ -112,13 +214,13 @@
    {
     "number": 1,
     "name": "イスラアズール",
-    "winOdds": 17.8,
+    "winOdds": 15.6,
     "role": "winPlace"
    },
    {
     "number": 7,
     "name": "ソシジ",
-    "winOdds": 12.3,
+    "winOdds": 12.8,
     "role": "winPlace"
    }
   ],
@@ -126,128 +228,26 @@
    {
     "number": 2,
     "name": "リザレクティア",
-    "winOdds": 8,
+    "winOdds": 8.6,
     "role": "winPlace"
    },
    {
     "number": 5,
     "name": "ペンペングサ",
-    "winOdds": 13.5,
+    "winOdds": 13.3,
     "role": "winPlace"
    },
    {
     "number": 7,
     "name": "ヘヴンズドライブ",
-    "winOdds": 20.1,
+    "winOdds": 20.2,
     "role": "winPlace"
    },
    {
     "number": 12,
     "name": "アセンディア",
-    "winOdds": 11.5,
+    "winOdds": 11.9,
     "role": "winPlace"
-   }
-  ],
-  "nar-2026-12-24-園田-09": [
-   {
-    "number": 3,
-    "name": "エコロヴァイス",
-    "winOdds": 15.5,
-    "role": "winPlace"
-   },
-   {
-    "number": 4,
-    "name": "トッレブランカ",
-    "winOdds": 15,
-    "role": "winPlace"
-   },
-   {
-    "number": 5,
-    "name": "ラブミーメアリー",
-    "winOdds": 15,
-    "role": "winPlace"
-   },
-   {
-    "number": 6,
-    "name": "ミルトライディーン",
-    "winOdds": 1,
-    "role": "winPlace"
-   },
-   {
-    "number": 7,
-    "name": "ショウナンアトレ",
-    "winOdds": 25.5,
-    "role": "winPlace"
-   }
-  ],
-  "nar-2026-12-24-園田-12": [
-   {
-    "number": 3,
-    "name": "イエローキャブ",
-    "winOdds": 12,
-    "role": "winPlace"
-   },
-   {
-    "number": 7,
-    "name": "スカイライズ",
-    "winOdds": 65.1,
-    "role": "winPlace"
-   }
-  ],
-  "nar-2026-12-24-大井-01": [
-   {
-    "number": 3,
-    "name": "ヘニーアイリス",
-    "winOdds": 2.5,
-    "role": "win"
-   }
-  ],
-  "nar-2026-12-24-大井-04": [
-   {
-    "number": 2,
-    "name": "コーゲンタフボーイ",
-    "winOdds": 4.6,
-    "role": "win"
-   }
-  ],
-  "nar-2026-12-24-大井-09": [
-   {
-    "number": 10,
-    "name": "グラマラス",
-    "winOdds": 6.8,
-    "role": "win"
-   }
-  ],
-  "nar-2026-12-24-浦和-02": [
-   {
-    "number": 8,
-    "name": "ダイエービルベリー",
-    "winOdds": 3.8,
-    "role": "win"
-   }
-  ],
-  "nar-2026-12-24-浦和-06": [
-   {
-    "number": 7,
-    "name": "ハブル",
-    "winOdds": 8.3,
-    "role": "win"
-   }
-  ],
-  "nar-2026-12-24-浦和-07": [
-   {
-    "number": 6,
-    "name": "カズチャンペ",
-    "winOdds": 1.4,
-    "role": "win"
-   }
-  ],
-  "nar-2026-12-24-浦和-09": [
-   {
-    "number": 13,
-    "name": "グランカッサ",
-    "winOdds": 9,
-    "role": "win"
    }
   ]
  }
