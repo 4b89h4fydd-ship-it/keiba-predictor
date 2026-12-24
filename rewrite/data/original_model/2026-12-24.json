@@ -14,9 +14,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "稍重",
+    "weather": "晴",
+    "adjustedHorses": 10
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-23",
@@ -575,7 +575,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-名古屋-02": {
    "version": "original-v2",
@@ -588,9 +588,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "稍重",
+    "weather": "晴",
+    "adjustedHorses": 11
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-23",
@@ -786,7 +786,7 @@
      "probability": 0.2313,
      "top3Probability": 0.5719,
      "grade": "A",
-     "mark": "○",
+     "mark": "◎",
      "reasons": [
       {
        "step": "ability",
@@ -858,7 +858,7 @@
      "probability": 0.254,
      "top3Probability": 0.5992,
      "grade": "A",
-     "mark": "◎",
+     "mark": "○",
      "reasons": [
       {
        "step": "ability",
@@ -1119,7 +1119,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-名古屋-03": {
    "version": "original-v2",
@@ -1132,9 +1132,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "稍重",
+    "weather": "晴",
+    "adjustedHorses": 10
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-23",
@@ -1709,7 +1709,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-名古屋-04": {
    "version": "original-v2",
@@ -1722,9 +1722,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "稍重",
+    "weather": "晴",
+    "adjustedHorses": 8
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-23",
@@ -2178,7 +2178,7 @@
      "probability": 0.0463,
      "top3Probability": 0.2083,
      "grade": "C",
-     "mark": "△",
+     "mark": "☆",
      "reasons": [
       {
        "step": "ability",
@@ -2214,7 +2214,7 @@
      "probability": 0.0452,
      "top3Probability": 0.2046,
      "grade": "C",
-     "mark": "☆",
+     "mark": "△",
      "reasons": [
       {
        "step": "ability",
@@ -2340,7 +2340,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-名古屋-05": {
    "version": "original-v2",
@@ -2353,9 +2353,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "稍重",
+    "weather": "晴",
+    "adjustedHorses": 12
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-23",
@@ -2504,7 +2504,7 @@
      "probability": 0.0302,
      "top3Probability": 0.1541,
      "grade": "C",
-     "mark": "",
+     "mark": "☆",
      "reasons": [
       {
        "step": "ability",
@@ -2794,7 +2794,7 @@
      "probability": 0.033,
      "top3Probability": 0.1654,
      "grade": "C",
-     "mark": "☆",
+     "mark": "",
      "reasons": [
       {
        "step": "ability",
@@ -2961,7 +2961,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-名古屋-06": {
    "version": "original-v2",
@@ -2974,9 +2974,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "稍重",
+    "weather": "晴",
+    "adjustedHorses": 7
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-23",
@@ -3273,7 +3273,7 @@
      "probability": 0.0502,
      "top3Probability": 0.256,
      "grade": "C",
-     "mark": "☆",
+     "mark": "△",
      "reasons": [
       {
        "step": "ability",
@@ -3304,7 +3304,7 @@
      "probability": 0.0552,
      "top3Probability": 0.2752,
      "grade": "C",
-     "mark": "△",
+     "mark": "☆",
      "reasons": [
       {
        "step": "ability",
@@ -3486,7 +3486,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-名古屋-07": {
    "version": "original-v2",
@@ -3499,9 +3499,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "稍重",
+    "weather": "晴",
+    "adjustedHorses": 8
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-23",
@@ -3787,7 +3787,7 @@
      "probability": 0.3731,
      "top3Probability": 0.8108,
      "grade": "S",
-     "mark": "◎",
+     "mark": "○",
      "reasons": [
       {
        "step": "ability",
@@ -3854,7 +3854,7 @@
      "probability": 0.3241,
      "top3Probability": 0.7635,
      "grade": "S",
-     "mark": "○",
+     "mark": "◎",
      "reasons": [
       {
        "step": "ability",
@@ -4026,7 +4026,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-名古屋-08": {
    "version": "original-v2",
@@ -4039,9 +4039,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "稍重",
+    "weather": "晴",
+    "adjustedHorses": 10
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-23",
@@ -4610,7 +4610,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-名古屋-09": {
    "version": "original-v2",
@@ -4623,9 +4623,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "稍重",
+    "weather": "晴",
+    "adjustedHorses": 10
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-23",
@@ -5109,7 +5109,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-名古屋-10": {
    "version": "original-v2",
@@ -5122,9 +5122,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "稍重",
+    "weather": "晴",
+    "adjustedHorses": 12
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-23",
@@ -5530,7 +5530,7 @@
      "probability": 0.1489,
      "top3Probability": 0.4023,
      "grade": "B",
-     "mark": "○",
+     "mark": "◎",
      "reasons": [
       {
        "step": "ability",
@@ -5633,7 +5633,7 @@
      "probability": 0.2246,
      "top3Probability": 0.5051,
      "grade": "A",
-     "mark": "◎",
+     "mark": "○",
      "reasons": [
       {
        "step": "ability",
@@ -5733,7 +5733,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-名古屋-11": {
    "version": "original-v2",
@@ -5746,9 +5746,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "稍重",
+    "weather": "晴",
+    "adjustedHorses": 9
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-23",
@@ -5883,7 +5883,7 @@
      "probability": 0.1397,
      "top3Probability": 0.4198,
      "grade": "B",
-     "mark": "▲",
+     "mark": "○",
      "reasons": [
       {
        "step": "ability",
@@ -6152,7 +6152,7 @@
      "probability": 0.1473,
      "top3Probability": 0.4333,
      "grade": "B",
-     "mark": "○",
+     "mark": "▲",
      "reasons": [
       {
        "step": "ability",
@@ -6252,7 +6252,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-名古屋-12": {
    "version": "original-v2",
@@ -6265,9 +6265,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 1
+    "condition": "稍重",
+    "weather": "晴",
+    "adjustedHorses": 10
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-23",
@@ -6799,7 +6799,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-園田-01": {
    "version": "original-v2",
@@ -6836,7 +6836,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 3
@@ -7388,7 +7388,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-園田-02": {
    "version": "original-v2",
@@ -7423,8 +7423,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 3
    },
    "tenkai": {
@@ -7737,7 +7737,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-園田-03": {
    "version": "original-v2",
@@ -7773,7 +7773,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 3
@@ -8204,7 +8204,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-園田-04": {
    "version": "original-v2",
@@ -8241,7 +8241,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 3
@@ -8823,7 +8823,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-園田-05": {
    "version": "original-v2",
@@ -8858,7 +8858,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 4
@@ -9325,7 +9325,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-園田-06": {
    "version": "original-v2",
@@ -9361,7 +9361,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 4
@@ -9938,7 +9938,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-園田-07": {
    "version": "original-v2",
@@ -9974,7 +9974,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 4
@@ -10383,7 +10383,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-園田-08": {
    "version": "original-v2",
@@ -10424,7 +10424,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 4
@@ -11062,7 +11062,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-園田-09": {
    "version": "original-v2",
@@ -11101,7 +11101,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 4
@@ -11603,7 +11603,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-園田-10": {
    "version": "original-v2",
@@ -11640,7 +11640,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 4
@@ -12161,7 +12161,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-園田-11": {
    "version": "original-v2",
@@ -12197,7 +12197,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 4
@@ -12762,7 +12762,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-園田-12": {
    "version": "original-v2",
@@ -12796,7 +12796,7 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
     "todayRaces": 4
@@ -13378,7 +13378,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-大井-01": {
    "version": "original-v2",
@@ -14098,7 +14098,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-大井-04": {
    "version": "original-v2",
@@ -14474,7 +14474,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-大井-05": {
    "version": "original-v2",
@@ -14884,7 +14884,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-大井-06": {
    "version": "original-v2",
@@ -15482,7 +15482,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-大井-07": {
    "version": "original-v2",
@@ -16150,7 +16150,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-大井-08": {
    "version": "original-v2",
@@ -16816,7 +16816,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-大井-09": {
    "version": "original-v2",
@@ -17367,7 +17367,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-大井-10": {
    "version": "original-v2",
@@ -17896,7 +17896,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-大井-11": {
    "version": "original-v2",
@@ -18630,7 +18630,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-浦和-01": {
    "version": "original-v2",
@@ -19238,7 +19238,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-浦和-02": {
    "version": "original-v2",
@@ -19888,7 +19888,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-浦和-03": {
    "version": "original-v2",
@@ -19925,8 +19925,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 2
    },
    "tenkai": {
@@ -20543,7 +20543,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-浦和-04": {
    "version": "original-v2",
@@ -20581,8 +20581,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 2
    },
    "tenkai": {
@@ -20721,7 +20721,7 @@
      "probability": 0.3973,
      "top3Probability": 0.7314,
      "grade": "S",
-     "mark": "◎",
+     "mark": "注",
      "reasons": [
       {
        "step": "ability",
@@ -20753,7 +20753,8 @@
        "points": -0.25,
        "label": "先行馬が多く競り合い必至で展開は不利"
       }
-     ]
+     ],
+     "signalRole": "winPlace"
     },
     {
      "horseNumber": 2,
@@ -20767,7 +20768,7 @@
      "probability": 0.0958,
      "top3Probability": 0.3395,
      "grade": "B",
-     "mark": "△",
+     "mark": "▲",
      "reasons": [
       {
        "step": "ability",
@@ -20870,7 +20871,7 @@
      "probability": 0.0469,
      "top3Probability": 0.2025,
      "grade": "C",
-     "mark": "",
+     "mark": "☆",
      "reasons": [
       {
        "step": "ability",
@@ -20906,7 +20907,7 @@
      "probability": 0.0477,
      "top3Probability": 0.2051,
      "grade": "C",
-     "mark": "☆",
+     "mark": "△",
      "reasons": [
       {
        "step": "ability",
@@ -20988,7 +20989,7 @@
      "probability": 0.1412,
      "top3Probability": 0.4348,
      "grade": "B",
-     "mark": "○",
+     "mark": "◎",
      "reasons": [
       {
        "step": "ability",
@@ -21024,7 +21025,7 @@
      "probability": 0.1339,
      "top3Probability": 0.4209,
      "grade": "B",
-     "mark": "▲",
+     "mark": "○",
      "reasons": [
       {
        "step": "ability",
@@ -21207,7 +21208,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-浦和-05": {
    "version": "original-v2",
@@ -21244,8 +21245,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 2
    },
    "tenkai": {
@@ -21432,7 +21433,7 @@
      "probability": 0.0877,
      "top3Probability": 0.3106,
      "grade": "B",
-     "mark": "▲",
+     "mark": "○",
      "reasons": [
       {
        "step": "ability",
@@ -21473,7 +21474,7 @@
      "probability": 0.2244,
      "top3Probability": 0.5472,
      "grade": "A",
-     "mark": "○",
+     "mark": "注",
      "reasons": [
       {
        "step": "ability",
@@ -21495,7 +21496,8 @@
        "points": -0.12,
        "label": "タイム指数（同コース）が下位"
       }
-     ]
+     ],
+     "signalRole": "winPlace"
     },
     {
      "horseNumber": 3,
@@ -21633,7 +21635,7 @@
      "probability": 0.056,
      "top3Probability": 0.2252,
      "grade": "C",
-     "mark": "☆",
+     "mark": "△",
      "reasons": [
       {
        "step": "ability",
@@ -21674,7 +21676,7 @@
      "probability": 0.0845,
      "top3Probability": 0.3029,
      "grade": "B",
-     "mark": "△",
+     "mark": "▲",
      "reasons": [
       {
        "step": "ability",
@@ -21833,7 +21835,7 @@
      "probability": 0.0467,
      "top3Probability": 0.1963,
      "grade": "C",
-     "mark": "",
+     "mark": "☆",
      "reasons": [
       {
        "step": "ability",
@@ -21938,7 +21940,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-浦和-06": {
    "version": "original-v2",
@@ -21974,8 +21976,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 2
    },
    "tenkai": {
@@ -22192,7 +22194,7 @@
      "probability": 0.0621,
      "top3Probability": 0.2656,
      "grade": "C",
-     "mark": "△",
+     "mark": "▲",
      "reasons": [
       {
        "step": "ability",
@@ -22331,7 +22333,7 @@
      "probability": 0.0395,
      "top3Probability": 0.188,
      "grade": "C",
-     "mark": "注",
+     "mark": "☆",
      "reasons": [
       {
        "step": "ability",
@@ -22348,8 +22350,7 @@
        "points": -0.56,
        "label": "タイム指数（近5走平均）が下位"
       }
-     ],
-     "signalRole": "win"
+     ]
     },
     {
      "horseNumber": 8,
@@ -22363,7 +22364,7 @@
      "probability": 0.0603,
      "top3Probability": 0.2601,
      "grade": "C",
-     "mark": "☆",
+     "mark": "△",
      "reasons": [
       {
        "step": "ability",
@@ -22451,7 +22452,7 @@
      "probability": 0.0727,
      "top3Probability": 0.2977,
      "grade": "C",
-     "mark": "▲",
+     "mark": "注",
      "reasons": [
       {
        "step": "ability",
@@ -22473,7 +22474,8 @@
        "points": -0.33,
        "label": "データ分析の総合評価が下位"
       }
-     ]
+     ],
+     "signalRole": "winPlace"
     }
    ],
    "ticketPlan": {
@@ -22551,7 +22553,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-浦和-07": {
    "version": "original-v2",
@@ -22588,8 +22590,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 2
    },
    "tenkai": {
@@ -23167,7 +23169,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-浦和-08": {
    "version": "original-v2",
@@ -23207,8 +23209,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 2
    },
    "tenkai": {
@@ -23419,7 +23421,7 @@
      "probability": 0.2076,
      "top3Probability": 0.4973,
      "grade": "A",
-     "mark": "○",
+     "mark": "◎",
      "reasons": [
       {
        "step": "ability",
@@ -23465,7 +23467,7 @@
      "probability": 0.0681,
      "top3Probability": 0.246,
      "grade": "C",
-     "mark": "",
+     "mark": "☆",
      "reasons": [
       {
        "step": "ability",
@@ -23501,7 +23503,7 @@
      "probability": 0.0699,
      "top3Probability": 0.2509,
      "grade": "C",
-     "mark": "☆",
+     "mark": "△",
      "reasons": [
       {
        "step": "ability",
@@ -23630,7 +23632,7 @@
      "probability": 0.1709,
      "top3Probability": 0.447,
      "grade": "B",
-     "mark": "▲",
+     "mark": "○",
      "reasons": [
       {
        "step": "ability",
@@ -23707,7 +23709,7 @@
      "probability": 0.0939,
      "top3Probability": 0.308,
      "grade": "B",
-     "mark": "△",
+     "mark": "▲",
      "reasons": [
       {
        "step": "ability",
@@ -23764,7 +23766,7 @@
      "probability": 0.2162,
      "top3Probability": 0.5081,
      "grade": "A",
-     "mark": "◎",
+     "mark": "注",
      "reasons": [
       {
        "step": "ability",
@@ -23791,7 +23793,8 @@
        "points": -0.25,
        "label": "先行馬が多く競り合い必至で展開は不利"
       }
-     ]
+     ],
+     "signalRole": "winPlace"
     }
    ],
    "ticketPlan": {
@@ -23869,7 +23872,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-浦和-09": {
    "version": "original-v2",
@@ -23908,8 +23911,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 2
    },
    "tenkai": {
@@ -24620,7 +24623,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-浦和-10": {
    "version": "original-v2",
@@ -24659,8 +24662,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 2
    },
    "tenkai": {
@@ -24874,7 +24877,7 @@
      "probability": 0.0657,
      "top3Probability": 0.2726,
      "grade": "C",
-     "mark": "△",
+     "mark": "▲",
      "reasons": [
       {
        "step": "ability",
@@ -25002,7 +25005,7 @@
      "probability": 0.0554,
      "top3Probability": 0.2402,
      "grade": "C",
-     "mark": "☆",
+     "mark": "△",
      "reasons": [
       {
        "step": "ability",
@@ -25095,7 +25098,7 @@
      "probability": 0.1148,
      "top3Probability": 0.3995,
      "grade": "B",
-     "mark": "▲",
+     "mark": "注",
      "reasons": [
       {
        "step": "ability",
@@ -25122,7 +25125,8 @@
        "points": -0.25,
        "label": "先行馬が多く競り合い必至で展開は不利"
       }
-     ]
+     ],
+     "signalRole": "winPlace"
     },
     {
      "horseNumber": 9,
@@ -25136,7 +25140,7 @@
      "probability": 0.0438,
      "top3Probability": 0.2007,
      "grade": "C",
-     "mark": "",
+     "mark": "☆",
      "reasons": [
       {
        "step": "ability",
@@ -25282,7 +25286,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-浦和-11": {
    "version": "original-v2",
@@ -25324,8 +25328,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 2
    },
    "tenkai": {
@@ -25542,7 +25546,7 @@
      "probability": 0.1929,
      "top3Probability": 0.4702,
      "grade": "A",
-     "mark": "○",
+     "mark": "注",
      "reasons": [
       {
        "step": "ability",
@@ -25569,7 +25573,8 @@
        "points": -0.25,
        "label": "先行馬が多く競り合い必至で展開は不利"
       }
-     ]
+     ],
+     "signalRole": "winPlace"
     },
     {
      "horseNumber": 2,
@@ -25583,7 +25588,7 @@
      "probability": 0.1136,
      "top3Probability": 0.3434,
      "grade": "B",
-     "mark": "△",
+     "mark": "▲",
      "reasons": [
       {
        "step": "ability",
@@ -25773,7 +25778,7 @@
      "probability": 0.0772,
      "top3Probability": 0.2647,
      "grade": "C",
-     "mark": "",
+     "mark": "☆",
      "reasons": [
       {
        "step": "ability",
@@ -25819,7 +25824,7 @@
      "probability": 0.1003,
      "top3Probability": 0.3166,
      "grade": "B",
-     "mark": "☆",
+     "mark": "△",
      "reasons": [
       {
        "step": "ability",
@@ -25989,7 +25994,7 @@
      "probability": 0.154,
      "top3Probability": 0.4141,
      "grade": "B",
-     "mark": "▲",
+     "mark": "○",
      "reasons": [
       {
        "step": "ability",
@@ -26094,7 +26099,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   },
   "nar-2026-12-24-浦和-12": {
    "version": "original-v2",
@@ -26129,8 +26134,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 2
    },
    "tenkai": {
@@ -26770,7 +26775,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-24T12:54:08+09:00"
+   "researchedAt": "2026-12-24T12:57:37+09:00"
   }
  },
  "withheld": {
