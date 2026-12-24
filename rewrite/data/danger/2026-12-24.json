@@ -1254,7 +1254,7 @@
    "raceNumber": 9,
    "postTime": "16:25",
    "title": "ばんえい十勝 ｉｎ ＵＲＡＷＡ賞特別Ｂ３五Ｃ１一",
-   "field": 13,
+   "field": 12,
    "oddsSource": "morning-materials",
    "favourites": [
     {
@@ -1262,16 +1262,36 @@
      "name": "マルターズドン",
      "popularity": 1,
      "morningOdds": 3.7,
-     "ownRank": 4,
+     "ownRank": 5,
      "jockey": "張田昂",
-     "danger": false
+     "danger": true,
+     "reasons": [
+      {
+       "key": "same_fin",
+       "text": "同じ馬場・距離帯での着順がメンバー12頭中10番目",
+       "rank": 10,
+       "of": 12
+      },
+      {
+       "key": "behind_avg3",
+       "text": "近3走の勝ち馬との差がメンバー12頭中10番目",
+       "rank": 10,
+       "of": 12
+      },
+      {
+       "key": "fin_avg3",
+       "text": "近3走の着順がメンバー12頭中10番目",
+       "rank": 10,
+       "of": 12
+      }
+     ]
     },
     {
      "horseNumber": 11,
      "name": "タイセイガナール",
      "popularity": 2,
      "morningOdds": 5.8,
-     "ownRank": 1,
+     "ownRank": 2,
      "jockey": "篠谷葵",
      "danger": false
     }

@@ -231,35 +231,11 @@
   },
   "nar-2026-12-24-大井-10": {
    "categories": [
-    "triple",
-    "seisen"
+    "triple"
    ],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・このコースでの時計が上位・斤量が有利。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        3
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 3,
-    "horseName": "マルカンラニ",
-    "morningOdds": 2.4,
-    "reasons": [
-     "近走のスピードが上位",
-     "このコースでの時計が上位",
-     "斤量が有利"
-    ]
-   }
+   "inScope": true
   },
   "nar-2026-12-24-大井-11": {
    "categories": [
