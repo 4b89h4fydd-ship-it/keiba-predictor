@@ -168,6 +168,9 @@
   function staticClaudeMarksUrl(date) {
     return arvexqBasePath() + 'api-static/claude-marks/' + encodeURIComponent(String(date || '')) + '.json';
   }
+  function staticMethodUrl(date) {
+    return arvexqBasePath() + 'api-static/method/' + encodeURIComponent(String(date || '')) + '.json';
+  }
 
   function todayJst() {
     var parts = new Intl.DateTimeFormat('en-US', {
@@ -990,6 +993,7 @@
   var tripleCache = null; // {date, body|null}
   var signalsCache = null; // {date, body|null}
   var claudeMarksCache = null; // {date, body|null}
+  var methodCache = null; // {date, body|null}
   var raceCache = {};  // id -> detail
 
   function loadDay() {
@@ -1150,6 +1154,198 @@
   function claudeMarksEntry(claudeMarks, id) {
     var rows = claudeMarks && claudeMarks.races && claudeMarks.races[String(id || '')];
     return rows && Array.isArray(rows.marks) ? rows.marks : [];
+  }
+  /* The day's method display file (api-static/method/<date>.json,
+     built by original-researched/build_method_file.py from the
+     researched diagnoses of the スーパープレミアム版 procedure):
+     the marks, every runner's win percentage, the pace read with
+     its three groups, every runner's diagnosis and counterpoint,
+     and the two bet boxes (的中率重視 / 配当重視).  Only races
+     whose morning diagnosis carries win percentages for the
+     whole field have an entry; a race without one keeps the
+     detail display it already had (owner-approved 3-tab shape,
+     2026-12-26: 出走表・診断 / 展開予想 / 買い目). */
+  function loadMethod(dateOverride) {
+    var date = dateOverride || todayJst();
+    if (methodCache && methodCache.date === date) return Promise.resolve(methodCache.body);
+    return fetchJson(staticMethodUrl(date)).then(function (body) {
+      var ok = body && typeof body === 'object' && body.races ? body : null;
+      methodCache = { date: date, body: ok };
+      return ok;
+    }).catch(function () {
+      methodCache = { date: date, body: null };
+      return null;
+    });
+  }
+  function methodEntry(method, id) {
+    var entry = method && method.races && method.races[String(id || '')];
+    return entry && typeof entry === 'object' ? entry : null;
+  }
+  var METHOD_FRAME_COLORS = {
+    1: ['#ffffff', '#000000'], 2: ['#222222', '#ffffff'],
+    3: ['#e60012', '#ffffff'], 4: ['#0055c8', '#ffffff'],
+    5: ['#ffd800', '#000000'], 6: ['#009944', '#ffffff'],
+    7: ['#f39800', '#000000'], 8: ['#f5a3b7', '#000000']
+  };
+  function methodPct(p) {
+    if (p == null || !isFinite(p)) return '';
+    var v = Math.round(Number(p) * 10) / 10;
+    return (v % 1 === 0 ? String(Math.round(v)) : v.toFixed(1)) + '%';
+  }
+  function methodCardPanel(detail, entry) {
+    var panel = el('div', 'race-tab-panel');
+    var marks = Array.isArray(entry.marks) ? entry.marks : [];
+    if (marks.length) {
+      var strip = el('div', 'method-marks');
+      marks.forEach(function (m) {
+        strip.appendChild(el('span', 'method-mark-item',
+          String(m.mark || '') + ' ' + String(m.number || '') + ' ' + String(m.name || '')));
+      });
+      panel.appendChild(strip);
+    }
+    var pctByNo = {}, diagByNo = {}, markByNo = {};
+    (entry.winProbabilities || []).forEach(function (p) {
+      if (p) pctByNo[Number(p.number)] = p.percent;
+    });
+    (entry.horses || []).forEach(function (h) {
+      if (h) diagByNo[Number(h.number)] = h;
+    });
+    marks.forEach(function (m) { markByNo[Number(m.number)] = String(m.mark || ''); });
+    var horseByNo = {};
+    (detail.horses || []).forEach(function (h) { if (h) horseByNo[Number(h.horseNumber)] = h; });
+    raceRows(detail).forEach(function (row) {
+      var box = el('div', 'method-horse');
+      var head = el('div', 'method-horse-head');
+      var frame = row.frame >= 1 && row.frame <= 8 ? row.frame : 1;
+      head.appendChild(el('span', 'method-num waku' + frame, String(row.number)));
+      head.appendChild(el('span', 'method-horse-mark', markByNo[row.number] || ''));
+      head.appendChild(el('span', 'method-horse-name', row.name));
+      if (pctByNo[row.number] != null) {
+        head.appendChild(el('span', 'method-win-badge', methodPct(pctByNo[row.number])));
+      }
+      box.appendChild(head);
+      var sub = [row.sexAge, row.jockey, row.carriedWeight].filter(function (s) { return s; }).join(' ');
+      var oddsText = formatOdds(row.winOdds);
+      var oddsLine = oddsText ? oddsText + '倍' + (row.popularity != null ? '　' + String(row.popularity) + '人気' : '') : '';
+      var meta = [sub, oddsLine].filter(function (s) { return s; }).join('　');
+      if (meta) box.appendChild(el('div', 'method-horse-sub', meta));
+      var src = horseByNo[row.number];
+      if (src && src.scratched) {
+        box.className += ' is-scratched';
+        box.appendChild(el('div', 'method-diag', '除外・取消'));
+      } else {
+        var d = diagByNo[row.number];
+        if (d && d.diagnosis) box.appendChild(el('div', 'method-diag', String(d.diagnosis)));
+        if (d && d.counterpoint) box.appendChild(el('div', 'method-against', '逆材料：' + String(d.counterpoint)));
+      }
+      panel.appendChild(box);
+    });
+    return panel;
+  }
+  function methodPaceSvg(groups, frameByNo) {
+    var clusters = [
+      { key: 'back', label: '後ろ', x0: 30 },
+      { key: 'middle', label: '真ん中', x0: 215 },
+      { key: 'front', label: '前', x0: 400 }
+    ];
+    var rows = 2;
+    clusters.forEach(function (c) {
+      var n = (groups[c.key] || []).length;
+      rows = Math.max(rows, Math.ceil(n / 3));
+    });
+    var bandH = rows * 30 + 10;
+    var labelY = 46 + bandH + 26;
+    var height = labelY + 16;
+    var parts = [];
+    parts.push('<svg viewBox="0 0 540 ' + height + '" style="width:100%;height:auto;display:block" role="img" aria-label="展開予想図">');
+    parts.push('<rect x="6" y="46" width="528" height="' + bandH + '" rx="32" fill="#eeeeee"/>');
+    parts.push('<text x="14" y="36" font-size="11" fill="#666666">スタート側</text>');
+    parts.push('<text x="472" y="36" font-size="11" fill="#666666">ゴール →</text>');
+    clusters.forEach(function (c) {
+      var nums = (groups[c.key] || []).map(Number).filter(function (n) { return n >= 1; });
+      nums.forEach(function (n, i) {
+        var cx = c.x0 + (i % 3) * 34;
+        var cy = 66 + Math.floor(i / 3) * 30;
+        var col = METHOD_FRAME_COLORS[frameByNo[n]] || METHOD_FRAME_COLORS[1];
+        parts.push('<circle cx="' + cx + '" cy="' + cy + '" r="12" fill="' + col[0] + '" stroke="rgba(0,0,0,.25)"/>');
+        parts.push('<text x="' + cx + '" y="' + (cy + 4) + '" font-size="12" font-weight="700" text-anchor="middle" fill="' + col[1] + '">' + n + '</text>');
+      });
+      parts.push('<text x="' + (c.x0 + 30) + '" y="' + labelY + '" font-size="12" fill="#666666" text-anchor="middle">' + c.label + '</text>');
+    });
+    parts.push('</svg>');
+    return parts.join('');
+  }
+  function methodPacePanel(detail, entry) {
+    var panel = el('div', 'race-tab-panel');
+    panel.style.display = 'none';
+    var pace = entry.pace || {};
+    var frameByNo = {};
+    raceRows(detail).forEach(function (row) { frameByNo[row.number] = row.frame; });
+    var holder = el('div', 'method-pace-fig');
+    holder.innerHTML = methodPaceSvg(pace.groups || {}, frameByNo);
+    panel.appendChild(holder);
+    if (pace.paceCall) panel.appendChild(el('p', 'method-pace-call', String(pace.paceCall)));
+    if (pace.note) panel.appendChild(el('p', 'method-pace-note', String(pace.note)));
+    return panel;
+  }
+  function methodBetsPanel(entry) {
+    var panel = el('div', 'race-tab-panel');
+    panel.style.display = 'none';
+    var bets = entry.bets || {};
+    var hit = bets.hitRate || {};
+    var hitBox = el('div', 'method-bet-box');
+    hitBox.appendChild(el('div', 'method-bet-title', '的中率重視'));
+    var hitLines = [];
+    if (Array.isArray(hit.wide) && hit.wide.length) {
+      hitLines.push('ワイド ' + hit.wide.map(function (pr) { return pr.join('-'); }).join('・'));
+    }
+    if (hit.place != null) hitLines.push('複勝 ' + String(hit.place));
+    hitBox.appendChild(el('div', 'method-bet-line', hitLines.length ? hitLines.join('　') : '—'));
+    panel.appendChild(hitBox);
+    var val = bets.value || {};
+    var valBox = el('div', 'method-bet-box');
+    valBox.appendChild(el('div', 'method-bet-title', '配当重視'));
+    var qual = Array.isArray(val.win) ? val.win : [];
+    if (!qual.length) {
+      valBox.appendChild(el('div', 'method-bet-line', '届いた馬なし'));
+    } else {
+      var lines = ['単勝 ' + qual.join('・')];
+      if (Array.isArray(val.wide) && val.wide.length) {
+        lines.push('ワイド ' + val.wide.map(function (pr) { return pr.join('-'); }).join('・'));
+      }
+      valBox.appendChild(el('div', 'method-bet-line', lines.join('　')));
+    }
+    panel.appendChild(valBox);
+    return panel;
+  }
+  function installMethodDetail(tabs, oldPanels, detail, entry) {
+    var mtabs = el('nav', 'race-tabs');
+    var bCard = el('button', 'race-tab active', '出走表・診断');
+    var bPace = el('button', 'race-tab', '展開予想');
+    var bBets = el('button', 'race-tab', '買い目');
+    mtabs.appendChild(bCard);
+    mtabs.appendChild(bPace);
+    mtabs.appendChild(bBets);
+    var pCard = methodCardPanel(detail, entry);
+    var pPace = methodPacePanel(detail, entry);
+    var pBets = methodBetsPanel(entry);
+    var btns = [bCard, bPace, bBets];
+    var pns = [pCard, pPace, pBets];
+    btns.forEach(function (b, i) {
+      b.addEventListener('click', function () {
+        btns.forEach(function (x, j) { x.className = 'race-tab' + (j === i ? ' active' : ''); });
+        pns.forEach(function (x, j) { x.style.display = j === i ? '' : 'none'; });
+      });
+    });
+    var parent = tabs.parentNode;
+    parent.insertBefore(mtabs, tabs);
+    parent.insertBefore(pCard, tabs);
+    parent.insertBefore(pPace, tabs);
+    parent.insertBefore(pBets, tabs);
+    parent.removeChild(tabs);
+    oldPanels.forEach(function (p) {
+      if (p.parentNode === parent) parent.removeChild(p);
+    });
   }
   /* 期待値馬 display removed (owner order, 2026-12-22 night:
      "期待値馬いらんわー"): the badges, the role chips, the
@@ -3156,6 +3352,16 @@
           entry.categories.indexOf('kochiFinal') !== -1);
         fusionPanel.appendChild(fusionBox(detail, pair[0], strict));
       }).catch(function () { /* no files: no fusion block */ });
+      /* Method display (owner-approved 3-tab shape, 2026-12-26):
+         when the day's method file carries this race, the detail
+         swaps to 出走表・診断 / 展開予想 / 買い目.  A race with
+         no entry keeps the display built above, untouched. */
+      loadMethod(detail.date).then(function (method) {
+        var entry = methodEntry(method, id);
+        if (!entry) return;
+        if (!app.contains(tabs)) return;
+        installMethodDetail(tabs, [cardPanel, fusionPanel], detail, entry);
+      }).catch(function () { /* no method file: current display stays */ });
     };
     if (raceCache[id]) { done(raceCache[id]); return; }
     loadRaceWithLiveOdds(id).then(function (detail) {
@@ -3252,6 +3458,7 @@
       scopeCache = null;
       tripleCache = null;
       signalsCache = null;
+      methodCache = null;
       raceCache = {};
       checkForUpdate();
       btn.textContent = '更新中…';
