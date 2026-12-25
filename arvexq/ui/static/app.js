@@ -459,7 +459,12 @@
      decision 2026-12-23 noon): no 融合印 and no
      絞るならこれ — 自前印 / Muse印 / 被り印（選出）/
      買い目一覧 on the app's own ◎ axis (see
-     appendJraSections). */
+     appendJraSections).  For 地方 the fused order gained
+     a third member (owner adoption 2026-12-25, measured
+     on 155 past races: the ◎ top-3 rate rose 67.1% to
+     72.9%): the production model's own top-3 rate
+     (本番3着内率) ranked, top 6 — see prodTop3List.
+     中央 keeps the two-member form untouched. */
   var FUSION_MARKS = ['◎', '○', '▲', '△', '☆', '注'];
   function fusionMarkSort(a, b) {
     var d = FUSION_MARKS.indexOf(a.mark) - FUSION_MARKS.indexOf(b.mark);
@@ -477,6 +482,32 @@
       .filter(function (m) { return m && m.mark != null && m.number != null; })
       .map(function (m) { return { number: Number(m.number), mark: String(m.mark) }; })
       .sort(fusionMarkSort);
+  }
+  /* The third fusion member for 地方 (owner adoption
+     2026-12-25): the production model's top-3 rate
+     (本番3着内率, originalModel top3Probability) ranked —
+     top 6 by rate, ties on the lower number.  Scratched
+     horses are out.  When any runner in the model lacks
+     a rate the member stays empty and the fusion falls
+     back to the two-member form, exactly as measured. */
+  function prodTop3List(detail) {
+    var om = (detail && detail.originalModel) || {};
+    var horses = Array.isArray(om.horses) ? om.horses : [];
+    var out = scratchedNumbers(detail);
+    var vals = [];
+    for (var i = 0; i < horses.length; i++) {
+      var h = horses[i];
+      if (!h || out[Number(h.horseNumber)]) continue;
+      var v = h.top3Probability;
+      if (typeof v !== 'number' || !isFinite(v)) return [];
+      vals.push({ number: Number(h.horseNumber), value: v });
+    }
+    vals.sort(function (a, b) {
+      return (b.value - a.value) || (a.number - b.number);
+    });
+    return vals.slice(0, 6).map(function (x, i) {
+      return { number: x.number, rank: i + 1 };
+    });
   }
   function scratchedNumbers(detail) {
     var out = {};
@@ -507,16 +538,23 @@
     var fused = [], overlap = [], pool = [];
     if (own.length && claude.length) {
       var out = scratchedNumbers(detail);
-      var ownRank = {}, claudeRank = {}, ownMark = {}, claudeMark = {};
+      var ownRank = {}, claudeRank = {}, prodRank = {}, ownMark = {}, claudeMark = {};
       own.forEach(function (m, i) { ownRank[m.number] = i + 1; ownMark[m.number] = m.mark; });
       claude.forEach(function (m, i) { claudeRank[m.number] = i + 1; claudeMark[m.number] = m.mark; });
+      /* 地方 only: the production top-3 rate joins as the
+         third member (owner adoption 2026-12-25).  中央
+         keeps the two-member form. */
+      var prod = isJraCircuit(detail) ? [] : prodTop3List(detail);
+      prod.forEach(function (m) { prodRank[m.number] = m.rank; });
       var seen = {}, union = [];
-      own.concat(claude).forEach(function (m) {
+      own.concat(claude).concat(prod).forEach(function (m) {
         if (seen[m.number] || out[m.number]) return;
         seen[m.number] = true;
         union.push({ number: m.number,
-          sum: (ownRank[m.number] || 7) + (claudeRank[m.number] || 7),
-          ownRank: ownRank[m.number] || 7, claudeRank: claudeRank[m.number] || 7 });
+          sum: (ownRank[m.number] || 7) + (claudeRank[m.number] || 7) +
+            (prod.length ? (prodRank[m.number] || 7) : 0),
+          ownRank: ownRank[m.number] || 7, claudeRank: claudeRank[m.number] || 7,
+          prodRank: prodRank[m.number] || 7 });
         if (ownRank[m.number] && claudeRank[m.number]) {
           overlap.push({ number: m.number, ownMark: ownMark[m.number],
             claudeMark: claudeMark[m.number], ownRank: ownRank[m.number] });
@@ -524,7 +562,8 @@
       });
       union.sort(function (a, b) {
         return (a.sum - b.sum) || (a.ownRank - b.ownRank) ||
-          (a.claudeRank - b.claudeRank) || (a.number - b.number);
+          (a.claudeRank - b.claudeRank) || (a.prodRank - b.prodRank) ||
+          (a.number - b.number);
       });
       overlap.sort(function (a, b) { return a.ownRank - b.ownRank; });
       pool = union.slice(0, 8).map(function (u) { return u.number; });
