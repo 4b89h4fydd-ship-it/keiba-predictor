@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updatedAt": "2026-12-25T18:28:07+09:00",
+ "updatedAt": "2026-12-25T18:29:28+09:00",
  "races": {
   "nar-2026-12-25-名古屋-03": [
    {
@@ -126,7 +126,7 @@
    {
     "number": 7,
     "name": "トータルダイヤ",
-    "winOdds": 8,
+    "winOdds": 8.4,
     "role": "winPlace"
    }
   ],
@@ -150,7 +150,7 @@
    {
     "number": 5,
     "name": "ムーンシェイド",
-    "winOdds": 4.7,
+    "winOdds": 5,
     "role": "winPlace"
    }
   ],
@@ -164,25 +164,25 @@
    {
     "number": 6,
     "name": "スキーサンダー",
-    "winOdds": 99.7,
+    "winOdds": 104.9,
     "role": "winPlace"
    },
    {
     "number": 8,
     "name": "エリザベートバディ",
-    "winOdds": 18.8,
+    "winOdds": 19.6,
     "role": "winPlace"
    },
    {
     "number": 13,
     "name": "エベリンテソーロ",
-    "winOdds": 18.3,
+    "winOdds": 17.4,
     "role": "winPlace"
    },
    {
     "number": 14,
     "name": "マドモアゼルレンヌ",
-    "winOdds": 48,
+    "winOdds": 49.9,
     "role": "winPlace"
    }
   ],
@@ -196,13 +196,13 @@
    {
     "number": 13,
     "name": "マイネルボンバー",
-    "winOdds": 24.1,
+    "winOdds": 24.2,
     "role": "winPlace"
    },
    {
     "number": 15,
     "name": "イモノソーダワリデ",
-    "winOdds": 23,
+    "winOdds": 22.6,
     "role": "winPlace"
    }
   ],
@@ -210,19 +210,19 @@
    {
     "number": 4,
     "name": "クアッズ",
-    "winOdds": 79.7,
+    "winOdds": 79.5,
     "role": "winPlace"
    },
    {
     "number": 7,
     "name": "ユニゾン",
-    "winOdds": 12.8,
+    "winOdds": 13,
     "role": "winPlace"
    },
    {
     "number": 10,
     "name": "ウータンビート",
-    "winOdds": 40.2,
+    "winOdds": 37.4,
     "role": "winPlace"
    },
    {
@@ -234,7 +234,7 @@
    {
     "number": 16,
     "name": "ヴィラスターリ",
-    "winOdds": 29.1,
+    "winOdds": 29.6,
     "role": "winPlace"
    }
   ],
