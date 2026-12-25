@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
  "version": "original-researched-v1",
- "generator": "arvexq-original-model-v1",
+ "generatedAt": "2026-12-25T13:51:50+09:00",
  "races": {
   "nar-2026-12-25-名古屋-01": {
    "version": "original-v2",
@@ -325,7 +325,7 @@
     ],
     "note": "軸の920m実績が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-名古屋-02": {
    "version": "original-v2",
@@ -659,7 +659,7 @@
     ],
     "note": "軸は上のクラスで着差が小さく、相手は混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-名古屋-03": {
    "version": "original-v2",
@@ -940,7 +940,7 @@
     ],
     "note": "軸の近走が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-名古屋-04": {
    "version": "original-v2",
@@ -962,9 +962,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "当日同コース結果なし（todaySameCourse 0レース）のため履歴で判定。馬場状態は未発表のレースも含む",
+    "frameNote": "内外比は内0.989・中0.992・外1.016で枠の有利不利はほぼ無い",
+    "note": "名古屋ダート履歴2681レースでfrontRate0.85・frontWinRate0.545・closerRate0.039、距離帯1969レースでもfrontRate0.841・frontWinRate0.533・closerRate0.042。前残りが圧倒的で後方からの差しは届きにくい"
    },
    "horses": [
     {
@@ -1140,8 +1143,7 @@
     ],
     "note": "逃げて堅い2番と好位の1番の上位2頭が抜けているため馬連"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-名古屋-05": {
    "version": "original-v2",
@@ -1165,9 +1167,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "当日同コース結果なし（todaySameCourse 0レース）のため履歴で判定。馬場状態は未発表のレースも含む",
+    "frameNote": "内外比は内0.989・中0.992・外1.016で枠の有利不利はほぼ無い",
+    "note": "名古屋ダート履歴2681レースでfrontRate0.85・frontWinRate0.545・closerRate0.039、短距離帯638レースではfrontRate0.871・frontWinRate0.574・closerRate0.028とさらに前有利。内外は中立"
    },
    "horses": [
     {
@@ -1420,8 +1425,7 @@
     ],
     "note": "軸の近走0.0秒差2着が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-名古屋-06": {
    "version": "original-v2",
@@ -1444,9 +1448,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "当日同コース結果なし（todaySameCourse 0レース）のため履歴で判定。馬場状態は未発表のレースも含む",
+    "frameNote": "内外比は内0.989・中0.992・外1.016で枠の有利不利はほぼ無い",
+    "note": "名古屋ダート履歴2681レースでfrontRate0.85・frontWinRate0.545・closerRate0.039、距離帯1969レースでもfrontRate0.841・frontWinRate0.533・closerRate0.042。前残りが圧倒的で後方からの差しは届きにくい"
    },
    "horses": [
     {
@@ -1716,8 +1723,7 @@
     ],
     "note": "軸の近走が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-名古屋-07": {
    "version": "original-v2",
@@ -1741,9 +1747,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "当日同コース結果なし（todaySameCourse 0レース）のため履歴で判定。馬場状態は未発表のレースも含む",
+    "frameNote": "内外比は内0.989・中0.992・外1.016で枠の有利不利はほぼ無い",
+    "note": "名古屋ダート履歴2681レースでfrontRate0.85・frontWinRate0.545・closerRate0.039、距離帯1969レースでもfrontRate0.841・frontWinRate0.533・closerRate0.042。前残りが圧倒的で後方からの差しは届きにくい"
    },
    "horses": [
     {
@@ -2012,8 +2021,7 @@
     ],
     "note": "軸の勝ち内容が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-名古屋-08": {
    "version": "original-v2",
@@ -2035,9 +2043,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "当日同コース結果なし（todaySameCourse 0レース）のため履歴で判定。馬場状態は未発表のレースも含む",
+    "frameNote": "内外比は内0.989・中0.992・外1.016で枠の有利不利はほぼ無い",
+    "note": "名古屋ダート履歴2681レースでfrontRate0.85・frontWinRate0.545・closerRate0.039、距離帯1969レースでもfrontRate0.841・frontWinRate0.533・closerRate0.042。前残りが圧倒的で後方からの差しは届きにくい"
    },
    "horses": [
     {
@@ -2306,8 +2317,7 @@
     ],
     "note": "軸の格上好走が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-名古屋-09": {
    "version": "original-v2",
@@ -2324,15 +2334,55 @@
      3,
      6
     ],
-    "favoredPositions": "好位",
-    "note": "3番は12/11に3-1-1-1と先行、6番は5月に2-1-1-2の先行実績がありハナ候補は2頭でペースは平均。好位組が有利"
+    "favoredPositions": "好位〜中団",
+    "note": "3番は12/11に3-1-1-1と先行、6番は5月に2-1-1-2の先行実績がありハナ候補は2頭でペースは平均。当日の実測では先行圏の残りが少なく、有利な位置は朝の好位だけから好位〜中団へ広げる"
    },
    "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
+    "frontBack": "neutral",
+    "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 3
+    "todayRaces": 3,
+    "goingNote": "当日同場・同馬場の確定3レースを実測。3着内9頭で先行圏は2頭だけ、中団が中心で前有利は朝の履歴ほど強くない",
+    "frameNote": "3着内9頭のうち内寄り1頭・外寄り5頭で外寄りが目立つ。内枠の過信はしない",
+    "note": "朝は履歴で前後=front／内外=neutral。当日実測3レースでは前後=neutral／内外=outerへ逆転したため、前残りの後押しを外し、中団から外を回せる馬を相対的に上げる",
+    "reread": {
+     "status": "reversed",
+     "checkedAt": "2026-12-25T13:48:36+09:00",
+     "measuredRaces": 3,
+     "finishedRaces": 3,
+     "measured": {
+      "judgeable": true,
+      "frontBack": "neutral",
+      "innerOuter": "outer",
+      "frontRate": 0.222,
+      "backRate": 0.0,
+      "innerRate": 0.111,
+      "outerRate": 0.556
+     },
+     "aggregate": {
+      "races": 3,
+      "top3": 9,
+      "top3Front": 2,
+      "top3Mid": 4,
+      "top3Back": 0,
+      "top3Inner": 1,
+      "top3Outer": 5
+     },
+     "morningBias": {
+      "frontBack": "front",
+      "innerOuter": "neutral",
+      "source": "history"
+     },
+     "currentBias": {
+      "frontBack": "front",
+      "innerOuter": "neutral"
+     },
+     "reversed": true,
+     "morningReversed": true,
+     "signature": "neutral/outer@3",
+     "note": "同場・同馬場の当日確定 3 レース分を実測。朝の判定（前後=front／内外=neutral）と実測（前後=neutral／内外=outer）が逆転。"
+    }
    },
    "horses": [
     {
@@ -2347,11 +2397,11 @@
      "reasons": [
       {
        "step": "ability",
-       "label": "中央1勝クラスでは近走すべて2桁着順で着差も不明な大敗続きだが、地方Ｂ組への転入で相手関係は大きく楽になる"
+       "label": "中央1勝クラスでは近走すべて2桁着順で大敗続きだが、地方Ｂ組への転入で相手関係は大きく楽になる"
       },
       {
        "step": "fine",
-       "label": "休養41日とダート地方初出走で未知数が大きく、本線外で警戒するに留める"
+       "label": "休養41日とダート地方初出走で未知数が大きく、1枠は当日実測の外寄りとも合わないため本線外で警戒するに留める"
       }
      ]
     },
@@ -2367,7 +2417,7 @@
      "reasons": [
       {
        "step": "ability",
-       "label": "11/27Ｂ１０組9着2.2秒差、11/12も11着と近走の着差が大きく能力が足りない"
+       "label": "11/27Ｂ１０組9着2.2秒差、11/12も11着と近走の着差が大きく能力が足りないため消し"
       }
      ],
      "dismissed": true
@@ -2378,17 +2428,17 @@
      "abilityRank": 1,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 10.0,
-     "probability": 0.3358,
-     "mark": "◎",
+     "score": 9.0,
+     "probability": 0.2251,
+     "mark": "○",
      "reasons": [
       {
        "step": "ability",
-       "label": "12/11Ｂ１２組3着0.6秒差、11/27尾張国特別Ｃ１ａ3着1.1秒差と近走の好走が最も安定している"
+       "label": "12/11Ｂ１２組3着0.6秒差、11/27尾張国特別Ｃ１ａ3着1.1秒差と近走の好走が最も安定し能力は1位"
       },
       {
-       "step": "pace",
-       "label": "12/11は先行して1角先頭まで行けており、前有利の馬場に合う脚がある。斤量53.0kgも有利"
+       "step": "bias",
+       "label": "先行してハナ争いをする形は当日実測で前有利が消えたため朝ほどの後押しが無く、能力で○に残す。斤量53.0kgは有利"
       }
      ]
     },
@@ -2398,17 +2448,17 @@
      "abilityRank": 2,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 9.0,
-     "probability": 0.2251,
-     "mark": "○",
+     "score": 10.0,
+     "probability": 0.3358,
+     "mark": "◎",
      "reasons": [
       {
        "step": "ability",
        "label": "12/11Ｂ１２組4着0.7秒差、11/13豊田特別Ｃ１ａ1700m4着1.3秒差と上のクラスでも着差が小さい"
       },
       {
-       "step": "pace",
-       "label": "12/11は2-4-4-4番手の好位で運べており展開が向く"
+       "step": "bias",
+       "label": "12/11は2-4-4-4の好位〜中団で運べており、当日実測の中団中心・前有利でない形に一番合うため朝の2位から◎へ上げる"
       }
      ]
     },
@@ -2427,8 +2477,8 @@
        "label": "12/11金シャチ最終戦Ｃで後方11番手から2着0.2秒差まで追い上げ、10/19も2着と勝ち負けの実績がある"
       },
       {
-       "step": "pace",
-       "label": "後方からの追い込み型で前有利の馬場では割引だが、末脚の破壊力で3番手に残す"
+       "step": "bias",
+       "label": "朝は前有利で後方型を割り引いたが、実測が中立になったことで割引理由が弱まり、中団まで押し上げて外を回る形なら▲に残せる"
       }
      ]
     },
@@ -2438,8 +2488,8 @@
      "abilityRank": 4,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 7.0,
-     "probability": 0.1012,
+     "score": 6.0,
+     "probability": 0.0678,
      "mark": "△",
      "reasons": [
       {
@@ -2447,8 +2497,8 @@
        "label": "5/7Ｂ１１組を勝ち、5/21Ｂ５組5着0.3秒差の実績はあるが、6月以降の出走が12/11の7着2.1秒差だけと間隔が空いている"
       },
       {
-       "step": "pace",
-       "label": "好位2〜5番手で運べる脚があり展開は向く"
+       "step": "bias",
+       "label": "好位で運べるが先行の後押しは朝より弱くなったため朝の4位から1段下げて△に残す"
       }
      ]
     },
@@ -2465,6 +2515,10 @@
       {
        "step": "ability",
        "label": "10/2Ｂ８組5着1.4秒差はあるが近走は8〜9着で着差2.2〜2.4秒と勝ち負けから遠い"
+      },
+      {
+       "step": "bias",
+       "label": "外寄りの枠は合っても中団〜後方で能力差を埋めるほどではない"
       }
      ]
     },
@@ -2481,6 +2535,10 @@
       {
        "step": "ability",
        "label": "11/13Ｂ１１組5着、10/30Ｂ７組5着と掲示板はあるが近走は11着2.9秒差とムラが大きい"
+      },
+      {
+       "step": "bias",
+       "label": "後方11番手からの形は当日実測の後方圏ゼロと合わない"
       }
      ]
     },
@@ -2499,8 +2557,8 @@
        "label": "10/30Ｂ７組3着と上のクラスで好走した実績があり、近走も5〜6着で着差1.2〜1.7秒と大きくない"
       },
       {
-       "step": "pace",
-       "label": "後方からの追い込みで、前有利の馬場では届き切らない可能性があり☆まで"
+       "step": "bias",
+       "label": "8枠の外寄りは実測に合うが、後方11番手からの競馬で当日実測でも後方圏の3着内は無く、☆まで"
       }
      ]
     },
@@ -2510,8 +2568,8 @@
      "abilityRank": 5,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 6.0,
-     "probability": 0.0678,
+     "score": 7.0,
+     "probability": 0.1012,
      "mark": "△",
      "reasons": [
       {
@@ -2519,8 +2577,8 @@
        "label": "10/30金シャチ最終戦Ｃを勝ち、11/27Ｂ１０組4着1.6秒差と地力はあるが12/11は7着3.7秒差とムラがある"
       },
       {
-       "step": "pace",
-       "label": "中団からの競馬で展開待ちの面がある"
+       "step": "bias",
+       "label": "8枠の外寄りで中団から運ぶ形は、当日実測の外寄り・中団中心に合うため朝の5位から4位へ上げる"
       }
      ]
     }
@@ -2528,97 +2586,96 @@
    "ticketPlan": {
     "type": "3連複流し",
     "axis": [
-     3
+     4
     ],
     "partners": [
-     4,
+     3,
      5,
-     6,
      10,
+     6,
      9,
      1
     ],
     "combos": [
      [
-      3,
       4,
+      3,
       5
      ],
      [
-      3,
       4,
+      3,
+      10
+     ],
+     [
+      4,
+      3,
       6
      ],
      [
-      3,
       4,
-      10
-     ],
-     [
       3,
-      4,
       9
      ],
      [
-      3,
       4,
+      3,
       1
      ],
      [
-      3,
+      4,
+      5,
+      10
+     ],
+     [
+      4,
       5,
       6
      ],
      [
-      3,
-      5,
-      10
-     ],
-     [
-      3,
+      4,
       5,
       9
      ],
      [
-      3,
+      4,
       5,
       1
      ],
      [
-      3,
-      6,
-      10
+      4,
+      10,
+      6
      ],
      [
-      3,
-      6,
-      9
-     ],
-     [
-      3,
-      6,
-      1
-     ],
-     [
-      3,
+      4,
       10,
       9
      ],
      [
-      3,
+      4,
       10,
       1
      ],
      [
-      3,
+      4,
+      6,
+      9
+     ],
+     [
+      4,
+      6,
+      1
+     ],
+     [
+      4,
       9,
       1
      ]
     ],
-    "note": "軸の先行力と近走が堅く相手が混戦のため軸から6頭流し"
+    "note": "実測で前有利が消え、中団で運べる4番を軸に替えて相手6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-名古屋-10": {
    "version": "original-v2",
@@ -2641,9 +2698,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "当日同コース結果なし（todaySameCourse 0レース）のため履歴で判定。馬場状態は未発表のレースも含む",
+    "frameNote": "内外比は内0.989・中0.992・外1.016で枠の有利不利はほぼ無い",
+    "note": "名古屋ダート履歴2681レースでfrontRate0.85・frontWinRate0.545・closerRate0.039、距離帯1969レースでもfrontRate0.841・frontWinRate0.533・closerRate0.042。前残りが圧倒的で後方からの差しは届きにくい"
    },
    "horses": [
     {
@@ -2911,8 +2971,7 @@
     ],
     "note": "軸の近5走の安定感が抜けており相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-名古屋-11": {
    "version": "original-v2",
@@ -2935,9 +2994,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "当日同コース結果なし（todaySameCourse 0レース）のため履歴で判定。馬場状態は未発表のレースも含む",
+    "frameNote": "内外比は内0.989・中0.992・外1.016で枠の有利不利はほぼ無い",
+    "note": "名古屋ダート履歴2681レースでfrontRate0.85・frontWinRate0.545・closerRate0.039、短距離帯638レースではfrontRate0.871・frontWinRate0.574・closerRate0.028とさらに前有利。内外は中立"
    },
    "horses": [
     {
@@ -3222,8 +3284,7 @@
     ],
     "note": "軸のオープン勝ちの格が抜けており相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-名古屋-12": {
    "version": "original-v2",
@@ -3246,9 +3307,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "当日同コース結果なし（todaySameCourse 0レース）のため履歴で判定。馬場状態は未発表のレースも含む",
+    "frameNote": "内外比は内0.989・中0.992・外1.016で枠の有利不利はほぼ無い",
+    "note": "名古屋ダート履歴2681レースでfrontRate0.85・frontWinRate0.545・closerRate0.039、距離帯1969レースでもfrontRate0.841・frontWinRate0.533・closerRate0.042。前残りが圧倒的で後方からの差しは届きにくい"
    },
    "horses": [
     {
@@ -3565,8 +3629,7 @@
     ],
     "note": "軸の同タイトル戦好走が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-大井-01": {
    "version": "original-v2",
@@ -3590,7 +3653,10 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "内枠に決定的な偏りは読めない"
    },
    "horses": [
     {
@@ -3876,8 +3942,380 @@
     ],
     "note": "軸の着差が組内最小級で堅く、相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:30:57+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
+  },
+  "nar-2026-12-25-大井-02": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "スロー",
+    "leadCount": 1,
+    "leadHorses": [
+     4
+    ],
+    "favoredPositions": "好位〜中団",
+    "note": "全馬デビュー戦級でハナ候補は読めず、高橋優騎手の序盤傾向（中央値0.643）から4番が前に行く想定でスロー"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "内枠に決定的な偏りは読めない"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 7.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.351,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料は無いが、西啓太騎手は通算330戦30勝・勝率0.0909、大井150戦14勝と騎手材料が最上位"
+      },
+      {
+       "step": "jockey",
+       "label": "西啓太騎手の序盤位置の中央値0.462と中団から運べる傾向も1800のデビュー戦向き"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 3.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0709,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
+      },
+      {
+       "step": "pace",
+       "label": "2枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 1.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0318,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "12月4日大井1400で着順0（完走扱いでない記録）のみで評価はできないが、この組で唯一実戦を経験している点だけ警戒"
+      },
+      {
+       "step": "fine",
+       "label": "休養21日で再び使われており、実戦経験そのものは他馬にない材料"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 5.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.1577,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料は無いが、斤量52.0と他馬より3kg軽く、高橋優騎手は通算108戦6勝"
+      },
+      {
+       "step": "fine",
+       "label": "52.0kgの斤量差は1800のデビュー戦で無視できない微調整材料"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 6.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.2353,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料は無いが、吉井章騎手は通算155戦13勝・勝率0.0839で全て大井の数字"
+      },
+      {
+       "step": "jockey",
+       "label": "吉井章騎手の大井専属の数字（155戦13勝）はこの組では上位の材料"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 2.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0475,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
+      },
+      {
+       "step": "pace",
+       "label": "6枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 4.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.1057,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
+      },
+      {
+       "step": "pace",
+       "label": "7枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "見送り",
+    "axis": [],
+    "partners": [],
+    "combos": [],
+    "note": "全馬がデビュー戦で近走材料が無く、確信を持てる軸がいないため見送り"
+   },
+   "researchedAt": "2026-12-25T13:51:50+09:00"
+  },
+  "nar-2026-12-25-大井-03": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "平均",
+    "leadCount": 2,
+    "leadHorses": [
+     3,
+     1
+    ],
+    "favoredPositions": "好位",
+    "note": "デビュー戦のみで脚質は騎手の序盤傾向から推すしかなく、中央値0.417の藤田凌・阿部龍の2頭が前に行く形で平均"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "内枠に決定的な偏りは読めない"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 7.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.2304,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料は無いが、阿部龍騎手は通算289戦30勝・勝率0.1038と勝率は最上位"
+      },
+      {
+       "step": "jockey",
+       "label": "阿部龍騎手も序盤位置の中央値0.417と前に行ける傾向で、大井では17戦0勝なのが割り引き"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 3.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0465,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
+      },
+      {
+       "step": "pace",
+       "label": "2枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 8.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.3437,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料は無いが、藤田凌騎手は通算180戦18勝・勝率0.100、大井164戦17勝と騎手材料が最上位"
+      },
+      {
+       "step": "jockey",
+       "label": "藤田凌騎手の序盤位置の中央値0.417はこの組で最も前に行ける傾向で、1200の前残りにも合う"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 1.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0209,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、残す根拠が最も薄い"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 2.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0312,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無いが、セン馬で斤量55.0、材料不足の中で警戒だけ置く"
+      },
+      {
+       "step": "fine",
+       "label": "セン馬で斤量55.0と牡馬と同じ斤量だが、デビュー戦で材料が無い分は警戒の注止まりとし本線には入れない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 6.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.1544,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料は無いが、鷹見陸騎手は直近30日23戦3勝・勝率0.1304と直近の勢いが最上位"
+      },
+      {
+       "step": "jockey",
+       "label": "鷹見陸騎手の直近勝率0.1304はこの組の騎手材料で一番の後押し"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 5.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.1035,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
+      },
+      {
+       "step": "pace",
+       "label": "7枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 4.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0694,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
+      },
+      {
+       "step": "pace",
+       "label": "8枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "見送り",
+    "axis": [],
+    "partners": [],
+    "combos": [],
+    "note": "全馬デビュー戦で近走材料が無く、騎手材料だけでは軸を決められないため見送り"
+   },
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-大井-04": {
    "version": "original-v2",
@@ -3902,7 +4340,10 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "内枠に決定的な偏りは読めない"
    },
    "horses": [
     {
@@ -4171,8 +4612,7 @@
     ],
     "note": "デビュー戦3着の軸が堅めで相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:30:57+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-大井-05": {
    "version": "original-v2",
@@ -4197,7 +4637,10 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "内枠に決定的な偏りは読めない"
    },
    "horses": [
     {
@@ -4487,8 +4930,7 @@
     ],
     "note": "デビュー戦の着差0.7秒が抜けており軸が堅く、相手混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:30:57+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-大井-06": {
    "version": "original-v2",
@@ -4508,11 +4950,51 @@
     "note": "2400で逃げ実績があるのは1番（8月15日に先頭で運んだ）だけでスロー。長距離でペースは落ち着く"
    },
    "bias": {
-    "frontBack": "front",
+    "frontBack": "neutral",
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "大井ダート全体は前残り率0.748だが、2400の距離帯履歴（18レース）は前残り率0.50・前勝率0.167・差し率0.222と前が残りにくく差しも届くため前後は中立。内外は内0.979・外1.031で中立 追加材料: 当日のタイム傾向は対象0レースで判定不能。2400の距離帯履歴は18レースと少なく前残り率0.50・差し率0.222と通常の大井ダートと傾向が違う",
+    "reread": {
+     "status": "no-races-yet",
+     "checkedAt": "2026-12-25T10:47:07+09:00",
+     "measuredRaces": 0,
+     "finishedRaces": 0,
+     "measured": {
+      "judgeable": false,
+      "frontBack": null,
+      "innerOuter": null,
+      "frontRate": null,
+      "backRate": null,
+      "innerRate": null,
+      "outerRate": null
+     },
+     "aggregate": {
+      "races": 0,
+      "top3": 0,
+      "top3Front": 0,
+      "top3Mid": 0,
+      "top3Back": 0,
+      "top3Inner": 0,
+      "top3Outer": 0
+     },
+     "morningBias": {
+      "frontBack": "neutral",
+      "innerOuter": "neutral",
+      "source": "history"
+     },
+     "currentBias": {
+      "frontBack": "neutral",
+      "innerOuter": "neutral"
+     },
+     "reversed": false,
+     "morningReversed": false,
+     "signature": null,
+     "note": "同場・同馬場の当日確定 0 レース分を実測。当日の確定レースがまだ無く、朝の履歴傾向のまま（実測で確認されていない）。"
+    }
    },
    "horses": [
     {
@@ -4785,8 +5267,7 @@
     ],
     "note": "格上のC2一選抜で2着の軸が堅く、相手混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:30:57+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-大井-07": {
    "version": "original-v2",
@@ -4812,7 +5293,10 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "内枠に決定的な偏りは読めない"
    },
    "horses": [
     {
@@ -5170,8 +5654,7 @@
     ],
     "note": "同条件1600で2・3・2・2着と安定する軸が堅く、相手混戦のため6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:30:57+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-大井-08": {
    "version": "original-v2",
@@ -5197,7 +5680,10 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "内枠に決定的な偏りは読めない"
    },
    "horses": [
     {
@@ -5519,8 +6005,7 @@
     ],
     "note": "3連勝中の軸が堅く、相手混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:30:57+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-大井-09": {
    "version": "original-v2",
@@ -5547,7 +6032,47 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "内枠に決定的な偏りは読めない",
+    "reread": {
+     "status": "no-races-yet",
+     "checkedAt": "2026-12-25T13:49:14+09:00",
+     "measuredRaces": 0,
+     "finishedRaces": 0,
+     "measured": {
+      "judgeable": false,
+      "frontBack": null,
+      "innerOuter": null,
+      "frontRate": null,
+      "backRate": null,
+      "innerRate": null,
+      "outerRate": null
+     },
+     "aggregate": {
+      "races": 0,
+      "top3": 0,
+      "top3Front": 0,
+      "top3Mid": 0,
+      "top3Back": 0,
+      "top3Inner": 0,
+      "top3Outer": 0
+     },
+     "morningBias": {
+      "frontBack": "front",
+      "innerOuter": "neutral",
+      "source": "history"
+     },
+     "currentBias": {
+      "frontBack": "front",
+      "innerOuter": "neutral"
+     },
+     "reversed": false,
+     "morningReversed": false,
+     "signature": null,
+     "note": "同場・同馬場の当日確定 0 レース分を実測。当日の確定レースがまだ無く、朝の履歴傾向のまま（実測で確認されていない）。"
+    }
    },
    "horses": [
     {
@@ -5921,8 +6446,7 @@
     ],
     "note": "前走着差0.1秒の惜敗で軸が堅く、相手混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:30:57+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-大井-10": {
    "version": "original-v2",
@@ -5949,7 +6473,47 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "内枠に決定的な偏りは読めない 2000の距離帯履歴71レースでは前残り率0.761・前勝率0.352",
+    "reread": {
+     "status": "no-races-yet",
+     "checkedAt": "2026-12-25T13:49:50+09:00",
+     "measuredRaces": 0,
+     "finishedRaces": 0,
+     "measured": {
+      "judgeable": false,
+      "frontBack": null,
+      "innerOuter": null,
+      "frontRate": null,
+      "backRate": null,
+      "innerRate": null,
+      "outerRate": null
+     },
+     "aggregate": {
+      "races": 0,
+      "top3": 0,
+      "top3Front": 0,
+      "top3Mid": 0,
+      "top3Back": 0,
+      "top3Inner": 0,
+      "top3Outer": 0
+     },
+     "morningBias": {
+      "frontBack": "front",
+      "innerOuter": "neutral",
+      "source": "history"
+     },
+     "currentBias": {
+      "frontBack": "front",
+      "innerOuter": "neutral"
+     },
+     "reversed": false,
+     "morningReversed": false,
+     "signature": null,
+     "note": "同場・同馬場の当日確定 0 レース分を実測。当日の確定レースがまだ無く、朝の履歴傾向のまま（実測で確認されていない）。"
+    }
    },
    "horses": [
     {
@@ -6322,8 +6886,7 @@
     ],
     "note": "格と時計が抜けた軸が堅く、相手混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:30:57+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-大井-11": {
    "version": "original-v2",
@@ -6350,7 +6913,47 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "内枠に決定的な偏りは読めない",
+    "reread": {
+     "status": "no-races-yet",
+     "checkedAt": "2026-12-25T13:50:25+09:00",
+     "measuredRaces": 0,
+     "finishedRaces": 0,
+     "measured": {
+      "judgeable": false,
+      "frontBack": null,
+      "innerOuter": null,
+      "frontRate": null,
+      "backRate": null,
+      "innerRate": null,
+      "outerRate": null
+     },
+     "aggregate": {
+      "races": 0,
+      "top3": 0,
+      "top3Front": 0,
+      "top3Mid": 0,
+      "top3Back": 0,
+      "top3Inner": 0,
+      "top3Outer": 0
+     },
+     "morningBias": {
+      "frontBack": "front",
+      "innerOuter": "neutral",
+      "source": "history"
+     },
+     "currentBias": {
+      "frontBack": "front",
+      "innerOuter": "neutral"
+     },
+     "reversed": false,
+     "morningReversed": false,
+     "signature": null,
+     "note": "同場・同馬場の当日確定 0 レース分を実測。当日の確定レースがまだ無く、朝の履歴傾向のまま（実測で確認されていない）。"
+    }
    },
    "horses": [
     {
@@ -6740,8 +7343,7 @@
     ],
     "note": "格を上げながらの3連勝で軸が堅く、相手混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:30:57+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-浦和-01": {
    "version": "original-v2",
@@ -7029,7 +7631,7 @@
     ],
     "note": "2歳七で実績が薄く混戦のため上位5頭のボックスにした"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-浦和-02": {
    "version": "original-v2",
@@ -7367,7 +7969,7 @@
     ],
     "note": "軸の佐賀連勝馬が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-浦和-03": {
    "version": "original-v2",
@@ -7726,7 +8328,7 @@
     ],
     "note": "軸の中団差しが堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-浦和-04": {
    "version": "original-v2",
@@ -7751,8 +8353,11 @@
     "frontBack": "front",
     "frontBackSource": "history",
     "innerOuter": "inner",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態はドシエで不明のため、馬場状態による補正は入れない",
+    "frameNote": "内比率1.045・外比率0.94で内枠がやや有利。外枠の先行馬は内を取るまでの消耗を見る",
+    "note": "浦和ダート履歴1218レースで前残り率0.925・先行勝率0.646・差し届く率0.009と前が圧倒的に有利。内外は内比率1.045・外比率0.94で内やや有利。当日同コース結果は0レースのため履歴で判定"
    },
    "horses": [
     {
@@ -8074,8 +8679,7 @@
     ],
     "note": "軸の前走勝ち馬が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:30:57+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-浦和-05": {
    "version": "original-v2",
@@ -8098,10 +8702,13 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "inner",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態はドシエで不明のため、馬場状態による補正は入れない",
+    "frameNote": "内比率1.045・外比率0.94で内枠がやや有利。外枠の先行馬は内を取るまでの消耗を見る",
+    "note": "浦和ダート履歴1218レースで前残り率0.925・先行勝率0.646。距離帯1500mは296レースで前残り率0.872・先行勝率0.551と他距離より差しが届くが依然前有利。内外は内比率1.045・外比率0.94で内やや有利。当日同コース結果は0レースのため履歴で判定"
    },
    "horses": [
     {
@@ -8412,8 +9019,7 @@
     ],
     "note": "軸の先行馬が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-浦和-06": {
    "version": "original-v2",
@@ -8436,10 +9042,50 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "inner",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態はドシエで不明のため、馬場状態による補正は入れない",
+    "frameNote": "内比率1.045・外比率0.94で内枠がやや有利。外枠の先行馬は内を取るまでの消耗を見る",
+    "note": "浦和ダート履歴1218レースで前残り率0.925・先行勝率0.646・差し届く率0.009と前が圧倒的に有利。内外は内比率1.045・外比率0.94で内やや有利。当日同コース結果は0レースのため履歴で判定。距離帯は767レースで前残り率0.939と短距離でも前が残る",
+    "reread": {
+     "status": "behind",
+     "checkedAt": "2026-12-25T13:47:08+09:00",
+     "measuredRaces": 3,
+     "finishedRaces": 4,
+     "measured": {
+      "judgeable": true,
+      "frontBack": "front",
+      "innerOuter": "neutral",
+      "frontRate": 0.667,
+      "backRate": 0.0,
+      "innerRate": 0.444,
+      "outerRate": 0.444
+     },
+     "aggregate": {
+      "races": 3,
+      "top3": 9,
+      "top3Front": 6,
+      "top3Mid": 0,
+      "top3Back": 0,
+      "top3Inner": 4,
+      "top3Outer": 4
+     },
+     "morningBias": {
+      "frontBack": "front",
+      "innerOuter": "inner",
+      "source": "history"
+     },
+     "currentBias": {
+      "frontBack": "front",
+      "innerOuter": "inner"
+     },
+     "reversed": true,
+     "morningReversed": true,
+     "signature": "front/neutral@3",
+     "note": "同場・同馬場の当日確定 3 レース分を実測。発走済み 4 レースのうち1 レース分は結果がまだ反映されておらず実測が追いついていない。朝の判定（前後=front／内外=inner）と実測（前後=front／内外=neutral）が逆転。"
+    }
    },
    "horses": [
     {
@@ -8765,8 +9411,7 @@
     ],
     "note": "軸の800m勝ち馬が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-浦和-07": {
    "version": "original-v2",
@@ -8790,10 +9435,13 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "inner",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態はドシエで不明のため、馬場状態による補正は入れない",
+    "frameNote": "内比率1.045・外比率0.94で内枠がやや有利。外枠の先行馬は内を取るまでの消耗を見る",
+    "note": "浦和ダート履歴1218レースで前残り率0.925・先行勝率0.646・差し届く率0.009と前が圧倒的に有利。内外は内比率1.045・外比率0.94で内やや有利。当日同コース結果は0レースのため履歴で判定。距離帯は767レースで前残り率0.939と短距離でも前が残る"
    },
    "horses": [
     {
@@ -9123,8 +9771,7 @@
     ],
     "note": "軸の800m3連勝馬が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-浦和-08": {
    "version": "original-v2",
@@ -9146,10 +9793,13 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "inner",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態はドシエで不明のため、馬場状態による補正は入れない",
+    "frameNote": "内比率1.045・外比率0.94で内枠がやや有利。外枠の先行馬は内を取るまでの消耗を見る",
+    "note": "浦和ダート履歴1218レースで前残り率0.925・先行勝率0.646・差し届く率0.009と前が圧倒的に有利。内外は内比率1.045・外比率0.94で内やや有利。当日同コース結果は0レースのため履歴で判定"
    },
    "horses": [
     {
@@ -9305,8 +9955,7 @@
     ],
     "note": "無敗馬と1400mで2着を続ける馬の上位2頭が抜けているため馬連にした"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-浦和-09": {
    "version": "original-v2",
@@ -9328,10 +9977,50 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "inner",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態はドシエで不明のため、馬場状態による補正は入れない",
+    "frameNote": "内比率1.045・外比率0.94で内枠がやや有利。外枠の先行馬は内を取るまでの消耗を見る",
+    "note": "浦和ダート履歴1218レースで前残り率0.925・先行勝率0.646・差し届く率0.009と前が圧倒的に有利。内外は内比率1.045・外比率0.94で内やや有利。当日同コース結果は0レースのため履歴で判定",
+    "reread": {
+     "status": "behind",
+     "checkedAt": "2026-12-25T13:47:54+09:00",
+     "measuredRaces": 3,
+     "finishedRaces": 4,
+     "measured": {
+      "judgeable": true,
+      "frontBack": "front",
+      "innerOuter": "neutral",
+      "frontRate": 0.667,
+      "backRate": 0.0,
+      "innerRate": 0.444,
+      "outerRate": 0.444
+     },
+     "aggregate": {
+      "races": 3,
+      "top3": 9,
+      "top3Front": 6,
+      "top3Mid": 0,
+      "top3Back": 0,
+      "top3Inner": 4,
+      "top3Outer": 4
+     },
+     "morningBias": {
+      "frontBack": "front",
+      "innerOuter": "inner",
+      "source": "history"
+     },
+     "currentBias": {
+      "frontBack": "front",
+      "innerOuter": "inner"
+     },
+     "reversed": true,
+     "morningReversed": true,
+     "signature": "front/neutral@3",
+     "note": "同場・同馬場の当日確定 3 レース分を実測。発走済み 4 レースのうち1 レース分は結果がまだ反映されておらず実測が追いついていない。朝の判定（前後=front／内外=inner）と実測（前後=front／内外=neutral）が逆転。"
+    }
    },
    "horses": [
     {
@@ -9669,8 +10358,7 @@
     ],
     "note": "軸の前走2着馬が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-浦和-10": {
    "version": "original-v2",
@@ -9691,10 +10379,13 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "inner",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態はドシエで不明のため、馬場状態による補正は入れない",
+    "frameNote": "内比率1.045・外比率0.94で内枠がやや有利。外枠の先行馬は内を取るまでの消耗を見る",
+    "note": "浦和ダート履歴1218レースで前残り率0.925・先行勝率0.646。距離帯1500mは296レースで前残り率0.872・先行勝率0.551と他距離より差しが届くが依然前有利。内外は内比率1.045・外比率0.94で内やや有利。当日同コース結果は0レースのため履歴で判定"
    },
    "horses": [
     {
@@ -10003,8 +10694,7 @@
     ],
     "note": "軸の1500m安定馬が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-浦和-11": {
    "version": "original-v2",
@@ -10027,10 +10717,50 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "inner",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態はドシエで不明のため、馬場状態による補正は入れない",
+    "frameNote": "内比率1.045・外比率0.94で内枠がやや有利。外枠の先行馬は内を取るまでの消耗を見る",
+    "note": "浦和ダート履歴1218レースで前残り率0.925・先行勝率0.646・差し届く率0.009と前が圧倒的に有利。内外は内比率1.045・外比率0.94で内やや有利。当日同コース結果は0レースのため履歴で判定。追加材料でも当日のタイム傾向は比較可能レース0件で判定不能のため、バイアスは履歴のみで判定した",
+    "reread": {
+     "status": "no-races-yet",
+     "checkedAt": "2026-12-25T10:49:50+09:00",
+     "measuredRaces": 0,
+     "finishedRaces": 0,
+     "measured": {
+      "judgeable": false,
+      "frontBack": null,
+      "innerOuter": null,
+      "frontRate": null,
+      "backRate": null,
+      "innerRate": null,
+      "outerRate": null
+     },
+     "aggregate": {
+      "races": 0,
+      "top3": 0,
+      "top3Front": 0,
+      "top3Mid": 0,
+      "top3Back": 0,
+      "top3Inner": 0,
+      "top3Outer": 0
+     },
+     "morningBias": {
+      "frontBack": "front",
+      "innerOuter": "inner",
+      "source": "history"
+     },
+     "currentBias": {
+      "frontBack": "front",
+      "innerOuter": "inner"
+     },
+     "reversed": false,
+     "morningReversed": false,
+     "signature": null,
+     "note": "同場・同馬場の当日確定 0 レース分を実測。当日の確定レースがまだ無く、朝の履歴傾向のまま（実測で確認されていない）。"
+    }
    },
    "horses": [
     {
@@ -10379,8 +11109,7 @@
     ],
     "note": "軸の浦和1400m実績馬が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-浦和-12": {
    "version": "original-v2",
@@ -10403,10 +11132,13 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "inner",
-    "innerOuterSource": "today",
-    "todayRaces": 3
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "馬場状態はドシエで不明のため、馬場状態による補正は入れない",
+    "frameNote": "内比率1.045・外比率0.94で内枠がやや有利。外枠の先行馬は内を取るまでの消耗を見る",
+    "note": "浦和ダート履歴1218レースで前残り率0.925・先行勝率0.646。距離帯2000mは155レースで前残り率0.961・先行勝率0.716・差し届く率0.0と前が最も残る。内外は内比率1.045・外比率0.94で内やや有利。当日同コース結果は0レースのため履歴で判定"
    },
    "horses": [
     {
@@ -10732,8 +11464,7 @@
     ],
     "note": "軸の2000m連勝馬が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-金沢-01": {
    "version": "original-v2",
@@ -11066,7 +11797,7 @@
     ],
     "note": "軸9番の前走差0.1秒が抜けており堅いと見て、相手混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-金沢-02": {
    "version": "original-v2",
@@ -11373,7 +12104,7 @@
     ],
     "note": "連勝中の逃げ馬1番を軸に、相手が混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-金沢-03": {
    "version": "original-v2",
@@ -11693,7 +12424,7 @@
     ],
     "note": "A2実績のある2番を軸に、相手混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-金沢-04": {
    "version": "original-v2",
@@ -11716,9 +12447,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
+    "innerOuter": "inner",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。前残り傾向が強いコースなので脚質を優先して読んだ",
+    "frameNote": "内1.036・外0.973で内枠がやや有利。外枠の先行馬は消耗を割り引いた",
+    "note": "金沢ダート履歴1770レースで前残り率0.897・前の勝率0.635・後方差し率0.059と前が圧倒的に残る。内外は内1.036・中1.004・外0.973で内がやや有利。当日同コース実測は0レースのため履歴で判定 距離帯1400は919レースで前残り率0.901・前勝率0.622"
    },
    "horses": [
     {
@@ -12008,8 +12742,7 @@
     ],
     "note": "近5走全て3着内の10番を軸に、相手混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-金沢-05": {
    "version": "original-v2",
@@ -12032,9 +12765,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
+    "innerOuter": "inner",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。前残り傾向が強いコースなので脚質を優先して読んだ",
+    "frameNote": "内1.036・外0.973で内枠がやや有利。外枠の先行馬は消耗を割り引いた",
+    "note": "金沢ダート履歴1770レースで前残り率0.897・前の勝率0.635・後方差し率0.059と前が圧倒的に残る。内外は内1.036・中1.004・外0.973で内がやや有利。当日同コース実測は0レースのため履歴で判定 距離帯1500は833レースで前残り率0.9・前勝率0.66・差し率0.054"
    },
    "horses": [
     {
@@ -12287,8 +13023,7 @@
     ],
     "note": "着差最小の4番を軸に、相手混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-金沢-06": {
    "version": "original-v2",
@@ -12310,9 +13045,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
+    "innerOuter": "inner",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。前残り傾向が強いコースなので脚質を優先して読んだ",
+    "frameNote": "内1.036・外0.973で内枠がやや有利。外枠の先行馬は消耗を割り引いた",
+    "note": "金沢ダート履歴1770レースで前残り率0.897・前の勝率0.635・後方差し率0.059と前が圧倒的に残る。内外は内1.036・中1.004・外0.973で内がやや有利。当日同コース実測は0レースのため履歴で判定 距離帯1400は919レースで前残り率0.901・前勝率0.622"
    },
    "horses": [
     {
@@ -12602,8 +13340,7 @@
     ],
     "note": "先行できる3番を軸に、相手混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-金沢-07": {
    "version": "original-v2",
@@ -12626,9 +13363,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
+    "innerOuter": "inner",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。前残り傾向が強いコースなので脚質を優先して読んだ",
+    "frameNote": "内1.036・外0.973で内枠がやや有利。外枠の先行馬は消耗を割り引いた",
+    "note": "金沢ダート履歴1770レースで前残り率0.897・前の勝率0.635・後方差し率0.059と前が圧倒的に残る。内外は内1.036・中1.004・外0.973で内がやや有利。当日同コース実測は0レースのため履歴で判定 距離帯1400は919レースで前残り率0.901・前勝率0.622"
    },
    "horses": [
     {
@@ -12926,8 +13666,7 @@
     ],
     "note": "逃げ切り実績のある6番を軸に、相手混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-金沢-08": {
    "version": "original-v2",
@@ -12951,9 +13690,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
+    "innerOuter": "inner",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。前残り傾向が強いコースなので脚質を優先して読んだ",
+    "frameNote": "内1.036・外0.973で内枠がやや有利。外枠の先行馬は消耗を割り引いた",
+    "note": "金沢ダート履歴1770レースで前残り率0.897・前の勝率0.635・後方差し率0.059と前が圧倒的に残る。内外は内1.036・中1.004・外0.973で内がやや有利。当日同コース実測は0レースのため履歴で判定 距離帯1400は919レースで前残り率0.901・前勝率0.622"
    },
    "horses": [
     {
@@ -13247,8 +13989,7 @@
     ],
     "note": "前走勝ちの2番を軸に、相手混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-金沢-09": {
    "version": "original-v2",
@@ -13270,9 +14011,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
+    "innerOuter": "inner",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。前残り傾向が強いコースなので脚質を優先して読んだ",
+    "frameNote": "内1.036・外0.973で内枠がやや有利。外枠の先行馬は消耗を割り引いた",
+    "note": "金沢ダート履歴1770レースで前残り率0.897・前の勝率0.635・後方差し率0.059と前が圧倒的に残る。内外は内1.036・中1.004・外0.973で内がやや有利。当日同コース実測は0レースのため履歴で判定 距離帯1500は833レースで前残り率0.9・前勝率0.66・差し率0.054"
    },
    "horses": [
     {
@@ -13599,8 +14343,7 @@
     ],
     "note": "C1で僅差が続く7番を軸に、相手混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-金沢-10": {
    "version": "original-v2",
@@ -13624,9 +14367,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
+    "innerOuter": "inner",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。前残り傾向が強いコースなので脚質を優先して読んだ",
+    "frameNote": "内1.036・外0.973で内枠がやや有利。外枠の先行馬は消耗を割り引いた",
+    "note": "金沢ダート履歴1770レースで前残り率0.897・前の勝率0.635・後方差し率0.059と前が圧倒的に残る。内外は内1.036・中1.004・外0.973で内がやや有利。当日同コース実測は0レースのため履歴で判定 距離帯1400は919レースで前残り率0.901・前勝率0.622"
    },
    "horses": [
     {
@@ -13920,8 +14666,7 @@
     ],
     "note": "B2で最も安定する6番を軸に、相手混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-金沢-11": {
    "version": "original-v2",
@@ -13946,9 +14691,12 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
+    "innerOuter": "inner",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。前残り傾向が強いコースなので脚質を優先して読んだ",
+    "frameNote": "内1.036・外0.973で内枠がやや有利。外枠の先行馬は消耗を割り引いた",
+    "note": "金沢ダート履歴1770レースで前残り率0.897・前の勝率0.635・後方差し率0.059と前が圧倒的に残る。内外は内1.036・中1.004・外0.973で内がやや有利。当日同コース実測は0レースのため履歴で判定 距離帯1400は919レースで前残り率0.901・前勝率0.622"
    },
    "horses": [
     {
@@ -14274,8 +15022,7 @@
     ],
     "note": "連勝実績のある8番を軸に、相手混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   },
   "nar-2026-12-25-金沢-12": {
    "version": "original-v2",
@@ -14299,9 +15046,49 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "neutral",
+    "innerOuter": "inner",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 0,
+    "goingNote": "馬場状態は材料で不明。前残り傾向が強いコースなので脚質を優先して読んだ",
+    "frameNote": "内1.036・外0.973で内枠がやや有利。外枠の先行馬は消耗を割り引いた",
+    "note": "金沢ダート履歴1770レースで前残り率0.897・前の勝率0.635・後方差し率0.059と前が圧倒的に残る。内外は内1.036・中1.004・外0.973で内がやや有利。当日同コース実測は0レースのため履歴で判定 当日のタイム傾向は追加材料で対象0レース・判定不能のため履歴判定をそのまま使った",
+    "reread": {
+     "status": "no-races-yet",
+     "checkedAt": "2026-12-25T10:50:25+09:00",
+     "measuredRaces": 0,
+     "finishedRaces": 0,
+     "measured": {
+      "judgeable": false,
+      "frontBack": null,
+      "innerOuter": null,
+      "frontRate": null,
+      "backRate": null,
+      "innerRate": null,
+      "outerRate": null
+     },
+     "aggregate": {
+      "races": 0,
+      "top3": 0,
+      "top3Front": 0,
+      "top3Mid": 0,
+      "top3Back": 0,
+      "top3Inner": 0,
+      "top3Outer": 0
+     },
+     "morningBias": {
+      "frontBack": "front",
+      "innerOuter": "inner",
+      "source": "history"
+     },
+     "currentBias": {
+      "frontBack": "front",
+      "innerOuter": "inner"
+     },
+     "reversed": false,
+     "morningReversed": false,
+     "signature": null,
+     "note": "同場・同馬場の当日確定 0 レース分を実測。当日の確定レースがまだ無く、朝の履歴傾向のまま（実測で確認されていない）。"
+    }
    },
    "horses": [
     {
@@ -14607,378 +15394,7 @@
     ],
     "note": "標準時計を近5走全て上回る6番を軸に、相手混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:51:14+09:00"
-  },
-  "nar-2026-12-25-大井-02": {
-   "version": "original-v2",
-   "label": "オリジナル",
-   "method": "owner-procedure-researched-v1",
-   "generation": "researched",
-   "oddsUsed": false,
-   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
-   "aggregateThrough": "",
-   "scenario": {
-    "pace": "スロー",
-    "leadCount": 1,
-    "leadHorses": [
-     4
-    ],
-    "favoredPositions": "好位〜中団",
-    "note": "全馬デビュー戦級でハナ候補は読めず、高橋優騎手の序盤傾向（中央値0.643）から4番が前に行く想定でスロー"
-   },
-   "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 0
-   },
-   "horses": [
-    {
-     "horseNumber": 1,
-     "abilityScore": 7.0,
-     "abilityRank": 1,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 7.0,
-     "probability": 0.351,
-     "mark": "◎",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料は無いが、西啓太騎手は通算330戦30勝・勝率0.0909、大井150戦14勝と騎手材料が最上位"
-      },
-      {
-       "step": "jockey",
-       "label": "西啓太騎手の序盤位置の中央値0.462と中団から運べる傾向も1800のデビュー戦向き"
-      }
-     ]
-    },
-    {
-     "horseNumber": 2,
-     "abilityScore": 3.0,
-     "abilityRank": 5,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 3.0,
-     "probability": 0.0709,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
-      },
-      {
-       "step": "pace",
-       "label": "2枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
-      }
-     ]
-    },
-    {
-     "horseNumber": 3,
-     "abilityScore": 1.0,
-     "abilityRank": 7,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 1.0,
-     "probability": 0.0318,
-     "mark": "注",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "12月4日大井1400で着順0（完走扱いでない記録）のみで評価はできないが、この組で唯一実戦を経験している点だけ警戒"
-      },
-      {
-       "step": "fine",
-       "label": "休養21日で再び使われており、実戦経験そのものは他馬にない材料"
-      }
-     ]
-    },
-    {
-     "horseNumber": 4,
-     "abilityScore": 5.0,
-     "abilityRank": 3,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 5.0,
-     "probability": 0.1577,
-     "mark": "▲",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料は無いが、斤量52.0と他馬より3kg軽く、高橋優騎手は通算108戦6勝"
-      },
-      {
-       "step": "fine",
-       "label": "52.0kgの斤量差は1800のデビュー戦で無視できない微調整材料"
-      }
-     ]
-    },
-    {
-     "horseNumber": 5,
-     "abilityScore": 6.0,
-     "abilityRank": 2,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 6.0,
-     "probability": 0.2353,
-     "mark": "○",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料は無いが、吉井章騎手は通算155戦13勝・勝率0.0839で全て大井の数字"
-      },
-      {
-       "step": "jockey",
-       "label": "吉井章騎手の大井専属の数字（155戦13勝）はこの組では上位の材料"
-      }
-     ]
-    },
-    {
-     "horseNumber": 6,
-     "abilityScore": 2.0,
-     "abilityRank": 6,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 2.0,
-     "probability": 0.0475,
-     "mark": "☆",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
-      },
-      {
-       "step": "pace",
-       "label": "6枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
-      }
-     ]
-    },
-    {
-     "horseNumber": 7,
-     "abilityScore": 4.0,
-     "abilityRank": 4,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 4.0,
-     "probability": 0.1057,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
-      },
-      {
-       "step": "pace",
-       "label": "7枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
-      }
-     ]
-    }
-   ],
-   "ticketPlan": {
-    "type": "見送り",
-    "axis": [],
-    "partners": [],
-    "combos": [],
-    "note": "全馬がデビュー戦で近走材料が無く、確信を持てる軸がいないため見送り"
-   },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:30:57+09:00"
-  },
-  "nar-2026-12-25-大井-03": {
-   "version": "original-v2",
-   "label": "オリジナル",
-   "method": "owner-procedure-researched-v1",
-   "generation": "researched",
-   "oddsUsed": false,
-   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
-   "aggregateThrough": "",
-   "scenario": {
-    "pace": "平均",
-    "leadCount": 2,
-    "leadHorses": [
-     3,
-     1
-    ],
-    "favoredPositions": "好位",
-    "note": "デビュー戦のみで脚質は騎手の序盤傾向から推すしかなく、中央値0.417の藤田凌・阿部龍の2頭が前に行く形で平均"
-   },
-   "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 0
-   },
-   "horses": [
-    {
-     "horseNumber": 1,
-     "abilityScore": 7.0,
-     "abilityRank": 2,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 7.0,
-     "probability": 0.2304,
-     "mark": "○",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料は無いが、阿部龍騎手は通算289戦30勝・勝率0.1038と勝率は最上位"
-      },
-      {
-       "step": "jockey",
-       "label": "阿部龍騎手も序盤位置の中央値0.417と前に行ける傾向で、大井では17戦0勝なのが割り引き"
-      }
-     ]
-    },
-    {
-     "horseNumber": 2,
-     "abilityScore": 3.0,
-     "abilityRank": 6,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 3.0,
-     "probability": 0.0465,
-     "mark": "☆",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
-      },
-      {
-       "step": "pace",
-       "label": "2枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
-      }
-     ]
-    },
-    {
-     "horseNumber": 3,
-     "abilityScore": 8.0,
-     "abilityRank": 1,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 8.0,
-     "probability": 0.3437,
-     "mark": "◎",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料は無いが、藤田凌騎手は通算180戦18勝・勝率0.100、大井164戦17勝と騎手材料が最上位"
-      },
-      {
-       "step": "jockey",
-       "label": "藤田凌騎手の序盤位置の中央値0.417はこの組で最も前に行ける傾向で、1200の前残りにも合う"
-      }
-     ]
-    },
-    {
-     "horseNumber": 4,
-     "abilityScore": 1.0,
-     "abilityRank": 8,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 1.0,
-     "probability": 0.0209,
-     "mark": "",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、残す根拠が最も薄い"
-      }
-     ]
-    },
-    {
-     "horseNumber": 5,
-     "abilityScore": 2.0,
-     "abilityRank": 7,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 2.0,
-     "probability": 0.0312,
-     "mark": "注",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無いが、セン馬で斤量55.0、材料不足の中で警戒だけ置く"
-      },
-      {
-       "step": "fine",
-       "label": "セン馬で斤量55.0と牡馬と同じ斤量だが、デビュー戦で材料が無い分は警戒の注止まりとし本線には入れない"
-      }
-     ]
-    },
-    {
-     "horseNumber": 6,
-     "abilityScore": 6.0,
-     "abilityRank": 3,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 6.0,
-     "probability": 0.1544,
-     "mark": "▲",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料は無いが、鷹見陸騎手は直近30日23戦3勝・勝率0.1304と直近の勢いが最上位"
-      },
-      {
-       "step": "jockey",
-       "label": "鷹見陸騎手の直近勝率0.1304はこの組の騎手材料で一番の後押し"
-      }
-     ]
-    },
-    {
-     "horseNumber": 7,
-     "abilityScore": 5.0,
-     "abilityRank": 4,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 5.0,
-     "probability": 0.1035,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
-      },
-      {
-       "step": "pace",
-       "label": "7枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
-      }
-     ]
-    },
-    {
-     "horseNumber": 8,
-     "abilityScore": 4.0,
-     "abilityRank": 5,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 4.0,
-     "probability": 0.0694,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
-      },
-      {
-       "step": "pace",
-       "label": "8枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
-      }
-     ]
-    }
-   ],
-   "ticketPlan": {
-    "type": "見送り",
-    "axis": [],
-    "partners": [],
-    "combos": [],
-    "note": "全馬デビュー戦で近走材料が無く、騎手材料だけでは軸を決められないため見送り"
-   },
-   "researchedAt": "2026-12-25T13:21:16+09:00",
-   "biasRefreshedAt": "2026-12-25T13:30:57+09:00"
+   "researchedAt": "2026-12-25T13:51:50+09:00"
   }
- },
- "withheld": {}
+ }
 }
