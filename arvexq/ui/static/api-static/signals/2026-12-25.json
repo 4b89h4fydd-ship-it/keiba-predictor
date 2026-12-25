@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updatedAt": "2026-12-25T14:00:52+09:00",
+ "updatedAt": "2026-12-25T14:19:12+09:00",
  "races": {
   "nar-2026-12-25-名古屋-03": [
    {
@@ -14,19 +14,19 @@
    {
     "number": 1,
     "name": "グラスアロー",
-    "winOdds": 6.2,
+    "winOdds": 5.2,
     "role": "winPlace"
    },
    {
     "number": 2,
     "name": "キングオブストーム",
-    "winOdds": 1.1,
+    "winOdds": 1.2,
     "role": "winPlace"
    },
    {
     "number": 6,
     "name": "クールシェリー",
-    "winOdds": 151.3,
+    "winOdds": 121.9,
     "role": "winPlace"
    }
   ],
@@ -34,13 +34,13 @@
    {
     "number": 1,
     "name": "ウィルアイガー",
-    "winOdds": 45,
+    "winOdds": 28.3,
     "role": "winPlace"
    },
    {
     "number": 4,
     "name": "ブルーオンピンク",
-    "winOdds": 17.8,
+    "winOdds": 11.9,
     "role": "winPlace"
    }
   ],
@@ -48,13 +48,13 @@
    {
     "number": 1,
     "name": "ノーブルウェザー",
-    "winOdds": 62.7,
+    "winOdds": 25.3,
     "role": "win"
    },
    {
     "number": 7,
     "name": "マサハヤルージュ",
-    "winOdds": 12.5,
+    "winOdds": 10.4,
     "role": "winPlace"
    }
   ],
@@ -68,7 +68,7 @@
    {
     "number": 7,
     "name": "ベストスカイ",
-    "winOdds": 21.2,
+    "winOdds": 21.3,
     "role": "winPlace"
    }
   ],
@@ -82,7 +82,7 @@
    {
     "number": 5,
     "name": "ビッグベッター",
-    "winOdds": 59.2,
+    "winOdds": 59.4,
     "role": "winPlace"
    }
   ],
@@ -90,7 +90,7 @@
    {
     "number": 2,
     "name": "エイシンピサロ",
-    "winOdds": 8.2,
+    "winOdds": 9,
     "role": "winPlace"
    }
   ],
@@ -98,13 +98,13 @@
    {
     "number": 2,
     "name": "ブルーアンビエンス",
-    "winOdds": 15.9,
+    "winOdds": 16.1,
     "role": "winPlace"
    },
    {
     "number": 4,
     "name": "アルダ",
-    "winOdds": 180.2,
+    "winOdds": 181.9,
     "role": "winPlace"
    },
    {
@@ -118,7 +118,7 @@
    {
     "number": 8,
     "name": "フォーサイドナイン",
-    "winOdds": 45.5,
+    "winOdds": 46.2,
     "role": "winPlace"
    }
   ],
@@ -126,7 +126,7 @@
    {
     "number": 7,
     "name": "トータルダイヤ",
-    "winOdds": 10.9,
+    "winOdds": 11.1,
     "role": "winPlace"
    }
   ],
@@ -134,7 +134,7 @@
    {
     "number": 4,
     "name": "ウィルオーラ",
-    "winOdds": 4.7,
+    "winOdds": 4.1,
     "role": "win"
    }
   ],
@@ -162,7 +162,7 @@
    {
     "number": 4,
     "name": "マルノアンナ",
-    "winOdds": 4,
+    "winOdds": 5.6,
     "role": "winPlace"
    }
   ],
@@ -170,13 +170,13 @@
    {
     "number": 5,
     "name": "タツノドリーム",
-    "winOdds": 14.4,
+    "winOdds": 11.7,
     "role": "winPlace"
    },
    {
     "number": 9,
     "name": "タカラバディウス",
-    "winOdds": 28.2,
+    "winOdds": 26.9,
     "role": "winPlace"
    }
   ],
@@ -184,13 +184,13 @@
    {
     "number": 3,
     "name": "シェナノクインサー",
-    "winOdds": 13.7,
+    "winOdds": 15.8,
     "role": "winPlace"
    },
    {
     "number": 7,
     "name": "クラオウリュウ",
-    "winOdds": 28.3,
+    "winOdds": 22.2,
     "role": "winPlace"
    }
   ],
@@ -198,13 +198,13 @@
    {
     "number": 3,
     "name": "クアダングル",
-    "winOdds": 6.5,
+    "winOdds": 6.7,
     "role": "winPlace"
    },
    {
     "number": 7,
     "name": "ライトビーンズ",
-    "winOdds": 8.7,
+    "winOdds": 8.8,
     "role": "winPlace"
    }
   ],
@@ -212,13 +212,13 @@
    {
     "number": 10,
     "name": "イエスユイキャン",
-    "winOdds": 6.9,
+    "winOdds": 7.1,
     "role": "winPlace"
    },
    {
     "number": 11,
     "name": "オーデンリッキー",
-    "winOdds": 23.5,
+    "winOdds": 19.9,
     "role": "winPlace"
    }
   ],
@@ -232,7 +232,7 @@
    {
     "number": 10,
     "name": "エニーサンダー",
-    "winOdds": 6.7,
+    "winOdds": 6.1,
     "role": "winPlace"
    }
   ],
@@ -240,19 +240,19 @@
    {
     "number": 2,
     "name": "ピーチピーチ",
-    "winOdds": 17.7,
+    "winOdds": 17.2,
     "role": "winPlace"
    },
    {
     "number": 10,
     "name": "ハナチルサト",
-    "winOdds": 17.7,
+    "winOdds": 18,
     "role": "winPlace"
    },
    {
     "number": 11,
     "name": "カイトキング",
-    "winOdds": 34.7,
+    "winOdds": 35.7,
     "role": "winPlace"
    }
   ],
@@ -260,7 +260,7 @@
    {
     "number": 7,
     "name": "ビリーヴィン",
-    "winOdds": 48.1,
+    "winOdds": 47.9,
     "role": "winPlace"
    }
   ],
@@ -276,7 +276,7 @@
    {
     "number": 10,
     "name": "ミリアドタレント",
-    "winOdds": 32.1,
+    "winOdds": 30,
     "role": "win"
    }
   ],
@@ -292,7 +292,7 @@
    {
     "number": 11,
     "name": "セイエイ",
-    "winOdds": 13.5,
+    "winOdds": 14.1,
     "role": "win"
    }
   ]
