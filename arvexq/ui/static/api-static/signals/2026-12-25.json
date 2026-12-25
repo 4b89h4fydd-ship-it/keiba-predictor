@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updatedAt": "2026-12-25T17:33:35+09:00",
+ "updatedAt": "2026-12-25T17:46:30+09:00",
  "races": {
   "nar-2026-12-25-名古屋-03": [
    {
@@ -98,19 +98,19 @@
    {
     "number": 2,
     "name": "ブルーアンビエンス",
-    "winOdds": 3.4,
+    "winOdds": 2.5,
     "role": "winPlace"
    },
    {
     "number": 4,
     "name": "アルダ",
-    "winOdds": 31.7,
+    "winOdds": 81.9,
     "role": "winPlace"
    },
    {
     "number": 8,
     "name": "アミナス",
-    "winOdds": 2.1,
+    "winOdds": 2,
     "role": "winPlace"
    }
   ],
@@ -118,7 +118,7 @@
    {
     "number": 8,
     "name": "フォーサイドナイン",
-    "winOdds": 64.7,
+    "winOdds": 63.8,
     "role": "winPlace"
    }
   ],
@@ -126,7 +126,7 @@
    {
     "number": 7,
     "name": "トータルダイヤ",
-    "winOdds": 11.6,
+    "winOdds": 12.3,
     "role": "winPlace"
    }
   ],
@@ -150,7 +150,7 @@
    {
     "number": 5,
     "name": "ムーンシェイド",
-    "winOdds": 4.3,
+    "winOdds": 4.7,
     "role": "winPlace"
    }
   ],
@@ -164,25 +164,25 @@
    {
     "number": 6,
     "name": "スキーサンダー",
-    "winOdds": 90.7,
+    "winOdds": 108.7,
     "role": "winPlace"
    },
    {
     "number": 8,
     "name": "エリザベートバディ",
-    "winOdds": 15.4,
+    "winOdds": 15,
     "role": "winPlace"
    },
    {
     "number": 13,
     "name": "エベリンテソーロ",
-    "winOdds": 28,
+    "winOdds": 32.7,
     "role": "winPlace"
    },
    {
     "number": 14,
     "name": "マドモアゼルレンヌ",
-    "winOdds": 30.6,
+    "winOdds": 36.7,
     "role": "winPlace"
    }
   ],
@@ -190,19 +190,19 @@
    {
     "number": 11,
     "name": "セイエイ",
-    "winOdds": 8.7,
+    "winOdds": 5,
     "role": "win"
    },
    {
     "number": 13,
     "name": "マイネルボンバー",
-    "winOdds": 23,
+    "winOdds": 19.2,
     "role": "winPlace"
    },
    {
     "number": 15,
     "name": "イモノソーダワリデ",
-    "winOdds": 16.9,
+    "winOdds": 18.3,
     "role": "winPlace"
    }
   ],
@@ -210,31 +210,31 @@
    {
     "number": 4,
     "name": "クアッズ",
-    "winOdds": 83.3,
+    "winOdds": 85.3,
     "role": "winPlace"
    },
    {
     "number": 7,
     "name": "ユニゾン",
-    "winOdds": 8.4,
+    "winOdds": 8.6,
     "role": "winPlace"
    },
    {
     "number": 10,
     "name": "ウータンビート",
-    "winOdds": 26.2,
+    "winOdds": 26.1,
     "role": "winPlace"
    },
    {
     "number": 15,
     "name": "アズライトアスール",
-    "winOdds": 11.8,
+    "winOdds": 11.2,
     "role": "winPlace"
    },
    {
     "number": 16,
     "name": "ヴィラスターリ",
-    "winOdds": 19,
+    "winOdds": 19.3,
     "role": "winPlace"
    }
   ],
@@ -334,19 +334,19 @@
    {
     "number": 2,
     "name": "ピーチピーチ",
-    "winOdds": 16.2,
+    "winOdds": 11.2,
     "role": "winPlace"
    },
    {
     "number": 10,
     "name": "ハナチルサト",
-    "winOdds": 23.5,
+    "winOdds": 31,
     "role": "winPlace"
    },
    {
     "number": 11,
     "name": "カイトキング",
-    "winOdds": 72.5,
+    "winOdds": 157.1,
     "role": "winPlace"
    }
   ],
@@ -354,7 +354,7 @@
    {
     "number": 7,
     "name": "ビリーヴィン",
-    "winOdds": 45.3,
+    "winOdds": 50.9,
     "role": "winPlace"
    }
   ],
@@ -378,7 +378,7 @@
    {
     "number": 2,
     "name": "サンライズスコール",
-    "winOdds": 10.3,
+    "winOdds": 6.7,
     "role": "win"
    }
   ]
