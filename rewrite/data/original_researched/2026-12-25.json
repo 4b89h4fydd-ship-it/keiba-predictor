@@ -6908,50 +6908,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "neutral",
-    "innerOuterSource": "today",
-    "todayRaces": 7,
-    "goingNote": "当日同場・同馬場の確定7レースを実測。3着内21頭で先行圏11頭（frontRate0.524）・後方圏2頭と前有利は朝の履歴判定と一致し、前後バイアスは変わらない",
-    "frameNote": "3着内21頭のうち内寄り4頭・外寄り10頭（outerRate0.476）で、6レース時点の外寄り（0.50）から外有利の閾値（0.50）を下回った。内外は中立に戻し、枠での上乗せ・割り引きはしない",
-    "note": "朝は履歴で前後=front／内外=neutral。当日実測7レースでも前後=front／内外=neutralで朝の判定に戻ったが、前回の読み直し（6レース時点・内外=outer）からは逆転。外寄りで上げた馬を朝の順位に戻し、前残りの評価は実測で裏付けられたものとして変えない",
-    "reread": {
-     "status": "behind",
-     "checkedAt": "2026-12-25T20:17:08+09:00",
-     "measuredRaces": 9,
-     "finishedRaces": 10,
-     "measured": {
-      "judgeable": true,
-      "frontBack": "front",
-      "innerOuter": "neutral",
-      "frontRate": 0.519,
-      "backRate": 0.074,
-      "innerRate": 0.148,
-      "outerRate": 0.481
-     },
-     "aggregate": {
-      "races": 9,
-      "top3": 27,
-      "top3Front": 14,
-      "top3Mid": 5,
-      "top3Back": 2,
-      "top3Inner": 4,
-      "top3Outer": 13
-     },
-     "morningBias": {
-      "frontBack": "front",
-      "innerOuter": "neutral",
-      "source": "history"
-     },
-     "currentBias": {
-      "frontBack": "front",
-      "innerOuter": "neutral"
-     },
-     "reversed": false,
-     "morningReversed": false,
-     "signature": "front/neutral@9",
-     "note": "同場・同馬場の当日確定 9 レース分を実測。発走済み 10 レースのうち1 レース分は結果がまだ反映されておらず実測が追いついていない。"
-    }
+    "innerOuterSource": "history",
+    "todayRaces": 9
    },
    "horses": [
     {
@@ -7357,7 +7317,8 @@
     ],
     "note": "格を上げながらの3連勝で軸が堅く、相手混戦のため軸から6頭流し。実測7レースで内外は中立に戻ったため、外寄りで上げた13番の上乗せを外し相手は朝の並びに戻す"
    },
-   "researchedAt": "2026-12-25T20:18:08+09:00"
+   "researchedAt": "2026-12-25T20:18:08+09:00",
+   "biasRefreshedAt": "2026-12-25T20:19:32+09:00"
   },
   "nar-2026-12-25-浦和-01": {
    "version": "original-v2",
