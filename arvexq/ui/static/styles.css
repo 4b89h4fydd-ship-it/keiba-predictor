@@ -104,6 +104,35 @@ table.racecard td.name .fp-reason{font-size:11px;color:#8f6d00;line-height:1.4;w
 .fp-plan-body{font-size:14px;margin-top:2px}
 .fp-plan-note{font-size:12px;color:#666666;margin-top:2px}
 table.racecard td.name .hname{font-weight:600;font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35}
+/* Method detail (2026-12-26, owner-approved 3-tab shape):
+   出走表・診断 / 展開予想 / 買い目, swapped in only on races the
+   day's method file carries; other races keep the tabs below. */
+.method-marks{display:flex;flex-wrap:wrap;gap:6px 14px;padding:9px 10px;border:1px solid #e0e0e0;border-radius:10px;background:#ffffff;margin:0 0 10px}
+.method-mark-item{font-size:14px;font-weight:700;white-space:nowrap}
+.method-horse{padding:9px 10px;border:1px solid #e0e0e0;border-radius:10px;background:#ffffff;margin:0 0 7px}
+.method-horse.is-scratched{opacity:.55}
+.method-horse-head{display:flex;align-items:center;gap:8px}
+.method-num{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;font-weight:700;font-size:13px;flex:none;border:1px solid rgba(0,0,0,.25)}
+.method-num.waku1{background:#ffffff;color:#000000}
+.method-num.waku2{background:#222222;color:#ffffff}
+.method-num.waku3{background:#e60012;color:#ffffff}
+.method-num.waku4{background:#0055c8;color:#ffffff}
+.method-num.waku5{background:#ffd800;color:#000000}
+.method-num.waku6{background:#009944;color:#ffffff}
+.method-num.waku7{background:#f39800;color:#000000}
+.method-num.waku8{background:#f5a3b7;color:#000000}
+.method-horse-mark{font-weight:700;font-size:16px;min-width:18px;text-align:center;flex:none}
+.method-horse-name{font-weight:600;font-size:15px}
+.method-win-badge{margin-left:auto;background:#dc2626;color:#ffffff;font-weight:700;font-size:13.5px;padding:3px 10px;border-radius:999px;white-space:nowrap;flex:none}
+.method-horse-sub{margin-top:3px;font-size:12px;color:#888888}
+.method-diag{margin-top:5px;font-size:13px;line-height:1.55;color:#222222}
+.method-against{margin-top:3px;font-size:12px;color:#777777;line-height:1.5}
+.method-pace-fig{margin:0 0 8px}
+.method-pace-call{font-size:14px;font-weight:700;line-height:1.6;margin:6px 0 4px}
+.method-pace-note{font-size:13px;line-height:1.65;color:#444444;margin:0 0 8px}
+.method-bet-box{padding:10px 12px;border:1px solid #e0e0e0;border-radius:10px;background:#ffffff;margin:0 0 9px}
+.method-bet-title{font-size:14px;font-weight:700;margin:0 0 5px}
+.method-bet-line{font-size:14px;line-height:1.8}
 /* Detail tabs (2026-12-23): 出走表 / 印・買い目 */
 .race-tabs{display:flex;gap:8px;margin:0 0 10px}
 .race-tab{flex:1;min-height:44px;padding:8px 10px;border:2px solid #bdbdbd;border-radius:10px;background:#ffffff;color:#424242;font-size:16px;font-weight:700;cursor:pointer}
