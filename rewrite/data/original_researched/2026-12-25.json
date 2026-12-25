@@ -6486,20 +6486,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "neutral",
-    "innerOuterSource": "today",
-    "todayRaces": 7,
-    "goingNote": "当日同場・同馬場の確定7レースを実測。3着内21頭で先行圏11頭（frontRate0.524）・後方圏2頭と前有利は朝の履歴判定と一致し、前後バイアスは変わらない",
-    "frameNote": "3着内21頭のうち内寄り4頭・外寄り10頭（outerRate0.476）で、6レース時点の外寄り（0.50）から外有利の閾値（0.50）を下回った。内外は中立に戻し、枠での上乗せ・割り引きはしない",
-    "note": "朝は履歴で前後=front／内外=neutral。当日実測7レースでも前後=front／内外=neutralで朝の判定に戻ったが、前回の読み直し（6レース時点・内外=outer）からは逆転。外寄りで上げた馬を朝の順位に戻し、前残りの評価は実測で裏付けられたものとして変えない",
-    "reread": {
-     "status": "unavailable",
-     "checkedAt": "2026-12-25T19:17:06+09:00",
-     "measuredRaces": null,
-     "finishedRaces": null,
-     "note": "当日の確定結果を取得できず実測バイアスを作れなかった（fetch failed: https://4b89h4fydd-ship-it.github.io/keiba-predictor/api-static/race/nar-2026-12-25-%E5%A4%A7%E4%BA%95-11.json）。この読みは当日の実測で確認されていない。"
-    }
+    "innerOuterSource": "history",
+    "todayRaces": 9
    },
    "horses": [
     {
@@ -6884,7 +6874,8 @@
     ],
     "note": "格と時計が抜けた軸が堅く、相手混戦のため軸から6頭流し。実測7レースで内外は中立に戻ったため、外寄りで上げた11番を▲に戻し相手は朝の並び（3番○）に戻す"
    },
-   "researchedAt": "2026-12-25T19:48:07+09:00"
+   "researchedAt": "2026-12-25T19:48:07+09:00",
+   "biasRefreshedAt": "2026-12-25T19:54:47+09:00"
   },
   "nar-2026-12-25-大井-11": {
    "version": "original-v2",
@@ -6908,50 +6899,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "neutral",
-    "innerOuterSource": "today",
-    "todayRaces": 7,
-    "goingNote": "当日同場・同馬場の確定7レースを実測。3着内21頭で先行圏11頭（frontRate0.524）・後方圏2頭と前有利は朝の履歴判定と一致し、前後バイアスは変わらない",
-    "frameNote": "3着内21頭のうち内寄り4頭・外寄り10頭（outerRate0.476）で、6レース時点の外寄り（0.50）から外有利の閾値（0.50）を下回った。内外は中立に戻し、枠での上乗せ・割り引きはしない",
-    "note": "朝は履歴で前後=front／内外=neutral。当日実測7レースでも前後=front／内外=neutralで朝の判定に戻ったが、前回の読み直し（6レース時点・内外=outer）からは逆転。外寄りで上げた馬を朝の順位に戻し、前残りの評価は実測で裏付けられたものとして変えない",
-    "reread": {
-     "status": "behind",
-     "checkedAt": "2026-12-25T19:47:09+09:00",
-     "measuredRaces": 8,
-     "finishedRaces": 9,
-     "measured": {
-      "judgeable": true,
-      "frontBack": "front",
-      "innerOuter": "outer",
-      "frontRate": 0.542,
-      "backRate": 0.042,
-      "innerRate": 0.167,
-      "outerRate": 0.542
-     },
-     "aggregate": {
-      "races": 8,
-      "top3": 24,
-      "top3Front": 13,
-      "top3Mid": 4,
-      "top3Back": 1,
-      "top3Inner": 4,
-      "top3Outer": 13
-     },
-     "morningBias": {
-      "frontBack": "front",
-      "innerOuter": "neutral",
-      "source": "history"
-     },
-     "currentBias": {
-      "frontBack": "front",
-      "innerOuter": "neutral"
-     },
-     "reversed": true,
-     "morningReversed": true,
-     "signature": "front/outer@8",
-     "note": "同場・同馬場の当日確定 8 レース分を実測。発走済み 9 レースのうち1 レース分は結果がまだ反映されておらず実測が追いついていない。朝の判定（前後=front／内外=neutral）と実測（前後=front／内外=outer）が逆転。"
-    }
+    "innerOuterSource": "history",
+    "todayRaces": 9
    },
    "horses": [
     {
@@ -7357,7 +7308,8 @@
     ],
     "note": "格を上げながらの3連勝で軸が堅く、相手混戦のため軸から6頭流し。実測7レースで内外は中立に戻ったため、外寄りで上げた13番の上乗せを外し相手は朝の並びに戻す"
    },
-   "researchedAt": "2026-12-25T19:48:07+09:00"
+   "researchedAt": "2026-12-25T19:48:07+09:00",
+   "biasRefreshedAt": "2026-12-25T19:54:47+09:00"
   },
   "nar-2026-12-25-浦和-01": {
    "version": "original-v2",
