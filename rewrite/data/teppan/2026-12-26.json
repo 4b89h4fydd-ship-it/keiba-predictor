@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-26",
+ "method": "teppan-benter-v1",
+ "generatedAt": "2026-12-26T08:23:48+09:00",
+ "trainedRaces": 23645,
+ "marketCoef": 1.0498,
+ "threshold": 0.2206,
+ "racesChecked": 36,
+ "minOdds": 1.0,
+ "record": {
+  "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
+  "horses": 1550,
+  "winRate": 0.561,
+  "winROI": 0.92,
+  "placeROI": 0.88
+ },
+ "picks": [
+  {
+   "raceId": "nar-2026-12-26-高知-03",
+   "track": "高知",
+   "raceNumber": 3,
+   "startTime": "16:10",
+   "course": "ダート1400m",
+   "horseNumber": 7,
+   "name": "メイプルリッジ",
+   "morningOdds": 2.0,
+   "score": 0.2607,
+   "reasons": [
+    "キャリアが合っている",
+    "近走の着順が安定している",
+    "距離が前走と近い"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-26-高知-04",
+   "track": "高知",
+   "raceNumber": 4,
+   "startTime": "16:40",
+   "course": "ダート1400m",
+   "horseNumber": 6,
+   "name": "メイショウユズルハ",
+   "morningOdds": 1.8,
+   "score": 0.4954,
+   "reasons": [
+    "この距離での時計が上位",
+    "近走のスピードが上位",
+    "前に行ける（先行力がある）"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-26-高知-11",
+   "track": "高知",
+   "raceNumber": 11,
+   "startTime": "20:20",
+   "course": "ダート1300m",
+   "horseNumber": 10,
+   "name": "クレド",
+   "morningOdds": 4.3,
+   "score": 0.266,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "近走のスピードが上位",
+    "キャリアが合っている"
+   ]
+  }
+ ]
+}
