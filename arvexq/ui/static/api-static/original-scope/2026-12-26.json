@@ -241,10 +241,38 @@
    "inScope": false
   },
   "nar-2026-12-26-佐賀-11": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "堅い",
+    "reason": "新形式の◎4番テイエムダイタカは3着内率96%のS評価で、2番手に55%の差をつけた抜けた形。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "combos": [
+       [
+        4
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "combos": [
+       [
+        4
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 4,
+    "horseName": "テイエムダイタカ",
+    "morningOdds": null,
+    "reasons": []
+   }
   },
   "nar-2026-12-26-佐賀-12": {
    "categories": [],
@@ -337,66 +365,16 @@
    "inScope": false
   },
   "nar-2026-12-26-高知-03": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：キャリアが合っている・近走の着順が安定している・距離が前走と近い。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        7
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 7,
-    "horseName": "メイプルリッジ",
-    "morningOdds": 2.0,
-    "reasons": [
-     "キャリアが合っている",
-     "近走の着順が安定している",
-     "距離が前走と近い"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-26-高知-04": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：この距離での時計が上位・近走のスピードが上位・前に行ける（先行力がある）。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        6
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 6,
-    "horseName": "メイショウユズルハ",
-    "morningOdds": 1.8,
-    "reasons": [
-     "この距離での時計が上位",
-     "近走のスピードが上位",
-     "前に行ける（先行力がある）"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-26-高知-05": {
    "categories": [
@@ -407,10 +385,38 @@
    "inScope": true
   },
   "nar-2026-12-26-高知-06": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "堅い",
+    "reason": "新形式の◎8番キーチデッドミラーは3着内率72%のS評価で、2番手に52%の差をつけた抜けた形。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "combos": [
+       [
+        8
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
+      "combos": [
+       [
+        8
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 8,
+    "horseName": "キーチデッドミラー",
+    "morningOdds": null,
+    "reasons": []
+   }
   },
   "nar-2026-12-26-高知-07": {
    "categories": [],
@@ -437,19 +443,33 @@
    "inScope": false
   },
   "nar-2026-12-26-高知-11": {
+   "categories": [],
+   "grade": null,
+   "circuit": "nar",
+   "inScope": false
+  },
+  "nar-2026-12-26-高知-12": {
    "categories": [
+    "kochiFinal",
     "seisen"
    ],
    "grade": null,
    "circuit": "nar",
    "inScope": true,
    "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・近走のスピードが上位・キャリアが合っている。",
+    "category": "堅い",
+    "reason": "新形式の◎10番グランパリッシュは3着内率71%のS評価で、2番手に53%の差をつけた抜けた形。",
     "plan": [
      {
       "kind": "単勝",
-      "label": "鉄板",
+      "combos": [
+       [
+        10
+       ]
+      ]
+     },
+     {
+      "kind": "複勝",
       "combos": [
        [
         10
@@ -458,22 +478,10 @@
      }
     ],
     "horseNumber": 10,
-    "horseName": "クレド",
-    "morningOdds": 4.3,
-    "reasons": [
-     "前に行ける（先行力がある）",
-     "近走のスピードが上位",
-     "キャリアが合っている"
-    ]
+    "horseName": "グランパリッシュ",
+    "morningOdds": null,
+    "reasons": []
    }
-  },
-  "nar-2026-12-26-高知-12": {
-   "categories": [
-    "kochiFinal"
-   ],
-   "grade": null,
-   "circuit": "nar",
-   "inScope": true
   }
  }
 }
