@@ -677,6 +677,173 @@ def _original_marks(date: str) -> dict:
             for rid, blk in blocks.items() if isinstance(blk, dict)}
 
 
+def _method_legs(races: list[dict], orig_all: dict) -> list | None:
+    """Inputs for the 2026-12-26 method rule (see
+    arvexq_jushoshiki_plan.build_method_*_plan): per leg, the
+    original's own win probabilities (the odds-blind estimates
+    from original_researched) and the candidates' win odds (the
+    pack odds with the live-odds overlay already applied, so the
+    market axis is read from the latest snapshot the lane has).
+    None when any leg lacks either input for a runner that
+    carries odds -- the method never runs on half inputs, and
+    the caller keeps the previous plans."""
+    legs = []
+    for race in races:
+        own = (orig_all or {}).get(race["raceId"])
+        if not own:
+            return None
+        odds = {}
+        for c in race.get("candidates") or []:
+            if c.get("winOdds"):
+                odds[int(c["number"])] = float(c["winOdds"])
+        if len(odds) < 2:
+            return None
+        if any(n not in own for n in odds):
+            return None
+        legs.append({"own": own, "odds": odds})
+    return legs
+
+
+def _method_meta(method: dict, races: list[dict]) -> dict:
+    """The method rule's audit trail for a published plan: which
+    legs had their market favourite cut (and how large the gap
+    was) and the finished combinations' popularity-rank sums."""
+    names = {}
+    for race in races:
+        for c in race.get("candidates") or []:
+            names[(race["raceId"], int(c["number"]))] = str(c.get("name") or "")
+    cuts = []
+    for cut in method["cutLegs"]:
+        race = races[cut["legIndex"]]
+        cuts.append({
+            "raceId": race["raceId"], "number": cut["number"],
+            "name": names.get((race["raceId"], cut["number"]), ""),
+            "gapRatio": cut["gapRatio"], "marketRaw": cut["marketRaw"],
+            "own": cut["own"],
+        })
+    return {"rule": method["rule"], "cutLegs": cuts, "popSums": method["popSums"]}
+
+
+def _render_method_win5(races: list[dict], method: dict, meta: dict,
+                        orig_marks: dict, marks_by_id: dict) -> dict:
+    """The method rule's WIN5 plan in the published shape.  Pick
+    reasons state the two figures and the stage-1 role the pick
+    was chosen on; a leg whose market favourite was cut says so
+    on the leg itself."""
+    cut_by_leg = {c["legIndex"]: c for c in method["cutLegs"]}
+    out_legs = []
+    for i, (race, leg, picks) in enumerate(
+            zip(races, method["legs"], method["picks"])):
+        by_number = {int(c["number"]): c for c in race.get("candidates") or []}
+        own_rank = {n: r + 1 for r, n in enumerate(leg["byOwn"])}
+        own_marks = orig_marks.get(race["raceId"]) or {}
+        marks_by_name = marks_by_id.get(race["raceId"], {})
+        rows = []
+        for n in picks:
+            c = by_number[n]
+            role = planmod.method_role(leg, n)
+            pick = {
+                "number": n,
+                "name": str(c.get("name") or ""),
+                "winProbability": round(leg["own"][n], 6),
+                "marketProbability": round(leg["market"][n], 6),
+                "rank": own_rank[n],
+                "role": role,
+                "reason": (f"{n}番{c.get('name') or ''}。自分の勝率"
+                           f"{_pct(leg['own'][n])}・市場{_pct(leg['market'][n])}で、"
+                           f"{role}の候補として選んだ。"),
+            }
+            if c.get("winOdds") is not None:
+                pick["winOdds"] = c["winOdds"]
+            mark = own_marks.get(n) if own_marks else marks_by_name.get(str(c.get("name") or ""))
+            if mark:
+                pick["mark"] = mark
+            rows.append(pick)
+        leg_out = {"raceId": race["raceId"], "picks": rows}
+        if i in cut_by_leg:
+            cut = cut_by_leg[i]
+            fav = by_number[cut["number"]]
+            leg_out["methodCut"] = {
+                "number": cut["number"],
+                "name": str(fav.get("name") or ""),
+                "gapRatio": cut["gapRatio"],
+                "note": (f"市場の軸{cut['number']}番{fav.get('name') or ''}は、"
+                         f"自分の勝率{_pct(cut['own'])}に対して市場が"
+                         f"{cut['gapRatio']:.1f}倍に評価するズレが大きいため、"
+                         f"このレグでは外した。"),
+            }
+        for key in ("oddsUpdatedAt", "oddsSource", "oddsType"):
+            if race.get(key) not in (None, ""):
+                leg_out[key] = race[key]
+        out_legs.append(leg_out)
+    plan = {
+        "points": method["points"], "amount": method["amount"],
+        "unitYen": method["unitYen"],
+        "hitProbability": round(method["hitProbability"], 6),
+        "legs": out_legs,
+    }
+    plan.update(meta)
+    plan["basis"] = "method-original+market"
+    plan["method"] = _method_meta(method, races)
+    return plan
+
+
+def _render_method_triple(races: list[dict], method: dict, meta: dict) -> dict:
+    """The method rule's triple-umantan plan in the published
+    shape (pair probabilities on the user's own estimates)."""
+    cut_by_leg = {c["legIndex"]: c for c in method["cutLegs"]}
+    out_legs = []
+    for i, (race, leg, pairs, probs) in enumerate(zip(
+            races, method["legs"], method["pairs"], method["pairProbs"])):
+        by_number = {int(c["number"]): c for c in race.get("candidates") or []}
+        selected_reasons = {
+            (int(s["firstNumber"]), int(s["secondNumber"])): str(s["reason"])
+            for s in race.get("selected") or []
+            if isinstance(s, dict) and s.get("reason")
+        }
+        rows = []
+        for (a, b), p in zip(pairs, probs):
+            reason = selected_reasons.get((a, b))
+            if not reason:
+                reason = (f"1着→2着の推定{_pct(p)}（自分の勝率ベース・"
+                          f"2026-12-26の方法版）の組み合わせ。")
+            rows.append({
+                "firstNumber": a,
+                "firstName": str(by_number[a].get("name") or ""),
+                "secondNumber": b,
+                "secondName": str(by_number[b].get("name") or ""),
+                "prob": round(p, 6),
+                "reason": reason,
+            })
+        leg_out = {"raceId": race["raceId"], "pairs": rows}
+        if i in cut_by_leg:
+            cut = cut_by_leg[i]
+            fav = by_number[cut["number"]]
+            leg_out["methodCut"] = {
+                "number": cut["number"],
+                "name": str(fav.get("name") or ""),
+                "gapRatio": cut["gapRatio"],
+                "note": (f"市場の軸{cut['number']}番{fav.get('name') or ''}は、"
+                         f"自分の勝率{_pct(cut['own'])}に対して市場が"
+                         f"{cut['gapRatio']:.1f}倍に評価するズレが一番大きいため、"
+                         f"1着から外し、2着にだけ残した。"),
+            }
+        for key in ("oddsUpdatedAt", "oddsSource", "oddsType"):
+            if race.get(key) not in (None, ""):
+                leg_out[key] = race[key]
+        out_legs.append(leg_out)
+    plan = {
+        "points": method["points"], "amount": method["amount"],
+        "unitYen": method["unitYen"],
+        "hitProbability": round(method["hitProbability"], 6),
+        "legs": out_legs,
+    }
+    plan.update(meta)
+    plan["basis"] = "method-original+market"
+    plan["method"] = _method_meta(method, races)
+    return plan
+
+
 def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
     """The published WIN5 bet plans (2026-12-04 basis): 本線版 and
     高配当版, built by the shared allocator on each race's base
@@ -782,7 +949,19 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
                 return basis
         return "engine-fallback"
 
-    plans = {"honsen": render(raw["honsen"], drop_top=False)}
+    # The formal plan is the 2026-12-26 method rule's plan when
+    # its inputs (the original's own probabilities for every
+    # runner, plus odds) cover all five legs; otherwise the
+    # previous blend plan stays the 本線版.
+    method = None
+    method_legs = _method_legs(races, orig_all)
+    if method_legs is not None:
+        method = planmod.build_method_win5_plan(method_legs)
+    if method is not None:
+        plans = {"honsen": _render_method_win5(races, method, meta,
+                                               orig_marks, marks_by_id)}
+    else:
+        plans = {"honsen": render(raw["honsen"], drop_top=False)}
     if "highPayout" in raw:
         plans["highPayout"] = render(raw["highPayout"], drop_top=True)
     return plans
@@ -849,7 +1028,20 @@ def _triple_plans(races: list[dict], date: str) -> dict:
         plan.update(meta)
         return plan
 
-    plans = {"honsen": render(raw["honsen"], drop_top=False)}
+    # The formal plan is the 2026-12-26 method rule's plan when
+    # its inputs cover all three legs (the market figures come
+    # from the pack odds with the live-odds overlay, so the
+    # final pre-freeze build reads the market at the deadline,
+    # as the rule requires for the triple); otherwise the
+    # previous blend plan stays the 本線版.
+    method = None
+    method_legs = _method_legs(races, orig_all)
+    if method_legs is not None:
+        method = planmod.build_method_triple_plan(method_legs)
+    if method is not None:
+        plans = {"honsen": _render_method_triple(races, method, meta)}
+    else:
+        plans = {"honsen": render(raw["honsen"], drop_top=False)}
     if "highPayout" in raw:
         plans["highPayout"] = render(raw["highPayout"], drop_top=True)
     orig = _triple_original_plan(races, date)
