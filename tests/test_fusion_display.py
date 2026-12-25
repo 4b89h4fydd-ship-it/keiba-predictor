@@ -23,6 +23,13 @@ rules decided the same night:
   被り印（選出）/ 買い目一覧 on the app's own ◎ axis —
   no 融合印, no 絞るならこれ.  地方 details keep the six
   sections above;
+- for 地方 the fused order adds a third member (owner
+  adoption 2026-12-25): the production model's top-3
+  rate (本番3着内率, originalModel top3Probability)
+  ranked, top 6, a horse outside a member counting 7th
+  there — 中央 keeps the two-member form, and a race
+  whose model rates are incomplete falls back to the
+  two-member form;
 - the venue race list marks a データ不足 race on its row;
 - 厳選 excludes データ不足 races (list and home count);
 - the 期待値馬 display is gone: no badges, no role chips,
@@ -62,6 +69,32 @@ class FusionDisplayTest(unittest.TestCase):
         self.assertIn("融合印が6頭そろわない", body)
         # a horse missing on one side counts 7th there
         self.assertIn("|| 7", body)
+
+    def test_fusion_adds_prod_top3_as_third_member_for_nar(self):
+        # owner adoption 2026-12-25: for 地方 the fused
+        # order adds the production model's top-3 rate
+        # ranking as a third member of the rank sum.
+        body = self._fn("fusionCheck", "fusionMarksLine")
+        # the member joins only outside 中央
+        self.assertIn("isJraCircuit(detail) ? [] : prodTop3List(detail)", body)
+        # a horse outside the member counts 7th there
+        self.assertIn("(prodRank[m.number] || 7)", body)
+        # the tie-break extends to the third member's rank
+        self.assertIn("(a.prodRank - b.prodRank)", body)
+        # the candidate pool is the union of all three sides
+        self.assertIn("own.concat(claude).concat(prod)", body)
+        # the member is not a completeness condition
+        for line in body.splitlines():
+            if "missing.push" in line:
+                self.assertNotIn("prod", line)
+        helper = self._fn("prodTop3List", "scratchedNumbers")
+        # ranked on the model's top-3 rate, top 6 only
+        self.assertIn("top3Probability", helper)
+        self.assertIn(".slice(0, 6)", helper)
+        # scratched horses are out of the ranking
+        self.assertIn("scratchedNumbers(detail)", helper)
+        # an incomplete rate field leaves the member empty
+        self.assertIn("return [];", helper)
 
     def test_fusion_box_has_the_six_sections(self):
         body = self._fn("fusionBox", "dataLackChip")
