@@ -10931,10 +10931,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 10
+    "todayRaces": 11
    },
    "horses": [
     {
@@ -11261,7 +11261,7 @@
     "note": "軸の2000m連勝馬が堅く相手が混戦のため軸から6頭流し"
    },
    "researchedAt": "2026-12-25T17:19:34+09:00",
-   "biasRefreshedAt": "2026-12-25T17:23:06+09:00"
+   "biasRefreshedAt": "2026-12-25T17:45:49+09:00"
   },
   "nar-2026-12-25-金沢-01": {
    "version": "original-v2",
