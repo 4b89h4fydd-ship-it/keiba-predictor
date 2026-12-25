@@ -1642,6 +1642,99 @@ BROKEN_RUNS_HTML = """
 """
 
 
+STANDARD_RUNS_HTML = """
+<html><head><title>テストウマの競走成績</title></head><body>
+<table class="db_h_race_results">
+<tr><th>日付</th><th>開催</th><th>天気</th><th>R</th><th>レース名</th>
+<th>映像</th><th>頭数</th><th>枠番</th><th>馬番</th><th>オッズ</th>
+<th>人気</th><th>着順</th><th>騎手</th><th>斤量</th><th>距離</th>
+<th>馬場</th><th>馬場指数</th><th>タイム</th><th>着差</th>
+<th>タイム指数</th><th>通過</th><th>上がり</th><th>馬体重</th></tr>
+<tr><td>2026/11/23</td><td>5東京7</td><td>晴</td><td>11</td>
+<td><a href="/race/202605050611/">東京スポーツ杯2歳S</a></td>
+<td></td><td>13</td><td>7</td><td>12</td><td>25.4</td>
+<td>7</td><td>2</td><td>騎手名</td><td>56.0</td><td>芝1800</td>
+<td>良</td><td>**</td><td>1:47.5</td><td>1/2</td>
+<td>94</td><td>12-9-10</td><td>34.1</td><td>470(0)</td></tr>
+<tr><td>2026/10/11</td><td>4京都4</td><td>晴</td><td>2</td>
+<td><a href="/race/202608040402/">2歳未勝利</a></td>
+<td></td><td>14</td><td>5</td><td>5</td><td>3.1</td>
+<td>1</td><td>1</td><td>騎手名</td><td>56.0</td><td>芝2000</td>
+<td>良</td><td>**</td><td>1:59.1</td><td></td>
+<td>90</td><td>5-5-5-5</td><td>33.9</td><td>472(+2)</td></tr>
+</table>
+</body></html>
+"""
+
+
+class ResultRunsDetailTests(unittest.TestCase):
+    def test_result_runs_carry_margin_and_corners(self):
+        # db 成績表の「着差」「通過」列が過去走に入ること。
+        # 通過の最後の要素が 4 角位置。勝ち馬の着差は空欄。
+        runs = nk.parse_db_result_runs(STANDARD_RUNS_HTML)
+        self.assertEqual(len(runs), 2)
+        self.assertEqual(runs[0]["marginText"], "1/2")
+        self.assertEqual(runs[0]["cornerPositions"], [12, 9, 10])
+        self.assertEqual(runs[1]["marginText"], "")
+        self.assertEqual(runs[1]["cornerPositions"], [5, 5, 5, 5])
+
+    def test_parse_passing_rejects_non_numeric(self):
+        self.assertIsNone(nk._parse_passing(""))
+        self.assertIsNone(nk._parse_passing("**-**"))
+        self.assertEqual(nk._parse_passing("4-4-3-3"), [4, 4, 3, 3])
+
+    def test_first3f_seconds(self):
+        self.assertEqual(
+            nk.first3f_seconds([13.0, 11.8, 12.5, 12.6]), 37.3)
+        self.assertIsNone(nk.first3f_seconds([13.0, 11.8]))
+        self.assertIsNone(nk.first3f_seconds(None))
+
+    def test_enrich_runs_with_results(self):
+        runs = [{"date": "2026-11-23", "raceId": "202605050611",
+                 "marginText": None, "cornerPositions": None},
+                {"date": "2026-10-11", "raceId": "202608040402",
+                 "marginText": "1/2", "cornerPositions": [5, 5, 5, 5]}]
+        index = {
+            "202605050611": {
+                "raceLapTimes": [12.5, 11.0, 11.6, 12.0],
+                "finishers": {"テストウマ": {
+                    "marginText": "アタマ",
+                    "cornerPositions": [12, 9, 10]}}},
+            "202608040402": {
+                "raceLapTimes": [12.9, 11.5, 12.2, 12.4],
+                "finishers": {}},
+        }
+        out = nk.enrich_runs_with_results(runs, "テストウマ", index)
+        # ラップのある分は前半3Fが付く。
+        self.assertEqual(out[0]["first3FSeconds"], 35.1)
+        self.assertEqual(out[1]["first3FSeconds"], 36.6)
+        # db で欠けた着差・通過は結果表で補う。取れている分は
+        # 上書きしない。
+        self.assertEqual(out[0]["marginText"], "アタマ")
+        self.assertEqual(out[0]["cornerPositions"], [12, 9, 10])
+        self.assertEqual(out[1]["marginText"], "1/2")
+
+    def test_load_results_index(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            payload = {"date": "2026-11-23", "races": {
+                "jra-2026-11-23-東京-11": {
+                    "netkeibaRaceId": "202605050611",
+                    "result": {
+                        "raceLapTimes": [12.5, 11.0, 11.6],
+                        "finishers": [{"name": "テストウマ",
+                                       "marginText": "",
+                                       "cornerPositions": [3, 3]}]}}}}
+            (Path(tmp) / "2026-11-23.json").write_text(
+                json.dumps(payload, ensure_ascii=False),
+                encoding="utf-8")
+            index = nk.load_results_index(Path(tmp))
+        entry = index["202605050611"]
+        self.assertEqual(entry["raceLapTimes"], [12.5, 11.0, 11.6])
+        self.assertIn("テストウマ", entry["finishers"])
+        self.assertEqual(nk.load_results_index(Path("/nonexistent")),
+                         {})
+
+
 class DebutAndVerdictTests(unittest.TestCase):
     def test_result_runs_no_data_page_is_empty_not_failure(self):
         # 未出走馬の成績ページは表が無く「競走データが
