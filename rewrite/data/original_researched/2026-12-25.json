@@ -3309,10 +3309,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "当日同コース結果なし（todaySameCourse 0レース）のため履歴で判定。馬場状態は未発表のレースも含む",
-    "frameNote": "内外比は内0.989・中0.992・外1.016で枠の有利不利はほぼ無い",
-    "note": "名古屋ダート履歴2681レースでfrontRate0.85・frontWinRate0.545・closerRate0.039、距離帯1969レースでもfrontRate0.841・frontWinRate0.533・closerRate0.042。前残りが圧倒的で後方からの差しは届きにくい"
+    "todayRaces": 10
    },
    "horses": [
     {
@@ -3629,7 +3626,8 @@
     ],
     "note": "軸の同タイトル戦好走が堅く相手が混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T18:20:13+09:00"
+   "researchedAt": "2026-12-25T18:20:13+09:00",
+   "biasRefreshedAt": "2026-12-25T18:26:27+09:00"
   },
   "nar-2026-12-25-大井-01": {
    "version": "original-v2",
@@ -5677,13 +5675,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "",
-    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
-    "note": "内枠に決定的な偏りは読めない"
+    "frontBackSource": "today",
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 6
    },
    "horses": [
     {
@@ -6005,7 +6000,8 @@
     ],
     "note": "3連勝中の軸が堅く、相手混戦のため軸から6頭流し"
    },
-   "researchedAt": "2026-12-25T18:20:13+09:00"
+   "researchedAt": "2026-12-25T18:20:13+09:00",
+   "biasRefreshedAt": "2026-12-25T18:26:27+09:00"
   },
   "nar-2026-12-25-大井-09": {
    "version": "original-v2",
@@ -6032,47 +6028,7 @@
     "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 6,
-    "goingNote": "当日同場・同馬場の確定6レースを実測。3着内18頭で先行圏10頭（frontRate0.556）と前有利は朝の履歴判定と一致し、前後バイアスは変わらない",
-    "frameNote": "3着内18頭のうち内寄り3頭・外寄り9頭（outerRate0.50）で外寄りが目立つ。内枠への後押しはせず、外枠から回せる馬を相対的に上げる",
-    "note": "朝は履歴で前後=front／内外=neutral。当日実測6レースでは前後=frontのまま内外=outerへ逆転したため、前残りの評価は変えず、枠の内外だけを読み直す。外寄りの枠・外を回せる馬を1段まで上げ、内寄りで恩恵の無い馬を1段まで下げる",
-    "reread": {
-     "status": "reversed",
-     "checkedAt": "2026-12-25T18:17:06+09:00",
-     "measuredRaces": 6,
-     "finishedRaces": 6,
-     "measured": {
-      "judgeable": true,
-      "frontBack": "front",
-      "innerOuter": "outer",
-      "frontRate": 0.556,
-      "backRate": 0.056,
-      "innerRate": 0.167,
-      "outerRate": 0.5
-     },
-     "aggregate": {
-      "races": 6,
-      "top3": 18,
-      "top3Front": 10,
-      "top3Mid": 4,
-      "top3Back": 1,
-      "top3Inner": 3,
-      "top3Outer": 9
-     },
-     "morningBias": {
-      "frontBack": "front",
-      "innerOuter": "neutral",
-      "source": "history"
-     },
-     "currentBias": {
-      "frontBack": "front",
-      "innerOuter": "neutral"
-     },
-     "reversed": true,
-     "morningReversed": true,
-     "signature": "front/outer@6",
-     "note": "同場・同馬場の当日確定 6 レース分を実測。朝の判定（前後=front／内外=neutral）と実測（前後=front／内外=outer）が逆転。"
-    }
+    "todayRaces": 6
    },
    "horses": [
     {
@@ -6462,7 +6418,8 @@
     ],
     "note": "前走着差0.1秒の惜敗で軸が堅く、相手混戦のため軸から6頭流し。実測で内外だけ外寄りへ逆転したため、6枠の11番を相手の上位に上げる"
    },
-   "researchedAt": "2026-12-25T18:20:13+09:00"
+   "researchedAt": "2026-12-25T18:20:13+09:00",
+   "biasRefreshedAt": "2026-12-25T18:26:27+09:00"
   },
   "nar-2026-12-25-大井-10": {
    "version": "original-v2",
@@ -6489,47 +6446,7 @@
     "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 6,
-    "goingNote": "当日同場・同馬場の確定6レースを実測。3着内18頭で先行圏10頭（frontRate0.556）と前有利は朝の履歴判定と一致し、前後バイアスは変わらない",
-    "frameNote": "3着内18頭のうち内寄り3頭・外寄り9頭（outerRate0.50）で外寄りが目立つ。内枠への後押しはせず、外枠から回せる馬を相対的に上げる",
-    "note": "朝は履歴で前後=front／内外=neutral。当日実測6レースでは前後=frontのまま内外=outerへ逆転したため、前残りの評価は変えず、枠の内外だけを読み直す。外寄りの枠・外を回せる馬を1段まで上げ、内寄りで恩恵の無い馬を1段まで下げる",
-    "reread": {
-     "status": "reversed",
-     "checkedAt": "2026-12-25T18:17:48+09:00",
-     "measuredRaces": 6,
-     "finishedRaces": 6,
-     "measured": {
-      "judgeable": true,
-      "frontBack": "front",
-      "innerOuter": "outer",
-      "frontRate": 0.556,
-      "backRate": 0.056,
-      "innerRate": 0.167,
-      "outerRate": 0.5
-     },
-     "aggregate": {
-      "races": 6,
-      "top3": 18,
-      "top3Front": 10,
-      "top3Mid": 4,
-      "top3Back": 1,
-      "top3Inner": 3,
-      "top3Outer": 9
-     },
-     "morningBias": {
-      "frontBack": "front",
-      "innerOuter": "neutral",
-      "source": "history"
-     },
-     "currentBias": {
-      "frontBack": "front",
-      "innerOuter": "neutral"
-     },
-     "reversed": true,
-     "morningReversed": true,
-     "signature": "front/outer@6",
-     "note": "同場・同馬場の当日確定 6 レース分を実測。朝の判定（前後=front／内外=neutral）と実測（前後=front／内外=outer）が逆転。"
-    }
+    "todayRaces": 6
    },
    "horses": [
     {
@@ -6914,7 +6831,8 @@
     ],
     "note": "格と時計が抜けた軸が堅く、相手混戦のため軸から6頭流し。実測で内外だけ外寄りへ逆転したため、6枠の11番を相手の最上位に上げる"
    },
-   "researchedAt": "2026-12-25T18:20:13+09:00"
+   "researchedAt": "2026-12-25T18:20:13+09:00",
+   "biasRefreshedAt": "2026-12-25T18:26:27+09:00"
   },
   "nar-2026-12-25-大井-11": {
    "version": "original-v2",
@@ -6941,47 +6859,7 @@
     "frontBackSource": "today",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 6,
-    "goingNote": "当日同場・同馬場の確定6レースを実測。3着内18頭で先行圏10頭（frontRate0.556）と前有利は朝の履歴判定と一致し、前後バイアスは変わらない",
-    "frameNote": "3着内18頭のうち内寄り3頭・外寄り9頭（outerRate0.50）で外寄りが目立つ。内枠への後押しはせず、外枠から回せる馬を相対的に上げる",
-    "note": "朝は履歴で前後=front／内外=neutral。当日実測6レースでは前後=frontのまま内外=outerへ逆転したため、前残りの評価は変えず、枠の内外だけを読み直す。外寄りの枠・外を回せる馬を1段まで上げ、内寄りで恩恵の無い馬を1段まで下げる",
-    "reread": {
-     "status": "reversed",
-     "checkedAt": "2026-12-25T18:18:31+09:00",
-     "measuredRaces": 6,
-     "finishedRaces": 6,
-     "measured": {
-      "judgeable": true,
-      "frontBack": "front",
-      "innerOuter": "outer",
-      "frontRate": 0.556,
-      "backRate": 0.056,
-      "innerRate": 0.167,
-      "outerRate": 0.5
-     },
-     "aggregate": {
-      "races": 6,
-      "top3": 18,
-      "top3Front": 10,
-      "top3Mid": 4,
-      "top3Back": 1,
-      "top3Inner": 3,
-      "top3Outer": 9
-     },
-     "morningBias": {
-      "frontBack": "front",
-      "innerOuter": "neutral",
-      "source": "history"
-     },
-     "currentBias": {
-      "frontBack": "front",
-      "innerOuter": "neutral"
-     },
-     "reversed": true,
-     "morningReversed": true,
-     "signature": "front/outer@6",
-     "note": "同場・同馬場の当日確定 6 レース分を実測。朝の判定（前後=front／内外=neutral）と実測（前後=front／内外=outer）が逆転。"
-    }
+    "todayRaces": 6
    },
    "horses": [
     {
@@ -7387,7 +7265,8 @@
     ],
     "note": "格を上げながらの3連勝で軸が堅く、相手混戦のため軸から6頭流し。実測で内外だけ外寄りへ逆転したため、7枠の13番を相手の上位に上げる"
    },
-   "researchedAt": "2026-12-25T18:20:13+09:00"
+   "researchedAt": "2026-12-25T18:20:13+09:00",
+   "biasRefreshedAt": "2026-12-25T18:26:27+09:00"
   },
   "nar-2026-12-25-浦和-01": {
    "version": "original-v2",
@@ -15094,49 +14973,9 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "inner",
+    "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態は材料で不明。前残り傾向が強いコースなので脚質を優先して読んだ",
-    "frameNote": "内1.036・外0.973で内枠がやや有利。外枠の先行馬は消耗を割り引いた",
-    "note": "金沢ダート履歴1770レースで前残り率0.897・前の勝率0.635・後方差し率0.059と前が圧倒的に残る。内外は内1.036・中1.004・外0.973で内がやや有利。当日同コース実測は0レースのため履歴で判定 当日のタイム傾向は追加材料で対象0レース・判定不能のため履歴判定をそのまま使った",
-    "reread": {
-     "status": "no-races-yet",
-     "checkedAt": "2026-12-25T10:50:25+09:00",
-     "measuredRaces": 0,
-     "finishedRaces": 0,
-     "measured": {
-      "judgeable": false,
-      "frontBack": null,
-      "innerOuter": null,
-      "frontRate": null,
-      "backRate": null,
-      "innerRate": null,
-      "outerRate": null
-     },
-     "aggregate": {
-      "races": 0,
-      "top3": 0,
-      "top3Front": 0,
-      "top3Mid": 0,
-      "top3Back": 0,
-      "top3Inner": 0,
-      "top3Outer": 0
-     },
-     "morningBias": {
-      "frontBack": "front",
-      "innerOuter": "inner",
-      "source": "history"
-     },
-     "currentBias": {
-      "frontBack": "front",
-      "innerOuter": "inner"
-     },
-     "reversed": false,
-     "morningReversed": false,
-     "signature": null,
-     "note": "同場・同馬場の当日確定 0 レース分を実測。当日の確定レースがまだ無く、朝の履歴傾向のまま（実測で確認されていない）。"
-    }
+    "todayRaces": 11
    },
    "horses": [
     {
@@ -15442,7 +15281,8 @@
     ],
     "note": "標準時計を近5走全て上回る6番を軸に、相手混戦のため6頭へ流し"
    },
-   "researchedAt": "2026-12-25T18:20:13+09:00"
+   "researchedAt": "2026-12-25T18:20:13+09:00",
+   "biasRefreshedAt": "2026-12-25T18:26:27+09:00"
   }
  }
 }
