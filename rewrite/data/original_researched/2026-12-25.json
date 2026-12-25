@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
  "version": "original-researched-v1",
- "generatedAt": "2026-12-25T16:20:31+09:00",
+ "generator": "arvexq-original-model-v1",
  "races": {
   "nar-2026-12-25-名古屋-01": {
    "version": "original-v2",
@@ -3894,379 +3894,6 @@
      ]
     ],
     "note": "軸の着差が組内最小級で堅く、相手が混戦のため軸から6頭流し"
-   },
-   "researchedAt": "2026-12-25T16:20:31+09:00"
-  },
-  "nar-2026-12-25-大井-02": {
-   "version": "original-v2",
-   "label": "オリジナル",
-   "method": "owner-procedure-researched-v1",
-   "generation": "researched",
-   "oddsUsed": false,
-   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
-   "aggregateThrough": "",
-   "scenario": {
-    "pace": "スロー",
-    "leadCount": 1,
-    "leadHorses": [
-     4
-    ],
-    "favoredPositions": "好位〜中団",
-    "note": "全馬デビュー戦級でハナ候補は読めず、高橋優騎手の序盤傾向（中央値0.643）から4番が前に行く想定でスロー"
-   },
-   "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "",
-    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
-    "note": "内枠に決定的な偏りは読めない"
-   },
-   "horses": [
-    {
-     "horseNumber": 1,
-     "abilityScore": 7.0,
-     "abilityRank": 1,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 7.0,
-     "probability": 0.351,
-     "mark": "◎",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料は無いが、西啓太騎手は通算330戦30勝・勝率0.0909、大井150戦14勝と騎手材料が最上位"
-      },
-      {
-       "step": "jockey",
-       "label": "西啓太騎手の序盤位置の中央値0.462と中団から運べる傾向も1800のデビュー戦向き"
-      }
-     ]
-    },
-    {
-     "horseNumber": 2,
-     "abilityScore": 3.0,
-     "abilityRank": 5,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 3.0,
-     "probability": 0.0709,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
-      },
-      {
-       "step": "pace",
-       "label": "2枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
-      }
-     ]
-    },
-    {
-     "horseNumber": 3,
-     "abilityScore": 1.0,
-     "abilityRank": 7,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 1.0,
-     "probability": 0.0318,
-     "mark": "注",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "12月4日大井1400で着順0（完走扱いでない記録）のみで評価はできないが、この組で唯一実戦を経験している点だけ警戒"
-      },
-      {
-       "step": "fine",
-       "label": "休養21日で再び使われており、実戦経験そのものは他馬にない材料"
-      }
-     ]
-    },
-    {
-     "horseNumber": 4,
-     "abilityScore": 5.0,
-     "abilityRank": 3,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 5.0,
-     "probability": 0.1577,
-     "mark": "▲",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料は無いが、斤量52.0と他馬より3kg軽く、高橋優騎手は通算108戦6勝"
-      },
-      {
-       "step": "fine",
-       "label": "52.0kgの斤量差は1800のデビュー戦で無視できない微調整材料"
-      }
-     ]
-    },
-    {
-     "horseNumber": 5,
-     "abilityScore": 6.0,
-     "abilityRank": 2,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 6.0,
-     "probability": 0.2353,
-     "mark": "○",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料は無いが、吉井章騎手は通算155戦13勝・勝率0.0839で全て大井の数字"
-      },
-      {
-       "step": "jockey",
-       "label": "吉井章騎手の大井専属の数字（155戦13勝）はこの組では上位の材料"
-      }
-     ]
-    },
-    {
-     "horseNumber": 6,
-     "abilityScore": 2.0,
-     "abilityRank": 6,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 2.0,
-     "probability": 0.0475,
-     "mark": "☆",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
-      },
-      {
-       "step": "pace",
-       "label": "6枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
-      }
-     ]
-    },
-    {
-     "horseNumber": 7,
-     "abilityScore": 4.0,
-     "abilityRank": 4,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 4.0,
-     "probability": 0.1057,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
-      },
-      {
-       "step": "pace",
-       "label": "7枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
-      }
-     ]
-    }
-   ],
-   "ticketPlan": {
-    "type": "見送り",
-    "axis": [],
-    "partners": [],
-    "combos": [],
-    "note": "全馬がデビュー戦で近走材料が無く、確信を持てる軸がいないため見送り"
-   },
-   "researchedAt": "2026-12-25T16:20:31+09:00"
-  },
-  "nar-2026-12-25-大井-03": {
-   "version": "original-v2",
-   "label": "オリジナル",
-   "method": "owner-procedure-researched-v1",
-   "generation": "researched",
-   "oddsUsed": false,
-   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
-   "aggregateThrough": "",
-   "scenario": {
-    "pace": "平均",
-    "leadCount": 2,
-    "leadHorses": [
-     3,
-     1
-    ],
-    "favoredPositions": "好位",
-    "note": "デビュー戦のみで脚質は騎手の序盤傾向から推すしかなく、中央値0.417の藤田凌・阿部龍の2頭が前に行く形で平均"
-   },
-   "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "",
-    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
-    "note": "内枠に決定的な偏りは読めない"
-   },
-   "horses": [
-    {
-     "horseNumber": 1,
-     "abilityScore": 7.0,
-     "abilityRank": 2,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 7.0,
-     "probability": 0.2304,
-     "mark": "○",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料は無いが、阿部龍騎手は通算289戦30勝・勝率0.1038と勝率は最上位"
-      },
-      {
-       "step": "jockey",
-       "label": "阿部龍騎手も序盤位置の中央値0.417と前に行ける傾向で、大井では17戦0勝なのが割り引き"
-      }
-     ]
-    },
-    {
-     "horseNumber": 2,
-     "abilityScore": 3.0,
-     "abilityRank": 6,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 3.0,
-     "probability": 0.0465,
-     "mark": "☆",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
-      },
-      {
-       "step": "pace",
-       "label": "2枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
-      }
-     ]
-    },
-    {
-     "horseNumber": 3,
-     "abilityScore": 8.0,
-     "abilityRank": 1,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 8.0,
-     "probability": 0.3437,
-     "mark": "◎",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料は無いが、藤田凌騎手は通算180戦18勝・勝率0.100、大井164戦17勝と騎手材料が最上位"
-      },
-      {
-       "step": "jockey",
-       "label": "藤田凌騎手の序盤位置の中央値0.417はこの組で最も前に行ける傾向で、1200の前残りにも合う"
-      }
-     ]
-    },
-    {
-     "horseNumber": 4,
-     "abilityScore": 1.0,
-     "abilityRank": 8,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 1.0,
-     "probability": 0.0209,
-     "mark": "",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、残す根拠が最も薄い"
-      }
-     ]
-    },
-    {
-     "horseNumber": 5,
-     "abilityScore": 2.0,
-     "abilityRank": 7,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 2.0,
-     "probability": 0.0312,
-     "mark": "注",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無いが、セン馬で斤量55.0、材料不足の中で警戒だけ置く"
-      },
-      {
-       "step": "fine",
-       "label": "セン馬で斤量55.0と牡馬と同じ斤量だが、デビュー戦で材料が無い分は警戒の注止まりとし本線には入れない"
-      }
-     ]
-    },
-    {
-     "horseNumber": 6,
-     "abilityScore": 6.0,
-     "abilityRank": 3,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 6.0,
-     "probability": 0.1544,
-     "mark": "▲",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料は無いが、鷹見陸騎手は直近30日23戦3勝・勝率0.1304と直近の勢いが最上位"
-      },
-      {
-       "step": "jockey",
-       "label": "鷹見陸騎手の直近勝率0.1304はこの組の騎手材料で一番の後押し"
-      }
-     ]
-    },
-    {
-     "horseNumber": 7,
-     "abilityScore": 5.0,
-     "abilityRank": 4,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 5.0,
-     "probability": 0.1035,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
-      },
-      {
-       "step": "pace",
-       "label": "7枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
-      }
-     ]
-    },
-    {
-     "horseNumber": 8,
-     "abilityScore": 4.0,
-     "abilityRank": 5,
-     "positionPoints": 0.0,
-     "finePoints": 0.0,
-     "score": 4.0,
-     "probability": 0.0694,
-     "mark": "△",
-     "reasons": [
-      {
-       "step": "ability",
-       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
-      },
-      {
-       "step": "pace",
-       "label": "8枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
-      }
-     ]
-    }
-   ],
-   "ticketPlan": {
-    "type": "見送り",
-    "axis": [],
-    "partners": [],
-    "combos": [],
-    "note": "全馬デビュー戦で近走材料が無く、騎手材料だけでは軸を決められないため見送り"
    },
    "researchedAt": "2026-12-25T16:20:31+09:00"
   },
@@ -15100,6 +14727,380 @@
    },
    "researchedAt": "2026-12-25T16:20:31+09:00",
    "biasRefreshedAt": "2026-12-25T16:28:22+09:00"
+  },
+  "nar-2026-12-25-大井-02": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "スロー",
+    "leadCount": 1,
+    "leadHorses": [
+     4
+    ],
+    "favoredPositions": "好位〜中団",
+    "note": "全馬デビュー戦級でハナ候補は読めず、高橋優騎手の序盤傾向（中央値0.643）から4番が前に行く想定でスロー"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "内枠に決定的な偏りは読めない"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 7.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.351,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料は無いが、西啓太騎手は通算330戦30勝・勝率0.0909、大井150戦14勝と騎手材料が最上位"
+      },
+      {
+       "step": "jockey",
+       "label": "西啓太騎手の序盤位置の中央値0.462と中団から運べる傾向も1800のデビュー戦向き"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 3.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0709,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
+      },
+      {
+       "step": "pace",
+       "label": "2枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 1.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0318,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "12月4日大井1400で着順0（完走扱いでない記録）のみで評価はできないが、この組で唯一実戦を経験している点だけ警戒"
+      },
+      {
+       "step": "fine",
+       "label": "休養21日で再び使われており、実戦経験そのものは他馬にない材料"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 5.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.1577,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料は無いが、斤量52.0と他馬より3kg軽く、高橋優騎手は通算108戦6勝"
+      },
+      {
+       "step": "fine",
+       "label": "52.0kgの斤量差は1800のデビュー戦で無視できない微調整材料"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 6.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.2353,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料は無いが、吉井章騎手は通算155戦13勝・勝率0.0839で全て大井の数字"
+      },
+      {
+       "step": "jockey",
+       "label": "吉井章騎手の大井専属の数字（155戦13勝）はこの組では上位の材料"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 2.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0475,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
+      },
+      {
+       "step": "pace",
+       "label": "6枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 4.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.1057,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
+      },
+      {
+       "step": "pace",
+       "label": "7枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "見送り",
+    "axis": [],
+    "partners": [],
+    "combos": [],
+    "note": "全馬がデビュー戦で近走材料が無く、確信を持てる軸がいないため見送り"
+   },
+   "researchedAt": "2026-12-25T16:20:31+09:00"
+  },
+  "nar-2026-12-25-大井-03": {
+   "version": "original-v2",
+   "label": "オリジナル",
+   "method": "owner-procedure-researched-v1",
+   "generation": "researched",
+   "oddsUsed": false,
+   "probabilityMethod": "softmax over the researched final-rank steps (T=2.5); no odds",
+   "aggregateThrough": "",
+   "scenario": {
+    "pace": "平均",
+    "leadCount": 2,
+    "leadHorses": [
+     3,
+     1
+    ],
+    "favoredPositions": "好位",
+    "note": "デビュー戦のみで脚質は騎手の序盤傾向から推すしかなく、中央値0.417の藤田凌・阿部龍の2頭が前に行く形で平均"
+   },
+   "bias": {
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 0,
+    "goingNote": "",
+    "frameNote": "馬場状態は不明で当日の同じコース結果は0レースのため履歴で判定",
+    "note": "内枠に決定的な偏りは読めない"
+   },
+   "horses": [
+    {
+     "horseNumber": 1,
+     "abilityScore": 7.0,
+     "abilityRank": 2,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 7.0,
+     "probability": 0.2304,
+     "mark": "○",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料は無いが、阿部龍騎手は通算289戦30勝・勝率0.1038と勝率は最上位"
+      },
+      {
+       "step": "jockey",
+       "label": "阿部龍騎手も序盤位置の中央値0.417と前に行ける傾向で、大井では17戦0勝なのが割り引き"
+      }
+     ]
+    },
+    {
+     "horseNumber": 2,
+     "abilityScore": 3.0,
+     "abilityRank": 6,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 3.0,
+     "probability": 0.0465,
+     "mark": "☆",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
+      },
+      {
+       "step": "pace",
+       "label": "2枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 3,
+     "abilityScore": 8.0,
+     "abilityRank": 1,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 8.0,
+     "probability": 0.3437,
+     "mark": "◎",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料は無いが、藤田凌騎手は通算180戦18勝・勝率0.100、大井164戦17勝と騎手材料が最上位"
+      },
+      {
+       "step": "jockey",
+       "label": "藤田凌騎手の序盤位置の中央値0.417はこの組で最も前に行ける傾向で、1200の前残りにも合う"
+      }
+     ]
+    },
+    {
+     "horseNumber": 4,
+     "abilityScore": 1.0,
+     "abilityRank": 8,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 1.0,
+     "probability": 0.0209,
+     "mark": "",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、残す根拠が最も薄い"
+      }
+     ]
+    },
+    {
+     "horseNumber": 5,
+     "abilityScore": 2.0,
+     "abilityRank": 7,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 2.0,
+     "probability": 0.0312,
+     "mark": "注",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無いが、セン馬で斤量55.0、材料不足の中で警戒だけ置く"
+      },
+      {
+       "step": "fine",
+       "label": "セン馬で斤量55.0と牡馬と同じ斤量だが、デビュー戦で材料が無い分は警戒の注止まりとし本線には入れない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 6,
+     "abilityScore": 6.0,
+     "abilityRank": 3,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 6.0,
+     "probability": 0.1544,
+     "mark": "▲",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料は無いが、鷹見陸騎手は直近30日23戦3勝・勝率0.1304と直近の勢いが最上位"
+      },
+      {
+       "step": "jockey",
+       "label": "鷹見陸騎手の直近勝率0.1304はこの組の騎手材料で一番の後押し"
+      }
+     ]
+    },
+    {
+     "horseNumber": 7,
+     "abilityScore": 5.0,
+     "abilityRank": 4,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 5.0,
+     "probability": 0.1035,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
+      },
+      {
+       "step": "pace",
+       "label": "7枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
+      }
+     ]
+    },
+    {
+     "horseNumber": 8,
+     "abilityScore": 4.0,
+     "abilityRank": 5,
+     "positionPoints": 0.0,
+     "finePoints": 0.0,
+     "score": 4.0,
+     "probability": 0.0694,
+     "mark": "△",
+     "reasons": [
+      {
+       "step": "ability",
+       "label": "デビュー戦で近走材料も騎手成績の材料もドシエに無く、判断材料が乏しい中での残し"
+      },
+      {
+       "step": "pace",
+       "label": "8枠で近走の通過順位からは中団が取れる形で、前残り傾向の中でも位置取りで大きく不利にならない"
+      }
+     ]
+    }
+   ],
+   "ticketPlan": {
+    "type": "見送り",
+    "axis": [],
+    "partners": [],
+    "combos": [],
+    "note": "全馬デビュー戦で近走材料が無く、騎手材料だけでは軸を決められないため見送り"
+   },
+   "researchedAt": "2026-12-25T16:20:31+09:00"
   }
- }
+ },
+ "withheld": {}
 }

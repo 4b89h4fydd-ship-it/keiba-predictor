@@ -1,11 +1,11 @@
 {
  "date": "2026-12-25",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-25T12:27:16+09:00",
+ "generatedAt": "2026-12-25T16:43:15+09:00",
  "trainedRaces": 23638,
  "marketCoef": 1.0502,
  "threshold": 0.2205,
- "racesChecked": 47,
+ "racesChecked": 44,
  "minOdds": 1.0,
  "record": {
   "basis": "NAR (no ばんえい) 2025-07..2026-11 walk-forward, final odds",
@@ -23,12 +23,44 @@
    "course": "ダート800m",
    "horseNumber": 6,
    "name": "スプリングドリーム",
-   "morningOdds": 1.7,
+   "morningOdds": 1.9,
    "score": 0.2313,
    "reasons": [
     "キャリアが合っている",
     "近走の着順が安定している",
     "前に行ける（先行力がある）"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-25-名古屋-06",
+   "track": "名古屋",
+   "raceNumber": 6,
+   "startTime": "15:22",
+   "course": "ダート1500m",
+   "horseNumber": 2,
+   "name": "サトノスターライト",
+   "morningOdds": 2.7,
+   "score": 0.2484,
+   "reasons": [
+    "前に行ける（先行力がある）",
+    "キャリアが合っている",
+    "前走の着順が良い"
+   ]
+  },
+  {
+   "raceId": "nar-2026-12-25-名古屋-07",
+   "track": "名古屋",
+   "raceNumber": 7,
+   "startTime": "15:57",
+   "course": "ダート1700m",
+   "horseNumber": 5,
+   "name": "シンボリサーブル",
+   "morningOdds": 2.2,
+   "score": 0.2578,
+   "reasons": [
+    "近走のスピードが上位",
+    "このコースでの時計が上位",
+    "前走のスピードが上位"
    ]
   },
   {
@@ -39,7 +71,7 @@
    "course": "ダート1400m",
    "horseNumber": 6,
    "name": "ブルームコード",
-   "morningOdds": 1.5,
+   "morningOdds": 1.4,
    "score": 0.2414,
    "reasons": [
     "前に行ける（先行力がある）",
@@ -55,7 +87,7 @@
    "course": "ダート1500m",
    "horseNumber": 1,
    "name": "キカオクベシ",
-   "morningOdds": 1.2,
+   "morningOdds": 1.6,
    "score": 0.2442,
    "reasons": [
     "近走の着順が安定している",

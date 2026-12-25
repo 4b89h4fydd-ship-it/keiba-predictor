@@ -33,16 +33,66 @@
    "inScope": false
   },
   "nar-2026-12-25-名古屋-06": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・キャリアが合っている・前走の着順が良い。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        2
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 2,
+    "horseName": "サトノスターライト",
+    "morningOdds": 2.7,
+    "reasons": [
+     "前に行ける（先行力がある）",
+     "キャリアが合っている",
+     "前走の着順が良い"
+    ]
+   }
   },
   "nar-2026-12-25-名古屋-07": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・このコースでの時計が上位・前走のスピードが上位。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        5
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 5,
+    "horseName": "シンボリサーブル",
+    "morningOdds": 2.2,
+    "reasons": [
+     "近走のスピードが上位",
+     "このコースでの時計が上位",
+     "前走のスピードが上位"
+    ]
+   }
   },
   "nar-2026-12-25-名古屋-08": {
    "categories": [],
@@ -73,7 +123,7 @@
     ],
     "horseNumber": 1,
     "horseName": "キカオクベシ",
-    "morningOdds": 1.2,
+    "morningOdds": 1.6,
     "reasons": [
      "近走の着順が安定している",
      "この距離の成績が良い",
@@ -226,35 +276,10 @@
    "inScope": false
   },
   "nar-2026-12-25-浦和-06": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：キャリアが合っている・近走の着順が安定している・前に行ける（先行力がある）。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        6
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 6,
-    "horseName": "スプリングドリーム",
-    "morningOdds": 1.7,
-    "reasons": [
-     "キャリアが合っている",
-     "近走の着順が安定している",
-     "前に行ける（先行力がある）"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-25-浦和-07": {
    "categories": [],
@@ -291,7 +316,7 @@
     ],
     "horseNumber": 6,
     "horseName": "ブルームコード",
-    "morningOdds": 1.5,
+    "morningOdds": 1.4,
     "reasons": [
      "前に行ける（先行力がある）",
      "キャリアが合っている",
