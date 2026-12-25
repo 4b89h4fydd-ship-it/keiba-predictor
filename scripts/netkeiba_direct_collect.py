@@ -2860,6 +2860,99 @@ def _time_to_sec(text):
         + float(m.group(2))
 
 
+def _parse_passing(text: str):
+    """db 成績表の「通過」文字列 → コーナー別通過順位リスト。
+
+    形式は "4-4-3-3"（コーナー順）。ハイフン区切りの数字列
+    として読めない場合は None（作らない）。
+    """
+    if not text:
+        return None
+    parts = [p.strip() for p in text.split("-")]
+    if not parts or any(not p.isdigit() for p in parts):
+        return None
+    return [int(p) for p in parts]
+
+
+def first3f_seconds(laps):
+    """レースのラップ列 → 前半 3F（先頭 3 ハロンの合計）。
+
+    ラップが 3 本未満なら None（作らない）。
+    """
+    if not laps or len(laps) < 3:
+        return None
+    try:
+        return round(sum(float(x) for x in laps[:3]), 1)
+    except (TypeError, ValueError):
+        return None
+
+
+def load_results_index(nk_results_dir):
+    """結果レーンの保存済み結果（nk_results/<日付>.json）から
+    netkeiba race_id → {raceLapTimes, finishers:{馬名: 行}}
+    の索引を作る。ディレクトリが無い・読めないファイルは
+    静かに飛ばす（索引は補助であり、無い日は付けない）。
+    """
+    index: dict[str, dict] = {}
+    root = Path(nk_results_dir) if nk_results_dir else None
+    if root is None or not root.is_dir():
+        return index
+    for path in sorted(root.glob("*.json")):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            continue
+        for race in (data.get("races") or {}).values():
+            nk_id = race.get("netkeibaRaceId")
+            result = race.get("result")
+            if not nk_id or not result:
+                continue
+            finishers = {}
+            for f in result.get("finishers") or []:
+                if f.get("name"):
+                    # 結合に使う2項目だけ残す（索引を軽く保つ）。
+                    finishers[f["name"]] = {
+                        "marginText": f.get("marginText"),
+                        "cornerPositions": f.get("cornerPositions"),
+                    }
+            index[str(nk_id)] = {
+                "raceLapTimes": result.get("raceLapTimes"),
+                "finishers": finishers,
+            }
+    return index
+
+
+def enrich_runs_with_results(runs, horse_name: str, index: dict):
+    """過去走に結果レーンの実測を結合する。
+
+    - 前半 3F（first3FSeconds）はレース単位のラップから。
+    - 着差・通過は db 成績表で取れている分を優先し、欠けた
+      分だけ結果表の当該馬の行で補う。
+    索引に無いレース・読めない値は付けない（作らない）。
+    """
+    if not runs or not index:
+        return runs
+    for run in runs:
+        race_id = run.get("raceId")
+        if not race_id:
+            continue
+        entry = index.get(str(race_id))
+        if entry is None:
+            continue
+        f3 = first3f_seconds(entry.get("raceLapTimes"))
+        if f3 is not None:
+            run["first3FSeconds"] = f3
+        fin = (entry.get("finishers") or {}).get(horse_name)
+        if fin is not None:
+            if run.get("marginText") is None \
+                    and fin.get("marginText") is not None:
+                run["marginText"] = fin["marginText"]
+            if not run.get("cornerPositions") \
+                    and fin.get("cornerPositions"):
+                run["cornerPositions"] = fin["cornerPositions"]
+    return runs
+
+
 def parse_db_result_runs(html: str):
     """db の成績ページ → 全過去走リスト（race-details の
     allPastRuns の元データ）。
@@ -2868,6 +2961,13 @@ def parse_db_result_runs(html: str):
     から決める。レース名のリンク先に race_id があれば raceId
     として保持する（対戦表の結合キーに使う）。読めない値は
     None のまま（作らない）。
+
+    着差（marginText）と通過（cornerPositions）も同じ表の
+    「着差」「通過」列から取る。通過は "4-4-3-3" 形式の
+    コーナー別通過順位で、最後の要素が 4 角位置。前半 3F は
+    馬ページには無い（レース単位のラップ）ため、ここでは
+    付けない。結果レーンの raceLapTimes との結合で付ける
+    （enrich_runs_with_results）。
     """
     soup = BeautifulSoup(html, "html.parser")
     tab = soup.find("table", class_="db_h_race_results")
@@ -2912,6 +3012,8 @@ def parse_db_result_runs(html: str):
     i_dist = col("距離")
     i_cond = col("馬場")
     i_time = col("タイム")
+    i_margin = col("着差")
+    i_passing = col("通過")
     if i_date is None or i_title is None:
         return None
     # 標準の成績表（日付・開催・天気・R・レース名…）なら、着順は
@@ -2922,6 +3024,15 @@ def parse_db_result_runs(html: str):
         i_finish = 11
     if i_cond is None and standard and squeezed[15].startswith("馬"):
         i_cond = 15
+    # 標準レイアウトでは着差は19列目・通過は21列目（タイムの
+    # 2つ後と4つ後）。見出しが読めない時だけ、見出し文字列の
+    # 先頭文字で裏取りできた場合に限ってこの位置を使う。
+    if i_margin is None and standard and len(header) >= 19 \
+            and squeezed[18].startswith("着"):
+        i_margin = 18
+    if i_passing is None and standard and len(header) >= 21 \
+            and squeezed[20].startswith("通"):
+        i_passing = 20
     runs = []
     for tr in rows[1:]:
         cells = tr.find_all("td")
@@ -2968,12 +3079,18 @@ def parse_db_result_runs(html: str):
             condition = "稍重"
         if condition == "不":
             condition = "不良"
+        # 着差は勝ち馬が空欄（結果レーンの marginText と同じ
+        # 意味）。列自体が無い表では None（作らない）。
+        margin = text_at(i_margin) if i_margin is not None else None
+        corners = _parse_passing(text_at(i_passing)) \
+            if i_passing is not None else None
         runs.append({
             "date": date, "track": track, "raceNumber": race_no,
             "raceId": race_id, "title": title,
             "surface": surface, "distance": distance,
             "timeSeconds": _time_to_sec(text_at(i_time)),
             "finish": finish, "condition": condition,
+            "marginText": margin, "cornerPositions": corners,
         })
     runs.sort(key=lambda r: r["date"], reverse=True)
     return runs
@@ -3797,6 +3914,7 @@ class DayCollector:
                  "analysis")}
             for c in ("jra", "nar")}
         self.course_cache: dict[tuple, dict] = {}
+        self._results_index_cache: dict | None = None
         self.failures: list[dict] = []
         # 「データ自体が存在しない」材料の記録（失敗とは別枠。
         # collection-status.json の notApplicable に残す）。
@@ -4898,6 +5016,18 @@ class DayCollector:
             return None
         return [r for r in runs if r["date"] < self.date]
 
+    def _results_index(self):
+        """結果レーンの保存済み結果の索引（遅延ロード）。
+
+        置き場は out_root の同階層の nk_results（収集と結果が
+        同じリポジトリで回る前提）。無い環境では空の索引に
+        なり、結合は無効（過去走は db 由来の項目だけになる）。
+        """
+        if self._results_index_cache is None:
+            self._results_index_cache = load_results_index(
+                self.out_root.parent / "nk_results")
+        return self._results_index_cache
+
     def _horse_profile(self, hid: str, name: str):
         """1頭分のプロフィール組立（ラン内キャッシュ）。
         取れなかったページ種別は self.profile_missing に残す
@@ -5003,6 +5133,11 @@ class DayCollector:
                         profiles_missing.append(
                             f"{number}番{name}"
                             f"({','.join(self.profile_missing[hid])})")
+            if runs:
+                # 前半3F（結果レーンのラップ）と、db で欠けた
+                # 着差・通過を結果表から結合する。
+                enrich_runs_with_results(
+                    runs, name, self._results_index())
             if runs is None:
                 details_missing.append(f"{number}番{name}")
                 runs = []
