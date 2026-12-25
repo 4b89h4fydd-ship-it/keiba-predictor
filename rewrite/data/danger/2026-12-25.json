@@ -595,7 +595,7 @@
      "name": "チュラブレイズ",
      "popularity": 2,
      "morningOdds": 8.9,
-     "ownRank": 11,
+     "ownRank": 10,
      "jockey": "達城龍次",
      "danger": true,
      "reasons": [
@@ -671,9 +671,29 @@
      "name": "ペコリ",
      "popularity": 2,
      "morningOdds": 5.2,
-     "ownRank": 4,
+     "ownRank": 5,
      "jockey": "安藤洋一",
-     "danger": false
+     "danger": true,
+     "reasons": [
+      {
+       "key": "fig_vs_field",
+       "text": "メンバー内での指数の位置がメンバー15頭中13番目",
+       "rank": 13,
+       "of": 15
+      },
+      {
+       "key": "h2h",
+       "text": "今回の相手との対戦成績がメンバー13頭中11番目",
+       "rank": 11,
+       "of": 13
+      },
+      {
+       "key": "track_fig",
+       "text": "このコースでの自前タイム指数がメンバー12頭中9番目",
+       "rank": 9,
+       "of": 12
+      }
+     ]
     }
    ]
   },
@@ -859,7 +879,7 @@
      "name": "ジャヌウブ",
      "popularity": 1,
      "morningOdds": 3.9,
-     "ownRank": 1,
+     "ownRank": 2,
      "jockey": "福原杏",
      "danger": false
     },
@@ -868,7 +888,7 @@
      "name": "ワンダーフィール",
      "popularity": 2,
      "morningOdds": 5.2,
-     "ownRank": 9,
+     "ownRank": 10,
      "jockey": "高橋哲也",
      "danger": true,
      "reasons": [
