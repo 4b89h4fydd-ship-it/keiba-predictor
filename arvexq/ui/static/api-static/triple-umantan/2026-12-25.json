@@ -15,102 +15,102 @@
      "number": 3,
      "name": "ジャイヴトーク",
      "winProbability": 0.4479,
-     "winOdds": 1.9,
-     "marketProbability": 0.416438
+     "winOdds": 1.7,
+     "marketProbability": 0.466509
     },
     {
      "number": 10,
      "name": "ビーンスモークモカ",
      "winProbability": 0.0793,
-     "winOdds": 8.7,
-     "marketProbability": 0.090946
+     "winOdds": 7.9,
+     "marketProbability": 0.100388
     },
     {
      "number": 4,
      "name": "アヤサンジョリーン",
      "winProbability": 0.0619,
-     "winOdds": 16.1,
-     "marketProbability": 0.049145
+     "winOdds": 24.8,
+     "marketProbability": 0.031978
     },
     {
      "number": 7,
      "name": "グラスコメット",
      "winProbability": 0.0515,
-     "winOdds": 19.8,
-     "marketProbability": 0.039961
+     "winOdds": 26.2,
+     "marketProbability": 0.03027
     },
     {
      "number": 15,
      "name": "ジュネスヒマリ",
      "winProbability": 0.0485,
-     "winOdds": 8.1,
-     "marketProbability": 0.097683
+     "winOdds": 11.7,
+     "marketProbability": 0.067783
     },
     {
      "number": 5,
      "name": "アシセバイラ",
      "winProbability": 0.043,
-     "winOdds": 13.6,
-     "marketProbability": 0.058179
+     "winOdds": 12.0,
+     "marketProbability": 0.066089
     },
     {
      "number": 2,
      "name": "ペコリ",
      "winProbability": 0.0416,
-     "winOdds": 20.5,
-     "marketProbability": 0.038597
+     "winOdds": 13.4,
+     "marketProbability": 0.059184
     },
     {
      "number": 9,
      "name": "ヤンノカステップ",
      "winProbability": 0.0366,
-     "winOdds": 22.1,
-     "marketProbability": 0.035802
+     "winOdds": 26.0,
+     "marketProbability": 0.030503
     },
     {
      "number": 11,
      "name": "カイシンパジェント",
      "winProbability": 0.0324,
-     "winOdds": 31.4,
-     "marketProbability": 0.025198
+     "winOdds": 36.8,
+     "marketProbability": 0.021551
     },
     {
      "number": 12,
      "name": "フェスティヴハート",
      "winProbability": 0.0281,
-     "winOdds": 32.5,
-     "marketProbability": 0.024346
+     "winOdds": 48.8,
+     "marketProbability": 0.016251
     },
     {
      "number": 14,
      "name": "マドモアゼルレンヌ",
      "winProbability": 0.0281,
-     "winOdds": 31.4,
-     "marketProbability": 0.025198
+     "winOdds": 49.9,
+     "marketProbability": 0.015893
     },
     {
      "number": 13,
      "name": "エベリンテソーロ",
      "winProbability": 0.0253,
-     "winOdds": 28.8,
-     "marketProbability": 0.027473
+     "winOdds": 17.4,
+     "marketProbability": 0.045578
     },
     {
      "number": 8,
      "name": "エリザベートバディ",
      "winProbability": 0.0211,
-     "winOdds": 13.0,
-     "marketProbability": 0.060864
+     "winOdds": 19.6,
+     "marketProbability": 0.040463
     },
     {
      "number": 6,
      "name": "スキーサンダー",
      "winProbability": 0.0098,
-     "winOdds": 77.8,
-     "marketProbability": 0.01017
+     "winOdds": 104.9,
+     "marketProbability": 0.00756
     }
    ],
-   "oddsUpdatedAt": "16:38:17",
+   "oddsUpdatedAt": "18:28:11",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -118,40 +118,48 @@
      "firstName": "ビーンスモークモカ",
      "secondNumber": 2,
      "secondName": "ペコリ",
-     "prob": 0.004997,
-     "reason": "本線。10番ビーンスモークモカが勝ち、2番ペコリが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
+     "prob": 0.007874,
+     "reason": "本線。10番ビーンスモークモカが勝ち、2番ペコリが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 2,
+     "firstName": "ペコリ",
+     "secondNumber": 10,
+     "secondName": "ビーンスモークモカ",
+     "prob": 0.006646,
+     "reason": "押さえ。2番ペコリが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
     },
     {
      "firstNumber": 10,
      "firstName": "ビーンスモークモカ",
      "secondNumber": 3,
      "secondName": "ジャイヴトーク",
-     "prob": 0.029747,
-     "reason": "押さえ。10番ビーンスモークモカが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 2,
-     "firstName": "ペコリ",
-     "secondNumber": 10,
-     "secondName": "ビーンスモークモカ",
-     "prob": 0.003843,
-     "reason": "押さえ。2番ペコリが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 3,
-     "firstName": "ジャイヴトーク",
-     "secondNumber": 10,
-     "secondName": "ビーンスモークモカ",
-     "prob": 0.055974,
-     "reason": "押さえ。3番ジャイヴトークが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定2.9%・オッズ換算）。"
+     "prob": 0.03704,
+     "reason": "押さえ。10番ビーンスモークモカが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
     },
     {
      "firstNumber": 2,
      "firstName": "ペコリ",
      "secondNumber": 3,
      "secondName": "ジャイヴトーク",
-     "prob": 0.012029,
-     "reason": "押さえ。2番ペコリが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+     "prob": 0.021035,
+     "reason": "押さえ。2番ペコリが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 3,
+     "firstName": "ジャイヴトーク",
+     "secondNumber": 10,
+     "secondName": "ビーンスモークモカ",
+     "prob": 0.072744,
+     "reason": "押さえ。3番ジャイヴトークが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 3,
+     "firstName": "ジャイヴトーク",
+     "secondNumber": 2,
+     "secondName": "ペコリ",
+     "prob": 0.048943,
+     "reason": "押さえ。3番ジャイヴトークが勝ち、2番ペコリが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
     }
    ]
   },
@@ -166,143 +174,135 @@
      "number": 12,
      "name": "アスコットミヤギ",
      "winProbability": 0.1328,
-     "winOdds": 3.5,
-     "marketProbability": 0.22483
+     "winOdds": 4.6,
+     "marketProbability": 0.172062
     },
     {
      "number": 10,
      "name": "ナンパセン",
      "winProbability": 0.1265,
-     "winOdds": 2.7,
-     "marketProbability": 0.291446
+     "winOdds": 3.9,
+     "marketProbability": 0.202945
     },
     {
      "number": 9,
      "name": "アドマイヤエイジア",
      "winProbability": 0.0781,
-     "winOdds": 10.5,
-     "marketProbability": 0.074943
+     "winOdds": 12.3,
+     "marketProbability": 0.064348
     },
     {
      "number": 15,
      "name": "イモノソーダワリデ",
      "winProbability": 0.0718,
-     "winOdds": 14.2,
-     "marketProbability": 0.055416
+     "winOdds": 22.6,
+     "marketProbability": 0.035021
     },
     {
      "number": 11,
      "name": "セイエイ",
      "winProbability": 0.0571,
-     "winOdds": 11.3,
-     "marketProbability": 0.069638
+     "winOdds": 4.5,
+     "marketProbability": 0.175885
     },
     {
      "number": 7,
      "name": "サンディエゴ",
      "winProbability": 0.0399,
-     "winOdds": 10.9,
-     "marketProbability": 0.072193
+     "winOdds": 9.8,
+     "marketProbability": 0.080764
     },
     {
      "number": 3,
      "name": "シャドウルパン",
      "winProbability": 0.0388,
-     "winOdds": 16.4,
-     "marketProbability": 0.047982
+     "winOdds": 12.6,
+     "marketProbability": 0.062816
     },
     {
      "number": 5,
      "name": "スルガダイナゴン",
      "winProbability": 0.0364,
      "winOdds": 21.1,
-     "marketProbability": 0.037294
+     "marketProbability": 0.037511
     },
     {
      "number": 4,
      "name": "ジルバーン",
      "winProbability": 0.022,
-     "winOdds": 31.8,
-     "marketProbability": 0.024745
+     "winOdds": 22.9,
+     "marketProbability": 0.034563
     },
     {
      "number": 6,
      "name": "スパルタレオニダス",
      "winProbability": 0.0202,
-     "winOdds": 31.8,
-     "marketProbability": 0.024745
+     "winOdds": 31.0,
+     "marketProbability": 0.025532
     },
     {
      "number": 1,
      "name": "ビシャモンテン",
      "winProbability": 0.0133,
-     "winOdds": 34.2,
-     "marketProbability": 0.023009
+     "winOdds": 38.6,
+     "marketProbability": 0.020505
     },
     {
      "number": 14,
      "name": "ブルマリンシェール",
      "winProbability": 0.0121,
-     "winOdds": 44.6,
-     "marketProbability": 0.017644
+     "winOdds": 20.5,
+     "marketProbability": 0.038609
     },
     {
      "number": 2,
      "name": "マイネルサブマリン",
      "winProbability": 0.0104,
-     "winOdds": 42.6,
-     "marketProbability": 0.018472
+     "winOdds": 47.3,
+     "marketProbability": 0.016733
     },
     {
      "number": 13,
      "name": "マイネルボンバー",
      "winProbability": 0.0087,
-     "winOdds": 44.6,
-     "marketProbability": 0.017644
+     "winOdds": 24.2,
+     "marketProbability": 0.032706
     }
    ],
-   "oddsUpdatedAt": "16:38:17",
+   "oddsUpdatedAt": "18:28:11",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
-     "firstNumber": 12,
-     "firstName": "アスコットミヤギ",
-     "secondNumber": 3,
-     "secondName": "シャドウルパン",
-     "prob": 0.015928,
-     "reason": "本線。12番アスコットミヤギが勝ち、3番シャドウルパンが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+     "firstNumber": 11,
+     "firstName": "セイエイ",
+     "secondNumber": 12,
+     "secondName": "アスコットミヤギ",
+     "prob": 0.030331,
+     "reason": "本線。11番セイエイが勝ち、12番アスコットミヤギが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
     },
     {
      "firstNumber": 12,
      "firstName": "アスコットミヤギ",
      "secondNumber": 11,
      "secondName": "セイエイ",
-     "prob": 0.021061,
-     "reason": "押さえ。12番アスコットミヤギが勝ち、11番セイエイが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 3,
-     "firstName": "シャドウルパン",
-     "secondNumber": 12,
-     "secondName": "アスコットミヤギ",
-     "prob": 0.009375,
-     "reason": "押さえ。3番シャドウルパンが勝ち、12番アスコットミヤギが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+     "prob": 0.030079,
+     "reason": "押さえ。12番アスコットミヤギが勝ち、11番セイエイが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
     },
     {
      "firstNumber": 11,
      "firstName": "セイエイ",
-     "secondNumber": 12,
-     "secondName": "アスコットミヤギ",
-     "prob": 0.013881,
-     "reason": "押さえ。11番セイエイが勝ち、12番アスコットミヤギが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+     "secondNumber": 3,
+     "secondName": "シャドウルパン",
+     "prob": 0.014245,
+     "reason": "押さえ。11番セイエイが勝ち、3番シャドウルパンが2着に来る組み合わせ（1着→2着の推定4.5%・オッズ換算）。"
     },
     {
-     "firstNumber": 12,
-     "firstName": "アスコットミヤギ",
-     "secondNumber": 10,
-     "secondName": "ナンパセン",
-     "prob": 0.061627,
-     "reason": "押さえ。12番アスコットミヤギが勝ち、10番ナンパセンが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
+     "firstNumber": 3,
+     "firstName": "シャドウルパン",
+     "secondNumber": 11,
+     "secondName": "セイエイ",
+     "prob": 0.010063,
+     "reason": "押さえ。3番シャドウルパンが勝ち、11番セイエイが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
     }
    ]
   },
@@ -317,116 +317,116 @@
      "number": 8,
      "name": "タイセツレーヴ",
      "winProbability": 0.4432,
-     "winOdds": 1.8,
-     "marketProbability": 0.439683
+     "winOdds": 1.3,
+     "marketProbability": 0.594891
     },
     {
      "number": 11,
      "name": "グレン",
      "winProbability": 0.1191,
-     "winOdds": 39.7,
-     "marketProbability": 0.019935
+     "winOdds": 63.4,
+     "marketProbability": 0.012198
     },
     {
      "number": 6,
      "name": "サヨノホーチュラス",
      "winProbability": 0.0938,
-     "winOdds": 11.1,
-     "marketProbability": 0.0713
+     "winOdds": 14.7,
+     "marketProbability": 0.052609
     },
     {
      "number": 15,
      "name": "アズライトアスール",
      "winProbability": 0.0928,
-     "winOdds": 14.9,
-     "marketProbability": 0.053116
+     "winOdds": 15.4,
+     "marketProbability": 0.050218
     },
     {
      "number": 14,
      "name": "トクシーティグレ",
      "winProbability": 0.0618,
-     "winOdds": 11.1,
-     "marketProbability": 0.0713
+     "winOdds": 13.1,
+     "marketProbability": 0.059035
     },
     {
      "number": 13,
      "name": "リノカ",
      "winProbability": 0.0591,
-     "winOdds": 39.0,
-     "marketProbability": 0.020293
+     "winOdds": 47.7,
+     "marketProbability": 0.016213
     },
     {
      "number": 7,
      "name": "ユニゾン",
      "winProbability": 0.0292,
-     "winOdds": 9.3,
-     "marketProbability": 0.0851
+     "winOdds": 13.0,
+     "marketProbability": 0.059489
     },
     {
      "number": 1,
      "name": "イフウドウドウ",
      "winProbability": 0.0272,
-     "winOdds": 16.0,
-     "marketProbability": 0.049464
+     "winOdds": 25.7,
+     "marketProbability": 0.030092
     },
     {
      "number": 3,
      "name": "ホウオウパレード",
      "winProbability": 0.0162,
-     "winOdds": 26.2,
-     "marketProbability": 0.030207
+     "winOdds": 38.2,
+     "marketProbability": 0.020245
     },
     {
      "number": 10,
      "name": "ウータンビート",
      "winProbability": 0.0155,
-     "winOdds": 23.1,
-     "marketProbability": 0.034261
+     "winOdds": 37.4,
+     "marketProbability": 0.020678
     },
     {
      "number": 5,
      "name": "グロワールスカイ",
      "winProbability": 0.0154,
-     "winOdds": 24.5,
-     "marketProbability": 0.032303
+     "winOdds": 31.3,
+     "marketProbability": 0.024708
     },
     {
      "number": 16,
      "name": "ヴィラスターリ",
      "winProbability": 0.0078,
-     "winOdds": 16.2,
-     "marketProbability": 0.048854
+     "winOdds": 29.6,
+     "marketProbability": 0.026127
     },
     {
      "number": 4,
      "name": "クアッズ",
      "winProbability": 0.0075,
-     "winOdds": 85.1,
-     "marketProbability": 0.0093
+     "winOdds": 79.5,
+     "marketProbability": 0.009728
     },
     {
      "number": 2,
      "name": "エスプリブルズアイ",
      "winProbability": 0.007,
-     "winOdds": 85.1,
-     "marketProbability": 0.0093
+     "winOdds": 104.4,
+     "marketProbability": 0.007408
     },
     {
      "number": 9,
      "name": "アルティメットサガ",
      "winProbability": 0.0034,
-     "winOdds": 82.2,
-     "marketProbability": 0.009628
+     "winOdds": 113.9,
+     "marketProbability": 0.00679
     },
     {
      "number": 12,
      "name": "キャップ",
      "winProbability": 0.001,
-     "winOdds": 49.6,
-     "marketProbability": 0.015956
+     "winOdds": 80.8,
+     "marketProbability": 0.009571
     }
    ],
-   "oddsUpdatedAt": "16:38:17",
+   "oddsUpdatedAt": "18:28:11",
    "oddsSource": "公式オッズ（直近）",
    "selected": [
     {
@@ -434,42 +434,42 @@
      "firstName": "タイセツレーヴ",
      "secondNumber": 15,
      "secondName": "アズライトアスール",
-     "prob": 0.039758,
-     "reason": "本線。8番タイセツレーヴが勝ち、15番アズライトアスールが2着に来る組み合わせ（1着→2着の推定7.1%・オッズ換算）。"
+     "prob": 0.065976,
+     "reason": "本線。8番タイセツレーヴが勝ち、15番アズライトアスールが2着に来る組み合わせ（1着→2着の推定9.2%・オッズ換算）。"
     },
     {
      "firstNumber": 8,
      "firstName": "タイセツレーヴ",
      "secondNumber": 14,
      "secondName": "トクシーティグレ",
-     "prob": 0.049581,
-     "reason": "押さえ。8番タイセツレーヴが勝ち、14番トクシーティグレが2着に来る組み合わせ（1着→2着の推定5.9%・オッズ換算）。"
-    },
-    {
-     "firstNumber": 8,
-     "firstName": "タイセツレーヴ",
-     "secondNumber": 6,
-     "secondName": "サヨノホーチュラス",
-     "prob": 0.049581,
-     "reason": "押さえ。8番タイセツレーヴが勝ち、6番サヨノホーチュラスが2着に来る組み合わせ（1着→2着の推定5.1%・オッズ換算）。"
+     "prob": 0.074485,
+     "reason": "押さえ。8番タイセツレーヴが勝ち、14番トクシーティグレが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
     },
     {
      "firstNumber": 15,
      "firstName": "アズライトアスール",
      "secondNumber": 8,
      "secondName": "タイセツレーヴ",
-     "prob": 0.017351,
-     "reason": "押さえ。15番アズライトアスールが勝ち、8番タイセツレーヴが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
+     "prob": 0.022265,
+     "reason": "押さえ。15番アズライトアスールが勝ち、8番タイセツレーヴが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
+    },
+    {
+     "firstNumber": 8,
+     "firstName": "タイセツレーヴ",
+     "secondNumber": 6,
+     "secondName": "サヨノホーチュラス",
+     "prob": 0.068318,
+     "reason": "押さえ。8番タイセツレーヴが勝ち、6番サヨノホーチュラスが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
     }
    ]
   }
  ],
  "plans": {
   "honsen": {
-   "points": 100,
-   "amount": 5000,
+   "points": 96,
+   "amount": 4800,
    "unitYen": 50,
-   "hitProbability": 0.006023,
+   "hitProbability": 0.010647,
    "legs": [
     {
      "raceId": "nar-2026-12-25-大井-09",
@@ -479,90 +479,90 @@
        "firstName": "ビーンスモークモカ",
        "secondNumber": 2,
        "secondName": "ペコリ",
-       "prob": 0.032443,
-       "reason": "本線。10番ビーンスモークモカが勝ち、2番ペコリが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
+       "prob": 0.040256,
+       "reason": "本線。10番ビーンスモークモカが勝ち、2番ペコリが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ペコリ",
+       "secondNumber": 10,
+       "secondName": "ビーンスモークモカ",
+       "prob": 0.039234,
+       "reason": "押さえ。2番ペコリが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
       },
       {
        "firstNumber": 10,
        "firstName": "ビーンスモークモカ",
        "secondNumber": 3,
        "secondName": "ジャイヴトーク",
-       "prob": 0.032187,
-       "reason": "押さえ。10番ビーンスモークモカが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "ペコリ",
-       "secondNumber": 10,
-       "secondName": "ビーンスモークモカ",
-       "prob": 0.029724,
-       "reason": "押さえ。2番ペコリが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 3,
-       "firstName": "ジャイヴトーク",
-       "secondNumber": 10,
-       "secondName": "ビーンスモークモカ",
-       "prob": 0.029374,
-       "reason": "押さえ。3番ジャイヴトークが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定2.9%・オッズ換算）。"
+       "prob": 0.035502,
+       "reason": "押さえ。10番ビーンスモークモカが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
       },
       {
        "firstNumber": 2,
        "firstName": "ペコリ",
        "secondNumber": 3,
        "secondName": "ジャイヴトーク",
-       "prob": 0.024842,
-       "reason": "押さえ。2番ペコリが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+       "prob": 0.032973,
+       "reason": "押さえ。2番ペコリが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 10,
+       "secondName": "ビーンスモークモカ",
+       "prob": 0.032438,
+       "reason": "押さえ。3番ジャイヴトークが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 2,
+       "secondName": "ペコリ",
+       "prob": 0.030911,
+       "reason": "押さえ。3番ジャイヴトークが勝ち、2番ペコリが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:38:17",
+     "oddsUpdatedAt": "18:28:11",
      "oddsSource": "公式オッズ（直近）"
     },
     {
      "raceId": "nar-2026-12-25-大井-10",
      "pairs": [
       {
-       "firstNumber": 12,
-       "firstName": "アスコットミヤギ",
-       "secondNumber": 3,
-       "secondName": "シャドウルパン",
-       "prob": 0.040253,
-       "reason": "本線。12番アスコットミヤギが勝ち、3番シャドウルパンが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
+       "firstNumber": 11,
+       "firstName": "セイエイ",
+       "secondNumber": 12,
+       "secondName": "アスコットミヤギ",
+       "prob": 0.056965,
+       "reason": "本線。11番セイエイが勝ち、12番アスコットミヤギが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
       },
       {
        "firstNumber": 12,
        "firstName": "アスコットミヤギ",
        "secondNumber": 11,
        "secondName": "セイエイ",
-       "prob": 0.039842,
-       "reason": "押さえ。12番アスコットミヤギが勝ち、11番セイエイが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 3,
-       "firstName": "シャドウルパン",
-       "secondNumber": 12,
-       "secondName": "アスコットミヤギ",
-       "prob": 0.03473,
-       "reason": "押さえ。3番シャドウルパンが勝ち、12番アスコットミヤギが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+       "prob": 0.047866,
+       "reason": "押さえ。12番アスコットミヤギが勝ち、11番セイエイが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
       },
       {
        "firstNumber": 11,
        "firstName": "セイエイ",
-       "secondNumber": 12,
-       "secondName": "アスコットミヤギ",
-       "prob": 0.034201,
-       "reason": "押さえ。11番セイエイが勝ち、12番アスコットミヤギが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+       "secondNumber": 3,
+       "secondName": "シャドウルパン",
+       "prob": 0.045365,
+       "reason": "押さえ。11番セイエイが勝ち、3番シャドウルパンが2着に来る組み合わせ（1着→2着の推定4.5%・オッズ換算）。"
       },
       {
-       "firstNumber": 12,
-       "firstName": "アスコットミヤギ",
-       "secondNumber": 10,
-       "secondName": "ナンパセン",
-       "prob": 0.027731,
-       "reason": "押さえ。12番アスコットミヤギが勝ち、10番ナンパセンが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
+       "firstNumber": 3,
+       "firstName": "シャドウルパン",
+       "secondNumber": 11,
+       "secondName": "セイエイ",
+       "prob": 0.034013,
+       "reason": "押さえ。3番シャドウルパンが勝ち、11番セイエイが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:38:17",
+     "oddsUpdatedAt": "18:28:11",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -573,35 +573,35 @@
        "firstName": "タイセツレーヴ",
        "secondNumber": 15,
        "secondName": "アズライトアスール",
-       "prob": 0.071094,
-       "reason": "本線。8番タイセツレーヴが勝ち、15番アズライトアスールが2着に来る組み合わせ（1着→2着の推定7.1%・オッズ換算）。"
+       "prob": 0.092298,
+       "reason": "本線。8番タイセツレーヴが勝ち、15番アズライトアスールが2着に来る組み合わせ（1着→2着の推定9.2%・オッズ換算）。"
       },
       {
        "firstNumber": 8,
        "firstName": "タイセツレーヴ",
        "secondNumber": 14,
        "secondName": "トクシーティグレ",
-       "prob": 0.058821,
-       "reason": "押さえ。8番タイセツレーヴが勝ち、14番トクシーティグレが2着に来る組み合わせ（1着→2着の推定5.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 8,
-       "firstName": "タイセツレーヴ",
-       "secondNumber": 6,
-       "secondName": "サヨノホーチュラス",
-       "prob": 0.050632,
-       "reason": "押さえ。8番タイセツレーヴが勝ち、6番サヨノホーチュラスが2着に来る組み合わせ（1着→2着の推定5.1%・オッズ換算）。"
+       "prob": 0.072658,
+       "reason": "押さえ。8番タイセツレーヴが勝ち、14番トクシーティグレが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
       },
       {
        "firstNumber": 15,
        "firstName": "アズライトアスール",
        "secondNumber": 8,
        "secondName": "タイセツレーヴ",
-       "prob": 0.048823,
-       "reason": "押さえ。15番アズライトアスールが勝ち、8番タイセツレーヴが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
+       "prob": 0.057007,
+       "reason": "押さえ。15番アズライトアスールが勝ち、8番タイセツレーヴが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "タイセツレーヴ",
+       "secondNumber": 6,
+       "secondName": "サヨノホーチュラス",
+       "prob": 0.051555,
+       "reason": "押さえ。8番タイセツレーヴが勝ち、6番サヨノホーチュラスが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:38:17",
+     "oddsUpdatedAt": "18:28:11",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
@@ -611,53 +611,53 @@
    "points": 100,
    "amount": 5000,
    "unitYen": 50,
-   "hitProbability": 0.00447,
+   "hitProbability": 0.007003,
    "legs": [
     {
      "raceId": "nar-2026-12-25-大井-09",
      "pairs": [
       {
-       "firstNumber": 10,
-       "firstName": "ビーンスモークモカ",
-       "secondNumber": 3,
-       "secondName": "ジャイヴトーク",
-       "prob": 0.032187,
-       "reason": "押さえ。10番ビーンスモークモカが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
-      },
-      {
        "firstNumber": 2,
        "firstName": "ペコリ",
        "secondNumber": 10,
        "secondName": "ビーンスモークモカ",
-       "prob": 0.029724,
-       "reason": "押さえ。2番ペコリが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定3.0%・オッズ換算）。"
+       "prob": 0.039234,
+       "reason": "押さえ。2番ペコリが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定3.9%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 10,
+       "firstName": "ビーンスモークモカ",
+       "secondNumber": 3,
+       "secondName": "ジャイヴトーク",
+       "prob": 0.035502,
+       "reason": "押さえ。10番ビーンスモークモカが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定3.6%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ペコリ",
+       "secondNumber": 3,
+       "secondName": "ジャイヴトーク",
+       "prob": 0.032973,
+       "reason": "押さえ。2番ペコリが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定3.3%・オッズ換算）。"
       },
       {
        "firstNumber": 3,
        "firstName": "ジャイヴトーク",
        "secondNumber": 10,
        "secondName": "ビーンスモークモカ",
-       "prob": 0.029374,
-       "reason": "押さえ。3番ジャイヴトークが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定2.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "ペコリ",
-       "secondNumber": 3,
-       "secondName": "ジャイヴトーク",
-       "prob": 0.024842,
-       "reason": "押さえ。2番ペコリが勝ち、3番ジャイヴトークが2着に来る組み合わせ（1着→2着の推定2.5%・オッズ換算）。"
+       "prob": 0.032438,
+       "reason": "押さえ。3番ジャイヴトークが勝ち、10番ビーンスモークモカが2着に来る組み合わせ（1着→2着の推定3.2%・オッズ換算）。"
       },
       {
        "firstNumber": 3,
        "firstName": "ジャイヴトーク",
        "secondNumber": 2,
        "secondName": "ペコリ",
-       "prob": 0.024746,
-       "reason": "1着→2着の推定2.5%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.030911,
+       "reason": "押さえ。3番ジャイヴトークが勝ち、2番ペコリが2着に来る組み合わせ（1着→2着の推定3.1%・オッズ換算）。"
       }
      ],
-     "oddsUpdatedAt": "16:38:17",
+     "oddsUpdatedAt": "18:28:11",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -668,43 +668,43 @@
        "firstName": "アスコットミヤギ",
        "secondNumber": 11,
        "secondName": "セイエイ",
-       "prob": 0.039842,
-       "reason": "押さえ。12番アスコットミヤギが勝ち、11番セイエイが2着に来る組み合わせ（1着→2着の推定4.0%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 3,
-       "firstName": "シャドウルパン",
-       "secondNumber": 12,
-       "secondName": "アスコットミヤギ",
-       "prob": 0.03473,
-       "reason": "押さえ。3番シャドウルパンが勝ち、12番アスコットミヤギが2着に来る組み合わせ（1着→2着の推定3.5%・オッズ換算）。"
+       "prob": 0.047866,
+       "reason": "押さえ。12番アスコットミヤギが勝ち、11番セイエイが2着に来る組み合わせ（1着→2着の推定4.8%・オッズ換算）。"
       },
       {
        "firstNumber": 11,
        "firstName": "セイエイ",
-       "secondNumber": 12,
-       "secondName": "アスコットミヤギ",
-       "prob": 0.034201,
-       "reason": "押さえ。11番セイエイが勝ち、12番アスコットミヤギが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
+       "secondNumber": 3,
+       "secondName": "シャドウルパン",
+       "prob": 0.045365,
+       "reason": "押さえ。11番セイエイが勝ち、3番シャドウルパンが2着に来る組み合わせ（1着→2着の推定4.5%・オッズ換算）。"
       },
       {
-       "firstNumber": 12,
-       "firstName": "アスコットミヤギ",
-       "secondNumber": 10,
-       "secondName": "ナンパセン",
-       "prob": 0.027731,
-       "reason": "押さえ。12番アスコットミヤギが勝ち、10番ナンパセンが2着に来る組み合わせ（1着→2着の推定2.8%・オッズ換算）。"
+       "firstNumber": 3,
+       "firstName": "シャドウルパン",
+       "secondNumber": 11,
+       "secondName": "セイエイ",
+       "prob": 0.034013,
+       "reason": "押さえ。3番シャドウルパンが勝ち、11番セイエイが2着に来る組み合わせ（1着→2着の推定3.4%・オッズ換算）。"
       },
       {
-       "firstNumber": 12,
-       "firstName": "アスコットミヤギ",
+       "firstNumber": 11,
+       "firstName": "セイエイ",
        "secondNumber": 9,
        "secondName": "アドマイヤエイジア",
-       "prob": 0.026108,
-       "reason": "1着→2着の推定2.6%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.029182,
+       "reason": "1着→2着の推定2.9%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+      },
+      {
+       "firstNumber": 11,
+       "firstName": "セイエイ",
+       "secondNumber": 10,
+       "secondName": "ナンパセン",
+       "prob": 0.028654,
+       "reason": "1着→2着の推定2.9%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "16:38:17",
+     "oddsUpdatedAt": "18:28:11",
      "oddsSource": "公式オッズ（直近）"
     },
     {
@@ -715,45 +715,45 @@
        "firstName": "タイセツレーヴ",
        "secondNumber": 14,
        "secondName": "トクシーティグレ",
-       "prob": 0.058821,
-       "reason": "押さえ。8番タイセツレーヴが勝ち、14番トクシーティグレが2着に来る組み合わせ（1着→2着の推定5.9%・オッズ換算）。"
-      },
-      {
-       "firstNumber": 8,
-       "firstName": "タイセツレーヴ",
-       "secondNumber": 6,
-       "secondName": "サヨノホーチュラス",
-       "prob": 0.050632,
-       "reason": "押さえ。8番タイセツレーヴが勝ち、6番サヨノホーチュラスが2着に来る組み合わせ（1着→2着の推定5.1%・オッズ換算）。"
+       "prob": 0.072658,
+       "reason": "押さえ。8番タイセツレーヴが勝ち、14番トクシーティグレが2着に来る組み合わせ（1着→2着の推定7.3%・オッズ換算）。"
       },
       {
        "firstNumber": 15,
        "firstName": "アズライトアスール",
        "secondNumber": 8,
        "secondName": "タイセツレーヴ",
-       "prob": 0.048823,
-       "reason": "押さえ。15番アズライトアスールが勝ち、8番タイセツレーヴが2着に来る組み合わせ（1着→2着の推定4.9%・オッズ換算）。"
+       "prob": 0.057007,
+       "reason": "押さえ。15番アズライトアスールが勝ち、8番タイセツレーヴが2着に来る組み合わせ（1着→2着の推定5.7%・オッズ換算）。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "タイセツレーヴ",
+       "secondNumber": 6,
+       "secondName": "サヨノホーチュラス",
+       "prob": 0.051555,
+       "reason": "押さえ。8番タイセツレーヴが勝ち、6番サヨノホーチュラスが2着に来る組み合わせ（1着→2着の推定5.2%・オッズ換算）。"
       },
       {
        "firstNumber": 14,
        "firstName": "トクシーティグレ",
        "secondNumber": 8,
        "secondName": "タイセツレーヴ",
-       "prob": 0.036868,
-       "reason": "1着→2着の推定3.7%（オリジナルとオッズを合わせた数字）の組み合わせ。"
+       "prob": 0.03999,
+       "reason": "1着→2着の推定4.0%（オリジナルとオッズを合わせた数字）の組み合わせ。"
       }
      ],
-     "oddsUpdatedAt": "16:38:17",
+     "oddsUpdatedAt": "18:28:11",
      "oddsSource": "公式オッズ（直近）"
     }
    ],
    "basis": "market"
   },
   "original": {
-   "points": 100,
-   "amount": 5000,
+   "points": 96,
+   "amount": 4800,
    "unitYen": 50,
-   "hitProbability": 0.006023,
+   "hitProbability": 0.010647,
    "legs": [
     {
      "raceId": "nar-2026-12-25-大井-09",
@@ -763,40 +763,48 @@
        "firstName": "ビーンスモークモカ",
        "secondNumber": 2,
        "secondName": "ペコリ",
-       "prob": 0.032443,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.2%の組み合わせ。"
+       "prob": 0.040256,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
+      },
+      {
+       "firstNumber": 2,
+       "firstName": "ペコリ",
+       "secondNumber": 10,
+       "secondName": "ビーンスモークモカ",
+       "prob": 0.039234,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.9%の組み合わせ。"
       },
       {
        "firstNumber": 10,
        "firstName": "ビーンスモークモカ",
        "secondNumber": 3,
        "secondName": "ジャイヴトーク",
-       "prob": 0.032187,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.2%の組み合わせ。"
-      },
-      {
-       "firstNumber": 2,
-       "firstName": "ペコリ",
-       "secondNumber": 10,
-       "secondName": "ビーンスモークモカ",
-       "prob": 0.029724,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.0%の組み合わせ。"
-      },
-      {
-       "firstNumber": 3,
-       "firstName": "ジャイヴトーク",
-       "secondNumber": 10,
-       "secondName": "ビーンスモークモカ",
-       "prob": 0.029374,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.9%の組み合わせ。"
+       "prob": 0.035502,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.6%の組み合わせ。"
       },
       {
        "firstNumber": 2,
        "firstName": "ペコリ",
        "secondNumber": 3,
        "secondName": "ジャイヴトーク",
-       "prob": 0.024842,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.5%の組み合わせ。"
+       "prob": 0.032973,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.3%の組み合わせ。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 10,
+       "secondName": "ビーンスモークモカ",
+       "prob": 0.032438,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.2%の組み合わせ。"
+      },
+      {
+       "firstNumber": 3,
+       "firstName": "ジャイヴトーク",
+       "secondNumber": 2,
+       "secondName": "ペコリ",
+       "prob": 0.030911,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.1%の組み合わせ。"
       }
      ]
     },
@@ -804,44 +812,36 @@
      "raceId": "nar-2026-12-25-大井-10",
      "pairs": [
       {
-       "firstNumber": 12,
-       "firstName": "アスコットミヤギ",
-       "secondNumber": 3,
-       "secondName": "シャドウルパン",
-       "prob": 0.040253,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
+       "firstNumber": 11,
+       "firstName": "セイエイ",
+       "secondNumber": 12,
+       "secondName": "アスコットミヤギ",
+       "prob": 0.056965,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.7%の組み合わせ。"
       },
       {
        "firstNumber": 12,
        "firstName": "アスコットミヤギ",
        "secondNumber": 11,
        "secondName": "セイエイ",
-       "prob": 0.039842,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.0%の組み合わせ。"
-      },
-      {
-       "firstNumber": 3,
-       "firstName": "シャドウルパン",
-       "secondNumber": 12,
-       "secondName": "アスコットミヤギ",
-       "prob": 0.03473,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.5%の組み合わせ。"
+       "prob": 0.047866,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.8%の組み合わせ。"
       },
       {
        "firstNumber": 11,
        "firstName": "セイエイ",
-       "secondNumber": 12,
-       "secondName": "アスコットミヤギ",
-       "prob": 0.034201,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.4%の組み合わせ。"
+       "secondNumber": 3,
+       "secondName": "シャドウルパン",
+       "prob": 0.045365,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.5%の組み合わせ。"
       },
       {
-       "firstNumber": 12,
-       "firstName": "アスコットミヤギ",
-       "secondNumber": 10,
-       "secondName": "ナンパセン",
-       "prob": 0.027731,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着2.8%の組み合わせ。"
+       "firstNumber": 3,
+       "firstName": "シャドウルパン",
+       "secondNumber": 11,
+       "secondName": "セイエイ",
+       "prob": 0.034013,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着3.4%の組み合わせ。"
       }
      ]
     },
@@ -853,32 +853,32 @@
        "firstName": "タイセツレーヴ",
        "secondNumber": 15,
        "secondName": "アズライトアスール",
-       "prob": 0.071094,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.1%の組み合わせ。"
+       "prob": 0.092298,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着9.2%の組み合わせ。"
       },
       {
        "firstNumber": 8,
        "firstName": "タイセツレーヴ",
        "secondNumber": 14,
        "secondName": "トクシーティグレ",
-       "prob": 0.058821,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.9%の組み合わせ。"
-      },
-      {
-       "firstNumber": 8,
-       "firstName": "タイセツレーヴ",
-       "secondNumber": 6,
-       "secondName": "サヨノホーチュラス",
-       "prob": 0.050632,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.1%の組み合わせ。"
+       "prob": 0.072658,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着7.3%の組み合わせ。"
       },
       {
        "firstNumber": 15,
        "firstName": "アズライトアスール",
        "secondNumber": 8,
        "secondName": "タイセツレーヴ",
-       "prob": 0.048823,
-       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着4.9%の組み合わせ。"
+       "prob": 0.057007,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.7%の組み合わせ。"
+      },
+      {
+       "firstNumber": 8,
+       "firstName": "タイセツレーヴ",
+       "secondNumber": 6,
+       "secondName": "サヨノホーチュラス",
+       "prob": 0.051555,
+       "reason": "オリジナルとオッズを半々で合わせた推定で1着→2着5.2%の組み合わせ。"
       }
      ]
     }
