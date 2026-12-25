@@ -42,7 +42,7 @@
     "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 3
+    "todayRaces": 4
    },
    "tenkai": {
     "own": {
@@ -534,7 +534,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:41+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -595,7 +595,7 @@
     "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 3
+    "todayRaces": 4
    },
    "tenkai": {
     "own": {
@@ -1122,7 +1122,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:41+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -1184,7 +1184,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 3
+    "todayRaces": 4
    },
    "tenkai": {
     "own": {
@@ -1614,7 +1614,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:41+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -1673,7 +1673,7 @@
     "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 3
+    "todayRaces": 4
    },
    "tenkai": {
     "own": {
@@ -2084,7 +2084,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:41+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -2119,9 +2119,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は採用形（自前指数の順位和：best/recent/rate＋nkBest＋本番3着内率）の順に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "不良",
+    "weather": "雨",
+    "adjustedHorses": 3
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-24",
@@ -2623,7 +2623,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:41+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -2658,9 +2658,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は3着内率の順（当日の天候・馬場状態で再度補正）に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭（出走頭数が足りなければそこまで）。使う印は◎○▲△☆注",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "不良",
+    "weather": "曇",
+    "adjustedHorses": 6
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-24",
@@ -2682,7 +2682,7 @@
     "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "tenkai": {
     "own": {
@@ -3137,7 +3137,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:41+09:00"
+   "researchedAt": "2026-12-25T15:04:37+09:00"
   },
   "nar-2026-12-25-名古屋-07": {
    "version": "original-v2",
@@ -3150,9 +3150,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は採用形（自前指数の順位和：best/recent/rate＋nkBest＋本番3着内率）の順に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "不良",
+    "weather": "曇",
+    "adjustedHorses": 7
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-24",
@@ -3176,7 +3176,7 @@
     "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "tenkai": {
     "own": {
@@ -3655,7 +3655,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:41+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -3691,9 +3691,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は採用形（自前指数の順位和：best/recent/rate＋nkBest＋本番3着内率）の順に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "不良",
+    "weather": "曇",
+    "adjustedHorses": 9
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-24",
@@ -3715,7 +3715,7 @@
     "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "tenkai": {
     "own": {
@@ -4185,7 +4185,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:41+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -4221,9 +4221,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は採用形（自前指数の順位和：best/recent/rate＋nkBest＋本番3着内率）の順に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "不良",
+    "weather": "曇",
+    "adjustedHorses": 10
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-24",
@@ -4245,7 +4245,7 @@
     "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "tenkai": {
     "own": {
@@ -4757,7 +4757,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -4794,9 +4794,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は採用形（自前指数の順位和：best/recent/rate＋nkBest＋本番3着内率）の順に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "不良",
+    "weather": "曇",
+    "adjustedHorses": 7
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-24",
@@ -4819,7 +4819,7 @@
     "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "tenkai": {
     "own": {
@@ -5280,7 +5280,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -5316,9 +5316,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は採用形（自前指数の順位和：best/recent/rate＋nkBest＋本番3着内率）の順に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "不良",
+    "weather": "曇",
+    "adjustedHorses": 9
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-24",
@@ -5341,7 +5341,7 @@
     "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "tenkai": {
     "own": {
@@ -5835,7 +5835,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -5872,9 +5872,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は採用形（自前指数の順位和：best/recent/rate＋nkBest＋本番3着内率）の順に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "不良",
+    "weather": "曇",
+    "adjustedHorses": 12
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-24",
@@ -5897,7 +5897,7 @@
     "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "tenkai": {
     "own": {
@@ -6501,7 +6501,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -7010,7 +7010,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -7047,9 +7047,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は採用形（自前指数の順位和：best/recent/rate＋nkBest＋本番3着内率）の順に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "不良",
+    "weather": "雨",
+    "adjustedHorses": 2
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-24",
@@ -7542,7 +7542,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -7577,9 +7577,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は採用形（自前指数の順位和：best/recent/rate＋nkBest＋本番3着内率）の順に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "不良",
+    "weather": "雨",
+    "adjustedHorses": 4
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-24",
@@ -8138,7 +8138,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -8175,9 +8175,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は採用形（自前指数の順位和：best/recent/rate＋nkBest＋本番3着内率）の順に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "不良",
+    "weather": "雨",
+    "adjustedHorses": 8
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-24",
@@ -8691,7 +8691,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -9500,7 +9500,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -10170,7 +10170,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -11056,7 +11056,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -11952,7 +11952,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -12854,7 +12854,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -12919,8 +12919,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -13452,7 +13452,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -13508,8 +13508,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -14033,7 +14033,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00"
+   "researchedAt": "2026-12-25T15:04:37+09:00"
   },
   "nar-2026-12-25-浦和-03": {
    "version": "original-v2",
@@ -14074,8 +14074,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -14698,7 +14698,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -14762,8 +14762,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -15455,7 +15455,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -15517,9 +15517,9 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "frontBackSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -16114,7 +16114,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -16175,9 +16175,9 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "frontBackSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -16778,7 +16778,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -16843,8 +16843,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 6
    },
    "tenkai": {
@@ -17488,7 +17488,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -17550,8 +17550,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 6
    },
    "tenkai": {
@@ -17949,7 +17949,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -18006,8 +18006,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 6
    },
    "tenkai": {
@@ -18687,7 +18687,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -18750,8 +18750,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 6
    },
    "tenkai": {
@@ -19334,7 +19334,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:37+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -19398,8 +19398,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 6
    },
    "tenkai": {
@@ -20084,7 +20084,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -20150,8 +20150,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 6
    },
    "tenkai": {
@@ -20817,7 +20817,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -20876,8 +20876,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 4
    },
    "tenkai": {
@@ -21492,7 +21492,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -21555,8 +21555,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 4
    },
    "tenkai": {
@@ -22007,7 +22007,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -22069,8 +22069,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 4
    },
    "tenkai": {
@@ -22604,7 +22604,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -22664,8 +22664,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 4
    },
    "tenkai": {
@@ -23173,7 +23173,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -23233,8 +23233,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 4
    },
    "tenkai": {
@@ -23702,7 +23702,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -23757,8 +23757,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -24271,7 +24271,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -24333,8 +24333,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -24863,7 +24863,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -24925,8 +24925,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -25451,7 +25451,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -25510,8 +25510,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -26162,7 +26162,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -26225,8 +26225,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -26810,7 +26810,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -26872,8 +26872,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -27536,7 +27536,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
@@ -27600,8 +27600,8 @@
    "bias": {
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 5
    },
    "tenkai": {
@@ -28135,7 +28135,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-25T14:57:42+09:00",
+   "researchedAt": "2026-12-25T15:04:38+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
