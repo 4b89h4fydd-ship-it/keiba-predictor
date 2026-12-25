@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updatedAt": "2026-12-25T17:51:01+09:00",
+ "updatedAt": "2026-12-25T18:28:07+09:00",
  "races": {
   "nar-2026-12-25-名古屋-03": [
    {
@@ -118,7 +118,7 @@
    {
     "number": 8,
     "name": "フォーサイドナイン",
-    "winOdds": 63.2,
+    "winOdds": 58.8,
     "role": "winPlace"
    }
   ],
@@ -126,7 +126,7 @@
    {
     "number": 7,
     "name": "トータルダイヤ",
-    "winOdds": 12.7,
+    "winOdds": 8,
     "role": "winPlace"
    }
   ],
@@ -164,25 +164,25 @@
    {
     "number": 6,
     "name": "スキーサンダー",
-    "winOdds": 109.1,
+    "winOdds": 99.7,
     "role": "winPlace"
    },
    {
     "number": 8,
     "name": "エリザベートバディ",
-    "winOdds": 15.1,
+    "winOdds": 18.8,
     "role": "winPlace"
    },
    {
     "number": 13,
     "name": "エベリンテソーロ",
-    "winOdds": 32.8,
+    "winOdds": 18.3,
     "role": "winPlace"
    },
    {
     "number": 14,
     "name": "マドモアゼルレンヌ",
-    "winOdds": 36.8,
+    "winOdds": 48,
     "role": "winPlace"
    }
   ],
@@ -190,19 +190,19 @@
    {
     "number": 11,
     "name": "セイエイ",
-    "winOdds": 5,
+    "winOdds": 4.5,
     "role": "win"
    },
    {
     "number": 13,
     "name": "マイネルボンバー",
-    "winOdds": 19.2,
+    "winOdds": 24.1,
     "role": "winPlace"
    },
    {
     "number": 15,
     "name": "イモノソーダワリデ",
-    "winOdds": 18.3,
+    "winOdds": 23,
     "role": "winPlace"
    }
   ],
@@ -210,31 +210,31 @@
    {
     "number": 4,
     "name": "クアッズ",
-    "winOdds": 61.2,
+    "winOdds": 79.7,
     "role": "winPlace"
    },
    {
     "number": 7,
     "name": "ユニゾン",
-    "winOdds": 9.9,
+    "winOdds": 12.8,
     "role": "winPlace"
    },
    {
     "number": 10,
     "name": "ウータンビート",
-    "winOdds": 29.8,
+    "winOdds": 40.2,
     "role": "winPlace"
    },
    {
     "number": 15,
     "name": "アズライトアスール",
-    "winOdds": 12.8,
+    "winOdds": 15.4,
     "role": "winPlace"
    },
    {
     "number": 16,
     "name": "ヴィラスターリ",
-    "winOdds": 22.2,
+    "winOdds": 29.1,
     "role": "winPlace"
    }
   ],
@@ -354,7 +354,7 @@
    {
     "number": 7,
     "name": "ビリーヴィン",
-    "winOdds": 55.2,
+    "winOdds": 197.3,
     "role": "winPlace"
    }
   ],
@@ -378,7 +378,7 @@
    {
     "number": 2,
     "name": "サンライズスコール",
-    "winOdds": 7,
+    "winOdds": 2.9,
     "role": "win"
    }
   ]
