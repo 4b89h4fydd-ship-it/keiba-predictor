@@ -1,0 +1,4464 @@
+{
+ "date": "2026-12-26",
+ "form": "adopted-v52",
+ "members": [
+  "best52",
+  "recent52",
+  "rate34",
+  "lastGood37 (when useLastGood)",
+  "nkBest",
+  "prodTop3 (when hasProdTop3; supplied by the generator's first stage)"
+ ],
+ "linkProb": "excluded (owner 2026-12-22)",
+ "builtFrom": "live (day-pack card + nk_materials pack over the chain history)",
+ "races": {
+  "nar-2026-12-26-佐賀-01": {
+   "track": "佐賀",
+   "raceNumber": 1,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "メロディスカイ",
+     "best52": 42.8,
+     "recent52": 38.7,
+     "rate34": 0.3333333333333333,
+     "lastGood37": 40.1,
+     "nkBest": 14
+    },
+    {
+     "num": 2,
+     "name": "ムサシヒメ",
+     "best52": 37.9,
+     "recent52": 30.0,
+     "rate34": 0.5,
+     "lastGood37": 37.4,
+     "nkBest": -5
+    },
+    {
+     "num": 3,
+     "name": "アノコロイチバン",
+     "best52": 46.0,
+     "recent52": 39.1,
+     "rate34": 0.4,
+     "lastGood37": 41.6,
+     "nkBest": 19
+    },
+    {
+     "num": 4,
+     "name": "イゼルトヴァルト",
+     "best52": 42.6,
+     "recent52": 36.1,
+     "rate34": 0.0,
+     "lastGood37": 39.7,
+     "nkBest": 18
+    },
+    {
+     "num": 5,
+     "name": "マナラーヒキ",
+     "best52": 30.4,
+     "recent52": 23.8,
+     "rate34": 0.0,
+     "lastGood37": 26.8,
+     "nkBest": -19
+    },
+    {
+     "num": 6,
+     "name": "チョコ",
+     "best52": 35.5,
+     "recent52": 22.7,
+     "rate34": 0.0,
+     "lastGood37": 34.5,
+     "nkBest": -9
+    },
+    {
+     "num": 7,
+     "name": "セイウンコハルタ",
+     "best52": 36.0,
+     "recent52": 27.1,
+     "rate34": 0.2,
+     "lastGood37": 29.0,
+     "nkBest": 6
+    },
+    {
+     "num": 8,
+     "name": "プレアオンリー",
+     "best52": 27.7,
+     "recent52": 25.2,
+     "rate34": 0.0,
+     "lastGood37": 28.3,
+     "nkBest": -15
+    },
+    {
+     "num": 9,
+     "name": "ヘルエッジロード",
+     "best52": 49.0,
+     "recent52": 39.1,
+     "rate34": 0.2,
+     "lastGood37": 38.2,
+     "nkBest": 26
+    },
+    {
+     "num": 11,
+     "name": "クリシュナラブリー",
+     "best52": 45.3,
+     "recent52": 38.7,
+     "rate34": 0.4,
+     "lastGood37": 35.9,
+     "nkBest": 17
+    },
+    {
+     "num": 12,
+     "name": "エイシンスラッグ",
+     "best52": 44.9,
+     "recent52": 38.8,
+     "rate34": 0.0,
+     "lastGood37": 43.9,
+     "nkBest": 21
+    }
+   ],
+   "chainOrder": [
+    3,
+    9,
+    12,
+    11,
+    1,
+    2,
+    4,
+    7,
+    6,
+    8,
+    5
+   ],
+   "chainOrderWithLink": [
+    3,
+    9,
+    12,
+    11,
+    1,
+    2,
+    4,
+    7,
+    6,
+    8,
+    5
+   ]
+  },
+  "nar-2026-12-26-佐賀-02": {
+   "track": "佐賀",
+   "raceNumber": 2,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "テクノアップル",
+     "best52": 48.7,
+     "recent52": 37.7,
+     "rate34": 0.0,
+     "lastGood37": 35.2,
+     "nkBest": 30
+    },
+    {
+     "num": 2,
+     "name": "リネンフラッシュ",
+     "best52": 55.4,
+     "recent52": 39.8,
+     "rate34": 0.2,
+     "lastGood37": 45.8,
+     "nkBest": 29
+    },
+    {
+     "num": 3,
+     "name": "デリングシチー",
+     "best52": 49.3,
+     "recent52": 34.9,
+     "rate34": 0.2,
+     "lastGood37": 31.7,
+     "nkBest": 31
+    },
+    {
+     "num": 4,
+     "name": "ステレオプシス",
+     "best52": 51.5,
+     "recent52": 37.9,
+     "rate34": 0.2,
+     "lastGood37": 39.8,
+     "nkBest": 33
+    },
+    {
+     "num": 5,
+     "name": "アーバンキング",
+     "best52": 49.2,
+     "recent52": 35.8,
+     "rate34": 0.4,
+     "lastGood37": 50.3,
+     "nkBest": 30
+    },
+    {
+     "num": 6,
+     "name": "エスプラネード",
+     "best52": 50.2,
+     "recent52": 43.1,
+     "rate34": 0.0,
+     "lastGood37": 42.2,
+     "nkBest": 32
+    },
+    {
+     "num": 7,
+     "name": "ニシカラキタユウマ",
+     "best52": 47.9,
+     "recent52": 40.4,
+     "rate34": 0.2,
+     "lastGood37": 42.0,
+     "nkBest": 41
+    },
+    {
+     "num": 8,
+     "name": "コスモサンブライト",
+     "best52": 52.0,
+     "recent52": 40.9,
+     "rate34": 0.6,
+     "lastGood37": 40.0,
+     "nkBest": 33
+    }
+   ],
+   "chainOrder": [
+    8,
+    2,
+    6,
+    7,
+    4,
+    5,
+    3,
+    1
+   ],
+   "chainOrderWithLink": [
+    8,
+    2,
+    6,
+    7,
+    4,
+    5,
+    3,
+    1
+   ]
+  },
+  "nar-2026-12-26-佐賀-03": {
+   "track": "佐賀",
+   "raceNumber": 3,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "フクライキリシマ",
+     "best52": 48.9,
+     "recent52": 45.1,
+     "rate34": 0.4,
+     "lastGood37": 42.0,
+     "nkBest": 27
+    },
+    {
+     "num": 2,
+     "name": "フークモアナ",
+     "best52": 49.6,
+     "recent52": 41.0,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 44.9,
+     "nkBest": 34
+    },
+    {
+     "num": 3,
+     "name": "ドリフトウッド",
+     "best52": 49.8,
+     "recent52": 38.9,
+     "rate34": 0.6,
+     "lastGood37": 45.7,
+     "nkBest": 29
+    },
+    {
+     "num": 4,
+     "name": "リンクアームズ",
+     "best52": 54.7,
+     "recent52": 41.0,
+     "rate34": 0.4,
+     "lastGood37": 47.9,
+     "nkBest": 42
+    },
+    {
+     "num": 5,
+     "name": "モスコビウム",
+     "best52": 55.1,
+     "recent52": 40.4,
+     "rate34": 0.0,
+     "lastGood37": 39.5,
+     "nkBest": 33
+    },
+    {
+     "num": 6,
+     "name": "ポップサンダー",
+     "best52": 48.1,
+     "recent52": 42.1,
+     "rate34": 0.4,
+     "lastGood37": 48.2,
+     "nkBest": 30
+    },
+    {
+     "num": 7,
+     "name": "ミッキースワン",
+     "best52": 53.0,
+     "recent52": 39.5,
+     "rate34": 0.8,
+     "lastGood37": 47.2,
+     "nkBest": 67
+    },
+    {
+     "num": 8,
+     "name": "カサミラ",
+     "best52": 53.9,
+     "recent52": 43.9,
+     "rate34": 0.4,
+     "lastGood37": 43.6,
+     "nkBest": 33
+    },
+    {
+     "num": 9,
+     "name": "サマーブライド",
+     "best52": 60.7,
+     "recent52": 48.8,
+     "rate34": 1.0,
+     "lastGood37": 46.4,
+     "nkBest": 52
+    },
+    {
+     "num": 10,
+     "name": "スカルラッティ",
+     "best52": 55.1,
+     "recent52": 48.1,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 36.9,
+     "nkBest": 52
+    },
+    {
+     "num": 11,
+     "name": "ネガイハカナウ",
+     "best52": 54.1,
+     "recent52": 36.6,
+     "rate34": 0.2,
+     "lastGood37": 41.5,
+     "nkBest": 34
+    },
+    {
+     "num": 12,
+     "name": "シーメジャー",
+     "best52": 55.2,
+     "recent52": 41.4,
+     "rate34": 0.4,
+     "lastGood37": 41.6,
+     "nkBest": 43
+    }
+   ],
+   "chainOrder": [
+    9,
+    10,
+    7,
+    4,
+    12,
+    2,
+    8,
+    6,
+    3,
+    1,
+    5,
+    11
+   ],
+   "chainOrderWithLink": [
+    9,
+    10,
+    7,
+    4,
+    12,
+    2,
+    8,
+    6,
+    3,
+    1,
+    5,
+    11
+   ]
+  },
+  "nar-2026-12-26-佐賀-04": {
+   "track": "佐賀",
+   "raceNumber": 4,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ヘルト",
+     "best52": 56.5,
+     "recent52": 45.0,
+     "rate34": 0.2,
+     "lastGood37": 46.9,
+     "nkBest": 38
+    },
+    {
+     "num": 2,
+     "name": "ナッシングオンユー",
+     "best52": 55.7,
+     "recent52": 40.0,
+     "rate34": 0.0,
+     "lastGood37": 39.9,
+     "nkBest": 38
+    },
+    {
+     "num": 3,
+     "name": "セファイドループ",
+     "best52": 56.0,
+     "recent52": 48.4,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 49.6,
+     "nkBest": 65
+    },
+    {
+     "num": 4,
+     "name": "アマビリティ",
+     "best52": 48.7,
+     "recent52": 39.2,
+     "rate34": 0.2,
+     "lastGood37": 48.5,
+     "nkBest": 51
+    },
+    {
+     "num": 5,
+     "name": "ブライトカラー",
+     "best52": 60.8,
+     "recent52": 55.9,
+     "rate34": 1.0,
+     "lastGood37": 47.6,
+     "nkBest": 49
+    },
+    {
+     "num": 6,
+     "name": "エミネンスローズ",
+     "best52": 53.7,
+     "recent52": 46.9,
+     "rate34": 0.6,
+     "lastGood37": 48.3,
+     "nkBest": 44
+    },
+    {
+     "num": 7,
+     "name": "ダイハッシュウ",
+     "best52": 60.8,
+     "recent52": 49.9,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 50.6,
+     "nkBest": 56
+    }
+   ],
+   "chainOrder": [
+    7,
+    3,
+    5,
+    6,
+    4,
+    1,
+    2
+   ],
+   "chainOrderWithLink": [
+    7,
+    3,
+    5,
+    6,
+    4,
+    1,
+    2
+   ]
+  },
+  "nar-2026-12-26-佐賀-05": {
+   "track": "佐賀",
+   "raceNumber": 5,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ツークフォーゲル",
+     "best52": 71.2,
+     "recent52": 58.9,
+     "rate34": 1.4,
+     "lastGood37": 66.4,
+     "nkBest": 76
+    },
+    {
+     "num": 2,
+     "name": "ハディア",
+     "best52": 60.8,
+     "recent52": 43.0,
+     "rate34": 0.0,
+     "lastGood37": 47.0,
+     "nkBest": 66
+    },
+    {
+     "num": 3,
+     "name": "ロードミッドナイト",
+     "best52": 66.5,
+     "recent52": 61.1,
+     "rate34": 1.2000000000000002,
+     "lastGood37": 58.5,
+     "nkBest": 76
+    },
+    {
+     "num": 4,
+     "name": "テイエムタリスマ",
+     "best52": 67.0,
+     "recent52": 55.6,
+     "rate34": 0.8,
+     "lastGood37": 63.6,
+     "nkBest": 81
+    },
+    {
+     "num": 5,
+     "name": "レディオガガ",
+     "best52": 66.5,
+     "recent52": 54.5,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 47.8,
+     "nkBest": 76
+    },
+    {
+     "num": 6,
+     "name": "エイシンテムジン",
+     "best52": 63.4,
+     "recent52": 59.0,
+     "rate34": 0.4,
+     "lastGood37": 63.1,
+     "nkBest": 69
+    },
+    {
+     "num": 7,
+     "name": "エコロマーズ",
+     "best52": 69.0,
+     "recent52": 50.0,
+     "rate34": 0.0,
+     "lastGood37": 50.9,
+     "nkBest": 69
+    },
+    {
+     "num": 8,
+     "name": "スマートラプター",
+     "best52": 65.3,
+     "recent52": 60.6,
+     "rate34": 0.6,
+     "lastGood37": 59.8,
+     "nkBest": 74
+    },
+    {
+     "num": 9,
+     "name": "トルーマンテソーロ",
+     "best52": 60.0,
+     "recent52": 50.7,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 57.1,
+     "nkBest": 81
+    }
+   ],
+   "chainOrder": [
+    1,
+    4,
+    3,
+    8,
+    5,
+    6,
+    9,
+    7,
+    2
+   ],
+   "chainOrderWithLink": [
+    1,
+    4,
+    3,
+    8,
+    5,
+    6,
+    9,
+    7,
+    2
+   ]
+  },
+  "nar-2026-12-26-佐賀-06": {
+   "track": "佐賀",
+   "raceNumber": 6,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ビヨンドザバラード",
+     "best52": 47.0,
+     "recent52": 38.9,
+     "rate34": 0.4,
+     "lastGood37": 46.4,
+     "nkBest": 24
+    },
+    {
+     "num": 2,
+     "name": "フェレスアダマス",
+     "best52": 54.5,
+     "recent52": 40.8,
+     "rate34": 0.8,
+     "lastGood37": 47.8,
+     "nkBest": 54
+    },
+    {
+     "num": 3,
+     "name": "ヴァンロゼ",
+     "best52": 46.9,
+     "recent52": 41.0,
+     "rate34": 1.4,
+     "lastGood37": 46.6,
+     "nkBest": 66
+    },
+    {
+     "num": 4,
+     "name": "キタノレーニア",
+     "best52": 56.8,
+     "recent52": 40.6,
+     "rate34": 0.2,
+     "lastGood37": 36.6,
+     "nkBest": 49
+    },
+    {
+     "num": 5,
+     "name": "ラブビーチ",
+     "best52": 52.9,
+     "recent52": 40.4,
+     "rate34": 0.0,
+     "lastGood37": 41.0,
+     "nkBest": 37
+    },
+    {
+     "num": 6,
+     "name": "ビサイレント",
+     "best52": 52.9,
+     "recent52": 46.2,
+     "rate34": 1.2000000000000002,
+     "lastGood37": 49.1,
+     "nkBest": 37
+    },
+    {
+     "num": 7,
+     "name": "テイエムプレミラン",
+     "best52": 53.1,
+     "recent52": 45.4,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 44.8,
+     "nkBest": 61
+    },
+    {
+     "num": 8,
+     "name": "ヒナノマーチス",
+     "best52": 57.0,
+     "recent52": 43.3,
+     "rate34": 0.2,
+     "lastGood37": 45.7,
+     "nkBest": 44
+    },
+    {
+     "num": 9,
+     "name": "マナスカイ",
+     "best52": 56.6,
+     "recent52": 52.0,
+     "rate34": 0.4,
+     "lastGood37": 46.4,
+     "nkBest": 41
+    },
+    {
+     "num": 10,
+     "name": "キタカラキタテンシ",
+     "best52": 56.4,
+     "recent52": 42.4,
+     "rate34": 0.2,
+     "lastGood37": 44.0,
+     "nkBest": 28
+    },
+    {
+     "num": 11,
+     "name": "パンツタイショウ",
+     "best52": 55.0,
+     "recent52": 35.8,
+     "rate34": 1.0,
+     "lastGood37": 54.1,
+     "nkBest": 40
+    }
+   ],
+   "chainOrder": [
+    9,
+    2,
+    3,
+    6,
+    7,
+    8,
+    11,
+    4,
+    10,
+    1,
+    5
+   ],
+   "chainOrderWithLink": [
+    9,
+    2,
+    3,
+    6,
+    7,
+    8,
+    11,
+    4,
+    10,
+    1,
+    5
+   ]
+  },
+  "nar-2026-12-26-佐賀-07": {
+   "track": "佐賀",
+   "raceNumber": 7,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "テンノウズアイル",
+     "best52": 49.2,
+     "recent52": 41.5,
+     "rate34": 0.4,
+     "lastGood37": 48.2,
+     "nkBest": 40
+    },
+    {
+     "num": 2,
+     "name": "ベリルスフィア",
+     "best52": 58.0,
+     "recent52": 45.9,
+     "rate34": 0.8,
+     "lastGood37": 49.6,
+     "nkBest": 52
+    },
+    {
+     "num": 3,
+     "name": "クリノゴッホ",
+     "best52": 63.0,
+     "recent52": 50.1,
+     "rate34": 0.2,
+     "lastGood37": 36.4,
+     "nkBest": 54
+    },
+    {
+     "num": 4,
+     "name": "エイシンラーラ",
+     "best52": 51.9,
+     "recent52": 47.3,
+     "rate34": 0.4,
+     "lastGood37": 43.9,
+     "nkBest": 37
+    },
+    {
+     "num": 5,
+     "name": "リリーサンライズ",
+     "best52": 53.9,
+     "recent52": 36.8,
+     "rate34": 1.2000000000000002,
+     "lastGood37": 54.6,
+     "nkBest": 49
+    },
+    {
+     "num": 6,
+     "name": "ヒオウギ",
+     "best52": 57.3,
+     "recent52": 49.8,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 53.4,
+     "nkBest": 55
+    },
+    {
+     "num": 7,
+     "name": "スマートロベール",
+     "best52": 66.6,
+     "recent52": 42.8,
+     "rate34": 0.2,
+     "lastGood37": 39.4,
+     "nkBest": 40
+    },
+    {
+     "num": 8,
+     "name": "フランシーヌ",
+     "best52": 49.6,
+     "recent52": 44.6,
+     "rate34": 1.4,
+     "lastGood37": 48.1,
+     "nkBest": 42
+    },
+    {
+     "num": 9,
+     "name": "ガトリンテソーロ",
+     "best52": 51.7,
+     "recent52": 44.9,
+     "rate34": 0.4,
+     "lastGood37": 51.8,
+     "nkBest": 40
+    },
+    {
+     "num": 10,
+     "name": "ベンデュガ",
+     "best52": 57.2,
+     "recent52": 43.9,
+     "rate34": 0.0,
+     "lastGood37": 47.3,
+     "nkBest": 44
+    },
+    {
+     "num": 11,
+     "name": "ミヤノクインリー",
+     "best52": 56.6,
+     "recent52": 49.9,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 45.7,
+     "nkBest": 48
+    }
+   ],
+   "chainOrder": [
+    6,
+    2,
+    5,
+    3,
+    11,
+    8,
+    9,
+    10,
+    7,
+    4,
+    1
+   ],
+   "chainOrderWithLink": [
+    6,
+    2,
+    5,
+    3,
+    11,
+    8,
+    9,
+    10,
+    7,
+    4,
+    1
+   ]
+  },
+  "nar-2026-12-26-佐賀-08": {
+   "track": "佐賀",
+   "raceNumber": 8,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ダイメイミラクル",
+     "best52": 54.3,
+     "recent52": 39.9,
+     "rate34": 1.4,
+     "lastGood37": 55.2,
+     "nkBest": 68
+    },
+    {
+     "num": 2,
+     "name": "ディグニダドレアル",
+     "best52": 48.1,
+     "recent52": 37.9,
+     "rate34": 1.0,
+     "lastGood37": 48.1,
+     "nkBest": 56
+    },
+    {
+     "num": 3,
+     "name": "メイショウケンセイ",
+     "best52": 51.7,
+     "recent52": 34.5,
+     "rate34": 0.0,
+     "lastGood37": 40.5,
+     "nkBest": 28
+    },
+    {
+     "num": 4,
+     "name": "チャンピオンヤマト",
+     "best52": 50.3,
+     "recent52": 44.2,
+     "rate34": 0.8,
+     "lastGood37": 48.8,
+     "nkBest": 44
+    },
+    {
+     "num": 5,
+     "name": "ツウキンカイソク",
+     "best52": 66.1,
+     "recent52": 41.1,
+     "rate34": 0.0,
+     "lastGood37": 50.0,
+     "nkBest": 54
+    },
+    {
+     "num": 6,
+     "name": "グランブーケ",
+     "best52": 53.7,
+     "recent52": 47.7,
+     "rate34": 1.6,
+     "lastGood37": 52.1,
+     "nkBest": 38
+    },
+    {
+     "num": 7,
+     "name": "スティーブ",
+     "best52": 59.4,
+     "recent52": 46.1,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 41.0,
+     "nkBest": 57
+    },
+    {
+     "num": 8,
+     "name": "クインズモンブラン",
+     "best52": 53.0,
+     "recent52": 47.5,
+     "rate34": 0.8,
+     "lastGood37": 45.3,
+     "nkBest": 49
+    },
+    {
+     "num": 9,
+     "name": "カシノユメミヅキ",
+     "best52": 47.7,
+     "recent52": 43.7,
+     "rate34": 0.2,
+     "lastGood37": 44.1,
+     "nkBest": 69
+    },
+    {
+     "num": 10,
+     "name": "ダイメイノボル",
+     "best52": 61.3,
+     "recent52": 51.2,
+     "rate34": 0.8,
+     "lastGood37": 56.2,
+     "nkBest": 50
+    },
+    {
+     "num": 11,
+     "name": "ロードレアル",
+     "best52": 51.7,
+     "recent52": 37.2,
+     "rate34": 0.0,
+     "lastGood37": 37.2,
+     "nkBest": 41
+    },
+    {
+     "num": 12,
+     "name": "マリエッティ",
+     "best52": 54.3,
+     "recent52": 44.5,
+     "rate34": 0.0,
+     "lastGood37": 43.9,
+     "nkBest": 30
+    }
+   ],
+   "chainOrder": [
+    10,
+    1,
+    6,
+    7,
+    5,
+    8,
+    2,
+    4,
+    9,
+    12,
+    11,
+    3
+   ],
+   "chainOrderWithLink": [
+    10,
+    1,
+    6,
+    7,
+    5,
+    8,
+    2,
+    4,
+    9,
+    12,
+    11,
+    3
+   ]
+  },
+  "nar-2026-12-26-佐賀-09": {
+   "track": "佐賀",
+   "raceNumber": 9,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "スマートアクシオン",
+     "best52": 49.8,
+     "recent52": 38.9,
+     "rate34": 0.2,
+     "lastGood37": 48.5,
+     "nkBest": 29
+    },
+    {
+     "num": 2,
+     "name": "ディーズミソロジー",
+     "best52": 54.1,
+     "recent52": 36.5,
+     "rate34": 0.0,
+     "lastGood37": 35.9,
+     "nkBest": 31
+    },
+    {
+     "num": 3,
+     "name": "メイショウアイナ",
+     "best52": 44.8,
+     "recent52": 40.0,
+     "rate34": 0.0,
+     "lastGood37": 42.9,
+     "nkBest": 74
+    },
+    {
+     "num": 4,
+     "name": "オーマイラッキーン",
+     "best52": 57.0,
+     "recent52": 47.1,
+     "rate34": 0.2,
+     "lastGood37": 46.8,
+     "nkBest": 36
+    },
+    {
+     "num": 5,
+     "name": "チェンジオブハート",
+     "best52": 63.0,
+     "recent52": 35.1,
+     "rate34": 0.0,
+     "lastGood37": 31.6,
+     "nkBest": 36
+    },
+    {
+     "num": 6,
+     "name": "リリークリスタル",
+     "best52": 51.3,
+     "recent52": 39.4,
+     "rate34": 1.0,
+     "lastGood37": 45.7,
+     "nkBest": 60
+    },
+    {
+     "num": 7,
+     "name": "エルステッド",
+     "best52": 47.2,
+     "recent52": 37.9,
+     "rate34": 0.4,
+     "lastGood37": 41.1,
+     "nkBest": 30
+    },
+    {
+     "num": 8,
+     "name": "メイショウトレック",
+     "best52": 51.6,
+     "recent52": 35.0,
+     "rate34": 0.4,
+     "lastGood37": 48.0,
+     "nkBest": 43
+    },
+    {
+     "num": 9,
+     "name": "ツトムユニバース",
+     "best52": 52.8,
+     "recent52": 44.0,
+     "rate34": 0.6,
+     "lastGood37": 43.9,
+     "nkBest": 50
+    },
+    {
+     "num": 10,
+     "name": "ニシノイッキサス",
+     "best52": 48.8,
+     "recent52": 42.8,
+     "rate34": 0.8,
+     "lastGood37": 49.7,
+     "nkBest": 30
+    },
+    {
+     "num": 11,
+     "name": "ハッピーキングダム",
+     "best52": 46.2,
+     "recent52": 41.1,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 43.2,
+     "nkBest": 23
+    },
+    {
+     "num": 12,
+     "name": "アイアムイブシギン",
+     "best52": 49.3,
+     "recent52": 43.4,
+     "rate34": 0.2,
+     "lastGood37": 42.7,
+     "nkBest": 56
+    }
+   ],
+   "chainOrder": [
+    9,
+    6,
+    4,
+    10,
+    8,
+    12,
+    1,
+    3,
+    11,
+    5,
+    2,
+    7
+   ],
+   "chainOrderWithLink": [
+    9,
+    6,
+    4,
+    10,
+    8,
+    12,
+    1,
+    3,
+    11,
+    5,
+    2,
+    7
+   ]
+  },
+  "nar-2026-12-26-佐賀-10": {
+   "track": "佐賀",
+   "raceNumber": 10,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ビレッジシングル",
+     "best52": 61.1,
+     "recent52": 46.8,
+     "rate34": 0.0,
+     "lastGood37": 43.4,
+     "nkBest": 54
+    },
+    {
+     "num": 2,
+     "name": "テイエムランウェイ",
+     "best52": 67.1,
+     "recent52": 59.3,
+     "rate34": 0.8,
+     "lastGood37": 52.8,
+     "nkBest": 74
+    },
+    {
+     "num": 3,
+     "name": "イナフセド",
+     "best52": 62.1,
+     "recent52": 54.2,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 59.3,
+     "nkBest": 61
+    },
+    {
+     "num": 4,
+     "name": "ラブミーテキーラ",
+     "best52": 60.8,
+     "recent52": 54.3,
+     "rate34": 0.8,
+     "lastGood37": 58.7,
+     "nkBest": 60
+    },
+    {
+     "num": 5,
+     "name": "テクノダイヤモンド",
+     "best52": 56.5,
+     "recent52": 46.3,
+     "rate34": 0.0,
+     "lastGood37": 50.0,
+     "nkBest": 58
+    },
+    {
+     "num": 6,
+     "name": "ガルヴァナイズ",
+     "best52": 64.8,
+     "recent52": 40.8,
+     "rate34": 0.0,
+     "lastGood37": 39.4,
+     "nkBest": 72
+    },
+    {
+     "num": 7,
+     "name": "トリオンファーレ",
+     "best52": 60.6,
+     "recent52": 48.5,
+     "rate34": 0.4,
+     "lastGood37": 51.0,
+     "nkBest": 66
+    },
+    {
+     "num": 8,
+     "name": "カルテメトレス",
+     "best52": 66.4,
+     "recent52": 46.1,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 58.6,
+     "nkBest": 55
+    }
+   ],
+   "chainOrder": [
+    2,
+    3,
+    4,
+    8,
+    7,
+    6,
+    1,
+    5
+   ],
+   "chainOrderWithLink": [
+    2,
+    3,
+    4,
+    8,
+    7,
+    6,
+    1,
+    5
+   ]
+  },
+  "nar-2026-12-26-佐賀-11": {
+   "track": "佐賀",
+   "raceNumber": 11,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "スマイルモア",
+     "best52": 57.1,
+     "recent52": 38.1,
+     "rate34": 0.0,
+     "lastGood37": 41.5,
+     "nkBest": 62
+    },
+    {
+     "num": 2,
+     "name": "テイエムフォンテ",
+     "best52": 68.9,
+     "recent52": 50.0,
+     "rate34": 0.0,
+     "lastGood37": 36.4,
+     "nkBest": 67
+    },
+    {
+     "num": 3,
+     "name": "ドンカポノ",
+     "best52": 64.5,
+     "recent52": 53.3,
+     "rate34": 0.4,
+     "lastGood37": 42.8,
+     "nkBest": 60
+    },
+    {
+     "num": 4,
+     "name": "テイエムダイタカ",
+     "best52": 62.4,
+     "recent52": 54.6,
+     "rate34": 1.2000000000000002,
+     "lastGood37": 59.5,
+     "nkBest": 72
+    },
+    {
+     "num": 5,
+     "name": "エスシーアルベル",
+     "best52": 68.4,
+     "recent52": 51.6,
+     "rate34": 0.2,
+     "lastGood37": 51.1,
+     "nkBest": 67
+    },
+    {
+     "num": 6,
+     "name": "タイキマクスウェル",
+     "best52": 65.8,
+     "recent52": 51.6,
+     "rate34": 0.0,
+     "lastGood37": 46.5,
+     "nkBest": 69
+    },
+    {
+     "num": 7,
+     "name": "テイエムヒショウ",
+     "best52": 58.5,
+     "recent52": 44.8,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 53.2,
+     "nkBest": 108
+    },
+    {
+     "num": 8,
+     "name": "ミステリオーソ",
+     "best52": 58.8,
+     "recent52": 36.3,
+     "rate34": 0.0,
+     "lastGood37": 36.3,
+     "nkBest": 32
+    },
+    {
+     "num": 9,
+     "name": "デジタルサイオン",
+     "best52": 70.3,
+     "recent52": 55.9,
+     "rate34": 0.4,
+     "lastGood37": 54.1,
+     "nkBest": 61
+    }
+   ],
+   "chainOrder": [
+    4,
+    9,
+    5,
+    7,
+    6,
+    3,
+    2,
+    1,
+    8
+   ],
+   "chainOrderWithLink": [
+    4,
+    9,
+    5,
+    7,
+    6,
+    3,
+    2,
+    1,
+    8
+   ]
+  },
+  "nar-2026-12-26-佐賀-12": {
+   "track": "佐賀",
+   "raceNumber": 12,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "エスケーダンディ",
+     "best52": 49.4,
+     "recent52": 37.0,
+     "rate34": 0.4,
+     "lastGood37": 47.6,
+     "nkBest": 26
+    },
+    {
+     "num": 2,
+     "name": "フィールアライヴ",
+     "best52": 45.4,
+     "recent52": 39.1,
+     "rate34": 0.4,
+     "lastGood37": 41.3,
+     "nkBest": 25
+    },
+    {
+     "num": 3,
+     "name": "アマイクチヅケ",
+     "best52": 56.5,
+     "recent52": 43.5,
+     "rate34": 0.8,
+     "lastGood37": 40.7,
+     "nkBest": 37
+    },
+    {
+     "num": 4,
+     "name": "エイヨーニニギ",
+     "best52": 51.8,
+     "recent52": 34.9,
+     "rate34": 0.2,
+     "lastGood37": 49.8,
+     "nkBest": 32
+    },
+    {
+     "num": 5,
+     "name": "カシノロイ",
+     "best52": 52.0,
+     "recent52": 42.4,
+     "rate34": 0.4,
+     "lastGood37": 43.0,
+     "nkBest": 30
+    },
+    {
+     "num": 6,
+     "name": "ビザンティーノ",
+     "best52": 47.3,
+     "recent52": 41.0,
+     "rate34": 0.0,
+     "lastGood37": 39.1,
+     "nkBest": 27
+    },
+    {
+     "num": 7,
+     "name": "グリュイエール",
+     "best52": 53.8,
+     "recent52": 43.2,
+     "rate34": 0.8,
+     "lastGood37": 48.1,
+     "nkBest": 59
+    },
+    {
+     "num": 8,
+     "name": "フューチャーアイ",
+     "best52": 50.2,
+     "recent52": 40.3,
+     "rate34": 0.0,
+     "lastGood37": 39.9,
+     "nkBest": 46
+    },
+    {
+     "num": 9,
+     "name": "ニンマリ",
+     "best52": 50.3,
+     "recent52": 41.3,
+     "rate34": 0.0,
+     "lastGood37": 38.4,
+     "nkBest": 33
+    },
+    {
+     "num": 10,
+     "name": "スタークルージング",
+     "best52": 54.8,
+     "recent52": 48.3,
+     "rate34": 1.4,
+     "lastGood37": 41.7,
+     "nkBest": 51
+    },
+    {
+     "num": 11,
+     "name": "ヴァスキアン",
+     "best52": 53.5,
+     "recent52": 40.6,
+     "rate34": 0.4,
+     "lastGood37": 46.4,
+     "nkBest": 34
+    },
+    {
+     "num": 12,
+     "name": "ナンゴクトップガン",
+     "best52": 51.9,
+     "recent52": 30.8,
+     "rate34": 0.2,
+     "lastGood37": 38.2,
+     "nkBest": 12
+    },
+    {
+     "num": 13,
+     "name": "サイカク",
+     "best52": 50.5,
+     "recent52": 34.8,
+     "rate34": 0.0,
+     "lastGood37": 38.6,
+     "nkBest": 28
+    },
+    {
+     "num": 14,
+     "name": "ユウヤケコヤケ",
+     "best52": 42.6,
+     "recent52": 36.2,
+     "rate34": 0.2,
+     "lastGood37": 36.0,
+     "nkBest": 28
+    }
+   ],
+   "chainOrder": [
+    7,
+    10,
+    3,
+    11,
+    5,
+    4,
+    1,
+    8,
+    9,
+    2,
+    6,
+    13,
+    12,
+    14
+   ],
+   "chainOrderWithLink": [
+    7,
+    10,
+    3,
+    11,
+    5,
+    4,
+    1,
+    8,
+    9,
+    2,
+    6,
+    13,
+    12,
+    14
+   ]
+  },
+  "nar-2026-12-26-水沢-01": {
+   "track": "水沢",
+   "raceNumber": 1,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "コンバットベラ",
+     "best52": 43.0,
+     "recent52": 34.7,
+     "rate34": 0.2,
+     "lastGood37": 41.0,
+     "nkBest": 18
+    },
+    {
+     "num": 2,
+     "name": "シュシュトディエス",
+     "best52": 57.2,
+     "recent52": 28.7,
+     "rate34": 0.0,
+     "lastGood37": 33.7,
+     "nkBest": 31
+    },
+    {
+     "num": 3,
+     "name": "クロノレガリス",
+     "best52": 48.5,
+     "recent52": 39.1,
+     "rate34": 0.2,
+     "lastGood37": 39.3,
+     "nkBest": 37
+    },
+    {
+     "num": 4,
+     "name": "キタノボニータ",
+     "best52": 49.2,
+     "recent52": 38.6,
+     "rate34": 0.2,
+     "lastGood37": 35.7,
+     "nkBest": 26
+    },
+    {
+     "num": 5,
+     "name": "リトルエンジェル",
+     "best52": 52.3,
+     "recent52": 40.1,
+     "rate34": 0.0,
+     "lastGood37": 35.3,
+     "nkBest": 45
+    },
+    {
+     "num": 6,
+     "name": "スリジェダムール",
+     "best52": 44.7,
+     "recent52": 39.4,
+     "rate34": 0.0,
+     "lastGood37": 44.9,
+     "nkBest": 36
+    },
+    {
+     "num": 7,
+     "name": "ジュエルレジーナ",
+     "best52": 45.5,
+     "recent52": 38.0,
+     "rate34": 0.2,
+     "lastGood37": 42.2,
+     "nkBest": 36
+    },
+    {
+     "num": 8,
+     "name": "ポンドレイディ",
+     "best52": 49.7,
+     "recent52": 25.7,
+     "rate34": 0.0,
+     "lastGood37": 28.8,
+     "nkBest": 19
+    },
+    {
+     "num": 9,
+     "name": "ティアラティアレ",
+     "best52": 49.8,
+     "recent52": 29.9,
+     "rate34": 0.0,
+     "lastGood37": 32.3,
+     "nkBest": 3
+    },
+    {
+     "num": 10,
+     "name": "ハッサク",
+     "best52": 41.9,
+     "recent52": 33.0,
+     "rate34": 0.0,
+     "lastGood37": 33.4,
+     "nkBest": 21
+    }
+   ],
+   "chainOrder": [
+    3,
+    5,
+    7,
+    6,
+    4,
+    1,
+    2,
+    9,
+    8,
+    10
+   ],
+   "chainOrderWithLink": [
+    3,
+    5,
+    7,
+    6,
+    4,
+    1,
+    2,
+    9,
+    8,
+    10
+   ]
+  },
+  "nar-2026-12-26-水沢-02": {
+   "track": "水沢",
+   "raceNumber": 2,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "レンダリング",
+     "best52": 52.1,
+     "recent52": 33.6,
+     "rate34": 0.2,
+     "lastGood37": 42.1,
+     "nkBest": 45
+    },
+    {
+     "num": 2,
+     "name": "ロジタイガー",
+     "best52": 55.3,
+     "recent52": 41.3,
+     "rate34": 0.2,
+     "lastGood37": 42.3,
+     "nkBest": 28
+    },
+    {
+     "num": 3,
+     "name": "ブラウオリゾン",
+     "best52": 51.3,
+     "recent52": 36.6,
+     "rate34": 0.0,
+     "lastGood37": 35.2,
+     "nkBest": 32
+    },
+    {
+     "num": 4,
+     "name": "バイオレットモーヴ",
+     "best52": 52.2,
+     "recent52": 32.6,
+     "rate34": 0.0,
+     "lastGood37": 38.5,
+     "nkBest": 56
+    },
+    {
+     "num": 5,
+     "name": "ファビュラスベガス",
+     "best52": 56.0,
+     "recent52": 34.8,
+     "rate34": 0.0,
+     "lastGood37": 40.5,
+     "nkBest": 39
+    },
+    {
+     "num": 6,
+     "name": "フクノハリファ",
+     "best52": 48.8,
+     "recent52": 30.7,
+     "rate34": 0.4,
+     "lastGood37": 48.6,
+     "nkBest": 26
+    },
+    {
+     "num": 7,
+     "name": "ナナセショー",
+     "best52": 35.5,
+     "recent52": 24.4,
+     "rate34": 0.2,
+     "lastGood37": 30.0,
+     "nkBest": 22
+    },
+    {
+     "num": 8,
+     "name": "ティルナノーグ",
+     "best52": 49.5,
+     "recent52": 30.9,
+     "rate34": 0.0,
+     "lastGood37": 37.5,
+     "nkBest": 33
+    },
+    {
+     "num": 9,
+     "name": "アイク",
+     "best52": 64.4,
+     "recent52": 44.9,
+     "rate34": 0.0,
+     "lastGood37": 44.7,
+     "nkBest": 46
+    },
+    {
+     "num": 10,
+     "name": "ティーライトニング",
+     "best52": 55.3,
+     "recent52": 44.8,
+     "rate34": 0.4,
+     "lastGood37": 37.5,
+     "nkBest": 49
+    }
+   ],
+   "chainOrder": [
+    9,
+    10,
+    2,
+    1,
+    5,
+    4,
+    6,
+    3,
+    8,
+    7
+   ],
+   "chainOrderWithLink": [
+    9,
+    10,
+    2,
+    1,
+    5,
+    4,
+    6,
+    3,
+    8,
+    7
+   ]
+  },
+  "nar-2026-12-26-水沢-03": {
+   "track": "水沢",
+   "raceNumber": 3,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ポイントバック",
+     "best52": 45.1,
+     "recent52": 32.3,
+     "rate34": 0.0,
+     "lastGood37": 29.2,
+     "nkBest": 27
+    },
+    {
+     "num": 2,
+     "name": "クレバー",
+     "best52": 47.2,
+     "recent52": 33.7,
+     "rate34": 0.0,
+     "lastGood37": 35.9,
+     "nkBest": 45
+    },
+    {
+     "num": 3,
+     "name": "フッカツノジャンボ",
+     "best52": 35.3,
+     "recent52": 28.5,
+     "rate34": 0.2,
+     "lastGood37": 37.0,
+     "nkBest": 36
+    },
+    {
+     "num": 4,
+     "name": "ミノシャルム",
+     "best52": 28.1,
+     "recent52": 16.9,
+     "rate34": 0.0,
+     "lastGood37": 29.2,
+     "nkBest": -2
+    },
+    {
+     "num": 5,
+     "name": "アズサ",
+     "best52": 54.9,
+     "recent52": 33.6,
+     "rate34": 0.0,
+     "lastGood37": 40.2,
+     "nkBest": 10
+    },
+    {
+     "num": 6,
+     "name": "マブシサ",
+     "best52": 38.7,
+     "recent52": 10.5,
+     "rate34": 0.0,
+     "lastGood37": 38.9,
+     "nkBest": 10
+    },
+    {
+     "num": 7,
+     "name": "エコロアレス",
+     "best52": 53.3,
+     "recent52": 43.2,
+     "rate34": 0.0,
+     "lastGood37": 53.9,
+     "nkBest": 40
+    },
+    {
+     "num": 8,
+     "name": "ラストパラダイス",
+     "best52": 40.5,
+     "recent52": 27.2,
+     "rate34": 0.0,
+     "lastGood37": 33.1,
+     "nkBest": 16
+    },
+    {
+     "num": 9,
+     "name": "エリオステモン",
+     "best52": 56.3,
+     "recent52": 35.6,
+     "rate34": 0.0,
+     "lastGood37": 43.6,
+     "nkBest": 8
+    },
+    {
+     "num": 10,
+     "name": "スピードブラッシュ",
+     "best52": 41.7,
+     "recent52": 34.5,
+     "rate34": 0.0,
+     "lastGood37": 40.1,
+     "nkBest": 24
+    },
+    {
+     "num": 11,
+     "name": "リトルコリンズ",
+     "best52": 55.4,
+     "recent52": 35.3,
+     "rate34": 0.0,
+     "lastGood37": 36.5,
+     "nkBest": 48
+    }
+   ],
+   "chainOrder": [
+    7,
+    11,
+    9,
+    2,
+    5,
+    10,
+    3,
+    1,
+    8,
+    6,
+    4
+   ],
+   "chainOrderWithLink": [
+    7,
+    11,
+    9,
+    2,
+    5,
+    10,
+    3,
+    1,
+    8,
+    6,
+    4
+   ]
+  },
+  "nar-2026-12-26-水沢-04": {
+   "track": "水沢",
+   "raceNumber": 4,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ケンブリッジ",
+     "best52": 41.4,
+     "recent52": 18.9,
+     "rate34": 0.3333333333333333,
+     "lastGood37": 40.5,
+     "nkBest": 13
+    },
+    {
+     "num": 2,
+     "name": "リマーカブル",
+     "best52": 42.5,
+     "recent52": 35.0,
+     "rate34": 0.2,
+     "lastGood37": 41.0,
+     "nkBest": 44
+    },
+    {
+     "num": 3,
+     "name": "ウェルキン",
+     "best52": 47.2,
+     "recent52": 40.1,
+     "rate34": 0.2,
+     "lastGood37": 46.5,
+     "nkBest": 36
+    },
+    {
+     "num": 4,
+     "name": "グレースアイリス",
+     "best52": 50.2,
+     "recent52": 33.0,
+     "rate34": 0.0,
+     "lastGood37": 43.1,
+     "nkBest": 31
+    },
+    {
+     "num": 5,
+     "name": "スパンキーウェーブ",
+     "best52": 40.8,
+     "recent52": 30.4,
+     "rate34": 0.0,
+     "lastGood37": 34.3,
+     "nkBest": 30
+    },
+    {
+     "num": 6,
+     "name": "ユニークカラー",
+     "best52": 48.6,
+     "recent52": 34.1,
+     "rate34": 0.0,
+     "lastGood37": 36.9,
+     "nkBest": 29
+    },
+    {
+     "num": 7,
+     "name": "ミッキーハッスル",
+     "best52": 47.3,
+     "recent52": 39.5,
+     "rate34": 0.0,
+     "lastGood37": 43.1,
+     "nkBest": 52
+    },
+    {
+     "num": 8,
+     "name": "ホウオウデンファレ",
+     "best52": 49.7,
+     "recent52": 41.4,
+     "rate34": 0.0,
+     "lastGood37": 45.3,
+     "nkBest": 57
+    },
+    {
+     "num": 9,
+     "name": "ホットジュピター",
+     "best52": 47.7,
+     "recent52": 40.5,
+     "rate34": 0.2,
+     "lastGood37": 49.0,
+     "nkBest": 23
+    },
+    {
+     "num": 10,
+     "name": "ハラマキ",
+     "best52": 40.1,
+     "recent52": 31.4,
+     "rate34": 0.0,
+     "lastGood37": 37.3,
+     "nkBest": 28
+    },
+    {
+     "num": 11,
+     "name": "コスモシュンライ",
+     "best52": 53.3,
+     "recent52": 37.5,
+     "rate34": 0.0,
+     "lastGood37": 36.1,
+     "nkBest": 34
+    }
+   ],
+   "chainOrder": [
+    8,
+    3,
+    9,
+    7,
+    2,
+    4,
+    11,
+    6,
+    1,
+    10,
+    5
+   ],
+   "chainOrderWithLink": [
+    8,
+    3,
+    9,
+    7,
+    2,
+    4,
+    11,
+    6,
+    1,
+    10,
+    5
+   ]
+  },
+  "nar-2026-12-26-水沢-05": {
+   "track": "水沢",
+   "raceNumber": 5,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ケヤキ",
+     "best52": 47.6,
+     "recent52": 31.1,
+     "rate34": 0.0,
+     "lastGood37": 47.0,
+     "nkBest": 38
+    },
+    {
+     "num": 2,
+     "name": "ライトブルースカイ",
+     "best52": 47.4,
+     "recent52": 39.3,
+     "rate34": 0.2,
+     "lastGood37": 44.9,
+     "nkBest": 31
+    },
+    {
+     "num": 3,
+     "name": "キタノモテック",
+     "best52": 40.0,
+     "recent52": 36.6,
+     "rate34": 0.2,
+     "lastGood37": 40.1,
+     "nkBest": 31
+    },
+    {
+     "num": 4,
+     "name": "グラッドキングダム",
+     "best52": 40.9,
+     "recent52": 35.9,
+     "rate34": 0.0,
+     "lastGood37": 42.1,
+     "nkBest": 41
+    },
+    {
+     "num": 5,
+     "name": "ビリーヴサンライズ",
+     "best52": 53.1,
+     "recent52": 44.8,
+     "rate34": 0.0,
+     "lastGood37": 41.5,
+     "nkBest": 47
+    },
+    {
+     "num": 6,
+     "name": "スターカナザワ",
+     "best52": 62.3,
+     "recent52": 45.9,
+     "rate34": 0.2,
+     "lastGood37": 47.3,
+     "nkBest": 44
+    },
+    {
+     "num": 7,
+     "name": "オクシタニア",
+     "best52": 61.4,
+     "recent52": 39.4,
+     "rate34": 0.4,
+     "lastGood37": 46.3,
+     "nkBest": 34
+    },
+    {
+     "num": 8,
+     "name": "ルレット",
+     "best52": 53.6,
+     "recent52": 38.3,
+     "rate34": 0.0,
+     "lastGood37": 45.2,
+     "nkBest": 39
+    },
+    {
+     "num": 9,
+     "name": "ターコイズテソーロ",
+     "best52": 43.8,
+     "recent52": 34.4,
+     "rate34": 0.0,
+     "lastGood37": 34.2,
+     "nkBest": 41
+    },
+    {
+     "num": 10,
+     "name": "サツキクローネ",
+     "best52": 45.0,
+     "recent52": 37.3,
+     "rate34": 0.2,
+     "lastGood37": 43.4,
+     "nkBest": 27
+    },
+    {
+     "num": 11,
+     "name": "トゥルパーニ",
+     "best52": 45.2,
+     "recent52": 37.1,
+     "rate34": 0.2,
+     "lastGood37": 41.6,
+     "nkBest": 39
+    }
+   ],
+   "chainOrder": [
+    6,
+    7,
+    5,
+    8,
+    2,
+    11,
+    1,
+    10,
+    4,
+    3,
+    9
+   ],
+   "chainOrderWithLink": [
+    6,
+    7,
+    5,
+    8,
+    2,
+    11,
+    1,
+    10,
+    4,
+    3,
+    9
+   ]
+  },
+  "nar-2026-12-26-水沢-06": {
+   "track": "水沢",
+   "raceNumber": 6,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "フークプティット",
+     "best52": 39.1,
+     "recent52": 35.2,
+     "rate34": 0.4,
+     "lastGood37": 38.2,
+     "nkBest": 20
+    },
+    {
+     "num": 2,
+     "name": "ゴールドシリウス",
+     "best52": 38.8,
+     "recent52": 34.1,
+     "rate34": 0.2,
+     "lastGood37": 34.6,
+     "nkBest": 27
+    },
+    {
+     "num": 3,
+     "name": "スキップストーン",
+     "best52": 48.1,
+     "recent52": 42.3,
+     "rate34": 0.4,
+     "lastGood37": 42.4,
+     "nkBest": 32
+    },
+    {
+     "num": 4,
+     "name": "スイートキャンドル",
+     "best52": 42.8,
+     "recent52": 30.6,
+     "rate34": 0.4,
+     "lastGood37": 43.3,
+     "nkBest": 25
+    },
+    {
+     "num": 5,
+     "name": "ラブゴート",
+     "best52": 37.3,
+     "recent52": 29.2,
+     "rate34": 0.3333333333333333,
+     "lastGood37": 29.5,
+     "nkBest": 15
+    },
+    {
+     "num": 6,
+     "name": "マイマホウジン",
+     "best52": 42.8,
+     "recent52": 37.5,
+     "rate34": 0.2,
+     "lastGood37": 38.6,
+     "nkBest": 36
+    },
+    {
+     "num": 7,
+     "name": "レディーショコラ",
+     "best52": 55.7,
+     "recent52": 34.8,
+     "rate34": 0.0,
+     "lastGood37": 29.4,
+     "nkBest": 18
+    },
+    {
+     "num": 8,
+     "name": "トモノミラグレ",
+     "best52": 47.5,
+     "recent52": 39.7,
+     "rate34": 0.2,
+     "lastGood37": 42.7,
+     "nkBest": 45
+    },
+    {
+     "num": 9,
+     "name": "ポコアポコ",
+     "best52": 56.8,
+     "recent52": 40.6,
+     "rate34": 0.4,
+     "lastGood37": 56.5,
+     "nkBest": 33
+    },
+    {
+     "num": 10,
+     "name": "ピレネー",
+     "best52": 43.7,
+     "recent52": 34.1,
+     "rate34": 0.4,
+     "lastGood37": 34.3,
+     "nkBest": 13
+    }
+   ],
+   "chainOrder": [
+    9,
+    3,
+    8,
+    6,
+    4,
+    1,
+    10,
+    7,
+    2,
+    5
+   ],
+   "chainOrderWithLink": [
+    9,
+    3,
+    8,
+    6,
+    4,
+    1,
+    10,
+    7,
+    2,
+    5
+   ]
+  },
+  "nar-2026-12-26-水沢-07": {
+   "track": "水沢",
+   "raceNumber": 7,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "キミノスキナアイス",
+     "best52": 53.8,
+     "recent52": 23.8,
+     "rate34": 0.0,
+     "lastGood37": 20.8,
+     "nkBest": 17
+    },
+    {
+     "num": 2,
+     "name": "ソルシート",
+     "best52": 44.6,
+     "recent52": 33.2,
+     "rate34": 0.0,
+     "lastGood37": 41.6,
+     "nkBest": 33
+    },
+    {
+     "num": 3,
+     "name": "チェリーロード",
+     "best52": 44.5,
+     "recent52": 37.6,
+     "rate34": 0.4,
+     "lastGood37": 37.9,
+     "nkBest": 28
+    },
+    {
+     "num": 4,
+     "name": "ポップストリート",
+     "best52": 51.1,
+     "recent52": 41.2,
+     "rate34": 1.2000000000000002,
+     "lastGood37": 51.4,
+     "nkBest": 45
+    },
+    {
+     "num": 5,
+     "name": "カンパネルラ",
+     "best52": 45.4,
+     "recent52": 38.5,
+     "rate34": 0.0,
+     "lastGood37": 41.4,
+     "nkBest": 41
+    },
+    {
+     "num": 6,
+     "name": "ソブレディエンテ",
+     "best52": 39.9,
+     "recent52": 36.6,
+     "rate34": 0.25,
+     "lastGood37": 35.5,
+     "nkBest": 35
+    },
+    {
+     "num": 7,
+     "name": "ユキドケマヂカ",
+     "best52": 52.6,
+     "recent52": 42.5,
+     "rate34": 0.75,
+     "lastGood37": 39.4,
+     "nkBest": 46
+    },
+    {
+     "num": 8,
+     "name": "サンエイチェリー",
+     "best52": 49.1,
+     "recent52": 40.2,
+     "rate34": 0.4,
+     "lastGood37": 48.1,
+     "nkBest": 43
+    },
+    {
+     "num": 9,
+     "name": "タイセイアルーア",
+     "best52": 48.8,
+     "recent52": 40.4,
+     "rate34": 0.2,
+     "lastGood37": 44.3,
+     "nkBest": 33
+    },
+    {
+     "num": 10,
+     "name": "ヴィクトールキック",
+     "best52": 51.5,
+     "recent52": 46.5,
+     "rate34": 0.4,
+     "lastGood37": 50.3,
+     "nkBest": 46
+    },
+    {
+     "num": 11,
+     "name": "トゥーナカメリア",
+     "best52": 44.7,
+     "recent52": 38.1,
+     "rate34": 0.6,
+     "lastGood37": 42.8,
+     "nkBest": 29
+    }
+   ],
+   "chainOrder": [
+    4,
+    10,
+    7,
+    8,
+    9,
+    11,
+    5,
+    3,
+    2,
+    6,
+    1
+   ],
+   "chainOrderWithLink": [
+    4,
+    10,
+    7,
+    8,
+    9,
+    11,
+    5,
+    3,
+    2,
+    6,
+    1
+   ]
+  },
+  "nar-2026-12-26-水沢-08": {
+   "track": "水沢",
+   "raceNumber": 8,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "カリフィア",
+     "best52": 52.2,
+     "recent52": 45.7,
+     "rate34": 0.4,
+     "lastGood37": 51.4,
+     "nkBest": 41
+    },
+    {
+     "num": 2,
+     "name": "ポルテボヌール",
+     "best52": 50.9,
+     "recent52": 43.6,
+     "rate34": 0.4,
+     "lastGood37": 47.8,
+     "nkBest": 46
+    },
+    {
+     "num": 3,
+     "name": "ノースハマナス",
+     "best52": 61.3,
+     "recent52": 46.3,
+     "rate34": 0.2,
+     "lastGood37": 48.8,
+     "nkBest": 53
+    },
+    {
+     "num": 4,
+     "name": "スーパーシスター",
+     "best52": 47.9,
+     "recent52": 36.6,
+     "rate34": 0.4,
+     "lastGood37": 41.4,
+     "nkBest": 38
+    },
+    {
+     "num": 5,
+     "name": "ユーベルジーク",
+     "best52": 56.4,
+     "recent52": 46.1,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 49.2,
+     "nkBest": 56
+    },
+    {
+     "num": 6,
+     "name": "アンジュリオ",
+     "best52": 53.2,
+     "recent52": 42.7,
+     "rate34": 0.4,
+     "lastGood37": 45.2,
+     "nkBest": 55
+    },
+    {
+     "num": 7,
+     "name": "テイクノート",
+     "best52": 58.4,
+     "recent52": 46.2,
+     "rate34": 0.2,
+     "lastGood37": 48.4,
+     "nkBest": 44
+    },
+    {
+     "num": 8,
+     "name": "サクラリゲル",
+     "best52": 53.0,
+     "recent52": 39.7,
+     "rate34": 0.0,
+     "lastGood37": 42.2,
+     "nkBest": 39
+    },
+    {
+     "num": 9,
+     "name": "リンクルリンク",
+     "best52": 47.4,
+     "recent52": 38.5,
+     "rate34": 0.0,
+     "lastGood37": 45.9,
+     "nkBest": 50
+    },
+    {
+     "num": 10,
+     "name": "ファイストス",
+     "best52": 48.4,
+     "recent52": 43.5,
+     "rate34": 0.2,
+     "lastGood37": 38.8,
+     "nkBest": 44
+    }
+   ],
+   "chainOrder": [
+    5,
+    3,
+    7,
+    1,
+    6,
+    2,
+    10,
+    9,
+    8,
+    4
+   ],
+   "chainOrderWithLink": [
+    5,
+    3,
+    7,
+    1,
+    6,
+    2,
+    10,
+    9,
+    8,
+    4
+   ]
+  },
+  "nar-2026-12-26-水沢-09": {
+   "track": "水沢",
+   "raceNumber": 9,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ドルチアーリア",
+     "best52": 54.3,
+     "recent52": 43.8,
+     "rate34": 0.4,
+     "lastGood37": 48.9,
+     "nkBest": 51
+    },
+    {
+     "num": 2,
+     "name": "インマイブラッド",
+     "best52": 56.5,
+     "recent52": 45.2,
+     "rate34": 0.4,
+     "lastGood37": 56.0,
+     "nkBest": 55
+    },
+    {
+     "num": 3,
+     "name": "タマモハヤブサ",
+     "best52": 49.7,
+     "recent52": 40.7,
+     "rate34": 0.0,
+     "lastGood37": 47.3,
+     "nkBest": 54
+    },
+    {
+     "num": 4,
+     "name": "フリーウィーリング",
+     "best52": 59.2,
+     "recent52": 48.7,
+     "rate34": 0.2,
+     "lastGood37": 42.1,
+     "nkBest": 61
+    },
+    {
+     "num": 5,
+     "name": "アルカイックスター",
+     "best52": 50.3,
+     "recent52": 44.2,
+     "rate34": 0.0,
+     "lastGood37": 44.9,
+     "nkBest": 45
+    },
+    {
+     "num": 6,
+     "name": "カラフルピーチ",
+     "best52": 52.9,
+     "recent52": 43.0,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 49.5,
+     "nkBest": 58
+    },
+    {
+     "num": 7,
+     "name": "スパローズ",
+     "best52": 57.5,
+     "recent52": 42.6,
+     "rate34": 0.0,
+     "lastGood37": 43.6,
+     "nkBest": 60
+    },
+    {
+     "num": 8,
+     "name": "ヴィグルズマン",
+     "best52": 57.6,
+     "recent52": 45.0,
+     "rate34": 0.2,
+     "lastGood37": 50.4,
+     "nkBest": 66
+    },
+    {
+     "num": 9,
+     "name": "リュウノメディナ",
+     "best52": 60.2,
+     "recent52": 50.6,
+     "rate34": 0.8,
+     "lastGood37": 52.2,
+     "nkBest": 74
+    },
+    {
+     "num": 10,
+     "name": "クラフトキング",
+     "best52": 57.8,
+     "recent52": 47.8,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 40.1,
+     "nkBest": 51
+    },
+    {
+     "num": 11,
+     "name": "ラグドール",
+     "best52": 57.2,
+     "recent52": 45.7,
+     "rate34": 0.4,
+     "lastGood37": 43.0,
+     "nkBest": 65
+    }
+   ],
+   "chainOrder": [
+    9,
+    8,
+    2,
+    4,
+    11,
+    10,
+    6,
+    1,
+    7,
+    5,
+    3
+   ],
+   "chainOrderWithLink": [
+    9,
+    8,
+    2,
+    4,
+    11,
+    10,
+    6,
+    1,
+    7,
+    5,
+    3
+   ]
+  },
+  "nar-2026-12-26-水沢-10": {
+   "track": "水沢",
+   "raceNumber": 10,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "グットフォーチュン",
+     "best52": 62.7,
+     "recent52": 48.7,
+     "rate34": 1.0,
+     "lastGood37": 46.6,
+     "nkBest": 54
+    },
+    {
+     "num": 2,
+     "name": "ミキノヒストリー",
+     "best52": 61.0,
+     "recent52": 48.6,
+     "rate34": 0.6,
+     "lastGood37": 60.2,
+     "nkBest": 66
+    },
+    {
+     "num": 3,
+     "name": "キイチヘリオス",
+     "best52": 55.7,
+     "recent52": 50.9,
+     "rate34": 0.8,
+     "lastGood37": 51.0,
+     "nkBest": 64
+    },
+    {
+     "num": 4,
+     "name": "ササキントサブロウ",
+     "best52": 52.7,
+     "recent52": 42.0,
+     "rate34": 0.0,
+     "lastGood37": 50.5,
+     "nkBest": 71
+    },
+    {
+     "num": 5,
+     "name": "ビアンカ",
+     "best52": 52.0,
+     "recent52": 43.2,
+     "rate34": 0.2,
+     "lastGood37": 43.7,
+     "nkBest": 60
+    },
+    {
+     "num": 6,
+     "name": "マイベスティー",
+     "best52": 53.4,
+     "recent52": 46.0,
+     "rate34": 0.4,
+     "lastGood37": 52.9,
+     "nkBest": 75
+    },
+    {
+     "num": 7,
+     "name": "パンセ",
+     "best52": 63.2,
+     "recent52": 52.8,
+     "rate34": 0.4,
+     "lastGood37": 49.0,
+     "nkBest": 71
+    },
+    {
+     "num": 8,
+     "name": "ピュアジャスミン",
+     "best52": 53.0,
+     "recent52": 47.9,
+     "rate34": 0.6,
+     "lastGood37": 51.2,
+     "nkBest": 68
+    },
+    {
+     "num": 9,
+     "name": "リコーアストラ",
+     "best52": 60.1,
+     "recent52": 51.9,
+     "rate34": 0.4,
+     "lastGood37": 50.1,
+     "nkBest": 66
+    },
+    {
+     "num": 10,
+     "name": "ヤッティライネン",
+     "best52": 50.5,
+     "recent52": 42.4,
+     "rate34": 0.2,
+     "lastGood37": 49.8,
+     "nkBest": 50
+    },
+    {
+     "num": 11,
+     "name": "キッカケ",
+     "best52": 56.0,
+     "recent52": 41.8,
+     "rate34": 0.0,
+     "lastGood37": 45.5,
+     "nkBest": 68
+    }
+   ],
+   "chainOrder": [
+    7,
+    2,
+    3,
+    6,
+    9,
+    8,
+    1,
+    4,
+    11,
+    5,
+    10
+   ],
+   "chainOrderWithLink": [
+    7,
+    2,
+    3,
+    6,
+    9,
+    8,
+    1,
+    4,
+    11,
+    5,
+    10
+   ]
+  },
+  "nar-2026-12-26-水沢-11": {
+   "track": "水沢",
+   "raceNumber": 11,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "メイショウメイスイ",
+     "best52": 56.9,
+     "recent52": 47.6,
+     "rate34": 0.8,
+     "lastGood37": 51.3,
+     "nkBest": 66
+    },
+    {
+     "num": 2,
+     "name": "ツアーモデル",
+     "best52": 57.5,
+     "recent52": 51.4,
+     "rate34": 0.8,
+     "lastGood37": 52.9,
+     "nkBest": 65
+    },
+    {
+     "num": 3,
+     "name": "クリコマ",
+     "best52": 56.3,
+     "recent52": 39.8,
+     "rate34": 0.0,
+     "lastGood37": 40.6,
+     "nkBest": 56
+    },
+    {
+     "num": 4,
+     "name": "パーティーベル",
+     "best52": 61.9,
+     "recent52": 53.8,
+     "rate34": 1.0,
+     "lastGood37": 51.4,
+     "nkBest": 66
+    },
+    {
+     "num": 5,
+     "name": "ノヴァヴィア",
+     "best52": 67.2,
+     "recent52": 54.3,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 51.8,
+     "nkBest": 63
+    },
+    {
+     "num": 6,
+     "name": "ボルカンバル",
+     "best52": 50.2,
+     "recent52": 46.0,
+     "rate34": 0.4,
+     "lastGood37": 51.1,
+     "nkBest": 59
+    },
+    {
+     "num": 7,
+     "name": "ラヴェイ",
+     "best52": 54.7,
+     "recent52": 49.2,
+     "rate34": 0.4,
+     "lastGood37": 47.3,
+     "nkBest": 67
+    },
+    {
+     "num": 8,
+     "name": "アーリーレッグ",
+     "best52": 55.1,
+     "recent52": 50.6,
+     "rate34": 1.2,
+     "lastGood37": 47.7,
+     "nkBest": 75
+    },
+    {
+     "num": 9,
+     "name": "キタノリューオー",
+     "best52": 57.6,
+     "recent52": 52.1,
+     "rate34": 0.4,
+     "lastGood37": 46.6,
+     "nkBest": 85
+    },
+    {
+     "num": 10,
+     "name": "アルカナエ",
+     "best52": 54.0,
+     "recent52": 41.7,
+     "rate34": 0.0,
+     "lastGood37": 41.2,
+     "nkBest": 74
+    },
+    {
+     "num": 11,
+     "name": "ナムラヴンダー",
+     "best52": 66.7,
+     "recent52": 47.3,
+     "rate34": 0.0,
+     "lastGood37": 47.6,
+     "nkBest": 52
+    }
+   ],
+   "chainOrder": [
+    4,
+    5,
+    2,
+    8,
+    9,
+    1,
+    7,
+    11,
+    6,
+    10,
+    3
+   ],
+   "chainOrderWithLink": [
+    4,
+    5,
+    2,
+    8,
+    9,
+    1,
+    7,
+    11,
+    6,
+    10,
+    3
+   ]
+  },
+  "nar-2026-12-26-水沢-12": {
+   "track": "水沢",
+   "raceNumber": 12,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "サクラトップマンボ",
+     "best52": 55.9,
+     "recent52": 50.0,
+     "rate34": 1.6,
+     "lastGood37": 53.9,
+     "nkBest": 71
+    },
+    {
+     "num": 2,
+     "name": "ハクシンマルペンサ",
+     "best52": 58.0,
+     "recent52": 52.8,
+     "rate34": 0.6,
+     "lastGood37": 55.1,
+     "nkBest": 70
+    },
+    {
+     "num": 3,
+     "name": "フォーエリーゼ",
+     "best52": 62.7,
+     "recent52": 54.2,
+     "rate34": 0.4,
+     "lastGood37": 48.9,
+     "nkBest": 63
+    },
+    {
+     "num": 4,
+     "name": "レールガン",
+     "best52": 53.9,
+     "recent52": 47.8,
+     "rate34": 0.0,
+     "lastGood37": 48.6,
+     "nkBest": 86
+    },
+    {
+     "num": 5,
+     "name": "モズユイユイ",
+     "best52": 57.3,
+     "recent52": 50.2,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 53.3,
+     "nkBest": 70
+    },
+    {
+     "num": 6,
+     "name": "オプティクス",
+     "best52": 57.5,
+     "recent52": 48.3,
+     "rate34": 0.8,
+     "lastGood37": 47.2,
+     "nkBest": 66
+    },
+    {
+     "num": 7,
+     "name": "サトノバトラー",
+     "best52": 60.7,
+     "recent52": 51.7,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 55.6,
+     "nkBest": 64
+    },
+    {
+     "num": 8,
+     "name": "リベルテ",
+     "best52": 56.7,
+     "recent52": 53.1,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 52.2,
+     "nkBest": 64
+    },
+    {
+     "num": 9,
+     "name": "タワーリシチ",
+     "best52": 56.8,
+     "recent52": 46.1,
+     "rate34": 0.8,
+     "lastGood37": 51.8,
+     "nkBest": 65
+    },
+    {
+     "num": 10,
+     "name": "ヴィヴィッドムーン",
+     "best52": 54.7,
+     "recent52": 49.1,
+     "rate34": 0.8,
+     "lastGood37": 55.0,
+     "nkBest": 61
+    },
+    {
+     "num": 11,
+     "name": "アドマイヤルプス",
+     "best52": 55.7,
+     "recent52": 43.1,
+     "rate34": 0.4,
+     "lastGood37": 47.3,
+     "nkBest": 64
+    },
+    {
+     "num": 12,
+     "name": "ゴールドハーディス",
+     "best52": 55.5,
+     "recent52": 48.1,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 54.9,
+     "nkBest": 68
+    }
+   ],
+   "chainOrder": [
+    2,
+    1,
+    7,
+    5,
+    8,
+    3,
+    6,
+    12,
+    9,
+    10,
+    4,
+    11
+   ],
+   "chainOrderWithLink": [
+    2,
+    1,
+    7,
+    5,
+    8,
+    3,
+    6,
+    12,
+    9,
+    10,
+    4,
+    11
+   ]
+  },
+  "nar-2026-12-26-高知-01": {
+   "track": "高知",
+   "raceNumber": 1,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "メイジョウプラチナ",
+     "best52": 23.7,
+     "recent52": 18.5,
+     "rate34": 0.0,
+     "lastGood37": 24.3,
+     "nkBest": -17
+    },
+    {
+     "num": 2,
+     "name": "デスティネーション",
+     "best52": 26.2,
+     "recent52": 20.9,
+     "rate34": 0.0,
+     "lastGood37": 25.8,
+     "nkBest": -2
+    },
+    {
+     "num": 3,
+     "name": "エガオノレシピ",
+     "best52": 15.6,
+     "recent52": 15.6,
+     "rate34": 0.5,
+     "lastGood37": 16.7,
+     "nkBest": -32
+    },
+    {
+     "num": 4,
+     "name": "ソルテヴェローチェ",
+     "best52": 2.9,
+     "recent52": 2.9,
+     "rate34": 0.0,
+     "lastGood37": 2.0,
+     "nkBest": -14
+    },
+    {
+     "num": 5,
+     "name": "キーソング",
+     "best52": 24.9,
+     "recent52": 11.9,
+     "rate34": 0.0,
+     "lastGood37": 19.6,
+     "nkBest": -11
+    },
+    {
+     "num": 6,
+     "name": "アルアンダルス",
+     "best52": 50.6,
+     "recent52": 39.9,
+     "rate34": 0.25,
+     "lastGood37": 38.1,
+     "nkBest": -26
+    },
+    {
+     "num": 7,
+     "name": "コスモデュアリズム",
+     "best52": 38.1,
+     "recent52": 34.2,
+     "rate34": 0.25,
+     "lastGood37": 35.8,
+     "nkBest": -15
+    },
+    {
+     "num": 8,
+     "name": "ステイヘント",
+     "best52": 27.1,
+     "recent52": 21.4,
+     "rate34": 0.0,
+     "lastGood37": 23.1,
+     "nkBest": -13
+    },
+    {
+     "num": 10,
+     "name": "コパノスカーレット",
+     "best52": 22.2,
+     "recent52": 22.2,
+     "rate34": 0.0,
+     "lastGood37": 21.1,
+     "nkBest": 14
+    },
+    {
+     "num": 11,
+     "name": "エナジールミエール",
+     "best52": 29.9,
+     "recent52": 19.5,
+     "rate34": 0.2,
+     "lastGood37": 22.9,
+     "nkBest": -2
+    },
+    {
+     "num": 12,
+     "name": "カンタベリートップ",
+     "best52": 30.3,
+     "recent52": 26.1,
+     "rate34": 0.0,
+     "lastGood37": 24.1,
+     "nkBest": 45
+    }
+   ],
+   "chainOrder": [
+    6,
+    7,
+    12,
+    11,
+    2,
+    8,
+    10,
+    1,
+    5,
+    3,
+    4
+   ],
+   "chainOrderWithLink": [
+    6,
+    7,
+    12,
+    11,
+    2,
+    8,
+    10,
+    1,
+    5,
+    3,
+    4
+   ]
+  },
+  "nar-2026-12-26-高知-02": {
+   "track": "高知",
+   "raceNumber": 2,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "クワッドマリニン",
+     "best52": 43.6,
+     "recent52": 37.3,
+     "rate34": 1.0,
+     "lastGood37": 41.9,
+     "nkBest": 72
+    },
+    {
+     "num": 2,
+     "name": "メルヘンライズ",
+     "best52": 48.1,
+     "recent52": 34.3,
+     "rate34": 0.2,
+     "lastGood37": 38.2,
+     "nkBest": 46
+    },
+    {
+     "num": 3,
+     "name": "ブラウナイル",
+     "best52": 50.0,
+     "recent52": 35.7,
+     "rate34": 0.2,
+     "lastGood37": 40.7,
+     "nkBest": 34
+    },
+    {
+     "num": 4,
+     "name": "ギンユウシジン",
+     "best52": 51.3,
+     "recent52": 38.9,
+     "rate34": 0.2,
+     "lastGood37": 42.9,
+     "nkBest": 46
+    },
+    {
+     "num": 5,
+     "name": "フォートポータル",
+     "best52": 56.2,
+     "recent52": 27.4,
+     "rate34": 0.4,
+     "lastGood37": 39.1,
+     "nkBest": 56
+    },
+    {
+     "num": 6,
+     "name": "ノアアジレ",
+     "best52": 52.7,
+     "recent52": 34.1,
+     "rate34": 0.4,
+     "lastGood37": 33.6,
+     "nkBest": 30
+    },
+    {
+     "num": 7,
+     "name": "ダノンブロッサム",
+     "best52": 54.6,
+     "recent52": 46.0,
+     "rate34": 0.4,
+     "lastGood37": 40.5,
+     "nkBest": 39
+    },
+    {
+     "num": 8,
+     "name": "ヒデノレインボー",
+     "best52": 53.6,
+     "recent52": 43.7,
+     "rate34": 0.0,
+     "lastGood37": 45.3,
+     "nkBest": 92
+    },
+    {
+     "num": 9,
+     "name": "アイムスティルミー",
+     "best52": 55.8,
+     "recent52": 38.2,
+     "rate34": 0.0,
+     "lastGood37": 42.5,
+     "nkBest": 75
+    }
+   ],
+   "chainOrder": [
+    8,
+    9,
+    7,
+    1,
+    4,
+    5,
+    3,
+    6,
+    2
+   ],
+   "chainOrderWithLink": [
+    8,
+    9,
+    7,
+    1,
+    4,
+    5,
+    3,
+    6,
+    2
+   ]
+  },
+  "nar-2026-12-26-高知-03": {
+   "track": "高知",
+   "raceNumber": 3,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ラッキーベイ",
+     "best52": 50.1,
+     "recent52": 40.1,
+     "rate34": 0.0,
+     "lastGood37": 37.0,
+     "nkBest": 68
+    },
+    {
+     "num": 2,
+     "name": "ロジリッキー",
+     "best52": 42.4,
+     "recent52": 30.3,
+     "rate34": 0.0,
+     "lastGood37": 26.0,
+     "nkBest": 28
+    },
+    {
+     "num": 3,
+     "name": "アルメールヴェント",
+     "best52": 55.2,
+     "recent52": 39.8,
+     "rate34": 0.0,
+     "lastGood37": 35.9,
+     "nkBest": 61
+    },
+    {
+     "num": 4,
+     "name": "コムルヴァン",
+     "best52": 58.4,
+     "recent52": 47.3,
+     "rate34": 1.2000000000000002,
+     "lastGood37": 51.1,
+     "nkBest": 68
+    },
+    {
+     "num": 5,
+     "name": "ザビッグマン",
+     "best52": 54.1,
+     "recent52": 44.6,
+     "rate34": 0.2,
+     "lastGood37": 34.0,
+     "nkBest": 54
+    },
+    {
+     "num": 6,
+     "name": "ダルムシュタット",
+     "best52": 54.6,
+     "recent52": 37.4,
+     "rate34": 0.2,
+     "lastGood37": 37.8,
+     "nkBest": 31
+    },
+    {
+     "num": 7,
+     "name": "メイプルリッジ",
+     "best52": 49.0,
+     "recent52": 42.4,
+     "rate34": 0.0,
+     "lastGood37": 47.8,
+     "nkBest": 90
+    },
+    {
+     "num": 8,
+     "name": "アソス",
+     "best52": 49.5,
+     "recent52": 38.3,
+     "rate34": 0.0,
+     "lastGood37": 40.1,
+     "nkBest": 47
+    },
+    {
+     "num": 9,
+     "name": "アークオブライフ",
+     "best52": 52.1,
+     "recent52": 40.6,
+     "rate34": 0.0,
+     "lastGood37": 41.2,
+     "nkBest": 39
+    },
+    {
+     "num": 10,
+     "name": "ショウナンラジョア",
+     "best52": 50.9,
+     "recent52": 40.3,
+     "rate34": 0.4,
+     "lastGood37": 38.2,
+     "nkBest": 38
+    }
+   ],
+   "chainOrder": [
+    4,
+    7,
+    5,
+    10,
+    9,
+    3,
+    1,
+    6,
+    8,
+    2
+   ],
+   "chainOrderWithLink": [
+    4,
+    7,
+    5,
+    10,
+    9,
+    3,
+    1,
+    6,
+    8,
+    2
+   ]
+  },
+  "nar-2026-12-26-高知-04": {
+   "track": "高知",
+   "raceNumber": 4,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "バスターコール",
+     "best52": 56.0,
+     "recent52": 45.0,
+     "rate34": 1.0,
+     "lastGood37": 55.6,
+     "nkBest": 73
+    },
+    {
+     "num": 2,
+     "name": "サイモンプレジール",
+     "best52": 47.0,
+     "recent52": 42.6,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 45.8,
+     "nkBest": 78
+    },
+    {
+     "num": 3,
+     "name": "タマモアマルフィ",
+     "best52": 49.5,
+     "recent52": 40.2,
+     "rate34": 1.4,
+     "lastGood37": 47.1,
+     "nkBest": 54
+    },
+    {
+     "num": 4,
+     "name": "クラックミーアップ",
+     "best52": 51.4,
+     "recent52": 46.1,
+     "rate34": 1.4,
+     "lastGood37": 51.4,
+     "nkBest": 46
+    },
+    {
+     "num": 5,
+     "name": "クリュメノス",
+     "best52": 47.3,
+     "recent52": 41.0,
+     "rate34": 1.2,
+     "lastGood37": 43.6,
+     "nkBest": 59
+    },
+    {
+     "num": 6,
+     "name": "メイショウユズルハ",
+     "best52": 58.2,
+     "recent52": 49.2,
+     "rate34": 0.4,
+     "lastGood37": 58.4,
+     "nkBest": 94
+    },
+    {
+     "num": 7,
+     "name": "リアルパラダイス",
+     "best52": 50.1,
+     "recent52": 41.7,
+     "rate34": 1.2000000000000002,
+     "lastGood37": 50.4,
+     "nkBest": 61
+    },
+    {
+     "num": 8,
+     "name": "ナイトオブバンド",
+     "best52": 52.3,
+     "recent52": 48.8,
+     "rate34": 1.2000000000000002,
+     "lastGood37": 47.3,
+     "nkBest": 49
+    },
+    {
+     "num": 9,
+     "name": "プルメリアクヒオ",
+     "best52": 49.8,
+     "recent52": 42.8,
+     "rate34": 1.0,
+     "lastGood37": 48.1,
+     "nkBest": 79
+    }
+   ],
+   "chainOrder": [
+    6,
+    1,
+    4,
+    8,
+    7,
+    9,
+    3,
+    2,
+    5
+   ],
+   "chainOrderWithLink": [
+    6,
+    1,
+    4,
+    8,
+    7,
+    9,
+    3,
+    2,
+    5
+   ]
+  },
+  "nar-2026-12-26-高知-05": {
+   "track": "高知",
+   "raceNumber": 5,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 3,
+     "name": "ジャックアーサー",
+     "best52": 49.4,
+     "recent52": 47.2,
+     "rate34": 1.5,
+     "lastGood37": 48.5,
+     "nkBest": 44
+    },
+    {
+     "num": 4,
+     "name": "フユノライ",
+     "best52": 47.8,
+     "recent52": 42.1,
+     "rate34": 1.5,
+     "lastGood37": 47.0,
+     "nkBest": 17
+    },
+    {
+     "num": 5,
+     "name": "ハルガキタ",
+     "best52": 43.4,
+     "recent52": 36.2,
+     "rate34": 1.2000000000000002,
+     "lastGood37": 43.1,
+     "nkBest": 25
+    },
+    {
+     "num": 6,
+     "name": "スパイスタウン",
+     "best52": 40.7,
+     "recent52": 38.0,
+     "rate34": 1.0,
+     "lastGood37": 38.7,
+     "nkBest": 24
+    },
+    {
+     "num": 7,
+     "name": "ダディダ",
+     "best52": 41.8,
+     "recent52": 35.8,
+     "rate34": 0.4,
+     "lastGood37": 41.3,
+     "nkBest": 31
+    },
+    {
+     "num": 8,
+     "name": "アルタモジアナ",
+     "best52": 48.1,
+     "recent52": 37.5,
+     "rate34": 0.4,
+     "lastGood37": 40.1,
+     "nkBest": 32
+    },
+    {
+     "num": 10,
+     "name": "ベアマグナム",
+     "best52": 50.0,
+     "recent52": 42.1,
+     "rate34": 1.25,
+     "lastGood37": 49.3,
+     "nkBest": 45
+    },
+    {
+     "num": 11,
+     "name": "ロイヤルクォーク",
+     "best52": 41.2,
+     "recent52": 37.5,
+     "rate34": 0.4,
+     "lastGood37": 37.2,
+     "nkBest": 19
+    },
+    {
+     "num": 12,
+     "name": "ナインスマイル",
+     "best52": 44.5,
+     "recent52": 33.0,
+     "rate34": 0.8,
+     "lastGood37": 43.3,
+     "nkBest": 35
+    }
+   ],
+   "chainOrder": [
+    3,
+    10,
+    4,
+    12,
+    8,
+    5,
+    6,
+    7,
+    11
+   ],
+   "chainOrderWithLink": [
+    3,
+    10,
+    4,
+    12,
+    8,
+    5,
+    6,
+    7,
+    11
+   ]
+  },
+  "nar-2026-12-26-高知-06": {
+   "track": "高知",
+   "raceNumber": 6,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "グッドフェイス",
+     "best52": 61.9,
+     "recent52": 37.5,
+     "rate34": 0.2,
+     "lastGood37": 48.3,
+     "nkBest": 31
+    },
+    {
+     "num": 2,
+     "name": "カレンロマチェンコ",
+     "best52": 60.0,
+     "recent52": 50.9,
+     "rate34": 0.6,
+     "lastGood37": 47.2,
+     "nkBest": 46
+    },
+    {
+     "num": 3,
+     "name": "ミナトノソウタ",
+     "best52": 59.1,
+     "recent52": 39.5,
+     "rate34": 0.4,
+     "lastGood37": 38.9,
+     "nkBest": 57
+    },
+    {
+     "num": 4,
+     "name": "マロカオブジャガー",
+     "best52": 56.1,
+     "recent52": 41.0,
+     "rate34": 0.0,
+     "lastGood37": 41.9,
+     "nkBest": 48
+    },
+    {
+     "num": 5,
+     "name": "サノノビスケッツ",
+     "best52": 50.5,
+     "recent52": 32.3,
+     "rate34": 0.0,
+     "lastGood37": 36.6,
+     "nkBest": 34
+    },
+    {
+     "num": 6,
+     "name": "ホウオウサンデー",
+     "best52": 63.3,
+     "recent52": 45.0,
+     "rate34": 0.2,
+     "lastGood37": 37.8,
+     "nkBest": -12
+    },
+    {
+     "num": 7,
+     "name": "マイネルトレマーズ",
+     "best52": 48.2,
+     "recent52": 40.7,
+     "rate34": 0.4,
+     "lastGood37": 44.9,
+     "nkBest": 88
+    },
+    {
+     "num": 8,
+     "name": "キーチデッドミラー",
+     "best52": 56.0,
+     "recent52": 51.9,
+     "rate34": 1.2000000000000002,
+     "lastGood37": 50.8,
+     "nkBest": 53
+    },
+    {
+     "num": 9,
+     "name": "スノークルーズ",
+     "best52": 51.0,
+     "recent52": 46.0,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 48.4,
+     "nkBest": 59
+    },
+    {
+     "num": 10,
+     "name": "マイネルビジョン",
+     "best52": 62.8,
+     "recent52": 42.9,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 41.6,
+     "nkBest": 56
+    }
+   ],
+   "chainOrder": [
+    8,
+    9,
+    10,
+    2,
+    7,
+    3,
+    1,
+    6,
+    4,
+    5
+   ],
+   "chainOrderWithLink": [
+    8,
+    9,
+    10,
+    2,
+    7,
+    3,
+    1,
+    6,
+    4,
+    5
+   ]
+  },
+  "nar-2026-12-26-高知-07": {
+   "track": "高知",
+   "raceNumber": 7,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ティアップマッハ",
+     "best52": 55.8,
+     "recent52": 43.9,
+     "rate34": 1.0,
+     "lastGood37": 50.4,
+     "nkBest": 54
+    },
+    {
+     "num": 2,
+     "name": "カノンウッドテール",
+     "best52": 55.3,
+     "recent52": 32.4,
+     "rate34": 0.0,
+     "lastGood37": 39.6,
+     "nkBest": 32
+    },
+    {
+     "num": 3,
+     "name": "ターニーノーブル",
+     "best52": 52.2,
+     "recent52": 44.5,
+     "rate34": 1.2,
+     "lastGood37": 44.3,
+     "nkBest": 45
+    },
+    {
+     "num": 4,
+     "name": "ドンカルロ",
+     "best52": 50.7,
+     "recent52": 39.3,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 44.2,
+     "nkBest": 45
+    },
+    {
+     "num": 5,
+     "name": "ドウフォルス",
+     "best52": 49.2,
+     "recent52": 37.6,
+     "rate34": 0.4,
+     "lastGood37": 35.0,
+     "nkBest": 38
+    },
+    {
+     "num": 6,
+     "name": "ヒデノブルースカイ",
+     "best52": 59.2,
+     "recent52": 43.6,
+     "rate34": 0.8,
+     "lastGood37": 48.7,
+     "nkBest": 41
+    },
+    {
+     "num": 7,
+     "name": "サプライズビュー",
+     "best52": 53.3,
+     "recent52": 32.9,
+     "rate34": 0.0,
+     "lastGood37": 33.7,
+     "nkBest": 58
+    },
+    {
+     "num": 8,
+     "name": "モズガネシア",
+     "best52": 61.7,
+     "recent52": 45.3,
+     "rate34": 1.6,
+     "lastGood37": 56.1,
+     "nkBest": 58
+    },
+    {
+     "num": 9,
+     "name": "ビッグショータイム",
+     "best52": 53.9,
+     "recent52": 42.7,
+     "rate34": 0.6,
+     "lastGood37": 43.8,
+     "nkBest": 64
+    }
+   ],
+   "chainOrder": [
+    8,
+    1,
+    6,
+    3,
+    9,
+    4,
+    7,
+    2,
+    5
+   ],
+   "chainOrderWithLink": [
+    8,
+    1,
+    6,
+    3,
+    9,
+    4,
+    7,
+    2,
+    5
+   ]
+  },
+  "nar-2026-12-26-高知-08": {
+   "track": "高知",
+   "raceNumber": 8,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ロードオルデン",
+     "best52": 53.6,
+     "recent52": 45.5,
+     "rate34": 0.8,
+     "lastGood37": 54.2,
+     "nkBest": 99
+    },
+    {
+     "num": 2,
+     "name": "リワードファラオン",
+     "best52": 59.3,
+     "recent52": 50.4,
+     "rate34": 1.0,
+     "lastGood37": 47.6,
+     "nkBest": 43
+    },
+    {
+     "num": 3,
+     "name": "ソルデマジョ",
+     "best52": 59.2,
+     "recent52": 50.0,
+     "rate34": 1.2,
+     "lastGood37": 57.2,
+     "nkBest": 58
+    },
+    {
+     "num": 4,
+     "name": "セージグリーン",
+     "best52": 48.6,
+     "recent52": 45.3,
+     "rate34": 0.2,
+     "lastGood37": 45.4,
+     "nkBest": 89
+    },
+    {
+     "num": 5,
+     "name": "ダニエラハニー",
+     "best52": 63.8,
+     "recent52": 29.3,
+     "rate34": 0.0,
+     "lastGood37": 36.8,
+     "nkBest": 31
+    },
+    {
+     "num": 6,
+     "name": "グッバイウェーブ",
+     "best52": 56.4,
+     "recent52": 36.8,
+     "rate34": 0.0,
+     "lastGood37": 28.9,
+     "nkBest": 75
+    },
+    {
+     "num": 7,
+     "name": "ララハカランダ",
+     "best52": 56.0,
+     "recent52": 41.0,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 47.2,
+     "nkBest": 49
+    },
+    {
+     "num": 8,
+     "name": "マツリダショパン",
+     "best52": 56.4,
+     "recent52": 37.9,
+     "rate34": 0.2,
+     "lastGood37": 39.5,
+     "nkBest": 31
+    },
+    {
+     "num": 9,
+     "name": "メズメライザー",
+     "best52": 56.5,
+     "recent52": 45.5,
+     "rate34": 0.0,
+     "lastGood37": 42.9,
+     "nkBest": 51
+    },
+    {
+     "num": 10,
+     "name": "エレガントウインク",
+     "best52": 53.1,
+     "recent52": 37.6,
+     "rate34": 0.4,
+     "lastGood37": 48.3,
+     "nkBest": 47
+    },
+    {
+     "num": 11,
+     "name": "グッドヴァイブス",
+     "best52": 55.6,
+     "recent52": 44.5,
+     "rate34": 0.4,
+     "lastGood37": 40.9,
+     "nkBest": 77
+    }
+   ],
+   "chainOrder": [
+    3,
+    2,
+    1,
+    7,
+    9,
+    11,
+    4,
+    10,
+    6,
+    8,
+    5
+   ],
+   "chainOrderWithLink": [
+    3,
+    2,
+    1,
+    7,
+    9,
+    11,
+    4,
+    10,
+    6,
+    8,
+    5
+   ]
+  },
+  "nar-2026-12-26-高知-10": {
+   "track": "高知",
+   "raceNumber": 10,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "エコロカディス",
+     "best52": 53.3,
+     "recent52": 48.4,
+     "rate34": 0.0,
+     "lastGood37": 45.0,
+     "nkBest": 85
+    },
+    {
+     "num": 2,
+     "name": "ノースザワールド",
+     "best52": 54.0,
+     "recent52": 37.1,
+     "rate34": 0.2,
+     "lastGood37": 35.3,
+     "nkBest": 50
+    },
+    {
+     "num": 3,
+     "name": "ウインアルドーレ",
+     "best52": 50.9,
+     "recent52": 45.5,
+     "rate34": 0.0,
+     "lastGood37": 49.7,
+     "nkBest": 84
+    },
+    {
+     "num": 4,
+     "name": "ロイヤルダンス",
+     "best52": 55.2,
+     "recent52": 44.9,
+     "rate34": 0.2,
+     "lastGood37": 39.8,
+     "nkBest": 60
+    },
+    {
+     "num": 5,
+     "name": "ライーナシェリー",
+     "best52": 61.7,
+     "recent52": 37.3,
+     "rate34": 0.2,
+     "lastGood37": 36.7,
+     "nkBest": 35
+    },
+    {
+     "num": 6,
+     "name": "パレスパートナー",
+     "best52": 53.0,
+     "recent52": 39.7,
+     "rate34": 0.2,
+     "lastGood37": 35.6,
+     "nkBest": 55
+    },
+    {
+     "num": 7,
+     "name": "アッティラ",
+     "best52": 55.1,
+     "recent52": 44.3,
+     "rate34": 0.0,
+     "lastGood37": 47.8,
+     "nkBest": 74
+    },
+    {
+     "num": 8,
+     "name": "ペタルビジュー",
+     "best52": 52.9,
+     "recent52": 39.1,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 44.1,
+     "nkBest": 60
+    }
+   ],
+   "chainOrder": [
+    1,
+    4,
+    7,
+    3,
+    8,
+    5,
+    6,
+    2
+   ],
+   "chainOrderWithLink": [
+    1,
+    4,
+    7,
+    3,
+    8,
+    5,
+    6,
+    2
+   ]
+  },
+  "nar-2026-12-26-高知-11": {
+   "track": "高知",
+   "raceNumber": 11,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "コールイングミー",
+     "best52": 56.5,
+     "recent52": 44.2,
+     "rate34": 0.4,
+     "lastGood37": 45.5,
+     "nkBest": 56
+    },
+    {
+     "num": 2,
+     "name": "トゥルーナイト",
+     "best52": 54.9,
+     "recent52": 47.6,
+     "rate34": 0.8,
+     "lastGood37": 46.3,
+     "nkBest": 68
+    },
+    {
+     "num": 3,
+     "name": "ダニエルバローズ",
+     "best52": 53.3,
+     "recent52": 46.7,
+     "rate34": 0.4,
+     "lastGood37": 43.5,
+     "nkBest": 54
+    },
+    {
+     "num": 4,
+     "name": "メンヒ",
+     "best52": 59.6,
+     "recent52": 43.2,
+     "rate34": 0.2,
+     "lastGood37": 41.0,
+     "nkBest": 46
+    },
+    {
+     "num": 5,
+     "name": "スナークシュンソウ",
+     "best52": 56.0,
+     "recent52": 46.0,
+     "rate34": 0.8,
+     "lastGood37": 55.7,
+     "nkBest": 88
+    },
+    {
+     "num": 6,
+     "name": "サンブル",
+     "best52": 55.2,
+     "recent52": 42.8,
+     "rate34": 1.2000000000000002,
+     "lastGood37": 52.8,
+     "nkBest": 46
+    },
+    {
+     "num": 7,
+     "name": "ウィンダミア",
+     "best52": 48.5,
+     "recent52": 46.4,
+     "rate34": 0.4,
+     "lastGood37": 43.4,
+     "nkBest": 83
+    },
+    {
+     "num": 8,
+     "name": "ロイヤルタイム",
+     "best52": 48.9,
+     "recent52": 40.1,
+     "rate34": 1.2000000000000002,
+     "lastGood37": 50.4,
+     "nkBest": 74
+    },
+    {
+     "num": 9,
+     "name": "ストリンジェンド",
+     "best52": 61.6,
+     "recent52": 46.8,
+     "rate34": 0.4,
+     "lastGood37": 49.9,
+     "nkBest": 84
+    },
+    {
+     "num": 10,
+     "name": "クレド",
+     "best52": 60.2,
+     "recent52": 55.7,
+     "rate34": 0.8,
+     "lastGood37": 55.9,
+     "nkBest": 82
+    },
+    {
+     "num": 11,
+     "name": "ハイクライテリア",
+     "best52": 50.6,
+     "recent52": 44.5,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 50.2,
+     "nkBest": 87
+    },
+    {
+     "num": 12,
+     "name": "クリフハンガー",
+     "best52": 53.9,
+     "recent52": 43.7,
+     "rate34": 0.2,
+     "lastGood37": 35.2,
+     "nkBest": 78
+    }
+   ],
+   "chainOrder": [
+    10,
+    5,
+    9,
+    2,
+    11,
+    6,
+    8,
+    1,
+    7,
+    3,
+    12,
+    4
+   ],
+   "chainOrderWithLink": [
+    10,
+    5,
+    9,
+    2,
+    11,
+    6,
+    8,
+    1,
+    7,
+    3,
+    12,
+    4
+   ]
+  },
+  "nar-2026-12-26-高知-12": {
+   "track": "高知",
+   "raceNumber": 12,
+   "useLastGood": true,
+   "hasProdTop3": true,
+   "chainUsedLink": false,
+   "candidates": [
+    {
+     "num": 1,
+     "name": "ジョウショーボビー",
+     "best52": 53.4,
+     "recent52": 36.1,
+     "rate34": 0.0,
+     "lastGood37": 37.5,
+     "nkBest": 40
+    },
+    {
+     "num": 2,
+     "name": "ボールジー",
+     "best52": 58.6,
+     "recent52": 38.2,
+     "rate34": 0.2,
+     "lastGood37": 36.2,
+     "nkBest": 33
+    },
+    {
+     "num": 3,
+     "name": "ハバナローズ",
+     "best52": 52.9,
+     "recent52": 34.1,
+     "rate34": 0.2,
+     "lastGood37": 31.7,
+     "nkBest": 40
+    },
+    {
+     "num": 4,
+     "name": "ハンドレインジ",
+     "best52": 54.5,
+     "recent52": 39.1,
+     "rate34": 0.0,
+     "lastGood37": 39.2,
+     "nkBest": 38
+    },
+    {
+     "num": 5,
+     "name": "リライトヒストリー",
+     "best52": 57.8,
+     "recent52": 39.4,
+     "rate34": 0.2,
+     "lastGood37": 40.4,
+     "nkBest": 56
+    },
+    {
+     "num": 6,
+     "name": "ロードイモータル",
+     "best52": 51.9,
+     "recent52": 35.1,
+     "rate34": 0.0,
+     "lastGood37": 36.0,
+     "nkBest": 40
+    },
+    {
+     "num": 7,
+     "name": "シティオブロンドン",
+     "best52": 51.8,
+     "recent52": 36.2,
+     "rate34": 0.2,
+     "lastGood37": 35.8,
+     "nkBest": 34
+    },
+    {
+     "num": 8,
+     "name": "フォルベルール",
+     "best52": 55.6,
+     "recent52": 43.3,
+     "rate34": 0.2,
+     "lastGood37": 39.1,
+     "nkBest": 38
+    },
+    {
+     "num": 9,
+     "name": "オケイン",
+     "best52": 54.7,
+     "recent52": 34.5,
+     "rate34": 0.0,
+     "lastGood37": 34.0,
+     "nkBest": 60
+    },
+    {
+     "num": 10,
+     "name": "グランパリッシュ",
+     "best52": 63.1,
+     "recent52": 42.6,
+     "rate34": 0.2,
+     "lastGood37": 46.0,
+     "nkBest": 61
+    },
+    {
+     "num": 11,
+     "name": "ベルヴィオレット",
+     "best52": 51.4,
+     "recent52": 37.7,
+     "rate34": 0.0,
+     "lastGood37": 40.4,
+     "nkBest": 50
+    },
+    {
+     "num": 12,
+     "name": "タイガーワゴン",
+     "best52": 49.8,
+     "recent52": 38.7,
+     "rate34": 0.6000000000000001,
+     "lastGood37": 30.9,
+     "nkBest": 38
+    }
+   ],
+   "chainOrder": [
+    10,
+    5,
+    8,
+    2,
+    4,
+    11,
+    1,
+    9,
+    12,
+    3,
+    7,
+    6
+   ],
+   "chainOrderWithLink": [
+    10,
+    5,
+    8,
+    2,
+    4,
+    11,
+    1,
+    9,
+    12,
+    3,
+    7,
+    6
+   ]
+  }
+ }
+}
