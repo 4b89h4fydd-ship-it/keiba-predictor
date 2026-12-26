@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "version": "original-researched-v1",
- "generatedAt": "2026-12-26T10:22:39+09:00",
+ "generatedAt": "2026-12-26T11:23:35+09:00",
  "races": {
   "jra-2026-12-26-中山-01": {
    "version": "original-v2",
@@ -234,7 +234,7 @@
      "reasons": [
       {
        "step": "ability",
-       "label": "近走最良は東京1400m2歳未勝利の4着で、直近はNoneNonemでNone着。近2走は真ん中で運べており、流れに合わせやすい。"
+       "label": "近走最良は東京1400m2歳未勝利の4着で、新馬戦も東京1400mで4着。近2走は真ん中で運べており、流れに合わせやすい。"
       },
       {
        "step": "pace",
@@ -379,7 +379,7 @@
     ],
     "note": "軸6・相手5とも関門通過馬で、同じ展開（middle）で来る組み合わせ"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-中山-02": {
    "version": "original-v2",
@@ -771,7 +771,7 @@
     ],
     "note": "軸6は関門通過馬。同じ展開（front）の関門通過ペアが無いため、軸1頭＋同じ展開で来る相手[11, 12, 5]への流し"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-中山-03": {
    "version": "original-v2",
@@ -1144,7 +1144,7 @@
     ],
     "note": "軸10・相手8とも関門通過馬で、同じ展開（middle）で来る組み合わせ"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-中山-04": {
    "version": "original-v2",
@@ -1563,7 +1563,7 @@
     ],
     "note": "軸8・相手1とも関門通過馬で、同じ展開（middle）で来る組み合わせ"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-中山-05": {
    "version": "original-v2",
@@ -1938,7 +1938,7 @@
     ],
     "note": "軸5・相手3とも関門通過馬で、同じ展開（middle）で来る組み合わせ"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-中山-06": {
    "version": "original-v2",
@@ -2313,7 +2313,7 @@
     ],
     "note": "軸4・相手7とも関門通過馬で、同じ展開（middle）で来る組み合わせ"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-中山-07": {
    "version": "original-v2",
@@ -2759,7 +2759,7 @@
     ],
     "note": "軸2は関門通過馬。同じ展開（middle）の関門通過ペアが無いため、軸1頭＋同じ展開で来る相手[16, 5, 11]への流し"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-中山-08": {
    "version": "original-v2",
@@ -3151,7 +3151,7 @@
     ],
     "note": "軸1・相手4とも関門通過馬で、同じ展開（front）で来る組み合わせ"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-中山-09": {
    "version": "original-v2",
@@ -3183,7 +3183,44 @@
     "todayRaces": 0,
     "goingNote": "馬場状態は重・天候曇。当日同コース結果は0レースのため履歴で判定",
     "frameNote": "内外比は内1.055・中0.967・外0.978で内判定",
-    "note": "中山芝履歴377レースでfrontRate0.626・frontWinRate0.233・closerRate0.119、距離帯57レースでもfrontRate0.649と前が残る。当日同コースは0レースのためhistory判定"
+    "note": "中山芝履歴377レースでfrontRate0.626・frontWinRate0.233・closerRate0.119、距離帯57レースでもfrontRate0.649と前が残る。当日同コースは0レースのためhistory判定",
+    "reread": {
+     "status": "no-races-yet",
+     "checkedAt": "2026-12-26T11:17:23+09:00",
+     "measuredRaces": 0,
+     "finishedRaces": 0,
+     "measured": {
+      "judgeable": false,
+      "frontBack": null,
+      "innerOuter": null,
+      "frontRate": null,
+      "backRate": null,
+      "innerRate": null,
+      "outerRate": null
+     },
+     "aggregate": {
+      "races": 0,
+      "top3": 0,
+      "top3Front": 0,
+      "top3Mid": 0,
+      "top3Back": 0,
+      "top3Inner": 0,
+      "top3Outer": 0
+     },
+     "morningBias": {
+      "frontBack": "front",
+      "innerOuter": "inner",
+      "source": "history"
+     },
+     "currentBias": {
+      "frontBack": "front",
+      "innerOuter": "inner"
+     },
+     "reversed": false,
+     "morningReversed": false,
+     "signature": null,
+     "note": "同場・同馬場の当日確定 0 レース分を実測。当日の確定レースがまだ無く、朝の履歴傾向のまま（実測で確認されていない）。"
+    }
    },
    "horses": [
     {
@@ -3555,7 +3592,7 @@
     ],
     "note": "軸3は関門通過馬。同じ展開（front）の関門通過ペアが無いため、軸1頭＋同じ展開で来る相手[9, 12, 16]への流し"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-中山-11": {
    "version": "original-v2",
@@ -3587,7 +3624,7 @@
     "note": "中山芝履歴377レースでfrontRate0.626・frontWinRate0.233・closerRate0.119、距離帯129レースでもfrontRate0.574と前が残る。当日同コースは0レースのためhistory判定。材料ファイルの当日のタイム傾向は対象レース数0で判定不能のため履歴判定を維持",
     "reread": {
      "status": "no-races-yet",
-     "checkedAt": "2026-12-26T10:17:13+09:00",
+     "checkedAt": "2026-12-26T11:18:14+09:00",
      "measuredRaces": 0,
      "finishedRaces": 0,
      "measured": {
@@ -4219,7 +4256,7 @@
     ],
     "note": "軸12・相手13とも関門通過馬で、同じ展開（middle）で来る組み合わせ"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-中山-12": {
    "version": "original-v2",
@@ -4610,7 +4647,7 @@
     ],
     "note": "軸15・相手6とも関門通過馬で、同じ展開（middle）で来る組み合わせ"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-阪神-01": {
    "version": "original-v2",
@@ -4925,7 +4962,7 @@
     ],
     "note": "軸12番は関門通過馬、相手10番は同じ展開で来る上位馬"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-阪神-02": {
    "version": "original-v2",
@@ -5270,7 +5307,7 @@
     ],
     "note": "軸10番は関門通過馬、相手9番は同じ展開で来る上位馬"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-阪神-03": {
    "version": "original-v2",
@@ -5592,7 +5629,7 @@
     ],
     "note": "軸4番は関門通過馬、相手14番は同じ展開で来る上位馬"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-阪神-04": {
    "version": "original-v2",
@@ -5938,7 +5975,7 @@
     ],
     "note": "軸3番は関門通過馬、相手6番は同じ展開で来る上位馬"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-阪神-05": {
    "version": "original-v2",
@@ -6202,7 +6239,7 @@
     ],
     "note": "軸11番は関門通過馬、相手9番は同じ展開で来る上位馬"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-阪神-06": {
    "version": "original-v2",
@@ -6548,7 +6585,7 @@
     ],
     "note": "軸1番は関門通過馬、相手14番は同じ展開で来る上位馬"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-阪神-07": {
    "version": "original-v2",
@@ -6831,7 +6868,7 @@
     ],
     "note": "軸10番は関門通過馬、相手4番は同じ展開で来る上位馬"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-阪神-08": {
    "version": "original-v2",
@@ -6997,7 +7034,7 @@
     ],
     "note": "軸7番は関門通過馬、相手3番は同じ展開で来る上位馬"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-阪神-09": {
    "version": "original-v2",
@@ -7308,7 +7345,7 @@
     ],
     "note": "軸13番は関門通過馬、相手3番は同じ展開で来る上位馬"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-阪神-10": {
    "version": "original-v2",
@@ -7338,7 +7375,44 @@
     "todayRaces": 0,
     "goingNote": "馬場は重。阪神ダート1800は履歴で先行馬の残る率が特に高い",
     "frameNote": "内外の勝ち率比はほぼ互角で枠の偏りは小さい",
-    "note": "履歴傾向（当日同コース結果なし）では前が強く残り、内外は互角"
+    "note": "履歴傾向（当日同コース結果なし）では前が強く残り、内外は互角",
+    "reread": {
+     "status": "insufficient",
+     "checkedAt": "2026-12-26T11:19:04+09:00",
+     "measuredRaces": 2,
+     "finishedRaces": 2,
+     "measured": {
+      "judgeable": false,
+      "frontBack": "neutral",
+      "innerOuter": "neutral",
+      "frontRate": 0.333,
+      "backRate": 0.0,
+      "innerRate": 0.333,
+      "outerRate": 0.333
+     },
+     "aggregate": {
+      "races": 2,
+      "top3": 6,
+      "top3Front": 2,
+      "top3Mid": 1,
+      "top3Back": 0,
+      "top3Inner": 2,
+      "top3Outer": 2
+     },
+     "morningBias": {
+      "frontBack": "front",
+      "innerOuter": "neutral",
+      "source": "history"
+     },
+     "currentBias": {
+      "frontBack": "front",
+      "innerOuter": "neutral"
+     },
+     "reversed": false,
+     "morningReversed": false,
+     "signature": null,
+     "note": "同場・同馬場の当日確定 2 レース分を実測。"
+    }
    },
    "horses": [
     {
@@ -7557,7 +7631,7 @@
     ],
     "note": "軸3番は関門通過馬、相手9番は同じ展開で来る上位馬"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-阪神-11": {
    "version": "original-v2",
@@ -7590,26 +7664,26 @@
     "note": "履歴傾向（当日同コース結果なし）では前後互角、中枠寄りが有利",
     "reread": {
      "status": "behind",
-     "checkedAt": "2026-12-26T10:18:56+09:00",
-     "measuredRaces": 0,
-     "finishedRaces": 1,
+     "checkedAt": "2026-12-26T11:19:51+09:00",
+     "measuredRaces": 1,
+     "finishedRaces": 2,
      "measured": {
       "judgeable": false,
-      "frontBack": null,
-      "innerOuter": null,
-      "frontRate": null,
-      "backRate": null,
-      "innerRate": null,
-      "outerRate": null
+      "frontBack": "neutral",
+      "innerOuter": "inner",
+      "frontRate": 0.333,
+      "backRate": 0.0,
+      "innerRate": 0.667,
+      "outerRate": 0.333
      },
      "aggregate": {
-      "races": 0,
-      "top3": 0,
-      "top3Front": 0,
-      "top3Mid": 0,
+      "races": 1,
+      "top3": 3,
+      "top3Front": 1,
+      "top3Mid": 2,
       "top3Back": 0,
-      "top3Inner": 0,
-      "top3Outer": 0
+      "top3Inner": 2,
+      "top3Outer": 1
      },
      "morningBias": {
       "frontBack": "neutral",
@@ -7623,7 +7697,7 @@
      "reversed": false,
      "morningReversed": false,
      "signature": null,
-     "note": "同場・同馬場の当日確定 0 レース分を実測。発走済み 1 レースのうち1 レース分は結果がまだ反映されておらず実測が追いついていない。"
+     "note": "同場・同馬場の当日確定 1 レース分を実測。発走済み 2 レースのうち1 レース分は結果がまだ反映されておらず実測が追いついていない。"
     }
    },
    "horses": [
@@ -7929,7 +8003,7 @@
     ],
     "note": "軸9番は関門通過馬、相手5番は同じ展開で来る上位馬"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-阪神-12": {
    "version": "original-v2",
@@ -8260,7 +8334,7 @@
     ],
     "note": "軸2番は関門通過馬、相手14番は同じ展開で来る上位馬"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-佐賀-01": {
    "version": "original-v2",
@@ -8611,7 +8685,7 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-佐賀-02": {
    "version": "original-v2",
@@ -8839,7 +8913,7 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-佐賀-03": {
    "version": "original-v2",
@@ -9177,7 +9251,7 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-佐賀-04": {
    "version": "original-v2",
@@ -9394,7 +9468,7 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-佐賀-05": {
    "version": "original-v2",
@@ -9664,7 +9738,7 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-佐賀-06": {
    "version": "original-v2",
@@ -9981,7 +10055,7 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-佐賀-07": {
    "version": "original-v2",
@@ -10281,7 +10355,7 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-佐賀-08": {
    "version": "original-v2",
@@ -10636,7 +10710,7 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-佐賀-09": {
    "version": "original-v2",
@@ -10938,7 +11012,7 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-佐賀-10": {
    "version": "original-v2",
@@ -11179,7 +11253,7 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-佐賀-11": {
    "version": "original-v2",
@@ -11479,7 +11553,7 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-佐賀-12": {
    "version": "original-v2",
@@ -11870,7 +11944,7 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-水沢-01": {
    "version": "original-v2",
@@ -12150,7 +12224,7 @@
     "combos": [],
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-水沢-02": {
    "version": "original-v2",
@@ -12431,7 +12505,7 @@
     "combos": [],
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-水沢-03": {
    "version": "original-v2",
@@ -12735,7 +12809,7 @@
     "combos": [],
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-水沢-04": {
    "version": "original-v2",
@@ -13039,7 +13113,7 @@
     "combos": [],
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-水沢-05": {
    "version": "original-v2",
@@ -13341,7 +13415,7 @@
     "combos": [],
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-水沢-06": {
    "version": "original-v2",
@@ -13620,7 +13694,7 @@
     "combos": [],
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-水沢-07": {
    "version": "original-v2",
@@ -13926,7 +14000,7 @@
     "combos": [],
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-水沢-08": {
    "version": "original-v2",
@@ -14208,7 +14282,7 @@
     "combos": [],
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-水沢-09": {
    "version": "original-v2",
@@ -14512,7 +14586,7 @@
     "combos": [],
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-水沢-10": {
    "version": "original-v2",
@@ -14817,7 +14891,7 @@
     "combos": [],
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-水沢-11": {
    "version": "original-v2",
@@ -15122,7 +15196,7 @@
     "combos": [],
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-水沢-12": {
    "version": "original-v2",
@@ -15450,7 +15524,7 @@
     "combos": [],
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-高知-01": {
    "version": "original-v2",
@@ -15703,7 +15777,7 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-高知-02": {
    "version": "original-v2",
@@ -15908,7 +15982,7 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-高知-03": {
    "version": "original-v2",
@@ -15939,7 +16013,7 @@
     "note": "高知ダート2159レースでfrontRate0.874・frontWinRate0.538・closerRate0.044と前が圧倒的に残る。距離帯1707レースでもfrontRate0.872・closerRate0.040で同じ傾向。当日実測がないため履歴判定",
     "reread": {
      "status": "no-races-yet",
-     "checkedAt": "2026-12-26T10:19:41+09:00",
+     "checkedAt": "2026-12-26T11:20:37+09:00",
      "measuredRaces": 0,
      "finishedRaces": 0,
      "measured": {
@@ -16162,7 +16236,7 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-高知-04": {
    "version": "original-v2",
@@ -16194,7 +16268,7 @@
     "note": "高知ダート2159レースでfrontRate0.874・frontWinRate0.538・closerRate0.044と前が圧倒的に残る。距離帯1707レースでもfrontRate0.872・closerRate0.040で同じ傾向。当日実測がないため履歴判定",
     "reread": {
      "status": "no-races-yet",
-     "checkedAt": "2026-12-26T10:20:24+09:00",
+     "checkedAt": "2026-12-26T11:21:20+09:00",
      "measuredRaces": 0,
      "finishedRaces": 0,
      "measured": {
@@ -16415,7 +16489,7 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-高知-05": {
    "version": "original-v2",
@@ -16447,7 +16521,7 @@
     "note": "高知ダート2159レースでfrontRate0.874・frontWinRate0.538・closerRate0.044と前が圧倒的に残る。距離帯1707レースでもfrontRate0.872・closerRate0.040で同じ傾向。当日実測がないため履歴判定",
     "reread": {
      "status": "no-races-yet",
-     "checkedAt": "2026-12-26T10:21:07+09:00",
+     "checkedAt": "2026-12-26T11:22:04+09:00",
      "measuredRaces": 0,
      "finishedRaces": 0,
      "measured": {
@@ -16714,7 +16788,7 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-高知-06": {
    "version": "original-v2",
@@ -16948,7 +17022,7 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-高知-07": {
    "version": "original-v2",
@@ -17158,7 +17232,7 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-高知-08": {
    "version": "original-v2",
@@ -17395,7 +17469,7 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-高知-09": {
    "version": "original-v2",
@@ -17608,7 +17682,7 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-高知-10": {
    "version": "original-v2",
@@ -17791,7 +17865,7 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "nar-2026-12-26-高知-11": {
    "version": "original-v2",
@@ -17823,7 +17897,7 @@
     "note": "高知ダート2159レースでfrontRate0.874・frontWinRate0.538・closerRate0.044と前が圧倒的に残る。距離帯1707レースでもfrontRate0.872・closerRate0.040で同じ傾向。当日実測がないため履歴判定",
     "reread": {
      "status": "no-races-yet",
-     "checkedAt": "2026-12-26T10:21:50+09:00",
+     "checkedAt": "2026-12-26T11:22:48+09:00",
      "measuredRaces": 0,
      "finishedRaces": 0,
      "measured": {
@@ -18076,7 +18150,7 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T10:22:39+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   },
   "jra-2026-12-26-中山-10": {
    "version": "original-v2",
@@ -18336,7 +18410,7 @@
     ],
     "note": "軸は関門を通った10と5。どちらも好位で運べる同じ展開の組で、印の順では決めていない"
    },
-   "researchedAt": "2026-12-26T11:22:26+09:00"
+   "researchedAt": "2026-12-26T11:23:35+09:00"
   }
  }
 }
