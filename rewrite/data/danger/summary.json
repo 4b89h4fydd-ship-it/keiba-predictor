@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T13:11:20+09:00",
+ "updatedAt": "2026-12-26T13:33:46+09:00",
  "dates": [
   "2026-12-13",
   "2026-12-14",
@@ -72,42 +72,42 @@
      "win": 1
     },
     "others": {
-     "n": 25,
-     "top3": 20,
-     "top3Rate": 0.8,
+     "n": 27,
+     "top3": 21,
+     "top3Rate": 0.778,
      "win": 9
     },
     "all": {
-     "n": 34,
-     "top3": 23,
-     "top3Rate": 0.676,
+     "n": 36,
+     "top3": 24,
+     "top3Rate": 0.667,
      "win": 10
     }
    },
    "pop2": {
     "danger": {
-     "n": 9,
-     "top3": 5,
-     "top3Rate": 0.556,
+     "n": 10,
+     "top3": 6,
+     "top3Rate": 0.6,
      "win": 2
     },
     "others": {
-     "n": 31,
+     "n": 32,
      "top3": 13,
-     "top3Rate": 0.419,
+     "top3Rate": 0.406,
      "win": 3
     },
     "all": {
-     "n": 40,
-     "top3": 18,
-     "top3Rate": 0.45,
+     "n": 42,
+     "top3": 19,
+     "top3Rate": 0.452,
      "win": 5
     }
    },
    "bothDanger": {
-    "n": 18,
-    "top3": 8,
-    "top3Rate": 0.444,
+    "n": 19,
+    "top3": 9,
+    "top3Rate": 0.474,
     "win": 3
    }
   }
