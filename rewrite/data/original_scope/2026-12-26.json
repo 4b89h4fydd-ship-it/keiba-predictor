@@ -272,10 +272,35 @@
    "inScope": false
   },
   "nar-2026-12-26-水沢-03": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・この距離での時計が上位・前に行ける（先行力がある）。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        7
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 7,
+    "horseName": "エコロアレス",
+    "morningOdds": 1.0,
+    "reasons": [
+     "近走のスピードが上位",
+     "この距離での時計が上位",
+     "前に行ける（先行力がある）"
+    ]
+   }
   },
   "nar-2026-12-26-水沢-04": {
    "categories": [],
@@ -344,35 +369,10 @@
    "inScope": false
   },
   "nar-2026-12-26-高知-03": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：キャリアが合っている・近走の着順が安定している・距離が前走と近い。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        7
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 7,
-    "horseName": "メイプルリッジ",
-    "morningOdds": 2.0,
-    "reasons": [
-     "キャリアが合っている",
-     "近走の着順が安定している",
-     "距離が前走と近い"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-26-高知-04": {
    "categories": [
@@ -444,35 +444,10 @@
    "inScope": false
   },
   "nar-2026-12-26-高知-11": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・近走のスピードが上位・キャリアが合っている。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        10
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 10,
-    "horseName": "クレド",
-    "morningOdds": 4.3,
-    "reasons": [
-     "前に行ける（先行力がある）",
-     "近走のスピードが上位",
-     "キャリアが合っている"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-26-高知-12": {
    "categories": [
