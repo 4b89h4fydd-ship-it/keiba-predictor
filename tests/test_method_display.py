@@ -83,6 +83,23 @@ class MethodDisplayTest(unittest.TestCase):
         self.assertIn("'3連複 '", trio)
         self.assertIn("'3連複（ボックス） '", trio)
 
+    def test_list_chip_follows_method_entry(self):
+        # 案B (owner decision, 2026-12-26): a race the day's
+        # method file carries counts as complete on the list
+        # too — the chip judges by the same methodEntry the
+        # detail swap uses, so model-exempt races （新馬戦・障害）,
+        # which carry no 自前印， lose the データ不足 chip.
+        # Races without a method entry keep the fusion
+        # judgement below it, unchanged.
+        body = self._fn("appendDataLackChip", "minutesToOff")
+        self.assertIn("methodEntry(method, detail && detail.id)", body)
+        self.assertIn("fusionCheck(detail, claudeMarks).complete", body)
+        for caller in ("appendListDataLack", "fillAimChip"):
+            start = self.source.index("function " + caller)
+            chunk = self.source[start:start + 600]
+            self.assertIn("loadMethod()", chunk)
+            self.assertIn("pair[1]", chunk)
+
     def test_styles(self):
         self.assertIn(".method-win-badge", self.css)
         self.assertIn("background:#dc2626", self.css)
