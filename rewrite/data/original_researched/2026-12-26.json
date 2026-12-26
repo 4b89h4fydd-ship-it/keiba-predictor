@@ -2035,10 +2035,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 3
+    "frontBackSource": "today",
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 4
    },
    "horses": [
     {
@@ -2397,7 +2397,7 @@
     "note": "軸1・相手4とも関門通過馬で、同じ展開（front）で来る組み合わせ"
    },
    "researchedAt": "2026-12-26T12:25:17+09:00",
-   "biasRefreshedAt": "2026-12-26T12:40:07+09:00"
+   "biasRefreshedAt": "2026-12-26T13:11:22+09:00"
   },
   "jra-2026-12-26-中山-09": {
    "version": "original-v2",
@@ -5613,7 +5613,7 @@
     "frontBackSource": "today",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 2
+    "todayRaces": 3
    },
    "horses": [
     {
@@ -5895,7 +5895,7 @@
     "note": "軸13番は関門通過馬、相手3番は同じ展開で来る上位馬"
    },
    "researchedAt": "2026-12-26T12:25:17+09:00",
-   "biasRefreshedAt": "2026-12-26T12:40:07+09:00"
+   "biasRefreshedAt": "2026-12-26T13:11:22+09:00"
   },
   "jra-2026-12-26-阪神-10": {
    "version": "original-v2",
@@ -5922,7 +5922,7 @@
     "frontBackSource": "today",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 2
+    "todayRaces": 3
    },
    "horses": [
     {
@@ -6142,7 +6142,7 @@
     "note": "軸3番は関門通過馬、相手9番は同じ展開で来る上位馬"
    },
    "researchedAt": "2026-12-26T12:25:17+09:00",
-   "biasRefreshedAt": "2026-12-26T12:40:07+09:00"
+   "biasRefreshedAt": "2026-12-26T13:11:22+09:00"
   },
   "jra-2026-12-26-阪神-11": {
    "version": "original-v2",
@@ -11908,10 +11908,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -12164,7 +12164,7 @@
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
    "researchedAt": "2026-12-26T12:25:17+09:00",
-   "biasRefreshedAt": "2026-12-26T12:40:07+09:00"
+   "biasRefreshedAt": "2026-12-26T13:11:22+09:00"
   },
   "nar-2026-12-26-水沢-07": {
    "version": "original-v2",
@@ -12188,10 +12188,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -12468,7 +12468,7 @@
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
    "researchedAt": "2026-12-26T12:25:17+09:00",
-   "biasRefreshedAt": "2026-12-26T12:40:07+09:00"
+   "biasRefreshedAt": "2026-12-26T13:11:22+09:00"
   },
   "nar-2026-12-26-水沢-08": {
    "version": "original-v2",
@@ -12491,10 +12491,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -12748,7 +12748,7 @@
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
    "researchedAt": "2026-12-26T12:25:17+09:00",
-   "biasRefreshedAt": "2026-12-26T12:40:07+09:00"
+   "biasRefreshedAt": "2026-12-26T13:11:22+09:00"
   },
   "nar-2026-12-26-水沢-09": {
    "version": "original-v2",
@@ -12769,10 +12769,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -13050,7 +13050,7 @@
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
    "researchedAt": "2026-12-26T12:25:17+09:00",
-   "biasRefreshedAt": "2026-12-26T12:40:07+09:00"
+   "biasRefreshedAt": "2026-12-26T13:11:22+09:00"
   },
   "nar-2026-12-26-水沢-10": {
    "version": "original-v2",
@@ -13073,10 +13073,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -13353,7 +13353,7 @@
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
    "researchedAt": "2026-12-26T12:25:17+09:00",
-   "biasRefreshedAt": "2026-12-26T12:40:07+09:00"
+   "biasRefreshedAt": "2026-12-26T13:11:22+09:00"
   },
   "nar-2026-12-26-水沢-11": {
    "version": "original-v2",
@@ -13375,10 +13375,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -13656,7 +13656,7 @@
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
    "researchedAt": "2026-12-26T12:25:17+09:00",
-   "biasRefreshedAt": "2026-12-26T12:40:07+09:00"
+   "biasRefreshedAt": "2026-12-26T13:11:22+09:00"
   },
   "nar-2026-12-26-水沢-12": {
    "version": "original-v2",
@@ -13679,10 +13679,10 @@
    },
    "bias": {
     "frontBack": "front",
-    "frontBackSource": "today",
+    "frontBackSource": "history",
     "innerOuter": "outer",
     "innerOuterSource": "today",
-    "todayRaces": 4
+    "todayRaces": 5
    },
    "horses": [
     {
@@ -13982,7 +13982,7 @@
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
    "researchedAt": "2026-12-26T12:25:17+09:00",
-   "biasRefreshedAt": "2026-12-26T12:40:07+09:00"
+   "biasRefreshedAt": "2026-12-26T13:11:22+09:00"
   },
   "nar-2026-12-26-高知-01": {
    "version": "original-v2",
