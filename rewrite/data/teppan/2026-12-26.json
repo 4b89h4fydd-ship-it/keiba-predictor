@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "method": "teppan-benter-v1",
- "generatedAt": "2026-12-26T09:42:29+09:00",
+ "generatedAt": "2026-12-26T09:48:51+09:00",
  "trainedRaces": 23645,
  "marketCoef": 1.0498,
  "threshold": 0.2206,
@@ -24,7 +24,7 @@
    "horseNumber": 7,
    "name": "メイプルリッジ",
    "morningOdds": 2.0,
-   "score": 0.2497,
+   "score": 0.2607,
    "reasons": [
     "キャリアが合っている",
     "近走の着順が安定している",
@@ -40,7 +40,7 @@
    "horseNumber": 6,
    "name": "メイショウユズルハ",
    "morningOdds": 1.8,
-   "score": 0.4937,
+   "score": 0.4954,
    "reasons": [
     "この距離での時計が上位",
     "近走のスピードが上位",
@@ -56,10 +56,10 @@
    "horseNumber": 10,
    "name": "クレド",
    "morningOdds": 4.3,
-   "score": 0.2677,
+   "score": 0.266,
    "reasons": [
-    "近走のスピードが上位",
     "前に行ける（先行力がある）",
+    "近走のスピードが上位",
     "キャリアが合っている"
    ]
   }
