@@ -1288,6 +1288,50 @@
     if (pace.note) panel.appendChild(el('p', 'method-pace-note', String(pace.note)));
     return panel;
   }
+  /* Axis-group notation for bet lines (the owner's standing
+     format): the axis first, the partners dot-joined behind a
+     hyphen — ワイド 2-5.6.9.  Pairs that share one axis collapse
+     into a single group; anything else falls back to pair by
+     pair, hyphenated, joined with ・. */
+  function methodPairGroup(pairs) {
+    var ps = (pairs || []).map(function (pr) {
+      return [Number(pr[0]), Number(pr[1])];
+    }).filter(function (pr) { return pr[0] >= 1 && pr[1] >= 1; });
+    if (!ps.length) return '';
+    var axis = ps[0][0];
+    if (ps.every(function (pr) { return pr[0] === axis; })) {
+      var partners = [];
+      ps.forEach(function (pr) {
+        if (partners.indexOf(pr[1]) < 0) partners.push(pr[1]);
+      });
+      return String(axis) + '-' + partners.join('.');
+    }
+    return ps.map(function (pr) { return pr.join('-'); }).join('・');
+  }
+  /* 3連複 line from the stored combinations: a nagashi (every
+     combination carries the same axis) collapses to the axis
+     group 3連複 2-5.6.9; a single combination stays hyphenated
+     (3連複 2-5-6); a box (no common axis) lists its numbers
+     dot-joined under its structure name. */
+  function methodTrioLine(combos) {
+    var cs = (combos || []).map(function (c) {
+      return (c || []).map(Number).filter(function (n) { return n >= 1; });
+    }).filter(function (c) { return c.length === 3; });
+    if (!cs.length) return '';
+    if (cs.length === 1) return '3連複 ' + cs[0].join('-');
+    var common = cs[0].filter(function (n) {
+      return cs.every(function (c) { return c.indexOf(n) >= 0; });
+    });
+    var union = [];
+    cs.forEach(function (c) {
+      c.forEach(function (n) { if (union.indexOf(n) < 0) union.push(n); });
+    });
+    if (common.length === 1) {
+      var partners = union.filter(function (n) { return n !== common[0]; });
+      return '3連複 ' + common[0] + '-' + partners.join('.');
+    }
+    return '3連複（ボックス） ' + union.join('.');
+  }
   function methodBetsPanel(entry) {
     var panel = el('div', 'race-tab-panel');
     panel.style.display = 'none';
@@ -1296,9 +1340,8 @@
     var hitBox = el('div', 'method-bet-box');
     hitBox.appendChild(el('div', 'method-bet-title', '的中率重視'));
     var hitLines = [];
-    if (Array.isArray(hit.wide) && hit.wide.length) {
-      hitLines.push('ワイド ' + hit.wide.map(function (pr) { return pr.join('-'); }).join('・'));
-    }
+    var hitWide = methodPairGroup(hit.wide);
+    if (hitWide) hitLines.push('ワイド ' + hitWide);
     if (hit.place != null) hitLines.push('複勝 ' + String(hit.place));
     hitBox.appendChild(el('div', 'method-bet-line', hitLines.length ? hitLines.join('　') : '—'));
     panel.appendChild(hitBox);
@@ -1310,9 +1353,10 @@
       valBox.appendChild(el('div', 'method-bet-line', '届いた馬なし'));
     } else {
       var lines = ['単勝 ' + qual.join('・')];
-      if (Array.isArray(val.wide) && val.wide.length) {
-        lines.push('ワイド ' + val.wide.map(function (pr) { return pr.join('-'); }).join('・'));
-      }
+      var valWide = methodPairGroup(val.wide);
+      if (valWide) lines.push('ワイド ' + valWide);
+      var trioLine = methodTrioLine(val.trio);
+      if (trioLine) lines.push(trioLine);
       valBox.appendChild(el('div', 'method-bet-line', lines.join('　')));
     }
     panel.appendChild(valBox);
