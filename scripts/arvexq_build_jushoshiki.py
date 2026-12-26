@@ -677,31 +677,77 @@ def _original_marks(date: str) -> dict:
             for rid, blk in blocks.items() if isinstance(blk, dict)}
 
 
-def _method_legs(races: list[dict], orig_all: dict) -> list | None:
+def _researched_method(date: str) -> tuple[dict, dict]:
+    """({race id: {number: probability}}, {race id: {number: mark}})
+    from the researched diagnosis file the app publishes
+    (api-static/method/<date>.json, built from the one-by-one
+    diagnoses whose winProbabilities are fixed before odds are
+    looked at -- oddsUsed=False by construction; an entry that
+    ever carries oddsUsed other than False is refused).  This is
+    the owner's own reading, so the method rule prefers it over
+    the original model's probabilities (2026-12-26 owner:
+    「夜中きめたやんけ」「全部いれたか」)."""
+    path = (ROOT / "arvexq" / "ui" / "static" / "api-static"
+            / "method" / f"{date}.json")
+    try:
+        blocks = json.loads(path.read_text(encoding="utf-8")).get("races") or {}
+    except (OSError, ValueError):
+        return {}, {}
+    probs, marks = {}, {}
+    for rid, blk in blocks.items():
+        if not isinstance(blk, dict) or blk.get("oddsUsed") not in (None, False):
+            continue
+        own = {}
+        for h in blk.get("winProbabilities") or []:
+            if not isinstance(h, dict):
+                continue
+            pct = h.get("percent")
+            if isinstance(pct, (int, float)) and not isinstance(pct, bool) \
+                    and pct >= 0 and h.get("number"):
+                own[int(h["number"])] = float(pct) / 100.0
+        if sum(1 for v in own.values() if v > 0) >= 2 \
+                and 0.9 <= sum(own.values()) <= 1.1:
+            probs[rid] = own
+            marks[rid] = {int(m["number"]): str(m.get("mark") or "")
+                          for m in blk.get("marks") or []
+                          if isinstance(m, dict) and m.get("number")}
+    return probs, marks
+
+
+def _method_legs(races: list[dict], orig_all: dict,
+                 researched: dict | None = None) -> tuple[list | None, str | None]:
     """Inputs for the 2026-12-26 method rule (see
-    arvexq_jushoshiki_plan.build_method_*_plan): per leg, the
-    original's own win probabilities (the odds-blind estimates
-    from original_researched) and the candidates' win odds (the
-    pack odds with the live-odds overlay already applied, so the
-    market axis is read from the latest snapshot the lane has).
-    None when any leg lacks either input for a runner that
-    carries odds -- the method never runs on half inputs, and
-    the caller keeps the previous plans."""
-    legs = []
+    arvexq_jushoshiki_plan.build_method_*_plan): per leg, the own
+    win probabilities and the candidates' win odds (the pack odds
+    with the live-odds overlay already applied, so the market
+    axis is read from the latest snapshot the lane has).  The
+    researched diagnosis probabilities win when they cover every
+    leg; only when any leg lacks them does the original model's
+    odds-blind estimate stand in, and only when that also fails
+    does the caller keep the previous plans -- the method never
+    runs on half inputs or on a mix of the two sources.
+    Returns (legs, source) with source "researched" or
+    "original", or (None, None)."""
+    odds_by_race = []
     for race in races:
-        own = (orig_all or {}).get(race["raceId"])
-        if not own:
-            return None
         odds = {}
         for c in race.get("candidates") or []:
             if c.get("winOdds"):
                 odds[int(c["number"])] = float(c["winOdds"])
         if len(odds) < 2:
-            return None
-        if any(n not in own for n in odds):
-            return None
-        legs.append({"own": own, "odds": odds})
-    return legs
+            return None, None
+        odds_by_race.append(odds)
+    for source, table in (("researched", researched), ("original", orig_all)):
+        legs = []
+        for race, odds in zip(races, odds_by_race):
+            own = (table or {}).get(race["raceId"])
+            if not own or any(n not in own for n in odds):
+                legs = None
+                break
+            legs.append({"own": own, "odds": odds})
+        if legs is not None:
+            return legs, source
+    return None, None
 
 
 def _method_meta(method: dict, races: list[dict]) -> dict:
@@ -725,7 +771,8 @@ def _method_meta(method: dict, races: list[dict]) -> dict:
 
 
 def _render_method_win5(races: list[dict], method: dict, meta: dict,
-                        orig_marks: dict, marks_by_id: dict) -> dict:
+                        orig_marks: dict, marks_by_id: dict,
+                        source: str = "original") -> dict:
     """The method rule's WIN5 plan in the published shape.  Pick
     reasons state the two figures and the stage-1 role the pick
     was chosen on; a leg whose market favourite was cut says so
@@ -783,12 +830,14 @@ def _render_method_win5(races: list[dict], method: dict, meta: dict,
         "legs": out_legs,
     }
     plan.update(meta)
-    plan["basis"] = "method-original+market"
+    plan["basis"] = f"method-{source}+market"
+    plan["ownSource"] = source
     plan["method"] = _method_meta(method, races)
     return plan
 
 
-def _render_method_triple(races: list[dict], method: dict, meta: dict) -> dict:
+def _render_method_triple(races: list[dict], method: dict, meta: dict,
+                          source: str = "original") -> dict:
     """The method rule's triple-umantan plan in the published
     shape (pair probabilities on the user's own estimates)."""
     cut_by_leg = {c["legIndex"]: c for c in method["cutLegs"]}
@@ -839,7 +888,8 @@ def _render_method_triple(races: list[dict], method: dict, meta: dict) -> dict:
         "legs": out_legs,
     }
     plan.update(meta)
-    plan["basis"] = "method-original+market"
+    plan["basis"] = f"method-{source}+market"
+    plan["ownSource"] = source
     plan["method"] = _method_meta(method, races)
     return plan
 
@@ -950,16 +1000,20 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
         return "engine-fallback"
 
     # The formal plan is the 2026-12-26 method rule's plan when
-    # its inputs (the original's own probabilities for every
-    # runner, plus odds) cover all five legs; otherwise the
-    # previous blend plan stays the 本線版.
+    # its inputs cover all five legs -- the researched diagnosis
+    # probabilities first, the original model's only as fallback
+    # (see _method_legs); otherwise the previous blend plan
+    # stays the 本線版.
     method = None
-    method_legs = _method_legs(races, orig_all)
+    researched, researched_marks = _researched_method(date)
+    method_legs, source = _method_legs(races, orig_all, researched)
     if method_legs is not None:
         method = planmod.build_method_win5_plan(method_legs)
     if method is not None:
-        plans = {"honsen": _render_method_win5(races, method, meta,
-                                               orig_marks, marks_by_id)}
+        plans = {"honsen": _render_method_win5(
+            races, method, meta,
+            researched_marks if source == "researched" else orig_marks,
+            marks_by_id, source)}
     else:
         plans = {"honsen": render(raw["honsen"], drop_top=False)}
     if "highPayout" in raw:
@@ -1035,11 +1089,12 @@ def _triple_plans(races: list[dict], date: str) -> dict:
     # as the rule requires for the triple); otherwise the
     # previous blend plan stays the 本線版.
     method = None
-    method_legs = _method_legs(races, orig_all)
+    researched, _marks = _researched_method(date)
+    method_legs, source = _method_legs(races, orig_all, researched)
     if method_legs is not None:
         method = planmod.build_method_triple_plan(method_legs)
     if method is not None:
-        plans = {"honsen": _render_method_triple(races, method, meta)}
+        plans = {"honsen": _render_method_triple(races, method, meta, source)}
     else:
         plans = {"honsen": render(raw["honsen"], drop_top=False)}
     if "highPayout" in raw:
