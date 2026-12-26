@@ -6296,35 +6296,40 @@
      13,
      5
     ],
-    "favoredPositions": "前〜好位",
-    "note": "展開自体は朝の読みと同じ（ハナ候補8・11・13・5、前半3Fは5の34.1が最速級で突出した逃げ馬はおらず平均）。ただし当日実測が前残り（3着内9頭中5頭が先行圏、後方圏1頭）に逆転したため、前〜好位で運べる馬が有利で、後方から差す馬は不利と読み直した"
+    "favoredPositions": "好位〜中団",
+    "note": "展開自体は朝の読みと同じ（ハナ候補8・11・13・5、突出した逃げ馬はおらず平均）。当日実測4レースでは前残りの偏りが消えて中立（先行圏5/12・後方圏1/12）となり、内外も中立のため、位置取りによる有利不利は付けず能力と展開の噛み合い中心で読み直した"
    },
    "bias": {
-    "goingNote": "馬場は稍重。当日阪神芝の確定3レースは3着内9頭中5頭が先行圏で前が残り、後方圏は1頭だけ",
-    "frameNote": "当日実測では3着内9頭中、内寄り4頭・外寄り2頭で、朝の履歴にあった内有利は実測では確認できず中立",
-    "note": "当日実測（同場・同馬場の確定3レース）で前後=front／内外=neutral。朝の履歴判定（前後=neutral／内外=inner）から両方とも逆転したため読み直した",
+    "frontBack": "neutral",
+    "frontBackSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "today",
+    "todayRaces": 4,
+    "goingNote": "馬場は稍重。当日阪神芝の確定4レースは3着内12頭中、先行圏5頭・後方圏1頭で、前残りと言えるほどの偏りは無く中立。13時台に3レース時点の前残り（先行圏5/9）から4レース目で偏りが薄れた",
+    "frameNote": "当日実測では3着内12頭中、内寄り4頭・外寄り5頭で、朝の履歴にあった内有利は実測では確認できず中立",
+    "note": "当日実測（同場・同馬場の確定4レース）で前後=neutral／内外=neutral。3レース時点では前後=frontに逆転したが、4レース目までで前残りの偏りが消え中立に戻ったため再読み直しした。朝の履歴判定は前後=neutral／内外=innerで、内外は実測と食い違う",
     "reread": {
-     "status": "aligned",
-     "checkedAt": "2026-12-26T13:21:02+09:00",
-     "measuredRaces": 3,
-     "finishedRaces": 3,
+     "status": "reversed",
+     "checkedAt": "2026-12-26T13:50:54+09:00",
+     "measuredRaces": 4,
+     "finishedRaces": 4,
      "measured": {
       "judgeable": true,
-      "frontBack": "front",
+      "frontBack": "neutral",
       "innerOuter": "neutral",
-      "frontRate": 0.556,
-      "backRate": 0.111,
-      "innerRate": 0.444,
-      "outerRate": 0.222
+      "frontRate": 0.417,
+      "backRate": 0.083,
+      "innerRate": 0.333,
+      "outerRate": 0.417
      },
      "aggregate": {
-      "races": 3,
-      "top3": 9,
+      "races": 4,
+      "top3": 12,
       "top3Front": 5,
       "top3Mid": 3,
       "top3Back": 1,
       "top3Inner": 4,
-      "top3Outer": 2
+      "top3Outer": 5
      },
      "morningBias": {
       "frontBack": "neutral",
@@ -6335,16 +6340,11 @@
       "frontBack": "front",
       "innerOuter": "neutral"
      },
-     "reversed": false,
+     "reversed": true,
      "morningReversed": true,
-     "signature": "front/neutral@3",
-     "note": "同場・同馬場の当日確定 3 レース分を実測。朝の判定とは逆転していたため読み直し済みで、現在の読みは実測と一致している。"
-    },
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "neutral",
-    "innerOuterSource": "history",
-    "todayRaces": 4
+     "signature": "neutral/neutral@4",
+     "note": "同場・同馬場の当日確定 4 レース分を実測。朝の判定（前後=front／内外=neutral）と実測（前後=neutral／内外=neutral）が逆転。"
+    }
    },
    "horses": [
     {
@@ -6353,9 +6353,9 @@
      "abilityRank": 2,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 11.0,
-     "probability": 0.0997,
-     "mark": "△",
+     "score": 13.0,
+     "probability": 0.2218,
+     "mark": "○",
      "reasons": [
       {
        "step": "ability",
@@ -6363,7 +6363,11 @@
       },
       {
        "step": "bias",
-       "label": "当日実測は前残り（後方圏は3着内9頭中1頭）で、後方一辺倒だと届かないリスクが朝より大きくなった"
+       "label": "当日実測4レースで前残りが消え中立に戻ったため、後方から差す形への割引を外した"
+      },
+      {
+       "step": "pace",
+       "label": "差し脚は確かで、流れが平均でも届かせるだけの末脚がある"
       },
       {
        "step": "comment",
@@ -6397,8 +6401,8 @@
      "abilityRank": 12,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 4.0,
-     "probability": 0.0061,
+     "score": 5.0,
+     "probability": 0.009,
      "mark": "",
      "reasons": [
       {
@@ -6417,8 +6421,8 @@
      "abilityRank": 8,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 7.0,
-     "probability": 0.0201,
+     "score": 8.0,
+     "probability": 0.03,
      "mark": "",
      "reasons": [
       {
@@ -6447,7 +6451,11 @@
       },
       {
        "step": "bias",
-       "label": "当日実測は前残り（3着内9頭中5頭が先行圏）で、好位で運べるこの馬に最も合う"
+       "label": "当日実測は中立（先行圏5/12）で位置取りの後押しは無いが、好位で運べる形は崩れない"
+      },
+      {
+       "step": "pace",
+       "label": "近走は4角4〜5番手の好位で安定し、平均〜やや緩い流れに最も合う"
       },
       {
        "step": "comment",
@@ -6482,17 +6490,21 @@
      "abilityRank": 4,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 8.0,
-     "probability": 0.03,
-     "mark": "",
+     "score": 10.0,
+     "probability": 0.0668,
+     "mark": "☆",
      "reasons": [
       {
        "step": "ability",
        "label": "昨年のこのレースの勝ち馬で、海外の短距離G1でも好走した実績がある"
       },
       {
+       "step": "bias",
+       "label": "当日実測が中立に戻り、位置取りへの割引が外れた"
+      },
+      {
        "step": "pace",
-       "label": "近走は4角10番手前後と位置が取れておらず、当日実測の前残りでは置かれる形になる"
+       "label": "近走は4角10番手前後と位置が取れておらず、この舞台の勝ち方を再現できるかは疑問"
       },
       {
        "step": "comment",
@@ -6506,9 +6518,9 @@
      "abilityRank": 3,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 13.0,
-     "probability": 0.2218,
-     "mark": "○",
+     "score": 12.0,
+     "probability": 0.1487,
+     "mark": "▲",
      "reasons": [
       {
        "step": "ability",
@@ -6516,7 +6528,11 @@
       },
       {
        "step": "bias",
-       "label": "当日実測は前残りで、先行力がそのまま武器になる。突出した逃げ馬はおらず形は作れる"
+       "label": "当日実測は中立で先行の上積みは無く、能力と形の作りやすさで評価する"
+      },
+      {
+       "step": "pace",
+       "label": "先行力は本物で、突出した逃げ馬のいないここでは形は作れる"
       },
       {
        "step": "comment",
@@ -6530,9 +6546,9 @@
      "abilityRank": 5,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 12.0,
-     "probability": 0.1487,
-     "mark": "▲",
+     "score": 11.0,
+     "probability": 0.0997,
+     "mark": "△",
      "reasons": [
       {
        "step": "ability",
@@ -6540,7 +6556,11 @@
       },
       {
        "step": "bias",
-       "label": "中団で運べて、当日実測の前残りでも好位〜中団の有利な位置に入れる"
+       "label": "中団で運べて、当日実測の中立でも展開を選ばない"
+      },
+      {
+       "step": "pace",
+       "label": "中団で運べて平均〜やや緩い流れに合う"
       },
       {
        "step": "comment",
@@ -6575,9 +6595,9 @@
      "abilityRank": 9,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 9.0,
-     "probability": 0.0448,
-     "mark": "注",
+     "score": 6.0,
+     "probability": 0.0135,
+     "mark": "",
      "reasons": [
       {
        "step": "ability",
@@ -6585,7 +6605,11 @@
       },
       {
        "step": "bias",
-       "label": "当日実測は前残りで、先行できれば残れる形が朝より評価できる"
+       "label": "当日実測が中立で、先行できれば残れる形への上積みが無くなった"
+      },
+      {
+       "step": "pace",
+       "label": "先行できれば残れる形はあるが、行けないと脆い"
       },
       {
        "step": "comment",
@@ -6599,8 +6623,8 @@
      "abilityRank": 10,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 5.0,
-     "probability": 0.009,
+     "score": 4.0,
+     "probability": 0.0061,
      "mark": "",
      "reasons": [
       {
@@ -6619,9 +6643,9 @@
      "abilityRank": 6,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 10.0,
-     "probability": 0.0668,
-     "mark": "☆",
+     "score": 7.0,
+     "probability": 0.0201,
+     "mark": "",
      "reasons": [
       {
        "step": "ability",
@@ -6629,7 +6653,11 @@
       },
       {
        "step": "bias",
-       "label": "当日実測は前残りで、4角4番手で運べる先行形が朝より評価できる"
+       "label": "当日実測が中立に戻り、先行形への上積みが無くなった"
+      },
+      {
+       "step": "pace",
+       "label": "先行する形は作れても、近走は最後に止まっている"
       },
       {
        "step": "comment",
@@ -6643,9 +6671,9 @@
      "abilityRank": 7,
      "positionPoints": 0.0,
      "finePoints": 0.0,
-     "score": 6.0,
-     "probability": 0.0135,
-     "mark": "",
+     "score": 9.0,
+     "probability": 0.0448,
+     "mark": "注",
      "reasons": [
       {
        "step": "ability",
@@ -6653,7 +6681,11 @@
       },
       {
        "step": "bias",
-       "label": "当日実測は前残りで、後方からの差しは朝の読みより届きにくい"
+       "label": "当日実測が中立で、後方からの差しへの割引が外れた"
+      },
+      {
+       "step": "pace",
+       "label": "後方からでもアタマ差まで届かせる末脚があり、前が止まれば浮上する"
       },
       {
        "step": "comment",
@@ -6666,19 +6698,18 @@
     "type": "ワイド",
     "axis": [
      9,
-     13
+     5
     ],
     "partners": [],
     "combos": [
      [
       9,
-      13
+      5
      ]
     ],
-    "note": "軸9番・13番はいずれも関門通過馬で、同じ前〜好位の流れ（当日実測の前残り）で来る組み合わせ"
+    "note": "軸9番は関門通過馬、相手5番は同じ好位〜中団の流れで来る上位馬"
    },
-   "researchedAt": "2026-12-26T13:25:23+09:00",
-   "biasRefreshedAt": "2026-12-26T13:45:54+09:00"
+   "researchedAt": "2026-12-26T13:57:49+09:00"
   },
   "jra-2026-12-26-阪神-12": {
    "version": "original-v2",
