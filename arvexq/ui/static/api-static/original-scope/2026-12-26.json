@@ -294,7 +294,7 @@
     ],
     "horseNumber": 7,
     "horseName": "エコロアレス",
-    "morningOdds": 1.0,
+    "morningOdds": 1.4,
     "reasons": [
      "近走のスピードが上位",
      "この距離での時計が上位",
@@ -444,10 +444,35 @@
    "inScope": false
   },
   "nar-2026-12-26-高知-11": {
-   "categories": [],
+   "categories": [
+    "seisen"
+   ],
    "grade": null,
    "circuit": "nar",
-   "inScope": false
+   "inScope": true,
+   "seisen": {
+    "category": "鉄板",
+    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：前に行ける（先行力がある）・近走のスピードが上位・キャリアが合っている。",
+    "plan": [
+     {
+      "kind": "単勝",
+      "label": "鉄板",
+      "combos": [
+       [
+        10
+       ]
+      ]
+     }
+    ],
+    "horseNumber": 10,
+    "horseName": "クレド",
+    "morningOdds": 4.3,
+    "reasons": [
+     "前に行ける（先行力がある）",
+     "近走のスピードが上位",
+     "キャリアが合っている"
+    ]
+   }
   },
   "nar-2026-12-26-高知-12": {
    "categories": [
