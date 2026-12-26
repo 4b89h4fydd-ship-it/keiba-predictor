@@ -7,9 +7,10 @@ rules decided the same night:
   originalModel marks), Muse印 (the reads Muse itself
   dealt, stored verbatim in api-static/claude-marks),
   融合印 (rank orders added, a horse missing on one side
-  counts 7th), 被り印, 絞るならこれ and 買い目一覧 on the
-  fused ◎ (the 3連系 widen only their 3rd column, to the
-  pool of both sides' marked horses, at most 8);
+  counts 7th), 被り印, 絞るならこれ and 買い目一覧 (on the
+  researched ◎ since 2026-12-26 — see the axis bullet
+  below; the 3連系 widen only their 3rd column, to the
+  pool of the axis side's marked horses);
 - a race missing any material shows データ不足 with the
   reasons and falls back to the app's own marks and the
   bets built from them — except 高知ファイナル on the
@@ -26,9 +27,20 @@ rules decided the same night:
   current shape and is untouched by that removal;
 - 中央 (JRA) race details are the exception (owner
   decision 2026-12-23 noon): 自前印 / Muse印 /
-  被り印（選出）/ 買い目一覧 on the app's own ◎ axis —
-  no 融合印, no 絞るならこれ.  地方 details keep the six
-  sections above;
+  被り印（選出）/ 買い目一覧 — no 融合印, no 絞るならこれ.
+  地方 details keep the six sections above;
+- the bets axis everywhere on the detail and on the bets
+  page is the researched (Muse) marks when the race
+  carries them (owner decision 2026-12-26, replacing the
+  2026-12-23 app-◎ axis for 中央 and the fused-◎ axis
+  for 地方）: the JRA 買い目一覧 sits on the Muse ◎,
+  the 地方 絞るならこれ / 買い目一覧 on the Muse ◎ with
+  the Muse candidates as the pool, the データ不足
+  fallback prefers the Muse marks, and the bets page's
+  複勝 / ワイド read the Muse ◎ / ◎-○ / ◎-▲.
+  自前印 and 融合印 stay on screen as side-by-side
+  sections only; a race with no Muse marks keeps the
+  previous axis untouched;
 - for 地方 the fused order adds a third member (owner
   adoption 2026-12-25): the production model's top-3
   rate (本番3着内率, originalModel top3Probability)
@@ -111,17 +123,20 @@ class FusionDisplayTest(unittest.TestCase):
 
     def test_jra_detail_form_has_no_fusion_and_no_narrow(self):
         # owner decision 2026-12-23 noon: a 中央 detail shows
-        # both mark sets, the overlap as the selection, and
-        # the bets on the app's own axis — nothing fused.
+        # both mark sets and the overlap as the selection —
+        # nothing fused.  The bets axis is the researched
+        # (Muse) marks when the race carries them (owner
+        # decision 2026-12-26, replacing the app-◎ axis).
         body = self._fn("appendJraSections", "fusionLegView")
         for title in ("自前印（アプリ）", "Muse印", "被り印（選出）",
-                      "買い目一覧", "自前◎"):
+                      "買い目一覧", "Muse◎", "自前◎"):
             self.assertIn(title, body)
         self.assertNotIn("融合印", body)
         self.assertNotIn("絞るならこれ", body)
-        # bets are built from the app's own marks, exactly
-        # like the app-only fallback
-        self.assertIn("fusionBets(detail, check.own,", body)
+        # the axis prefers the researched marks, the app's
+        # own marks only when there are none
+        self.assertIn("check.claude.length ? check.claude : check.own", body)
+        self.assertIn("fusionBets(detail, axisMarks,", body)
 
     def test_fusion_box_branches_to_the_jra_form(self):
         body = self._fn("fusionBox", "dataLackChip")
@@ -131,12 +146,41 @@ class FusionDisplayTest(unittest.TestCase):
         self.assertIn("c === '中央'", helper)
         self.assertIn("c === 'JRA'", helper)
 
-    def test_fusion_box_fallback_is_app_only_and_never_strict(self):
+    def test_fusion_box_fallback_prefers_researched_and_never_strict(self):
         body = self._fn("fusionBox", "dataLackChip")
         self.assertIn("データ不足", body)
         self.assertIn("check.missing.join('、')", body)
-        self.assertIn("if (!strict && check.own.length)", body)
+        self.assertIn("if (!strict && (check.claude.length || check.own.length))", body)
+        # the fallback's bets sit on the researched marks
+        # when the race carries them (owner decision
+        # 2026-12-26), on the app's marks only otherwise
+        self.assertIn("check.claude.length ? check.claude : check.own", body)
+        self.assertIn("Muse印のみ", body)
         self.assertIn("アプリ印のみ", body)
+
+    def test_nar_bets_axis_is_the_researched_marks(self):
+        # owner decision 2026-12-26: the 地方 sections stay
+        # (自前印 / Muse印 / 融合印 / 被り印）, but 絞るなら
+        # これ and 買い目一覧 are built on the researched
+        # marks and their pool, not on the fused order.
+        body = self._fn("fusionBox", "dataLackChip")
+        self.assertIn("check.claude.length ? check.claude : check.fused", body)
+        self.assertIn("fusionBets(detail, axisMarks, axisPool)", body)
+        self.assertIn("Muse◎", body)
+        self.assertIn("融合◎", body)
+
+    def test_bets_page_axis_is_the_researched_marks(self):
+        # owner decision 2026-12-26: the bets page's 複勝
+        # and ワイド sit on the researched marks when the
+        # race carries them; renderRaceBets attaches them.
+        bets = self._fn("renderRaceBets", "wideBetLine")
+        self.assertIn("detail.claudeAxisMarks = claudeMarksList(cm, id)", bets)
+        place = self._fn("honmeiPlace", "seisenHasPlace")
+        self.assertIn("detail.claudeAxisMarks", place)
+        wide = self._fn("wideBetLine", "raceBetsBox")
+        self.assertIn("detail.claudeAxisMarks", wide)
+        self.assertIn("byMark['◎'] + '-' + byMark['○']", wide)
+        self.assertIn("byMark['◎'] + '-' + byMark['▲']", wide)
 
     def test_detail_page_appends_the_fusion_box(self):
         body = self._fn("renderRace", "diagnosisBlock")
