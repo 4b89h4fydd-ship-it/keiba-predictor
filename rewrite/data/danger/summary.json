@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:09:38+09:00",
+ "updatedAt": "2026-12-26T16:26:12+09:00",
  "dates": [
   "2026-12-13",
   "2026-12-14",
@@ -18,22 +18,22 @@
   "nar": {
    "pop1": {
     "danger": {
-     "n": 41,
-     "top3": 20,
-     "top3Rate": 0.488,
-     "win": 9
+     "n": 40,
+     "top3": 19,
+     "top3Rate": 0.475,
+     "win": 8
     },
     "others": {
-     "n": 370,
-     "top3": 292,
-     "top3Rate": 0.789,
-     "win": 156
+     "n": 373,
+     "top3": 295,
+     "top3Rate": 0.791,
+     "win": 158
     },
     "all": {
-     "n": 411,
-     "top3": 312,
-     "top3Rate": 0.759,
-     "win": 165
+     "n": 413,
+     "top3": 314,
+     "top3Rate": 0.76,
+     "win": 166
     }
    },
    "pop2": {
@@ -57,30 +57,30 @@
     }
    },
    "bothDanger": {
-    "n": 121,
-    "top3": 57,
-    "top3Rate": 0.471,
-    "win": 20
+    "n": 120,
+    "top3": 56,
+    "top3Rate": 0.467,
+    "win": 19
    }
   },
   "jra": {
    "pop1": {
     "danger": {
-     "n": 10,
+     "n": 11,
      "top3": 4,
-     "top3Rate": 0.4,
+     "top3Rate": 0.364,
      "win": 1
     },
     "others": {
      "n": 33,
-     "top3": 24,
-     "top3Rate": 0.727,
+     "top3": 25,
+     "top3Rate": 0.758,
      "win": 11
     },
     "all": {
-     "n": 43,
-     "top3": 28,
-     "top3Rate": 0.651,
+     "n": 44,
+     "top3": 29,
+     "top3Rate": 0.659,
      "win": 12
     }
    },
@@ -92,22 +92,22 @@
      "win": 2
     },
     "others": {
-     "n": 33,
-     "top3": 14,
-     "top3Rate": 0.424,
+     "n": 34,
+     "top3": 15,
+     "top3Rate": 0.441,
      "win": 4
     },
     "all": {
-     "n": 45,
-     "top3": 21,
-     "top3Rate": 0.467,
+     "n": 46,
+     "top3": 22,
+     "top3Rate": 0.478,
      "win": 6
     }
    },
    "bothDanger": {
-    "n": 22,
+    "n": 23,
     "top3": 11,
-    "top3Rate": 0.5,
+    "top3Rate": 0.478,
     "win": 3
    }
   }
