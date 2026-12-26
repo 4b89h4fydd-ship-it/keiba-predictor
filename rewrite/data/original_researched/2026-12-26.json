@@ -11542,8 +11542,8 @@
     "note": "venueTendencyはsurface frontRate0.903・frontWinRate0.633・closerRate0.03、1400m距離帯もfrontRate0.931と前残りが極めて強くfrontと判定した。todaySameCourseは0レースのためhistoryで判定",
     "frontBack": "front",
     "frontBackSource": "history",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
     "todayRaces": 11
    },
    "horses": [
@@ -11907,7 +11907,7 @@
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
    "researchedAt": "2026-12-26T19:19:28+09:00",
-   "biasRefreshedAt": "2026-12-26T20:19:30+09:00"
+   "biasRefreshedAt": "2026-12-26T20:24:17+09:00"
   },
   "nar-2026-12-26-水沢-01": {
    "version": "original-v2",
