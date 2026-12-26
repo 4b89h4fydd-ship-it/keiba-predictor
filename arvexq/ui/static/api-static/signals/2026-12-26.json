@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updatedAt": "2026-12-26T19:27:38+09:00",
+ "updatedAt": "2026-12-26T19:32:24+09:00",
  "races": {
   "nar-2026-12-26-佐賀-05": [
    {
@@ -76,13 +76,13 @@
    {
     "number": 1,
     "name": "ビレッジシングル",
-    "winOdds": 49.5,
+    "winOdds": 45,
     "role": "win"
    },
    {
     "number": 2,
     "name": "テイエムランウェイ",
-    "winOdds": 8,
+    "winOdds": 9.5,
     "role": "winPlace"
    }
   ],
@@ -322,7 +322,7 @@
    {
     "number": 6,
     "name": "サンブル",
-    "winOdds": 13.1,
+    "winOdds": 13.3,
     "role": "winPlace"
    }
   ],
@@ -330,13 +330,13 @@
    {
     "number": 3,
     "name": "ハバナローズ",
-    "winOdds": 12.3,
+    "winOdds": 12.4,
     "role": "winPlace"
    },
    {
     "number": 12,
     "name": "タイガーワゴン",
-    "winOdds": 4.1,
+    "winOdds": 4.2,
     "role": "winPlace"
    }
   ],
@@ -352,13 +352,13 @@
    {
     "number": 4,
     "name": "テイエムダイタカ",
-    "winOdds": 1.1,
+    "winOdds": 1.2,
     "role": "winPlace"
    },
    {
     "number": 5,
     "name": "エスシーアルベル",
-    "winOdds": 16,
+    "winOdds": 8.1,
     "role": "winPlace"
    }
   ],
@@ -366,13 +366,13 @@
    {
     "number": 4,
     "name": "エイヨーニニギ",
-    "winOdds": 14.6,
+    "winOdds": 14.8,
     "role": "winPlace"
    },
    {
     "number": 10,
     "name": "スタークルージング",
-    "winOdds": 2.7,
+    "winOdds": 2.8,
     "role": "winPlace"
    }
   ]
