@@ -8,9 +8,7 @@
    "place_odds_min": 2.8,
    "place_odds_max": 3.8,
    "popularity": 5,
-   "scratched": false,
-   "horse_status": "",
-   "oddsSource": "JRA公式"
+   "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 2,
@@ -18,9 +16,7 @@
    "place_odds_min": 23.4,
    "place_odds_max": 30.4,
    "popularity": 7,
-   "scratched": false,
-   "horse_status": "",
-   "oddsSource": "JRA公式"
+   "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 3,
@@ -28,9 +24,7 @@
    "place_odds_min": 4,
    "place_odds_max": 5.4,
    "popularity": 6,
-   "scratched": false,
-   "horse_status": "",
-   "oddsSource": "JRA公式"
+   "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 4,
@@ -38,9 +32,7 @@
    "place_odds_min": 1.7,
    "place_odds_max": 2.2,
    "popularity": 2,
-   "scratched": false,
-   "horse_status": "",
-   "oddsSource": "JRA公式"
+   "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 5,
@@ -48,9 +40,7 @@
    "place_odds_min": 1.9,
    "place_odds_max": 2.5,
    "popularity": 3,
-   "scratched": false,
-   "horse_status": "",
-   "oddsSource": "JRA公式"
+   "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 6,
@@ -58,9 +48,7 @@
    "place_odds_min": 1.4,
    "place_odds_max": 1.7,
    "popularity": 1,
-   "scratched": false,
-   "horse_status": "",
-   "oddsSource": "JRA公式"
+   "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 7,
@@ -68,14 +56,12 @@
    "place_odds_min": 3,
    "place_odds_max": 4.1,
    "popularity": 4,
-   "scratched": false,
-   "horse_status": "",
-   "oddsSource": "JRA公式"
+   "oddsSource": "netkeiba実オッズ"
   }
  ],
- "oddsSource": "JRA公式",
- "oddsUpdatedAt": "2026-12-26T05:09:11.510039Z",
- "sourcePublishedAt": "",
- "popularitySource": "JRA公式単勝オッズ順位",
- "sourceUrl": "https://www.jra.go.jp/JRADB/accessO.html"
+ "oddsSource": "netkeiba実オッズ",
+ "oddsUpdatedAt": "2026-12-26T11:20:56.807Z",
+ "sourcePublishedAt": "2026-12-26T13:41:32+09:00",
+ "popularitySource": "供給元の人気",
+ "sourceUrl": "https://race.netkeiba.com/api/api_get_jra_odds.html?pid=api_get_jra_odds&race_id=202609050708&type=1&sort=odds&compress=0&output=json&action=init"
 }
