@@ -60,6 +60,14 @@ Category determination (all from data the packs already carry):
                  are no longer wired.  The 鉄板 file, when the
                  morning lane produces one, still replaces the NAR
                  candidates (owner 2026-12-09/10).
+    pinning    — since 2026-12-26 (owner order, the 水沢3R miss):
+                 a race that entered the 厳選 on any earlier
+                 generation of the same date never drops out again
+                 and its entry is never rewritten; regeneration
+                 may only add new picks (see _pin_previous_seisen).
+                 Callers pass the previous generation's scope as
+                 `previous` (the CLI loads it from the out file
+                 before overwriting it).
 
 WIN5 and the triple themselves are NOT seisen-judged: their bet
 construction stays exactly as the jushoshiki lane builds it.
@@ -604,7 +612,8 @@ def load_teppan(date: str, base: Path | None = None) -> list[dict] | None:
 
 def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
                  config_path: Path | None,
-                 model_dir: Path | None = None) -> dict:
+                 model_dir: Path | None = None,
+                 previous: dict | None = None) -> dict:
     # config_path is accepted for caller compatibility; since the
     # carryover gate was withdrawn (2026-12-07) nothing in the
     # config changes the classification any more.  researched_dir
@@ -681,8 +690,42 @@ def classify_day(date: str, packs_dir: Path, researched_dir: Path | None,
                     "morningOdds": v.get("morningOdds"), "reasons": v.get("reasons") or []}
                    if v.get("horseNumber") else {})}
             races[v["raceId"]]["inScope"] = True
+    _pin_previous_seisen(races, previous, date)
     return {"date": date, "version": SCOPE_VERSION,
             "races": races}
+
+
+def _pin_previous_seisen(races: dict, previous: dict | None, date: str) -> None:
+    """Pin the day's earlier 厳選 entries (2026-12-26, owner order).
+
+    Once a race has entered the 厳選 on any earlier generation of
+    the same date, later regenerations never drop it and never
+    rewrite its entry: the morning judgment is authoritative and
+    regeneration may only ADD new picks.  The 鉄板 file and the
+    model are rebuilt during the day, so an unpinned judgment can
+    oscillate — 2026-12-26 水沢3R flipped 対象外→厳選→対象外→厳選
+    in the morning and settled one minute before the off, too
+    late for its single to be generated.  `previous` is the scope
+    dict the previous generation of the same date produced (the
+    caller loads it from the scope file before overwriting it);
+    a previous scope for another date is ignored."""
+    if not isinstance(previous, dict) or previous.get("date") != date:
+        return
+    prev_races = previous.get("races")
+    if not isinstance(prev_races, dict):
+        return
+    for rid, prev in prev_races.items():
+        if not isinstance(prev, dict) \
+                or "seisen" not in (prev.get("categories") or []):
+            continue
+        payload = prev.get("seisen")
+        entry = races.get(rid)
+        if entry is None or not isinstance(payload, dict):
+            continue
+        if "seisen" not in entry["categories"]:
+            entry["categories"].append("seisen")
+        entry["seisen"] = payload
+        entry["inScope"] = True
 
 
 def main() -> int:
@@ -694,11 +737,15 @@ def main() -> int:
     ap.add_argument("--config", default="rewrite/data/original_scope/config.json")
     ap.add_argument("--out", default="")
     args = ap.parse_args()
-    scope = classify_day(args.date, Path(args.packs),
-                         Path(args.researched), Path(args.config),
-                         Path(args.model))
     out = Path(args.out) if args.out else Path(
         "rewrite/data/original_scope") / f"{args.date}.json"
+    # The previous generation's scope for the same date, loaded
+    # before it is overwritten: its 厳選 entries are pinned (see
+    # _pin_previous_seisen).
+    previous = _load_json(out)
+    scope = classify_day(args.date, Path(args.packs),
+                         Path(args.researched), Path(args.config),
+                         Path(args.model), previous)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(scope, ensure_ascii=False, indent=1),
                    encoding="utf-8")
