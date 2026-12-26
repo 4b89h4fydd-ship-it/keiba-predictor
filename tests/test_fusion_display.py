@@ -141,7 +141,7 @@ class FusionDisplayTest(unittest.TestCase):
 
     def test_venue_rows_carry_the_data_lack_marker(self):
         body = self._fn("fillAimChip", "renderRaceList")
-        self.assertIn("appendDataLackChip(rowSub, detail, cm)", body)
+        self.assertIn("appendDataLackChip(rowSub, detail, pair[0], pair[1])", body)
         self.assertIn("データ不足", self._fn("dataLackChip", "appendDataLackChip"))
 
     def test_seisen_excludes_incomplete_races(self):
