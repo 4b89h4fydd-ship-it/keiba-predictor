@@ -1,0 +1,1219 @@
+{
+ "version": "arvexq-jushoshiki-v1",
+ "kind": "win5",
+ "date": "2026-12-26",
+ "races": [
+  {
+   "raceId": "jra-2026-12-26-中山-09",
+   "track": "中山",
+   "raceNumber": 9,
+   "title": "ベストウィッ",
+   "startTime": "14:20",
+   "candidates": [
+    {
+     "number": 8,
+     "name": "ガラベイヤ",
+     "winProbability": 0.1981,
+     "winOdds": 3.7,
+     "marketProbability": 0.215087
+    },
+    {
+     "number": 9,
+     "name": "マキシマムドライブ",
+     "winProbability": 0.1761,
+     "winOdds": 5.9,
+     "marketProbability": 0.134885
+    },
+    {
+     "number": 2,
+     "name": "フェルミアーク",
+     "winProbability": 0.1056,
+     "winOdds": 7.4,
+     "marketProbability": 0.107544
+    },
+    {
+     "number": 12,
+     "name": "アイルドリアン",
+     "winProbability": 0.1016,
+     "winOdds": 8.4,
+     "marketProbability": 0.094741
+    },
+    {
+     "number": 1,
+     "name": "ララバニュルス",
+     "winProbability": 0.0955,
+     "winOdds": 6.9,
+     "marketProbability": 0.115337
+    },
+    {
+     "number": 4,
+     "name": "ドリーミングアップ",
+     "winProbability": 0.08,
+     "winOdds": 9.0,
+     "marketProbability": 0.088425
+    },
+    {
+     "number": 5,
+     "name": "スミッコディスコ",
+     "winProbability": 0.0596,
+     "winOdds": 16.2,
+     "marketProbability": 0.049125
+    },
+    {
+     "number": 14,
+     "name": "ゴールドスター",
+     "winProbability": 0.0379,
+     "winOdds": 17.5,
+     "marketProbability": 0.045476
+    },
+    {
+     "number": 10,
+     "name": "サクセスカラー",
+     "winProbability": 0.0275,
+     "winOdds": 29.7,
+     "marketProbability": 0.026795
+    },
+    {
+     "number": 16,
+     "name": "ルージュブリッツ",
+     "winProbability": 0.0249,
+     "winOdds": 35.1,
+     "marketProbability": 0.022673
+    },
+    {
+     "number": 13,
+     "name": "ヴェナートル",
+     "winProbability": 0.0216,
+     "winOdds": 52.9,
+     "marketProbability": 0.015044
+    },
+    {
+     "number": 11,
+     "name": "マサノユニコーン",
+     "winProbability": 0.0175,
+     "winOdds": 31.8,
+     "marketProbability": 0.025026
+    },
+    {
+     "number": 6,
+     "name": "カラヴァジェスティ",
+     "winProbability": 0.0172,
+     "winOdds": 43.3,
+     "marketProbability": 0.018379
+    },
+    {
+     "number": 3,
+     "name": "ヒラボクカレラ",
+     "winProbability": 0.014,
+     "winOdds": 41.9,
+     "marketProbability": 0.018993
+    },
+    {
+     "number": 7,
+     "name": "バシレウスシチー",
+     "winProbability": 0.014,
+     "winOdds": 54.0,
+     "marketProbability": 0.014737
+    },
+    {
+     "number": 15,
+     "name": "イスラコラソン",
+     "winProbability": 0.009,
+     "winOdds": 102.9,
+     "marketProbability": 0.007734
+    }
+   ],
+   "oddsUpdatedAt": "10:40:17",
+   "oddsSource": "公式オッズ（直近）",
+   "honsen": {
+    "number": 8,
+    "name": "ガラベイヤ",
+    "mark": "◎",
+    "winProbability": 0.1981,
+    "marketProbability": 0.215087
+   },
+   "selected": [
+    {
+     "number": 8,
+     "name": "ガラベイヤ",
+     "mark": "◎",
+     "winProb": 0.1981,
+     "reason": "8番ガラベイヤ。単勝3.7倍・市場確率21.5%で、このレースの市場1番手。"
+    },
+    {
+     "number": 9,
+     "name": "マキシマムドライブ",
+     "mark": "○",
+     "winProb": 0.1761,
+     "reason": "9番マキシマムドライブ。単勝5.9倍・市場確率13.5%で、このレースの市場2番手。"
+    },
+    {
+     "number": 1,
+     "name": "ララバニュルス",
+     "mark": "☆",
+     "winProb": 0.0955,
+     "reason": "1番ララバニュルス。単勝6.9倍・市場確率11.5%で、このレースの市場3番手。"
+    }
+   ]
+  },
+  {
+   "raceId": "jra-2026-12-26-阪神-10",
+   "track": "阪神",
+   "raceNumber": 10,
+   "title": "摩耶S",
+   "startTime": "14:45",
+   "candidates": [
+    {
+     "number": 6,
+     "name": "タガノアバンドーネ",
+     "winProbability": 0.204,
+     "winOdds": 4.9,
+     "marketProbability": 0.161941
+    },
+    {
+     "number": 11,
+     "name": "レッドイステル",
+     "winProbability": 0.1473,
+     "winOdds": 6.3,
+     "marketProbability": 0.125954
+    },
+    {
+     "number": 8,
+     "name": "サンライズケヴィン",
+     "winProbability": 0.1349,
+     "winOdds": 5.5,
+     "marketProbability": 0.144275
+    },
+    {
+     "number": 5,
+     "name": "ルクスフレンジー",
+     "winProbability": 0.1283,
+     "winOdds": 6.0,
+     "marketProbability": 0.132252
+    },
+    {
+     "number": 9,
+     "name": "ジャイアンバローズ",
+     "winProbability": 0.1224,
+     "winOdds": 4.9,
+     "marketProbability": 0.161941
+    },
+    {
+     "number": 4,
+     "name": "タガノアニマシオン",
+     "winProbability": 0.0838,
+     "winOdds": 10.2,
+     "marketProbability": 0.077795
+    },
+    {
+     "number": 2,
+     "name": "インザモーメント",
+     "winProbability": 0.0494,
+     "winOdds": 14.7,
+     "marketProbability": 0.05398
+    },
+    {
+     "number": 7,
+     "name": "オリーブグリーン",
+     "winProbability": 0.045,
+     "winOdds": 15.5,
+     "marketProbability": 0.051194
+    },
+    {
+     "number": 12,
+     "name": "メイショウシナノ",
+     "winProbability": 0.03,
+     "winOdds": 22.5,
+     "marketProbability": 0.035267
+    },
+    {
+     "number": 3,
+     "name": "メイショウコガシラ",
+     "winProbability": 0.0283,
+     "winOdds": 28.1,
+     "marketProbability": 0.028239
+    },
+    {
+     "number": 10,
+     "name": "ルーラーリッチ",
+     "winProbability": 0.0183,
+     "winOdds": 45.6,
+     "marketProbability": 0.017402
+    },
+    {
+     "number": 1,
+     "name": "マーシヴィガラス",
+     "winProbability": 0.0083,
+     "winOdds": 81.3,
+     "marketProbability": 0.00976
+    }
+   ],
+   "oddsUpdatedAt": "10:40:17",
+   "oddsSource": "公式オッズ（直近）",
+   "honsen": {
+    "number": 6,
+    "name": "タガノアバンドーネ",
+    "mark": "◎",
+    "winProbability": 0.204,
+    "marketProbability": 0.161941
+   },
+   "selected": [
+    {
+     "number": 6,
+     "name": "タガノアバンドーネ",
+     "mark": "◎",
+     "winProb": 0.204,
+     "reason": "6番タガノアバンドーネ。単勝4.9倍・市場確率16.2%で、このレースの市場1番手。"
+    },
+    {
+     "number": 9,
+     "name": "ジャイアンバローズ",
+     "mark": "☆",
+     "winProb": 0.1224,
+     "reason": "9番ジャイアンバローズ。単勝4.9倍・市場確率16.2%で、このレースの市場2番手。"
+    },
+    {
+     "number": 8,
+     "name": "サンライズケヴィン",
+     "mark": "▲",
+     "winProb": 0.1349,
+     "reason": "8番サンライズケヴィン。単勝5.5倍・市場確率14.4%で、このレースの市場3番手。"
+    }
+   ]
+  },
+  {
+   "raceId": "jra-2026-12-26-中山-10",
+   "track": "中山",
+   "raceNumber": 10,
+   "title": "中山大障害",
+   "startTime": "15:01",
+   "candidates": [
+    {
+     "number": 2,
+     "name": "エコロデュエル",
+     "winProbability": 0.591218,
+     "winOdds": 1.3,
+     "marketProbability": 0.591218
+    },
+    {
+     "number": 3,
+     "name": "ディナースタ",
+     "winProbability": 0.120091,
+     "winOdds": 6.4,
+     "marketProbability": 0.120091
+    },
+    {
+     "number": 8,
+     "name": "スマイルスルー",
+     "winProbability": 0.096073,
+     "winOdds": 8.0,
+     "marketProbability": 0.096073
+    },
+    {
+     "number": 4,
+     "name": "コレクテイニア",
+     "winProbability": 0.063519,
+     "winOdds": 12.1,
+     "marketProbability": 0.063519
+    },
+    {
+     "number": 10,
+     "name": "シホノスペランツァ",
+     "winProbability": 0.046581,
+     "winOdds": 16.5,
+     "marketProbability": 0.046581
+    },
+    {
+     "number": 5,
+     "name": "フォージドブリック",
+     "winProbability": 0.03176,
+     "winOdds": 24.2,
+     "marketProbability": 0.03176
+    },
+    {
+     "number": 1,
+     "name": "メイショウアツイタ",
+     "winProbability": 0.019072,
+     "winOdds": 40.3,
+     "marketProbability": 0.019072
+    },
+    {
+     "number": 9,
+     "name": "タイキフロリゼル",
+     "winProbability": 0.013251,
+     "winOdds": 58.0,
+     "marketProbability": 0.013251
+    },
+    {
+     "number": 7,
+     "name": "メイショウソウセキ",
+     "winProbability": 0.010529,
+     "winOdds": 73.0,
+     "marketProbability": 0.010529
+    },
+    {
+     "number": 6,
+     "name": "パープルアドミラル",
+     "winProbability": 0.007907,
+     "winOdds": 97.2,
+     "marketProbability": 0.007907
+    }
+   ],
+   "oddsUpdatedAt": "10:40:17",
+   "oddsSource": "公式オッズ（直近）",
+   "honsen": {
+    "number": 2,
+    "name": "エコロデュエル",
+    "winProbability": 0.591218,
+    "marketProbability": 0.591218
+   },
+   "selected": [
+    {
+     "number": 2,
+     "name": "エコロデュエル",
+     "winProb": 0.591218,
+     "reason": "2番エコロデュエル。単勝1.3倍・市場確率59.1%で、このレースの市場1番手。"
+    },
+    {
+     "number": 3,
+     "name": "ディナースタ",
+     "winProb": 0.120091,
+     "reason": "3番ディナースタ。単勝6.4倍・市場確率12.0%で、このレースの市場2番手。"
+    },
+    {
+     "number": 8,
+     "name": "スマイルスルー",
+     "winProb": 0.096073,
+     "reason": "8番スマイルスルー。単勝8.0倍・市場確率9.6%で、このレースの市場3番手。"
+    }
+   ]
+  },
+  {
+   "raceId": "jra-2026-12-26-阪神-11",
+   "track": "阪神",
+   "raceNumber": 11,
+   "title": "阪神C",
+   "startTime": "15:20",
+   "candidates": [
+    {
+     "number": 5,
+     "name": "ダイヤモンドノット",
+     "winProbability": 0.2637,
+     "winOdds": 2.7,
+     "marketProbability": 0.293545
+    },
+    {
+     "number": 7,
+     "name": "ルガル",
+     "winProbability": 0.2082,
+     "winOdds": 4.9,
+     "marketProbability": 0.161749
+    },
+    {
+     "number": 1,
+     "name": "カヴァレリッツォ",
+     "winProbability": 0.1582,
+     "winOdds": 5.7,
+     "marketProbability": 0.139048
+    },
+    {
+     "number": 8,
+     "name": "シックスペンス",
+     "winProbability": 0.0816,
+     "winOdds": 8.5,
+     "marketProbability": 0.093244
+    },
+    {
+     "number": 13,
+     "name": "ウインマーベル",
+     "winProbability": 0.0665,
+     "winOdds": 15.3,
+     "marketProbability": 0.051802
+    },
+    {
+     "number": 9,
+     "name": "マイネルチケット",
+     "winProbability": 0.0479,
+     "winOdds": 21.9,
+     "marketProbability": 0.036191
+    },
+    {
+     "number": 6,
+     "name": "エコロヴァルツ",
+     "winProbability": 0.0379,
+     "winOdds": 16.9,
+     "marketProbability": 0.046898
+    },
+    {
+     "number": 14,
+     "name": "ヤブサメ",
+     "winProbability": 0.0349,
+     "winOdds": 16.7,
+     "marketProbability": 0.047459
+    },
+    {
+     "number": 3,
+     "name": "ヤマニンアルリフラ",
+     "winProbability": 0.0264,
+     "winOdds": 35.5,
+     "marketProbability": 0.022326
+    },
+    {
+     "number": 12,
+     "name": "ダノンマッキンリー",
+     "winProbability": 0.0251,
+     "winOdds": 27.3,
+     "marketProbability": 0.029032
+    },
+    {
+     "number": 4,
+     "name": "エーティーマクフィ",
+     "winProbability": 0.0183,
+     "winOdds": 22.7,
+     "marketProbability": 0.034915
+    },
+    {
+     "number": 11,
+     "name": "トライアンフパス",
+     "winProbability": 0.0137,
+     "winOdds": 37.4,
+     "marketProbability": 0.021192
+    },
+    {
+     "number": 10,
+     "name": "ヤンキーバローズ",
+     "winProbability": 0.0124,
+     "winOdds": 54.4,
+     "marketProbability": 0.014569
+    },
+    {
+     "number": 2,
+     "name": "アルテヴェローチェ",
+     "winProbability": 0.0053,
+     "winOdds": 98.7,
+     "marketProbability": 0.00803
+    }
+   ],
+   "oddsUpdatedAt": "10:40:17",
+   "oddsSource": "公式オッズ（直近）",
+   "honsen": {
+    "number": 5,
+    "name": "ダイヤモンドノット",
+    "mark": "◎",
+    "winProbability": 0.2637,
+    "marketProbability": 0.293545
+   },
+   "selected": [
+    {
+     "number": 5,
+     "name": "ダイヤモンドノット",
+     "mark": "◎",
+     "winProb": 0.2637,
+     "reason": "5番ダイヤモンドノット。単勝2.7倍・市場確率29.4%で、このレースの市場1番手。"
+    },
+    {
+     "number": 7,
+     "name": "ルガル",
+     "mark": "○",
+     "winProb": 0.2082,
+     "reason": "7番ルガル。単勝4.9倍・市場確率16.2%で、このレースの市場2番手。"
+    },
+    {
+     "number": 1,
+     "name": "カヴァレリッツォ",
+     "mark": "▲",
+     "winProb": 0.1582,
+     "reason": "1番カヴァレリッツォ。単勝5.7倍・市場確率13.9%で、このレースの市場3番手。"
+    }
+   ]
+  },
+  {
+   "raceId": "jra-2026-12-26-中山-11",
+   "track": "中山",
+   "raceNumber": 11,
+   "title": "ホープフルS",
+   "startTime": "15:45",
+   "candidates": [
+    {
+     "number": 4,
+     "name": "ショウナンガレオン",
+     "winProbability": 0.271,
+     "winOdds": 2.8,
+     "marketProbability": 0.282025
+    },
+    {
+     "number": 2,
+     "name": "オンユアマークス",
+     "winProbability": 0.262,
+     "winOdds": 3.0,
+     "marketProbability": 0.263224
+    },
+    {
+     "number": 15,
+     "name": "ソブリオ",
+     "winProbability": 0.1332,
+     "winOdds": 6.3,
+     "marketProbability": 0.125345
+    },
+    {
+     "number": 1,
+     "name": "ノヴァヴェローチェ",
+     "winProbability": 0.1021,
+     "winOdds": 8.0,
+     "marketProbability": 0.098709
+    },
+    {
+     "number": 11,
+     "name": "スタースポット",
+     "winProbability": 0.0538,
+     "winOdds": 13.6,
+     "marketProbability": 0.058064
+    },
+    {
+     "number": 3,
+     "name": "デアグランツ",
+     "winProbability": 0.0494,
+     "winOdds": 18.0,
+     "marketProbability": 0.043871
+    },
+    {
+     "number": 14,
+     "name": "ダノンカンタービレ",
+     "winProbability": 0.0308,
+     "winOdds": 28.3,
+     "marketProbability": 0.027904
+    },
+    {
+     "number": 10,
+     "name": "キャピタルストーン",
+     "winProbability": 0.021,
+     "winOdds": 39.1,
+     "marketProbability": 0.020196
+    },
+    {
+     "number": 13,
+     "name": "アゴルディーノ",
+     "winProbability": 0.0203,
+     "winOdds": 33.6,
+     "marketProbability": 0.023502
+    },
+    {
+     "number": 6,
+     "name": "サトノセブンス",
+     "winProbability": 0.0194,
+     "winOdds": 47.5,
+     "marketProbability": 0.016625
+    },
+    {
+     "number": 12,
+     "name": "ショウナンバトレニ",
+     "winProbability": 0.0137,
+     "winOdds": 56.0,
+     "marketProbability": 0.014101
+    },
+    {
+     "number": 9,
+     "name": "オンザボー",
+     "winProbability": 0.005,
+     "winOdds": 123.4,
+     "marketProbability": 0.006399
+    },
+    {
+     "number": 7,
+     "name": "ベルウッドディープ",
+     "winProbability": 0.0049,
+     "winOdds": 151.7,
+     "marketProbability": 0.005205
+    },
+    {
+     "number": 5,
+     "name": "トロカアニマダ",
+     "winProbability": 0.0038,
+     "winOdds": 190.9,
+     "marketProbability": 0.004137
+    },
+    {
+     "number": 8,
+     "name": "ポルトブルー",
+     "winProbability": 0.0036,
+     "winOdds": 195.4,
+     "marketProbability": 0.004041
+    },
+    {
+     "number": 16,
+     "name": "アラータス",
+     "winProbability": 0.0036,
+     "winOdds": 198.2,
+     "marketProbability": 0.003984
+    },
+    {
+     "number": 17,
+     "name": "イドム",
+     "winProbability": 0.0023,
+     "winOdds": 296.0,
+     "marketProbability": 0.002668
+    }
+   ],
+   "oddsUpdatedAt": "10:40:17",
+   "oddsSource": "公式オッズ（直近）",
+   "honsen": {
+    "number": 4,
+    "name": "ショウナンガレオン",
+    "mark": "◎",
+    "winProbability": 0.271,
+    "marketProbability": 0.282025
+   },
+   "selected": [
+    {
+     "number": 4,
+     "name": "ショウナンガレオン",
+     "mark": "◎",
+     "winProb": 0.271,
+     "reason": "4番ショウナンガレオン。単勝2.8倍・市場確率28.2%で、このレースの市場1番手。"
+    },
+    {
+     "number": 2,
+     "name": "オンユアマークス",
+     "mark": "○",
+     "winProb": 0.262,
+     "reason": "2番オンユアマークス。単勝3.0倍・市場確率26.3%で、このレースの市場2番手。"
+    },
+    {
+     "number": 15,
+     "name": "ソブリオ",
+     "mark": "▲",
+     "winProb": 0.1332,
+     "reason": "15番ソブリオ。単勝6.3倍・市場確率12.5%で、このレースの市場3番手。"
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "points": 50,
+  "amount": 5000,
+  "unitYen": 100,
+  "hitProbability": 0.123207,
+  "legs": [
+   {
+    "raceId": "jra-2026-12-26-中山-09",
+    "picks": [
+     {
+      "number": 8,
+      "name": "ガラベイヤ",
+      "winProbability": 0.1484,
+      "marketProbability": 0.266971,
+      "rank": 1,
+      "winOdds": 3.7,
+      "mark": "▲",
+      "reason": "8番ガラベイヤ。印▲・単勝3.7倍、オッズと合わせた勝率26.7%でこのレースの1番手。"
+     },
+     {
+      "number": 9,
+      "name": "マキシマムドライブ",
+      "winProbability": 0.3302,
+      "marketProbability": 0.230542,
+      "rank": 2,
+      "winOdds": 5.9,
+      "mark": "◎",
+      "reason": "9番マキシマムドライブ。印◎・単勝5.9倍、オッズと合わせた勝率23.1%でこのレースの2番手。"
+     },
+     {
+      "number": 12,
+      "name": "アイルドリアン",
+      "winProbability": 0.2214,
+      "marketProbability": 0.138002,
+      "rank": 3,
+      "winOdds": 8.4,
+      "mark": "○",
+      "reason": "12番アイルドリアン。印○・単勝8.4倍、オッズと合わせた勝率13.8%でこのレースの3番手。"
+     },
+     {
+      "number": 2,
+      "name": "フェルミアーク",
+      "winProbability": 0.0667,
+      "marketProbability": 0.096942,
+      "rank": 4,
+      "winOdds": 7.4,
+      "mark": "☆",
+      "reason": "2番フェルミアーク。印☆・単勝7.4倍、オッズと合わせた勝率9.7%でこのレースの4番手。"
+     },
+     {
+      "number": 4,
+      "name": "ドリーミングアップ",
+      "winProbability": 0.0995,
+      "marketProbability": 0.093536,
+      "rank": 5,
+      "winOdds": 9.0,
+      "mark": "△",
+      "reason": "4番ドリーミングアップ。印△・単勝9.0倍、オッズと合わせた勝率9.4%でこのレースの5番手。"
+     }
+    ],
+    "oddsUpdatedAt": "10:40:17",
+    "oddsSource": "公式オッズ（直近）"
+   },
+   {
+    "raceId": "jra-2026-12-26-阪神-10",
+    "picks": [
+     {
+      "number": 9,
+      "name": "ジャイアンバローズ",
+      "winProbability": 0.3324,
+      "marketProbability": 0.262293,
+      "rank": 1,
+      "winOdds": 4.9,
+      "mark": "◎",
+      "reason": "9番ジャイアンバローズ。印◎・単勝4.9倍、オッズと合わせた勝率26.2%でこのレースの1番手。"
+     },
+     {
+      "number": 6,
+      "name": "タガノアバンドーネ",
+      "winProbability": 0.1494,
+      "marketProbability": 0.190486,
+      "rank": 2,
+      "winOdds": 4.9,
+      "mark": "▲",
+      "reason": "6番タガノアバンドーネ。印▲・単勝4.9倍、オッズと合わせた勝率19.0%でこのレースの2番手。"
+     },
+     {
+      "number": 5,
+      "name": "ルクスフレンジー",
+      "winProbability": 0.2228,
+      "marketProbability": 0.18253,
+      "rank": 3,
+      "winOdds": 6.0,
+      "mark": "○",
+      "reason": "5番ルクスフレンジー。印○・単勝6.0倍、オッズと合わせた勝率18.3%でこのレースの3番手。"
+     },
+     {
+      "number": 11,
+      "name": "レッドイステル",
+      "winProbability": 0.1001,
+      "marketProbability": 0.126227,
+      "rank": 4,
+      "winOdds": 6.3,
+      "mark": "△",
+      "reason": "11番レッドイステル。印△・単勝6.3倍、オッズと合わせた勝率12.6%でこのレースの4番手。"
+     },
+     {
+      "number": 8,
+      "name": "サンライズケヴィン",
+      "winProbability": 0.0202,
+      "marketProbability": 0.076225,
+      "rank": 5,
+      "winOdds": 5.5,
+      "reason": "8番サンライズケヴィン。印無印・単勝5.5倍、オッズと合わせた勝率7.6%でこのレースの5番手。"
+     }
+    ],
+    "oddsUpdatedAt": "10:40:17",
+    "oddsSource": "公式オッズ（直近）"
+   },
+   {
+    "raceId": "jra-2026-12-26-中山-10",
+    "picks": [
+     {
+      "number": 2,
+      "name": "エコロデュエル",
+      "winProbability": 0.591218,
+      "marketProbability": 0.591218,
+      "rank": 1,
+      "winOdds": 1.3,
+      "reason": "2番エコロデュエル。単勝1.3倍・市場確率59.1%で、このレースの市場1番手。"
+     }
+    ],
+    "oddsUpdatedAt": "10:40:17",
+    "oddsSource": "公式オッズ（直近）"
+   },
+   {
+    "raceId": "jra-2026-12-26-阪神-11",
+    "picks": [
+     {
+      "number": 5,
+      "name": "ダイヤモンドノット",
+      "winProbability": 0.3309,
+      "marketProbability": 0.433439,
+      "rank": 1,
+      "winOdds": 2.7,
+      "mark": "◎",
+      "reason": "5番ダイヤモンドノット。印◎・単勝2.7倍、オッズと合わせた勝率43.3%でこのレースの1番手。"
+     }
+    ],
+    "oddsUpdatedAt": "10:40:17",
+    "oddsSource": "公式オッズ（直近）"
+   },
+   {
+    "raceId": "jra-2026-12-26-中山-11",
+    "picks": [
+     {
+      "number": 2,
+      "name": "オンユアマークス",
+      "winProbability": 0.33,
+      "marketProbability": 0.363203,
+      "rank": 1,
+      "winOdds": 3.0,
+      "mark": "◎",
+      "reason": "2番オンユアマークス。印◎・単勝3.0倍、オッズと合わせた勝率36.3%でこのレースの1番手。"
+     },
+     {
+      "number": 4,
+      "name": "ショウナンガレオン",
+      "winProbability": 0.2212,
+      "marketProbability": 0.331604,
+      "rank": 2,
+      "winOdds": 2.8,
+      "mark": "○",
+      "reason": "4番ショウナンガレオン。印○・単勝2.8倍、オッズと合わせた勝率33.2%でこのレースの2番手。"
+     }
+    ],
+    "oddsUpdatedAt": "10:40:17",
+    "oddsSource": "公式オッズ（直近）"
+   }
+  ],
+  "basis": "original+market"
+ },
+ "plans": {
+  "honsen": {
+   "points": 50,
+   "amount": 5000,
+   "unitYen": 100,
+   "hitProbability": 0.123207,
+   "legs": [
+    {
+     "raceId": "jra-2026-12-26-中山-09",
+     "picks": [
+      {
+       "number": 8,
+       "name": "ガラベイヤ",
+       "winProbability": 0.1484,
+       "marketProbability": 0.266971,
+       "rank": 1,
+       "winOdds": 3.7,
+       "mark": "▲",
+       "reason": "8番ガラベイヤ。印▲・単勝3.7倍、オッズと合わせた勝率26.7%でこのレースの1番手。"
+      },
+      {
+       "number": 9,
+       "name": "マキシマムドライブ",
+       "winProbability": 0.3302,
+       "marketProbability": 0.230542,
+       "rank": 2,
+       "winOdds": 5.9,
+       "mark": "◎",
+       "reason": "9番マキシマムドライブ。印◎・単勝5.9倍、オッズと合わせた勝率23.1%でこのレースの2番手。"
+      },
+      {
+       "number": 12,
+       "name": "アイルドリアン",
+       "winProbability": 0.2214,
+       "marketProbability": 0.138002,
+       "rank": 3,
+       "winOdds": 8.4,
+       "mark": "○",
+       "reason": "12番アイルドリアン。印○・単勝8.4倍、オッズと合わせた勝率13.8%でこのレースの3番手。"
+      },
+      {
+       "number": 2,
+       "name": "フェルミアーク",
+       "winProbability": 0.0667,
+       "marketProbability": 0.096942,
+       "rank": 4,
+       "winOdds": 7.4,
+       "mark": "☆",
+       "reason": "2番フェルミアーク。印☆・単勝7.4倍、オッズと合わせた勝率9.7%でこのレースの4番手。"
+      },
+      {
+       "number": 4,
+       "name": "ドリーミングアップ",
+       "winProbability": 0.0995,
+       "marketProbability": 0.093536,
+       "rank": 5,
+       "winOdds": 9.0,
+       "mark": "△",
+       "reason": "4番ドリーミングアップ。印△・単勝9.0倍、オッズと合わせた勝率9.4%でこのレースの5番手。"
+      }
+     ],
+     "oddsUpdatedAt": "10:40:17",
+     "oddsSource": "公式オッズ（直近）"
+    },
+    {
+     "raceId": "jra-2026-12-26-阪神-10",
+     "picks": [
+      {
+       "number": 9,
+       "name": "ジャイアンバローズ",
+       "winProbability": 0.3324,
+       "marketProbability": 0.262293,
+       "rank": 1,
+       "winOdds": 4.9,
+       "mark": "◎",
+       "reason": "9番ジャイアンバローズ。印◎・単勝4.9倍、オッズと合わせた勝率26.2%でこのレースの1番手。"
+      },
+      {
+       "number": 6,
+       "name": "タガノアバンドーネ",
+       "winProbability": 0.1494,
+       "marketProbability": 0.190486,
+       "rank": 2,
+       "winOdds": 4.9,
+       "mark": "▲",
+       "reason": "6番タガノアバンドーネ。印▲・単勝4.9倍、オッズと合わせた勝率19.0%でこのレースの2番手。"
+      },
+      {
+       "number": 5,
+       "name": "ルクスフレンジー",
+       "winProbability": 0.2228,
+       "marketProbability": 0.18253,
+       "rank": 3,
+       "winOdds": 6.0,
+       "mark": "○",
+       "reason": "5番ルクスフレンジー。印○・単勝6.0倍、オッズと合わせた勝率18.3%でこのレースの3番手。"
+      },
+      {
+       "number": 11,
+       "name": "レッドイステル",
+       "winProbability": 0.1001,
+       "marketProbability": 0.126227,
+       "rank": 4,
+       "winOdds": 6.3,
+       "mark": "△",
+       "reason": "11番レッドイステル。印△・単勝6.3倍、オッズと合わせた勝率12.6%でこのレースの4番手。"
+      },
+      {
+       "number": 8,
+       "name": "サンライズケヴィン",
+       "winProbability": 0.0202,
+       "marketProbability": 0.076225,
+       "rank": 5,
+       "winOdds": 5.5,
+       "reason": "8番サンライズケヴィン。印無印・単勝5.5倍、オッズと合わせた勝率7.6%でこのレースの5番手。"
+      }
+     ],
+     "oddsUpdatedAt": "10:40:17",
+     "oddsSource": "公式オッズ（直近）"
+    },
+    {
+     "raceId": "jra-2026-12-26-中山-10",
+     "picks": [
+      {
+       "number": 2,
+       "name": "エコロデュエル",
+       "winProbability": 0.591218,
+       "marketProbability": 0.591218,
+       "rank": 1,
+       "winOdds": 1.3,
+       "reason": "2番エコロデュエル。単勝1.3倍・市場確率59.1%で、このレースの市場1番手。"
+      }
+     ],
+     "oddsUpdatedAt": "10:40:17",
+     "oddsSource": "公式オッズ（直近）"
+    },
+    {
+     "raceId": "jra-2026-12-26-阪神-11",
+     "picks": [
+      {
+       "number": 5,
+       "name": "ダイヤモンドノット",
+       "winProbability": 0.3309,
+       "marketProbability": 0.433439,
+       "rank": 1,
+       "winOdds": 2.7,
+       "mark": "◎",
+       "reason": "5番ダイヤモンドノット。印◎・単勝2.7倍、オッズと合わせた勝率43.3%でこのレースの1番手。"
+      }
+     ],
+     "oddsUpdatedAt": "10:40:17",
+     "oddsSource": "公式オッズ（直近）"
+    },
+    {
+     "raceId": "jra-2026-12-26-中山-11",
+     "picks": [
+      {
+       "number": 2,
+       "name": "オンユアマークス",
+       "winProbability": 0.33,
+       "marketProbability": 0.363203,
+       "rank": 1,
+       "winOdds": 3.0,
+       "mark": "◎",
+       "reason": "2番オンユアマークス。印◎・単勝3.0倍、オッズと合わせた勝率36.3%でこのレースの1番手。"
+      },
+      {
+       "number": 4,
+       "name": "ショウナンガレオン",
+       "winProbability": 0.2212,
+       "marketProbability": 0.331604,
+       "rank": 2,
+       "winOdds": 2.8,
+       "mark": "○",
+       "reason": "4番ショウナンガレオン。印○・単勝2.8倍、オッズと合わせた勝率33.2%でこのレースの2番手。"
+      }
+     ],
+     "oddsUpdatedAt": "10:40:17",
+     "oddsSource": "公式オッズ（直近）"
+    }
+   ],
+   "basis": "original+market"
+  },
+  "highPayout": {
+   "points": 48,
+   "amount": 4800,
+   "unitYen": 100,
+   "hitProbability": 0.006457,
+   "legs": [
+    {
+     "raceId": "jra-2026-12-26-中山-09",
+     "picks": [
+      {
+       "number": 9,
+       "name": "マキシマムドライブ",
+       "winProbability": 0.3302,
+       "marketProbability": 0.230542,
+       "rank": 2,
+       "winOdds": 5.9,
+       "mark": "◎",
+       "reason": "9番マキシマムドライブ。印◎・単勝5.9倍、オッズと合わせた勝率23.1%でこのレースの2番手。"
+      },
+      {
+       "number": 12,
+       "name": "アイルドリアン",
+       "winProbability": 0.2214,
+       "marketProbability": 0.138002,
+       "rank": 3,
+       "winOdds": 8.4,
+       "mark": "○",
+       "reason": "12番アイルドリアン。印○・単勝8.4倍、オッズと合わせた勝率13.8%でこのレースの3番手。"
+      },
+      {
+       "number": 2,
+       "name": "フェルミアーク",
+       "winProbability": 0.0667,
+       "marketProbability": 0.096942,
+       "rank": 4,
+       "winOdds": 7.4,
+       "mark": "☆",
+       "reason": "2番フェルミアーク。印☆・単勝7.4倍、オッズと合わせた勝率9.7%でこのレースの4番手。"
+      },
+      {
+       "number": 4,
+       "name": "ドリーミングアップ",
+       "winProbability": 0.0995,
+       "marketProbability": 0.093536,
+       "rank": 5,
+       "winOdds": 9.0,
+       "mark": "△",
+       "reason": "4番ドリーミングアップ。印△・単勝9.0倍、オッズと合わせた勝率9.4%でこのレースの5番手。"
+      }
+     ],
+     "oddsUpdatedAt": "10:40:17",
+     "oddsSource": "公式オッズ（直近）"
+    },
+    {
+     "raceId": "jra-2026-12-26-阪神-10",
+     "picks": [
+      {
+       "number": 6,
+       "name": "タガノアバンドーネ",
+       "winProbability": 0.1494,
+       "marketProbability": 0.190486,
+       "rank": 2,
+       "winOdds": 4.9,
+       "mark": "▲",
+       "reason": "6番タガノアバンドーネ。印▲・単勝4.9倍、オッズと合わせた勝率19.0%でこのレースの2番手。"
+      },
+      {
+       "number": 5,
+       "name": "ルクスフレンジー",
+       "winProbability": 0.2228,
+       "marketProbability": 0.18253,
+       "rank": 3,
+       "winOdds": 6.0,
+       "mark": "○",
+       "reason": "5番ルクスフレンジー。印○・単勝6.0倍、オッズと合わせた勝率18.3%でこのレースの3番手。"
+      },
+      {
+       "number": 11,
+       "name": "レッドイステル",
+       "winProbability": 0.1001,
+       "marketProbability": 0.126227,
+       "rank": 4,
+       "winOdds": 6.3,
+       "mark": "△",
+       "reason": "11番レッドイステル。印△・単勝6.3倍、オッズと合わせた勝率12.6%でこのレースの4番手。"
+      }
+     ],
+     "oddsUpdatedAt": "10:40:17",
+     "oddsSource": "公式オッズ（直近）"
+    },
+    {
+     "raceId": "jra-2026-12-26-中山-10",
+     "picks": [
+      {
+       "number": 3,
+       "name": "ディナースタ",
+       "winProbability": 0.120091,
+       "marketProbability": 0.120091,
+       "rank": 2,
+       "winOdds": 6.4,
+       "reason": "3番ディナースタ。単勝6.4倍・市場確率12.0%で、このレースの市場2番手。"
+      },
+      {
+       "number": 8,
+       "name": "スマイルスルー",
+       "winProbability": 0.096073,
+       "marketProbability": 0.096073,
+       "rank": 3,
+       "winOdds": 8.0,
+       "reason": "8番スマイルスルー。単勝8.0倍・市場確率9.6%で、このレースの市場3番手。"
+      }
+     ],
+     "oddsUpdatedAt": "10:40:17",
+     "oddsSource": "公式オッズ（直近）"
+    },
+    {
+     "raceId": "jra-2026-12-26-阪神-11",
+     "picks": [
+      {
+       "number": 1,
+       "name": "カヴァレリッツォ",
+       "winProbability": 0.2218,
+       "marketProbability": 0.174954,
+       "rank": 2,
+       "winOdds": 5.7,
+       "mark": "○",
+       "reason": "1番カヴァレリッツォ。印○・単勝5.7倍、オッズと合わせた勝率17.5%でこのレースの2番手。"
+      },
+      {
+       "number": 7,
+       "name": "ルガル",
+       "winProbability": 0.0997,
+       "marketProbability": 0.147807,
+       "rank": 3,
+       "winOdds": 4.9,
+       "mark": "△",
+       "reason": "7番ルガル。印△・単勝4.9倍、オッズと合わせた勝率14.8%でこのレースの3番手。"
+      }
+     ],
+     "oddsUpdatedAt": "10:40:17",
+     "oddsSource": "公式オッズ（直近）"
+    },
+    {
+     "raceId": "jra-2026-12-26-中山-11",
+     "picks": [
+      {
+       "number": 4,
+       "name": "ショウナンガレオン",
+       "winProbability": 0.2212,
+       "marketProbability": 0.331604,
+       "rank": 2,
+       "winOdds": 2.8,
+       "mark": "○",
+       "reason": "4番ショウナンガレオン。印○・単勝2.8倍、オッズと合わせた勝率33.2%でこのレースの2番手。"
+      }
+     ],
+     "oddsUpdatedAt": "10:40:17",
+     "oddsSource": "公式オッズ（直近）"
+    }
+   ],
+   "basis": "original+market"
+  }
+ }
+}
