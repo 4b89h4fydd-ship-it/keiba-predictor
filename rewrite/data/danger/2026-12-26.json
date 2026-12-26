@@ -576,7 +576,7 @@
    "raceNumber": 10,
    "postTime": "14:45",
    "title": "摩耶S",
-   "field": 12,
+   "field": 11,
    "oddsSource": "morning-materials",
    "favourites": [
     {
@@ -584,9 +584,29 @@
      "name": "タガノアバンドーネ",
      "popularity": 1,
      "morningOdds": 4.5,
-     "ownRank": 4,
+     "ownRank": 5,
      "jockey": "岩田康",
-     "danger": false
+     "danger": true,
+     "reasons": [
+      {
+       "key": "track_fig",
+       "text": "このコースでの自前タイム指数がメンバー10頭中7番目",
+       "rank": 7,
+       "of": 10
+      },
+      {
+       "key": "behind_avg3",
+       "text": "近3走の勝ち馬との差がメンバー11頭中7番目",
+       "rank": 7,
+       "of": 11
+      },
+      {
+       "key": "fig_vs_field",
+       "text": "メンバー内での指数の位置がメンバー11頭中7番目",
+       "rank": 7,
+       "of": 11
+      }
+     ]
     },
     {
      "horseNumber": 8,
@@ -599,21 +619,21 @@
      "reasons": [
       {
        "key": "fig_avg3",
-       "text": "近3走の自前タイム指数がメンバー12頭中12番目",
-       "rank": 12,
-       "of": 12
-      },
-      {
-       "key": "track_fig",
-       "text": "このコースでの自前タイム指数がメンバー11頭中11番目",
+       "text": "近3走の自前タイム指数がメンバー11頭中11番目",
        "rank": 11,
        "of": 11
       },
       {
-       "key": "same_fin",
-       "text": "同じ馬場・距離帯での着順がメンバー12頭中10番目",
+       "key": "track_fig",
+       "text": "このコースでの自前タイム指数がメンバー10頭中10番目",
        "rank": 10,
-       "of": 12
+       "of": 10
+      },
+      {
+       "key": "same_fin",
+       "text": "同じ馬場・距離帯での着順がメンバー11頭中10番目",
+       "rank": 10,
+       "of": 11
       }
      ]
     }
@@ -756,7 +776,7 @@
    "raceNumber": 3,
    "postTime": "15:55",
    "title": "Ｃ２－３組",
-   "field": 12,
+   "field": 11,
    "oddsSource": "morning-materials",
    "favourites": [
     {
@@ -764,44 +784,36 @@
      "name": "サマーブライド",
      "popularity": 1,
      "morningOdds": 2.0,
-     "ownRank": 5,
+     "ownRank": 4,
      "jockey": "松井伸也",
-     "danger": true,
-     "reasons": [
-      {
-       "key": "jock_trk_wr",
-       "text": "騎手のこのコースの勝率がメンバー12頭中8番目",
-       "rank": 8,
-       "of": 12
-      }
-     ]
+     "danger": false
     },
     {
      "horseNumber": 10,
      "name": "スカルラッティ",
      "popularity": 2,
      "morningOdds": 5.9,
-     "ownRank": 9,
+     "ownRank": 6,
      "jockey": "出水拓人",
      "danger": true,
      "reasons": [
       {
+       "key": "h2h",
+       "text": "今回の相手との対戦成績がメンバー8頭中8番目",
+       "rank": 8,
+       "of": 8
+      },
+      {
        "key": "fig_avg3",
-       "text": "近3走の自前タイム指数がメンバー12頭中11番目",
-       "rank": 11,
-       "of": 12
+       "text": "近3走の自前タイム指数がメンバー11頭中10番目",
+       "rank": 10,
+       "of": 11
       },
       {
        "key": "track_fig",
-       "text": "このコースでの自前タイム指数がメンバー12頭中11番目",
-       "rank": 11,
-       "of": 12
-      },
-      {
-       "key": "h2h",
-       "text": "今回の相手との対戦成績がメンバー9頭中8番目",
-       "rank": 8,
-       "of": 9
+       "text": "このコースでの自前タイム指数がメンバー11頭中10番目",
+       "rank": 10,
+       "of": 11
       }
      ]
     }
