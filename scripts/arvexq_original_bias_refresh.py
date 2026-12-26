@@ -156,8 +156,22 @@ def refresh_day(date: str, root: Path = ROOT, now: datetime = None,
         except Exception as exc:  # one race never blocks the pass
             print("ORIGINAL_BIAS_REFRESH_WARN", rid, repr(exc))
             continue
-        if new_bias != stored:
-            block["bias"] = new_bias
+        # Only the five step-3 keys are this pass's to rewrite.
+        # A researched block's bias carries the reading's own
+        # fields on top of them (the diagnosis notes, and the
+        # bias-reread lane's stamp at bias.reread): those belong
+        # to the reading, and replacing the whole bias object
+        # would strip the stamp the publish lane's singles gate
+        # waits for before composing a researched single
+        # (2026-12-26, the Hanshin Cup ordering fix). Compare and
+        # merge on the owned keys only, so a block whose step-3
+        # call did not change is left untouched as before.
+        owned = ("frontBack", "frontBackSource", "innerOuter",
+                 "innerOuterSource", "todayRaces")
+        if any(stored.get(k) != new_bias.get(k) for k in owned):
+            merged = {k: v for k, v in stored.items() if k not in owned}
+            merged.update(new_bias)
+            block["bias"] = merged
             block["biasRefreshedAt"] = stamp
             changed.append(str(rid))
             report["updated"] += 1
