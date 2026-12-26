@@ -1,12 +1,12 @@
 {
  "date": "2026-12-26",
- "updatedAt": "2026-12-26T12:09:42+09:00",
+ "updatedAt": "2026-12-26T12:15:34+09:00",
  "races": {
   "nar-2026-12-26-佐賀-05": [
    {
     "number": 5,
     "name": "レディオガガ",
-    "winOdds": 33.7,
+    "winOdds": 4,
     "role": "win"
    }
   ],
@@ -62,7 +62,7 @@
    {
     "number": 9,
     "name": "ホットジュピター",
-    "winOdds": 5.5,
+    "winOdds": 6.5,
     "role": "winPlace"
    }
   ],
@@ -70,7 +70,7 @@
    {
     "number": 8,
     "name": "トモノミラグレ",
-    "winOdds": 15.1,
+    "winOdds": 15.2,
     "role": "winPlace"
    }
   ],
@@ -78,25 +78,25 @@
    {
     "number": 1,
     "name": "キミノスキナアイス",
-    "winOdds": 47.6,
+    "winOdds": 40.1,
     "role": "winPlace"
    },
    {
     "number": 3,
     "name": "チェリーロード",
-    "winOdds": 38,
+    "winOdds": 25.1,
     "role": "winPlace"
    },
    {
     "number": 8,
     "name": "サンエイチェリー",
-    "winOdds": 31.7,
+    "winOdds": 28.6,
     "role": "winPlace"
    },
    {
     "number": 9,
     "name": "タイセイアルーア",
-    "winOdds": 21.1,
+    "winOdds": 20,
     "role": "winPlace"
    }
   ],
@@ -104,13 +104,13 @@
    {
     "number": 1,
     "name": "カリフィア",
-    "winOdds": 3,
+    "winOdds": 3.2,
     "role": "win"
    },
    {
     "number": 9,
     "name": "リンクルリンク",
-    "winOdds": 25.2,
+    "winOdds": 27.2,
     "role": "winPlace"
    }
   ],
@@ -118,13 +118,13 @@
    {
     "number": 4,
     "name": "フリーウィーリング",
-    "winOdds": 27.2,
+    "winOdds": 27.6,
     "role": "winPlace"
    },
    {
     "number": 8,
     "name": "ヴィグルズマン",
-    "winOdds": 6.8,
+    "winOdds": 6.1,
     "role": "win"
    }
   ],
@@ -166,13 +166,13 @@
    {
     "number": 9,
     "name": "タワーリシチ",
-    "winOdds": 28.2,
+    "winOdds": 28.3,
     "role": "winPlace"
    },
    {
     "number": 10,
     "name": "ヴィヴィッドムーン",
-    "winOdds": 35.3,
+    "winOdds": 35.4,
     "role": "win"
    }
   ],
@@ -180,7 +180,7 @@
    {
     "number": 7,
     "name": "コスモデュアリズム",
-    "winOdds": 5.3,
+    "winOdds": 5.4,
     "role": "win"
    }
   ],
