@@ -16827,15 +16827,15 @@
    "horses": [
     {
      "horseNumber": 1,
-     "abilityScore": -1.98,
+     "abilityScore": -1.998,
      "abilityRank": 3,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "tenkaiPoints": 0.0,
      "finePoints": 0.0,
-     "score": -1.98,
-     "probability": 0.0962,
-     "top3Probability": 0.3309,
+     "score": -1.998,
+     "probability": 0.0953,
+     "top3Probability": 0.3292,
      "grade": "B",
      "mark": "",
      "reasons": [
@@ -16863,15 +16863,15 @@
     },
     {
      "horseNumber": 2,
-     "abilityScore": -4.082,
+     "abilityScore": -4.099,
      "abilityRank": 10,
      "positionPoints": -0.0,
      "bestContextPoints": 0.0,
      "tenkaiPoints": -0.12,
      "finePoints": 0.0,
-     "score": -4.207,
-     "probability": 0.023,
-     "top3Probability": 0.1095,
+     "score": -4.224,
+     "probability": 0.0231,
+     "top3Probability": 0.11,
      "grade": "C",
      "mark": "",
      "reasons": [
@@ -16892,7 +16892,7 @@
       },
       {
        "step": "ability",
-       "points": -0.52,
+       "points": -0.51,
        "label": "タイム指数（近5走平均）が下位"
       },
       {
@@ -16904,15 +16904,15 @@
     },
     {
      "horseNumber": 3,
-     "abilityScore": -4.41,
+     "abilityScore": -4.422,
      "abilityRank": 12,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "tenkaiPoints": 0.0,
      "finePoints": 0.0,
-     "score": -4.41,
-     "probability": 0.0148,
-     "top3Probability": 0.075,
+     "score": -4.422,
+     "probability": 0.0149,
+     "top3Probability": 0.0753,
      "grade": "C",
      "mark": "",
      "reasons": [
@@ -16925,32 +16925,27 @@
     },
     {
      "horseNumber": 4,
-     "abilityScore": -3.004,
-     "abilityRank": 4,
+     "abilityScore": -3.033,
+     "abilityRank": 5,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "tenkaiPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.004,
-     "probability": 0.0743,
-     "top3Probability": 0.2764,
+     "score": -3.033,
+     "probability": 0.0707,
+     "top3Probability": 0.2669,
      "grade": "C",
      "mark": "△",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.33,
+       "points": 0.32,
        "label": "コース分析（騎手のコース成績）がメンバー上位"
       },
       {
        "step": "ability",
        "points": 0.15,
        "label": "タイム指数の上昇傾向がメンバー中位以上"
-      },
-      {
-       "step": "ability",
-       "points": 0.06,
-       "label": "データ分析（コース適性）がメンバー中位以上"
       },
       {
        "step": "ability",
@@ -16961,15 +16956,15 @@
     },
     {
      "horseNumber": 5,
-     "abilityScore": -3.128,
+     "abilityScore": -3.139,
      "abilityRank": 8,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "tenkaiPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.128,
-     "probability": 0.0443,
-     "top3Probability": 0.187,
+     "score": -3.139,
+     "probability": 0.0444,
+     "top3Probability": 0.1877,
      "grade": "C",
      "mark": "○",
      "reasons": [
@@ -16990,22 +16985,22 @@
       },
       {
        "step": "ability",
-       "points": -0.23,
+       "points": -0.24,
        "label": "データ分析の総合評価が下位"
       }
      ]
     },
     {
      "horseNumber": 6,
-     "abilityScore": -3.167,
+     "abilityScore": -3.17,
      "abilityRank": 11,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "tenkaiPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.167,
+     "score": -3.17,
      "probability": 0.0214,
-     "top3Probability": 0.1027,
+     "top3Probability": 0.1031,
      "grade": "C",
      "mark": "",
      "reasons": [
@@ -17023,15 +17018,15 @@
     },
     {
      "horseNumber": 7,
-     "abilityScore": -3.779,
+     "abilityScore": -3.787,
      "abilityRank": 9,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "tenkaiPoints": 0.0,
      "finePoints": 0.0,
-     "score": -3.779,
-     "probability": 0.0347,
-     "top3Probability": 0.1538,
+     "score": -3.787,
+     "probability": 0.0345,
+     "top3Probability": 0.1534,
      "grade": "C",
      "mark": "",
      "reasons": [
@@ -17052,7 +17047,7 @@
       },
       {
        "step": "ability",
-       "points": -0.58,
+       "points": -0.56,
        "label": "タイム指数（近5走平均）が下位"
       }
      ]
@@ -17066,14 +17061,14 @@
      "tenkaiPoints": 0.0,
      "finePoints": 0.0,
      "score": -2.377,
-     "probability": 0.1092,
-     "top3Probability": 0.3602,
+     "probability": 0.1124,
+     "top3Probability": 0.3676,
      "grade": "B",
      "mark": "▲",
      "reasons": [
       {
        "step": "ability",
-       "points": 0.47,
+       "points": 0.46,
        "label": "タイム指数（近5走平均）がメンバー上位"
       },
       {
@@ -17102,8 +17097,8 @@
      "tenkaiPoints": 0.0,
      "finePoints": 0.0,
      "score": -2.706,
-     "probability": 0.0473,
-     "top3Probability": 0.1967,
+     "probability": 0.0474,
+     "top3Probability": 0.1975,
      "grade": "C",
      "mark": "",
      "reasons": [
@@ -17131,15 +17126,15 @@
     },
     {
      "horseNumber": 10,
-     "abilityScore": -1.065,
+     "abilityScore": -1.079,
      "abilityRank": 1,
      "positionPoints": 0.0,
      "bestContextPoints": 0.2,
      "tenkaiPoints": 0.0,
      "finePoints": 0.0,
-     "score": -0.865,
-     "probability": 0.4107,
-     "top3Probability": 0.725,
+     "score": -0.879,
+     "probability": 0.412,
+     "top3Probability": 0.7268,
      "grade": "S",
      "mark": "◎",
      "reasons": [
@@ -17173,14 +17168,14 @@
     {
      "horseNumber": 11,
      "abilityScore": -2.423,
-     "abilityRank": 5,
+     "abilityRank": 4,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "tenkaiPoints": 0.0,
      "finePoints": 0.0,
      "score": -2.423,
-     "probability": 0.0709,
-     "top3Probability": 0.267,
+     "probability": 0.0712,
+     "top3Probability": 0.2683,
      "grade": "C",
      "mark": "☆",
      "reasons": [
@@ -17208,15 +17203,15 @@
     },
     {
      "horseNumber": 12,
-     "abilityScore": -3.354,
+     "abilityScore": -3.36,
      "abilityRank": 6,
      "positionPoints": 0.0,
      "bestContextPoints": 0.0,
      "tenkaiPoints": 0.12,
      "finePoints": 0.0,
-     "score": -3.229,
-     "probability": 0.0532,
-     "top3Probability": 0.2157,
+     "score": -3.235,
+     "probability": 0.0526,
+     "top3Probability": 0.2141,
      "grade": "C",
      "mark": "",
      "reasons": [
@@ -17256,7 +17251,7 @@
     "partners": [
      8,
      8,
-     4
+     11
     ],
     "combos": [
      [
@@ -17272,8 +17267,8 @@
      ],
      [
       1,
-      4,
-      10
+      10,
+      11
      ]
     ],
     "legs": [
@@ -17314,16 +17309,16 @@
       "combos": [
        [
         1,
-        4,
-        10
+        10,
+        11
        ]
       ],
-      "ana": 4
+      "ana": 11
      }
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-26T11:16:20+09:00",
+   "researchedAt": "2026-12-26T11:19:16+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
