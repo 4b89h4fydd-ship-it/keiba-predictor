@@ -362,6 +362,20 @@ def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict,
         o = horse.get("winOdds")
         if isinstance(o, (int, float)) and not isinstance(o, bool) and o > 1.0:
             win_odds[number] = float(o)
+    # Frame numbers (枠番) per runner, for the method candidate
+    # display's frame-coloured chips (2026-12-26); the pack's
+    # horse list is the only reading that carries them.
+    frames: dict[int, int] = {}
+    for horse in detail.get("horses") or []:
+        if not isinstance(horse, dict):
+            continue
+        try:
+            number = int(horse.get("horseNumber"))
+        except (TypeError, ValueError):
+            continue
+        fr = horse.get("frameNumber")
+        if isinstance(fr, int) and not isinstance(fr, bool) and 1 <= fr <= 8:
+            frames[number] = fr
     # Latest odds (owner, 2026-12-10: "投稿に合わせて最新オッズを反映させよ"):
     # the odds job republishes the official odds under live-odds/
     # every few minutes; when that file is newer than the pack's
@@ -447,6 +461,8 @@ def _race_entry(detail: dict, race_id: str, date: str, kind: str) -> tuple[dict,
             h["winOdds"] = win_odds[h["number"]]
         if h["number"] in market:
             h["marketProbability"] = round(market[h["number"]], 6)
+        if h["number"] in frames:
+            h["frame"] = frames[h["number"]]
     marks_by_name = _marks_by_name(detail, race_id, names) if kind == "win5" else {}
     entry = {
         "raceId": str(detail.get("id") or race_id),
@@ -770,6 +786,46 @@ def _method_meta(method: dict, races: list[dict]) -> dict:
     return {"rule": method["rule"], "cutLegs": cuts, "popSums": method["popSums"]}
 
 
+def _attach_method_candidates(races: list[dict], method: dict) -> None:
+    """The method rule's stage-1 candidate pool, published on
+    each race entry as "methodCandidates" (2026-12-26, owner:
+    the WIN5 / triple screens show the candidates in the form
+    settled the night before -- frame-coloured number, name,
+    the own win percentage, the win odds and the stage-1 role
+    tag 的中率／配当／市場／両方).  The figures are the prepared
+    leg's own, i.e. exactly the pool the published plan was
+    narrowed from, so the candidate list and the plan rest on
+    one base and can no longer disagree (the file used to carry
+    the model pool beside a researched plan).  Pool order is
+    the own-probability order; a leg whose favourite was cut
+    still lists the favourite as a candidate -- the cut is a
+    property of the narrowed plan, not of the pool."""
+    for race, leg in zip(races, method["legs"]):
+        by_number = {int(c["number"]): c for c in race.get("candidates") or []}
+        rows = []
+        for n in leg["byOwn"]:
+            if n not in leg["pool"]:
+                continue
+            c = by_number.get(n)
+            if c is None:
+                continue
+            row = {
+                "number": n,
+                "name": str(c.get("name") or ""),
+                "winProbability": round(leg["own"][n], 6),
+                "marketProbability": round(leg["market"][n], 6),
+                "rank": leg["ranks"].get(n),
+                "role": planmod.method_role(leg, n),
+            }
+            if c.get("winOdds") is not None:
+                row["winOdds"] = c["winOdds"]
+            if c.get("frame") is not None:
+                row["frame"] = c["frame"]
+            rows.append(row)
+        if rows:
+            race["methodCandidates"] = rows
+
+
 def _render_method_win5(races: list[dict], method: dict, meta: dict,
                         orig_marks: dict, marks_by_id: dict,
                         source: str = "original") -> dict:
@@ -1010,6 +1066,7 @@ def _win5_plans(races: list[dict], marks_by_id: dict, date: str) -> dict:
     if method_legs is not None:
         method = planmod.build_method_win5_plan(method_legs)
     if method is not None:
+        _attach_method_candidates(races, method)
         plans = {"honsen": _render_method_win5(
             races, method, meta,
             researched_marks if source == "researched" else orig_marks,
@@ -1094,6 +1151,7 @@ def _triple_plans(races: list[dict], date: str) -> dict:
     if method_legs is not None:
         method = planmod.build_method_triple_plan(method_legs)
     if method is not None:
+        _attach_method_candidates(races, method)
         plans = {"honsen": _render_method_triple(races, method, meta, source)}
     else:
         plans = {"honsen": render(raw["honsen"], drop_top=False)}
