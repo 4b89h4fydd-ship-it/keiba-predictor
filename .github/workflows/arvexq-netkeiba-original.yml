@@ -263,6 +263,19 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           ADD_PATHS="rewrite/data/owndata_scores rewrite/data/teppan rewrite/data/danger rewrite/data/original_researched rewrite/data/original_model rewrite/data/original_scope rewrite/data/original_foundation arvexq/ui/static/api-static/original-scope arvexq/ui/static/api-static/triple-umantan arvexq/ui/static/api-static/race"
           GEN_PATHS="rewrite/data/owndata_scores rewrite/data/teppan rewrite/data/danger rewrite/data/original_researched rewrite/data/original_model rewrite/data/original_scope rewrite/data/original_foundation arvexq/ui/static/api-static/original-scope arvexq/ui/static/api-static/triple-umantan"
+          # A bias-reread apply may have landed while this run was
+          # generating (its checkout predates it): never let this
+          # commit put a stale researched block back over the newer
+          # reading on main (2026-12-26: the 13:46 hanshin11 reread,
+          # neutral/neutral@4, was overwritten by the 12:46 reading,
+          # front/neutral@3).  The newer reread stamp wins per race.
+          git fetch -q origin main || true
+          if git cat-file -e "origin/main:rewrite/data/original_researched/$D.json" 2>/dev/null; then
+            git show "origin/main:rewrite/data/original_researched/$D.json" > "$RUNNER_TEMP/main_researched.json" || true
+            if [ -s "$RUNNER_TEMP/main_researched.json" ]; then
+              python3 scripts/arvexq_merge_researched.py --date "$D" --newer "$RUNNER_TEMP/main_researched.json" || echo "::warning::researched merge failed"
+            fi
+          fi
           git add $ADD_PATHS
           git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
           git commit -q -m "data(original): netkeiba-all original + scope $D"
@@ -284,6 +297,12 @@ jobs:
             git reset -q --hard origin/main
             tar -xf "$SAVE/gen.tar"
             rm -rf "$SAVE"
+            if git cat-file -e "origin/main:rewrite/data/original_researched/$D.json" 2>/dev/null; then
+              git show "origin/main:rewrite/data/original_researched/$D.json" > "$RUNNER_TEMP/main_researched.json" || true
+              if [ -s "$RUNNER_TEMP/main_researched.json" ]; then
+                python3 scripts/arvexq_merge_researched.py --date "$D" --newer "$RUNNER_TEMP/main_researched.json" || echo "::warning::researched merge failed on retry"
+              fi
+            fi
             python3 scripts/arvexq_attach_original_packs.py --date "$D" || echo "::warning::original pack graft failed on retry"
             git add $ADD_PATHS
             git diff --cached --quiet && { echo "nothing new after regraft"; exit 0; }
