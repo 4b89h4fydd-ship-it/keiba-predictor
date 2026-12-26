@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-27",
+ "version": "danger-v1",
+ "method": "facts-only LightGBM (results archive only; no odds, marks or body weight); 1st/2nd favourite by morning odds with own rank >= 5",
+ "model": {},
+ "checks": {
+  "archiveThrough": "2026-12-26",
+  "errors": [
+   "出馬表が未完成（ネット競馬の一覧57レースのうち53レースが出馬表に無い）。抜けたまま出さない"
+  ],
+  "warnings": []
+ },
+ "races": {
+  "jra-2026-12-27-中山-05": {
+   "track": "中山",
+   "raceNumber": 5,
+   "postTime": "11:50",
+   "title": "2歳新馬",
+   "field": 15,
+   "skipped": "チェックで停止（材料不足）"
+  },
+  "jra-2026-12-27-中山-06": {
+   "track": "中山",
+   "raceNumber": 6,
+   "postTime": "12:40",
+   "title": "2歳新馬",
+   "field": 14,
+   "skipped": "チェックで停止（材料不足）"
+  },
+  "jra-2026-12-27-阪神-04": {
+   "track": "阪神",
+   "raceNumber": 4,
+   "postTime": "11:05",
+   "title": "2歳新馬",
+   "field": 11,
+   "skipped": "チェックで停止（材料不足）"
+  },
+  "jra-2026-12-27-阪神-06": {
+   "track": "阪神",
+   "raceNumber": 6,
+   "postTime": "12:25",
+   "title": "2歳新馬",
+   "field": 18,
+   "skipped": "チェックで停止（材料不足）"
+  }
+ }
+}
