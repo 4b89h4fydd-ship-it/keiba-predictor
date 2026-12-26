@@ -236,6 +236,53 @@ def main():
         check("classify_day: no model -> no seisen",
               "seisen" not in scope4["races"]["nar-2026-12-07-船橋-11"]["categories"])
 
+    # ---- classify_day: seisen pinning (2026-12-26) ----
+    # Once a race enters the 厳選, a later regeneration of the
+    # same date never drops it and never rewrites its entry;
+    # regeneration may only add new picks.
+    with tempfile.TemporaryDirectory() as td:
+        packs = Path(td) / "packs"
+        (packs / "day").mkdir(parents=True)
+        (packs / "race").mkdir()
+        (packs / "win5").mkdir()
+        (packs / "triple-umantan").mkdir()
+        rows = [{"id": "nar-2026-12-07-船橋-11", "circuit": "地方", "track": "船橋",
+                 "raceNumber": 11, "title": "テスト賞Ｃ１", "startTime": "20:00"}]
+        (packs / "day" / "2026-12-07.json").write_text(json.dumps(
+            {"date": "2026-12-07", "races": rows}, ensure_ascii=False))
+        (packs / "race" / "nar-2026-12-07-船橋-11.json").write_text(json.dumps(
+            {"detail": detail("nar-2026-12-07-船橋-11", "地方", "テスト賞Ｃ１",
+                              hs7, block=False)}, ensure_ascii=False))
+        mdir = Path(td) / "model"
+        mdir.mkdir()
+        (mdir / "2026-12-07.json").write_text(json.dumps(
+            {"date": "2026-12-07",
+             "races": {"nar-2026-12-07-船橋-11": blk8}}, ensure_ascii=False))
+        first = S.classify_day("2026-12-07", packs, None, None, mdir)
+        e_first = first["races"]["nar-2026-12-07-船橋-11"]
+        check("pin: first generation selects the race",
+              "seisen" in e_first["categories"])
+        # The model is rebuilt and the race no longer qualifies.
+        (mdir / "2026-12-07.json").write_text(json.dumps(
+            {"date": "2026-12-07",
+             "races": {"nar-2026-12-07-船橋-11": model_block(
+                 [(1, "◎", "A", 0.55), (2, "○", "B", 0.30),
+                  (3, "▲", "B", 0.35), (4, "△", "C", 0.20)])}},
+            ensure_ascii=False))
+        second = S.classify_day("2026-12-07", packs, None, None, mdir,
+                                previous=first)
+        e_second = second["races"]["nar-2026-12-07-船橋-11"]
+        check("pin: once in, never out (entry kept verbatim)",
+              "seisen" in e_second["categories"] and e_second["inScope"]
+              and e_second["seisen"] == e_first["seisen"])
+        third = S.classify_day("2026-12-07", packs, None, None, mdir)
+        check("pin: no previous scope -> drops as before",
+              "seisen" not in third["races"]["nar-2026-12-07-船橋-11"]["categories"])
+        other = S.classify_day("2026-12-07", packs, None, None, mdir,
+                               previous={**first, "date": "2026-12-06"})
+        check("pin: another date's scope pins nothing",
+              "seisen" not in other["races"]["nar-2026-12-07-船橋-11"]["categories"])
+
     # ---- materials: standard time + race quality (trial parity) ----
     with tempfile.TemporaryDirectory() as td:
         arch = Path(td) / "arch"
