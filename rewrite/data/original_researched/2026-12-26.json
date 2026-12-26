@@ -11424,14 +11424,14 @@
     "note": "ハナ候補は4,1,7番で近走の4角位置・先行回数から判定。候補が複数で競り合えば好位〜中団が有利"
    },
    "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "inner",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
     "goingNote": "馬場状態の当日材料はドシエに無く、履歴傾向で判定した",
     "frameNote": "innerRatio1.051・middleRatio0.987・outerRatio0.978で内が最も高くinnerと判定した",
-    "note": "venueTendencyはsurface frontRate0.903・frontWinRate0.633・closerRate0.03、1400m距離帯もfrontRate0.931と前残りが極めて強くfrontと判定した。todaySameCourseは0レースのためhistoryで判定"
+    "note": "venueTendencyはsurface frontRate0.903・frontWinRate0.633・closerRate0.03、1400m距離帯もfrontRate0.931と前残りが極めて強くfrontと判定した。todaySameCourseは0レースのためhistoryで判定",
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "neutral",
+    "innerOuterSource": "history",
+    "todayRaces": 11
    },
    "horses": [
     {
@@ -11793,7 +11793,8 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T20:36:49+09:00"
+   "researchedAt": "2026-12-26T20:36:49+09:00",
+   "biasRefreshedAt": "2026-12-26T20:39:23+09:00"
   },
   "nar-2026-12-26-水沢-01": {
    "version": "original-v2",
@@ -17871,11 +17872,6 @@
     "note": "ハナ候補は12番だけで、3番・10番が追走する形。速い馬が1頭だけなら前が有利で、当日の高知10レースの実測も3着内の先行圏が17/30頭（frontRate0.567）と前有利を裏付ける。外寄り16/30頭で外の差しも少し利くが、後方一辺倒の馬が届く形ではない"
    },
    "bias": {
-    "frontBack": "front",
-    "frontBackSource": "today",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 10,
     "goingNote": "当日高知ダート確定10レースの実測で、3着内30頭の内訳は先行圏17頭・中団圏10頭・後方圏3頭（frontRate0.567）。前有利は履歴傾向（frontWinRate0.538）とも一致する",
     "frameNote": "当日実測の3着内は内寄り10頭・外寄り16頭（outerRate0.533）で外がやや有利。ただし高知は内側ほど砂が深く、1枠の出遅れは不利という見方は残す",
     "note": "バイアスは当日実測（確定10レース）で判定した。11Rの結果は診断時点で静的API未反映のため、実測は10レース分",
@@ -17884,7 +17880,12 @@
      "appliedAt": "2026-12-26T20:36:49+09:00",
      "finishedKochiRaces": 10,
      "note": "高知ファイナル専用手順：当日の高知全レース終了後、その日の実測がそろった状態で診断した"
-    }
+    },
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 11
    },
    "horses": [
     {
@@ -18099,7 +18100,8 @@
     ],
     "note": "軸8は関門通過馬（勝率12%・必要10.0倍に対し19.9倍）。相手10は同じ展開（前〜好位）で来る◎。単勝の買い判定はvalueAssessmentに記録"
    },
-   "researchedAt": "2026-12-26T20:36:49+09:00"
+   "researchedAt": "2026-12-26T20:36:49+09:00",
+   "biasRefreshedAt": "2026-12-26T20:39:23+09:00"
   },
   "jra-2026-12-26-中山-10": {
    "version": "original-v2",
