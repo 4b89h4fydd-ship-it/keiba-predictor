@@ -1,12 +1,12 @@
 {
  "date": "2026-12-26",
- "updatedAt": "2026-12-26T12:15:34+09:00",
+ "updatedAt": "2026-12-26T12:23:25+09:00",
  "races": {
   "nar-2026-12-26-佐賀-05": [
    {
     "number": 5,
     "name": "レディオガガ",
-    "winOdds": 4,
+    "winOdds": 11.2,
     "role": "win"
    }
   ],
@@ -14,7 +14,7 @@
    {
     "number": 2,
     "name": "フェレスアダマス",
-    "winOdds": 8.8,
+    "winOdds": 4,
     "role": "win"
    }
   ],
@@ -22,7 +22,7 @@
    {
     "number": 5,
     "name": "リリーサンライズ",
-    "winOdds": 10.0,
+    "winOdds": 3.4,
     "role": "win"
    }
   ],
@@ -30,7 +30,7 @@
    {
     "number": 1,
     "name": "ダイメイミラクル",
-    "winOdds": 4.2,
+    "winOdds": 5.6,
     "role": "win"
    }
   ],
@@ -38,7 +38,7 @@
    {
     "number": 9,
     "name": "ツトムユニバース",
-    "winOdds": 7.8,
+    "winOdds": 11.2,
     "role": "win"
    }
   ],
@@ -62,7 +62,7 @@
    {
     "number": 9,
     "name": "ホットジュピター",
-    "winOdds": 6.5,
+    "winOdds": 4,
     "role": "winPlace"
    }
   ],
@@ -78,25 +78,25 @@
    {
     "number": 1,
     "name": "キミノスキナアイス",
-    "winOdds": 40.1,
+    "winOdds": 41.7,
     "role": "winPlace"
    },
    {
     "number": 3,
     "name": "チェリーロード",
-    "winOdds": 25.1,
+    "winOdds": 26.1,
     "role": "winPlace"
    },
    {
     "number": 8,
     "name": "サンエイチェリー",
-    "winOdds": 28.6,
+    "winOdds": 29.8,
     "role": "winPlace"
    },
    {
     "number": 9,
     "name": "タイセイアルーア",
-    "winOdds": 20,
+    "winOdds": 20.8,
     "role": "winPlace"
    }
   ],
@@ -104,13 +104,13 @@
    {
     "number": 1,
     "name": "カリフィア",
-    "winOdds": 3.2,
+    "winOdds": 3.3,
     "role": "win"
    },
    {
     "number": 9,
     "name": "リンクルリンク",
-    "winOdds": 27.2,
+    "winOdds": 28.6,
     "role": "winPlace"
    }
   ],
@@ -118,13 +118,13 @@
    {
     "number": 4,
     "name": "フリーウィーリング",
-    "winOdds": 27.6,
+    "winOdds": 28.6,
     "role": "winPlace"
    },
    {
     "number": 8,
     "name": "ヴィグルズマン",
-    "winOdds": 6.1,
+    "winOdds": 6.3,
     "role": "win"
    }
   ],
@@ -132,13 +132,13 @@
    {
     "number": 1,
     "name": "グットフォーチュン",
-    "winOdds": 15.7,
+    "winOdds": 15.9,
     "role": "winPlace"
    },
    {
     "number": 2,
     "name": "ミキノヒストリー",
-    "winOdds": 2.7,
+    "winOdds": 2.6,
     "role": "winPlace"
    },
    {
@@ -152,7 +152,7 @@
    {
     "number": 8,
     "name": "アーリーレッグ",
-    "winOdds": 5.6,
+    "winOdds": 5.8,
     "role": "win"
    }
   ],
@@ -160,19 +160,19 @@
    {
     "number": 2,
     "name": "ハクシンマルペンサ",
-    "winOdds": 8.5,
+    "winOdds": 9.9,
     "role": "winPlace"
    },
    {
     "number": 9,
     "name": "タワーリシチ",
-    "winOdds": 28.3,
+    "winOdds": 16.4,
     "role": "winPlace"
    },
    {
     "number": 10,
     "name": "ヴィヴィッドムーン",
-    "winOdds": 35.4,
+    "winOdds": 32.8,
     "role": "win"
    }
   ],
@@ -180,7 +180,7 @@
    {
     "number": 7,
     "name": "コスモデュアリズム",
-    "winOdds": 5.4,
+    "winOdds": 6.3,
     "role": "win"
    }
   ],
@@ -188,7 +188,7 @@
    {
     "number": 2,
     "name": "ザガラ",
-    "winOdds": 1.1,
+    "winOdds": 1.2,
     "role": "win"
    }
   ]
