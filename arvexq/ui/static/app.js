@@ -596,23 +596,26 @@
     var c = String((detail && detail.circuit) || '');
     return c === '中央' || c === 'JRA';
   }
-  /* The JRA detail form (owner decision 2026-12-23 noon):
+  /* The JRA detail form (owner decision 2026-12-23 noon;
+     the bets axis replaced by owner decision 2026-12-26):
      both mark sets side by side, the overlap presented as
-     the selection, and the bets on the app's own axis —
-     the same construction as the app-only fallback.  The
-     fused order and the narrowed set are not rendered
-     for 中央. */
+     the selection, and the bets on the researched (Muse)
+     marks' axis when the race carries them — the app's own
+     axis only when it does not.  The fused order and the
+     narrowed set are not rendered for 中央. */
   function appendJraSections(wrap, detail, check) {
     wrap.appendChild(fusionSection('自前印（アプリ）', [fusionMarksLine(check.own)]));
     wrap.appendChild(fusionSection('Muse印', [fusionMarksLine(check.claude)]));
     wrap.appendChild(fusionSection('被り印（選出）', fusionOverlapLines(check)));
-    var bets = fusionBets(detail, check.own,
-      check.own.map(function (m) { return m.number; }));
+    var axisMarks = check.claude.length ? check.claude : check.own;
+    var bets = fusionBets(detail, axisMarks,
+      axisMarks.map(function (m) { return m.number; }));
     if (bets) {
       var out = scratchedNumbers(detail);
-      var axis = check.own.filter(function (m) { return !out[m.number]; })[0];
+      var axis = axisMarks.filter(function (m) { return !out[m.number]; })[0];
       wrap.appendChild(fusionSection(
-        '買い目一覧（自前◎' + (axis ? axis.number : '') + '軸・' +
+        '買い目一覧（' + (check.claude.length ? 'Muse◎' : '自前◎') +
+          (axis ? axis.number : '') + '軸・' +
           bets.full.points + '点＝' + fusionYen(bets.full.points) + '）',
         bets.full.lines));
     }
@@ -843,16 +846,25 @@
       wrap.appendChild(fusionSection('融合印', [fusionMarksLine(check.fused)], true));
       wrap.appendChild(fusionSection('被り印（両方に挙がった馬）',
         fusionOverlapLines(check)));
-      var bets = fusionBets(detail, check.fused, check.pool);
+      /* Bets axis (owner decision 2026-12-26, replacing the
+         fused-◎ axis of 2026-12-22): the researched
+         (Muse) marks when the race carries them — the
+         fused order stays on screen above as a side-by-side
+         section only, and its pool with it. */
+      var axisMarks = check.claude.length ? check.claude : check.fused;
+      var axisPool = check.claude.length
+        ? check.claude.map(function (m) { return m.number; }) : check.pool;
+      var bets = fusionBets(detail, axisMarks, axisPool);
       if (bets) {
         wrap.appendChild(fusionSection(
           '絞るならこれ！（' + bets.narrow.points + '点＝' + fusionYen(bets.narrow.points) + '）',
           bets.narrow.lines));
         wrap.appendChild(fusionSection(
-          '買い目一覧（融合◎' + check.fused[0].number + '軸・' + bets.full.points +
+          '買い目一覧（' + (check.claude.length ? 'Muse◎' : '融合◎') +
+            axisMarks[0].number + '軸・' + bets.full.points +
             '点＝' + fusionYen(bets.full.points) + '）',
-          bets.full.lines.concat(['プール' + check.pool.length + '頭＝' +
-            check.pool.slice().sort(function (a, b) { return a - b; }).join('.') +
+          bets.full.lines.concat(['プール' + axisPool.length + '頭＝' +
+            axisPool.slice().sort(function (a, b) { return a - b; }).join('.') +
             '（3着欄だけ広げる3着対策入り）'])));
       }
       return wrap;
@@ -869,16 +881,27 @@
     lack.appendChild(el('div', 'fusion-line',
       '不足：' + check.missing.join('、')));
     wrap.appendChild(lack);
-    if (!strict && check.own.length) {
-      wrap.appendChild(fusionSection('自前印（アプリ）', [fusionMarksLine(check.own)]));
-      var fb = fusionBets(detail, check.own,
-        check.own.map(function (m) { return m.number; }));
+    if (!strict && (check.claude.length || check.own.length)) {
+      /* Whichever mark sets are there are shown; the bets
+         axis is the researched (Muse) marks when the race
+         carries them (owner decision 2026-12-26), the app's
+         own marks only when it does not. */
+      if (check.own.length) {
+        wrap.appendChild(fusionSection('自前印（アプリ）', [fusionMarksLine(check.own)]));
+      }
+      if (check.claude.length) {
+        wrap.appendChild(fusionSection('Muse印', [fusionMarksLine(check.claude)]));
+      }
+      var fbMarks = check.claude.length ? check.claude : check.own;
+      var fbLabel = check.claude.length ? 'Muse印のみ' : 'アプリ印のみ';
+      var fb = fusionBets(detail, fbMarks,
+        fbMarks.map(function (m) { return m.number; }));
       if (fb) {
         wrap.appendChild(fusionSection(
-          '絞るならこれ！（アプリ印のみ・' + fb.narrow.points + '点＝' +
+          '絞るならこれ！（' + fbLabel + '・' + fb.narrow.points + '点＝' +
             fusionYen(fb.narrow.points) + '）', fb.narrow.lines));
         wrap.appendChild(fusionSection(
-          '買い目一覧（アプリ印のみ・' + fb.full.points + '点＝' +
+          '買い目一覧（' + fbLabel + '・' + fb.full.points + '点＝' +
             fusionYen(fb.full.points) + '）', fb.full.lines));
       }
     }
@@ -1062,9 +1085,20 @@
     });
     var fp = fourPillarByNumber(detail);
     var num = null;
-    Object.keys(fp).forEach(function (k) {
-      if (fp[k] && fp[k].mark === '◎') num = Number(k);
+    /* Researched axis (owner decision 2026-12-26): when the
+       race carries the researched (Muse) marks — attached
+       by renderRaceBets as detail.claudeAxisMarks — their ◎
+       heads this page; the original block's ◎ and the issued
+       ◎ below are only the fallbacks. */
+    var axis = Array.isArray(detail.claudeAxisMarks) ? detail.claudeAxisMarks : [];
+    axis.forEach(function (m) {
+      if (m && m.mark === '◎') num = Number(m.number);
     });
+    if (num == null) {
+      Object.keys(fp).forEach(function (k) {
+        if (fp[k] && fp[k].mark === '◎') num = Number(k);
+      });
+    }
     if (num == null) {
       var marks = marksByNumber(detail);
       Object.keys(marks).forEach(function (k) {
@@ -2788,7 +2822,13 @@
       /* 買い目 gate (owner, 2026-12-20): the bets beyond the ◎'s
          複勝 are put forward only on races with an 期待値馬. */
       detail.hasSignals = signalEntries(pair[2], id).length > 0;
-      done(detail);
+      /* The day's researched (Muse) marks ride along so
+         the 複勝 and the ワイド can sit on their axis
+         (owner decision 2026-12-26). */
+      return loadClaudeMarks(detail.date).then(function (cm) {
+        detail.claudeAxisMarks = claudeMarksList(cm, id);
+        done(detail);
+      });
     }).catch(function () { renderMessage('レース情報がありません'); });
   }
 
@@ -2799,6 +2839,19 @@
      ワイド the publisher deals was shown nowhere (owner
      report, Nagoya 9R). */
   function wideBetLine(detail) {
+    /* Researched axis (owner decision 2026-12-26): with the
+       researched (Muse) marks on the race (attached by
+       renderRaceBets as detail.claudeAxisMarks), the ワイド
+       is their ◎-○ and ◎-▲; the published plan's line below
+       is read only when the race carries no researched
+       marks. */
+    var axis = Array.isArray(detail.claudeAxisMarks) ? detail.claudeAxisMarks : [];
+    var byMark = {};
+    axis.forEach(function (m) { if (m && m.mark) byMark[String(m.mark)] = Number(m.number); });
+    if (byMark['◎'] != null && byMark['○'] != null && byMark['▲'] != null) {
+      return 'ワイド ' + byMark['◎'] + '-' + byMark['○'] + '・' +
+        byMark['◎'] + '-' + byMark['▲'];
+    }
     var plan = detail.preRaceBet || {};
     var items = Array.isArray(plan.items) ? plan.items : [];
     var pairs = [];
