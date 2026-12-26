@@ -51,14 +51,17 @@
    "inScope": false
   },
   "jra-2026-12-26-中山-09": {
-   "categories": [],
+   "categories": [
+    "win5"
+   ],
    "grade": null,
    "circuit": "jra",
-   "inScope": false
+   "inScope": true
   },
   "jra-2026-12-26-中山-10": {
    "categories": [
-    "graded"
+    "graded",
+    "win5"
    ],
    "grade": "JG1",
    "circuit": "jra",
@@ -66,7 +69,8 @@
   },
   "jra-2026-12-26-中山-11": {
    "categories": [
-    "graded"
+    "graded",
+    "win5"
    ],
    "grade": "G1",
    "circuit": "jra",
@@ -161,14 +165,17 @@
    "inScope": false
   },
   "jra-2026-12-26-阪神-10": {
-   "categories": [],
+   "categories": [
+    "win5"
+   ],
    "grade": null,
    "circuit": "jra",
-   "inScope": false
+   "inScope": true
   },
   "jra-2026-12-26-阪神-11": {
    "categories": [
-    "graded"
+    "graded",
+    "win5"
    ],
    "grade": "G2",
    "circuit": "jra",
