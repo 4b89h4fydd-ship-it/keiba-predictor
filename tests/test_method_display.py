@@ -68,6 +68,21 @@ class MethodDisplayTest(unittest.TestCase):
         self.assertIn("'配当重視'", body)
         self.assertIn("'届いた馬なし'", body)
 
+    def test_bets_axis_group_format(self):
+        # Owner's standing bet notation (2026-12-26): axis first,
+        # partners dot-joined behind a hyphen (ワイド 2-5.6.9);
+        # 3連複 nagashi collapses the same way and is rendered
+        # (before this change the app drew win/wide only).
+        body = self._fn("methodBetsPanel", "installMethodDetail")
+        self.assertIn("methodPairGroup(hit.wide)", body)
+        self.assertIn("methodPairGroup(val.wide)", body)
+        self.assertIn("methodTrioLine(val.trio)", body)
+        pairs = self._fn("methodPairGroup", "methodTrioLine")
+        self.assertIn("partners.join('.')", pairs)
+        trio = self._fn("methodTrioLine", "methodBetsPanel")
+        self.assertIn("'3連複 '", trio)
+        self.assertIn("'3連複（ボックス） '", trio)
+
     def test_styles(self):
         self.assertIn(".method-win-badge", self.css)
         self.assertIn("background:#dc2626", self.css)
