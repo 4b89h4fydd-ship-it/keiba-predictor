@@ -1597,6 +1597,50 @@
      plan alone is what the bets page (#/win5/bets) shows.
      Returns null when the file carries no usable plan, so the
      caller falls back to win5Runners. */
+  /* Combined-probability figure for a narrowed plan's total
+     line: two decimals under 10%, where one decimal would
+     round a 0.33% plan to 0.3% (the method sample carried
+     約0.56%). */
+  function comboPct(p) {
+    if (p == null || !isFinite(p)) return '';
+    var v = Number(p) * 100;
+    return (v >= 10 ? v.toFixed(1) : v.toFixed(2)) + '%';
+  }
+
+  /* One stage-1 candidate of the 2026-12-26 method rule, in
+     the form the owner settled the night before (WIN5 and
+     triple lists): the frame-coloured horse number, the name,
+     the own (researched) win percentage as the red badge, the
+     win odds and the role tag （的中率／配当／市場／両方) — the
+     same figures the published plan was narrowed from, so the
+     candidate list and the plan read on one base.  A race
+     whose file carries no methodCandidates keeps the older
+     runner rows. */
+  function methodCandidateRow(c) {
+    var box = el('div', 'method-horse jushoshiki-cand');
+    var head = el('div', 'method-horse-head');
+    var frame = c.frame >= 1 && c.frame <= 8 ? c.frame : 1;
+    head.appendChild(el('span', 'method-num waku' + frame, String(c.number)));
+    head.appendChild(el('span', 'method-horse-name', String(c.name || '')));
+    if (typeof c.winProbability === 'number') {
+      head.appendChild(el('span', 'method-win-badge', formatProb(c.winProbability)));
+    }
+    box.appendChild(head);
+    var sub = el('div', 'method-horse-sub');
+    var oddsText = formatOdds(c.winOdds);
+    if (oddsText) sub.appendChild(el('span', null, '単勝 ' + oddsText + '倍'));
+    if (c.role) sub.appendChild(el('span', 'jushoshiki-role', String(c.role)));
+    box.appendChild(sub);
+    return box;
+  }
+  function methodCandidatesBox(race) {
+    var rows = race && Array.isArray(race.methodCandidates) ? race.methodCandidates : [];
+    if (!rows.length) return null;
+    var box = el('div', 'jushoshiki-cands');
+    rows.forEach(function (c) { if (c) box.appendChild(methodCandidateRow(c)); });
+    return box;
+  }
+
   function win5PlanRunners(race, body) {
     var plans = body && body.plans ? body.plans : null;
     var honsen = plans && plans.honsen && Array.isArray(plans.honsen.legs) ? plans.honsen
@@ -1665,6 +1709,16 @@
       races.forEach(function (race) {
         var li = el('li');
         li.appendChild(jushoshikiRaceLink(race));
+        /* Method-rule files carry the stage-1 candidates in
+           the owner-settled form (see methodCandidateRow); the
+           narrowed plan itself is the bets page and the total
+           below.  Older files keep the plan-runner rows. */
+        var mcBox = methodCandidatesBox(race);
+        if (mcBox) {
+          li.appendChild(mcBox);
+          list.appendChild(li);
+          return;
+        }
         var rows = win5PlanRunners(race, body) || win5Runners(race);
         rows.forEach(function (r) {
           /* the big % is the estimate the plan is ordered by
@@ -1686,7 +1740,9 @@
       var plan = body && body.plan;
       if (plan && plan.points) {
         app.appendChild(el('p', 'bets-sum',
-          '合計 ' + plan.points + '点（' + (plan.points * 100).toLocaleString('ja-JP') + '円）'));
+          '合計 ' + plan.points + '点（' + (plan.points * 100).toLocaleString('ja-JP') + '円）'
+          + (typeof plan.hitProbability === 'number'
+              ? '・組み合わせ勝率 ' + comboPct(plan.hitProbability) : '')));
       }
       /* Fusion candidate comparison (2026-12-22 night;
          gate removed 2026-12-23, owner order "トリプル、
@@ -1926,6 +1982,11 @@
       races.forEach(function (race) {
         var li = el('li');
         li.appendChild(jushoshikiRaceLink(race));
+        /* Method-rule files: the stage-1 candidates in the
+           owner-settled form above the narrowed pairs (the
+           same display rule as the WIN5 list). */
+        var mcBox = methodCandidatesBox(race);
+        if (mcBox) li.appendChild(mcBox);
         var shown = {};
         tripleItems.push({ race: race, li: li, shown: shown });
         var planView = triplePlanPairs(race, body);
@@ -2988,7 +3049,9 @@
         });
         var unit = Number(p.unitYen) || 100;
         box.appendChild(el('p', 'bets-sum',
-          '合計 ' + p.points + '点（' + (p.points * unit).toLocaleString('ja-JP') + '円）'));
+          '合計 ' + p.points + '点（' + (p.points * unit).toLocaleString('ja-JP') + '円）'
+          + (typeof p.hitProbability === 'number'
+              ? '・組み合わせ勝率 ' + comboPct(p.hitProbability) : '')));
       }
       renderPlan(plan, null);
       app.appendChild(box);
@@ -3047,7 +3110,9 @@
            not displayed; 2026-12-21: the combined plan, as posted). */
         var unit = Number(posted.unitYen) || 100;
         var pts = renderLegs(posted.legs.map(function (leg) { return leg.pairs || []; }), null);
-        box.appendChild(el('p', 'bets-sum', '合計 ' + pts + '点（' + (pts * unit).toLocaleString('ja-JP') + '円）'));
+        box.appendChild(el('p', 'bets-sum', '合計 ' + pts + '点（' + (pts * unit).toLocaleString('ja-JP') + '円）'
+          + (typeof posted.hitProbability === 'number'
+              ? '・組み合わせ勝率 ' + comboPct(posted.hitProbability) : '')));
       } else {
         var points = renderLegs(races.map(function (race) {
           return Array.isArray(race.selected) ? race.selected : [];
