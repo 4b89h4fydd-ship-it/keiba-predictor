@@ -15,112 +15,128 @@
      "name": "ガラベイヤ",
      "winProbability": 0.1981,
      "winOdds": 3.9,
-     "marketProbability": 0.203534
+     "marketProbability": 0.203534,
+     "frame": 4
     },
     {
      "number": 9,
      "name": "マキシマムドライブ",
      "winProbability": 0.1761,
      "winOdds": 4.9,
-     "marketProbability": 0.161996
+     "marketProbability": 0.161996,
+     "frame": 5
     },
     {
      "number": 2,
      "name": "フェルミアーク",
      "winProbability": 0.1056,
      "winOdds": 6.2,
-     "marketProbability": 0.128029
+     "marketProbability": 0.128029,
+     "frame": 1
     },
     {
      "number": 12,
      "name": "アイルドリアン",
      "winProbability": 0.1016,
      "winOdds": 7.7,
-     "marketProbability": 0.103089
+     "marketProbability": 0.103089,
+     "frame": 6
     },
     {
      "number": 1,
      "name": "ララバニュルス",
      "winProbability": 0.0955,
      "winOdds": 8.0,
-     "marketProbability": 0.099223
+     "marketProbability": 0.099223,
+     "frame": 1
     },
     {
      "number": 4,
      "name": "ドリーミングアップ",
      "winProbability": 0.08,
      "winOdds": 9.4,
-     "marketProbability": 0.084445
+     "marketProbability": 0.084445,
+     "frame": 2
     },
     {
      "number": 5,
      "name": "スミッコディスコ",
      "winProbability": 0.0596,
      "winOdds": 16.5,
-     "marketProbability": 0.048108
+     "marketProbability": 0.048108,
+     "frame": 3
     },
     {
      "number": 14,
      "name": "ゴールドスター",
      "winProbability": 0.0379,
      "winOdds": 21.5,
-     "marketProbability": 0.03692
+     "marketProbability": 0.03692,
+     "frame": 7
     },
     {
      "number": 10,
      "name": "サクセスカラー",
      "winProbability": 0.0275,
      "winOdds": 35.3,
-     "marketProbability": 0.022487
+     "marketProbability": 0.022487,
+     "frame": 5
     },
     {
      "number": 16,
      "name": "ルージュブリッツ",
      "winProbability": 0.0249,
      "winOdds": 35.3,
-     "marketProbability": 0.022487
+     "marketProbability": 0.022487,
+     "frame": 8
     },
     {
      "number": 13,
      "name": "ヴェナートル",
      "winProbability": 0.0216,
      "winOdds": 51.1,
-     "marketProbability": 0.015534
+     "marketProbability": 0.015534,
+     "frame": 7
     },
     {
      "number": 11,
      "name": "マサノユニコーン",
      "winProbability": 0.0175,
      "winOdds": 36.5,
-     "marketProbability": 0.021747
+     "marketProbability": 0.021747,
+     "frame": 6
     },
     {
      "number": 6,
      "name": "カラヴァジェスティ",
      "winProbability": 0.0172,
      "winOdds": 50.7,
-     "marketProbability": 0.015656
+     "marketProbability": 0.015656,
+     "frame": 3
     },
     {
      "number": 3,
      "name": "ヒラボクカレラ",
      "winProbability": 0.014,
      "winOdds": 47.9,
-     "marketProbability": 0.016572
+     "marketProbability": 0.016572,
+     "frame": 2
     },
     {
      "number": 7,
      "name": "バシレウスシチー",
      "winProbability": 0.014,
      "winOdds": 62.9,
-     "marketProbability": 0.01262
+     "marketProbability": 0.01262,
+     "frame": 4
     },
     {
      "number": 15,
      "name": "イスラコラソン",
      "winProbability": 0.009,
      "winOdds": 105.1,
-     "marketProbability": 0.007553
+     "marketProbability": 0.007553,
+     "frame": 8
     }
    ],
    "oddsUpdatedAt": "12:44:00",
@@ -154,6 +170,58 @@
      "winProb": 0.0955,
      "reason": "1番ララバニュルス。単勝6.9倍・市場確率11.5%で、このレースの市場3番手。"
     }
+   ],
+   "methodCandidates": [
+    {
+     "number": 9,
+     "name": "マキシマムドライブ",
+     "winProbability": 0.15,
+     "marketProbability": 0.161996,
+     "rank": 2,
+     "role": "両方",
+     "winOdds": 4.9,
+     "frame": 5
+    },
+    {
+     "number": 8,
+     "name": "ガラベイヤ",
+     "winProbability": 0.12,
+     "marketProbability": 0.203534,
+     "rank": 1,
+     "role": "市場",
+     "winOdds": 3.9,
+     "frame": 4
+    },
+    {
+     "number": 12,
+     "name": "アイルドリアン",
+     "winProbability": 0.12,
+     "marketProbability": 0.103089,
+     "rank": 4,
+     "role": "配当",
+     "winOdds": 7.7,
+     "frame": 6
+    },
+    {
+     "number": 2,
+     "name": "フェルミアーク",
+     "winProbability": 0.1,
+     "marketProbability": 0.128029,
+     "rank": 3,
+     "role": "的中率",
+     "winOdds": 6.2,
+     "frame": 1
+    },
+    {
+     "number": 4,
+     "name": "ドリーミングアップ",
+     "winProbability": 0.1,
+     "marketProbability": 0.084445,
+     "rank": 6,
+     "role": "配当",
+     "winOdds": 9.4,
+     "frame": 2
+    }
    ]
   },
   {
@@ -168,84 +236,96 @@
      "name": "タガノアバンドーネ",
      "winProbability": 0.204,
      "winOdds": 4.1,
-     "marketProbability": 0.19304
+     "marketProbability": 0.19304,
+     "frame": 5
     },
     {
      "number": 11,
      "name": "レッドイステル",
      "winProbability": 0.1473,
      "winOdds": 7.2,
-     "marketProbability": 0.109926
+     "marketProbability": 0.109926,
+     "frame": 8
     },
     {
      "number": 8,
      "name": "サンライズケヴィン",
      "winProbability": 0.1349,
      "winOdds": 4.9,
-     "marketProbability": 0.161524
+     "marketProbability": 0.161524,
+     "frame": 6
     },
     {
      "number": 5,
      "name": "ルクスフレンジー",
      "winProbability": 0.1283,
      "winOdds": 5.7,
-     "marketProbability": 0.138854
+     "marketProbability": 0.138854,
+     "frame": 5
     },
     {
      "number": 9,
      "name": "ジャイアンバローズ",
      "winProbability": 0.1224,
      "winOdds": 5.0,
-     "marketProbability": 0.158293
+     "marketProbability": 0.158293,
+     "frame": 7
     },
     {
      "number": 4,
      "name": "タガノアニマシオン",
      "winProbability": 0.0838,
      "winOdds": 11.0,
-     "marketProbability": 0.071951
+     "marketProbability": 0.071951,
+     "frame": 4
     },
     {
      "number": 2,
      "name": "インザモーメント",
      "winProbability": 0.0494,
      "winOdds": 15.3,
-     "marketProbability": 0.05173
+     "marketProbability": 0.05173,
+     "frame": 2
     },
     {
      "number": 7,
      "name": "オリーブグリーン",
      "winProbability": 0.045,
      "winOdds": 19.9,
-     "marketProbability": 0.039772
+     "marketProbability": 0.039772,
+     "frame": 6
     },
     {
      "number": 12,
      "name": "メイショウシナノ",
      "winProbability": 0.03,
      "winOdds": 27.4,
-     "marketProbability": 0.028886
+     "marketProbability": 0.028886,
+     "frame": 8
     },
     {
      "number": 3,
      "name": "メイショウコガシラ",
      "winProbability": 0.0283,
      "winOdds": 32.9,
-     "marketProbability": 0.024057
+     "marketProbability": 0.024057,
+     "frame": 3
     },
     {
      "number": 10,
      "name": "ルーラーリッチ",
      "winProbability": 0.0183,
      "winOdds": 62.7,
-     "marketProbability": 0.012623
+     "marketProbability": 0.012623,
+     "frame": 7
     },
     {
      "number": 1,
      "name": "マーシヴィガラス",
      "winProbability": 0.0083,
      "winOdds": 84.7,
-     "marketProbability": 0.009344
+     "marketProbability": 0.009344,
+     "frame": 1
     }
    ],
    "oddsUpdatedAt": "12:44:00",
@@ -279,6 +359,58 @@
      "winProb": 0.1349,
      "reason": "8番サンライズケヴィン。単勝5.5倍・市場確率14.4%で、このレースの市場3番手。"
     }
+   ],
+   "methodCandidates": [
+    {
+     "number": 9,
+     "name": "ジャイアンバローズ",
+     "winProbability": 0.15,
+     "marketProbability": 0.158293,
+     "rank": 3,
+     "role": "両方",
+     "winOdds": 5.0,
+     "frame": 7
+    },
+    {
+     "number": 5,
+     "name": "ルクスフレンジー",
+     "winProbability": 0.12,
+     "marketProbability": 0.138854,
+     "rank": 4,
+     "role": "的中率",
+     "winOdds": 5.7,
+     "frame": 5
+    },
+    {
+     "number": 6,
+     "name": "タガノアバンドーネ",
+     "winProbability": 0.11,
+     "marketProbability": 0.19304,
+     "rank": 1,
+     "role": "市場",
+     "winOdds": 4.1,
+     "frame": 5
+    },
+    {
+     "number": 11,
+     "name": "レッドイステル",
+     "winProbability": 0.1,
+     "marketProbability": 0.109926,
+     "rank": 5,
+     "role": "的中率",
+     "winOdds": 7.2,
+     "frame": 8
+    },
+    {
+     "number": 4,
+     "name": "タガノアニマシオン",
+     "winProbability": 0.09,
+     "marketProbability": 0.071951,
+     "rank": 6,
+     "role": "配当",
+     "winOdds": 11.0,
+     "frame": 4
+    }
    ]
   },
   {
@@ -293,70 +425,80 @@
      "name": "エコロデュエル",
      "winProbability": 0.591218,
      "winOdds": 1.3,
-     "marketProbability": 0.602102
+     "marketProbability": 0.602102,
+     "frame": 2
     },
     {
      "number": 3,
      "name": "ディナースタ",
      "winProbability": 0.120091,
      "winOdds": 6.1,
-     "marketProbability": 0.128317
+     "marketProbability": 0.128317,
+     "frame": 3
     },
     {
      "number": 8,
      "name": "スマイルスルー",
      "winProbability": 0.096073,
      "winOdds": 8.6,
-     "marketProbability": 0.091015
+     "marketProbability": 0.091015,
+     "frame": 7
     },
     {
      "number": 4,
      "name": "コレクテイニア",
      "winProbability": 0.063519,
      "winOdds": 13.3,
-     "marketProbability": 0.058852
+     "marketProbability": 0.058852,
+     "frame": 4
     },
     {
      "number": 10,
      "name": "シホノスペランツァ",
      "winProbability": 0.046581,
      "winOdds": 18.0,
-     "marketProbability": 0.043485
+     "marketProbability": 0.043485,
+     "frame": 8
     },
     {
      "number": 5,
      "name": "フォージドブリック",
      "winProbability": 0.03176,
      "winOdds": 24.2,
-     "marketProbability": 0.032344
+     "marketProbability": 0.032344,
+     "frame": 5
     },
     {
      "number": 1,
      "name": "メイショウアツイタ",
      "winProbability": 0.019072,
      "winOdds": 46.6,
-     "marketProbability": 0.016797
+     "marketProbability": 0.016797,
+     "frame": 1
     },
     {
      "number": 9,
      "name": "タイキフロリゼル",
      "winProbability": 0.013251,
      "winOdds": 70.7,
-     "marketProbability": 0.011071
+     "marketProbability": 0.011071,
+     "frame": 8
     },
     {
      "number": 7,
      "name": "メイショウソウセキ",
      "winProbability": 0.010529,
      "winOdds": 89.4,
-     "marketProbability": 0.008755
+     "marketProbability": 0.008755,
+     "frame": 7
     },
     {
      "number": 6,
      "name": "パープルアドミラル",
      "winProbability": 0.007907,
      "winOdds": 107.8,
-     "marketProbability": 0.007261
+     "marketProbability": 0.007261,
+     "frame": 6
     }
    ],
    "oddsUpdatedAt": "12:44:00",
@@ -386,6 +528,58 @@
      "winProb": 0.096073,
      "reason": "8番スマイルスルー。単勝8.0倍・市場確率9.6%で、このレースの市場3番手。"
     }
+   ],
+   "methodCandidates": [
+    {
+     "number": 2,
+     "name": "エコロデュエル",
+     "winProbability": 0.21,
+     "marketProbability": 0.602102,
+     "rank": 1,
+     "role": "両方",
+     "winOdds": 1.3,
+     "frame": 2
+    },
+    {
+     "number": 3,
+     "name": "ディナースタ",
+     "winProbability": 0.15,
+     "marketProbability": 0.128317,
+     "rank": 2,
+     "role": "両方",
+     "winOdds": 6.1,
+     "frame": 3
+    },
+    {
+     "number": 8,
+     "name": "スマイルスルー",
+     "winProbability": 0.13,
+     "marketProbability": 0.091015,
+     "rank": 3,
+     "role": "配当",
+     "winOdds": 8.6,
+     "frame": 7
+    },
+    {
+     "number": 10,
+     "name": "シホノスペランツァ",
+     "winProbability": 0.12,
+     "marketProbability": 0.043485,
+     "rank": 5,
+     "role": "配当",
+     "winOdds": 18.0,
+     "frame": 8
+    },
+    {
+     "number": 5,
+     "name": "フォージドブリック",
+     "winProbability": 0.1,
+     "marketProbability": 0.032344,
+     "rank": 6,
+     "role": "配当",
+     "winOdds": 24.2,
+     "frame": 5
+    }
    ]
   },
   {
@@ -400,98 +594,112 @@
      "name": "ダイヤモンドノット",
      "winProbability": 0.2637,
      "winOdds": 2.5,
-     "marketProbability": 0.318231
+     "marketProbability": 0.318231,
+     "frame": 4
     },
     {
      "number": 7,
      "name": "ルガル",
      "winProbability": 0.2082,
      "winOdds": 5.1,
-     "marketProbability": 0.155996
+     "marketProbability": 0.155996,
+     "frame": 5
     },
     {
      "number": 1,
      "name": "カヴァレリッツォ",
      "winProbability": 0.1582,
      "winOdds": 5.6,
-     "marketProbability": 0.142068
+     "marketProbability": 0.142068,
+     "frame": 1
     },
     {
      "number": 8,
      "name": "シックスペンス",
      "winProbability": 0.0816,
      "winOdds": 8.9,
-     "marketProbability": 0.089391
+     "marketProbability": 0.089391,
+     "frame": 5
     },
     {
      "number": 13,
      "name": "ウインマーベル",
      "winProbability": 0.0665,
      "winOdds": 15.3,
-     "marketProbability": 0.051999
+     "marketProbability": 0.051999,
+     "frame": 8
     },
     {
      "number": 9,
      "name": "マイネルチケット",
      "winProbability": 0.0479,
      "winOdds": 22.5,
-     "marketProbability": 0.035359
+     "marketProbability": 0.035359,
+     "frame": 6
     },
     {
      "number": 6,
      "name": "エコロヴァルツ",
      "winProbability": 0.0379,
      "winOdds": 18.2,
-     "marketProbability": 0.043713
+     "marketProbability": 0.043713,
+     "frame": 4
     },
     {
      "number": 14,
      "name": "ヤブサメ",
      "winProbability": 0.0349,
      "winOdds": 17.8,
-     "marketProbability": 0.044695
+     "marketProbability": 0.044695,
+     "frame": 8
     },
     {
      "number": 3,
      "name": "ヤマニンアルリフラ",
      "winProbability": 0.0264,
      "winOdds": 37.8,
-     "marketProbability": 0.021047
+     "marketProbability": 0.021047,
+     "frame": 3
     },
     {
      "number": 12,
      "name": "ダノンマッキンリー",
      "winProbability": 0.0251,
      "winOdds": 28.0,
-     "marketProbability": 0.028414
+     "marketProbability": 0.028414,
+     "frame": 7
     },
     {
      "number": 4,
      "name": "エーティーマクフィ",
      "winProbability": 0.0183,
      "winOdds": 27.1,
-     "marketProbability": 0.029357
+     "marketProbability": 0.029357,
+     "frame": 3
     },
     {
      "number": 11,
      "name": "トライアンフパス",
      "winProbability": 0.0137,
      "winOdds": 42.6,
-     "marketProbability": 0.018676
+     "marketProbability": 0.018676,
+     "frame": 7
     },
     {
      "number": 10,
      "name": "ヤンキーバローズ",
      "winProbability": 0.0124,
      "winOdds": 58.9,
-     "marketProbability": 0.013507
+     "marketProbability": 0.013507,
+     "frame": 6
     },
     {
      "number": 2,
      "name": "アルテヴェローチェ",
      "winProbability": 0.0053,
      "winOdds": 105.4,
-     "marketProbability": 0.007548
+     "marketProbability": 0.007548,
+     "frame": 2
     }
    ],
    "oddsUpdatedAt": "12:44:00",
@@ -525,6 +733,58 @@
      "winProb": 0.1582,
      "reason": "1番カヴァレリッツォ。単勝5.7倍・市場確率13.9%で、このレースの市場3番手。"
     }
+   ],
+   "methodCandidates": [
+    {
+     "number": 5,
+     "name": "ダイヤモンドノット",
+     "winProbability": 0.16,
+     "marketProbability": 0.318231,
+     "rank": 1,
+     "role": "両方",
+     "winOdds": 2.5,
+     "frame": 4
+    },
+    {
+     "number": 1,
+     "name": "カヴァレリッツォ",
+     "winProbability": 0.14,
+     "marketProbability": 0.142068,
+     "rank": 3,
+     "role": "両方",
+     "winOdds": 5.6,
+     "frame": 1
+    },
+    {
+     "number": 8,
+     "name": "シックスペンス",
+     "winProbability": 0.11,
+     "marketProbability": 0.089391,
+     "rank": 4,
+     "role": "配当",
+     "winOdds": 8.9,
+     "frame": 5
+    },
+    {
+     "number": 9,
+     "name": "マイネルチケット",
+     "winProbability": 0.1,
+     "marketProbability": 0.035359,
+     "rank": 8,
+     "role": "配当",
+     "winOdds": 22.5,
+     "frame": 6
+    },
+    {
+     "number": 7,
+     "name": "ルガル",
+     "winProbability": 0.09,
+     "marketProbability": 0.155996,
+     "rank": 2,
+     "role": "的中率",
+     "winOdds": 5.1,
+     "frame": 5
+    }
    ]
   },
   {
@@ -539,119 +799,136 @@
      "name": "ショウナンガレオン",
      "winProbability": 0.271,
      "winOdds": 2.8,
-     "marketProbability": 0.283295
+     "marketProbability": 0.283295,
+     "frame": 2
     },
     {
      "number": 2,
      "name": "オンユアマークス",
      "winProbability": 0.262,
      "winOdds": 3.0,
-     "marketProbability": 0.264409
+     "marketProbability": 0.264409,
+     "frame": 1
     },
     {
      "number": 15,
      "name": "ソブリオ",
      "winProbability": 0.1332,
      "winOdds": 6.4,
-     "marketProbability": 0.123941
+     "marketProbability": 0.123941,
+     "frame": 8
     },
     {
      "number": 1,
      "name": "ノヴァヴェローチェ",
      "winProbability": 0.1021,
      "winOdds": 8.3,
-     "marketProbability": 0.095569
+     "marketProbability": 0.095569,
+     "frame": 1
     },
     {
      "number": 11,
      "name": "スタースポット",
      "winProbability": 0.0538,
      "winOdds": 12.6,
-     "marketProbability": 0.062954
+     "marketProbability": 0.062954,
+     "frame": 6
     },
     {
      "number": 3,
      "name": "デアグランツ",
      "winProbability": 0.0494,
      "winOdds": 17.6,
-     "marketProbability": 0.04507
+     "marketProbability": 0.04507,
+     "frame": 2
     },
     {
      "number": 14,
      "name": "ダノンカンタービレ",
      "winProbability": 0.0308,
      "winOdds": 30.0,
-     "marketProbability": 0.026441
+     "marketProbability": 0.026441,
+     "frame": 7
     },
     {
      "number": 10,
      "name": "キャピタルストーン",
      "winProbability": 0.021,
      "winOdds": 41.1,
-     "marketProbability": 0.0193
+     "marketProbability": 0.0193,
+     "frame": 5
     },
     {
      "number": 13,
      "name": "アゴルディーノ",
      "winProbability": 0.0203,
      "winOdds": 33.1,
-     "marketProbability": 0.023965
+     "marketProbability": 0.023965,
+     "frame": 7
     },
     {
      "number": 6,
      "name": "サトノセブンス",
      "winProbability": 0.0194,
      "winOdds": 58.4,
-     "marketProbability": 0.013583
+     "marketProbability": 0.013583,
+     "frame": 3
     },
     {
      "number": 12,
      "name": "ショウナンバトレニ",
      "winProbability": 0.0137,
      "winOdds": 53.2,
-     "marketProbability": 0.01491
+     "marketProbability": 0.01491,
+     "frame": 6
     },
     {
      "number": 9,
      "name": "オンザボー",
      "winProbability": 0.005,
      "winOdds": 136.7,
-     "marketProbability": 0.005803
+     "marketProbability": 0.005803,
+     "frame": 5
     },
     {
      "number": 7,
      "name": "ベルウッドディープ",
      "winProbability": 0.0049,
      "winOdds": 159.1,
-     "marketProbability": 0.004986
+     "marketProbability": 0.004986,
+     "frame": 4
     },
     {
      "number": 5,
      "name": "トロカアニマダ",
      "winProbability": 0.0038,
      "winOdds": 181.0,
-     "marketProbability": 0.004382
+     "marketProbability": 0.004382,
+     "frame": 3
     },
     {
      "number": 8,
      "name": "ポルトブルー",
      "winProbability": 0.0036,
      "winOdds": 172.9,
-     "marketProbability": 0.004588
+     "marketProbability": 0.004588,
+     "frame": 4
     },
     {
      "number": 16,
      "name": "アラータス",
      "winProbability": 0.0036,
      "winOdds": 192.5,
-     "marketProbability": 0.004121
+     "marketProbability": 0.004121,
+     "frame": 8
     },
     {
      "number": 17,
      "name": "イドム",
      "winProbability": 0.0023,
      "winOdds": 295.5,
-     "marketProbability": 0.002684
+     "marketProbability": 0.002684,
+     "frame": 8
     }
    ],
    "oddsUpdatedAt": "12:44:00",
@@ -684,6 +961,58 @@
      "mark": "▲",
      "winProb": 0.1332,
      "reason": "15番ソブリオ。単勝6.3倍・市場確率12.5%で、このレースの市場3番手。"
+    }
+   ],
+   "methodCandidates": [
+    {
+     "number": 2,
+     "name": "オンユアマークス",
+     "winProbability": 0.18,
+     "marketProbability": 0.264409,
+     "rank": 2,
+     "role": "両方",
+     "winOdds": 3.0,
+     "frame": 1
+    },
+    {
+     "number": 4,
+     "name": "ショウナンガレオン",
+     "winProbability": 0.17,
+     "marketProbability": 0.283295,
+     "rank": 1,
+     "role": "市場",
+     "winOdds": 2.8,
+     "frame": 2
+    },
+    {
+     "number": 1,
+     "name": "ノヴァヴェローチェ",
+     "winProbability": 0.14,
+     "marketProbability": 0.095569,
+     "rank": 4,
+     "role": "配当",
+     "winOdds": 8.3,
+     "frame": 1
+    },
+    {
+     "number": 15,
+     "name": "ソブリオ",
+     "winProbability": 0.09,
+     "marketProbability": 0.123941,
+     "rank": 3,
+     "role": "的中率",
+     "winOdds": 6.4,
+     "frame": 8
+    },
+    {
+     "number": 12,
+     "name": "ショウナンバトレニ",
+     "winProbability": 0.08,
+     "marketProbability": 0.01491,
+     "rank": 10,
+     "role": "配当",
+     "winOdds": 53.2,
+     "frame": 6
     }
    ]
   }
