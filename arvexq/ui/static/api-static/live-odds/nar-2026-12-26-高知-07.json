@@ -4,7 +4,7 @@
  "odds": [
   {
    "horse_no": 1,
-   "win_odds": 107.2,
+   "win_odds": 108.2,
    "place_odds_min": 1,
    "place_odds_max": 5.1,
    "popularity": 5,
@@ -14,7 +14,7 @@
   },
   {
    "horse_no": 2,
-   "win_odds": 60.3,
+   "win_odds": 60.9,
    "place_odds_min": null,
    "place_odds_max": null,
    "popularity": 4,
@@ -24,9 +24,9 @@
   },
   {
    "horse_no": 3,
-   "win_odds": 321.8,
+   "win_odds": 324.8,
    "place_odds_min": 3.6,
-   "place_odds_max": 34,
+   "place_odds_max": 34.3,
    "popularity": 7,
    "scratched": false,
    "horse_status": "",
@@ -34,7 +34,7 @@
   },
   {
    "horse_no": 4,
-   "win_odds": 321.8,
+   "win_odds": 324.8,
    "place_odds_min": 9.8,
    "place_odds_max": 99.9,
    "popularity": 7,
@@ -44,9 +44,9 @@
   },
   {
    "horse_no": 5,
-   "win_odds": 56.8,
+   "win_odds": 57.3,
    "place_odds_min": 2.8,
-   "place_odds_max": 25.6,
+   "place_odds_max": 25.8,
    "popularity": 3,
    "scratched": false,
    "horse_status": "",
@@ -54,7 +54,7 @@
   },
   {
    "horse_no": 6,
-   "win_odds": 15.8,
+   "win_odds": 15.9,
    "place_odds_min": 1,
    "place_odds_max": 2,
    "popularity": 2,
@@ -64,9 +64,9 @@
   },
   {
    "horse_no": 7,
-   "win_odds": 321.8,
+   "win_odds": 324.8,
    "place_odds_min": 5.2,
-   "place_odds_max": 50.8,
+   "place_odds_max": 51.2,
    "popularity": 7,
    "scratched": false,
    "horse_status": "",
@@ -84,9 +84,9 @@
   },
   {
    "horse_no": 9,
-   "win_odds": 241.4,
+   "win_odds": 243.6,
    "place_odds_min": 3.6,
-   "place_odds_max": 34,
+   "place_odds_max": 34.3,
    "popularity": 6,
    "scratched": false,
    "horse_status": "",
@@ -94,8 +94,8 @@
   }
  ],
  "oddsSource": "NAR公式",
- "oddsUpdatedAt": "2026-12-26T05:09:08.574Z",
- "sourcePublishedAt": "2026-12-26T14:09:00+09:00",
+ "oddsUpdatedAt": "2026-12-26T05:14:03.793Z",
+ "sourcePublishedAt": "2026-12-26T14:13:00+09:00",
  "popularitySource": "NAR公式単勝オッズ順位",
  "sourceUrl": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_babaCode=31&k_raceDate=2026%2F12%2F26&k_raceNo=7"
 }

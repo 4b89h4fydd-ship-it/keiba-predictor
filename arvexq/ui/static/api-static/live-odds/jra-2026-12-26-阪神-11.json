@@ -14,9 +14,9 @@
   },
   {
    "horse_no": 2,
-   "win_odds": 117.6,
+   "win_odds": 119.1,
    "place_odds_min": 11,
-   "place_odds_max": 16.5,
+   "place_odds_max": 16.6,
    "popularity": 14,
    "scratched": false,
    "horse_status": "",
@@ -24,9 +24,9 @@
   },
   {
    "horse_no": 3,
-   "win_odds": 40.8,
-   "place_odds_min": 4.8,
-   "place_odds_max": 7.2,
+   "win_odds": 39.9,
+   "place_odds_min": 4.7,
+   "place_odds_max": 7,
    "popularity": 11,
    "scratched": false,
    "horse_status": "",
@@ -54,9 +54,9 @@
   },
   {
    "horse_no": 6,
-   "win_odds": 19.7,
+   "win_odds": 19.6,
    "place_odds_min": 4,
-   "place_odds_max": 6,
+   "place_odds_max": 5.9,
    "popularity": 7,
    "scratched": false,
    "horse_status": "",
@@ -74,7 +74,7 @@
   },
   {
    "horse_no": 8,
-   "win_odds": 8.9,
+   "win_odds": 9,
    "place_odds_min": 2.8,
    "place_odds_max": 4.1,
    "popularity": 4,
@@ -84,9 +84,9 @@
   },
   {
    "horse_no": 9,
-   "win_odds": 23.9,
-   "place_odds_min": 3.6,
-   "place_odds_max": 5.4,
+   "win_odds": 24,
+   "place_odds_min": 3.7,
+   "place_odds_max": 5.5,
    "popularity": 8,
    "scratched": false,
    "horse_status": "",
@@ -94,9 +94,9 @@
   },
   {
    "horse_no": 10,
-   "win_odds": 61.5,
-   "place_odds_min": 7.3,
-   "place_odds_max": 11,
+   "win_odds": 61.2,
+   "place_odds_min": 7.2,
+   "place_odds_max": 10.9,
    "popularity": 13,
    "scratched": false,
    "horse_status": "",
@@ -104,7 +104,7 @@
   },
   {
    "horse_no": 11,
-   "win_odds": 41.6,
+   "win_odds": 42,
    "place_odds_min": 5.5,
    "place_odds_max": 8.3,
    "popularity": 12,
@@ -124,7 +124,7 @@
   },
   {
    "horse_no": 13,
-   "win_odds": 15.8,
+   "win_odds": 15.6,
    "place_odds_min": 3,
    "place_odds_max": 4.5,
    "popularity": 5,
@@ -134,8 +134,8 @@
   },
   {
    "horse_no": 14,
-   "win_odds": 17.3,
-   "place_odds_min": 3,
+   "win_odds": 17.4,
+   "place_odds_min": 3.1,
    "place_odds_max": 4.5,
    "popularity": 6,
    "scratched": false,
@@ -144,8 +144,8 @@
   }
  ],
  "oddsSource": "JRA公式",
- "oddsUpdatedAt": "2026-12-26T05:09:11.510039Z",
- "sourcePublishedAt": "2026-12-26T14:08:00+09:00",
+ "oddsUpdatedAt": "2026-12-26T05:14:06.013977Z",
+ "sourcePublishedAt": "2026-12-26T14:13:00+09:00",
  "popularitySource": "JRA公式単勝オッズ順位",
  "sourceUrl": "https://www.jra.go.jp/JRADB/accessO.html"
 }
