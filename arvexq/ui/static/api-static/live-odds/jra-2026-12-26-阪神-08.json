@@ -4,64 +4,78 @@
  "odds": [
   {
    "horse_no": 1,
-   "win_odds": 5.1,
-   "place_odds_min": 2.4,
-   "place_odds_max": 2.9,
-   "popularity": 3,
-   "oddsSource": "netkeiba実オッズ"
+   "win_odds": 4.1,
+   "place_odds_min": 2.5,
+   "place_odds_max": 3.2,
+   "popularity": 2,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "JRA公式"
   },
   {
    "horse_no": 2,
-   "win_odds": 31.5,
-   "place_odds_min": 6.8,
-   "place_odds_max": 7.9,
+   "win_odds": 37.1,
+   "place_odds_min": 7.7,
+   "place_odds_max": 9.2,
    "popularity": 7,
-   "oddsSource": "netkeiba実オッズ"
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "JRA公式"
   },
   {
    "horse_no": 3,
-   "win_odds": 5.2,
-   "place_odds_min": 2.4,
-   "place_odds_max": 3,
-   "popularity": 4,
-   "oddsSource": "netkeiba実オッズ"
+   "win_odds": 6.1,
+   "place_odds_min": 2.8,
+   "place_odds_max": 3.5,
+   "popularity": 6,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "JRA公式"
   },
   {
    "horse_no": 4,
-   "win_odds": 5.9,
-   "place_odds_min": 2.4,
-   "place_odds_max": 3,
-   "popularity": 6,
-   "oddsSource": "netkeiba実オッズ"
+   "win_odds": 6,
+   "place_odds_min": 2.1,
+   "place_odds_max": 2.6,
+   "popularity": 5,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "JRA公式"
   },
   {
    "horse_no": 5,
-   "win_odds": 4.8,
-   "place_odds_min": 2.4,
-   "place_odds_max": 3,
-   "popularity": 2,
-   "oddsSource": "netkeiba実オッズ"
+   "win_odds": 5.1,
+   "place_odds_min": 2.1,
+   "place_odds_max": 2.6,
+   "popularity": 3,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "JRA公式"
   },
   {
    "horse_no": 6,
-   "win_odds": 3.6,
-   "place_odds_min": 1.7,
+   "win_odds": 3.4,
+   "place_odds_min": 1.6,
    "place_odds_max": 1.9,
    "popularity": 1,
-   "oddsSource": "netkeiba実オッズ"
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "JRA公式"
   },
   {
    "horse_no": 7,
-   "win_odds": 5.2,
-   "place_odds_min": 2.7,
-   "place_odds_max": 3.4,
-   "popularity": 5,
-   "oddsSource": "netkeiba実オッズ"
+   "win_odds": 5.9,
+   "place_odds_min": 3.2,
+   "place_odds_max": 4,
+   "popularity": 4,
+   "scratched": false,
+   "horse_status": "",
+   "oddsSource": "JRA公式"
   }
  ],
- "oddsSource": "netkeiba実オッズ",
- "oddsUpdatedAt": "2026-12-26T02:53:36.704Z",
- "sourcePublishedAt": "2026-12-26T11:31:20+09:00",
- "popularitySource": "供給元の人気",
- "sourceUrl": "https://race.netkeiba.com/api/api_get_jra_odds.html?pid=api_get_jra_odds&race_id=202609050708&type=1&sort=odds&compress=0&output=json&action=init"
+ "oddsSource": "JRA公式",
+ "oddsUpdatedAt": "2026-12-26T03:29:56.657357Z",
+ "sourcePublishedAt": "2026-12-26T12:28:00+09:00",
+ "popularitySource": "JRA公式単勝オッズ順位",
+ "sourceUrl": "https://www.jra.go.jp/JRADB/accessO.html"
 }
