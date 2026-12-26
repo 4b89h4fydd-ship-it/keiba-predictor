@@ -10691,14 +10691,14 @@
     "note": "ハナ候補は9,11番で近走の4角位置・先行回数から判定。平均ペースで先行〜好位が有利"
    },
    "bias": {
-    "frontBack": "neutral",
-    "frontBackSource": "history",
-    "innerOuter": "inner",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
     "goingNote": "馬場状態の当日材料はドシエに無く、履歴傾向で判定した",
     "frameNote": "innerRatio1.051・middleRatio0.987・outerRatio0.978で内が最も高くinnerと判定した",
-    "note": "馬場全体はfrontRate0.903と前残りが強いが、1750mの距離帯はfrontRate0.568・frontWinRate0.187・closerRate0.245と差しも届くため、距離帯を優先して前後は中立と判定した。todaySameCourseは0レースのためhistoryで判定"
+    "note": "馬場全体はfrontRate0.903と前残りが強いが、1750mの距離帯はfrontRate0.568・frontWinRate0.187・closerRate0.245と差しも届くため、距離帯を優先して前後は中立と判定した。todaySameCourseは0レースのためhistoryで判定",
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 8
    },
    "horses": [
     {
@@ -10972,7 +10972,8 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T18:49:16+09:00"
+   "researchedAt": "2026-12-26T18:49:16+09:00",
+   "biasRefreshedAt": "2026-12-26T18:53:17+09:00"
   },
   "nar-2026-12-26-佐賀-10": {
    "version": "original-v2",
@@ -10993,14 +10994,14 @@
     "note": "ハナ候補は8,4番で近走の4角位置・先行回数から判定。平均ペースで先行〜好位が有利"
    },
    "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "inner",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
     "goingNote": "馬場状態の当日材料はドシエに無く、履歴傾向で判定した",
     "frameNote": "innerRatio1.051・middleRatio0.987・outerRatio0.978で内が最も高くinnerと判定した",
-    "note": "venueTendencyはsurface frontRate0.903・frontWinRate0.633・closerRate0.03、1400m距離帯もfrontRate0.931と前残りが極めて強くfrontと判定した。todaySameCourseは0レースのためhistoryで判定"
+    "note": "venueTendencyはsurface frontRate0.903・frontWinRate0.633・closerRate0.03、1400m距離帯もfrontRate0.931と前残りが極めて強くfrontと判定した。todaySameCourseは0レースのためhistoryで判定",
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 8
    },
    "horses": [
     {
@@ -11213,7 +11214,8 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T18:49:16+09:00"
+   "researchedAt": "2026-12-26T18:49:16+09:00",
+   "biasRefreshedAt": "2026-12-26T18:53:17+09:00"
   },
   "nar-2026-12-26-佐賀-11": {
    "version": "original-v2",
@@ -11233,14 +11235,14 @@
     "note": "ハナ候補は4番で近走の4角位置・先行回数から判定。単独に近い形で前が残りやすい"
    },
    "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "inner",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
     "goingNote": "馬場状態の当日材料はドシエに無く、履歴傾向で判定した",
     "frameNote": "innerRatio1.051・middleRatio0.987・outerRatio0.978で内が最も高くinnerと判定した",
-    "note": "venueTendencyはsurface frontRate0.903・frontWinRate0.633・closerRate0.03、1400m距離帯もfrontRate0.931と前残りが極めて強くfrontと判定した。todaySameCourseは0レースのためhistoryで判定。当日のタイム傾向（todayTimeTrend）は対象レース0件で判定不能だった"
+    "note": "venueTendencyはsurface frontRate0.903・frontWinRate0.633・closerRate0.03、1400m距離帯もfrontRate0.931と前残りが極めて強くfrontと判定した。todaySameCourseは0レースのためhistoryで判定。当日のタイム傾向（todayTimeTrend）は対象レース0件で判定不能だった",
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 8
    },
    "horses": [
     {
@@ -11513,7 +11515,8 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T18:49:16+09:00"
+   "researchedAt": "2026-12-26T18:49:16+09:00",
+   "biasRefreshedAt": "2026-12-26T18:53:17+09:00"
   },
   "nar-2026-12-26-佐賀-12": {
    "version": "original-v2",
@@ -11535,14 +11538,14 @@
     "note": "ハナ候補は4,1,7番で近走の4角位置・先行回数から判定。候補が複数で競り合えば好位〜中団が有利"
    },
    "bias": {
-    "frontBack": "front",
-    "frontBackSource": "history",
-    "innerOuter": "inner",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
     "goingNote": "馬場状態の当日材料はドシエに無く、履歴傾向で判定した",
     "frameNote": "innerRatio1.051・middleRatio0.987・outerRatio0.978で内が最も高くinnerと判定した",
-    "note": "venueTendencyはsurface frontRate0.903・frontWinRate0.633・closerRate0.03、1400m距離帯もfrontRate0.931と前残りが極めて強くfrontと判定した。todaySameCourseは0レースのためhistoryで判定"
+    "note": "venueTendencyはsurface frontRate0.903・frontWinRate0.633・closerRate0.03、1400m距離帯もfrontRate0.931と前残りが極めて強くfrontと判定した。todaySameCourseは0レースのためhistoryで判定",
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 8
    },
    "horses": [
     {
@@ -11904,7 +11907,8 @@
     "combos": [],
     "note": "オッズ未確認で関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T18:49:16+09:00"
+   "researchedAt": "2026-12-26T18:49:16+09:00",
+   "biasRefreshedAt": "2026-12-26T18:53:17+09:00"
   },
   "nar-2026-12-26-水沢-01": {
    "version": "original-v2",
@@ -17450,14 +17454,14 @@
     "note": "ハナ候補は逃げ馬の2番と先行して勝った7番。2頭の先行争いは平均ペースに収まりやすく、前有利の馬場では好位で運ぶ1300m巧者が残る"
    },
    "bias": {
+    "goingNote": "馬場状態・天候はドシエで不明（未発表）。当日同コース結果は0レースのため履歴で判定",
+    "frameNote": "内外の勝ち率比は内0.982・中0.960・外1.054で、外寄りの枠がやや有利。内枠の過信は禁物",
+    "note": "高知ダート2159レースでfrontRate0.874・frontWinRate0.538・closerRate0.044と前が圧倒的に残る。距離帯1707レースでもfrontRate0.872・closerRate0.040で同じ傾向。当日実測がないため履歴判定",
     "frontBack": "front",
     "frontBackSource": "history",
     "innerOuter": "outer",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態・天候はドシエで不明（未発表）。当日同コース結果は0レースのため履歴で判定",
-    "frameNote": "内外の勝ち率比は内0.982・中0.960・外1.054で、外寄りの枠がやや有利。内枠の過信は禁物",
-    "note": "高知ダート2159レースでfrontRate0.874・frontWinRate0.538・closerRate0.044と前が圧倒的に残る。距離帯1707レースでもfrontRate0.872・closerRate0.040で同じ傾向。当日実測がないため履歴判定"
+    "innerOuterSource": "today",
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -17642,7 +17646,8 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T18:49:16+09:00"
+   "researchedAt": "2026-12-26T18:49:16+09:00",
+   "biasRefreshedAt": "2026-12-26T18:53:17+09:00"
   },
   "nar-2026-12-26-高知-10": {
    "version": "original-v2",
@@ -17663,14 +17668,14 @@
     "note": "ハナ候補は先行する3番と2番。速い馬は少なくペースは平均で、前有利の馬場では好位で運ぶ格上の馬が残る。後方の末脚組は位置取りが鍵"
    },
    "bias": {
+    "goingNote": "馬場状態・天候はドシエで不明（未発表）。当日同コース結果は0レースのため履歴で判定",
+    "frameNote": "内外の勝ち率比は内0.982・中0.960・外1.054で、外寄りの枠がやや有利。内枠の過信は禁物",
+    "note": "高知ダート2159レースでfrontRate0.874・frontWinRate0.538・closerRate0.044と前が圧倒的に残る。距離帯1707レースでもfrontRate0.872・closerRate0.040で同じ傾向。当日実測がないため履歴判定",
     "frontBack": "front",
     "frontBackSource": "history",
     "innerOuter": "outer",
-    "innerOuterSource": "history",
-    "todayRaces": 0,
-    "goingNote": "馬場状態・天候はドシエで不明（未発表）。当日同コース結果は0レースのため履歴で判定",
-    "frameNote": "内外の勝ち率比は内0.982・中0.960・外1.054で、外寄りの枠がやや有利。内枠の過信は禁物",
-    "note": "高知ダート2159レースでfrontRate0.874・frontWinRate0.538・closerRate0.044と前が圧倒的に残る。距離帯1707レースでもfrontRate0.872・closerRate0.040で同じ傾向。当日実測がないため履歴判定"
+    "innerOuterSource": "today",
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -17825,7 +17830,8 @@
     "combos": [],
     "note": "単勝オッズが確認できず関門通過馬がいないため見送り"
    },
-   "researchedAt": "2026-12-26T18:49:16+09:00"
+   "researchedAt": "2026-12-26T18:49:16+09:00",
+   "biasRefreshedAt": "2026-12-26T18:53:17+09:00"
   },
   "nar-2026-12-26-高知-11": {
    "version": "original-v2",
@@ -17847,11 +17853,6 @@
     "note": "ハナ候補は7番・8番・1番の3頭で先行争いは速め。当日実測は6レース時点では前後neutralだったが、7レース目が加わり先行圏11/21頭（frontRate0.524）で前有利に戻り、外寄り13/21頭（outerRate0.619）の外有利は継続した。18:17の読み直しで入れた先行勢への割引を取り消し、前〜好位を外寄りで運べる馬を有利とした。ただし先行3頭の競り合い自体は残るため、逃げ馬が無条件に楽になる形ではない"
    },
    "bias": {
-    "frontBack": "front",
-    "frontBackSource": "today",
-    "innerOuter": "outer",
-    "innerOuterSource": "today",
-    "todayRaces": 7,
     "goingNote": "当日高知ダートの確定7レースを実測し、3着内21頭の内訳は先行圏11頭・後方圏1頭（残り9頭は中団圏）でfrontRate0.524と前が残る。6レース時点のneutral（先行圏5/18頭）から、7レース目の先行勢の好走で前有利に戻った",
     "frameNote": "当日実測の3着内21頭は内寄り6頭・外寄り13頭（outerRate0.619）で外寄りが引き続き強く有利。内枠の馬は外有利分を割引する",
     "note": "朝の判定は履歴ベースで前後=front・内外=outer（todayRaces=0）。18:17時点の実測6レースでは前後がneutralに逆転して読み直したが、その後の実測7レース（3着内21頭: 先行圏11・後方圏1・内寄り6・外寄り13、frontRate0.524・outerRate0.619）では前後がfrontへ再逆転し、内外の外有利は継続した。先行勢への割引を取り消し、前〜好位を外寄りで運べる馬を上げて再び読み直した",
@@ -17891,7 +17892,12 @@
      "morningReversed": false,
      "signature": "front/outer@7",
      "note": "同場・同馬場の当日確定 7 レース分を実測。朝の判定（前後=neutral／内外=outer）と実測（前後=front／内外=outer）が逆転。"
-    }
+    },
+    "frontBack": "front",
+    "frontBackSource": "history",
+    "innerOuter": "outer",
+    "innerOuterSource": "today",
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -18138,7 +18144,8 @@
     "combos": [],
     "note": "読み直しではオッズを確認しないため関門通過馬がおらず見送り"
    },
-   "researchedAt": "2026-12-26T18:49:16+09:00"
+   "researchedAt": "2026-12-26T18:49:16+09:00",
+   "biasRefreshedAt": "2026-12-26T18:53:17+09:00"
   },
   "jra-2026-12-26-中山-10": {
    "version": "original-v2",
