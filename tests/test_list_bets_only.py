@@ -51,7 +51,7 @@ class ListBetsOnlyTest(unittest.TestCase):
 
     def test_venue_fill_appends_data_lack_only(self):
         body = self._fn("fillAimChip", "renderRaceList")
-        self.assertIn("appendDataLackChip(rowSub, detail, cm)", body)
+        self.assertIn("appendDataLackChip(rowSub, detail, pair[0], pair[1])", body)
         self.assertNotIn("見送り", body)
         self.assertNotIn("listBetLines", body)
         self.assertNotIn("loadSeisenPick", body)
@@ -62,7 +62,7 @@ class ListBetsOnlyTest(unittest.TestCase):
         self.assertIn("appendListDataLack(sub, r.id)", body)
         self.assertNotIn("appendListBetChip", body)
         fill = self._fn("appendListDataLack", "fillAimChip")
-        self.assertIn("appendDataLackChip(sub, detail, cm)", fill)
+        self.assertIn("appendDataLackChip(sub, detail, pair[0], pair[1])", fill)
         self.assertNotIn("listBetLines", fill)
 
     def test_racecard_has_no_mark_column(self):
