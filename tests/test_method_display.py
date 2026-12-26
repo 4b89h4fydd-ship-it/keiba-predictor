@@ -89,11 +89,13 @@ class MethodDisplayTest(unittest.TestCase):
         # too — the chip judges by the same methodEntry the
         # detail swap uses, so model-exempt races （新馬戦・障害）,
         # which carry no 自前印， lose the データ不足 chip.
-        # Races without a method entry keep the fusion
-        # judgement below it, unchanged.
+        # Races without a method entry are judged by the
+        # researched marks alone (owner decision 2026-12-26,
+        # second form: they are the only marks the detail
+        # shows).
         body = self._fn("appendDataLackChip", "minutesToOff")
         self.assertIn("methodEntry(method, detail && detail.id)", body)
-        self.assertIn("fusionCheck(detail, claudeMarks).complete", body)
+        self.assertIn("researchedMarksComplete(detail, claudeMarks)", body)
         for caller in ("appendListDataLack", "fillAimChip"):
             start = self.source.index("function " + caller)
             chunk = self.source[start:start + 600]
