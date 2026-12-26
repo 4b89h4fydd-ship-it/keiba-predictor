@@ -12924,7 +12924,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 8
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -13202,7 +13202,7 @@
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
    "researchedAt": "2026-12-26T14:52:22+09:00",
-   "biasRefreshedAt": "2026-12-26T15:13:00+09:00"
+   "biasRefreshedAt": "2026-12-26T14:56:22+09:00"
   },
   "nar-2026-12-26-水沢-10": {
    "version": "original-v2",
@@ -13231,7 +13231,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 8
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -13508,7 +13508,7 @@
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
    "researchedAt": "2026-12-26T14:52:22+09:00",
-   "biasRefreshedAt": "2026-12-26T15:13:00+09:00"
+   "biasRefreshedAt": "2026-12-26T14:56:22+09:00"
   },
   "nar-2026-12-26-水沢-11": {
    "version": "original-v2",
@@ -13536,7 +13536,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 8
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -13814,7 +13814,7 @@
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
    "researchedAt": "2026-12-26T14:52:22+09:00",
-   "biasRefreshedAt": "2026-12-26T15:13:00+09:00"
+   "biasRefreshedAt": "2026-12-26T14:56:22+09:00"
   },
   "nar-2026-12-26-水沢-12": {
    "version": "original-v2",
@@ -13843,7 +13843,7 @@
     "frontBackSource": "history",
     "innerOuter": "neutral",
     "innerOuterSource": "history",
-    "todayRaces": 8
+    "todayRaces": 7
    },
    "horses": [
     {
@@ -14143,7 +14143,7 @@
     "note": "関門を通過した馬がいないため見送り（オッズ未確認を含む）"
    },
    "researchedAt": "2026-12-26T14:52:22+09:00",
-   "biasRefreshedAt": "2026-12-26T15:13:00+09:00"
+   "biasRefreshedAt": "2026-12-26T14:56:22+09:00"
   },
   "nar-2026-12-26-高知-01": {
    "version": "original-v2",
@@ -16793,9 +16793,9 @@
    "gradeRule": "S: 3着内率60%以上 / A: 45%以上 / B: 30%以上 / C: 30%未満",
    "markRule": "印は採用形（自前指数の順位和：best/recent/rate＋nkBest＋本番3着内率）の順に上位から◎○▲△☆を1頭ずつ。注は期待値馬（信号）の馬に付ける（複数いれば順位が上の馬。いないレースには付けない）。最大6頭",
    "going": {
-    "condition": "不明",
-    "weather": "不明",
-    "adjustedHorses": 0
+    "condition": "不良",
+    "weather": "晴",
+    "adjustedHorses": 12
    },
    "ownDataBlend": false,
    "aggregateThrough": "2026-12-25",
@@ -17382,7 +17382,7 @@
     ],
     "note": "本線は◎の複勝。穴は単勝10倍以上で評価が一番高い馬の複勝と、◎・○との3連複1点。穴押さえは◎・○と次の10倍以上の馬（2点で買うなら一緒に）"
    },
-   "researchedAt": "2026-12-26T15:09:19+09:00",
+   "researchedAt": "2026-12-26T15:13:07+09:00",
    "marksForm": "adopted-v52",
    "adoptedForm": {
     "form": "adopted-v52",
