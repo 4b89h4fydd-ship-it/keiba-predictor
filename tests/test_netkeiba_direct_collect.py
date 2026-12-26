@@ -862,6 +862,32 @@ class Run2FixTests(unittest.TestCase):
             self.assertTrue(c1._disk_fresh(
                 "result-runs", cache.get("result-runs", "H2")))
 
+    def test_disk_cache_result_runs_format_version(self):
+        # 2026-12-27分の事故の再現: 着差・通過を取り込む前の
+        # 旧形式キャッシュ（runs_format 無し）は、as_of が対象日
+        # 以降でも鮮度なしとして取り直しの対象になる。
+        with tempfile.TemporaryDirectory() as td:
+            cache = nk.HorseDiskCache(Path(td))
+            legacy = {"kind": "result-runs", "horse_id": "H9",
+                      "as_of": "2026-12-27",
+                      "value": [{"date": "2026-12-01"}]}
+            (Path(td) / "result-runs-H9.json").write_text(
+                json.dumps(legacy), encoding="utf-8")
+            c1 = nk.DayCollector.__new__(nk.DayCollector)
+            c1.date = "2026-12-27"
+            self.assertFalse(c1._disk_fresh(
+                "result-runs", cache.get("result-runs", "H9")))
+            # put は現行形式を刻印し、as_of が対象日以降なら鮮度あり。
+            cache.put("result-runs", "H9", "2026-12-27",
+                      [{"date": "2026-12-01"}])
+            entry = cache.get("result-runs", "H9")
+            self.assertEqual(entry["runs_format"],
+                             nk.RESULT_RUNS_FORMAT_VERSION)
+            self.assertTrue(c1._disk_fresh("result-runs", entry))
+            # 他の種別には刻印しない。
+            cache.put("ped", "H9", "2026-12-27", {"sire": "X"})
+            self.assertNotIn("runs_format", cache.get("ped", "H9"))
+
     def test_page_asset_summary(self):
         html = ('<html><head>'
                 '<script src="https://cdn.example.com/a.js">'
