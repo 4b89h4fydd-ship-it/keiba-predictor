@@ -3850,6 +3850,15 @@ class RateLimiter:
 # 母の産駒一覧は構造情報として鮮度を問わない。
 _DISK_STATIC_KINDS = ("ped", "horse", "mare")
 
+# 過去走（result-runs）キャッシュの形式バージョン。パーサが
+# 新しい項目を取り込むようになったら上げる。古い形式のまま
+# as_of だけ新しいキャッシュを「鮮度あり」として使い続ける
+# と、新項目が永久に欠けたままになる（2026-12-27分：着差・
+# 通過を取り込む修正 c34ce128b0 より前に作られたキャッシュ
+# が対象日向けとして残り、地方の過去走で着差・通過が約1割
+# しか入らなかった事故）。
+RESULT_RUNS_FORMAT_VERSION = 2
+
 
 class HorseDiskCache:
     """馬単位ページ（db.netkeiba）の永続キャッシュ。
@@ -3879,9 +3888,12 @@ class HorseDiskCache:
 
     def put(self, kind: str, hid: str, as_of: str,
             value) -> None:
-        _atomic_write(self._path(kind, hid), {
+        payload = {
             "kind": kind, "horse_id": hid, "as_of": as_of,
-            "value": value})
+            "value": value}
+        if kind == "result-runs":
+            payload["runs_format"] = RESULT_RUNS_FORMAT_VERSION
+        _atomic_write(self._path(kind, hid), payload)
 
 
 # db ページのサーキットブレーカーが開く失敗件数（成功ゼロ
@@ -4808,6 +4820,12 @@ class DayCollector:
         欠けるため取り直す）。"""
         if kind in _DISK_STATIC_KINDS:
             return True
+        if kind == "result-runs" \
+                and (entry or {}).get("runs_format", 1) \
+                < RESULT_RUNS_FORMAT_VERSION:
+            # パーサが着差・通過を取り込む前の形式のキャッシュは、
+            # as_of が対象日以降でも使い回さない（取り直す）。
+            return False
         as_of = (entry or {}).get("as_of") or ""
         return as_of >= self.date
 
