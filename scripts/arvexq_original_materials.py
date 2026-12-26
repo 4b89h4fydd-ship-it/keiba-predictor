@@ -194,8 +194,15 @@ def build_materials(date: str, packs_dir: Path, archive_dir: Path,
     # The scope's 厳選 judgment reads the new-format model file
     # (2026-12-21); it sits next to the researched dir.
     model_dir = researched_dir.parent / "original_model" if researched_dir else None
+    # The previous generation's scope (same date) pins its 厳選
+    # entries: regeneration may only add picks, never drop one
+    # (2026-12-26, see arvexq_original_scope._pin_previous_seisen).
+    previous = None
+    if researched_dir:
+        previous = _load_json(
+            researched_dir.parent / "original_scope" / f"{date}.json")
     scope = scopemod.classify_day(date, packs_dir, researched_dir, config_path,
-                                  model_dir)
+                                  model_dir, previous)
     target = _date.fromisoformat(date)
     archive = Archive(archive_dir, target)
     out_races: dict = {}
