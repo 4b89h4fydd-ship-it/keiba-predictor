@@ -1146,7 +1146,7 @@
    "raceNumber": 2,
    "postTime": "11:15",
    "title": "Ｃ２",
-   "field": 9,
+   "field": 10,
    "oddsSource": "morning-materials",
    "favourites": [
     {
@@ -1169,21 +1169,21 @@
      "reasons": [
       {
        "key": "fig_avg3",
-       "text": "近3走の自前タイム指数がメンバー9頭中9番目",
-       "rank": 9,
-       "of": 9
+       "text": "近3走の自前タイム指数がメンバー10頭中10番目",
+       "rank": 10,
+       "of": 10
       },
       {
        "key": "fig_vs_field",
-       "text": "メンバー内での指数の位置がメンバー9頭中9番目",
-       "rank": 9,
-       "of": 9
+       "text": "メンバー内での指数の位置がメンバー10頭中10番目",
+       "rank": 10,
+       "of": 10
       },
       {
        "key": "behind_avg3",
-       "text": "近3走の勝ち馬との差がメンバー9頭中8番目",
-       "rank": 8,
-       "of": 9
+       "text": "近3走の勝ち馬との差がメンバー10頭中9番目",
+       "rank": 9,
+       "of": 10
       }
      ]
     }
@@ -1815,7 +1815,7 @@
    "raceNumber": 11,
    "postTime": "20:20",
    "title": "歳末特別Ｃ２－１選抜馬",
-   "field": 11,
+   "field": 12,
    "oddsSource": "morning-materials",
    "favourites": [
     {
@@ -1832,7 +1832,7 @@
      "name": "ウィンダミア",
      "popularity": 2,
      "morningOdds": 4.6,
-     "ownRank": 3,
+     "ownRank": 4,
      "jockey": "岡村卓弥",
      "danger": false
     }
