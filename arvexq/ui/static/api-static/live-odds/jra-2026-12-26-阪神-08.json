@@ -5,63 +5,63 @@
   {
    "horse_no": 1,
    "win_odds": 5.1,
-   "place_odds_min": 2.3,
-   "place_odds_max": 2.7,
-   "popularity": 4,
+   "place_odds_min": 2.4,
+   "place_odds_max": 2.9,
+   "popularity": 3,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 2,
-   "win_odds": 29.7,
-   "place_odds_min": 6.4,
-   "place_odds_max": 7.2,
+   "win_odds": 31.5,
+   "place_odds_min": 6.8,
+   "place_odds_max": 7.9,
    "popularity": 7,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 3,
-   "win_odds": 5.1,
-   "place_odds_min": 2.5,
+   "win_odds": 5.2,
+   "place_odds_min": 2.4,
    "place_odds_max": 3,
-   "popularity": 5,
+   "popularity": 4,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 4,
-   "win_odds": 6.6,
+   "win_odds": 5.9,
    "place_odds_min": 2.4,
-   "place_odds_max": 2.9,
+   "place_odds_max": 3,
    "popularity": 6,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 5,
-   "win_odds": 5,
+   "win_odds": 4.8,
    "place_odds_min": 2.4,
-   "place_odds_max": 2.8,
-   "popularity": 3,
+   "place_odds_max": 3,
+   "popularity": 2,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 6,
-   "win_odds": 3.7,
-   "place_odds_min": 1.9,
-   "place_odds_max": 2.1,
+   "win_odds": 3.6,
+   "place_odds_min": 1.7,
+   "place_odds_max": 1.9,
    "popularity": 1,
    "oddsSource": "netkeiba実オッズ"
   },
   {
    "horse_no": 7,
-   "win_odds": 4.7,
-   "place_odds_min": 2.9,
-   "place_odds_max": 3.5,
-   "popularity": 2,
+   "win_odds": 5.2,
+   "place_odds_min": 2.7,
+   "place_odds_max": 3.4,
+   "popularity": 5,
    "oddsSource": "netkeiba実オッズ"
   }
  ],
  "oddsSource": "netkeiba実オッズ",
- "oddsUpdatedAt": "2026-12-26T02:28:16.729Z",
- "sourcePublishedAt": "2026-12-26T10:30:50+09:00",
+ "oddsUpdatedAt": "2026-12-26T02:37:33.491Z",
+ "sourcePublishedAt": "2026-12-26T11:31:20+09:00",
  "popularitySource": "供給元の人気",
  "sourceUrl": "https://race.netkeiba.com/api/api_get_jra_odds.html?pid=api_get_jra_odds&race_id=202609050708&type=1&sort=odds&compress=0&output=json&action=init"
 }
