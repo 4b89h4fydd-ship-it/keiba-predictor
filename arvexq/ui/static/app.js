@@ -596,26 +596,21 @@
     var c = String((detail && detail.circuit) || '');
     return c === '中央' || c === 'JRA';
   }
-  /* The JRA detail form (owner decision 2026-12-23 noon;
-     the bets axis replaced by owner decision 2026-12-26):
-     both mark sets side by side, the overlap presented as
-     the selection, and the bets on the researched (Muse)
-     marks' axis when the race carries them — the app's own
-     axis only when it does not.  The fused order and the
-     narrowed set are not rendered for 中央. */
+  /* The JRA detail form (owner decision 2026-12-26,
+     replacing the 2026-12-23 noon form): the researched
+     (Muse) marks alone — no app marks beside them, no
+     overlap section — and the bets on their axis.  The
+     fused order and the narrowed set are not rendered
+     for 中央. */
   function appendJraSections(wrap, detail, check) {
-    wrap.appendChild(fusionSection('自前印（アプリ）', [fusionMarksLine(check.own)]));
     wrap.appendChild(fusionSection('Muse印', [fusionMarksLine(check.claude)]));
-    wrap.appendChild(fusionSection('被り印（選出）', fusionOverlapLines(check)));
-    var axisMarks = check.claude.length ? check.claude : check.own;
-    var bets = fusionBets(detail, axisMarks,
-      axisMarks.map(function (m) { return m.number; }));
+    var bets = fusionBets(detail, check.claude,
+      check.claude.map(function (m) { return m.number; }));
     if (bets) {
       var out = scratchedNumbers(detail);
-      var axis = axisMarks.filter(function (m) { return !out[m.number]; })[0];
+      var axis = check.claude.filter(function (m) { return !out[m.number]; })[0];
       wrap.appendChild(fusionSection(
-        '買い目一覧（' + (check.claude.length ? 'Muse◎' : '自前◎') +
-          (axis ? axis.number : '') + '軸・' +
+        '買い目一覧（Muse◎' + (axis ? axis.number : '') + '軸・' +
           bets.full.points + '点＝' + fusionYen(bets.full.points) + '）',
         bets.full.lines));
     }
@@ -832,36 +827,42 @@
      the app's own marks and the bets built from them.  A
      中央 race renders the JRA form instead (see
      appendJraSections). */
+  /* Whether the researched (Muse) marks are there to
+     carry a display: a ◎ and at least five marks — the
+     same bar fusionCheck sets for the Muse side. */
+  function researchedMarksComplete(detail, claudeMarks) {
+    var claude = claudeMarksList(claudeMarks, detail && detail.id);
+    var symbols = {};
+    claude.forEach(function (m) { symbols[m.mark] = true; });
+    return claude.length >= 5 && !!symbols['◎'];
+  }
+  /* The detail's marks block (owner decision 2026-12-26,
+     replacing the side-by-side forms of 2026-12-22/23):
+     the researched (Muse) marks alone carry the display
+     and the bets — no 自前印 / 融合印 beside them and no
+     被り section.  A race whose researched marks are not
+     there gets データ不足 and no marks at all; the app's
+     own marks never fill in.  (fusionCheck itself is
+     unchanged: its completeness still gates the 厳選
+     exclusion elsewhere, exactly as before.) */
   function fusionBox(detail, claudeMarks, strict) {
     var check = fusionCheck(detail, claudeMarks);
     var wrap = el('div', 'fusion-box');
     wrap.style.marginTop = '14px';
-    if (check.complete) {
+    if (researchedMarksComplete(detail, claudeMarks)) {
       if (isJraCircuit(detail)) {
         appendJraSections(wrap, detail, check);
         return wrap;
       }
-      wrap.appendChild(fusionSection('自前印（アプリ）', [fusionMarksLine(check.own)]));
       wrap.appendChild(fusionSection('Muse印', [fusionMarksLine(check.claude)]));
-      wrap.appendChild(fusionSection('融合印', [fusionMarksLine(check.fused)], true));
-      wrap.appendChild(fusionSection('被り印（両方に挙がった馬）',
-        fusionOverlapLines(check)));
-      /* Bets axis (owner decision 2026-12-26, replacing the
-         fused-◎ axis of 2026-12-22): the researched
-         (Muse) marks when the race carries them — the
-         fused order stays on screen above as a side-by-side
-         section only, and its pool with it. */
-      var axisMarks = check.claude.length ? check.claude : check.fused;
-      var axisPool = check.claude.length
-        ? check.claude.map(function (m) { return m.number; }) : check.pool;
-      var bets = fusionBets(detail, axisMarks, axisPool);
+      var axisPool = check.claude.map(function (m) { return m.number; });
+      var bets = fusionBets(detail, check.claude, axisPool);
       if (bets) {
         wrap.appendChild(fusionSection(
           '絞るならこれ！（' + bets.narrow.points + '点＝' + fusionYen(bets.narrow.points) + '）',
           bets.narrow.lines));
         wrap.appendChild(fusionSection(
-          '買い目一覧（' + (check.claude.length ? 'Muse◎' : '融合◎') +
-            axisMarks[0].number + '軸・' + bets.full.points +
+          '買い目一覧（Muse◎' + check.claude[0].number + '軸・' + bets.full.points +
             '点＝' + fusionYen(bets.full.points) + '）',
           bets.full.lines.concat(['プール' + axisPool.length + '頭＝' +
             axisPool.slice().sort(function (a, b) { return a - b; }).join('.') +
@@ -879,32 +880,8 @@
     lh.style.fontSize = '13px';
     lack.appendChild(lh);
     lack.appendChild(el('div', 'fusion-line',
-      '不足：' + check.missing.join('、')));
+      '不足：' + (check.claude.length ? 'Muse印がそろっていない' : 'Muse印が無い')));
     wrap.appendChild(lack);
-    if (!strict && (check.claude.length || check.own.length)) {
-      /* Whichever mark sets are there are shown; the bets
-         axis is the researched (Muse) marks when the race
-         carries them (owner decision 2026-12-26), the app's
-         own marks only when it does not. */
-      if (check.own.length) {
-        wrap.appendChild(fusionSection('自前印（アプリ）', [fusionMarksLine(check.own)]));
-      }
-      if (check.claude.length) {
-        wrap.appendChild(fusionSection('Muse印', [fusionMarksLine(check.claude)]));
-      }
-      var fbMarks = check.claude.length ? check.claude : check.own;
-      var fbLabel = check.claude.length ? 'Muse印のみ' : 'アプリ印のみ';
-      var fb = fusionBets(detail, fbMarks,
-        fbMarks.map(function (m) { return m.number; }));
-      if (fb) {
-        wrap.appendChild(fusionSection(
-          '絞るならこれ！（' + fbLabel + '・' + fb.narrow.points + '点＝' +
-            fusionYen(fb.narrow.points) + '）', fb.narrow.lines));
-        wrap.appendChild(fusionSection(
-          '買い目一覧（' + fbLabel + '・' + fb.full.points + '点＝' +
-            fusionYen(fb.full.points) + '）', fb.full.lines));
-      }
-    }
     return wrap;
   }
   /* データ不足 chip for a race list row (owner order,
@@ -931,10 +908,12 @@
        entry (see renderRace), so the list judges by the same
        place.  Model-exempt races （新馬戦・障害） carry no
        自前印 and would otherwise keep the chip even though
-       their detail is fully built.  A race with no method
-       entry keeps the fusion judgement below, unchanged. */
+       their detail is fully built.  Otherwise the list is
+       judged by the researched marks alone (owner decision
+       2026-12-26: they are the only marks the detail
+       shows), so the chip and the detail never disagree. */
     if (methodEntry(method, detail && detail.id)) return;
-    if (!fusionCheck(detail, claudeMarks).complete) {
+    if (!researchedMarksComplete(detail, claudeMarks)) {
       container.appendChild(dataLackChip());
     }
   }
