@@ -103,7 +103,7 @@
    "inScope": true,
    "seisen": {
     "category": "堅い",
-    "reason": "新形式の◎14番アメリカンステラは3着内率73%のS評価で、2番手に25%の差をつけた抜けた形。",
+    "reason": "新形式の◎14番アメリカンステラは3着内率66%のS評価で、2番手に20%の差をつけた抜けた形。",
     "plan": [
      {
       "kind": "単勝",
@@ -294,7 +294,7 @@
     ],
     "horseNumber": 7,
     "horseName": "エコロアレス",
-    "morningOdds": 1.4,
+    "morningOdds": 1.0,
     "reasons": [
      "近走のスピードが上位",
      "この距離での時計が上位",
@@ -369,35 +369,10 @@
    "inScope": false
   },
   "nar-2026-12-26-高知-03": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：キャリアが合っている・近走の着順が安定している・距離が前走と近い。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        7
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 7,
-    "horseName": "メイプルリッジ",
-    "morningOdds": 2.2,
-    "reasons": [
-     "キャリアが合っている",
-     "近走の着順が安定している",
-     "距離が前走と近い"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-26-高知-04": {
    "categories": [
@@ -469,35 +444,10 @@
    "inScope": false
   },
   "nar-2026-12-26-高知-11": {
-   "categories": [
-    "seisen"
-   ],
+   "categories": [],
    "grade": null,
    "circuit": "nar",
-   "inScope": true,
-   "seisen": {
-    "category": "鉄板",
-    "reason": "朝の1番人気のうち、データで市場がまだ評価しきれていない馬。理由：近走のスピードが上位・前に行ける（先行力がある）・キャリアが合っている。",
-    "plan": [
-     {
-      "kind": "単勝",
-      "label": "鉄板",
-      "combos": [
-       [
-        10
-       ]
-      ]
-     }
-    ],
-    "horseNumber": 10,
-    "horseName": "クレド",
-    "morningOdds": 3.7,
-    "reasons": [
-     "近走のスピードが上位",
-     "前に行ける（先行力がある）",
-     "キャリアが合っている"
-    ]
-   }
+   "inScope": false
   },
   "nar-2026-12-26-高知-12": {
    "categories": [
