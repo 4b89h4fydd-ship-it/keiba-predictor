@@ -4,8 +4,8 @@
  "odds": [
   {
    "horse_no": 1,
-   "win_odds": 81.4,
-   "place_odds_min": 10.7,
+   "win_odds": 81.8,
+   "place_odds_min": 10.8,
    "place_odds_max": 15.1,
    "popularity": 17,
    "scratched": false,
@@ -14,7 +14,7 @@
   },
   {
    "horse_no": 2,
-   "win_odds": 10.1,
+   "win_odds": 10,
    "place_odds_min": 3.1,
    "place_odds_max": 4.2,
    "popularity": 5,
@@ -44,9 +44,9 @@
   },
   {
    "horse_no": 5,
-   "win_odds": 13.6,
+   "win_odds": 13.4,
    "place_odds_min": 3.1,
-   "place_odds_max": 4.3,
+   "place_odds_max": 4.2,
    "popularity": 6,
    "scratched": false,
    "horse_status": "",
@@ -54,10 +54,10 @@
   },
   {
    "horse_no": 6,
-   "win_odds": 46.4,
+   "win_odds": 46.6,
    "place_odds_min": 9.6,
    "place_odds_max": 13.5,
-   "popularity": 12,
+   "popularity": 13,
    "scratched": false,
    "horse_status": "",
    "oddsSource": "JRA公式"
@@ -77,14 +77,14 @@
    "win_odds": 46.5,
    "place_odds_min": 2.6,
    "place_odds_max": 3.5,
-   "popularity": 13,
+   "popularity": 12,
    "scratched": false,
    "horse_status": "",
    "oddsSource": "JRA公式"
   },
   {
    "horse_no": 9,
-   "win_odds": 60.2,
+   "win_odds": 60.3,
    "place_odds_min": 11.5,
    "place_odds_max": 16.2,
    "popularity": 14,
@@ -114,7 +114,7 @@
   },
   {
    "horse_no": 12,
-   "win_odds": 17.5,
+   "win_odds": 17.6,
    "place_odds_min": 4.5,
    "place_odds_max": 6.2,
    "popularity": 10,
@@ -144,9 +144,9 @@
   },
   {
    "horse_no": 15,
-   "win_odds": 79.1,
-   "place_odds_min": 13,
-   "place_odds_max": 18.2,
+   "win_odds": 79.5,
+   "place_odds_min": 12.8,
+   "place_odds_max": 17.9,
    "popularity": 16,
    "scratched": false,
    "horse_status": "",
@@ -154,9 +154,9 @@
   },
   {
    "horse_no": 16,
-   "win_odds": 72.5,
-   "place_odds_min": 12.2,
-   "place_odds_max": 17.2,
+   "win_odds": 72.9,
+   "place_odds_min": 12.3,
+   "place_odds_max": 17.3,
    "popularity": 15,
    "scratched": false,
    "horse_status": "",
@@ -166,7 +166,7 @@
    "horse_no": 17,
    "win_odds": 17,
    "place_odds_min": 6.1,
-   "place_odds_max": 8.4,
+   "place_odds_max": 8.5,
    "popularity": 9,
    "scratched": false,
    "horse_status": "",
@@ -174,8 +174,8 @@
   }
  ],
  "oddsSource": "JRA公式",
- "oddsUpdatedAt": "2026-12-26T04:24:11.540595Z",
- "sourcePublishedAt": "2026-12-26T13:23:00+09:00",
+ "oddsUpdatedAt": "2026-12-26T04:29:15.168552Z",
+ "sourcePublishedAt": "2026-12-26T13:28:00+09:00",
  "popularitySource": "JRA公式単勝オッズ順位",
  "sourceUrl": "https://www.jra.go.jp/JRADB/accessO.html"
 }
