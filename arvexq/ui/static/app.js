@@ -900,8 +900,17 @@
     b.style.marginLeft = '6px';
     return b;
   }
-  function appendDataLackChip(container, detail, claudeMarks) {
+  function appendDataLackChip(container, detail, claudeMarks, method) {
     if (!container) return;
+    /* A race the day's method file carries counts as complete
+       on the list too (owner decision, 2026-12-26, 案B): the
+       detail swaps to the method display on exactly this
+       entry (see renderRace), so the list judges by the same
+       place.  Model-exempt races （新馬戦・障害） carry no
+       自前印 and would otherwise keep the chip even though
+       their detail is fully built.  A race with no method
+       entry keeps the fusion judgement below, unchanged. */
+    if (methodEntry(method, detail && detail.id)) return;
     if (!fusionCheck(detail, claudeMarks).complete) {
       container.appendChild(dataLackChip());
     }
@@ -2377,8 +2386,8 @@
      mark a race whose materials are not all there). */
   function appendListDataLack(sub, id) {
     loadRaceWithLiveOdds(id).then(function (detail) {
-      return loadClaudeMarks().then(function (cm) {
-        if (sub.parentNode) appendDataLackChip(sub, detail, cm);
+      return Promise.all([loadClaudeMarks(), loadMethod()]).then(function (pair) {
+        if (sub.parentNode) appendDataLackChip(sub, detail, pair[0], pair[1]);
       });
     }).catch(function () { /* no pack: the row keeps its time only */ });
   }
@@ -2390,8 +2399,8 @@
   function fillAimChip(sub, id) {
     var rowSub = sub;
     loadRaceWithLiveOdds(id).then(function (detail) {
-      return loadClaudeMarks().then(function (cm) {
-        appendDataLackChip(rowSub, detail, cm);
+      return Promise.all([loadClaudeMarks(), loadMethod()]).then(function (pair) {
+        appendDataLackChip(rowSub, detail, pair[0], pair[1]);
       });
     }).catch(function () { /* no pack: no marker */ });
   }
