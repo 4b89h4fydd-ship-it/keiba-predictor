@@ -14,10 +14,16 @@ rules decided the same night:
   reasons and falls back to the app's own marks and the
   bets built from them — except 高知ファイナル on the
   detail, which never falls back;
-- トリプル・WIN5 always render their candidate sections
-  (owner order 2026-12-23, "絶対にだせや"): a leg without
-  Muse candidates is composed from the app's own
-  candidates alone, with a small note;
+- the WIN5 / トリプル pages no longer carry the fusion
+  candidate comparison at all (owner order 2026-12-26,
+  "これいらんぞ ゆうたとおりやれや", replacing the
+  2026-12-23 always-render rule for these pages): no
+  自前候補 / Muse候補 / 融合候補 / 被り sections, no
+  fused 買い目一覧 and no 絞るならこれ there — the pages
+  keep only the owner-settled method form (the stage-1
+  methodCandidates and the published plan's total).  The
+  race detail's fusion box above is a separate, still
+  current shape and is untouched by that removal;
 - 中央 (JRA) race details are the exception (owner
   decision 2026-12-23 noon): 自前印 / Muse印 /
   被り印（選出）/ 買い目一覧 on the app's own ◎ axis —
@@ -151,39 +157,42 @@ class FusionDisplayTest(unittest.TestCase):
         home = self._fn("renderVenues", "renderPickList")
         self.assertIn("fusionCheck(res[i], cm).complete", home)
 
-    def test_triple_and_win5_sections_always_render(self):
-        # owner order 2026-12-23: "トリプル、ウィン5は絶対に
-        # だせや" — no completeness gate; a Muse-less leg is
-        # composed from the app's own candidates alone.
-        triple = self._fn("renderTripleList", "scopeRows")
-        self.assertIn("fusionCheck(res[i], cm)", triple)
-        self.assertIn("fusionLegView(checks[i])", triple)
-        self.assertNotIn("!c || !c.complete", triple)
+    def test_triple_and_win5_pages_have_no_fusion_sections(self):
+        # owner order 2026-12-26: the fusion candidate
+        # comparison is off the WIN5 / トリプル pages
+        # entirely — only the settled method form (stage-1
+        # methodCandidates + the published plan's total)
+        # renders there.  The race detail's fusion box is a
+        # different surface and keeps its sections (pinned
+        # by the tests above).
+        for body in (self._fn("renderTripleList", "scopeRows"),
+                     self._fn("renderWin5List", "triplePostedPlan")):
+            self.assertNotIn("fusionCheck(res[i], cm)", body)
+            self.assertNotIn("fusionLegView(checks[i])", body)
+            self.assertNotIn("fusionSection('自前候補（アプリ）'", body)
+            self.assertNotIn("fusionSection('Muse候補'", body)
+            self.assertNotIn("fusionSection('融合候補'", body)
+            self.assertNotIn("被り（両方に挙がった馬）", body)
+            self.assertNotIn("買い目一覧（融合候補", body)
+            self.assertNotIn("絞るならこれ！", body)
+            self.assertIn("methodCandidatesBox(race)", body)
         win5 = self._fn("renderWin5List", "triplePostedPlan")
-        self.assertIn("fusionCheck(res[i], cm)", win5)
-        self.assertIn("fusionLegView(checks[i])", win5)
-        self.assertNotIn("!c || !c.complete", win5)
-        view = self._fn("fusionLegView", "fusionYenUnit")
-        self.assertIn("claudeMissing: !claude.length", view)
-        self.assertIn("fused: own", view)
+        self.assertIn("組み合わせ勝率", win5)
 
-    def test_triple_and_win5_bets_follow_the_approved_shape(self):
-        # owner-approved sample, 2026-12-23: no probabilities;
-        # the fused candidates are the only base.  Triple:
-        # pool = every ordered pair per leg, narrowed =
-        # axis-flow, total = product across legs, cap
-        # 100 points at 50 yen.  WIN5: pool total = product
-        # of candidate counts, narrowed inside 50 points at
-        # 100 yen.  Points and amounts always shown.
+    def test_triple_and_win5_pages_carry_no_fused_pool_bets(self):
+        # the fused pool's 買い目一覧 and its narrowing went
+        # out with the sections above (2026-12-26); the
+        # narrowing helpers themselves stay in the file for
+        # now, unused by these two pages.
         triple = self._fn("renderTripleList", "scopeRows")
-        self.assertIn("triplePermPairs(nums)", triple)
-        self.assertIn("tripleCapNarrow(fusedNumsT.map(tripleNarrowPairs))", triple)
-        self.assertIn("fusionYenUnit(pTotal, 50)", triple)
-        self.assertIn("fusionYenUnit(nt, 50)", triple)
+        self.assertNotIn("triplePermPairs(nums)", triple)
+        self.assertNotIn("tripleCapNarrow(fusedNumsT.map(tripleNarrowPairs))", triple)
+        self.assertNotIn("fusionYenUnit(pTotal, 50)", triple)
+        self.assertNotIn("fusionYenUnit(nt, 50)", triple)
         win5 = self._fn("renderWin5List", "triplePostedPlan")
-        self.assertIn("win5NarrowLegs(fusedNums)", win5)
-        self.assertIn("fusionYenUnit(total, 100)", win5)
-        self.assertIn("fusionYenUnit(nTotal, 100)", win5)
+        self.assertNotIn("win5NarrowLegs(fusedNums)", win5)
+        self.assertNotIn("fusionYenUnit(total, 100)", win5)
+        self.assertNotIn("fusionYenUnit(nTotal, 100)", win5)
         self.assertNotIn("上の正式買い目のとおり", self.source)
         narrow = self._fn("tripleNarrowPairs", "tripleNarrowTotal")
         self.assertIn("pairs.push([nums[1], nums[0]])", narrow)
