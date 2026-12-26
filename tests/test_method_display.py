@@ -106,6 +106,29 @@ class MethodDisplayTest(unittest.TestCase):
         self.assertIn(".method-num.waku3", self.css)
         self.assertIn(".method-bet-box", self.css)
 
+    def test_jushoshiki_candidate_form(self):
+        # The WIN5 / triple candidate lists in the form the
+        # owner settled on the night of 2026-12-26: frame chip,
+        # name, the own win percentage as the red badge, the
+        # win odds and the role tag, all from the file's
+        # methodCandidates (the pool the method plan was
+        # narrowed from); the narrowed totals carry the
+        # combined probability next to points and amount.
+        row = self._fn("methodCandidateRow", "methodCandidatesBox")
+        self.assertIn("'method-num waku' + frame", row)
+        self.assertIn("'method-win-badge'", row)
+        self.assertIn("formatProb(c.winProbability)", row)
+        self.assertIn("'jushoshiki-role'", row)
+        self.assertIn("formatOdds(c.winOdds)", row)
+        win5 = self._fn("renderWin5List", "triplePostedPlan")
+        self.assertIn("methodCandidatesBox(race)", win5)
+        self.assertIn("組み合わせ勝率", win5)
+        bets = self._fn("renderWin5Bets", "renderTripleBets")
+        self.assertIn("組み合わせ勝率", bets)
+        triple = self._fn("renderTripleList", "scopeRows")
+        self.assertIn("methodCandidatesBox(race)", triple)
+        self.assertIn(".jushoshiki-role", self.css)
+
 
 if __name__ == "__main__":
     unittest.main()
